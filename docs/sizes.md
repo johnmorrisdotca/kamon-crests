@@ -108,6 +108,9 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsu-oni-kiri` | 19931 | scalloped leaves with fine veins cut out: many curves |
 | `hana-kiri-guruma` | 7563 | scalloped leaves with fine veins cut out: many curves |
 | `kiri-no-to-guruma` | 8122 | scalloped leaves with fine veins cut out: many curves |
+| `kan-giri` | 7831 | many fine details |
+| `kikyo-giri` | 9422 | many fine details |
+| `noshi-giri` | 12332 | many fine details |
 | `kokumochi-gosan-no-kiri` | 7348 | scalloped leaves with fine veins cut out: many curves |
 | `kokumochi-jinuki-goshichi-no-kiri` | 7442 | scalloped leaves with fine veins cut out: many curves |
 | `mitsu-kohone` | 7351 | many fine details |
@@ -136,6 +139,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `maru-ni-sanbon-sugi` | 10647 | many fine details |
 | `sekichiku-cho` | 11270 | many fine details |
 | `wari-daikon` | 16392 | many fine details |
+| `futamata-daikon` | 18650 | many fine details |
 | `shin-no-daikon` | 17727 | many fine details |
 | `chigai-daikon` | 13784 | many fine details |
 | `nihon-take` | 7448 | many fine details |
@@ -143,7 +147,12 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `daki-take-no-maru` | 10342 | many fine details |
 | `sendai-zasa` | 23388 | many fine details |
 | `rokkaku-take-sasa-ori-zuru` | 10622 | many fine details |
+| `fusen-tachibana` | 20544 | many fine details |
+| `gyoyo-tachibana` | 19945 | many fine details |
+| `kawari-tachibana-bishi` | 14969 | many fine details |
 | `rokkaku-tachibana` | 6170 | many fine details |
+| `mukai-tachibana-bishi` | 20196 | many fine details |
+| `tachi-tachibana` | 21549 | many fine details |
 | `mitsu-cha-no-mi` | 8881 | many fine details |
 | `mitsu-yose-cha-no-mi` | 7433 | many fine details |
 | `itsutsu-cha-no-mi` | 10541 | many fine details |
@@ -170,7 +179,9 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `hitotsu-ore-basho-no-maru` | 12430 | many fine details |
 | `mitsu-domoe-basho` | 21729 | many fine details |
 | `itsutsu-renge` | 12486 | many fine details |
+| `hosowa-ni-renge-ha` | 11794 | many fine details |
 | `mitsu-renge` | 17309 | many fine details |
+| `oreba-hiiragi` | 11665 | many fine details |
 | `komochi-daki-hiiragi` | 14751 | many fine details |
 | `maru-ni-wari-hiiragi` | 10487 | many fine details |
 | `hiiragi-tomoe` | 14708 | many fine details |
@@ -194,6 +205,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `karakusa-botan-bishi` | 11787 | many fine details |
 | `konoe-botan` | 16591 | many fine details |
 | `maru-ni-hashiki-eda-botan` | 12579 | many fine details |
+| `midare-botan` | 12926 | many fine details |
 | `muko-botan` | 8037 | many fine details |
 | `rikyu-botan` | 8441 | many fine details |
 | `sakari-no-botan` | 22492 | many fine details |
@@ -253,11 +265,13 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `musubi-mitsu-karigane` | 7686 | many fine details |
 | `suzume-bishi` | 13683 | many fine details |
 | `mitsu-fukura-suzume` | 14838 | many fine details |
+| `iori-zasa-fukura-suzume` | 7664 | many fine details |
 | `tomari-taka` | 13054 | many fine details |
 | `taka-no-maru` | 21860 | many fine details |
 | `tsukai-taka` | 15728 | many fine details |
 | `abe-takanoha` | 12640 | many fine details |
 | `fuiri-takanoha` | 9987 | many fine details |
+| `ore-takanoha` | 8676 | many fine details |
 | `yatsu-takanoha` | 7115 | many fine details |
 | `nami-ni-chidori` | 23765 | many fine details |
 | `agehacho` | 8770 | many fine details |
@@ -336,7 +350,11 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `shinpo-gasa` | 12443 | many fine details |
 | `yukiwa-gata-hansho` | 20023 | many fine details |
 | `hoshi-kabuto` | 11084 | many fine details |
+| `karamomo-kabuto` | 16240 | many fine details |
 | `kawari-torikabuto` | 15067 | many fine details |
+| `goheidate-kabuto` | 21332 | many fine details |
+| `hiryudate-kabuto` | 21338 | many fine details |
+| `kashidate-kabuto` | 21060 | many fine details |
 | `tatsugashira-kabuto` | 14457 | many fine details |
 | `tsunotate-kabuto` | 12202 | many fine details |
 | `oikuzushi-gion-mamori` | 8499 | many fine details |

@@ -15,10 +15,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sanmai-chigai-takanoha` name | Drei gekreuzte Habichtsfedern | 三枚違い鷹の羽 (さんまいちがいたかのは) | Three crossed hawk feathers |
 | `maru-ni-chigai-takanoha` name | Gekreuzte Habichtsfedern im Kreis | 丸に違い鷹の羽 (まるにちがいたかのは) | Crossed hawk feathers in a circle |
 | `maru-ni-hitotsu-takanoha` name | Eine Habichtsfeder im Kreis | 丸に一つ鷹の羽 (まるにひとつたかのは) | One hawk feather in a circle |
+| `ore-takanoha` name | Gefaltete Habichtsfeder | 折れ鷹の羽 (おれたかのは) | Folded hawk feather |
 | `daki-takanoha` name | Sich umarmende Habichtsfedern | 抱き鷹の羽 (だきたかのは) | Embracing hawk feathers |
 | `maru-ni-daki-takanoha` name | Sich umarmende Habichtsfedern im Kreis | 丸に抱き鷹の羽 (まるにだきたかのは) | Embracing hawk feathers in a circle |
 | `maru-ni-narabi-takanoha` name | Zwei Habichtsfedern nebeneinander im Kreis | 丸に並び鷹の羽 (まるにならびたかのは) | Two hawk feathers side by side in a circle |
 | `fusen-takanoha` name | Habichtsfedern mit Schwebelinien | 浮線鷹の羽 (ふせんたかのは) | Floating-line hawk feathers |
+| `janome-takanoha` name | Habichtsfedern als Schlangenauge | 蛇の目鷹の羽 (じゃのめたかのは) | Snake's eye of hawk feathers |
 | `maru-ni-sanmai-takanoha` name | Drei Habichtsfedern im Kreis | 丸に三枚鷹の羽 (まるにさんまいたかのは) | Three hawk feathers in a circle |
 | `sanbon-narabi-takanoha` name | Drei Habichtsfedern nebeneinander | 三本並び鷹の羽 (さんぼんならびたかのは) | Three hawk feathers side by side |
 | `yatsu-takanoha` name | Acht Habichtsfedern | 八つ鷹の羽 (やつたかのは) | Eight hawk feathers |

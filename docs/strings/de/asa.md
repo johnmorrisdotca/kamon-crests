@@ -7,6 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `asa` | Hanf | 麻 (あさ) | Hemp |
 | family `asa` description | Die Grundform dieser Familie ist „Hanfblatt“. Motive: Gräser und Blätter. | この系統の基本の紋は「麻の葉」です。題材は草や葉です。 | The base crest of this family is “Hemp leaf”. Motifs: Grass and leaf. |
 | `asa-no-ha` name | Hanfblatt | 麻の葉 (あさのは) | Hemp leaf |
+| `asa-no-hana` name | Hanfblüte | 麻の花 (あさのはな) | Hemp flower |
 | `hoso-asa-no-ha` name | Schlankes Hanfblatt | 細麻の葉 (ほそあさのは) | Slender hemp leaf |
 | `shin-no-asa-no-ha-kuzushi` name | Stilisiertes echtes Hanfblatt | 真の麻の葉崩し (しんのあさのはくずし) | Stylized true hemp leaf |
 | `yabure-asa-no-ha` name | Zerbrochenes Hanfblatt | 破れ麻の葉 (やぶれあさのは) | Broken hemp leaf |

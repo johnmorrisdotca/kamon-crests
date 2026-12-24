@@ -20,6 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kasane-kaku` name | 叠放的方框 | 重ね角 (かさねかく) | Stacked squares |
 | `komochi-kaku` name | 子母方框 | 子持ち角 (こもちかく) | Parent and child squares |
 | `musubi-kaku` name | 打结的方框 | 結び角 (むすびかく) | Knotted square |
+| `yose-kaku` name | 聚合的方形 | 寄せ角 (よせかく) | Gathered squares |
 | `kage-kaku` name | 阴线方框 | 陰角 (かげかく) | Shadow square |
 | `maru-ni-uke` name | 圆框内被四个钩抱住的方框 | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
 | `orikae` name | 层层折叠的方框 | 折り替え (おりかえ) | Folded-over squares |

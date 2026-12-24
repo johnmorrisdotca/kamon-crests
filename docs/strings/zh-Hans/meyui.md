@@ -28,4 +28,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-yotsume` name | 圆框内的四眼 | 丸に四つ目 (まるによつめ) | Four eyes in a circle |
 | `hira-yotsume` name | 平置的四眼 | 平四つ目 (ひらよつめ) | Flat four eyes |
 | `maru-ni-hira-yotsume` name | 圆框内平置的四眼 | 丸に平四つ目 (まるにひらよつめ) | Flat four eyes in a circle |
+| `itowa-ni-wari-yotsume` name | 极细圈内分割的四眼 | 糸輪に割り四つ目 (いとわにわりよつめ) | Split four eyes in a thread ring |
 | `chuwa-ni-mitsu-yotsume-bishi` name | 中圈内的三个四眼菱形 | 中輪に三つ四つ目菱 (ちゅうわにみつよつめびし) | Three four-eye lozenges in a medium ring |

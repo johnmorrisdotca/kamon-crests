@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oni-tsuta` name | 粗壯的常春藤葉 | 鬼蔦 (おにつた) | Ogre ivy |
 | `owari-tsuta` name | 大幅分割的常春藤葉 | 大割蔦 (おおわりつた) | Large split ivy |
 | `tsuta-bishi` name | 常春藤菱形 | 蔦菱 (つたびし) | Ivy lozenge |
+| `tsuta-bana` name | 常春藤花 | 蔦花 (つたばな) | Ivy flowers |
 | `mitsu-tsuru-tsuta` name | 三片藤蔓環繞的常春藤葉 | 三つ蔓蔦 (みつつるつた) | Three ivy leaves with enclosing vines |
 | `mitsu-tsuta` name | 三片向內的常春藤葉 | 三つ蔦 (みつつた) | Three ivy leaves turned inward |
 | `itowa-ni-tsuta` name | 極細圈內的常春藤葉 | 糸輪に蔦 (いとわにつた) | Ivy in a thread ring |

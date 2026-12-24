@@ -64,7 +64,9 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `ginkgo` | 은행잎 | 銀杏 | Ginkgo leaf |
 | part `maple` | 단풍잎 | 紅葉 | Maple leaf |
 | part `hemp-foliage` | 삼잎 | 麻の葉 | Hemp foliage |
+| part `hemp-flower` | 삼꽃 | 麻の花 | Hemp flower |
 | part `ivy` | 담쟁이잎 | 蔦 | Ivy leaf |
+| part `ivy-flower` | 담쟁이꽃 | 蔦の花 | Ivy flower |
 | part `gardenia` | 치자 | 梔子 | Gardenia |
 | part `bracken` | 고사리 | 蕨 | Bracken |
 | part `pear-section` | 배 단면 | 梨の切り口 | Pear cross-section |
@@ -107,6 +109,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `plover` | 물떼새 | 千鳥 | Plover |
 | part `dove` | 비둘기 | 鳩 | Dove |
 | part `crane` | 학 | 鶴 | Crane |
+| part `heron` | 백로 | 鷺 | Heron |
 | part `phoenix` | 봉황 | 鳳凰 | Phoenix |
 | part `hawk` | 매 | 鷹 | Hawk |
 | part `perch` | 횃대 | 止まり木 | Perch |
@@ -129,6 +132,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `wheel` | 수레바퀴 | 車 | Cart wheel |
 | part `ship` | 배 | 船 | Ship |
 | part `coin` | 엽전 | 銭 | Coin |
+| part `bell` | 방울 | 鈴 | Bell |
 | part `sacred-jewel` | 보주 | 宝珠 | Sacred jewel |
 | part `well-frame` | 우물 틀 | 井桁 | Well frame |
 | part `key` | 열쇠 | 鍵 | Key |
@@ -206,8 +210,10 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `sho-no-ji` | '小' 자 | 小の字 | Character small |
 | part `san-no-ji` | '三' 자 | 三の字 | Character three |
 | part `hon-no-ji` | '本' 자 | 本の字 | Character origin |
+| part `i-no-kanji` | '井' 자 | 井の字 | Character well |
 | part `i-no-ji` | 'い' 자 | いの字 | Hiragana i |
 | part `yama-no-ji` | '山' 자 | 山の字 | Character mountain |
+| part `tomoe-no-ji` | '巴' 자 | 巴の字 | Character tomoe |
 | part `star` | 별 | 星 | Star |
 | part `diamond` | 마름모 | 菱 | Diamond |
 | part `scale` | 비늘 | 鱗 | Scale |

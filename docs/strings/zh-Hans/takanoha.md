@@ -15,10 +15,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sanmai-chigai-takanoha` name | 三枚交叉的鹰羽 | 三枚違い鷹の羽 (さんまいちがいたかのは) | Three crossed hawk feathers |
 | `maru-ni-chigai-takanoha` name | 圆框内交叉的鹰羽 | 丸に違い鷹の羽 (まるにちがいたかのは) | Crossed hawk feathers in a circle |
 | `maru-ni-hitotsu-takanoha` name | 圆框内的一枚鹰羽 | 丸に一つ鷹の羽 (まるにひとつたかのは) | One hawk feather in a circle |
+| `ore-takanoha` name | 折叠的鹰羽 | 折れ鷹の羽 (おれたかのは) | Folded hawk feather |
 | `daki-takanoha` name | 相抱的鹰羽 | 抱き鷹の羽 (だきたかのは) | Embracing hawk feathers |
 | `maru-ni-daki-takanoha` name | 圆框内相抱的鹰羽 | 丸に抱き鷹の羽 (まるにだきたかのは) | Embracing hawk feathers in a circle |
 | `maru-ni-narabi-takanoha` name | 圆框内并排的两枚鹰羽 | 丸に並び鷹の羽 (まるにならびたかのは) | Two hawk feathers side by side in a circle |
 | `fusen-takanoha` name | 浮线鹰羽 | 浮線鷹の羽 (ふせんたかのは) | Floating-line hawk feathers |
+| `janome-takanoha` name | 蛇目鹰羽 | 蛇の目鷹の羽 (じゃのめたかのは) | Snake's eye of hawk feathers |
 | `maru-ni-sanmai-takanoha` name | 圆框内的三枚鹰羽 | 丸に三枚鷹の羽 (まるにさんまいたかのは) | Three hawk feathers in a circle |
 | `sanbon-narabi-takanoha` name | 并排的三枚鹰羽 | 三本並び鷹の羽 (さんぼんならびたかのは) | Three hawk feathers side by side |
 | `yatsu-takanoha` name | 八枚鹰羽 | 八つ鷹の羽 (やつたかのは) | Eight hawk feathers |

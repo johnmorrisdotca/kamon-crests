@@ -13,6 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kara-mokko` name | Flor de membrillo china | 唐木瓜 (からもっこう) | Chinese quince blossom |
 | `ken-mokko` name | Flor de membrillo con espada | 剣木瓜 (けんもっこう) | Sword quince blossom |
 | `maru-ni-tama-mokko` name | Flor de membrillo en joya dentro de un círculo | 丸に玉木瓜 (まるにたまもっこう) | Jewel quince blossom in a circle |
+| `nakatsu-mokko` name | Flor de membrillo de Nakatsu | 中津木瓜 (なかつもっこう) | Nakatsu quince |
 | `ka` name | Flor en marco de melón (ka) | 窠 (か) | Melon-frame flower |
 | `mokko-ni-ume-bachi` name | Cuenco de flor de ciruelo en un marco lobulado | 木瓜に梅鉢 (もっこうにうめばち) | Plum bowl in a lobed frame |
 | `oda-mokko` name | Flor de membrillo de los Oda | 織田木瓜 (おだもっこう) | Oda quince |

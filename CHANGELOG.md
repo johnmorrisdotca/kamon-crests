@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.30.0] - 2026-12-24
+
 ### Added
 
 - **四つ違い石 (`yotsu-chigai-ishi`).** Four squares on their corners, each lying over the next like a pinwheel. Measured from frame 8 of the 1891 crest book. 角を上下左右に向けた正方形を四つ、風車のように順に重ねた紋です。1891年の紋帳の8コマの図から寸法を取りました。
@@ -2723,7 +2725,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.29.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.30.0...HEAD
+[1.30.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.29.0...v1.30.0
 [1.29.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.28.0...v1.29.0
 [1.28.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.27.0...v1.28.0
 [1.21.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.20.0...v1.21.0

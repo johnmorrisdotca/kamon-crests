@@ -11,4 +11,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ni-mon-sen` name | Deux pièces | 二文銭 (にもんせん) | Two coins |
 | `maru-ni-roku-mon-sen` name | Six pièces de monnaie dans un cercle | 丸に六文銭 (まるにろくもんせん) | Six coins in a circle |
 | `shi-mon-sen` name | Pièce de quatre mon | 四文銭 (しもんせん) | Four-mon coin |
+| `mitsu-bunsen` name | Trois pièces « bunsen » | 三つ文銭 (みつぶんせん) | Three bunsen coins |
 | `hasebe-zeni` name | Pièces des Hasebe | 長谷部銭 (はせべぜに) | Hasebe coins |

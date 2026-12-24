@@ -22,6 +22,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `shi-mon-sen` name | 四文銭 (しもんせん) | Four-mon coin |
 | `shi-mon-sen` construction | 丸い縁の中央に四角い穴をあけます。そのまわりに弧を重ねた四つの区画を置き、一番下の区画は銭の幅いっぱいに広げます。 | A circular rim frames a central square hole. Four fields of curved bands meet around the hole, with the lower field spanning the width of the coin. |
 | `shi-mon-sen` source, place | 右頁、四段目、右から二列目「四文銭」 | right page, fourth row, second column from the right: 四文銭 |
+| `mitsu-bunsen` name | 三つ文銭 (みつぶんせん) | Three bunsen coins |
+| `mitsu-bunsen` construction | 同じ大きさの銭を、細いすき間をあけて、上に一枚、下に二枚並べます。どの銭も、中央に四角い穴をあけ、その上に筆で書いた「文」の字を入れます。 | Three equal coins stand one above two, a thin white line apart. Each has an upright square hole in the middle and the brush character 文 above it. |
+| `mitsu-bunsen` source, place | 左頁、一段目、右から二列目「文文銭」 | left page, first row, second column from the right: 文文銭 |
 | `hasebe-zeni` name | 長谷部銭 (はせべぜに) | Hasebe coins |
 | `hasebe-zeni` construction | 大きな銭を中心に、小さな銭を八枚並べます。小さな銭の中心は45度ずつ離し、どの銭にも縦横のそろった四角い穴をあけます。 | Eight smaller coins surround a large one. Their centres are set 45 degrees apart, and each coin has an upright square hole. |
 | `hasebe-zeni` source, place | 右頁、二段目、右から三列目「長谷部ぜに」 | right page, second row, third column from the right: 長谷部ぜに |

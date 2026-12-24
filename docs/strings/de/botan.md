@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `karakusa-botan-bishi` name | Pfingstrosenraute mit Arabesken | 唐草牡丹菱 (からくさぼたんびし) | Arabesque peony lozenge |
 | `konoe-botan` name | Konoe-Pfingstrose | 近衛牡丹 (このえぼたん) | Konoe peony |
 | `maru-ni-hashiki-eda-botan` name | Pfingstrosenzweig über Blättern im Kreis | 丸に葉敷き枝牡丹 (まるにはしきえだぼたん) | Peony branch over leaves in a circle |
+| `midare-botan` name | Zerzauste Pfingstrose | 乱れ牡丹 (みだれぼたん) | Dishevelled peony |
 | `muko-botan` name | Pfingstrose, frontal | 向こう牡丹 (むこうぼたん) | Front-facing peony |
 | `neji-botan` name | Gedrehte Pfingstrose | 捻じ牡丹 (ねじぼたん) | Twisted peony |
 | `owari-botan` name | Große geteilte Pfingstrose | 大割り牡丹 (おおわりぼたん) | Large split peony |

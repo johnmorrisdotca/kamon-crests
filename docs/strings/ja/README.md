@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | Family | 日本語 | Crests |
 | --- | --- | --- |
 | [Aoi (hollyhock leaf)](aoi.md) | 葵 | 25 |
-| [Hemp](asa.md) | 麻 | 8 |
+| [Hemp](asa.md) | 麻 | 9 |
 | [Millet](awa.md) | 粟 | 4 |
 | [Ginkgo](icho.md) | 銀杏 | 13 |
 | [Rice](ine.md) | 稲 | 5 |
@@ -19,7 +19,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Karahana (arabesque flower)](karahana.md) | 唐花 | 15 |
 | [Balloon flower](kikyo.md) | 桔梗 | 24 |
 | [Chrysanthemum](kiku.md) | 菊 | 43 |
-| [Paulownia](kiri.md) | 桐 | 33 |
+| [Paulownia](kiri.md) | 桐 | 40 |
 | [Gardenia](kuchinashi.md) | 梔子 | 2 |
 | [Walnut](kurumi.md) | 胡桃 | 1 |
 | [Spatterdock (kōhone)](kohone.md) | 河骨 | 12 |
@@ -29,12 +29,12 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Cedar](sugi.md) | 杉 | 5 |
 | [Violet](sumire.md) | 菫 | 1 |
 | [China pink](sekichiku.md) | 石竹 | 6 |
-| [Radish (daikon)](daikon.md) | 大根 | 3 |
+| [Radish (daikon)](daikon.md) | 大根 | 4 |
 | [Bamboo](take.md) | 竹 | 5 |
-| [Tachibana citrus](tachibana.md) | 橘 | 16 |
+| [Tachibana citrus](tachibana.md) | 橘 | 21 |
 | [Tea fruit](cha-no-mi.md) | 茶の実 | 11 |
 | [Clove](choji.md) | 丁子 | 24 |
-| [Ivy](tsuta.md) | 蔦 | 16 |
+| [Ivy](tsuta.md) | 蔦 | 17 |
 | [Clematis](tessen.md) | 鉄線 | 6 |
 | [Chili pepper](togarashi.md) | 唐辛子 | 2 |
 | [Pear](nashi.md) | 梨 | 4 |
@@ -42,16 +42,16 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Pink (dianthus)](nadeshiko.md) | 撫子 | 6 |
 | [Nandina](nanten.md) | 南天 | 9 |
 | [Banana plant](basho.md) | 芭蕉 | 3 |
-| [Lotus](hasu.md) | 蓮 | 2 |
-| [Holly osmanthus](hiiragi.md) | 柊 | 9 |
+| [Lotus](hasu.md) | 蓮 | 3 |
+| [Holly osmanthus](hiiragi.md) | 柊 | 10 |
 | [Gourd](hyotan.md) | 瓢箪 | 8 |
 | [Wisteria](fuji.md) | 藤 | 19 |
-| [Peony](botan.md) | 牡丹 | 18 |
+| [Peony](botan.md) | 牡丹 | 19 |
 | [Mistletoe](hoya.md) | 寄生木 | 1 |
 | [Makuwa melon](makuwa.md) | 真桑 | 1 |
 | [Pine](matsu.md) | 松 | 30 |
 | [Myoga ginger](myoga.md) | 茗荷 | 12 |
-| [Quince blossom (mokko)](mokko.md) | 木瓜 | 25 |
+| [Quince blossom (mokko)](mokko.md) | 木瓜 | 26 |
 | [Kerria](yamabuki.md) | 山吹 | 5 |
 | [Orchid](ran.md) | 蘭 | 5 |
 | [Gentian](rindo.md) | 竜胆 | 13 |
@@ -61,12 +61,12 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Shell](kai.md) | 貝 | 10 |
 | [Turtle](kame.md) | 亀 | 6 |
 | [Wild goose](karigane.md) | 雁金 | 17 |
-| [Sparrow](suzume.md) | 雀 | 4 |
+| [Sparrow](suzume.md) | 雀 | 5 |
 | [Hawk](taka.md) | 鷹 | 3 |
-| [Hawk feather](takanoha.md) | 鷹の羽 | 14 |
+| [Hawk feather](takanoha.md) | 鷹の羽 | 16 |
 | [Plover](chidori.md) | 千鳥 | 2 |
 | [Butterfly](cho.md) | 蝶 | 29 |
-| [Horn](tsuno.md) | 角 | 4 |
+| [Horn](tsuno.md) | 角 | 6 |
 | [Swallow](tsubame.md) | 燕 | 1 |
 | [Crane](tsuru.md) | 鶴 | 14 |
 | [Dragonfly](tonbo.md) | 蜻蛉 | 1 |
@@ -99,7 +99,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Thread reel](kase.md) | 桛 | 2 |
 | [Metal ring](kanawa.md) | 金輪 | 3 |
 | [Bell (temple)](kane.md) | 鐘 | 2 |
-| [Helmet](kabuto.md) | 兜 | 5 |
+| [Helmet](kabuto.md) | 兜 | 9 |
 | [Sickle](kama.md) | 鎌 | 7 |
 | [Pot stand](kamashiki.md) | 釜敷 | 3 |
 | [Gion amulet](gion-mamori.md) | 祇園守 | 8 |
@@ -116,9 +116,10 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Shamisen bridge](shamigoma.md) | 三味駒 | 2 |
 | [Shogi piece](shogi-koma.md) | 将棋駒 | 3 |
 | [Hood](zukin.md) | 頭巾 | 3 |
+| [Bell](suzu.md) | 鈴 | 1 |
 | [Sandbar tray](suhama.md) | 州浜 | 6 |
 | [Charcoal](sumi.md) | 炭 | 1 |
-| [Coin](zeni.md) | 銭 | 6 |
+| [Coin](zeni.md) | 銭 | 7 |
 | [Treasure knot](takara-musubi.md) | 宝結び | 4 |
 | [Weaving beam](chigiri.md) | 榺 | 5 |
 | [Temple gong plate](choban.md) | 打板 | 8 |
@@ -146,13 +147,13 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [String-spun spool (ryūgo)](ryugo.md) | 輪鼓 | 7 |
 | [Dharma wheel (rinpo)](rinpo.md) | 輪宝 | 11 |
 | [Hermitage](iori.md) | 庵 | 1 |
-| [Well frame (square lattice)](igeta.md) | 井桁 | 10 |
+| [Well frame (square lattice)](igeta.md) | 井桁 | 11 |
 | [Well curb (diamond frame)](izutsu.md) | 井筒 | 13 |
 | [Torii gate](torii.md) | 鳥居 | 1 |
-| [Paving stones](ishidatami.md) | 石畳 | 7 |
+| [Paving stones](ishidatami.md) | 石畳 | 8 |
 | [Single bar](ichimonji.md) | 一文字 | 2 |
 | [Scale](uroko.md) | 鱗 | 7 |
-| [Square](kaku.md) | 角 | 20 |
+| [Square](kaku.md) | 角 | 21 |
 | [Basket eye](kagome.md) | 籠目 | 2 |
 | [Curled band](kan.md) | 環 | 7 |
 | [Tortoise shell](kikko.md) | 亀甲 | 16 |
@@ -162,16 +163,18 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Tomoe](tomoe.md) | 巴 | 22 |
 | [Flower lozenge](hanabishi.md) | 花菱 | 32 |
 | [Bar](hikiryo.md) | 引両 | 11 |
-| [Lozenge](hishi.md) | 菱 | 27 |
+| [Lozenge](hishi.md) | 菱 | 28 |
 | [Woven-ribbon pattern](fusen-ryo.md) | 浮線綾 | 1 |
 | [Manji](manji.md) | 卍 | 11 |
-| [Knot-eye](meyui.md) | 目結 | 23 |
+| [Knot-eye](meyui.md) | 目結 | 24 |
 | [Ring](wa.md) | 輪 | 17 |
 | [Linked rings](wachigai.md) | 輪違い | 12 |
+| [Character "well"](i-no-kanji.md) | 井 | 1 |
 | [Character "five"](go-no-ji.md) | 五の字 | 1 |
 | [Character "three"](san-no-ji.md) | 三の字 | 1 |
 | [Character ten](ju-no-ji.md) | 十の字 | 1 |
 | [Character "small"](sho-no-ji.md) | 小 | 1 |
+| [Character "tomoe"](tomoe-no-ji.md) | 巴の字 | 1 |
 | [Hiragana](hiragana.md) | ひらがな | 1 |
 | [Character "origin"](hon-no-ji.md) | 本 | 1 |
 | [Character "mountain"](yama-no-ji.md) | 山 | 4 |
@@ -348,8 +351,12 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | term `maple` about | 先のとがった七つの裂片に分かれた、縁のなめらかな葉です。 | A leaf of seven pointed lobes with smooth edges. |
 | term `hemp-foliage` | 麻の葉 (あさのは) | Hemp foliage |
 | term `hemp-foliage` about | ぎざぎざの縁と放射状の筋で、一枚の麻の葉を描きます。 | A single hemp leaf drawn with a serrated edge and radiating veins. |
+| term `hemp-flower` | 麻の花 (あさのはな) | Hemp flower |
+| term `hemp-flower` about | 麻の花です。先が三つの丸い山になった幅の広い花びら六枚で描きます。 | The flower of the hemp plant, drawn with six broad petals of three round lobes. |
 | term `ivy` | 蔦 (つた) | Ivy leaf |
 | term `ivy` about | 木や壁をつたって伸びる、つるの植物です。葉は波打つ縁の五つの裂片に分かれ、いちばん大きい裂片を下に向けて描きます。 | A vine that climbs trees and walls; its leaf of five scalloped lobes is drawn with the largest lobe pointing down. |
+| term `ivy-flower` | 蔦の花 (つたのはな) | Ivy flower |
+| term `ivy-flower` about | 蔦の花です。三つの丸い山と、軸のついた丸いしべで描きます。 | The flower of the ivy vine, drawn with three round lobes and a round stamen on a stalk. |
 | term `gardenia` | 梔子 (くちなし) | Gardenia |
 | term `gardenia` about | クチナシの花を広い花びらや広がった杯の形で描き、三つに組むこともあります。 | A gardenia flower drawn as broad petals or flared cups, often arranged in threes. |
 | term `bracken` | 蕨 (わらび) | Bracken |
@@ -434,6 +441,8 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | term `dove` about | 丸い頭、模様のある翼、長い尾を持つ鳥です。 | A dove with a rounded head, a marked wing and a long tail. |
 | term `crane` | 鶴 (つる) | Crane |
 | term `crane` about | 千年生きるといわれる丹頂鶴です。長生きとめでたさのしるしで、翼を上げて丸い形にした姿でよく描きます。 | The red-crowned crane, said to live a thousand years; a sign of long life and good fortune, most often shown with its wings raised into a circle. |
+| term `heron` | 鷺 (さぎ) | Heron |
+| term `heron` about | 長い首と長くとがったくちばしをもち、頭の後ろに飾り羽のある水辺の鳥です。 | A wading bird with a long neck, a long pointed beak and a crest at the back of its head. |
 | term `phoenix` | 鳳凰 (ほうおう) | Phoenix |
 | term `phoenix` about | 頭にとさかがあり、長い羽をもつ想像上の鳥です。 | A legendary bird with a crested head and long feathers. |
 | term `hawk` | 鷹 (たか) | Hawk |
@@ -478,6 +487,8 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | term `ship` about | 帆掛け船で、海や交易にかかわる家の紋に使われます。 | A sailing vessel, for houses of the sea and of trade. |
 | term `coin` | 銭 (せん) | Coin |
 | term `coin` about | 中央に四角い穴のある丸い銭です。 | A round coin with a square hole. |
+| term `bell` | 鈴 (すず) | Bell |
+| term `bell` about | 上につまみ、胴に帯、下に細い口のある丸い鈴です。中の玉がころがって鳴ります。 | A round bell with a knob on top, a band round its middle and a slot at the foot; a loose ball inside makes it ring. |
 | term `sacred-jewel` | 宝珠 (ほうじゅ) | Sacred jewel |
 | term `sacred-jewel` about | 先のとがった丸い玉です。重なる曲線や炎をつけて描くこともあります。 | A rounded jewel with a pointed crown, sometimes drawn with nested curves or flames. |
 | term `well-frame` | 井桁 (いげた) | Well frame |
@@ -632,10 +643,14 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | term `san-no-ji` about | 三本の横画で書いた「三」の字です。 | The character 三 written with three horizontal strokes. |
 | term `hon-no-ji` | 本の字 (ほんのじ) | Character origin |
 | term `hon-no-ji` about | 横画二本と中央の縦画を持つ、筆で書いた「本」の字です。 | The character 本 in its brushed form with two bars and a central stem. |
+| term `i-no-kanji` | 井の字 (いのじ) | Character well |
+| term `i-no-kanji` about | 井戸を表す「井」の字を筆で書いた形です。横画二本と縦画二本が交わります。 | The character 井, meaning a well, in brushed strokes: two bars crossed by two stems. |
 | term `i-no-ji` | いの字 (いのじ) | Hiragana i |
 | term `i-no-ji` about | 太く曲がった二画で書いたひらがなの「い」です。 | The hiragana い with two broad, curling brushstrokes. |
 | term `yama-no-ji` | 山の字 (やまのじ) | Character mountain |
 | term `yama-no-ji` about | 山を表す「山」の字です。 | The character 山, meaning mountain. |
+| term `tomoe-no-ji` | 巴の字 (ともえのじ) | Character tomoe |
+| term `tomoe-no-ji` about | 角ばった線で書いた「巴」の字です。四角い穴が二つと、かぎ形のすき間があります。 | The character 巴 in square strokes, with two square eyes and a hook-shaped opening. |
 | term `star` | 星 (ほし) | Star |
 | term `star` about | 星に見立てた、ただの円です。 | A plain disc, said to be a star. |
 | term `diamond` | 菱 (ひし) | Diamond |
@@ -1043,6 +1058,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `book_open_crest` | 「{name}」の家紋カードを開く | Open the crest card for {name} |
 | demo `book_card` | 1892年の紋帳で見る | In the 1892 book |
 | demo `book_card_place` | 1892年の紋帳で見る（{frame}コマ目・{page}・上から{row}段目・右から{col}列目） | In the 1892 book (frame {frame}, {page}, row {row}, column {col} from the right) |
+| demo `book_second_card` | 1891年の紋帳で見る（{frame}コマ目） | In the 1891 book (frame {frame}) |
 | demo `book_parts` | 部品を1892年の紋帳で見る | Its parts in the 1892 book |
 | demo `book_parts_place` | 部品を1892年の紋帳で見る（{frame}コマ目・{page}・上から{row}段目・右から{col}列目） | Its parts in the 1892 book (frame {frame}, {page}, row {row}, column {col} from the right) |
 | demo `pageBack` | デモ | Demo |

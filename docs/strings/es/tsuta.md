@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oni-tsuta` name | Hiedra dentada | 鬼蔦 (おにつた) | Ogre ivy |
 | `owari-tsuta` name | Hiedra dividida grande | 大割蔦 (おおわりつた) | Large split ivy |
 | `tsuta-bishi` name | Rombo de hiedra | 蔦菱 (つたびし) | Ivy lozenge |
+| `tsuta-bana` name | Flores de hiedra | 蔦花 (つたばな) | Ivy flowers |
 | `mitsu-tsuru-tsuta` name | Tres hojas de hiedra rodeadas de zarcillos | 三つ蔓蔦 (みつつるつた) | Three ivy leaves with enclosing vines |
 | `mitsu-tsuta` name | Tres hojas de hiedra orientadas hacia dentro | 三つ蔦 (みつつた) | Three ivy leaves turned inward |
 | `itowa-ni-tsuta` name | Hiedra en un aro de hilo | 糸輪に蔦 (いとわにつた) | Ivy in a thread ring |

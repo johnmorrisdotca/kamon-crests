@@ -11,6 +11,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsuwari-ishidatami` name | 三つ割り石畳 (みつわりいしだたみ) | Three-part paving stones |
 | `mitsuwari-ishidatami` construction | 円を打ち、三角形の空きの周りに主な石を三つ引きます。外側を白い直線で分け、各区画の縁に浅い弧を残します。 | Strike the circle and rule three primary stones around a triangular opening. Join the outer bays with ruled seams and leave a shallow curved seam at the rim of each sector. |
 | `mitsuwari-ishidatami` source, place | 右頁、四段目、右から二列目「三ッワリ石だゝみ」（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, second column from the right: 三ッワリ石だゝみ (measured, and drawn with compass and ruler) |
+| `yotsu-chigai-ishi` name | 四つ違い石 (よつちがいいし) | Four interlocked paving stones |
+| `yotsu-chigai-ishi` construction | 同じ大きさの正方形を四つ、角を上下左右に向けて中心のまわりに置きます。どの正方形も、時計回りにとなりの正方形の四分の一に重なり、風車のように組み合います。上になる正方形の辺を白い線で表します。 | Four equal squares stand on their corners round the centre. Each covers a quarter of the next, clockwise, like the blades of a pinwheel. White lines show the edges of the square on top. |
+| `yotsu-chigai-ishi` source, place | 右頁、二段目、右から三列目「四ツちがい石」 | right page, second row, third column from the right: 四ツちがい石 |
 | `chuwa-ni-tsuchiya-ishi` name | 中輪に土屋石 (ちゅうわにつちやいし) | Tsuchiya stones in a medium ring |
 | `chuwa-ni-tsuchiya-ishi` construction | 中輪を描きます。中心より少し上に横線を一本、石の一辺の幅を空けて縦線を二本引きます。横線の上、縦線の間に石を一つ置き、横線の下、縦線の外側に石を一つずつ置きます。三つの石は角だけでふれ合います。 | Strike the medium ring. Rule a level line a little above its middle and two upright lines one stone's side apart. The upper stone stands on the level line between the uprights, and the two lower stones hang from it outside them, so the stones meet only at their corners. |
 | `chuwa-ni-tsuchiya-ishi` note | 紋帳の図では輪がもっと細く、中の石が大きく描かれています。 | The ring in the print is thinner, and the stones are larger in it. |

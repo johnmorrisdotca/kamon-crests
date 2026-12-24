@@ -9,4 +9,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `fukura-suzume` name | Moineau en boule | ふくら雀 (ふくらすずめ) | Puffed sparrow |
 | `suzume-bishi` name | Losange de moineau | 雀菱 (すずめびし) | Sparrow lozenge |
 | `mitsu-fukura-suzume` name | Trois moineaux en boule | 三つふくら雀 (みつふくらすずめ) | Three puffed sparrows |
+| `iori-zasa-fukura-suzume` name | Moineau en boule sous une hutte de bambou nain | 庵笹にふくら雀 (いおりざさにふくらすずめ) | Puffed sparrow under a bamboo-grass hut |
 | `yotsu-kan-fukura-suzume` name | Moineau en boule dans quatre rubans enroulés | 四つ環ふくら雀 (よつかんふくらすずめ) | Puffed sparrow in four curled bands |

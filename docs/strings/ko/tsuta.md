@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oni-tsuta` name | 오니 담쟁이 | 鬼蔦 (おにつた) | Ogre ivy |
 | `owari-tsuta` name | 크게 갈라진 담쟁이 | 大割蔦 (おおわりつた) | Large split ivy |
 | `tsuta-bishi` name | 담쟁이 마름모 | 蔦菱 (つたびし) | Ivy lozenge |
+| `tsuta-bana` name | 담쟁이꽃 | 蔦花 (つたばな) | Ivy flowers |
 | `mitsu-tsuru-tsuta` name | 덩굴에 둘러싸인 담쟁이 셋 | 三つ蔓蔦 (みつつるつた) | Three ivy leaves with enclosing vines |
 | `mitsu-tsuta` name | 안으로 향한 담쟁이 셋 | 三つ蔦 (みつつた) | Three ivy leaves turned inward |
 | `itowa-ni-tsuta` name | 실 고리 안의 담쟁이 | 糸輪に蔦 (いとわにつた) | Ivy in a thread ring |

@@ -9,4 +9,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `fukura-suzume` name | 圓鼓鼓的麻雀 | ふくら雀 (ふくらすずめ) | Puffed sparrow |
 | `suzume-bishi` name | 麻雀菱形 | 雀菱 (すずめびし) | Sparrow lozenge |
 | `mitsu-fukura-suzume` name | 三隻圓鼓鼓的麻雀 | 三つふくら雀 (みつふくらすずめ) | Three puffed sparrows |
+| `iori-zasa-fukura-suzume` name | 竹葉庵下的圓鼓麻雀 | 庵笹にふくら雀 (いおりざさにふくらすずめ) | Puffed sparrow under a bamboo-grass hut |
 | `yotsu-kan-fukura-suzume` name | 四環圍繞的圓鼓麻雀 | 四つ環ふくら雀 (よつかんふくらすずめ) | Puffed sparrow in four curled bands |

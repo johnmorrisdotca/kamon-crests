@@ -64,7 +64,9 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `ginkgo` | Ginkgoblatt | 銀杏 | Ginkgo leaf |
 | part `maple` | Ahornblatt | 紅葉 | Maple leaf |
 | part `hemp-foliage` | Hanfblatt | 麻の葉 | Hemp foliage |
+| part `hemp-flower` | Hanfblüte | 麻の花 | Hemp flower |
 | part `ivy` | Efeublatt | 蔦 | Ivy leaf |
+| part `ivy-flower` | Efeublüte | 蔦の花 | Ivy flower |
 | part `gardenia` | Gardenie | 梔子 | Gardenia |
 | part `bracken` | Adlerfarn | 蕨 | Bracken |
 | part `pear-section` | Birnen-Querschnitt | 梨の切り口 | Pear cross-section |
@@ -107,6 +109,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `plover` | Regenpfeifer | 千鳥 | Plover |
 | part `dove` | Taube | 鳩 | Dove |
 | part `crane` | Kranich | 鶴 | Crane |
+| part `heron` | Reiher | 鷺 | Heron |
 | part `phoenix` | Phönix | 鳳凰 | Phoenix |
 | part `hawk` | Habicht | 鷹 | Hawk |
 | part `perch` | Sitzstange | 止まり木 | Perch |
@@ -129,6 +132,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `wheel` | Wagenrad | 車 | Cart wheel |
 | part `ship` | Schiff | 船 | Ship |
 | part `coin` | Münze | 銭 | Coin |
+| part `bell` | Schelle | 鈴 | Bell |
 | part `sacred-jewel` | Wunschjuwel | 宝珠 | Sacred jewel |
 | part `well-frame` | Brunnenrahmen | 井桁 | Well frame |
 | part `key` | Schlüssel | 鍵 | Key |
@@ -206,8 +210,10 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `sho-no-ji` | Schriftzeichen Klein | 小の字 | Character small |
 | part `san-no-ji` | Schriftzeichen Drei | 三の字 | Character three |
 | part `hon-no-ji` | Schriftzeichen Ursprung | 本の字 | Character origin |
+| part `i-no-kanji` | Schriftzeichen Brunnen | 井の字 | Character well |
 | part `i-no-ji` | Hiragana „i“ | いの字 | Hiragana i |
 | part `yama-no-ji` | Schriftzeichen Berg | 山の字 | Character mountain |
+| part `tomoe-no-ji` | Schriftzeichen Tomoe | 巴の字 | Character tomoe |
 | part `star` | Stern | 星 | Star |
 | part `diamond` | Raute | 菱 | Diamond |
 | part `scale` | Schuppe | 鱗 | Scale |

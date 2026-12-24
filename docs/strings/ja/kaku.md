@@ -48,6 +48,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `musubi-kaku` name | 結び角 (むすびかく) | Knotted square |
 | `musubi-kaku` construction | 正方形の枠と太い十字の枠を組み合わせます。十字の腕は正方形の外まで伸ばします。帯の幅はどちらも15で、交差するたびに上下を交代させます。中央には十字形の白が残ります。 | A square frame and a broad cross-shaped frame interlace. The arms of the cross reach past the square. Both bands are 15 wide and alternate over and under at successive crossings. The opening in the middle is a cross. |
 | `musubi-kaku` source, place | 右頁、四段目、右から二列目「むすび角」（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, second column from the right: むすび角 (measured, and drawn with compass and ruler) |
+| `yose-kaku` name | 寄せ角 (よせかく) | Gathered squares |
+| `yose-kaku` construction | 同じ大きさの長方形を二つ、斜めにして直角に交差させます。重なるところの辺もすべて白い線で表すので、真ん中に角を上下左右に向けた正方形ができ、その四つの辺に細長い四角が寄り集まって見えます。 | Two equal rectangles cross at a right angle, both on the slant. White lines show every edge where they cross, so a square stands on its corner in the middle with a flat strip gathered against each of its four sides. |
+| `yose-kaku` source, place | 右頁、一段目、右から二列目「よせ角」 | right page, first row, second column from the right: よせ角 |
 | `kage-kaku` name | 陰角 (かげかく) | Shadow square |
 | `kage-kaku` construction | 角を上下左右に向けた正方形を四つ、順に内側へ重ね、どれも細い線一本で描きます。外の二つは11ほど間をあけ、内の二つも同じだけ間をあけます。いちばん外の角は外円の上にあり、中心を通る縦と横の直線がすべての角と交わり、辺は端から端まで引きます。 | Four squares stood on their corners, one inside another, each a thin line: the outer two about 11 apart, the inner two the same. The outer one's corners are on the outer circle; the upright and level lines through the centre meet every corner, and the sides are ruled full length. |
 | `kage-kaku` source, place | 右頁、三段目、右から三列目「かげ角」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, third column from the right: かげ角 (measured, and drawn with compass and ruler) |

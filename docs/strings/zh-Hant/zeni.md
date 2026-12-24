@@ -11,4 +11,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ni-mon-sen` name | 二文錢 | 二文銭 (にもんせん) | Two coins |
 | `maru-ni-roku-mon-sen` name | 圓框內的六文錢 | 丸に六文銭 (まるにろくもんせん) | Six coins in a circle |
 | `shi-mon-sen` name | 四文錢 | 四文銭 (しもんせん) | Four-mon coin |
+| `mitsu-bunsen` name | 三枚文錢 | 三つ文銭 (みつぶんせん) | Three bunsen coins |
 | `hasebe-zeni` name | 長谷部錢 | 長谷部銭 (はせべぜに) | Hasebe coins |

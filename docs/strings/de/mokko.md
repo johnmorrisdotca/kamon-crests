@@ -13,6 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kara-mokko` name | Chinesische Quittenblüte | 唐木瓜 (からもっこう) | Chinese quince blossom |
 | `ken-mokko` name | Quittenblüte mit Schwert | 剣木瓜 (けんもっこう) | Sword quince blossom |
 | `maru-ni-tama-mokko` name | Juwelen-Quittenblüte im Kreis | 丸に玉木瓜 (まるにたまもっこう) | Jewel quince blossom in a circle |
+| `nakatsu-mokko` name | Nakatsu-Quittenblüte | 中津木瓜 (なかつもっこう) | Nakatsu quince |
 | `ka` name | Blüte im Melonenrahmen (Ka) | 窠 (か) | Melon-frame flower |
 | `mokko-ni-ume-bachi` name | Pflaumenschale im gelappten Rahmen | 木瓜に梅鉢 (もっこうにうめばち) | Plum bowl in a lobed frame |
 | `oda-mokko` name | Oda-Quittenblüte | 織田木瓜 (おだもっこう) | Oda quince |

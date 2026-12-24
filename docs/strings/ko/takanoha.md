@@ -15,10 +15,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sanmai-chigai-takanoha` name | 엇갈린 매의 깃 셋 | 三枚違い鷹の羽 (さんまいちがいたかのは) | Three crossed hawk feathers |
 | `maru-ni-chigai-takanoha` name | 원 안의 엇갈린 매의 깃 | 丸に違い鷹の羽 (まるにちがいたかのは) | Crossed hawk feathers in a circle |
 | `maru-ni-hitotsu-takanoha` name | 원 안의 매의 깃 하나 | 丸に一つ鷹の羽 (まるにひとつたかのは) | One hawk feather in a circle |
+| `ore-takanoha` name | 접힌 매의 깃 | 折れ鷹の羽 (おれたかのは) | Folded hawk feather |
 | `daki-takanoha` name | 감싸 안은 매의 깃 | 抱き鷹の羽 (だきたかのは) | Embracing hawk feathers |
 | `maru-ni-daki-takanoha` name | 원 안에 감싸 안은 매의 깃 | 丸に抱き鷹の羽 (まるにだきたかのは) | Embracing hawk feathers in a circle |
 | `maru-ni-narabi-takanoha` name | 원 안에 나란한 매의 깃 둘 | 丸に並び鷹の羽 (まるにならびたかのは) | Two hawk feathers side by side in a circle |
 | `fusen-takanoha` name | 부선(浮線) 매의 깃 | 浮線鷹の羽 (ふせんたかのは) | Floating-line hawk feathers |
+| `janome-takanoha` name | 뱀눈 모양 매의 깃 | 蛇の目鷹の羽 (じゃのめたかのは) | Snake's eye of hawk feathers |
 | `maru-ni-sanmai-takanoha` name | 원 안의 매의 깃 셋 | 丸に三枚鷹の羽 (まるにさんまいたかのは) | Three hawk feathers in a circle |
 | `sanbon-narabi-takanoha` name | 나란한 매의 깃 셋 | 三本並び鷹の羽 (さんぼんならびたかのは) | Three hawk feathers side by side |
 | `yatsu-takanoha` name | 매의 깃 여덟 | 八つ鷹の羽 (やつたかのは) | Eight hawk feathers |
