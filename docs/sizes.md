@@ -248,7 +248,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mukai-itayagai` | 9153 | many fine details |
 | `yotsu-itayagai` | 11829 | many fine details |
 | `kawari-kame-no-maru` | 13853 | many fine details |
-| `kudari-kame` | 19332 | many fine details |
+| `kudari-kame` | 19360 | many fine details |
 | `horai-kame` | 8873 | many fine details |
 | `oikake-futatsu-kame` | 16160 | many fine details |
 | `mitsu-kame-no-maru` | 18620 | many fine details |

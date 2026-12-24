@@ -650,7 +650,7 @@
 | 302 | `chuwa-ni-shiriawase-hamaguri` | book | 中輪に尻合わせ蛤 | Back-to-back clams in a medium ring | kai | arrangement | ring-medium | shell ×3 | 4595 |
 | 375 | `komonji-kame` | book | 古文字亀 | Turtle in an old character form | kame | base | ring-thin | turtle ×1 | 947 |
 | 771 | `kawari-kame-no-maru` | book | 変わり亀の丸 | Variant turtle circle | kame | form | none | turtle ×1 | 13853 |
-| 1388 | `kudari-kame` | book | 下り亀 | Descending turtle | kame | form | none | turtle ×1 | 19332 |
+| 1388 | `kudari-kame` | book | 下り亀 | Descending turtle | kame | form | none | turtle ×1 | 19360 |
 | 1275 | `horai-kame` | book | 蓬莱亀 | Hōrai turtle | kame | form | none | turtle ×1 | 8873 |
 | 1227 | `oikake-futatsu-kame` | book | 追い掛け二つ亀 | Two chasing turtles | kame | count | none | turtle ×2 | 16160 |
 | 1370 | `mitsu-kame-no-maru` | book | 三つ亀の丸 | Three turtles roundel | kame | count | none | turtle ×3 | 18620 |
