@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "kashidate-kabuto": "Casco con hojas de roble",
     "karamomo-kabuto": "Casco en forma de melocotón chino",
     "iori-zasa-fukura-suzume": "Gorrión esponjado bajo una cabaña de bambú enano",
     "sagi-giri": "Garzas en forma de paulonia",

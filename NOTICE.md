@@ -1110,6 +1110,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 鷺桐 (`sagi-giri`) was measured from [frame 39](https://dl.ndl.go.jp/pid/780551/1/39), right page, first row, fifth column from the right (さぎきり). Read 2026-12-24. / 2026年12月24日に39コマ右頁、一段目、右から五列目「さぎきり」を確認しました。
 - 庵笹にふくら雀 (`iori-zasa-fukura-suzume`) was measured from [frame 38](https://dl.ndl.go.jp/pid/780551/1/38), left page, first row, fourth column from the right (いおりさゝふくらすゝめ). Read 2026-12-24. / 2026年12月24日に38コマ左頁、一段目、右から四列目「いおりさゝふくらすゝめ」を確認しました。
 - 唐桃兜 (`karamomo-kabuto`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), left page, first row, second column from the right (唐もゝかぶと). Read 2026-12-24. / 2026年12月24日に23コマ左頁、一段目、右から二列目「唐もゝかぶと」を確認しました。
+- かし立兜 (`kashidate-kabuto`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), right page, second row, fourth column from the right (かし立兜). Read 2026-12-24. / 2026年12月24日に23コマ右頁、二段目、右から四列目「かし立兜」を確認しました。
 
 ## Names, readings and houses
 
