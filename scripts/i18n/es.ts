@@ -1456,6 +1456,7 @@ export default {
     "mitsu-tomoe-ji": "Tres caracteres tomoe en un cubo",
     "maru-ni-i-no-kanji": "Carácter pozo en un círculo",
     "chuwa-ni-futatsu-suzu": "Dos cascabeles en un aro medio",
+    "wari-tsuno": "Astas divididas",
   },
   families: {
     "hagoita": "Pala de volante",

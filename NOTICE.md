@@ -1111,6 +1111,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 三つ巴字 (`mitsu-tomoe-ji`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), left page, first row, first column from the right (三ツ巴字). Read 2026-12-24. / 2026年12月24日に12コマ左頁、一段目、右から一列目「三ツ巴字」を確認しました。
 - 丸に井の字 (`maru-ni-i-no-kanji`) was measured from [frame 7](https://dl.ndl.go.jp/pid/780551/1/7), right page, second row, first column from the right (丸ニ井の字). Read 2026-12-24. / 2026年12月24日に7コマ右頁、二段目、右から一列目「丸ニ井の字」を確認しました。
 - 中輪に二つ鈴 (`chuwa-ni-futatsu-suzu`) was measured from [frame 45](https://dl.ndl.go.jp/pid/780551/1/45), right page, first row, first column from the right (中わ二ツすゞ). Read 2026-12-24. / 2026年12月24日に45コマ右頁、一段目、右から一列目「中わ二ツすゞ」を確認しました。
+- 割り角 (`wari-tsuno`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), right page, first row, first column from the right (わりつの). Read 2026-12-24. / 2026年12月24日に28コマ右頁、一段目、右から一列目「わりつの」を確認しました。
 
 ## Names, readings and houses
 

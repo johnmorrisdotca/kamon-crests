@@ -1456,6 +1456,7 @@ export default {
     "mitsu-tomoe-ji": "立方體上的三個「巴」字",
     "maru-ni-i-no-kanji": "圓框內的「井」字",
     "chuwa-ni-futatsu-suzu": "中圈內的兩個鈴鐺",
+    "wari-tsuno": "分割的鹿角",
   },
   families: {
     "hagoita": "羽子板",

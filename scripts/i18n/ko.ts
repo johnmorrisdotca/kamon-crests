@@ -1456,6 +1456,7 @@ export default {
     "mitsu-tomoe-ji": "정육면체 위의 「巴」 자 셋",
     "maru-ni-i-no-kanji": "원 안의 「井」 자",
     "chuwa-ni-futatsu-suzu": "중간 고리 안의 방울 둘",
+    "wari-tsuno": "갈라진 뿔",
   },
   families: {
     "hagoita": "하고이타",

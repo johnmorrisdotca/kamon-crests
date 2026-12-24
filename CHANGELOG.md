@@ -18,6 +18,7 @@ All notable changes to this project are written here. The format follows
 - **三つ巴字 (`mitsu-tomoe-ji`).** The character 巴 in square strokes on each of the three faces of a cube. Measured from frame 12 of the 1891 crest book. 立方体の三つの面に、角ばった「巴」の字を一つずつ入れた紋です。1891年の紋帳の12コマの図から寸法を取りました。
 - **丸に井の字 (`maru-ni-i-no-kanji`).** The brush character 井, a well, in a medium ring. Measured from frame 7 of the 1891 crest book. 中輪の中に、筆で書いた「井」の字を入れた紋です。1891年の紋帳の7コマの図から寸法を取りました。
 - **中輪に二つ鈴 (`chuwa-ni-futatsu-suzu`).** Two round bells in a medium ring, the right one lying over the left. Measured from frame 45 of the 1891 crest book. 中輪の中に丸い鈴を二つ、右の鈴を手前に重ねた紋です。1891年の紋帳の45コマの図から寸法を取りました。
+- **割り角 (`wari-tsuno`).** Two antlers face each other on a split round knob and make one circle. Measured from frame 28 of the 1891 crest book. 割れた丸いこぶの上で二本の角を向かい合わせ、一つの円にした紋です。1891年の紋帳の28コマの図から寸法を取りました。
 
 ### Changed
 

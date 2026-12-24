@@ -1456,6 +1456,7 @@ export default {
     "mitsu-tomoe-ji": "Drei Tomoe-Schriftzeichen auf einem Würfel",
     "maru-ni-i-no-kanji": "Zeichen „Brunnen“ im Kreis",
     "chuwa-ni-futatsu-suzu": "Zwei Schellen im mittleren Ring",
+    "wari-tsuno": "Geteiltes Geweih",
   },
   families: {
     "hagoita": "Federballschläger",
