@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **鍵桐 (`kagi-giri`).** Three keys stand side by side, their round bows linked in place of the paulownia's leaves. Measured from frame 20 of the 1891 crest book. 三本の鍵を立てて並べ、桐の葉の代わりに丸い持ち手をつないだ紋です。1891年の紋帳の20コマの図から寸法を取りました。
+- **団扇桐 (`uchiwa-giri`).** Three round fans stand in place of the paulownia's leaves, and their handles end in flowers. Measured from frame 31 of the 1891 crest book. 桐の葉の代わりに団扇を三つ置き、柄の先を花にした紋です。1891年の紋帳の31コマの図から寸法を取りました。
 
 ### Changed
 
