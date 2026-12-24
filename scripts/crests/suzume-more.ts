@@ -3,16 +3,16 @@ import { tsuruSuzumeBuild } from "./drawn/suzume-more.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
-export const tsuruSuzume = defineCrest({
-  id: "tsuru-suzume",
-  name: { en: "Vine sparrow", ja: "蔓雀" },
-  reading: "つるすずめ",
-  romaji: "tsuru suzume",
+export const tsuruSuhama = defineCrest({
+  id: "tsuru-suhama",
+  name: { en: "Vine sandbar", ja: "蔓州浜" },
+  reading: "つるすはま",
+  romaji: "tsuru suhama",
   frame: "none",
-  motifs: [{ motif: "sparrow", count: 1, arrangement: "single" }],
+  motifs: [{ motif: "sandbar", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["つるすゞめ"],
-  source: cell(45, "left page, row 4, third column from the right: つるすゞめ", "左頁、四段目、右から三列目「つるすゞめ」"),
+  aliases: ["津るすはま"],
+  source: cell(45, "left page, row 4, third column from the right: 津るすはま", "左頁、四段目、右から三列目「津るすはま」"),
   measured: "A single open band makes three rounded lobes. The upper lobe forms a broad dome. Two low, almost circular lobes curl towards one another and end beside the upright axis. The whole shape is about 310 pixels across and about 264 high.",
   construction: {
     en: "Three compass arcs make a single curled band. One broad lobe rises above two round lower lobes. The lower ends curve up beside the middle and finish in two rounded tips.",

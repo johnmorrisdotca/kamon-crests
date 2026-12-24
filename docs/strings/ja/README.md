@@ -6,9 +6,9 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | --- | --- | --- |
 | [Aoi (hollyhock leaf)](aoi.md) | 葵 | 25 |
 | [Hemp](asa.md) | 麻 | 8 |
-| [Millet](awa.md) | 粟 | 6 |
-| [Ginkgo](icho.md) | 銀杏 | 12 |
-| [Rice](ine.md) | 稲 | 6 |
+| [Millet](awa.md) | 粟 | 4 |
+| [Ginkgo](icho.md) | 銀杏 | 13 |
+| [Rice](ine.md) | 稲 | 5 |
 | [Plum](ume.md) | 梅 | 33 |
 | [Arrowhead (omodaka)](omodaka.md) | 沢瀉 | 19 |
 | [Maple](kaede.md) | 楓 | 11 |
@@ -16,14 +16,14 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Paper mulberry (kaji)](kaji.md) | 梶 | 10 |
 | [Oak leaf (kashiwa)](kashiwa.md) | 柏 | 22 |
 | [Wood sorrel](katabami.md) | 片喰 | 11 |
-| [Karahana (arabesque flower)](karahana.md) | 唐花 | 14 |
-| [Balloon flower](kikyo.md) | 桔梗 | 30 |
+| [Karahana (arabesque flower)](karahana.md) | 唐花 | 15 |
+| [Balloon flower](kikyo.md) | 桔梗 | 24 |
 | [Chrysanthemum](kiku.md) | 菊 | 43 |
 | [Paulownia](kiri.md) | 桐 | 33 |
-| [Gardenia](kuchinashi.md) | 梔子 | 3 |
+| [Gardenia](kuchinashi.md) | 梔子 | 2 |
 | [Walnut](kurumi.md) | 胡桃 | 1 |
 | [Spatterdock (kōhone)](kohone.md) | 河骨 | 12 |
-| [Cherry blossom](sakura.md) | 桜 | 21 |
+| [Cherry blossom](sakura.md) | 桜 | 20 |
 | [Bamboo grass](sasa.md) | 笹 | 21 |
 | [Palm](shuro.md) | 棕櫚 | 3 |
 | [Cedar](sugi.md) | 杉 | 5 |
@@ -32,7 +32,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Radish (daikon)](daikon.md) | 大根 | 3 |
 | [Bamboo](take.md) | 竹 | 5 |
 | [Tachibana citrus](tachibana.md) | 橘 | 16 |
-| [Tea fruit](cha-no-mi.md) | 茶の実 | 12 |
+| [Tea fruit](cha-no-mi.md) | 茶の実 | 11 |
 | [Clove](choji.md) | 丁子 | 24 |
 | [Ivy](tsuta.md) | 蔦 | 16 |
 | [Clematis](tessen.md) | 鉄線 | 6 |
@@ -41,11 +41,11 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Eggplant](nasu.md) | 茄子 | 3 |
 | [Pink (dianthus)](nadeshiko.md) | 撫子 | 6 |
 | [Nandina](nanten.md) | 南天 | 9 |
-| [Banana plant](basho.md) | 芭蕉 | 2 |
+| [Banana plant](basho.md) | 芭蕉 | 3 |
 | [Lotus](hasu.md) | 蓮 | 2 |
 | [Holly osmanthus](hiiragi.md) | 柊 | 9 |
 | [Gourd](hyotan.md) | 瓢箪 | 8 |
-| [Wisteria](fuji.md) | 藤 | 18 |
+| [Wisteria](fuji.md) | 藤 | 19 |
 | [Peony](botan.md) | 牡丹 | 18 |
 | [Mistletoe](hoya.md) | 寄生木 | 1 |
 | [Makuwa melon](makuwa.md) | 真桑 | 1 |
@@ -54,14 +54,14 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Quince blossom (mokko)](mokko.md) | 木瓜 | 25 |
 | [Kerria](yamabuki.md) | 山吹 | 5 |
 | [Orchid](ran.md) | 蘭 | 5 |
-| [Gentian](rindo.md) | 竜胆 | 15 |
+| [Gentian](rindo.md) | 竜胆 | 13 |
 | [Bracken](warabi.md) | 蕨 | 6 |
 | [Rabbit](usagi.md) | 兎 | 5 |
 | [Lobster / shrimp](ebi.md) | 海老 | 3 |
 | [Shell](kai.md) | 貝 | 10 |
 | [Turtle](kame.md) | 亀 | 6 |
 | [Wild goose](karigane.md) | 雁金 | 17 |
-| [Sparrow](suzume.md) | 雀 | 5 |
+| [Sparrow](suzume.md) | 雀 | 4 |
 | [Hawk](taka.md) | 鷹 | 3 |
 | [Hawk feather](takanoha.md) | 鷹の羽 | 14 |
 | [Plover](chidori.md) | 千鳥 | 2 |
@@ -71,9 +71,9 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Crane](tsuru.md) | 鶴 | 14 |
 | [Dragonfly](tonbo.md) | 蜻蛉 | 1 |
 | [Dove](hato.md) | 鳩 | 7 |
-| [Bulbul](hiyodori.md) | 鵯 | 1 |
+| [Chick](hiyoko.md) | ひよこ | 1 |
 | [Phoenix](hoo.md) | 鳳凰 | 3 |
-| [Dragon](ryu.md) | 龍 | 6 |
+| [Dragon](ryu.md) | 龍 | 7 |
 | [Lightning](inazuma.md) | 稲妻 | 13 |
 | [Cloud](kumo.md) | 雲 | 7 |
 | [Nine luminaries](kuyo.md) | 九曜 | 6 |
@@ -85,27 +85,29 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Mountain](yama.md) | 山 | 3 |
 | [Mountain form](yamagata.md) | 山形 | 14 |
 | [Snow ring](yukiwa.md) | 雪輪 | 20 |
+| [Net](ami.md) | 網 | 3 |
 | [Anchor](ikari.md) | 錨 | 8 |
-| [Thread spool](itomaki.md) | 糸巻 | 5 |
+| [Thread spool](itomaki.md) | 糸巻 | 4 |
 | [Round fan](uchiwa.md) | 団扇 | 13 |
 | [Court cap](eboshi.md) | 烏帽子 | 5 |
 | [Folding fan](ogi.md) | 扇 | 33 |
 | [Oar](kai-paddle.md) | 櫂 | 3 |
 | [Key](kagi.md) | 鍵 | 4 |
 | [Framed plaque](gaku.md) | 額 | 3 |
-| [Umbrella](karakasa.md) | 傘 | 1 |
-| [Hat](kasa.md) | 笠 | 6 |
+| [Umbrella](karakasa.md) | 傘 | 2 |
+| [Hat](kasa.md) | 笠 | 5 |
 | [Thread reel](kase.md) | 桛 | 2 |
 | [Metal ring](kanawa.md) | 金輪 | 3 |
-| [Bell (temple)](kane.md) | 鐘 | 6 |
+| [Bell (temple)](kane.md) | 鐘 | 2 |
 | [Helmet](kabuto.md) | 兜 | 5 |
 | [Sickle](kama.md) | 鎌 | 7 |
 | [Pot stand](kamashiki.md) | 釜敷 | 3 |
 | [Gion amulet](gion-mamori.md) | 祇園守 | 8 |
-| [Nail puller](kuginuki.md) | 釘抜 | 9 |
+| [Horse-harness leaf](gyoyo.md) | 杏葉 | 5 |
+| [Nail puller](kuginuki.md) | 釘抜 | 10 |
 | [Horse bit](kutsuwa.md) | 轡 | 8 |
 | [Wheel](kuruma.md) | 車 | 7 |
-| [Helmet horns](kuwagata.md) | 鍬形 | 5 |
+| [Helmet horns](kuwagata.md) | 鍬形 | 6 |
 | [War fan](gunbai.md) | 軍配 | 1 |
 | [Brazier trivet](gotoku.md) | 五徳 | 1 |
 | [Koto bridge](kotoji.md) | 琴柱 | 6 |
@@ -115,14 +117,16 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Shogi piece](shogi-koma.md) | 将棋駒 | 3 |
 | [Hood](zukin.md) | 頭巾 | 3 |
 | [Sandbar tray](suhama.md) | 州浜 | 6 |
+| [Charcoal](sumi.md) | 炭 | 1 |
 | [Coin](zeni.md) | 銭 | 6 |
 | [Treasure knot](takara-musubi.md) | 宝結び | 4 |
 | [Weaving beam](chigiri.md) | 榺 | 5 |
-| [Paper lantern](chochin.md) | 提灯 | 4 |
+| [Temple gong plate](choban.md) | 打板 | 8 |
 | [Mallet](tsuchi.md) | 槌 | 6 |
 | [Hand drum](tsuzumi.md) | 鼓 | 5 |
 | [Noshi (ceremonial strip)](noshi.md) | 熨斗 | 10 |
-| [Shuttlecock](hane.md) | 羽根 | 4 |
+| [Battledore](hagoita.md) | 羽子板 | 1 |
+| [Shuttlecock](hane.md) | 羽根 | 5 |
 | [Feather brush](haboki.md) | 羽箒 | 2 |
 | [Bag](fukuro.md) | 袋 | 7 |
 | [Boat](fune.md) | 船 | 3 |
@@ -137,33 +141,32 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Ball clamp](maribasami.md) | 鞠挟 | 3 |
 | [Folded letter](musubi-bumi.md) | 結び文 | 3 |
 | [Arrow](ya.md) | 矢 | 21 |
-| [Spear](yari.md) | 槍 | 1 |
 | [Knotted cotton](yuiwata.md) | 結綿 | 4 |
 | [Bow](yumi.md) | 弓 | 2 |
 | [String-spun spool (ryūgo)](ryugo.md) | 輪鼓 | 7 |
-| [Dharma wheel (rinpo)](rinpo.md) | 輪宝 | 9 |
+| [Dharma wheel (rinpo)](rinpo.md) | 輪宝 | 11 |
 | [Hermitage](iori.md) | 庵 | 1 |
 | [Well frame (square lattice)](igeta.md) | 井桁 | 10 |
-| [Well curb (diamond frame)](izutsu.md) | 井筒 | 14 |
+| [Well curb (diamond frame)](izutsu.md) | 井筒 | 13 |
 | [Torii gate](torii.md) | 鳥居 | 1 |
 | [Paving stones](ishidatami.md) | 石畳 | 7 |
 | [Single bar](ichimonji.md) | 一文字 | 2 |
 | [Scale](uroko.md) | 鱗 | 7 |
 | [Square](kaku.md) | 角 | 20 |
 | [Basket eye](kagome.md) | 籠目 | 2 |
-| [Curled band](kan.md) | 環 | 8 |
-| [Tortoise shell](kikko.md) | 亀甲 | 15 |
+| [Curled band](kan.md) | 環 | 7 |
+| [Tortoise shell](kikko.md) | 亀甲 | 16 |
 | [Seven treasures](shippo.md) | 七宝 | 4 |
 | [Snake's eye](janome.md) | 蛇の目 | 7 |
 | [Cross](juji.md) | 十字 | 8 |
-| [Tomoe](tomoe.md) | 巴 | 23 |
+| [Tomoe](tomoe.md) | 巴 | 22 |
 | [Flower lozenge](hanabishi.md) | 花菱 | 32 |
 | [Bar](hikiryo.md) | 引両 | 11 |
 | [Lozenge](hishi.md) | 菱 | 27 |
 | [Woven-ribbon pattern](fusen-ryo.md) | 浮線綾 | 1 |
 | [Manji](manji.md) | 卍 | 11 |
 | [Knot-eye](meyui.md) | 目結 | 23 |
-| [Ring](wa.md) | 輪 | 18 |
+| [Ring](wa.md) | 輪 | 17 |
 | [Linked rings](wachigai.md) | 輪違い | 12 |
 | [Character "five"](go-no-ji.md) | 五の字 | 1 |
 | [Character "three"](san-no-ji.md) | 三の字 | 1 |
@@ -423,6 +426,8 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | term `turtle` about | 広い甲羅から四つの足を伸ばした亀です。 | A turtle, with a broad shell and four outstretched feet. |
 | term `sparrow` | 雀 (すずめ) | Sparrow |
 | term `sparrow` about | 人のそばでくらす小さな鳥です。寒さにふくらんで翼を広げた姿は「福良雀」と書き、豊かさを願う意味があります。 | A small bird that lives near people; puffed up against the cold with its wings spread, it is a wish for plenty. |
+| term `chick` | ひよこ (ひよこ) | Chick |
+| term `chick` about | 小さくて丸い、鳥のひなです。 | A young bird, small and round. |
 | term `plover` | 千鳥 (ちどり) | Plover |
 | term `plover` about | ふっくらと丸く、飛ぶ姿に描く、浜辺の小さな鳥です。波と組み合わせることが多く、名前は「千取り」に通じます。 | A small round shore bird, shown plump and in flight; it is drawn with waves, and its name sounds like a thousand catches. |
 | term `dove` | 鳩 (はと) | Dove |
@@ -497,8 +502,12 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | term `mallet` about | 丸い頭の木の槌です。木目や短い柄を添えて描くことがあります。 | A wooden mallet with a rounded head, often shown with wood grain or a short shaft. |
 | term `pot-stand` | 釜敷 (かましき) | Pot stand |
 | term `pot-stand` about | 釜ややかんを載せる敷物です。 | A stand for resting a cooking pot or kettle. |
+| term `net` | 網 (あみ) | Net mesh |
+| term `net` about | 漁の網や金網の網目です。 | The meshes of a net, of cord or of wire. |
 | term `folded-letter` | 結び文 (むすびぶみ) | Folded letter |
 | term `folded-letter` about | 帯状に折ったり、結んだりした文です。 | A letter folded into a band or a knot. |
+| term `charcoal` | 炭 (すみ) | Charcoal |
+| term `charcoal` about | 切り口を見せた炭で、割れ目が放射状に入ります。 | A stick of charcoal seen end on, cracked in rays. |
 | term `cotton-bundle` | 結綿 (ゆいわた) | Knotted cotton bundle |
 | term `cotton-bundle` about | 何本かの綿を集め、中央を横向きの紐で結んだものです。 | A bundle of cotton gathered at its middle with transverse bands. |
 | term `bow` | 弓 (ゆみ) | Bow |
@@ -515,6 +524,8 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | term `weaving-beam` about | 経糸を巻く織機の部品で、紋では四角い頭にして描きます。 | A loom part that holds the warp threads, shown with squared heads. |
 | term `horse-bit` | 轡 (くつわ) | Horse bit |
 | term `horse-bit` about | 四つの穴を持つ板にして表された馬の轡です。 | A horse bit represented by a pierced plate with four openings. |
+| term `harness-leaf` | 杏葉 (ぎょうよう) | Harness leaf |
+| term `harness-leaf` about | 馬具につける、葉の形をした飾りです。 | A leaf-shaped ornament hung from a horse's harness. |
 | term `promoted-shogi-pawn` | と金 (ときん) | Promoted shogi pawn |
 | term `promoted-shogi-pawn` about | 将棋の歩兵が成った駒で、表に「と」の字があります。 | The promoted face of a shogi pawn, marked with the character と. |
 | term `shogi-piece` | 将棋駒 (しょうぎごま) | Shogi piece |
@@ -529,6 +540,8 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | term `feather-brush` about | 鳥の羽を束ねて柄を付けた小さな箒です。茶の湯で、炉のまわりを掃くのに使います。 | A small brush of bound feathers with a handle, used in the tea room to sweep round the hearth. |
 | term `shuttlecock` | 羽根 (はね) | Shuttlecock |
 | term `shuttlecock` about | 羽の根元に小さな重りをつけた遊び道具です。 | A toy with a small weight at the foot of its feathered vane. |
+| term `battledore` | 羽子板 (はごいた) | Battledore |
+| term `battledore` about | 正月に羽根をついて遊ぶ、柄のある板です。 | The wooden bat used to strike a shuttlecock at New Year. |
 | term `thread-spool` | 糸巻 (いとまき) | Thread spool |
 | term `thread-spool` about | 糸を巻く道具です。枠の形だけで、または糸を巻いた姿で表します。 | A spool for winding thread, shown by its shaped frame or with the thread wound around it. |
 | term `sail` | 帆 (ほ) | Sail |
@@ -695,8 +708,6 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | warrior house Asano, `chigai-takanoha` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house Asano, `maru-ni-chigai-takanoha` source | 播磨屋 | Harimaya |
 | warrior house Asano, `maru-ni-chigai-takanoha` source | 日本語版ウィキペディア | Japanese Wikipedia |
-| warrior house Asano, `geishu-takanoha` source | 日本語版ウィキペディア | Japanese Wikipedia |
-| warrior house Asano, `geishu-takanoha` source | 播磨屋 | Harimaya |
 | warrior house | 足利 (あしかが) | Ashikaga |
 | warrior house Ashikaga, about | 室町幕府の将軍を出した家です。 | The house that led the Muromachi shogunate. |
 | warrior house Ashikaga, `futatsu-hikiryo` source | 日本語版ウィキペディア | Japanese Wikipedia |

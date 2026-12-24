@@ -7,6 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `karahana` | 당화 (가라하나) | 唐花 (からはな) | Karahana (arabesque flower) |
 | family `karahana` description | 이 계통의 기본 무늬는 ‘당화’입니다. 소재는 꽃, 무늬입니다. | この系統の基本の紋は「唐花」です。題材は花、模様です。 | The base crest of this family is “Arabesque flower”. Motifs: Flower, Pattern. |
 | `karahana` name | 당화 | 唐花 (からはな) | Arabesque flower |
+| `chu-kage-karahana` name | 중간 윤곽선의 당화 | 中陰唐花 (ちゅうかげからはな) | Arabesque flower in medium outline |
 | `fusen-hana-ryo` name | 부선능(浮線綾) 꽃 원 | 浮線花綾 (ふせんはなりょう) | Floating-line flower roundel |
 | `ken-karahana-kuzushi` name | 변형한 검 당화 | 剣唐花崩し (けんからはなくずし) | Stylized sword arabesque flower |
 | `mutsu-karahana` name | 여섯 꽃잎 당화 | 六つ唐花 (むつからはな) | Six-petalled arabesque flower |

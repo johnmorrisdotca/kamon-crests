@@ -24,5 +24,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-uke` name | Cuadrado en cuatro ganchos en un círculo | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
 | `orikae` name | Cuadrados plegados | 折り替え (おりかえ) | Folded-over squares |
 | `yatsu-ireko-kaku` name | Ocho marcos cuadrados encajados | 八つ入れ子角 (やついれこかく) | Eight nested square frames |
-| `itowa-ni-yotsu-kaku-chigai` name | Cuatro cuadrados cruzados en un aro de hilo | 糸輪に四つ角違い (いとわによつかくちがい) | Four crossed squares in a thread ring |
-| `sumikiri-kaku-ni-mitsu-hikiryo` name | Tres barras en un cuadrado de esquinas cortadas | 隅切り角に三つ引両 (すみきりかくにみつひきりょう) | Three bars in a cut-corner square |
+| `itowa-ni-itsutsu-kaku-chigai` name | Cinco cuadrados entrelazados en un aro de hilo | 糸輪に五つ角違い (いとわにいつつかくちがい) | Five interlaced squares in a thread ring |
+| `sumikiri-kaku-ni-futatsu-hikiryo` name | Dos barras en un cuadrado de esquinas cortadas | 隅切り角に二つ引両 (すみきりかくにふたつひきりょう) | Two bars in a cut-corner square |

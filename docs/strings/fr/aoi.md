@@ -14,7 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsuru-tsuba-ni-aoi` name | Rose trémière dans une garde de sabre à vrilles | 蔓鍔に葵 (つるつばにあおい) | Hollyhock in a sword guard of vines |
 | `hitotsu-tsuru-aoi` name | Une rose trémière à vrilles | 一つ蔓葵 (ひとつつるあおい) | One vining hollyhock |
 | `ura-hana-aoi` name | Fleur de rose trémière vue de dos | 裏花葵 (うらはなあおい) | Hollyhock flower from behind |
-| `futaba-furiwake-aoi` name | Deux feuilles de rose trémière écartées | 二葉振り分け葵 (ふたばふりわけあおい) | Two parted hollyhock leaves |
+| `futaba-oikake-aoi` name | Deux feuilles de rose trémière qui se poursuivent | 二葉追い掛け葵 (ふたばおいかけあおい) | Two chasing hollyhock leaves |
 | `hanatsuki-itsutsu-aoi` name | Cinq feuilles de rose trémière avec fleurs | 花付き五つ葵 (はなつきいつつあおい) | Five hollyhock leaves with flowers |
 | `aoi-guruma` name | Roue de rose trémière | 葵車 (あおいぐるま) | Hollyhock wheel |
 | `mutsu-aoi-guruma` name | Six roses trémières en roue | 六つ葵車 (むつあおいぐるま) | Six hollyhocks in a wheel |

@@ -133,11 +133,11 @@ export const kameiZasa = defineCrest({
   build: kameiZasaBuild,
 });
 
-export const yonezuZasa = defineCrest({
-  id: "yonezu-zasa",
-  name: { en: "Yonezu bamboo grass", ja: "米津笹" },
-  reading: "よねづざさ",
-  romaji: "yonezu zasa",
+export const yonezawaZasa = defineCrest({
+  id: "yonezawa-zasa",
+  name: { en: "Yonezawa bamboo grass", ja: "米沢笹" },
+  reading: "よねざわざさ",
+  romaji: "yonezawa zasa",
   frame: "none",
   motifs: [
     { motif: "bamboo-grass", count: 9, arrangement: "ring" },
@@ -145,13 +145,13 @@ export const yonezuZasa = defineCrest({
     { motif: "plain-ring", count: 2, arrangement: "stacked" },
   ],
   families: [],
-  aliases: ["米津ささ"],
+  aliases: ["米沢さゝ"],
   construction: {
     en: "Two sparrows meet beak to beak beneath nine bamboo-grass blades. Their tiered flight feathers spread against the inner ring of a double border.",
     ja: "二羽の雀が九枚の笹の葉の下でくちばしを合わせます。段をなす風切羽を二重の輪の内側いっぱいに広げます。",
   },
   measured: "The printed cell gives a rounded central blade with a width of 0.63 of its length and eight side blades with a width of 0.44 of their length. The outer thread ring and inner band follow the cell. The sparrows mirror each other, with layered flight feathers and staggered flank coverts.",
-  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, fourth row, second column from the right: 米津ささ", ja: "右頁、四段目、右から二列目「米津ささ」" }, read: "2026-11-28", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, fourth row, second column from the right: 米沢さゝ", ja: "右頁、四段目、右から二列目「米沢さゝ」" }, read: "2026-11-28", measured: true },
   placementBuild: { module: new URL("./drawn/yonezu-zasa.ts", import.meta.url), export: "yonezuZasaBuild" },
   build: yonezuZasaBuild,
 });
@@ -199,7 +199,7 @@ export const dakiTakeNoMaru = defineCrest({
     en: "The right cane is the left one mirrored; in the print the top join and the fans beside it sit a little to the right. Every leaf is the same lens, scaled to the length the cell shows for it.",
     ja: "右の竹は左の竹を裏返したものです。紋帳では上の合わせ目とその両側の葉が少し右に寄っています。葉はどれも同じレンズ形で、それぞれ図の長さに合わせて拡大・縮小しました。",
   },
-  measured: "Read from the cell, in print pixels about the ring centre: the canes' outer edge has a radius of 155 and their inner edge 113. The diamond at the top is about 64 wide and 30 tall and stands about 14 right of the axis; it is set on the axis here, with the join running through it from edge to edge. Its corners are laid out, not measured one by one: two circles of radius 32 and 15 are struck about a point on the axis 133 above the centre, and the corners stand where they meet the level and upright lines through that point. One cane is built, the left half of the ring up to the join, and the right cane is its mirror image. The splice has upright lines 38 and 31 either side of the axis and one on it, and three short scores in each panel. The scores were read at 123, 132 and 141 below the centre on the left and 124, 133 and 143 on the right, and are regularised to 122, 132 and 142 on both sides; in the print they join the panel's outer line, and here they run from 9 to 24 from the axis and stand clear of it. The fan roots stand at 25 and 34 degrees from the top (left and right) at a radius of about 130, at 60 and 72 degrees at about 112, and at 110 and 116 degrees at about 116; each pair is set at its mean, 29, 66 and 113 degrees. The fan roots' angles are measured, and each pair is regularised to its mean as above. Leaf directions and lengths were measured on both canes and are set from the means of the left fan and the mirrored right fan: three leaves 50, 48 and 38 long above, regularised to equal steps of 52 degrees; five at the middle, regularised to one length, 57, and equal steps of 38.5 degrees; and five 70, 47, 52, 62 and 69 long below, at their mean directions. One lens 0.36 as wide as it is long, scaled to each length, gives every leaf; it is the library's leaf lens, whose own cells are frame 23 (left page, fourth row, fourth column, 枝なんてん) and frame 38 (right page, fourth row, second column, 米津ささ), and its width is regularised from this cell's leaves. The cell is drawn in outline and is drawn here as solid black with white lines 1.15 units wide.",
+  measured: "Read from the cell, in print pixels about the ring centre: the canes' outer edge has a radius of 155 and their inner edge 113. The diamond at the top is about 64 wide and 30 tall and stands about 14 right of the axis; it is set on the axis here, with the join running through it from edge to edge. Its corners are laid out, not measured one by one: two circles of radius 32 and 15 are struck about a point on the axis 133 above the centre, and the corners stand where they meet the level and upright lines through that point. One cane is built, the left half of the ring up to the join, and the right cane is its mirror image. The splice has upright lines 38 and 31 either side of the axis and one on it, and three short scores in each panel. The scores were read at 123, 132 and 141 below the centre on the left and 124, 133 and 143 on the right, and are regularised to 122, 132 and 142 on both sides; in the print they join the panel's outer line, and here they run from 9 to 24 from the axis and stand clear of it. The fan roots stand at 25 and 34 degrees from the top (left and right) at a radius of about 130, at 60 and 72 degrees at about 112, and at 110 and 116 degrees at about 116; each pair is set at its mean, 29, 66 and 113 degrees. The fan roots' angles are measured, and each pair is regularised to its mean as above. Leaf directions and lengths were measured on both canes and are set from the means of the left fan and the mirrored right fan: three leaves 50, 48 and 38 long above, regularised to equal steps of 52 degrees; five at the middle, regularised to one length, 57, and equal steps of 38.5 degrees; and five 70, 47, 52, 62 and 69 long below, at their mean directions. One lens 0.36 as wide as it is long, scaled to each length, gives every leaf; it is the library's leaf lens, whose own cells are frame 23 (left page, fourth row, fourth column, 枝なんてん) and frame 38 (right page, fourth row, second column, 米沢さゝ), and its width is regularised from this cell's leaves. The cell is drawn in outline and is drawn here as solid black with white lines 1.15 units wide.",
   source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, second row, second column from the right: だき竹の丸", ja: "左頁、二段目、右から二列目「だき竹の丸」" }, read: "2026-12-22", measured: true },
   build: dakiTakeNoMaruBuild,
 });

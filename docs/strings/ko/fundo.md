@@ -10,6 +10,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-fundo` name | 꽃 저울추 | 花分銅 (はなふんどう) | Flower scale weight |
 | `maru-ni-hana-fundo` name | 원 안의 꽃 저울추 | 丸に花分銅 (まるにはなふんどう) | Flower scale weight in a circle |
 | `chukage-fundo` name | 중간 윤곽선 저울추 | 中陰分銅 (ちゅうかげふんどう) | Outlined scale weight |
-| `kasane-mitsu-fundo` name | 겹친 저울추 셋 | 重ね三つ分銅 (かさねみつふんどう) | Three overlapping scale weights |
+| `kanawa-fundo` name | 쇠고리 저울추 | 金輪分銅 (かなわふんどう) | Metal-ring scale weights |
 | `maru-ni-fundo` name | 원 안의 저울추 | 丸に分銅 (まるにふんどう) | Scale weight in a circle |
 | `kokumochi-mitsu-fundo` name | 검은 원 위의 저울추 셋 | 石持ち三つ分銅 (こくもちみつふんどう) | Three scale weights on a black disc |

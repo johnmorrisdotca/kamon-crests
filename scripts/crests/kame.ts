@@ -21,21 +21,21 @@ export const komonjiKame = defineCrest({
   build: komonjiKameBuild,
 });
 
-export const kawariKameNoMaru = defineCrest({
-  id: "kawari-kame-no-maru",
-  name: { en: "Variant turtle circle", ja: "変わり亀の丸" },
-  reading: "かわりかめのまる",
-  romaji: "kawari kame no maru",
+export const noboriKameNoMaru = defineCrest({
+  id: "nobori-kame-no-maru",
+  name: { en: "Climbing turtle circle", ja: "登り亀の丸" },
+  reading: "のぼりがめのまる",
+  romaji: "nobori kame no maru",
   frame: "none",
   motifs: [{ motif: "turtle", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["變りかめの丸"],
+  aliases: ["登りかめの丸"],
   source: {
     ...SHINSEN_MONCHO,
     frame: 19,
     place: {
-      en: "left page, first row, first column from the right: 變りかめの丸",
-      ja: "左頁、一段目、右から一列目「變りかめの丸」",
+      en: "left page, first row, first column from the right: 登りかめの丸",
+      ja: "左頁、一段目、右から一列目「登りかめの丸」",
     },
     read: "2026-11-27",
     measured: true,

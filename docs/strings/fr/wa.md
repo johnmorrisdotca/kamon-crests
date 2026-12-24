@@ -10,7 +10,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `gangi-wa` name | Anneau en gradins | 雁木輪 (がんぎわ) | Stepped ring |
 | `genji-wa` name | Anneau genji | 源氏輪 (げんじわ) | Genji ring |
 | `janome-wa` name | Anneau en œil de serpent | 蛇の目輪 (じゃのめわ) | Snake's-eye ring |
-| `neji-wa` name | Anneau torsadé | 捻じ輪 (ねじわ) | Twisted ring |
 | `oboro-wa` name | Anneau embrumé | 朧輪 (おぼろわ) | Misty ring |
 | `so-no-fuji-wa` name | Anneau de glycine simplifié | 草の藤輪 (そうのふじわ) | Simplified wisteria ring |
 | `hyojun-hosowa` name | Anneau fin standard | 標準細輪 (ひょうじゅんほそわ) | Standard thin ring |

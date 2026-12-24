@@ -24,5 +24,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-uke` name | Carré dans quatre crochets dans un anneau | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
 | `orikae` name | Carrés repliés | 折り替え (おりかえ) | Folded-over squares |
 | `yatsu-ireko-kaku` name | Huit cadres carrés emboîtés | 八つ入れ子角 (やついれこかく) | Eight nested square frames |
-| `itowa-ni-yotsu-kaku-chigai` name | Quatre carrés croisés dans un anneau filiforme | 糸輪に四つ角違い (いとわによつかくちがい) | Four crossed squares in a thread ring |
-| `sumikiri-kaku-ni-mitsu-hikiryo` name | Trois barres dans un carré aux angles coupés | 隅切り角に三つ引両 (すみきりかくにみつひきりょう) | Three bars in a cut-corner square |
+| `itowa-ni-itsutsu-kaku-chigai` name | Cinq carrés entrelacés dans un anneau filiforme | 糸輪に五つ角違い (いとわにいつつかくちがい) | Five interlaced squares in a thread ring |
+| `sumikiri-kaku-ni-futatsu-hikiryo` name | Deux barres dans un carré aux angles coupés | 隅切り角に二つ引両 (すみきりかくにふたつひきりょう) | Two bars in a cut-corner square |

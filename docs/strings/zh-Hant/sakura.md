@@ -8,7 +8,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `sakura` description | 這一類別的基本紋樣是「山櫻」。題材：花、樹。 | この系統の基本の紋は「山桜」です。題材は花、木です。 | The base crest of this family is “Mountain cherry”. Motifs: Flower, Tree. |
 | `yamazakura` name | 山櫻 | 山桜 (やまざくら) | Mountain cherry |
 | `fusen-zakura` name | 浮線櫻花 | 浮線桜 (ふせんざくら) | Floating-pattern cherry blossom |
-| `chu-kage-kara-zakura` name | 中陰線的唐櫻 | 中陰唐桜 (ちゅうかげからざくら) | Kara cherry blossom in middle shadow |
 | `chu-kage-sakura` name | 中陰線的櫻花 | 中陰桜 (ちゅうかげざくら) | Cherry blossom in middle shadow |
 | `chu-kage-ura-sakura` name | 中陰線的背面櫻花 | 中陰裏桜 (ちゅうかげうらざくら) | Back of a cherry blossom in middle shadow |
 | `edo-sakura` name | 江戶櫻 | 江戸桜 (えどざくら) | Edo cherry blossom |

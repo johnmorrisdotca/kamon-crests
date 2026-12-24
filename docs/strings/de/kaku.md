@@ -24,5 +24,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-uke` name | Quadrat in vier Haken im Kreis | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
 | `orikae` name | Umgefaltete Quadrate | 折り替え (おりかえ) | Folded-over squares |
 | `yatsu-ireko-kaku` name | Acht ineinandergeschachtelte Quadratrahmen | 八つ入れ子角 (やついれこかく) | Eight nested square frames |
-| `itowa-ni-yotsu-kaku-chigai` name | Vier gekreuzte Quadrate im Fadenring | 糸輪に四つ角違い (いとわによつかくちがい) | Four crossed squares in a thread ring |
-| `sumikiri-kaku-ni-mitsu-hikiryo` name | Drei Balken im Quadrat mit abgeschnittenen Ecken | 隅切り角に三つ引両 (すみきりかくにみつひきりょう) | Three bars in a cut-corner square |
+| `itowa-ni-itsutsu-kaku-chigai` name | Fünf verschränkte Quadrate im Fadenring | 糸輪に五つ角違い (いとわにいつつかくちがい) | Five interlaced squares in a thread ring |
+| `sumikiri-kaku-ni-futatsu-hikiryo` name | Zwei Balken im Quadrat mit abgeschnittenen Ecken | 隅切り角に二つ引両 (すみきりかくにふたつひきりょう) | Two bars in a cut-corner square |

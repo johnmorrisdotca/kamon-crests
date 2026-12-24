@@ -9,7 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mukai-kakitsubata-bishi` name | 마주 보는 제비붓꽃 마름모 | 向かい杜若菱 (むかいかきつばたびし) | Facing iris lozenge |
 | `hitotsu-kakitsubata` name | 제비붓꽃 하나 | 一つ杜若 (ひとつかきつばた) | Single iris |
 | `kakitsubata-hana-no-maru` name | 제비붓꽃의 원형 | 杜若花の丸 (かきつばたはなのまる) | Iris flower roundel |
-| `ori-kakitsubata` name | 꺾인 제비붓꽃 | 折り杜若 (おりかきつばた) | Folded iris |
+| `nebiki-kakitsubata` name | 뿌리째 뽑은 제비붓꽃 | 根引き杜若 (ねびきかきつばた) | Uprooted iris |
 | `oikake-bishi-kakitsubata` name | 서로 뒤쫓는 제비붓꽃 마름모 | 追い掛け菱杜若 (おいかけびしかきつばた) | Chasing iris lozenge |
 | `oikake-kakitsubata` name | 서로 뒤쫓는 제비붓꽃 | 追い掛け杜若 (おいかけかきつばた) | Chasing irises |
 | `hosowa-ni-mitsu-kakitsubata` name | 가는 고리 안의 제비붓꽃 셋 | 細輪に三つ杜若 (ほそわにみつかきつばた) | Three irises in a thin ring |

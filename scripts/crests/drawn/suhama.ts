@@ -37,5 +37,5 @@ export const suhamaKirikuchiBuild = (c: Builder): void => {
     .flatMap((angle) => pair.map((cut) => cut.map((edge) => rotated(edge, angle))));
 
   c.guideCircle(C0, R);
-  c.fill("sandbar", toPath([disc(origin, R), disc(origin, 22), ...ribs], { k: 1 }), "evenodd");
+  c.fill("charcoal", toPath([disc(origin, R), disc(origin, 22), ...ribs], { k: 1 }), "evenodd");
 };

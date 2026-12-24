@@ -9,7 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-hamaguri` name | Tres almejas | 三つ蛤 (みつはまぐり) | Three clams |
 | `maru-ni-futatsu-hamaguri` name | Dos almejas en un círculo | 丸に二つ蛤 (まるにふたつはまぐり) | Two clams in a circle |
 | `maru-ni-mitsu-hamaguri` name | Tres almejas en un círculo | 丸に三つ蛤 (まるにみつはまぐり) | Three clams in a circle |
-| `mitsu-kumiawase-itayagai` name | Tres vieiras unidas | 三つ組合せ板屋貝 (みつくみあわせいたやがい) | Three scallop shells joined together |
+| `mitsu-kashira-awase-itayagai` name | Tres vieiras con las cabezas juntas | 三つ頭合わせ板屋貝 (みつかしらあわせいたやがい) | Three scallop shells, heads together |
 | `kabuto-gai` name | Concha en forma de casco | 兜貝 (かぶとがい) | Helmet shell |
 | `itayagai` name | Concha de vieira | 板屋貝 (いたやがい) | Scallop shell |
 | `mukai-itayagai` name | Vieiras enfrentadas | 向かい板屋貝 (むかいいたやがい) | Facing scallop shells |

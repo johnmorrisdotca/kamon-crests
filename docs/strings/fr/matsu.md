@@ -10,10 +10,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-matsuba-chichirin` name | Deux aiguilles de pin et un cône | 二つ松葉ちちりん (ふたつまつばちちりん) | Two pine needles and a pine cone |
 | `maru-ni-sangai-matsu` name | Pin à trois étages dans un cercle | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
 | `matsuba-chichirin` name | Aiguilles de pin et cône | 松葉ちちりん (まつばちちりん) | Pine needles and pine cone |
-| `mitsu-kuromatsu` name | Trois pins noirs | 三つ黒松 (みつくろまつ) | Three black pines |
+| `mitsu-karamatsu` name | Trois mélèzes | 三つ唐松 (みつからまつ) | Three larches |
 | `mitsu-matsuba` name | Trois aiguilles de pin courbes | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba-matsukasa` name | Trois aiguilles de pin et cônes | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
-| `mitsu-wari-kuro-matsu` name | Trois pins noirs divisés | 三つ割り黒松 (みつわりくろまつ) | Three divided black pines |
+| `mitsu-wari-karamatsu` name | Mélèze divisé en trois | 三つ割り唐松 (みつわりからまつ) | Three-part larch |
 | `mitsuwari-wakamatsu` name | Trois jeunes pins divisés | 三つ割り若松 (みつわりわかまつ) | Three divided young pines |
 | `mitsuyose-matsuba` name | Trois aiguilles de pin groupées | 三つ寄せ松葉 (みつよせまつば) | Three clustered pine needles |
 | `rokkaku-matsuba` name | Aiguilles de pin hexagonales | 六角松葉 (ろっかくまつば) | Hexagonal pine needles |
@@ -23,7 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `matsuba-guruma` name | Roue d’aiguilles de pin | 松葉車 (まつばぐるま) | Pine-needle wheel |
 | `maru-ni-hitotsu-matsu` name | Un pin dans un cercle | 丸に一つ松 (まるにひとつまつ) | One pine in a circle |
 | `korin-sangai-matsu` name | Pin à trois étages de Kōrin | 光琳三階松 (こうりんさんがいまつ) | Kōrin three-tiered pine |
-| `kuro-matsu` name | Pin noir | 黒松 (くろまつ) | Black pine |
+| `kushi-matsu` name | Pin en peigne | 櫛松 (くしまつ) | Comb pine |
 | `maru-ni-hitotsu-matsuba` name | Une aiguille de pin dans un anneau | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
 | `sangai-matsu` name | Pin à trois étages | 三階松 (さんがいまつ) | Three-tiered pine |
 | `chichirin-matsuba-bishi` name | Losange d’aiguilles de pin et de cônes | ちちりん松葉菱 (ちちりんまつばびし) | Pine-cone and pine-needle diamond |

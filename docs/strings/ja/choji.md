@@ -61,9 +61,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mitsumori-choji` name | 丸に三つ盛り丁子 (まるにみつもりちょうじ) | Three gathered cloves in a ring |
 | `maru-ni-mitsumori-choji` construction | 輪の中に丁子を三つ置きます。中央に一つをまっすぐ立て、その下で曲がった丁子二つを、とがった根元で交差させます。右の丁子が手前です。 | A ring surrounds three cloves. One stands upright in the middle, and two bent cloves cross at their pointed feet below it, the right one in front. |
 | `maru-ni-mitsumori-choji` source, place | 右頁、四段目、右から三列目「丸ニ三ッもり丁子」 | right page, fourth row, third column from the right: 丸ニ三ッもり丁子 |
-| `itowa-ni-choji-guruma` name | 糸輪に丁子車 (いとわにちょうじぐるま) | Clove wheel in a thread ring |
-| `itowa-ni-choji-guruma` construction | 丸い節から大きな丁子三つを下へ開きます。節と両脇の丁子から小さなつぼみを三つ立て、糸輪の内側に収めます。 | Three large cloves fan downward from a round joint. Three smaller buds rise from the joint and the two side cloves inside a thread ring. |
-| `itowa-ni-choji-guruma` source, place | 右頁、一段目、右から二列目「糸ワニ丁子くるま」 | right page, first row, second column from the right: 糸ワニ丁子くるま |
+| `itowa-ni-choji-giri` name | 糸輪に丁子桐 (いとわにちょうじぎり) | Clove paulownia in a thread ring |
+| `itowa-ni-choji-giri` construction | 丸い節から大きな丁子三つを下へ開きます。節と両脇の丁子から小さなつぼみを三つ立て、糸輪の内側に収めます。 | Three large cloves fan downward from a round joint. Three smaller buds rise from the joint and the two side cloves inside a thread ring. |
+| `itowa-ni-choji-giri` source, place | 右頁、一段目、右から二列目「糸わに丁子きり」 | right page, first row, second column from the right: 糸わに丁子きり |
 | `hidari-hitotsu-choji-tomoe` name | 左一つ丁子巴 (ひだりひとつちょうじともえ) | Left single clove comma |
 | `hidari-hitotsu-choji-tomoe` construction | 左へ回る巴が丸い丁子の花びら三枚を巻きます。花びらと巴の間の両側に、白いすき間を残します。 | A left-turning comma wraps around three rounded clove petals. A white seam separates the petals from both sides of the horn. |
 | `hidari-hitotsu-choji-tomoe` source, place | 右頁、二段目、右から一列目「左り一ッ丁子ともへ」 | right page, second row, first column from the right: 左り一ッ丁子ともへ |

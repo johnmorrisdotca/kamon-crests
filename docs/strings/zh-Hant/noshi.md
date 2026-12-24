@@ -9,10 +9,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-tabane-noshi` name | 三束禮籤 | 三つ束ね熨斗 (みつたばねのし) | Three bundled noshi |
 | `hitotsu-noshi` name | 一枚禮籤 | 一つ熨斗 (ひとつのし) | Single noshi |
 | `kazari-noshi` name | 裝飾禮籤 | 飾り熨斗 (かざりのし) | Decorative noshi |
-| `musubi-noshi` name | 打結的禮籤 | 結び熨斗 (むすびのし) | Knotted noshi |
+| `mukai-noshi` name | 相對熨斗 | 向かい熨斗 (むかいのし) | Facing noshi |
 | `noshi-cho` name | 紙摺的蝴蝶 | 熨斗蝶 (のしちょう) | Butterfly of folded paper |
 | `ori-noshi-cho` name | 摺疊禮籤蝴蝶 | 折り熨斗蝶 (おりのしちょう) | Folded noshi butterfly |
 | `tabane-noshi` name | 一束禮籤 | 束ね熨斗 (たばねのし) | Bundled noshi |
-| `kasane-noshi` name | 疊放的禮籤 | 重ね熨斗 (かさねのし) | Layered noshi |
+| `katabami-noshi` name | 酢漿草熨斗 | 片喰熨斗 (かたばみのし) | Noshi wood sorrel |
 | `noshi-no-maru` name | 圓環中的禮籤 | 熨斗の丸 (のしのまる) | Noshi strips in a ring |
 | `yukiwa-ni-chigai-ori-noshi` name | 雪輪內交叉的摺疊禮籤 | 雪輪に違い折り熨斗 (ゆきわにちがいおりのし) | Crossed folded noshi in a snow ring |

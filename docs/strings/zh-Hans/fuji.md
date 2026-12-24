@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `shibata-fuji` name | 柴田紫藤 | 柴田藤 (しばたふじ) | Shibata wisteria |
 | `tsuru-fuji` name | 带蔓的紫藤 | 蔓藤 (つるふじ) | Vine wisteria |
 | `maru-ni-sagari-fuji` name | 圆框内下垂的紫藤 | 丸に下がり藤 (まるにさがりふじ) | Hanging wisteria in a circle |
+| `fuji-wa` name | 藤圈 | 藤輪 (ふじわ) | Wisteria ring |
 | `katate-fuji` name | 单侧紫藤 | 片手藤 (かたてふじ) | One-hand wisteria |
 | `agari-fuji` name | 上扬的紫藤 | 上がり藤 (あがりふじ) | Rising wisteria |
 | `maru-ni-agari-fuji` name | 圆框内上扬的紫藤 | 丸に上がり藤 (まるにあがりふじ) | Rising wisteria in a circle |
@@ -19,7 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `fuji-no-maru` name | 紫藤花环 | 藤の丸 (ふじのまる) | Wisteria wreath |
 | `futatsu-fuji` name | 两串紫藤 | 二つ藤 (ふたつふじ) | Two wisteria sprays |
 | `futatsu-fuji-domoe` name | 两串紫藤巴纹 | 二つ藤巴 (ふたつふじどもえ) | Two wisteria tomoe |
-| `musubi-fuji` name | 打结的紫藤 | 結び藤 (むすびふじ) | Knotted wisteria |
+| `mukai-fuji` name | 相对藤 | 向かい藤 (むかいふじ) | Facing wisteria |
 | `yatsu-fuji` name | 八串紫藤 | 八つ藤 (やつふじ) | Eight wisteria sprays |
 | `ando-fuji` name | 安藤紫藤 | 安藤藤 (あんどうふじ) | Andō wisteria |
 | `naito-fuji` name | 内藤紫藤 | 内藤藤 (ないとうふじ) | Naitō wisteria |

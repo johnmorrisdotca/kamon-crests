@@ -96,6 +96,6 @@ M34.5 73.8C34.3 73.6 34 73.5 33.8 73.1C33.2 71.9 33.9 69.8 35.5 70.4C37 70.9 36.
 export const tachiIneAwaBuild = (c: Builder): void => {
   c.precision(1);
   c.guideCircle(C0, R);
-  c.fill("rice", parsePath(sheaf), "evenodd");
+  c.fill("millet", parsePath(sheaf), "evenodd");
   c.fill("millet", parsePath(grains), "evenodd");
 };

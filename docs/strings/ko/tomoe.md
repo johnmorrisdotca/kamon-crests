@@ -18,13 +18,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hidari-mitsu-tomoe` name | 왼쪽 도모에 셋 | 左三つ巴 (ひだりみつどもえ) | Left three-comma tomoe |
 | `komochi-mitsu-domoe` name | 새끼를 둔 도모에 셋 | 子持ち三つ巴 (こもちみつどもえ) | Three tomoe with children |
 | `kumi-tomoe` name | 맞물린 도모에 | 組み巴 (くみともえ) | Interlaced tomoe |
-| `suji-iri-mitsu-domoe` name | 줄무늬가 있는 도모에 셋 | 筋入り三つ巴 (すじいりみつどもえ) | Three ribbed tomoe |
 | `migi-mitsu-tomoe` name | 오른쪽 도모에 셋 | 右三つ巴 (みぎみつどもえ) | Right three-comma tomoe |
 | `maru-ni-hidari-futatsu-tomoe` name | 원 안의 왼쪽 도모에 둘 | 丸に左二つ巴 (まるにひだりふたつどもえ) | Left two-comma tomoe in a circle |
 | `maru-ni-migi-futatsu-tomoe` name | 원 안의 오른쪽 도모에 둘 | 丸に右二つ巴 (まるにみぎふたつどもえ) | Right two-comma tomoe in a circle |
 | `wachigai-tomoe` name | 엇걸린 도모에 고리 둘 | 輪違い巴 (わちがいともえ) | Two interlaced tomoe rings |
 | `kanawa-tomoe` name | 쇠고리를 엮은 도모에 셋 | 金輪巴 (かなわともえ) | Three interlaced metal-ring tomoe |
-| `mitsuyori-hitotsu-tomoe` name | 하나씩 모은 도모에 셋 | 三つ寄り一つ巴 (みつよりひとつどもえ) | Three gathered single-comma tomoe |
+| `mitsumori-hitotsu-tomoe` name | 쌓아 모은 외도모에 셋 | 三つ盛り一つ巴 (みつもりひとつどもえ) | Three clustered single-comma tomoe |
 | `musubi-tomoe` name | 매듭 도모에 | 結び巴 (むすびともえ) | Knotted tomoe |
 | `tomoe-shichiyo` name | 도모에 칠요 | 巴七曜 (ともえしちよう) | Seven luminaries of single-comma tomoe |
 | `itakura-tomoe` name | 이타쿠라 도모에 | 板倉巴 (いたくらともえ) | Itakura tomoe |

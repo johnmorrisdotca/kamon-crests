@@ -17,7 +17,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-karigane` name | Cinq oies sauvages | 五つ雁金 (いつつかりがね) | Five wild geese |
 | `maru-ni-karigane` name | Oie sauvage dans un cercle | 丸に雁金 (まるにかりがね) | Wild goose in a circle |
 | `maru-ni-musubi-karigane` name | Oie sauvage nouée dans un cercle | 丸に結び雁金 (まるにむすびかりがね) | Knotted wild goose in a circle |
-| `chu-mitsu-karigane` name | Trois oies sauvages moyennes | 中三つ雁金 (ちゅうみつかりがね) | Medium three wild geese |
+| `chuwa-ni-mitsu-karigane` name | Trois oies sauvages dans un anneau moyen | 中輪に三つ雁金 (ちゅうわにみつかりがね) | Three wild geese in a medium ring |
 | `hosowa-ni-niwa-karigane` name | Deux oies sauvages dans un anneau fin | 細輪に二羽雁金 (ほそわににわかりがね) | Two wild geese in a thin ring |
 | `mukai-hashiai-karigane` name | Oies face à face, becs joints | 向かい嘴合い雁金 (むかいはしあいかりがね) | Facing geese, beaks joined |
 | `mukai-karigane` name | Oies sauvages face à face | 向かい雁金 (むかいかりがね) | Facing wild geese |

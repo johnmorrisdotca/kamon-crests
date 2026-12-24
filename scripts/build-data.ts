@@ -88,14 +88,18 @@ built.sort((a, b) => {
   return (familyAt.get(pa.family) as number) - (familyAt.get(pb.family) as number) || pa.position - pb.position;
 });
 const numbers: Record<string, number> = { ...NUMBERS };
-for (const [old, now] of Object.entries(RENAMED)) numbers[now] ??= numbers[old];
+const moved = Object.entries(RENAMED).filter(([old]) => numbers[old] !== undefined);
+for (const [old, now] of moved) {
+  numbers[now] ??= numbers[old];
+  delete numbers[old];
+}
 let next = Math.max(0, ...Object.values(numbers)) + 1;
 const fresh = built.filter(({ def }) => numbers[def.id] === undefined).map(({ def }) => def.id);
 for (const id of fresh) numbers[id] = next++;
-if (fresh.length > 0) {
+if (fresh.length > 0 || moved.length > 0) {
   const ledger = Object.entries(numbers).sort((a, b) => a[1] - b[1]);
   writeFileSync("scripts/crests/numbers.ts", `// The catalogue number of every crest, in the order the crests were first numbered (the books' order then). A number is never changed and never used twice,\n// not even for a crest taken out. \`pnpm data\` adds each new crest at the end, in the books' order among the new ones; commit what it writes.\nexport const NUMBERS: Record<string, number> = {\n${ledger.map(([id, n]) => `  ${JSON.stringify(id)}: ${n},`).join("\n")}\n};\n`);
-  console.log(`numbered ${fresh.length} new crests: ${fresh.join(", ")}`);
+  if (fresh.length > 0) console.log(`numbered ${fresh.length} new crests: ${fresh.join(", ")}`);
 }
 const seenNumbers = new Set<number>();
 for (const { def } of built) {

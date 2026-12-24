@@ -9,4 +9,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mikazuki` name | Mondsichel | 三日月 (みかづき) | Crescent moon |
 | `futsuka-zuki-mitsu-boshi` name | Mondsichel des zweiten Tages und drei Sterne | 二日月三つ星 (ふつかづきみつぼし) | Second-day crescent and three stars |
 | `tsuki-hoshi` name | Mondsichel und Stern | 月星 (つきほし) | Crescent and star |
-| `tsuki-ni-nanatsu-boshi` name | Mondsichel mit sieben verbundenen Sternen | 月に七つ星 (つきにななつぼし) | Crescent with seven linked stars |
+| `tsuki-ni-hagunsei` name | Mondsichel mit dem Großen Wagen | 月に破軍星 (つきにはぐんせい) | Crescent moon and the Big Dipper |

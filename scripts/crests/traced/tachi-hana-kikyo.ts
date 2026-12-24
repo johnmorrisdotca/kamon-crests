@@ -27,7 +27,7 @@ export function tachiHanaKikyoBuild(c: Builder): void {
   c.precision(1);
   c.guideLine(C0, [100, 4]);
   c.group(() => {
-    c.fill("bellflower", unit, "evenodd");
-    c.fill("bellflower", unit.mirror(), "evenodd");
+    c.fill("harness-leaf", unit, "evenodd");
+    c.fill("harness-leaf", unit.mirror(), "evenodd");
   });
 }

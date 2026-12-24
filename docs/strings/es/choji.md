@@ -24,7 +24,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `choji-tsuru-bishi` name | Rombo de clavo de olor y zarcillo | 丁子蔓菱 (ちょうじつるびし) | Clove and vine lozenge |
 | `futowa-ni-choji-giri` name | Paulownia de clavo de olor en un aro grueso | 太輪に丁子桐 (ふとわにちょうじぎり) | Clove paulownia in a thick ring |
 | `maru-ni-mitsumori-choji` name | Tres clavos de olor agrupados en un círculo | 丸に三つ盛り丁子 (まるにみつもりちょうじ) | Three gathered cloves in a ring |
-| `itowa-ni-choji-guruma` name | Rueda de clavos de olor en un aro de hilo | 糸輪に丁子車 (いとわにちょうじぐるま) | Clove wheel in a thread ring |
+| `itowa-ni-choji-giri` name | Paulownia de clavo en un aro de hilo | 糸輪に丁子桐 (いとわにちょうじぎり) | Clove paulownia in a thread ring |
 | `hidari-hitotsu-choji-tomoe` name | Tomoe de un clavo de olor a la izquierda | 左一つ丁子巴 (ひだりひとつちょうじともえ) | Left single clove comma |
 | `hidari-futatsu-choji-tomoe` name | Tomoe de dos clavos de olor a la izquierda | 左二つ丁子巴 (ひだりふたつちょうじともえ) | Left pair of clove commas |
 | `kumiawase-futatsu-choji` name | Dos clavos de olor unidos | 組合せ二つ丁子 (くみあわせふたつちょうじ) | Two joined cloves |

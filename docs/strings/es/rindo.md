@@ -15,8 +15,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-mitsu-wari-rindo` name | Genciana dividida en tres en un aro de hilo | 糸輪に三つ割り竜胆 (いとわにみつわりりんどう) | Three-part gentian in a thread ring |
 | `mitsuba-rindo` name | Genciana de tres hojas | 三つ葉竜胆 (みつばりんどう) | Three-leaf gentian |
 | `itowa-ni-yotsu-rindo` name | Cuatro gencianas en un aro de hilo | 糸輪に四つ竜胆 (いとわによつりんどう) | Four gentians in a thread ring |
-| `asagao-rindo` name | Genciana de campanilla | 朝顔竜胆 (あさがおりんどう) | Morning-glory gentian |
-| `rindo` name | Genciana | 竜胆 (りんどう) | Gentian |
 | `mitsu-rindo` name | Tres gencianas | 三つ竜胆 (みつりんどう) | Three gentians |
 | `mitsu-sasa-rindo` name | Tres gencianas con bambú enano | 三つ笹竜胆 (みつささりんどう) | Three bamboo-grass gentians |
 | `mitsu-yose-mitsuba-rindo` name | Tres gencianas de tres hojas reunidas | 三つ寄せ三つ葉竜胆 (みつよせみつばりんどう) | Three grouped three-leaf gentians |

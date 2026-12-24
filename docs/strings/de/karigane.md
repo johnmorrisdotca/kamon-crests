@@ -17,7 +17,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-karigane` name | Fünf Wildgänse | 五つ雁金 (いつつかりがね) | Five wild geese |
 | `maru-ni-karigane` name | Wildgans im Kreis | 丸に雁金 (まるにかりがね) | Wild goose in a circle |
 | `maru-ni-musubi-karigane` name | Geknotete Wildgans im Kreis | 丸に結び雁金 (まるにむすびかりがね) | Knotted wild goose in a circle |
-| `chu-mitsu-karigane` name | Drei mittlere Wildgänse | 中三つ雁金 (ちゅうみつかりがね) | Medium three wild geese |
+| `chuwa-ni-mitsu-karigane` name | Drei Wildgänse im mittleren Ring | 中輪に三つ雁金 (ちゅうわにみつかりがね) | Three wild geese in a medium ring |
 | `hosowa-ni-niwa-karigane` name | Zwei Wildgänse im dünnen Ring | 細輪に二羽雁金 (ほそわににわかりがね) | Two wild geese in a thin ring |
 | `mukai-hashiai-karigane` name | Einander zugewandte Gänse, Schnäbel verbunden | 向かい嘴合い雁金 (むかいはしあいかりがね) | Facing geese, beaks joined |
 | `mukai-karigane` name | Einander zugewandte Wildgänse | 向かい雁金 (むかいかりがね) | Facing wild geese |

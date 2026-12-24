@@ -9,4 +9,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mikazuki` name | 新月 | 三日月 (みかづき) | Crescent moon |
 | `futsuka-zuki-mitsu-boshi` name | 二日月與三星 | 二日月三つ星 (ふつかづきみつぼし) | Second-day crescent and three stars |
 | `tsuki-hoshi` name | 月與星 | 月星 (つきほし) | Crescent and star |
-| `tsuki-ni-nanatsu-boshi` name | 新月與七顆相連的星 | 月に七つ星 (つきにななつぼし) | Crescent with seven linked stars |
+| `tsuki-ni-hagunsei` name | 月與破軍星 | 月に破軍星 (つきにはぐんせい) | Crescent moon and the Big Dipper |

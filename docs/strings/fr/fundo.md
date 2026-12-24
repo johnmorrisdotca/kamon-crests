@@ -10,6 +10,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-fundo` name | Poids de balance fleuri | 花分銅 (はなふんどう) | Flower scale weight |
 | `maru-ni-hana-fundo` name | Poids de balance fleuri dans un cercle | 丸に花分銅 (まるにはなふんどう) | Flower scale weight in a circle |
 | `chukage-fundo` name | Poids de balance en contour moyen | 中陰分銅 (ちゅうかげふんどう) | Outlined scale weight |
-| `kasane-mitsu-fundo` name | Trois poids de balance superposés | 重ね三つ分銅 (かさねみつふんどう) | Three overlapping scale weights |
+| `kanawa-fundo` name | Poids de balance à anneaux métalliques | 金輪分銅 (かなわふんどう) | Metal-ring scale weights |
 | `maru-ni-fundo` name | Poids de balance dans un cercle | 丸に分銅 (まるにふんどう) | Scale weight in a circle |
 | `kokumochi-mitsu-fundo` name | Trois poids de balance sur disque noir | 石持ち三つ分銅 (こくもちみつふんどう) | Three scale weights on a black disc |

@@ -15,6 +15,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-myoga-kuzushi` name | 三个变形蘘荷纹 | 三つ茗荷崩し (みつみょうがくずし) | Three stylized myoga |
 | `mitsu-oi-myoga` name | 三个首尾相随的蘘荷纹 | 三つ追い茗荷 (みつおいみょうが) | Three chasing myoga |
 | `mitsu-yose-myoga` name | 三个聚拢的蘘荷纹 | 三つ寄せ茗荷 (みつよせみょうが) | Three gathered myoga |
-| `musubi-mitsu-myoga` name | 三个打结的蘘荷纹 | 結び三つ茗荷 (むすびみつみょうが) | Knotted three myoga |
+| `muko-mitsu-myoga` name | 相对的三个蘘荷 | 向こう三つ茗荷 (むこうみつみょうが) | Three facing ginger buds |
 | `myoga-tomoe` name | 蘘荷巴纹 | 茗荷巴 (みょうがどもえ) | Myoga whirl |
 | `inagaki-myoga` name | 稻垣蘘荷 | 稲垣茗荷 (いながきみょうが) | Inagaki myoga |

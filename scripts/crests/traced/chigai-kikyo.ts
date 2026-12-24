@@ -28,5 +28,5 @@ M122.3 119.7C122.3 119.7 122.4 121.8 123.0 122.3C123.5 122.8 125.3 122.3 125.3 1
 export function chigaiKikyoBuild(c: Builder): void {
   c.guideCircle(C0, R);
   c.precision(1);
-  c.fill("bellflower", unit, "evenodd");
+  c.fill("harness-leaf", unit, "evenodd");
 }

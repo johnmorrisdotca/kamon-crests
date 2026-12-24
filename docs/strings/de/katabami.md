@@ -15,8 +15,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futowa-ni-tsuru-katabami` name | Rankender Sauerklee im dicken Ring | 太輪に蔓片喰 (ふとわにつるかたばみ) | Vine wood sorrel in a thick ring |
 | `futowa-ni-tsuru-katabami` description | Sechs schmale Windungen sitzen im dicken Ring der Vorlage. Sie spiegeln sich paarweise, mit weißen Zwischenräumen. | 紋帳の太い輪の内に細い巻きを六つ置きます。左右対称の巻きを三組作り、間を白くあけます。 | Six narrow curls sit inside the print’s heavy ring. The curls mirror in three pairs with white between them. |
 | `ken-katabami` name | Sauerklee mit Schwert | 剣片喰 (けんかたばみ) | Sword wood sorrel |
-| `maru-ni-hanare-ken-katabami` name | Sauerklee mit abgesetzten Schwertern im Kreis | 丸に離れ剣片喰 (まるにはなれけんかたばみ) | Separated sword wood sorrel in a circle |
-| `maru-ni-hanare-ken-katabami` description | Drei breite Klingen wechseln sich mit drei herzförmigen Blättern ab. | 幅広い剣とハート形の葉を三つずつ交互に並べます。 | Three broad blades alternate with three heart-shaped leaves. |
+| `maru-ni-jakushu-katabami` name | Wakasa-Sauerklee im Kreis | 丸に若州片喰 (まるにじゃくしゅうかたばみ) | Wakasa wood sorrel in a circle |
+| `maru-ni-jakushu-katabami` description | Drei breite Klingen wechseln sich mit drei herzförmigen Blättern ab. | 幅広い剣とハート形の葉を三つずつ交互に並べます。 | Three broad blades alternate with three heart-shaped leaves. |
 | `maru-ni-ken-katabami` name | Sauerklee mit Schwert im Kreis | 丸に剣片喰 (まるにけんかたばみ) | Sword wood sorrel in a circle |
 | `kokumochi-katabami` name | Sauerklee auf schwarzer Scheibe | 石持ち片喰 (こくもちかたばみ) | Wood sorrel on a black disc |
 | `sakai-katabami` name | Sakai-Sauerklee | 酒井片喰 (さかいかたばみ) | Sakai wood sorrel |

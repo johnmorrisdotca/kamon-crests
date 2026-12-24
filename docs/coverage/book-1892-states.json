@@ -99,7 +99,7 @@
     "6-R-1-1": {
       "status": "drawn",
       "crestIds": [
-        "fusen-izutsu"
+        "fusen-icho"
       ]
     },
     "6-R-1-2": {
@@ -160,7 +160,7 @@
     "6-R-3-3": {
       "status": "drawn",
       "crestIds": [
-        "ori-igeta"
+        "futo-igeta"
       ]
     },
     "6-R-3-4": {
@@ -344,7 +344,7 @@
     "7-R-3-1": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-kumiawase-itayagai"
+        "mitsu-kashira-awase-itayagai"
       ]
     },
     "7-R-3-2": {
@@ -404,7 +404,7 @@
     "7-L-1-3": {
       "status": "drawn",
       "crestIds": [
-        "maru-ni-mitsu-yose-ito"
+        "maru-ni-mitsu-hagoita"
       ]
     },
     "7-L-1-4": {
@@ -422,7 +422,7 @@
     "7-L-2-2": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-ireko-itomaki"
+        "mitsu-kasane-itomaki"
       ]
     },
     "7-L-2-3": {
@@ -482,13 +482,13 @@
     "7-L-4-4": {
       "status": "drawn",
       "crestIds": [
-        "rokkaku-cha-no-mi"
+        "rokkaku-hane"
       ]
     },
     "8-R-1-1": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-hane"
+        "hitotsu-hane"
       ]
     },
     "8-R-1-2": {
@@ -524,7 +524,7 @@
     "8-R-2-3": {
       "status": "drawn",
       "crestIds": [
-        "komochi-sanwa-bato"
+        "kobato-sanba-bato"
       ]
     },
     "8-R-2-4": {
@@ -542,7 +542,7 @@
     "8-R-3-2": {
       "status": "drawn",
       "crestIds": [
-        "suji-iri-mitsu-domoe"
+        "mitsu-domoe-basho"
       ]
     },
     "8-R-3-3": {
@@ -604,7 +604,7 @@
     "8-L-1-4": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-wari-musubi-hanabishi"
+        "mitsu-wari-warabi-hanabishi"
       ]
     },
     "8-L-2-1": {
@@ -670,7 +670,7 @@
     "8-L-4-3": {
       "status": "drawn",
       "crestIds": [
-        "musubi-hanabishi"
+        "warabi-hanabishi"
       ]
     },
     "8-L-4-4": {
@@ -850,7 +850,7 @@
     "9-L-4-1": {
       "status": "drawn",
       "crestIds": [
-        "ura-kara-botan-bishi"
+        "karakusa-botan-bishi"
       ]
     },
     "9-L-4-2": {
@@ -948,7 +948,7 @@
     "10-R-4-1": {
       "status": "drawn",
       "crestIds": [
-        "itowa-ni-hoso-mitsu-boshi"
+        "itowa-ni-ken-mitsu-boshi"
       ]
     },
     "10-R-4-2": {
@@ -1038,7 +1038,7 @@
     "10-L-3-4": {
       "status": "drawn",
       "crestIds": [
-        "warikake-ippon-hei"
+        "kawari-ippon-hei"
       ]
     },
     "10-L-4-1": {
@@ -1131,7 +1131,7 @@
     "11-R-3-3": {
       "status": "drawn",
       "crestIds": [
-        "mitsuyori-hitotsu-tomoe"
+        "mitsumori-hitotsu-tomoe"
       ]
     },
     "11-R-3-4": {
@@ -1204,7 +1204,7 @@
     "11-L-2-3": {
       "status": "drawn",
       "crestIds": [
-        "maru-ni-chochin"
+        "maru-ni-choban"
       ]
     },
     "11-L-2-4": {
@@ -1228,13 +1228,13 @@
     "11-L-3-3": {
       "status": "drawn",
       "crestIds": [
-        "chuwa-ni-chochin-giri"
+        "chuwa-ni-choban-giri"
       ]
     },
     "11-L-3-4": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-chochin"
+        "mitsu-choban"
       ]
     },
     "11-L-4-1": {
@@ -1246,7 +1246,7 @@
     "11-L-4-2": {
       "status": "drawn",
       "crestIds": [
-        "chochin"
+        "choban"
       ]
     },
     "11-L-4-3": {
@@ -1258,7 +1258,7 @@
     "11-L-4-4": {
       "status": "drawn",
       "crestIds": [
-        "futowa-ni-chochin"
+        "futowa-ni-choban"
       ]
     },
     "12-R-1-1": {
@@ -1271,7 +1271,7 @@
     "12-R-1-2": {
       "status": "drawn",
       "crestIds": [
-        "itowa-ni-choji-guruma"
+        "itowa-ni-choji-giri"
       ]
     },
     "12-R-1-3": {
@@ -1523,7 +1523,7 @@
     "13-R-3-4": {
       "status": "drawn",
       "crestIds": [
-        "rindo"
+        "rinpo"
       ]
     },
     "13-R-4-1": {
@@ -1547,7 +1547,7 @@
     "13-R-4-4": {
       "status": "drawn",
       "crestIds": [
-        "asagao-rindo"
+        "asagata-rinpo"
       ]
     },
     "13-L-1-1": {
@@ -1583,7 +1583,7 @@
     "13-L-2-2": {
       "status": "drawn",
       "crestIds": [
-        "ken-rinpo"
+        "kage-rinpo"
       ]
     },
     "13-L-2-3": {
@@ -1698,7 +1698,7 @@
     "14-R-3-1": {
       "status": "drawn",
       "crestIds": [
-        "ryo-no-mokko"
+        "ryu-no-tsume"
       ]
     },
     "14-R-3-2": {
@@ -2009,7 +2009,7 @@
     "15-L-3-4": {
       "status": "drawn",
       "crestIds": [
-        "maru-ni-hanare-ken-katabami"
+        "maru-ni-jakushu-katabami"
       ]
     },
     "15-L-4-1": {
@@ -2021,7 +2021,7 @@
     "15-L-4-2": {
       "status": "drawn",
       "crestIds": [
-        "neji-wa"
+        "fuji-wa"
       ]
     },
     "15-L-4-3": {
@@ -2069,7 +2069,7 @@
     "16-R-2-2": {
       "status": "drawn",
       "crestIds": [
-        "itowa-ni-yotsu-kaku-chigai"
+        "itowa-ni-itsutsu-kaku-chigai"
       ]
     },
     "16-R-2-3": {
@@ -2136,7 +2136,7 @@
     "16-L-1-1": {
       "status": "drawn",
       "crestIds": [
-        "hanagasa-yonezawa"
+        "hanagasa"
       ]
     },
     "16-L-1-2": {
@@ -2283,7 +2283,7 @@
     "17-R-3-1": {
       "status": "drawn",
       "crestIds": [
-        "itowa-ni-musubi-gashiwa"
+        "itokage-musubi-gashiwa"
       ]
     },
     "17-R-3-2": {
@@ -2313,7 +2313,7 @@
     "17-R-4-2": {
       "status": "drawn",
       "crestIds": [
-        "kabu-gashiwa"
+        "oni-gashiwa"
       ]
     },
     "17-R-4-3": {
@@ -2404,7 +2404,7 @@
     "17-L-4-1": {
       "status": "drawn",
       "crestIds": [
-        "ori-kakitsubata"
+        "nebiki-kakitsubata"
       ]
     },
     "17-L-4-2": {
@@ -2482,7 +2482,7 @@
     "18-R-3-2": {
       "status": "drawn",
       "crestIds": [
-        "chu-mitsu-karigane"
+        "chuwa-ni-mitsu-karigane"
       ]
     },
     "18-R-3-3": {
@@ -2603,7 +2603,7 @@
     "18-L-4-2": {
       "status": "drawn",
       "crestIds": [
-        "chu-kage-kara-zakura"
+        "chu-kage-karahana"
       ]
     },
     "18-L-4-3": {
@@ -2719,7 +2719,7 @@
     "19-L-1-1": {
       "status": "drawn",
       "crestIds": [
-        "kawari-kame-no-maru"
+        "nobori-kame-no-maru"
       ]
     },
     "19-L-1-2": {
@@ -2938,7 +2938,7 @@
     "20-L-2-1": {
       "status": "drawn",
       "crestIds": [
-        "musubi-tachibana"
+        "mukai-tachibana"
       ]
     },
     "20-L-2-2": {
@@ -3016,7 +3016,7 @@
     "21-R-1-2": {
       "status": "drawn",
       "crestIds": [
-        "daki-iri-takanoha"
+        "fuiri-takanoha"
       ]
     },
     "21-R-1-3": {
@@ -3058,7 +3058,7 @@
     "21-R-3-1": {
       "status": "drawn",
       "crestIds": [
-        "geishu-takanoha"
+        "abe-takanoha"
       ]
     },
     "21-R-3-2": {
@@ -3433,13 +3433,13 @@
     "23-R-2-3": {
       "status": "drawn",
       "crestIds": [
-        "tsuki-ni-nanatsu-boshi"
+        "tsuki-ni-hagunsei"
       ]
     },
     "23-R-2-4": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-jin-zukin"
+        "mitsu-zukin"
       ]
     },
     "23-R-3-1": {
@@ -3541,7 +3541,7 @@
     "23-L-3-1": {
       "status": "drawn",
       "crestIds": [
-        "odori-nami"
+        "okuri-nami"
       ]
     },
     "23-L-3-2": {
@@ -3577,7 +3577,7 @@
     "23-L-4-3": {
       "status": "drawn",
       "crestIds": [
-        "musubi-nanten"
+        "muko-nanten"
       ]
     },
     "23-L-4-4": {
@@ -3755,7 +3755,7 @@
     "24-L-3-4": {
       "status": "drawn",
       "crestIds": [
-        "kaoi-muko-ume"
+        "nioi-muko-ume"
       ]
     },
     "24-L-4-1": {
@@ -3821,7 +3821,7 @@
     "25-R-2-3": {
       "status": "drawn",
       "crestIds": [
-        "tsutsumi-ume"
+        "kozutsumi-ume"
       ]
     },
     "25-R-2-4": {
@@ -3863,7 +3863,7 @@
     "25-R-4-2": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-yose-ura-ume"
+        "mitsu-yose-kage-ume"
       ]
     },
     "25-R-4-3": {
@@ -3983,7 +3983,7 @@
     "26-R-1-2": {
       "status": "drawn",
       "crestIds": [
-        "shuro-uchiwa"
+        "takanoha-uchiwa"
       ]
     },
     "26-R-1-3": {
@@ -3995,7 +3995,7 @@
     "26-R-1-4": {
       "status": "drawn",
       "crestIds": [
-        "musubi-noshi"
+        "mukai-noshi"
       ]
     },
     "26-R-2-1": {
@@ -4074,7 +4074,7 @@
     "26-L-1-1": {
       "status": "drawn",
       "crestIds": [
-        "kasane-noshi"
+        "katabami-noshi"
       ]
     },
     "26-L-1-2": {
@@ -4171,7 +4171,7 @@
     "27-R-1-1": {
       "status": "drawn",
       "crestIds": [
-        "uchishime-kannuki"
+        "kuginuki-ni-kannuki"
       ]
     },
     "27-R-1-2": {
@@ -4195,7 +4195,7 @@
     "27-R-2-1": {
       "status": "drawn",
       "crestIds": [
-        "futatsu-kugishime-kannuki"
+        "futatsu-kuginuki-ni-kannuki"
       ]
     },
     "27-R-2-2": {
@@ -4243,7 +4243,7 @@
     "27-R-4-1": {
       "status": "drawn",
       "crestIds": [
-        "yari-chigai-uchishime"
+        "yari-chigai-kuginuki"
       ]
     },
     "27-R-4-2": {
@@ -4298,7 +4298,7 @@
     "27-L-2-2": {
       "status": "drawn",
       "crestIds": [
-        "kan-wa-tsunagi"
+        "hananashi-kan-mokko"
       ]
     },
     "27-L-2-3": {
@@ -4358,7 +4358,7 @@
     "27-L-4-4": {
       "status": "drawn",
       "crestIds": [
-        "kuchinashi-bishi"
+        "kuwagata-bishi"
       ]
     },
     "28-R-1-1": {
@@ -4442,7 +4442,7 @@
     "28-R-4-2": {
       "status": "drawn",
       "crestIds": [
-        "uri"
+        "ka"
       ]
     },
     "28-R-4-3": {
@@ -4472,7 +4472,7 @@
     "28-L-1-3": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-kumiawase-yamagata"
+        "mitsu-kashira-awase-yamagata"
       ]
     },
     "28-L-1-4": {
@@ -4592,7 +4592,7 @@
     "29-R-2-3": {
       "status": "drawn",
       "crestIds": [
-        "hana-yamabuki"
+        "daki-yamabuki"
       ]
     },
     "29-R-2-4": {
@@ -4855,7 +4855,7 @@
     "30-L-1-2": {
       "status": "drawn",
       "crestIds": [
-        "kuro-matsu"
+        "kushi-matsu"
       ]
     },
     "30-L-1-3": {
@@ -4892,7 +4892,7 @@
     "30-L-2-4": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-kuromatsu"
+        "mitsu-karamatsu"
       ]
     },
     "30-L-3-1": {
@@ -4916,7 +4916,7 @@
     "30-L-3-4": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-wari-kuro-matsu"
+        "mitsu-wari-karamatsu"
       ]
     },
     "30-L-4-1": {
@@ -5096,7 +5096,7 @@
     "31-L-3-2": {
       "status": "drawn",
       "crestIds": [
-        "chuwa-ni-hitotsu-kasane-masu"
+        "chuwa-ni-futatsu-kasane-masu"
       ]
     },
     "31-L-3-3": {
@@ -5126,7 +5126,7 @@
     "31-L-4-3": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-hana-mamori"
+        "tachibana-mamori"
       ]
     },
     "31-L-4-4": {
@@ -5230,7 +5230,7 @@
     "32-R-4-4": {
       "status": "drawn",
       "crestIds": [
-        "musubi-fuji"
+        "mukai-fuji"
       ]
     },
     "32-L-1-1": {
@@ -5303,7 +5303,7 @@
     "32-L-3-4": {
       "status": "drawn",
       "crestIds": [
-        "kasane-mitsu-fundo"
+        "kanawa-fundo"
       ]
     },
     "32-L-4-1": {
@@ -5456,7 +5456,7 @@
     "33-L-2-1": {
       "status": "drawn",
       "crestIds": [
-        "oshi-kotoji"
+        "kotoji"
       ]
     },
     "33-L-2-2": {
@@ -5555,7 +5555,7 @@
     "34-R-2-1": {
       "status": "drawn",
       "crestIds": [
-        "suo-cho"
+        "inshu-cho"
       ]
     },
     "34-R-2-2": {
@@ -5609,7 +5609,7 @@
     "34-R-4-2": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-hana-cho"
+        "mitsu-tobi-cho"
       ]
     },
     "34-R-4-3": {
@@ -5633,7 +5633,7 @@
     "34-L-1-2": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-yose-cho"
+        "mitsu-hase-cho"
       ]
     },
     "34-L-1-3": {
@@ -5651,7 +5651,7 @@
     "34-L-2-1": {
       "status": "drawn",
       "crestIds": [
-        "joge-no-musubicho"
+        "joge-no-mukai-cho"
       ]
     },
     "34-L-2-2": {
@@ -5675,7 +5675,7 @@
     "34-L-3-1": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-kurui-cho"
+        "mitsu-karaha-cho"
       ]
     },
     "34-L-3-2": {
@@ -5723,7 +5723,7 @@
     "35-R-1-1": {
       "status": "drawn",
       "crestIds": [
-        "nama-no-asa-no-ha-kuzushi"
+        "shin-no-asa-no-ha-kuzushi"
       ]
     },
     "35-R-1-2": {
@@ -5759,13 +5759,13 @@
     "35-R-2-3": {
       "status": "drawn",
       "crestIds": [
-        "tachi-ine-awa"
+        "tabane-awa"
       ]
     },
     "35-R-2-4": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-kumi-awa"
+        "mitsu-kanaami"
       ]
     },
     "35-R-3-1": {
@@ -5783,7 +5783,7 @@
     "35-R-3-3": {
       "status": "drawn",
       "crestIds": [
-        "kawari-yotsu-awa"
+        "yotsu-ami"
       ]
     },
     "35-R-3-4": {
@@ -5810,7 +5810,7 @@
     "35-R-4-3": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-awa"
+        "mitsu-ami"
       ]
     },
     "35-R-4-4": {
@@ -5822,13 +5822,13 @@
     "35-L-1-1": {
       "status": "drawn",
       "crestIds": [
-        "akita-hana-ogi"
+        "akita-hi-ogi"
       ]
     },
     "35-L-1-2": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-kumiawase-ogi"
+        "mitsu-shiri-awase-ogi"
       ]
     },
     "35-L-1-3": {
@@ -5918,7 +5918,7 @@
     "36-R-1-1": {
       "status": "drawn",
       "crestIds": [
-        "genji-hi-ogi"
+        "gangi-hi-ogi"
       ]
     },
     "36-R-1-2": {
@@ -5942,7 +5942,7 @@
     "36-R-2-1": {
       "status": "drawn",
       "crestIds": [
-        "nusa-ogi"
+        "fusa-ogi"
       ]
     },
     "36-R-2-2": {
@@ -6088,7 +6088,7 @@
     "36-L-4-1": {
       "status": "drawn",
       "crestIds": [
-        "futaba-furiwake-aoi"
+        "futaba-oikake-aoi"
       ]
     },
     "36-L-4-2": {
@@ -6389,7 +6389,7 @@
     "38-R-4-2": {
       "status": "drawn",
       "crestIds": [
-        "yonezu-zasa"
+        "yonezawa-zasa"
       ]
     },
     "38-R-4-3": {
@@ -6413,7 +6413,7 @@
     "38-L-1-2": {
       "status": "drawn",
       "crestIds": [
-        "kiri-no-hana-guruma"
+        "kiri-no-to-guruma"
       ]
     },
     "38-L-1-3": {
@@ -6463,7 +6463,7 @@
     "38-L-3-2": {
       "status": "drawn",
       "crestIds": [
-        "oribe-kiri"
+        "taishu-giri"
       ]
     },
     "38-L-3-3": {
@@ -6706,7 +6706,7 @@
     "40-R-1-2": {
       "status": "drawn",
       "crestIds": [
-        "kiku-no-eda"
+        "kiku-no-orieda"
       ]
     },
     "40-R-1-3": {
@@ -6823,19 +6823,19 @@
     "40-L-2-1": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-yose-kikyo-profile"
+        "mitsu-yose-yokomi-kikyo"
       ]
     },
     "40-L-2-2": {
       "status": "drawn",
       "crestIds": [
-        "hirakisaki-kikyo"
+        "hinata-ura-kikyo"
       ]
     },
     "40-L-2-3": {
       "status": "drawn",
       "crestIds": [
-        "kikyo-no-chiru-eda"
+        "kikyo-no-hana-zuru"
       ]
     },
     "40-L-2-4": {
@@ -6889,7 +6889,7 @@
     "40-L-4-4": {
       "status": "drawn",
       "crestIds": [
-        "mutsu-musubi-kikyo"
+        "mutsu-musubi-kikko"
       ]
     },
     "41-R-1-1": {
@@ -6913,7 +6913,7 @@
     "41-R-1-4": {
       "status": "drawn",
       "crestIds": [
-        "maru-ni-hitotsu-kikyo"
+        "maru-ni-hitotsu-gyoyo"
       ]
     },
     "41-R-2-1": {
@@ -6938,7 +6938,7 @@
     "41-R-2-4": {
       "status": "drawn",
       "crestIds": [
-        "kaku-kobana-kikyo"
+        "konabe-gyoyo"
       ]
     },
     "41-R-3-1": {
@@ -6956,31 +6956,31 @@
     "41-R-3-3": {
       "status": "drawn",
       "crestIds": [
-        "kasane-tachi-kikyo"
+        "nabeshima-gyoyo"
       ]
     },
     "41-R-3-4": {
       "status": "drawn",
       "crestIds": [
-        "chigai-kikyo"
+        "chigai-gyoyo"
       ]
     },
     "41-R-4-1": {
       "status": "drawn",
       "crestIds": [
-        "uneri-kikko"
+        "kanawa-kikko"
       ]
     },
     "41-R-4-2": {
       "status": "drawn",
       "crestIds": [
-        "ore-no-mitsu-kumi-kikko"
+        "oboro-mitsu-gumi-kikko"
       ]
     },
     "41-R-4-3": {
       "status": "drawn",
       "crestIds": [
-        "tachi-hana-kikyo"
+        "hana-gyoyo"
       ]
     },
     "41-R-4-4": {
@@ -7016,7 +7016,7 @@
     "41-L-2-1": {
       "status": "drawn",
       "crestIds": [
-        "hanaguruma-yukiwa"
+        "hanagata-yukiwa"
       ]
     },
     "41-L-2-2": {
@@ -7046,13 +7046,13 @@
     "41-L-3-2": {
       "status": "drawn",
       "crestIds": [
-        "kori-no-yukiwa"
+        "mizu-no-yukiwa"
       ]
     },
     "41-L-3-3": {
       "status": "drawn",
       "crestIds": [
-        "fuki-no-yukiwa"
+        "fubuki-no-yukiwa"
       ]
     },
     "41-L-3-4": {
@@ -7064,7 +7064,7 @@
     "41-L-4-1": {
       "status": "drawn",
       "crestIds": [
-        "kumo-no-yukiwa"
+        "kumazasa-no-yukiwa"
       ]
     },
     "41-L-4-2": {
@@ -7082,7 +7082,7 @@
     "41-L-4-4": {
       "status": "drawn",
       "crestIds": [
-        "kori-yukiwa"
+        "komori-yukiwa"
       ]
     },
     "42-R-1-1": {
@@ -7106,7 +7106,7 @@
     "42-R-1-4": {
       "status": "drawn",
       "crestIds": [
-        "musubi-mitsu-myoga"
+        "muko-mitsu-myoga"
       ]
     },
     "42-R-2-1": {
@@ -7314,7 +7314,7 @@
     "43-R-2-2": {
       "status": "drawn",
       "crestIds": [
-        "sandan-matsukawa-bishi"
+        "mizoguchi-bishi"
       ]
     },
     "43-R-2-3": {
@@ -7338,7 +7338,7 @@
     "43-R-3-2": {
       "status": "drawn",
       "crestIds": [
-        "saizuchi-bishi"
+        "saiwai-bishi"
       ]
     },
     "43-R-3-3": {
@@ -7450,7 +7450,7 @@
     "43-L-3-4": {
       "status": "drawn",
       "crestIds": [
-        "sumikiri-kaku-ni-mitsu-hikiryo"
+        "sumikiri-kaku-ni-futatsu-hikiryo"
       ]
     },
     "43-L-4-1": {
@@ -7518,7 +7518,7 @@
     "44-R-2-3": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-chigai-hyotan"
+        "mitsu-gashiwa-hyotan"
       ]
     },
     "44-R-2-4": {
@@ -7542,7 +7542,7 @@
     "44-R-3-3": {
       "status": "drawn",
       "crestIds": [
-        "musubi-hyotan"
+        "mukai-hyotan"
       ]
     },
     "44-R-3-4": {
@@ -7574,7 +7574,7 @@
     "44-R-4-4": {
       "status": "drawn",
       "crestIds": [
-        "niwa-hiyodori"
+        "nihiki-hiyoko"
       ]
     },
     "44-L-1-1": {
@@ -7661,13 +7661,13 @@
     "44-L-4-2": {
       "status": "drawn",
       "crestIds": [
-        "maru-ni-tachi-mokko"
+        "maru-ni-tama-mokko"
       ]
     },
     "44-L-4-3": {
       "status": "drawn",
       "crestIds": [
-        "maru-ni-mitsu-momiji"
+        "maru-ni-tachi-momiji"
       ]
     },
     "44-L-4-4": {
@@ -7819,7 +7819,7 @@
     "45-L-2-4": {
       "status": "drawn",
       "crestIds": [
-        "suhama-kirikuchi"
+        "sumi-no-kirikuchi"
       ]
     },
     "45-L-3-1": {
@@ -7862,7 +7862,7 @@
     "45-L-4-3": {
       "status": "drawn",
       "crestIds": [
-        "tsuru-suzume"
+        "tsuru-suhama"
       ]
     },
     "45-L-4-4": {

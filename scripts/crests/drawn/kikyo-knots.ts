@@ -41,7 +41,7 @@ export function mutsuMusubiKikyoBuild(c: Builder): void {
   const star = Array.from({ length: 12 }, (_, i) => polar(i % 2 === 0 ? 24 : 16, 30 * i));
   const centreOpening = star.map((point, i) => seg(point, star[(i + 1) % star.length]));
   const band = carve([outline], [opening, ...crossings, centreOpening]);
-  for (let i = 0; i < 3; i += 1) c.fill(BELLFLOWER, toPath(band, { k: 1, turn: 60 * i }), "evenodd");
+  for (let i = 0; i < 3; i += 1) c.fill("tortoise-shell", toPath(band, { k: 1, turn: 60 * i }), "evenodd");
 }
 
 function seam(from: V, to: V, r: number, on: V): Region {

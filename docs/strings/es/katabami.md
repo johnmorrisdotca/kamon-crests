@@ -15,8 +15,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futowa-ni-tsuru-katabami` name | Oxalis con zarcillos en un aro grueso | 太輪に蔓片喰 (ふとわにつるかたばみ) | Vine wood sorrel in a thick ring |
 | `futowa-ni-tsuru-katabami` description | Seis volutas estrechas ocupan el interior del aro grueso del grabado. Forman tres pares simétricos separados por espacios blancos. | 紋帳の太い輪の内に細い巻きを六つ置きます。左右対称の巻きを三組作り、間を白くあけます。 | Six narrow curls sit inside the print’s heavy ring. The curls mirror in three pairs with white between them. |
 | `ken-katabami` name | Oxalis con espada | 剣片喰 (けんかたばみ) | Sword wood sorrel |
-| `maru-ni-hanare-ken-katabami` name | Oxalis con espadas separadas en un círculo | 丸に離れ剣片喰 (まるにはなれけんかたばみ) | Separated sword wood sorrel in a circle |
-| `maru-ni-hanare-ken-katabami` description | Tres espadas anchas se alternan con tres hojas acorazonadas. | 幅広い剣とハート形の葉を三つずつ交互に並べます。 | Three broad blades alternate with three heart-shaped leaves. |
+| `maru-ni-jakushu-katabami` name | Oxalis de Wakasa en un círculo | 丸に若州片喰 (まるにじゃくしゅうかたばみ) | Wakasa wood sorrel in a circle |
+| `maru-ni-jakushu-katabami` description | Tres espadas anchas se alternan con tres hojas acorazonadas. | 幅広い剣とハート形の葉を三つずつ交互に並べます。 | Three broad blades alternate with three heart-shaped leaves. |
 | `maru-ni-ken-katabami` name | Oxalis con espada en un círculo | 丸に剣片喰 (まるにけんかたばみ) | Sword wood sorrel in a circle |
 | `kokumochi-katabami` name | Oxalis sobre disco negro | 石持ち片喰 (こくもちかたばみ) | Wood sorrel on a black disc |
 | `sakai-katabami` name | Oxalis de Sakai | 酒井片喰 (さかいかたばみ) | Sakai wood sorrel |

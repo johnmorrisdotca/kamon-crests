@@ -3,7 +3,6 @@ import type { Builder } from "../../construct/builder.ts";
 import { DEG, carve, circleThrough, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 
-const FLOWER = "bellflower";
 const placing = { k: 1 };
 
 function arc(from: V, to: V, radius: number, centre: V) {
@@ -58,7 +57,7 @@ export function maruNiHitotsuKikyoBuild(c: Builder): void {
   const seam = fanRays([-11, 20], [[-38, 19], [6, 23], [26, 30]]);
 
   c.ring("ring-medium");
-  c.fill(FLOWER, toPath(carve([hook, rearTip, highPetal, rearLeaf], [left, right, ...seam]), placing));
-  c.fill(FLOWER, toPath(carve([left, right], [...petalRays, cup, ...seam]), placing), "evenodd");
-  c.fill(FLOWER, toPath(carve([cup], [cupSeam]), placing), "evenodd");
+  c.fill("harness-leaf", toPath(carve([hook, rearTip, highPetal, rearLeaf], [left, right, ...seam]), placing));
+  c.fill("harness-leaf", toPath(carve([left, right], [...petalRays, cup, ...seam]), placing), "evenodd");
+  c.fill("harness-leaf", toPath(carve([cup], [cupSeam]), placing), "evenodd");
 }

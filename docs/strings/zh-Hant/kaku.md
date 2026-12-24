@@ -24,5 +24,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-uke` name | 圓框內被四個鉤抱住的方框 | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
 | `orikae` name | 層層摺疊的方框 | 折り替え (おりかえ) | Folded-over squares |
 | `yatsu-ireko-kaku` name | 八個套疊的方框 | 八つ入れ子角 (やついれこかく) | Eight nested square frames |
-| `itowa-ni-yotsu-kaku-chigai` name | 極細圈內交叉的四個方框 | 糸輪に四つ角違い (いとわによつかくちがい) | Four crossed squares in a thread ring |
-| `sumikiri-kaku-ni-mitsu-hikiryo` name | 切角方框內的三道橫條 | 隅切り角に三つ引両 (すみきりかくにみつひきりょう) | Three bars in a cut-corner square |
+| `itowa-ni-itsutsu-kaku-chigai` name | 極細圈內的五個交錯方框 | 糸輪に五つ角違い (いとわにいつつかくちがい) | Five interlaced squares in a thread ring |
+| `sumikiri-kaku-ni-futatsu-hikiryo` name | 切角方框內的兩道橫條 | 隅切り角に二つ引両 (すみきりかくにふたつひきりょう) | Two bars in a cut-corner square |

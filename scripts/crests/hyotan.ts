@@ -79,18 +79,22 @@ export const hyotan = defineCrest({
   build: hyotanBuild,
 });
 
-export const mitsuChigaiHyotan = defineCrest({
-  id: "mitsu-chigai-hyotan",
-  name: { en: "Three angled gourds", ja: "三つ違い瓢箪" },
-  reading: "みつちがいひょうたん",
-  romaji: "mitsu chigai hyōtan",
+export const mitsuGashiwaHyotan = defineCrest({
+  id: "mitsu-gashiwa-hyotan",
+  name: { en: "Three gourds set like oak leaves", ja: "三つ柏瓢箪" },
+  reading: "みつがしわひょうたん",
+  romaji: "mitsu gashiwa hyōtan",
   frame: "none",
   motifs: [{ motif: "bottle-gourd", count: 3, arrangement: "radial" }],
   families: [],
-  aliases: ["三ッちがひひようたん"],
+  aliases: ["三ッがしはひようたん"],
   construction: { en: "Three broad bottle gourds turn their narrow stems in toward the same point.", ja: "幅広の瓢箪を三つ並べ、細い茎を同じ中心へ向けます。" },
   measured: "Three axes from the open centre meet the wide ends of the bottles.",
-  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, second row, third column from the right: 三ッちがひひようたん", ja: "右頁、二段目、右から三列目「三ッちがひひようたん」" }, read: "2026-11-26", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, second row, third column from the right: 三ッがしはひようたん", ja: "右頁、二段目、右から三列目「三ッがしはひようたん」" }, read: "2026-11-26", measured: true },
+  note: {
+    en: "The last letter of がしは in the label is hard to read. As the three gourds are set like the three leaves of 三つ柏 (mitsugashiwa, three oak leaves), we read it as that word.",
+    ja: "紋帳の「がしは」は、最後の字が読みにくくなっています。三つの瓢箪が三つ柏の葉と同じように並ぶので、「三つ柏」と読みました。",
+  },
   build(c) {
     mitsuChigaiHyotanBuild(c);
   },
@@ -114,20 +118,20 @@ export const mutsuHyotan = defineCrest({
   build: mutsuHyotanBuild,
 });
 
-export const musubiHyotan = defineCrest({
-  id: "musubi-hyotan",
-  name: { en: "Tied gourds", ja: "結び瓢箪" },
-  reading: "むすびひょうたん",
-  romaji: "musubi hyōtan",
+export const mukaiHyotan = defineCrest({
+  id: "mukai-hyotan",
+  name: { en: "Facing gourds", ja: "向かい瓢箪" },
+  reading: "むかいひょうたん",
+  romaji: "mukai hyōtan",
   frame: "none",
   motifs: [{ motif: "bottle-gourd", count: 2, arrangement: "facing" }],
   families: [],
-  aliases: ["むすびひようたん"],
+  aliases: ["むかひひようたん"],
   construction: {
     en: "Two gourds stand back to back, their narrow tops joined in a band over the middle. Each bulges out at its upper and lower rounds and is hollowed on its inner side, the two hollows nearly meeting at the foot.",
     ja: "瓢箪を二つ背中合わせに立て、細い上の端を真ん中の上で帯のようにつなぎます。どちらも上と下のふくらみで外へ張り出し、内側はくぼんで、二つのくぼみは下の端で近づきます。",
   },
   measured: "The book's cell, in its pixels from the middle of the pair: the band over the middle from 134 to 146 up; each gourd's outside out to 52 at 125 up, 133 at 48 up and 139 at 80 down, its foot to 158 down; its hollow side in to 33 at 90 up, out to 61 at 5 down, and in to 4 at 118 down.",
-  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, third row, third column from the right: むすびひようたん", ja: "右頁、三段目、右から三列目「むすびひようたん」" }, read: "2026-11-28", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, third row, third column from the right: むかひひようたん", ja: "右頁、三段目、右から三列目「むかひひようたん」" }, read: "2026-11-28", measured: true },
   build: musubiHyotanBuild,
 });

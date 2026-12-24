@@ -40,9 +40,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-kikko-ni-hanabishi` name | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
 | `maru-ni-kikko-ni-hanabishi` construction | 直径の約10分の1の太さの輪の中に、「亀甲に花菱」の亀甲と花を収めます。花は、同じ大きさの花びら四枚の丸い花です。亀甲の上と下の角は、輪から細い白線一本分だけ離します。 | The tortoise-shell hexagon of 亀甲に花菱 with its flower, a round flower of four petals of one size, inside a ring about a tenth of the diameter thick, its top and bottom corners a narrow white from the ring. |
 | `maru-ni-kikko-ni-hanabishi` variant source | 1892年の紋帳に、この紋そのものの図はありません。40コマと41コマに、輪の中に花菱入りの亀甲を収めた図はありません（41コマ、右頁、一段目、右から三列目の図は、花菱のまわりに二つの亀甲を組んだ別の紋です）。亀甲と花菱は、紋帳の「亀甲」（41コマ、右頁、二段目、右から二列目）から測った、このパッケージの「亀甲に花菱」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。 | No cell of its own in the 1892 crest book: frames 40 and 41 have no tortoise shell with a flower lozenge in a ring (41, right page, first row, third column is two shells interlocked round the flower, another crest). Its shell and flower are the package's 亀甲に花菱 kikko-ni-hanabishi, measured from frame 41, right page, second row, second column (亀甲), unchanged but for their size, set in the package's medium ring with the package's white inside it (rule 6). |
-| `musubi-hanabishi` name | 結び花菱 (むすびはなびし) | Knotted flower lozenge |
-| `musubi-hanabishi` construction | 丸い花心に横の二枚の花びらと縦の二つの結びを合わせます。結びの先では二本とも内へ巻きます。 | Two opposed flower petals and two open knots meet at a round heart. Both arms of each knot turn in at the tip. |
-| `musubi-hanabishi` source, place | 左頁、四段目、右から三列目「むすび花びし」 | left page, fourth row, third column from the right: むすび花びし |
 | `oni-hanabishi` name | 鬼花菱 (おにはなびし) | Rough flower lozenge |
 | `oni-hanabishi` construction | 小さな丸い花心のまわりに花びらを四枚置き、横の二枚を上下の二枚より長くします。花びらは外へ向かって広がり、とがった肩を左右につくって一段くびれ、先をとがらせます。花びらの間を広く空け、それぞれに先の丸い長いしべを白く抜きます。 | Four petals stand round a small disc, the side pair longer than the upper and lower pair. Each petal widens to two sharp shoulders, steps in, and ends in a pointed tip. Leave wide openings between the petals and a long rounded stamen white in each. |
 | `oni-hanabishi` source, place | 右頁、三段目、右から二列目「おに花ひし」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, second column from the right: おに花ひし (measured, and drawn with compass and ruler) |
@@ -58,6 +55,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ura-hanabishi` name | 裏花菱 (うらはなびし) | Reverse flower lozenge |
 | `ura-hanabishi` construction | 四方花菱の花びらの奥に小さな花びらを並べ、手前の花びらの間からのぞかせます。 | The front four-way flower stands over a rear scalloped row that shows between its petals. |
 | `ura-hanabishi` source, place | 左頁、四段目、右から四列目「うら花びし」 | left page, fourth row, fourth column from the right: うら花びし |
+| `warabi-hanabishi` name | 蕨花菱 (わらびはなびし) | Bracken flower lozenge |
+| `warabi-hanabishi` construction | 丸い花心に横の二枚の花びらと縦の二つの蕨の巻きを合わせます。どちらの巻きも、二本の先が内へ丸まります。 | Two opposed flower petals and two open curls of bracken meet at a round heart. Both arms of each curl turn in at the tip. |
+| `warabi-hanabishi` source, place | 左頁、四段目、右から三列目「わらび花ひし」 | left page, fourth row, third column from the right: わらび花ひし |
 | `yotsume-hanabishi` name | 四つ目花菱 (よつめはなびし) | Four-eye flower lozenge |
 | `yotsume-hanabishi` construction | 細い斜めの十字をはさんで、とがった花びらを四枚置きます。それぞれの中の小さな白い目は、中心へ向かって細くなります。 | Four pointed petals meet around a narrow diagonal cross. A small white eye narrows toward the centre inside each petal. |
 | `yotsume-hanabishi` source, place | 左頁、三段目、右から四列目「四ッ目花びし」 | left page, third row, fourth column from the right: 四ッ目花びし |
@@ -73,9 +73,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-wari-hanabishi` name | 三つ割り花菱 (みつわりはなびし) | Three-part flower lozenge |
 | `mitsu-wari-hanabishi` construction | 細い丸い縁から広い花弁を三枚、内向きに置きます。花弁の両側には丸い張り出しがあり、中央には三方に分かれる空きが残ります。 | Three broad petals grow inward from a thin circular edge. Each has two scalloped shoulders, and the three groups leave a branched opening at the centre. |
 | `mitsu-wari-hanabishi` source, place | 右頁、二段目、右から一列目「三ッ割花びし」 | right page, second row, first column from the right: 三ッ割花びし |
-| `mitsu-wari-musubi-hanabishi` name | 三つ割り結び花菱 (みつわりむすびはなびし) | Three-part knotted flower lozenge |
-| `mitsu-wari-musubi-hanabishi` construction | 細い輪から三枚の花弁が内を向きます。花弁の間では空きのある結び目が輪につながります。 | Three petals face inward from a thin round rim. An open knotted loop joins the rim between each pair of petals. |
-| `mitsu-wari-musubi-hanabishi` source, place | 左頁、一段目、右から四列目「三ッワリむすび花びし」 | left page, first row, fourth column from the right: 三ッワリむすび花びし |
+| `mitsu-wari-warabi-hanabishi` name | 三つ割り蕨花菱 (みつわりわらびはなびし) | Three-part bracken flower lozenge |
+| `mitsu-wari-warabi-hanabishi` construction | 細い輪から三枚の花弁が内を向きます。花弁の間では先の開いた蕨の巻きが輪につながります。 | Three petals face inward from a thin round rim. An open curl of bracken joins the rim between each pair of petals. |
+| `mitsu-wari-warabi-hanabishi` source, place | 左頁、一段目、右から四列目「三ツわりわらび花びし」 | left page, first row, fourth column from the right: 三ツわりわらび花びし |
 | `mitsu-yose-hanabishi` name | 三つ寄せ花菱 (みつよせはなびし) | Three gathered flower lozenges |
 | `mitsu-yose-hanabishi` construction | 丸い中心のまわりに扇形の花を三つ置きます。それぞれの花弁を細い線で分け、根元に先のとがった小さな萼を置きます。 | Three fans of petals share a round centre. Thin lines separate the petals of each fan, and a small pointed collar sits at its root. |
 | `mitsu-yose-hanabishi` source, place | 左頁、二段目、右から四列目「三ッよせ花びし」 | left page, second row, fourth column from the right: 三ッよせ花びし |

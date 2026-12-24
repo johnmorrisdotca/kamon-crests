@@ -129,10 +129,10 @@ export function rokkakuChaNoMiBuild(c: Builder): void {
   const band = [curvedEdge, seg(shoulder, [70, 46]), seg([70, 46], neck)];
   for (const turn of [0, 120, 240]) {
     c.group(() => {
-      paint(c, [band], { k: 1, turn });
-      paint(c, [stem], { k: 1, turn });
-      paint(c, leaf, { k: 1, turn });
-      paint(c, [fruit], { k: 1, turn });
+      fillPart(c, "shuttlecock", [band], { k: 1, turn });
+      fillPart(c, "shuttlecock", [stem], { k: 1, turn });
+      fillPart(c, "shuttlecock", leaf, { k: 1, turn });
+      fillPart(c, "shuttlecock", [fruit], { k: 1, turn });
     });
   }
 }

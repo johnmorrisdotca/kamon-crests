@@ -29,9 +29,9 @@ export function ryoNoMokkoBuild(c: Builder): void {
 
   const places = [0, 120, 240].map((turn) => ({ k: 1, turn }));
   layerParts(c, () => {
-    fillPart(c, "quince-lobes", [disc(centre, band[0]), disc(centre, band[1])], { k: 1 });
-    for (const place of places) fillPart(c, "quince-lobes", [disc(onCircle(centre, heart[0], 30 * DEG), heart[1])], place);
-    for (const place of places) fillPart(c, "quince-lobes", cap, place, white);
-    for (const place of places) fillPart(c, "quince-lobes", leaf, place, white);
+    fillPart(c, "dragon", [disc(centre, band[0]), disc(centre, band[1])], { k: 1 });
+    for (const place of places) fillPart(c, "dragon", [disc(onCircle(centre, heart[0], 30 * DEG), heart[1])], place);
+    for (const place of places) fillPart(c, "dragon", cap, place, white);
+    for (const place of places) fillPart(c, "dragon", leaf, place, white);
   }, true);
 }

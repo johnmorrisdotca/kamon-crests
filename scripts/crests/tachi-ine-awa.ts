@@ -2,19 +2,19 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { tachiIneAwaBuild } from "./traced/tachi-ine-awa.ts";
 import { defineCrest } from "./util.ts";
 
-export const tachiIneAwa = defineCrest({
-  id: "tachi-ine-awa",
-  name: { en: "Standing rice and millet", ja: "立ち稲粟" },
-  reading: "たちいねあわ",
-  romaji: "tachi ine awa",
+export const tabaneAwa = defineCrest({
+  id: "tabane-awa",
+  name: { en: "Bundled millet", ja: "束ね粟" },
+  reading: "たばねあわ",
+  romaji: "tabane awa",
   frame: "none",
-  motifs: [{ motif: "rice", count: 1, arrangement: "single" }, { motif: "millet", count: 2, arrangement: "facing" }],
+  motifs: [{ motif: "millet", count: 2, arrangement: "facing" }],
   families: [],
-  aliases: ["たち稲粟"],
+  aliases: ["たはね粟"],
   source: {
     ...SHINSEN_MONCHO,
     frame: 35,
-    place: { en: "right page, second row, third column from the right: たち稲粟", ja: "右頁、二段目、右から三列目「たち稲粟」" },
+    place: { en: "right page, second row, third column from the right: たは祢粟", ja: "右頁、二段目、右から三列目「たは祢粟」" },
     read: "2026-12-23",
     vectorised: true,
   },

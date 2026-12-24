@@ -24,7 +24,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `choji-tsuru-bishi` name | 정향 덩굴 마름모 | 丁子蔓菱 (ちょうじつるびし) | Clove and vine lozenge |
 | `futowa-ni-choji-giri` name | 굵은 고리 안의 정향 오동 | 太輪に丁子桐 (ふとわにちょうじぎり) | Clove paulownia in a thick ring |
 | `maru-ni-mitsumori-choji` name | 원 안에 모은 정향 셋 | 丸に三つ盛り丁子 (まるにみつもりちょうじ) | Three gathered cloves in a ring |
-| `itowa-ni-choji-guruma` name | 실 고리 안의 정향 수레바퀴 | 糸輪に丁子車 (いとわにちょうじぐるま) | Clove wheel in a thread ring |
+| `itowa-ni-choji-giri` name | 실 고리 안의 정향 오동나무 | 糸輪に丁子桐 (いとわにちょうじぎり) | Clove paulownia in a thread ring |
 | `hidari-hitotsu-choji-tomoe` name | 왼쪽 정향 도모에 하나 | 左一つ丁子巴 (ひだりひとつちょうじともえ) | Left single clove comma |
 | `hidari-futatsu-choji-tomoe` name | 왼쪽 정향 도모에 둘 | 左二つ丁子巴 (ひだりふたつちょうじともえ) | Left pair of clove commas |
 | `kumiawase-futatsu-choji` name | 맞물린 정향 둘 | 組合せ二つ丁子 (くみあわせふたつちょうじ) | Two joined cloves |

@@ -10,18 +10,18 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanabishi-kuzushi` name | Losange fleuri dessiné librement | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
 | `kawari-hanabishi-kuzushi` name | Losange fleuri dessiné librement, variante | 変わり花菱崩し (かわりはなびしくずし) | Variant freely drawn flower lozenge |
 | `maru-ni-kikko-ni-hanabishi` name | Losange fleuri dans un hexagone, dans un cercle | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
-| `musubi-hanabishi` name | Losange fleuri noué | 結び花菱 (むすびはなびし) | Knotted flower lozenge |
 | `oni-hanabishi` name | Losange fleuri rude | 鬼花菱 (おにはなびし) | Rough flower lozenge |
 | `shiho-hanabishi` name | Losange fleuri à quatre côtés | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
 | `shiho-tsuru-hanabishi` name | Losange fleuri à quatre côtés et vrilles | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
 | `tsuru-hanabishi` name | Losange fleuri à vrilles | 蔓花菱 (つるはなびし) | Vine flower lozenge |
 | `ura-hanabishi` name | Losange fleuri vu de revers | 裏花菱 (うらはなびし) | Reverse flower lozenge |
+| `warabi-hanabishi` name | Losange fleuri à crosses de fougère | 蕨花菱 (わらびはなびし) | Bracken flower lozenge |
 | `yotsume-hanabishi` name | Losange fleuri à quatre yeux | 四つ目花菱 (よつめはなびし) | Four-eye flower lozenge |
 | `chu-kage-hanabishi-kuzushi` name | Losange fleuri dessiné librement, en contour moyen | 中陰花菱崩し (ちゅうかげはなびしくずし) | Freely drawn flower lozenge in medium shadow |
 | `futokage-hanabishi` name | Losange fleuri en contour épais | 太陰花菱 (ふとかげはなびし) | Flower lozenge in broad shadow outline |
 | `mitsu-hanabishi` name | Trois losanges fleuris | 三つ花菱 (みつはなびし) | Three flower lozenges |
 | `mitsu-wari-hanabishi` name | Losange fleuri divisé en trois | 三つ割り花菱 (みつわりはなびし) | Three-part flower lozenge |
-| `mitsu-wari-musubi-hanabishi` name | Losange fleuri noué divisé en trois | 三つ割り結び花菱 (みつわりむすびはなびし) | Three-part knotted flower lozenge |
+| `mitsu-wari-warabi-hanabishi` name | Losange fleuri à crosses de fougère divisé en trois | 三つ割り蕨花菱 (みつわりわらびはなびし) | Three-part bracken flower lozenge |
 | `mitsu-yose-hanabishi` name | Trois losanges fleuris réunis | 三つ寄せ花菱 (みつよせはなびし) | Three gathered flower lozenges |
 | `sumi-tate-wari-yotsu-hanabishi` name | Quatre losanges fleuris divisés, posés sur la pointe | 隅立て割り四花菱 (すみたてわりよつはなびし) | Corner-up four split flower lozenges |
 | `hanabishi-fusen-ryo` name | Losange fleuri à bordure flottante | 花菱浮線綾 (はなびしふせんりょう) | Flower lozenge with a floating figured border |

@@ -15,8 +15,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futowa-ni-tsuru-katabami` name | 굵은 고리 안의 덩굴괭이밥 | 太輪に蔓片喰 (ふとわにつるかたばみ) | Vine wood sorrel in a thick ring |
 | `futowa-ni-tsuru-katabami` description | 문장집의 굵은 고리 안에 가는 곡선 여섯 개가 있습니다. 흰 틈을 사이에 둔 세 쌍은 각각 좌우 대칭입니다. | 紋帳の太い輪の内に細い巻きを六つ置きます。左右対称の巻きを三組作り、間を白くあけます。 | Six narrow curls sit inside the print’s heavy ring. The curls mirror in three pairs with white between them. |
 | `ken-katabami` name | 검 괭이밥 | 剣片喰 (けんかたばみ) | Sword wood sorrel |
-| `maru-ni-hanare-ken-katabami` name | 원 안의 떨어진 검 괭이밥 | 丸に離れ剣片喰 (まるにはなれけんかたばみ) | Separated sword wood sorrel in a circle |
-| `maru-ni-hanare-ken-katabami` description | 넓은 칼날 세 개와 하트 모양 잎 세 장이 번갈아 놓입니다. | 幅広い剣とハート形の葉を三つずつ交互に並べます。 | Three broad blades alternate with three heart-shaped leaves. |
+| `maru-ni-jakushu-katabami` name | 원 안의 와카사 괭이밥 | 丸に若州片喰 (まるにじゃくしゅうかたばみ) | Wakasa wood sorrel in a circle |
+| `maru-ni-jakushu-katabami` description | 넓은 칼날 세 개와 하트 모양 잎 세 장이 번갈아 놓입니다. | 幅広い剣とハート形の葉を三つずつ交互に並べます。 | Three broad blades alternate with three heart-shaped leaves. |
 | `maru-ni-ken-katabami` name | 원 안의 검 괭이밥 | 丸に剣片喰 (まるにけんかたばみ) | Sword wood sorrel in a circle |
 | `kokumochi-katabami` name | 검은 원 위의 괭이밥 | 石持ち片喰 (こくもちかたばみ) | Wood sorrel on a black disc |
 | `sakai-katabami` name | 사카이 괭이밥 | 酒井片喰 (さかいかたばみ) | Sakai wood sorrel |

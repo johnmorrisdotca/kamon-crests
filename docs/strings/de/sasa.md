@@ -24,6 +24,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kamei-zasa` name | Kamei-Zwergbambus | 亀井笹 (かめいざさ) | Kamei bamboo grass |
 | `maru-ni-kiri-take-zasa` name | Geschnittener Bambus und Zwergbambus im Kreis | 丸に切竹笹 (まるにきりたけざさ) | Cut bamboo and bamboo grass in a circle |
 | `uesugi-zasa` name | Uesugi-Zwergbambus | 上杉笹 (うえすぎざさ) | Uesugi bamboo grass |
-| `yonezu-zasa` name | Yonezu-Zwergbambus | 米津笹 (よねづざさ) | Yonezu bamboo grass |
+| `yonezawa-zasa` name | Yonezawa-Zwergbambus | 米沢笹 (よねざわざさ) | Yonezawa bamboo grass |
 | `yoshida-zasa` name | Yoshida-Zwergbambus | 吉田笹 (よしだざさ) | Yoshida bamboo grass |
 | `kiri-take-zasa` name | Geschnittener Bambus und Zwergbambus | 切竹笹 (きりたけざさ) | Cut bamboo and bamboo grass |

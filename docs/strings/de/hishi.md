@@ -10,7 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `dai-hishi` name | Gekerbte Raute | だい菱 (だいひし) | Notched lozenge |
 | `i-no-ji-bishi` name | Raute mit dem Zeichen イ | イの字菱 (いのじびし) | Lozenge of the character イ |
 | `kage-matsukawa-bishi` name | Kiefernrindenraute in Umrissform | 陰松皮菱 (かげまつかわびし) | Pine-bark lozenge in outline |
-| `sandan-matsukawa-bishi` name | Dreistufige Kiefernrindenraute | 三段松皮菱 (さんだんまつかわびし) | Three-tier pine-bark lozenge |
+| `mizoguchi-bishi` name | Mizoguchi-Raute | 溝口菱 (みぞぐちびし) | Mizoguchi lozenge |
 | `matsukawa-bishi` name | Kiefernrindenraute | 松皮菱 (まつかわびし) | Pine-bark lozenge |
 | `mitsu-matsukawa-bishi-solid` name | Drei Kiefernrindenrauten als Würfel | 三つ松皮菱（立体） (みつまつかわびし) | Three pine-bark lozenges in a cube |
 | `uke-bishi` name | Raute in vier Haken | うけ菱 (うけびし) | Lozenge in four hooks |
@@ -32,4 +32,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-ishi` name | Fünf Steine | 五つ石 (いつついし) | Five stones |
 | `tsunagi-bishi` name | Verbundene Rauten | 繋ぎ菱 (つなぎびし) | Linked lozenges |
 | `itowa-ni-mitsu-sangai-bishi` name | Drei gefaltete dreistufige Rauten im Fadenring | 糸輪に三つ三階菱 (いとわにみつさんがいびし) | Three folded three-tier lozenges in a thread ring |
-| `saizuchi-bishi` name | Holzhammer-Raute mit Blüte | 才槌菱 (さいづちびし) | Mallet lozenge with a flower |
+| `saiwai-bishi` name | Glücksraute | 幸菱 (さいわいびし) | Good-fortune lozenge |

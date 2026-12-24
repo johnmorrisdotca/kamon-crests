@@ -22,15 +22,15 @@ export function kawariYotsuAwaBuild(c: Builder): void {
   c.guideCircle(C0, R);
   const head = HEAD.map(parsePath);
   c.group(() => {
-    for (const shape of head) c.fill("millet", shape, "evenodd");
+    for (const shape of head) c.fill("net", shape, "evenodd");
   });
   c.group(() => {
-    for (const shape of head) c.fill("millet", shape.mirror(), "evenodd");
+    for (const shape of head) c.fill("net", shape.mirror(), "evenodd");
   });
   c.group(() => {
-    for (const shape of head) c.fill("millet", shape.rotate(180), "evenodd");
+    for (const shape of head) c.fill("net", shape.rotate(180), "evenodd");
   });
   c.group(() => {
-    for (const shape of head) c.fill("millet", shape.rotate(180).mirror(), "evenodd");
+    for (const shape of head) c.fill("net", shape.rotate(180).mirror(), "evenodd");
   });
 }

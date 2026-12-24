@@ -60,6 +60,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-sagari-fuji` construction | 下がり藤を縮めて、直径の約10分の1の太さの輪の中に、狭く均一な隙間を残して収めます。 | The hanging wisteria scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it. |
 | `maru-ni-sagari-fuji` source, place | 右頁、四段目、右から二列目「下り藤」 | right page, fourth row, second column counted from the right: 下り藤 |
 | `maru-ni-sagari-fuji` family | 藤原 (ふじわら) | Fujiwara |
+| `fuji-wa` name | 藤輪 (ふじわ) | Wisteria ring |
+| `fuji-wa` construction | 中央に細い輪を打ち、その両側に丸みを帯びた斜めの藤の葉を十六枚ずつ配します。葉の間を細く白く残し、外の葉は外へ、内の葉は中央の空きへ向けます。 | Strike the narrow central strip. Set sixteen slanted, rounded wisteria leaves on each side, with white breaks between them. The outer caps face out and the inner caps face the opening. |
+| `fuji-wa` source, place | 左頁、四段目、右から二列目「ふじ輪」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, second column from the right: ふじ輪 (measured, and drawn with compass and ruler) |
 | `katate-fuji` name | 片手藤 (かたてふじ) | One-hand wisteria |
 | `katate-fuji` construction | 三枚の葉を下に置き、一本の花軸を巻いて囲みます。軸の両側に、小花が巻きに沿って並びます。 | One flower stalk curls around three low leaves. Small florets on either side of the stalk follow the twist. |
 | `katate-fuji` note | 小花の仕切りと茎のそばは、境目がはっきりするように白を少し広げました。版の紋名の中の仮名ははっきり読めません。 | The flower divisions and the gaps at the stem are opened slightly for a single clear edge. The exact middle kana of the caption remains uncertain. |
@@ -112,9 +115,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-fuji-domoe` construction | 丸い中心と横向きの二枚の葉を、二本の茎が巻いて囲みます。細い茎の両側に幅の広い小花が並びます。 | Two stems curl around a round hub and two horizontal leaves. The narrow stems run between rows of broad florets. |
 | `futatsu-fuji-domoe` note | 版の二組の花房を、半回転でぴたりと重なるようにそろえました。小花の間は版の約4〜7画素幅で曲線に沿って白く抜き、中心と茎の近くではすき間を広げました。 | The two printed halves repeat by an exact half turn. The curved cuts between petals are about four to seven print pixels wide, with more space near the hub and stems. |
 | `futatsu-fuji-domoe` source, place | 右頁、二段目、右から四列目「二ッふぢともゑ」 | right page, second row, fourth column from the right: 二ッふぢともゑ |
-| `musubi-fuji` name | 結び藤 (むすびふじ) | Knotted wisteria |
-| `musubi-fuji` construction | 向かい合う二房の藤を丸く並べます。それぞれの茎を編み合わせ、先端を短く巻きます。 | Two opposing wisteria sprays form a round shape. Their paired stalks interlace and end in short curls. |
-| `musubi-fuji` source, place | 右頁、四段目、右から四列目「むすびふぢ」 | right page, fourth row, fourth column from the right: むすびふぢ |
+| `mukai-fuji` name | 向かい藤 (むかいふじ) | Facing wisteria |
+| `mukai-fuji` construction | 向かい合う二房の藤を丸く並べます。それぞれの茎を編み合わせ、先端を短く巻きます。 | Two opposing wisteria sprays form a round shape. Their paired stalks interlace and end in short curls. |
+| `mukai-fuji` source, place | 右頁、四段目、右から四列目「むかひふぢ」 | right page, fourth row, fourth column from the right: むかひふぢ |
 | `yatsu-fuji` name | 八つ藤 (やつふじ) | Eight wisteria sprays |
 | `yatsu-fuji` construction | 丸みのある小花をつけた、対になった八つの花房が、四弁の花を囲みます。丸い中心から細い筋を八本白く抜きます。 | Eight paired sprays with plump florets turn around the four-petalled flower. Eight fine rays are cut from its heart. |
 | `yatsu-fuji` source, place | 右頁、三段目、右から二列目「八ッ藤」 | right page, third row, second column from the right: 八ッ藤 |

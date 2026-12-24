@@ -10,5 +10,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-suhama` name | 꽃 스하마 | 花州浜 (はなすはま) | Flower sandbar tray |
 | `hanagata-suhama` name | 꽃 모양 스하마 | 花形州浜 (はながたすはま) | Flower-shaped sandbar tray |
 | `oboro-suhama` name | 흐릿한 스하마 | 朧洲浜 (おぼろすはま) | Soft sandbar tray |
-| `suhama-kirikuchi` name | 스하마의 단면 | 州浜切り口 (すはまきりくち) | Cut face of a sandbar tray |
+| `tsuru-suhama` name | 덩굴 스하마 | 蔓州浜 (つるすはま) | Vine sandbar |
 | `maru-ni-suhama` name | 원 안의 스하마 | 丸に州浜 (まるにすはま) | Sandbar tray in a circle |

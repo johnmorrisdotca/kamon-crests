@@ -14,6 +14,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-momiji` name | Ahornblatt im Kreis | 丸に紅葉 (まるにもみじ) | Maple leaf in a circle |
 | `chigai-momiji` name | Gekreuzte Ahornblätter | 違い紅葉 (ちがいもみじ) | Crossed maple leaves |
 | `itowa-ni-mitsu-momiji` name | Drei Ahornblätter im Fadenring | 糸輪に三つ紅葉 (いとわにみつもみじ) | Three maple leaves in a thread ring |
-| `maru-ni-mitsu-momiji` name | Drei Ahornblätter am Stamm im Kreis | 丸に三つ紅葉 (まるにみつもみじ) | Three maple leaves on a trunk in a circle |
+| `maru-ni-tachi-momiji` name | Stehender Ahorn im Kreis | 丸に立ち紅葉 (まるにたちもみじ) | Standing maple in a circle |
 | `kaede-kiri` name | Ahorn in Paulownienform | 楓桐 (かえできり) | Maple paulownia |
 | `tatsutagawa` name | Ahorn am Tatsuta-Fluss | 立田川 (たつたがわ) | Tatsuta River maple |

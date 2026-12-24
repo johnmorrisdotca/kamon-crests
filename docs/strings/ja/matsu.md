@@ -18,18 +18,18 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `matsuba-chichirin` name | 松葉ちちりん (まつばちちりん) | Pine needles and pine cone |
 | `matsuba-chichirin` construction | 先の尖ったうろこを段に並べ、上の段を下の段の後ろに半分ずつずらして重ね、卵形の松かさを作ります。うろこの間は白い線で分け、左側を返して右側にします。下に曲がった枝を、後ろの左右に細い松葉を置きます。 | Stack rows of pointed scales, each row half a step from the one below and behind it, into an egg-shaped cone, with a white line round every scale. Mirror its left side for the right. Set the bent branch below and the slim needles behind on both sides. |
 | `matsuba-chichirin` source, place | 右頁、三段目、右から一列目「まつ葉ちゝりん」 | right page, third row, first column from the right: まつ葉ちゝりん |
-| `mitsu-kuromatsu` name | 三つ黒松 (みつくろまつ) | Three black pines |
-| `mitsu-kuromatsu` construction | 三つの楕円形の松葉を中心のまわりに配します。小さな白い目を三つ残した丸い根元から、三十本の松葉を定規で伸ばします。 | Three oval sprays turn about the centre. Thirty ruled needles leave each round hub, which has three small paper eyes. |
-| `mitsu-kuromatsu` source, place | 左頁、二段目、右から四列目「三ッくろ松」 | left page, second row, fourth column from the right: 三ッくろ松 |
+| `mitsu-karamatsu` name | 三つ唐松 (みつからまつ) | Three larches |
+| `mitsu-karamatsu` construction | 唐松の葉の楕円形の束を三つ、中心のまわりに配します。小さな白い点を三つ残した丸い根元から、それぞれ三十本の葉を定規で引きます。 | Three oval larch sprays turn about the centre. Thirty ruled needles leave each round hub, which has three small paper eyes. |
+| `mitsu-karamatsu` source, place | 左頁、二段目、右から四列目「三ツから松」 | left page, second row, fourth column from the right: 三ツから松 |
 | `mitsu-matsuba` name | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba` construction | 付け根が広がった、長く曲がる松葉を三本、同じ中心のまわりに回します。 | Three long curved needles with flared ends turn about the same centre. |
 | `mitsu-matsuba` source, place | 右頁、一段目、右から二列目「三ッまつば」 | right page, first row, second column from the right: 三ッまつば |
 | `mitsu-matsuba-matsukasa` name | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
 | `mitsu-matsuba-matsukasa` construction | うろこのある松笠三つを小さな節でつなぎます。曲がった松葉を二本ずつまわりに回し、円周につなぎます。 | Three scaled pine cones share a small joint. Pairs of curved needles turn around them and meet the circular boundary. |
 | `mitsu-matsuba-matsukasa` source, place | 右頁、四段目、右から一列目「三ッ松葉まつかさ」 | right page, fourth row, first column from the right: 三ッ松葉まつかさ |
-| `mitsu-wari-kuro-matsu` name | 三つ割り黒松 (みつわりくろまつ) | Three divided black pines |
-| `mitsu-wari-kuro-matsu` construction | 密に並ぶまっすぐな松葉の扇を三つ、丸い場に広げます。扇ごとの根元に白い小さな節を三つ残します。 | Three dense fans of straight pine needles cover the round field. Three small white joints stand at the base of each fan. |
-| `mitsu-wari-kuro-matsu` source, place | 左頁、三段目、右から四列目「三ッワリくろまつ」 | left page, third row, fourth column from the right: 三ッワリくろまつ |
+| `mitsu-wari-karamatsu` name | 三つ割り唐松 (みつわりからまつ) | Three-part larch |
+| `mitsu-wari-karamatsu` construction | 密に並ぶまっすぐな唐松の葉の扇を三つ、丸い面いっぱいに広げます。扇ごとの根元に白い小さな節を三つ残します。 | Three dense fans of straight larch needles cover the round field. Three small white joints stand at the base of each fan. |
+| `mitsu-wari-karamatsu` source, place | 左頁、三段目、右から四列目「三ツわりから松」 | left page, third row, fourth column from the right: 三ツわりから松 |
 | `mitsuwari-wakamatsu` name | 三つ割り若松 (みつわりわかまつ) | Three divided young pines |
 | `mitsuwari-wakamatsu` construction | 同じ形の若い松の枝三本が、円の三分の一ずつを受け持って、縁に沿って順に並びます。枝は根もと近くがいちばん太く、先へ行くほど細くなり、先の下に芽が一つ付きます。枝からは短い枝と長い枝が一本ずつ分かれて中央へ傾き、両側に松葉、先に芽が三つ付きます。太い枝の内側にも松葉が並びます。松葉の列が出会う所では、後ろの列を白い線一本分手前で止めます。残りの二本は、最初の枝を正確に三分の一回転ずつ回したものです。 | Three equal young pine boughs follow one another round the rim, each a third of the circle. A bough is thickest near its foot and thins to its tip, where one bud lies under it. A short branch and a longer one leave it and lean in to the middle, with needles on both sides and three buds at the tip, and more needles stand along the inside of the bough. Where two banks of needles meet, the one behind stops a white line short. The other two boughs are exact third turns of the first. |
 | `mitsuwari-wakamatsu` source, place | 左頁、一段目、右から三列目「三わり若まつ」 | left page, first row, third column from the right: 三わり若まつ |
@@ -59,9 +59,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `korin-sangai-matsu` construction | 丸みのあるやわらかな葉の段を三つ、少しずつずらして重ねます。どの段も下の段の上に重なり、段の下には枝が少しのぞきます。段の中の小さな松葉のしるしは白く残します。下の太い幹は根元へ向かって広がり、上のほうに樹皮の巻き、根元に弓形の根が二つあります。輪郭は紋帳の曲線のままで、紋帳の線としるしはすべて白く残します。 | Three soft, rounded crowns are stacked a little out of line, each lying over the one below, with a short piece of branch showing under each. The small needle marks inside the crowns are left white. The broad trunk below widens to its foot, with bark curls near its top and two arched roots at its foot. The outlines keep the cell's curves, and every printed line and mark is left white. |
 | `korin-sangai-matsu` note | 紋帳では幹がます目のふちに届いているので、根元はそのふちでまっすぐに終わります。 | The print's trunk runs into the edge of its cell, so the foot here ends in a straight line at that edge. |
 | `korin-sangai-matsu` source, place | 右頁、二段目、右から一列目「光琳三がい松」 | right page, second row, first column from the right: 光琳三がい松 |
-| `kuro-matsu` name | 黒松 (くろまつ) | Black pine |
-| `kuro-matsu` construction | 丸い刻みのある松の冠と弧の枝を、まっすぐ並ぶ幹の上に置きます。 | A scalloped pine canopy and curved branch stand above a row of straight trunks. |
-| `kuro-matsu` source, place | 左頁、一段目、右から二列目「くろ松」 | left page, first row, second column from the right: くろ松 |
+| `kushi-matsu` name | 櫛松 (くしまつ) | Comb pine |
+| `kushi-matsu` construction | 丸い刻みのある松の冠と弧の帯を、まっすぐ並ぶ櫛の歯の上に置きます。 | A scalloped pine canopy and curved band stand above a row of straight comb teeth. |
+| `kushi-matsu` source, place | 左頁、一段目、右から二列目「くし松」 | left page, first row, second column from the right: くし松 |
 | `maru-ni-hitotsu-matsuba` name | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
 | `maru-ni-hitotsu-matsuba` construction | 折った松葉が水平の軸を横切り、右下の輪まで続きます。左には広がった付け根を置きます。 | A folded pine needle crosses a level shaft and continues to the lower-right ring. A flared foot sits at the left. |
 | `maru-ni-hitotsu-matsuba` source, place | 右頁、四段目、右から二列目「丸ニ一ッまつ葉」 | right page, fourth row, second column from the right: 丸ニ一ッまつ葉 |

@@ -10,15 +10,15 @@ import { flowingSnow, harukazeSnow, iceSnow, iwakazeSnow, kumoSnow, mountainSnow
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
-export const hanagurumaYukiwa = defineCrest({
-  id: "hanaguruma-yukiwa",
-  name: { en: "Flower wheel snow ring", ja: "花車雪輪" },
-  reading: "はなぐるまゆきわ",
-  romaji: "hanaguruma yukiwa",
+export const hanagataYukiwa = defineCrest({
+  id: "hanagata-yukiwa",
+  name: { en: "Flower-shaped snow ring", ja: "花形雪輪" },
+  reading: "はながたゆきわ",
+  romaji: "hanagata yukiwa",
   frame: "none",
   motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
   families: [],
-  source: cell(41, "left page, second row, first column from the right: 花ぐるまゆきわ", "左頁、二段目、右から一列目「花ぐるまゆきわ」"),
+  source: cell(41, "left page, second row, first column from the right: 花がたゆきわ", "左頁、二段目、右から一列目「花がたゆきわ」"),
   measured: "In the 1892 cell the wheel spans about three fifths of the outer diameter. The small central disc spans about a sixth. Six broad crowns, each with three rounded bumps and a rounded opening, meet the rim along a short arc. The drawing uses outer and inner wheel radii of 59 and 51.5, and six matching petals at exact sixth-turns. The opened slot is 7.5 units wide.",
   construction: {
     en: "Strike two circles for the rim and set a round hub in the open middle. Seat a broad petal on the outer arc, overlapping the rim by one unit. Its three rounded bumps join along tangents and a round-ended aperture points outward from the foot. Turn the same petal at exact sixths of the circle.",
@@ -99,20 +99,25 @@ export const nagareYukiwa = defineCrest({
   build: flowingSnow,
 });
 
-export const kumoNoYukiwa = defineCrest({
-  id: "kumo-no-yukiwa",
-  name: { en: "Striped snow ring", ja: "くもの雪輪" },
-  reading: "くものゆきわ",
-  romaji: "kumo no yukiwa",
+export const kumazasaNoYukiwa = defineCrest({
+  id: "kumazasa-no-yukiwa",
+  name: { en: "Bear bamboo-grass snow ring", ja: "熊笹の雪輪" },
+  reading: "くまざさのゆきわ",
+  romaji: "kumazasa no yukiwa",
   frame: "none",
-  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }, { motif: "bamboo-grass", count: 3, arrangement: "radial" }],
   families: [],
-  source: cell(41, "left page, row 4, first column from the right: くものゆきワ", "左頁、四段目、右から一列目「くものゆきワ」"),
+  aliases: ["くまさのゆきわ"],
+  source: cell(41, "left page, row 4, first column from the right: くまさのゆきわ", "左頁、四段目、右から一列目「くまさのゆきわ」"),
   measured:
     "The print has three equal sectors in a circle about 310 pixels across, with about nineteen parallel hatches to a sector and a three-leaf cluster on the end of each of the three dividing rays. The drawing takes a spacing of 7.5 and a line weight of 3.2, with each ray ending 70 from the middle at a cluster of narrow lenses.",
   construction: {
-    en: "Three straight rays divide the circle into thirds. Parallel bands run from the sloping edges of each sector to the outer circle. At the end of each ray stand three narrow compass lenses, with the middle one on the ray.",
-    ja: "まっすぐな三本の線で円を三等分します。それぞれの区画の斜めの辺から外円まで、平行な帯を並べます。三本の線の先には細いレンズ形を三つずつ置き、真ん中のレンズ形を線の上にそろえます。",
+    en: "Three straight rays divide the circle into thirds. Parallel bands run from the sloping edges of each sector to the outer circle. At the end of each ray stand three narrow bamboo-grass leaves drawn as compass lenses, with the middle one on the ray.",
+    ja: "まっすぐな三本の線で円を三等分します。それぞれの区画の斜めの辺から外円まで、平行な帯を並べます。三本の線の先にはレンズ形の細い熊笹の葉を三枚ずつ置き、真ん中のレンズ形を線の上にそろえます。",
+  },
+  note: {
+    en: "Two or three letters of the label run together. We read them as くまさ, for 熊笹 (kumazasa, a bamboo grass), as the small leaves look like bamboo grass, but we are not certain.",
+    ja: "紋帳の名前は二、三字が続いていて読みにくくなっています。小さな葉が笹に見えるので「くまさ」、つまり熊笹（くまざさ）と読みましたが、確かではありません。",
   },
   build: kumoSnow,
 });
@@ -190,16 +195,16 @@ export const itsutsuYukiwa = defineCrest({
   build: itsutsuYukiwaBuild,
 });
 
-export const koriNoYukiwa = defineCrest({
-  id: "kori-no-yukiwa",
-  name: { en: "Ice snow ring", ja: "氷の雪輪" },
-  reading: "こおりのゆきわ",
-  romaji: "kōri no yukiwa",
+export const mizuNoYukiwa = defineCrest({
+  id: "mizu-no-yukiwa",
+  name: { en: "Water snow ring", ja: "水の雪輪" },
+  reading: "みずのゆきわ",
+  romaji: "mizu no yukiwa",
   frame: "none",
   motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["氷のゆきワ"],
-  source: cell(41, "left page, third row, second column from the right: 氷のゆきワ", "左頁、三段目、右から二列目「氷のゆきワ」"),
+  aliases: ["水のゆきわ"],
+  source: cell(41, "left page, third row, second column from the right: 水のゆきわ", "左頁、三段目、右から二列目「水のゆきわ」"),
   measured:
     "The cell is a plain outline with six points, one of them upright, and six hollow sides. The points stand 151 to 158 pixels from the middle, 155 on average, and within about two degrees of exact sixths of a turn. The middle of a side stands 111 to 122 pixels out, 0.71 to 0.78 of the reach of the points and 0.74 on average. The drawing puts the six points on the layout circle and takes each side from a circle of the same radius, which brings the middle of a side to 0.73 of the reach. The printed sides differ from one another by more than that; ours are all the same.",
   construction: {
@@ -228,16 +233,16 @@ export const chuwaKirikomi = defineCrest({
   build: chuwaKirikomiBuild,
 });
 
-export const koriYukiwa = defineCrest({
-  id: "kori-yukiwa",
-  name: { en: "Layered ice snow ring", ja: "氷雪輪" },
-  reading: "こおりゆきわ",
-  romaji: "kōri yukiwa",
+export const komoriYukiwa = defineCrest({
+  id: "komori-yukiwa",
+  name: { en: "Enclosed snow ring", ja: "籠もり雪輪" },
+  reading: "こもりゆきわ",
+  romaji: "komori yukiwa",
   frame: "none",
   motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["こほりゆきワ"],
-  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "left page, fourth row, fourth column from the right: こほりゆきワ", ja: "左頁、四段目、右から四列目「こほりゆきワ」" }, read: "2026-12-22", measured: true },
+  aliases: ["こもりゆきわ"],
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "left page, fourth row, fourth column from the right: こもりゆきわ", ja: "左頁、四段目、右から四列目「こもりゆきわ」" }, read: "2026-12-22", measured: true },
   measured:
     "From the cell, with the points of the teeth taken as 96 units from the middle (1.74 pixels to a unit). The cell is printed in outline and is read as the package reads its outline cells: every piece black and the printed lines white lines. The six teeth point 94 to 97 out, on the lines halfway between the petals, and leave the outline 80 to 88 out and 6.5 to 10 degrees either side of their own line (ours 83.9 out at 8.6 degrees); between a tooth and a petal's tip the outline runs nearly straight. The six outer petals' tips stand 86 to 90.5 out (ours 88) and neighbouring petals meet on the round line inside them; each side bows 4.8 to 7 out from its chord of about 51 (ours 5.7, an arc of width 60). The round line inside them is 47.6 to 54 out (ours 50), and the six petals inside it meet 25 to 34 out, on the next round line, which is 28.5 to 30 out (ours 29); their sides bow 2.3 to 3 (ours 3.2, an arc of width 34). The star in the middle has its points on that line, 25 to 29 out, and its notches 11 to 14.5 out (ours 12); its sides are nearly straight (ours bow 1, an arc of width 50). The printed lines are about 1.5 wide; our white lines are 2. The print is squeezed against the cell's left border, its middle petals stand up to 12 degrees off their sixths and two of them are blunt where their sides reach the round line a little apart; ours are exact sixths, every petal comes to a point as the outer ones do, and the three round figures share one centre.",
   construction: {

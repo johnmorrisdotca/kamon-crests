@@ -26,15 +26,15 @@ export const itsutsuKikyoGumi = defineCrest({
   build: itsutsuKikyoGumiBuild,
 });
 
-export const mutsuMusubiKikyo = defineCrest({
-  id: "mutsu-musubi-kikyo",
-  name: { en: "Six knotted balloon flowers", ja: "六つ結び桔梗" },
-  reading: "むつむすびききょう",
-  romaji: "mutsu musubi kikyō",
+export const mutsuMusubiKikko = defineCrest({
+  id: "mutsu-musubi-kikko",
+  name: { en: "Six knotted tortoise shells", ja: "六つ結び亀甲" },
+  reading: "むつむすびきっこう",
+  romaji: "mutsu musubi kikkō",
   frame: "none",
-  motifs: [{ motif: "bellflower", count: 6, arrangement: "radial" }],
+  motifs: [{ motif: "tortoise-shell", count: 6, arrangement: "radial" }],
   families: [],
-  aliases: ["六ッ結びききやう"],
+  aliases: ["六ツ結びきつかう"],
   construction: {
     en: "Three pointed bands cross in turn, with six ends arranged around the centre. Each band is ruled between two pairs of parallel sides and two angled ends. At the crossings, narrow white gaps separate the band above from the band below. The open centre has six points.",
     ja: "先のとがった帯を三本交互にくぐらせ、六つの先を中心のまわりに並べます。各帯は、二組の平行な直線と両端の斜めの直線で囲みます。交わりでは、上と下の帯を細い白いすき間で分けます。中央の空きは六つの先を持ちます。",
@@ -43,7 +43,7 @@ export const mutsuMusubiKikyo = defineCrest({
   source: {
     ...SHINSEN_MONCHO,
     frame: 40,
-    place: { en: "left page, fourth row, fourth column from the right: 六ッ結びききやう", ja: "左頁、四段目、右から四列目「六ッ結びききやう」" },
+    place: { en: "left page, fourth row, fourth column from the right: 六ツ結びきつかう", ja: "左頁、四段目、右から四列目「六ツ結びきつかう」" },
     read: "2026-11-26",
     measured: true,
   },

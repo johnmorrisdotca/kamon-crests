@@ -164,15 +164,15 @@ export const mitsuwariNanten = defineCrest({
   build: mitsuwariNantenBuild,
 });
 
-export const musubiNanten = defineCrest({
-  id: "musubi-nanten",
-  name: { en: "Knotted nandina", ja: "結び南天" },
-  reading: "むすびなんてん",
-  romaji: "musubi nanten",
+export const mukoNanten = defineCrest({
+  id: "muko-nanten",
+  name: { en: "Nandina seen from the front", ja: "向こう南天" },
+  reading: "むこうなんてん",
+  romaji: "mukō nanten",
   frame: "none",
   motifs: [{ motif: "nanten", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["むすび南天"],
+  aliases: ["むかふ南天"],
   construction: {
     en: "Four leaves lie along a circle, tied by a node at the top and a node at the bottom, their tips meeting at the left and the right. A stem with seven berries hangs from the top node. From the bottom node rise one upright veined leaf and, on each side of it, a stem with seven berries, the last one larger.",
     ja: "円に沿う四枚の葉を、上と下の節で結び、葉先を左右で合わせます。上の節からは七つの実の枝が一本下がります。下の節からは、葉脈のあるまっすぐな葉が一枚と、その左右に七つの実の枝が一本ずつ立ち、枝先の実だけを大きくします。",
@@ -182,7 +182,7 @@ export const musubiNanten = defineCrest({
     ja: "図から読んだもの：節、円に沿う葉の深さと葉脈の位置、まっすぐな葉の長さと幅、三本の枝の長さ、小枝が枝から出る位置、実の位置、小さい実と大きい実の大きさ。そろえたもの：円に沿う四枚の葉は同じ形です（図では下の二枚が少し細い）。下がる枝は真ん中の線に置き（図では6左）、左右を同じにしました。立つ二本の枝は、図の二本の平均を左右対称にしたものです。描くために決めたもの：白い線と、部品のまわりの白は、どれもこのパッケージの線の幅（1.15）です。枝の太さ（2.6から1.5）と小枝の太さ（1.9から1.4）、枝や小枝が実や節に入る長さ、円に沿う葉の葉脈を葉先の8手前で止めることは、描くために決めました。実には、南天紋に共通の丸い実の形と、その光の線を使いました。",
   },
   measured: "Frame 23 gives nodes about 19 units in radius on a circle of 96. The rim leaves are about 34 units deep at their middle, with a vein half way; the cell's lower leaves are a few units narrower than its upper ones, and all four are drawn the same. The upright leaf is about 80 units long and 27 wide. Berries are about 6 units in radius, the last berry of each rising spray about 8.5. The cell's hanging stem stands 6 units left of the middle and its two rising sprays differ by a few units; the hanging spray is drawn on the middle line and the rising sprays as mirror images, from the mean of the two.",
-  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, fourth row, third column from the right: むすび南天", ja: "左頁、四段目、右から三列目「むすび南天」" }, read: "2026-12-22", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, fourth row, third column from the right: むかふ南天", ja: "左頁、四段目、右から三列目「むかふ南天」" }, read: "2026-12-22", measured: true },
   placementBuild: { module: new URL("./drawn/musubi-nanten.ts", import.meta.url), export: "musubiNantenBuild" },
   build: musubiNantenBuild,
 });

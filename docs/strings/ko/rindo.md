@@ -15,8 +15,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-mitsu-wari-rindo` name | 실 고리 안의 삼등분한 용담 | 糸輪に三つ割り竜胆 (いとわにみつわりりんどう) | Three-part gentian in a thread ring |
 | `mitsuba-rindo` name | 세 잎 용담 | 三つ葉竜胆 (みつばりんどう) | Three-leaf gentian |
 | `itowa-ni-yotsu-rindo` name | 실 고리 안의 용담 넷 | 糸輪に四つ竜胆 (いとわによつりんどう) | Four gentians in a thread ring |
-| `asagao-rindo` name | 나팔꽃 용담 | 朝顔竜胆 (あさがおりんどう) | Morning-glory gentian |
-| `rindo` name | 용담 | 竜胆 (りんどう) | Gentian |
 | `mitsu-rindo` name | 용담 셋 | 三つ竜胆 (みつりんどう) | Three gentians |
 | `mitsu-sasa-rindo` name | 조릿대를 곁들인 용담 셋 | 三つ笹竜胆 (みつささりんどう) | Three bamboo-grass gentians |
 | `mitsu-yose-mitsuba-rindo` name | 모인 세 잎 용담 셋 | 三つ寄せ三つ葉竜胆 (みつよせみつばりんどう) | Three grouped three-leaf gentians |

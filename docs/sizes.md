@@ -15,7 +15,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `tsuru-tsuba-ni-aoi` | 10006 | leaves of many small cells between their veins: many arcs |
 | `hitotsu-tsuru-aoi` | 13399 | leaves of many small cells between their veins: many arcs |
 | `ura-hana-aoi` | 16878 | leaves of many small cells between their veins: many arcs |
-| `futaba-furiwake-aoi` | 7072 | leaves of many small cells between their veins: many arcs |
+| `futaba-oikake-aoi` | 7072 | leaves of many small cells between their veins: many arcs |
 | `hanatsuki-itsutsu-aoi` | 16599 | leaves of many small cells between their veins: many arcs |
 | `aoi-guruma` | 17394 | leaves of many small cells between their veins: many arcs |
 | `mutsu-aoi-guruma` | 16746 | leaves of many small cells between their veins: many arcs |
@@ -32,26 +32,26 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `itsutsu-ken-aoi` | 17820 | leaves of many small cells between their veins: many arcs |
 | `awa-no-maru` | 6715 | many fine details |
 | `daki-awa` | 14683 | many fine details |
+| `tabane-awa` | 13007 | many fine details |
 | `tsuru-icho-bishi` | 9610 | many fine details |
 | `chigai-ine` | 12293 | many fine details |
 | `ine-no-maru` | 8984 | many fine details |
 | `daki-ine-no-maru` | 14346 | many fine details |
 | `futatsu-ine` | 19091 | many fine details |
-| `tachi-ine-awa` | 13007 | many fine details |
 | `ine-bishi` | 9346 | many fine details |
-| `kaoi-muko-ume` | 6243 | leaves of many small cells between their veins: many arcs |
 | `muko-neji-ume` | 8182 | many fine details |
+| `nioi-muko-ume` | 6243 | many fine details |
 | `kimura-hana-ume` | 7288 | many fine details |
 | `ha-tsuki-mitsu-ume` | 12961 | many fine details |
-| `mitsu-yose-ura-ume` | 6382 | many fine details |
+| `mitsu-yose-kage-ume` | 6382 | many fine details |
 | `ume-eda-maru` | 6998 | many fine details |
 | `yae-muko-ume` | 7417 | many fine details |
-| `tsutsumi-ume` | 6613 | many fine details |
+| `kozutsumi-ume` | 6613 | many fine details |
 | `mitsu-omodaka-no-maru` | 11055 | many fine details |
 | `mitsumori-omodaka` | 10041 | many fine details |
 | `neji-omodaka` | 8643 | many fine details |
 | `kaede-kiri` | 7049 | scalloped leaves with fine veins cut out: many curves |
-| `ori-kakitsubata` | 13225 | many fine details |
+| `nebiki-kakitsubata` | 13225 | many fine details |
 | `oikake-bishi-kakitsubata` | 14049 | many fine details |
 | `oikake-kakitsubata` | 15399 | many fine details |
 | `hosowa-ni-mitsu-kakitsubata` | 10945 | many fine details |
@@ -72,19 +72,17 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `kikko-ni-mitsu-gashiwa` | 11788 | scalloped leaves with fine veins cut out: many curves |
 | `hosowa-ni-imo-kashiwa` | 6314 | many fine details |
 | `maru-ni-tsuru-gashiwa` | 8564 | scalloped leaves with fine veins cut out: many curves |
+| `chu-kage-karahana` | 8672 | many fine details |
 | `fusen-hana-ryo` | 10220 | many fine details |
 | `maru-ni-karahana-fusen-ryo` | 8677 | many fine details |
-| `kikyo-no-chiru-eda` | 9765 | many fine details |
-| `mitsu-yose-kikyo-profile` | 8519 | many fine details |
-| `kaku-kobana-kikyo` | 7712 | many fine details |
-| `kasane-tachi-kikyo` | 13188 | many fine details |
-| `tachi-hana-kikyo` | 8033 | many fine details |
+| `mitsu-yose-yokomi-kikyo` | 8519 | many fine details |
+| `kikyo-no-hana-zuru` | 9765 | many fine details |
 | `hashiki-giku` | 13540 | many fine details |
 | `kiku-eda-maru` | 7678 | many fine details |
 | `kiku-no-maru` | 7699 | many fine details |
 | `kokonoe-giku` | 6874 | many fine details |
 | `hatsuki-kyo-giku` | 14708 | many fine details |
-| `kiku-no-eda` | 10078 | many fine details |
+| `kiku-no-orieda` | 10078 | many fine details |
 | `kiku-ori-eda` | 20575 | many fine details |
 | `kyo-giku` | 10297 | many fine details |
 | `mitsuba-ura-hon-giku` | 11281 | many fine details |
@@ -102,14 +100,14 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `kage-gosan-no-kiri` | 9300 | scalloped leaves with fine veins cut out: many curves |
 | `kage-goshichi-no-kiri` | 12802 | scalloped leaves with fine veins cut out: many curves |
 | `midare-kiri` | 9825 | scalloped leaves with fine veins cut out: many curves |
-| `oribe-kiri` | 8370 | scalloped leaves with fine veins cut out: many curves |
+| `taishu-giri` | 8370 | many fine details |
 | `uzumi-kiri` | 6451 | scalloped leaves with fine veins cut out: many curves |
 | `maru-ni-goshichi-no-kiri` | 7407 | scalloped leaves with fine veins cut out: many curves |
 | `kiri-bishi` | 6477 | scalloped leaves with fine veins cut out: many curves |
 | `wari-giri` | 11868 | many fine details |
 | `mitsu-oni-kiri` | 19931 | scalloped leaves with fine veins cut out: many curves |
 | `hana-kiri-guruma` | 7563 | scalloped leaves with fine veins cut out: many curves |
-| `kiri-no-hana-guruma` | 8122 | scalloped leaves with fine veins cut out: many curves |
+| `kiri-no-to-guruma` | 8122 | scalloped leaves with fine veins cut out: many curves |
 | `kokumochi-gosan-no-kiri` | 7348 | scalloped leaves with fine veins cut out: many curves |
 | `kokumochi-jinuki-goshichi-no-kiri` | 7442 | scalloped leaves with fine veins cut out: many curves |
 | `mitsu-kohone` | 7351 | many fine details |
@@ -124,14 +122,13 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `futatsu-tsuru-kohone` | 6772 | many fine details |
 | `kohone-bishi` | 6155 | many fine details |
 | `fusen-zakura` | 7046 | many fine details |
-| `chu-kage-kara-zakura` | 8672 | many fine details |
 | `chu-kage-sakura` | 6715 | many fine details |
 | `kasane-sakura` | 6913 | many fine details |
 | `tabane-zakura` | 23275 | many fine details |
 | `uwajima-zasa` | 14656 | many fine details |
 | `kamei-zasa` | 10116 | many fine details |
 | `uesugi-zasa` | 19207 | many fine details |
-| `yonezu-zasa` | 21447 | many fine details |
+| `yonezawa-zasa` | 21447 | many fine details |
 | `yoshida-zasa` | 8355 | many fine details |
 | `kiri-take-zasa` | 18865 | scalloped leaves with fine veins cut out: many curves |
 | `maru-ni-nihon-sugi` | 7009 | many fine details |
@@ -166,11 +163,12 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsuwari-nanten` | 12686 | many fine details |
 | `eda-nanten` | 12580 | many fine details |
 | `kikko-nanten` | 9219 | many fine details |
-| `musubi-nanten` | 11071 | many fine details |
+| `muko-nanten` | 11071 | many fine details |
 | `daki-nanten` | 20294 | many fine details |
 | `nanten-bishi` | 6554 | many fine details |
 | `daki-basho` | 12053 | many fine details |
 | `hitotsu-ore-basho-no-maru` | 12430 | many fine details |
+| `mitsu-domoe-basho` | 21729 | many fine details |
 | `itsutsu-renge` | 12486 | many fine details |
 | `mitsu-renge` | 17309 | many fine details |
 | `komochi-daki-hiiragi` | 14751 | many fine details |
@@ -186,13 +184,14 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `fuji-no-maru` | 13550 | many fine details |
 | `futatsu-fuji` | 7911 | many fine details |
 | `futatsu-fuji-domoe` | 10895 | many fine details |
-| `musubi-fuji` | 13059 | many fine details |
+| `mukai-fuji` | 13059 | many fine details |
 | `yatsu-fuji` | 18208 | many fine details |
 | `naito-fuji` | 7839 | many fine details |
 | `okubo-fuji` | 8000 | many fine details |
 | `botan-eda-maru` | 9672 | many fine details |
 | `eda-botan` | 8550 | many fine details |
 | `itowa-ni-e-botan` | 8332 | many fine details |
+| `karakusa-botan-bishi` | 11787 | many fine details |
 | `konoe-botan` | 16591 | many fine details |
 | `maru-ni-hashiki-eda-botan` | 12579 | many fine details |
 | `muko-botan` | 8037 | many fine details |
@@ -200,14 +199,13 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `sakari-no-botan` | 22492 | many fine details |
 | `sendai-botan` | 12782 | many fine details |
 | `ura-botan` | 7487 | many fine details |
-| `ura-kara-botan-bishi` | 11787 | many fine details |
 | `ha-botan` | 6786 | many fine details |
 | `mukai-botan` | 11643 | many fine details |
 | `hoya` | 7747 | many fine details |
 | `futatsu-matsuba-chichirin` | 8648 | many fine details |
 | `maru-ni-sangai-matsu` | 12210 | many fine details |
 | `matsuba-chichirin` | 9229 | many fine details |
-| `mitsu-kuromatsu` | 10098 | many fine details |
+| `mitsu-karamatsu` | 10098 | many fine details |
 | `mitsuwari-wakamatsu` | 15299 | many fine details |
 | `korin-sangai-matsu` | 13339 | many fine details |
 | `sangai-matsu` | 9376 | many fine details |
@@ -224,7 +222,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsu-myoga-kuzushi` | 16913 | many fine details |
 | `mitsu-oi-myoga` | 14145 | many fine details |
 | `mitsu-yose-myoga` | 10575 | many fine details |
-| `musubi-mitsu-myoga` | 13388 | many fine details |
+| `muko-mitsu-myoga` | 13388 | many fine details |
 | `myoga-tomoe` | 17125 | many fine details |
 | `kyo-yamabuki` | 21459 | many fine details |
 | `yamabuki-no-maru` | 8329 | many fine details |
@@ -243,12 +241,12 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `ise-ebi` | 19405 | many fine details |
 | `ebi-no-maru` | 19742 | many fine details |
 | `mukai-ebi` | 16196 | many fine details |
-| `mitsu-kumiawase-itayagai` | 12449 | many fine details |
+| `mitsu-kashira-awase-itayagai` | 12449 | many fine details |
 | `kabuto-gai` | 10906 | many fine details |
 | `mukai-itayagai` | 9153 | many fine details |
 | `yotsu-itayagai` | 11829 | many fine details |
-| `kawari-kame-no-maru` | 13853 | many fine details |
 | `kudari-kame` | 19360 | many fine details |
+| `nobori-kame-no-maru` | 13853 | many fine details |
 | `horai-kame` | 8873 | many fine details |
 | `oikake-futatsu-kame` | 16160 | many fine details |
 | `mitsu-kame-no-maru` | 18620 | many fine details |
@@ -258,36 +256,36 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `tomari-taka` | 13054 | many fine details |
 | `taka-no-maru` | 21860 | many fine details |
 | `tsukai-taka` | 15728 | many fine details |
-| `daki-iri-takanoha` | 9987 | many fine details |
-| `geishu-takanoha` | 12640 | many fine details |
+| `abe-takanoha` | 12640 | many fine details |
+| `fuiri-takanoha` | 9987 | many fine details |
 | `yatsu-takanoha` | 7115 | many fine details |
 | `nami-ni-chidori` | 23765 | many fine details |
 | `agehacho` | 8770 | many fine details |
 | `bizen-cho` | 7681 | many fine details |
 | `fusen-cho` | 9636 | many fine details |
 | `genji-cho` | 22415 | many fine details |
+| `inshu-cho` | 11697 | many fine details |
 | `kawari-genji-cho` | 23827 | many fine details |
 | `korin-cho` | 21010 | many fine details |
 | `mamuki-cho` | 12133 | many fine details |
 | `maru-ni-agehacho` | 14234 | many fine details |
 | `mokko-ni-agehacho` | 9363 | many fine details |
 | `ogura-cho` | 6819 | many fine details |
-| `suo-cho` | 11697 | many fine details |
 | `tsukihoshi-cho` | 10806 | many fine details |
 | `yoroi-cho-bishi` | 15534 | many fine details |
 | `cho-domoe` | 16419 | many fine details |
 | `ikeda-cho` | 20110 | many fine details |
+| `mitsu-hase-cho` | 23367 | many fine details |
+| `mitsu-karaha-cho` | 9711 | many fine details |
 | `mitsu-kocho` | 14261 | many fine details |
-| `mitsu-kurui-cho` | 9711 | many fine details |
-| `mitsu-yose-cho` | 23367 | many fine details |
 | `cho-guruma` | 15517 | many fine details |
 | `fusen-cho-bishi` | 11198 | many fine details |
-| `joge-no-musubicho` | 13612 | many fine details |
+| `joge-no-mukai-cho` | 13612 | many fine details |
 | `mukai-bizen-cho` | 11956 | many fine details |
 | `mukai-cho` | 23649 | many fine details |
 | `sayu-no-mukai-cho` | 23060 | many fine details |
 | `takebe-cho` | 20141 | many fine details |
-| `mitsu-hana-cho` | 8771 | many fine details |
+| `mitsu-tobi-cho` | 8771 | many fine details |
 | `yoshida-cho` | 10231 | many fine details |
 | `nami-ni-tsubame` | 18376 | many fine details |
 | `tsuru-no-maru` | 18228 | many fine details |
@@ -301,8 +299,8 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `matsuba-maru-ni-kiri-zuru` | 10776 | scalloped leaves with fine veins cut out: many curves |
 | `oyako-bato` | 8036 | many fine details |
 | `hato-no-maru` | 13781 | many fine details |
-| `komochi-sanwa-bato` | 11105 | many fine details |
-| `niwa-hiyodori` | 7060 | many fine details |
+| `kobato-sanba-bato` | 11105 | many fine details |
+| `nihiki-hiyoko` | 7060 | many fine details |
 | `hoo` | 13364 | many fine details |
 | `hoo-no-maru` | 20565 | many fine details |
 | `kiri-ni-hoo` | 23011 | scalloped leaves with fine veins cut out: many curves |
@@ -315,7 +313,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `tomoe-gumo` | 13932 | many fine details |
 | `yae-gumo` | 21560 | many fine details |
 | `gohei-gumo` | 18731 | many fine details |
-| `odori-nami` | 10280 | many fine details |
+| `okuri-nami` | 10280 | many fine details |
 | `chuwa-ni-tachi-nami` | 7964 | many fine details |
 | `mukai-nami` | 18179 | many fine details |
 | `oikake-nami` | 14570 | many fine details |
@@ -329,18 +327,14 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsu-ken-kara-uchiwa` | 6218 | many fine details |
 | `samurai-eboshi` | 7316 | many fine details |
 | `fusa-kiri-ogi-maru` | 10529 | scalloped leaves with fine veins cut out: many curves |
-| `genji-hi-ogi` | 9030 | many fine details |
+| `gangi-hi-ogi` | 9030 | many fine details |
 | `hako-ogi` | 12027 | many fine details |
 | `ogi-cho` | 7243 | many fine details |
 | `mitsu-hi-ogi` | 15659 | many fine details |
-| `akita-hana-ogi` | 9383 | many fine details |
+| `akita-hi-ogi` | 9383 | many fine details |
 | `yashima-ogi` | 13100 | many fine details |
 | `shinpo-gasa` | 12443 | many fine details |
-| `choban-bishi` | 16556 | many fine details |
-| `dansen-choban` | 10132 | many fine details |
-| `itowa-ni-choban-bishi` | 16526 | many fine details |
 | `yukiwa-gata-hansho` | 20023 | many fine details |
-| `mitsu-wari-choban` | 18656 | many fine details |
 | `hoshi-kabuto` | 11084 | many fine details |
 | `kawari-torikabuto` | 15067 | many fine details |
 | `tatsugashira-kabuto` | 14457 | many fine details |
@@ -348,7 +342,14 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `oikuzushi-gion-mamori` | 8499 | many fine details |
 | `tate-mamori` | 6218 | many fine details |
 | `icho-kuzushi-gion-mamori` | 6690 | many fine details |
+| `hana-gyoyo` | 8033 | many fine details |
+| `nabeshima-gyoyo` | 13188 | many fine details |
+| `konabe-gyoyo` | 7712 | many fine details |
 | `gunbai-uchiwa` | 19146 | many fine details |
+| `choban-bishi` | 16556 | many fine details |
+| `dansen-choban` | 10132 | many fine details |
+| `itowa-ni-choban-bishi` | 16526 | many fine details |
+| `mitsu-wari-choban` | 18656 | many fine details |
 | `yukiwa-ni-chigai-ori-noshi` | 9961 | many fine details |
 | `chigai-haboki` | 12223 | many fine details |
 | `daki-haboki` | 23109 | many fine details |
@@ -363,7 +364,6 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `futatsu-yuiwata` | 8484 | many fine details |
 | `mitsu-yuiwata` | 6569 | many fine details |
 | `miyake-rinpo` | 6825 | many fine details |
-| `suji-iri-mitsu-domoe` | 21729 | many fine details |
 | `tsuru-hanabishi` | 9249 | many fine details |
 | `fusen-ryo` | 12173 | many fine details |
 | `karakusa-wa` | 8607 | many fine details |

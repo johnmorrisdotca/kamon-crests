@@ -12,4 +12,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hato-no-maru` name | 원 안의 비둘기 | 鳩の丸 (はとのまる) | Dove roundel |
 | `maru-ni-tsue-bato` name | 원 안의 지팡이에 앉은 비둘기 | 丸に杖鳩 (まるにつえばと) | Dove on a staff in a ring |
 | `inari-bato` name | 이나리 비둘기 | 稲荷鳩 (いなりばと) | Inari dove |
-| `komochi-sanwa-bato` name | 새끼를 둔 비둘기 셋 | 子持ち三羽鳩 (こもちさんわばと) | Three doves with young |
+| `kobato-sanba-bato` name | 어린 비둘기 세 마리 | 子鳩三羽鳩 (こばとさんばばと) | Three young doves |

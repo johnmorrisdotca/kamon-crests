@@ -12,4 +12,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hato-no-maru` name | Taube im Kreis | 鳩の丸 (はとのまる) | Dove roundel |
 | `maru-ni-tsue-bato` name | Taube auf einem Stab im Kreis | 丸に杖鳩 (まるにつえばと) | Dove on a staff in a ring |
 | `inari-bato` name | Inari-Taube | 稲荷鳩 (いなりばと) | Inari dove |
-| `komochi-sanwa-bato` name | Drei Tauben mit Jungen | 子持ち三羽鳩 (こもちさんわばと) | Three doves with young |
+| `kobato-sanba-bato` name | Drei junge Tauben | 子鳩三羽鳩 (こばとさんばばと) | Three young doves |

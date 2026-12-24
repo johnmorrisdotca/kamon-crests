@@ -141,18 +141,18 @@ export const chiriSakura = defineCrest({
   build: chiriSakuraBuild,
 });
 
-export const chuKageKaraZakura = defineCrest({
-  id: "chu-kage-kara-zakura",
-  name: { en: "Kara cherry blossom in middle shadow", ja: "中陰唐桜" },
-  reading: "ちゅうかげからざくら",
-  romaji: "chu kage kara zakura",
+export const chuKageKarahana = defineCrest({
+  id: "chu-kage-karahana",
+  name: { en: "Arabesque flower in medium outline", ja: "中陰唐花" },
+  reading: "ちゅうかげからはな",
+  romaji: "chūkage karahana",
   frame: "none",
-  motifs: [{ motif: "cherry", count: 1, arrangement: "single" }],
+  motifs: [{ motif: "karahana", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["中かげ唐さくら"],
+  aliases: ["中かげ唐はな"],
   construction: { en: "A scalloped outline surrounds five rounded petals. Hollow, round-tipped stamens lead back towards a small circular heart.", ja: "丸いふくらみが連なる輪郭の内側に、先の丸い花びらを五枚置きます。先が丸く中を白く抜いた雄しべを、小さな丸い中心に向けて並べます。" },
   measured: "The one upright petal and its four companions have broad rounded tips rather than deep clefts. The thin outer outline follows three rounded shoulders to each tip; five short open stamens and a round outlined heart remain visible. The measured drawing evens their spacing.",
-  source: { ...SHINSEN_MONCHO, frame: 18, place: { en: "left page, fourth row, second column from the right: 中かげ唐さくら", ja: "左頁、四段目、右から二列目「中かげ唐さくら」" }, read: "2026-11-26", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 18, place: { en: "left page, fourth row, second column from the right: 中かげ唐はな", ja: "左頁、四段目、右から二列目「中かげ唐はな」" }, read: "2026-11-26", measured: true },
   build(c) {
     chuKageKaraZakuraBuild(c);
   },

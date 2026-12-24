@@ -67,24 +67,20 @@ export const tsukiHoshi = defineCrest({
   },
 });
 
-export const tsukiNiNanatsuBoshi = defineCrest({
-  id: "tsuki-ni-nanatsu-boshi",
-  name: { en: "Crescent with seven linked stars", ja: "月に七つ星" },
-  reading: "つきにななつぼし",
-  romaji: "tsuki ni nanatsu boshi",
+export const tsukiNiHagunsei = defineCrest({
+  id: "tsuki-ni-hagunsei",
+  name: { en: "Crescent moon and the Big Dipper", ja: "月に破軍星" },
+  reading: "つきにはぐんせい",
+  romaji: "tsuki ni hagunsei",
   frame: "none",
   motifs: [{ motif: "crescent", count: 1, arrangement: "single" }, { motif: "star", count: 7, arrangement: "rows" }],
   families: [],
-  aliases: ["seven linked stars and crescent", "月ニ□ぐん星"],
+  aliases: ["月にはぐん星"],
   construction: {
     en: "Strike the crescent from two circles, then join seven equal star discs with ruled links. A four-sided pendant hangs at the upper right.",
     ja: "二つの円から三日月を作り、同じ大きさの星を七つ打って直線で結びます。右上の星に四角い飾りを下げます。",
   },
-  note: {
-    en: "The partially legible caption is recorded as printed in the index. The title describes the seven stars. The taper and the small pendant follow the cell.",
-    ja: "読みきれない名前は、索引に写された字に従い、七つの星にちなむ名を付けました。月の先端と小さな飾りは原図に従います。",
-  },
   measured: "Frame 23 R2 C3 supplies the star centres, the seven connections, the pendant corners and the crescent. Fit the outer and inner arcs at about 160 and 156 scan pixels, with the inner centre about 20 pixels northwest of the outer centre. On the 100-unit setting-out drawing those radii are 100 and 98 units, with the cut set 12.8 units away at 128.7°. Equalise the printed star discs to a radius of 12.8 units and use 2.7-unit links from the measured bars.",
-  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "right page, second row, third column from the right: 月ニ□ぐん星", ja: "右頁、二段目、右から三列目「月ニ□ぐん星」" }, read: "2026-12-09", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "right page, second row, third column from the right: 月にはぐん星", ja: "右頁、二段目、右から三列目「月にはぐん星」" }, read: "2026-12-09", measured: true },
   build: tsukiNiNanatsuBoshiBuild,
 });

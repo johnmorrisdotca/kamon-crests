@@ -17,7 +17,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `musubi-kuyo` name | 매듭 구요 | 結び九曜 (むすびくよう) | Knotted kuyo circles |
 | `hosokawa-kuyo` name | 호소카와 구요 | 細川九曜 (ほそかわくよう) | Hosokawa nine luminaries |
 | `ichimonji-mitsuboshi` name | 한 일 자 아래 별 셋 | 一文字に三つ星 (いちもんじにみつぼし) | One bar over three stars |
-| `itowa-ni-hoso-mitsu-boshi` name | 실 고리 안의 가는 별 셋과 검 | 糸輪に細三つ星 (いとわにほそみつぼし) | Three slim stars with swords in a thread ring |
+| `itowa-ni-ken-mitsu-boshi` name | 실 고리 안의 검 달린 별 셋 | 糸輪に剣三つ星 (いとわにけんみつぼし) | Three stars with swords in a thread ring |
 | `mitsu-boshi-hitotsu-hiki` name | 줄 하나 아래 별 셋 | 三つ星一つ引き (みつぼしひとつひき) | Three stars under one bar |
 | `mitsu-boshi-ni-hitotsu-hikiryo` name | 별 셋 아래 줄 하나 | 三つ星に一つ引両 (みつぼしにひとつひきりょう) | Three stars over one bar |
 | `nagato-mitsu-boshi-ichi-no-ji` name | 나가토 별 셋과 붓으로 쓴 한 일 자 | 長門三つ星一の字 (ながとみつぼしいちのじ) | Nagato three stars and a brushed one |

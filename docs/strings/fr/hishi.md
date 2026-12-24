@@ -10,7 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `dai-hishi` name | Losange cranté | だい菱 (だいひし) | Notched lozenge |
 | `i-no-ji-bishi` name | Losange avec le caractère イ | イの字菱 (いのじびし) | Lozenge of the character イ |
 | `kage-matsukawa-bishi` name | Losange en écorce de pin, en contour | 陰松皮菱 (かげまつかわびし) | Pine-bark lozenge in outline |
-| `sandan-matsukawa-bishi` name | Losange en écorce de pin à trois étages | 三段松皮菱 (さんだんまつかわびし) | Three-tier pine-bark lozenge |
+| `mizoguchi-bishi` name | Losange des Mizoguchi | 溝口菱 (みぞぐちびし) | Mizoguchi lozenge |
 | `matsukawa-bishi` name | Losange en écorce de pin | 松皮菱 (まつかわびし) | Pine-bark lozenge |
 | `mitsu-matsukawa-bishi-solid` name | Trois losanges en écorce de pin formant un cube | 三つ松皮菱（立体） (みつまつかわびし) | Three pine-bark lozenges in a cube |
 | `uke-bishi` name | Losange dans quatre crochets | うけ菱 (うけびし) | Lozenge in four hooks |
@@ -32,4 +32,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-ishi` name | Cinq pierres | 五つ石 (いつついし) | Five stones |
 | `tsunagi-bishi` name | Losanges reliés | 繋ぎ菱 (つなぎびし) | Linked lozenges |
 | `itowa-ni-mitsu-sangai-bishi` name | Trois losanges à trois étages pliés dans un anneau filiforme | 糸輪に三つ三階菱 (いとわにみつさんがいびし) | Three folded three-tier lozenges in a thread ring |
-| `saizuchi-bishi` name | Losange de maillet à fleur | 才槌菱 (さいづちびし) | Mallet lozenge with a flower |
+| `saiwai-bishi` name | Losange de bonne fortune | 幸菱 (さいわいびし) | Good-fortune lozenge |

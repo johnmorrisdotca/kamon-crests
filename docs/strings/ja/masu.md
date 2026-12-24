@@ -14,9 +14,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chuwa-ni-mitsu-masu` name | 中三つ枡 (ちゅうみつます) | Three measuring boxes in a ring |
 | `chuwa-ni-mitsu-masu` construction | 細い輪を打ち、中心から三方向、三分の一回転ごとに向きを取ります。枡の角を中心に合わせ、向かい合う角をその向きに立てて置きます。枡は、四角い穴のまわりの帯で、穴には、横の角から横の角へ細い棒を渡します。同じ枡を三分の一回転ずつ二度回して置きます。 | Strike a thin ring and mark three points on its inside a third of a turn apart. Stand a square box on its corner with that corner at the middle and the opposite corner toward each point, its wall a band round a smaller square opening, with a narrow bar across the opening from side corner to side corner. Turn it a third of the way round twice. |
 | `chuwa-ni-mitsu-masu` source, place | 左頁、四段目、右から二列目「中三ッ升」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, second column from the right: 中三ッ升 (measured, and drawn with compass and ruler) |
-| `chuwa-ni-hitotsu-kasane-masu` name | 中輪に一つ重ね枡 (ちゅうわにひとつかさねます) | One nested measuring box in a medium ring |
-| `chuwa-ni-hitotsu-kasane-masu` construction | 辺を上下左右に向けた正方形の枡の縁を重ね、中輪に収めます。 | Nested square rims sit upright within the medium ring. |
-| `chuwa-ni-hitotsu-kasane-masu` source, place | 左頁、三段目、右から二列目「中ワニ一ッかさね升」 | left page, third row, second column from the right: 中ワニ一ッかさね升 |
+| `chuwa-ni-futatsu-kasane-masu` name | 中輪に二つ重ね枡 (ちゅうわにふたつかさねます) | Two nested measuring boxes in a medium ring |
+| `chuwa-ni-futatsu-kasane-masu` construction | 辺を上下左右に向けた正方形の枡の縁を重ね、中輪に収めます。 | Nested square rims sit upright within the medium ring. |
+| `chuwa-ni-futatsu-kasane-masu` source, place | 左頁、三段目、右から二列目「中ワニ二ツかさね升」 | left page, third row, second column from the right: 中ワニ二ツかさね升 |
 | `itowa-ni-sangai-masu` name | 糸輪に三階枡 (いとわにさんがいます) | Three-tier measuring box in a thin ring |
 | `itowa-ni-sangai-masu` construction | 大きさの違う三つの枡を、大きい順に下から重ねます。上面に斜めの継ぎ目を、左右の側面の間に縦の継ぎ目を引きます。 | Stack three square measuring boxes in decreasing sizes. Rule the sloping seams for their top faces and the upright seam where their two sides meet. |
 | `itowa-ni-sangai-masu` source, place | 左頁、二段目、右から三列目「糸ワニ三がい升」 | left page, second row, third column from the right: 糸ワニ三がい升 |

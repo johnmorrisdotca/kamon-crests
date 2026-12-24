@@ -8,15 +8,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `mokko` description | 이 계통의 기본 무늬는 ‘모과’입니다. 소재는 꽃, 기하학 도형입니다. | この系統の基本の紋は「木瓜」です。題材は花、図形です。 | The base crest of this family is “Quince blossom”. Motifs: Flower, Geometric shape. |
 | `mokko` name | 모과 | 木瓜 (もっこう) | Quince blossom |
 | `kokumochi-uri` name | 검은 원 위의 참외 | 石持ち瓜 (こくもちうり) | Melon on a black disc |
+| `hananashi-kan-mokko` name | 꽃 없는 고리 모과 | 花なし鐶木瓜 (はななしかんもっこう) | Quince of drawer handles, no flower |
 | `kan-mokko` name | 말린 띠 모과 | 環木瓜 (かんもっこう) | Quince blossom of curled bands |
 | `kara-mokko` name | 당모과 | 唐木瓜 (からもっこう) | Chinese quince blossom |
 | `ken-mokko` name | 검 모과 | 剣木瓜 (けんもっこう) | Sword quince blossom |
-| `maru-ni-tachi-mokko` name | 원 안의 세운 모과 | 丸に立ち木瓜 (まるにたちもっこう) | Upright quince blossom in a circle |
+| `maru-ni-tama-mokko` name | 원 안의 옥 모과 | 丸に玉木瓜 (まるにたまもっこう) | Jewel quince blossom in a circle |
+| `ka` name | 과(窠) | 窠 (か) | Melon-frame flower |
 | `mokko-ni-ume-bachi` name | 모과 테두리 안의 우메바치 | 木瓜に梅鉢 (もっこうにうめばち) | Plum bowl in a lobed frame |
 | `oda-mokko` name | 오다 모과 | 織田木瓜 (おだもっこう) | Oda quince |
-| `uri` name | 참외 | 瓜 (うり) | Melon |
 | `mitsu-uri` name | 참외 셋 | 三つ瓜 (みつうり) | Three melons |
-| `ryo-no-mokko` name | 료 모과 | りょうの木瓜 (りょうのもっこう) | Ryō quince |
 | `maru-ni-neji-mokko` name | 원 안의 비틀린 모과 | 丸に捻じ木瓜 (まるにねじもっこう) | Twisted quince whirl in a circle |
 | `maru-ni-neji-mokko` description | 각 돌출부의 한쪽에 끝이 굽은 띠가 있습니다. 다섯 부분을 고르게 돌려 작은 가운데를 비웁니다. | ふくらみの片側に先の巻いた帯が沿います。五組を等間隔に置き、真ん中に小さなすき間を残します。 | Each lobe has a hooked band along one edge. Five equal turns leave the small centre open. |
 | `neji-mokko` name | 비틀린 모과 | 捻じ木瓜 (ねじもっこう) | Twisted quince blossom |

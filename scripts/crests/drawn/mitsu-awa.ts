@@ -84,7 +84,7 @@ const middleLoaf = carveWhere(all, (p) => Math.abs(p[0]) < -SEAM + OVERLAP && in
 /** Strikes the layout, inks the middle loaf, the right one, and the right one mirrored to the left. */
 export const mitsuAwaBuild = (c: Builder): void => {
   c.guideCircle(C0, 96);
-  c.fill("millet", toPath(middleLoaf, PLACING));
-  c.fill("millet", toPath(rightLoaf, PLACING));
-  c.fill("millet", toPath(rightLoaf.map((loop) => loop.map(mirrored)), PLACING));
+  c.fill("net", toPath(middleLoaf, PLACING));
+  c.fill("net", toPath(rightLoaf, PLACING));
+  c.fill("net", toPath(rightLoaf.map((loop) => loop.map(mirrored)), PLACING));
 };

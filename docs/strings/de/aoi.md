@@ -14,7 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsuru-tsuba-ni-aoi` name | Stockrose im Stichblatt aus Ranken | 蔓鍔に葵 (つるつばにあおい) | Hollyhock in a sword guard of vines |
 | `hitotsu-tsuru-aoi` name | Eine rankende Stockrose | 一つ蔓葵 (ひとつつるあおい) | One vining hollyhock |
 | `ura-hana-aoi` name | Stockrosenblüte von hinten | 裏花葵 (うらはなあおい) | Hollyhock flower from behind |
-| `futaba-furiwake-aoi` name | Zwei gespreizte Stockrosenblätter | 二葉振り分け葵 (ふたばふりわけあおい) | Two parted hollyhock leaves |
+| `futaba-oikake-aoi` name | Zwei einander jagende Malvenblätter | 二葉追い掛け葵 (ふたばおいかけあおい) | Two chasing hollyhock leaves |
 | `hanatsuki-itsutsu-aoi` name | Fünf Stockrosenblätter mit Blüten | 花付き五つ葵 (はなつきいつつあおい) | Five hollyhock leaves with flowers |
 | `aoi-guruma` name | Stockrosenrad | 葵車 (あおいぐるま) | Hollyhock wheel |
 | `mutsu-aoi-guruma` name | Sechs Stockrosen im Rad | 六つ葵車 (むつあおいぐるま) | Six hollyhocks in a wheel |

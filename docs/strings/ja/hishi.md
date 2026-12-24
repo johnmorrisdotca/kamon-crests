@@ -17,10 +17,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kage-matsukawa-bishi` name | 陰松皮菱 (かげまつかわびし) | Pine-bark lozenge in outline |
 | `kage-matsukawa-bishi` construction | 松皮菱を帯で描きます。段のある菱と、その内側のひとまわり小さい菱の間が帯です。外の菱の横の角は外の円の上にあり、四つの辺はそれぞれ、上または下の角から横の角までの0.45のところで一度段を作ります。内の菱にも同じ高さに同じ四つの段があり、どの辺も端から端まで引いた直線です。 | A pine-bark lozenge drawn as a band: the band between a stepped lozenge and a smaller one inside it. The outer lozenge's side corners stand on the layout circle, and each of its four sides steps in once, 0.45 of the way from the top or bottom to the side corner. The inner lozenge has the same four steps at the same heights, and every side of both is ruled full length. |
 | `kage-matsukawa-bishi` source, place | 右頁、二段目、右から三列目「かげ松川ひし」（帯で描いた松皮菱。寸法を測り、コンパスと定規で描いたもの） | right page, second row, third column counted from the right: かげ松川ひし (a pine-bark lozenge as a band; measured, and drawn with compass and ruler) |
-| `sandan-matsukawa-bishi` name | 三段松皮菱 (さんだんまつかわびし) | Three-tier pine-bark lozenge |
-| `sandan-matsukawa-bishi` construction | 菱の中心から両側へ開き、左右の角を三段にします。段と主な四つの先は、直線の交点で決めます。 | A lozenge opens into three levels of corners on either side of its centre. The steps and the four principal points come from intersecting ruled lines. |
-| `sandan-matsukawa-bishi` note | 名は三段の輪郭を表した仮のもので、紋帳の名には読めない字が残ります。段は縦横の中心線でそろえます。 | The working name describes the stepped outline, and part of the printed caption remains unread. Match the opposite steps across both axes. |
-| `sandan-matsukawa-bishi` source, place | 右頁、二段目、右から二列目「□石ひし」 | right page, second row, second column from the right: □石ひし |
+| `mizoguchi-bishi` name | 溝口菱 (みぞぐちびし) | Mizoguchi lozenge |
+| `mizoguchi-bishi` construction | 菱の中心から両側へ開き、左右の角を三段にします。段と主な四つの先は、直線の交点で決めます。 | A lozenge opens into three levels of corners on either side of its centre. The steps and the four principal points come from intersecting ruled lines. |
+| `mizoguchi-bishi` note | 段は縦横の中心線でそろえます。 | Match the opposite steps across both axes. |
+| `mizoguchi-bishi` source, place | 右頁、二段目、右から二列目「溝口ひし」 | right page, second row, second column from the right: 溝口ひし |
 | `matsukawa-bishi` name | 松皮菱 (まつかわびし) | Pine-bark lozenge |
 | `matsukawa-bishi` construction | 三つの菱形を縦に重ね、真ん中を最も大きくして、重なるところで両側が内へ切れ込むようにします。中央の菱の角は、中心から左右に1、上下に0.61の距離にあります。上の菱と下の菱は、中心から0.44上と下に中心を置き、その角はそれぞれの中心から左右に0.53、上下に0.36の距離にあります。 | Three lozenges stood one on another, the middle one the largest, so that the two sides step in where they meet. The middle lozenge's corners are 1 to the left and right of the centre and 0.61 above and below it; the other two have their centres 0.44 above and below the centre, and their corners 0.53 to the left and right and 0.36 above and below their own centres. |
 | `matsukawa-bishi` source, place | 右頁、三段目、右から三列目「松川菱」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, third column counted from the right: 松川菱 (measured, and drawn with compass and ruler) |
@@ -117,6 +117,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-mitsu-sangai-bishi` name | 糸輪に三つ三階菱 (いとわにみつさんがいびし) | Three folded three-tier lozenges in a thread ring |
 | `itowa-ni-mitsu-sangai-bishi` construction | 糸輪の内側の六角形を三つの面に分けます。各面の境に外を向く白い矢形を二つずつ置き、三本の境を中央で合わせます。 | Three angled faces fill a hexagon inside the thread ring. Along each seam two white arrow-shaped cuts point outward. The three seams meet at the centre. |
 | `itowa-ni-mitsu-sangai-bishi` source, place | 右頁、一段目、右から三列目「糸ワニ三ッ三かいひし」 | right page, first row, third column from the right: 糸ワニ三ッ三かいひし |
-| `saizuchi-bishi` name | 才槌菱 (さいづちびし) | Mallet lozenge with a flower |
-| `saizuchi-bishi` construction | 菱の四辺に角形の切り欠きを入れます。斜めの白い筋は中央の花菱に向かいます。花菱のまわりに細い白線を残し、外側の菱と分けます。 | A lozenge has rectangular bites in each side. White diagonal seams lead to the four-petalled flower in its centre. The small white outline around the flower keeps it distinct from the notched field. |
-| `saizuchi-bishi` source, place | 右頁、三段目、右から二列目「さいづちひし」 | right page, third row, second column from the right: さいづちひし |
+| `saiwai-bishi` name | 幸菱 (さいわいびし) | Good-fortune lozenge |
+| `saiwai-bishi` construction | 菱の四辺に角形の切り欠きを入れます。斜めの白い筋は中央の花菱に向かいます。花菱のまわりに細い白線を残し、外側の菱と分けます。 | A lozenge has rectangular bites in each side. White diagonal seams lead to the four-petalled flower in its centre. The small white outline around the flower keeps it distinct from the notched field. |
+| `saiwai-bishi` source, place | 右頁、三段目、右から二列目「さいはいひし」 | right page, third row, second column from the right: さいはいひし |

@@ -8,16 +8,16 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ogi` description | 這一類別的基本紋樣是「展開的摺扇」。題材：物品。 | この系統の基本の紋は「扇」です。題材は物です。 | The base crest of this family is “Open fan”. Motifs: Object. |
 | `ogi` name | 展開的摺扇 | 扇 (おうぎ) | Open fan |
 | `fusa-kiri-ogi-maru` name | 帶雙穗的圓形扇 | 房きり扇丸 (ふさきりおうぎまる) | Fan roundel with two tassels |
+| `fusa-ogi` name | 流蘇扇 | 房扇 (ふさおうぎ) | Tasselled fan |
+| `gangi-hi-ogi` name | 雁木檜扇 | 雁木檜扇 (がんぎひおうぎ) | Stepped cypress fan |
 | `gangi-ogi` name | 階梯狀的摺扇 | 雁木扇 (がんぎおうぎ) | Stepped folding fan |
-| `genji-hi-ogi` name | 源氏檜扇 | 源氏檜扇 (げんじひおうぎ) | Genji cypress fan |
 | `gohonbone-ogi` name | 五骨摺扇 | 五本骨扇 (ごほんぼねおうぎ) | Five-rib fan |
 | `hako-ogi` name | 匣上的摺扇 | 筥扇 (はこおうぎ) | Folding fan on a casket |
 | `hiraki-sue-ogi` name | 扇緣呈階梯狀的展開摺扇 | 開き末扇 (ひらきすえおうぎ) | Open folding fan with a stepped edge |
 | `niwa-ogi` name | 丹羽摺扇 | 丹羽扇 (にわおうぎ) | Niwa folding fan |
-| `nusa-ogi` name | 帶垂穗的摺扇 | 幣扇 (ぬさおうぎ) | Folding fan with trailing tassels |
 | `ogi-cho` name | 扇形蝴蝶 | 扇蝶 (おうぎちょう) | Fan butterfly |
 | `mitsu-hi-ogi` name | 三檜扇 | 三つ檜扇 (みつひおうぎ) | Three cypress fans |
-| `mitsu-kumiawase-ogi` name | 三把相扣的摺扇 | 三つ組合せ扇 (みつくみあわせおうぎ) | Three folding fans joined together |
+| `mitsu-shiri-awase-ogi` name | 三個聚尾扇 | 三つ尻合わせ扇 (みつしりあわせおうぎ) | Three fans, handles together |
 | `takasaki-ogi` name | 高崎扇 | 高崎扇 (たかさきおうぎ) | Takasaki fan |
 | `itsutsu-chukei-ogi` name | 五把半開的摺扇 | 五つ中啓扇 (いつつちゅうけいおうぎ) | Five half-open fans |
 | `itsutsu-ogi` name | 五把摺扇 | 五つ扇 (いつつおうぎ) | Five fans |
@@ -35,7 +35,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-suehiro` name | 三把末廣扇 | 三つ末広 (みつすえひろ) | Three suehiro fans |
 | `sanbon-chigai-ogi` name | 交叉的三把摺扇 | 三本違い扇 (さんぼんちがいおうぎ) | Three crossed folding fans |
 | `igeta-ogi` name | 井字框內的摺扇 | 井桁扇 (いげたおうぎ) | Folding fans in a well frame |
-| `akita-hana-ogi` name | 秋田花扇 | 秋田花扇 (あきたはなおうぎ) | Akita flower fan |
+| `akita-hi-ogi` name | 秋田檜扇 | 秋田檜扇 (あきたひおうぎ) | Akita cypress fan |
 | `hinomaru-ogi` name | 帶日輪的摺扇 | 日の丸扇 (ひのまるおうぎ) | Sun-disc fan |
 | `maru-ni-hinomaru-ogi` name | 圓框內帶日輪的摺扇 | 丸に日の丸扇 (まるにひのまるおうぎ) | Sun-disc fan in a circle |
 | `yashima-ogi` name | 八島扇 | 八島扇 (やしまおうぎ) | Yashima fan |

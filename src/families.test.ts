@@ -311,7 +311,7 @@ describe("a search for a family", () => {
 
   it.each([
     ["gunbai-uchiwa", ["軍配", "ぐんばい", "gunbai", "war fan"]],
-    ["yari-chigai-uchishime", ["槍", "やり", "yari", "crossed spears"]],
+    ["yari-chigai-kuginuki", ["釘抜", "くぎぬき", "kuginuki", "crossed nail pincers"]],
     ["fuji-no-yama", ["富士", "ふじ", "fuji", "Mount Fuji"]],
     ["nami-ni-chidori", ["千鳥", "ちどり", "chidori", "plover"]],
     ["fune", ["舟", "ふね", "fune", "boat"]],
@@ -327,7 +327,7 @@ describe("a search for a family", () => {
     ["taisho-eboshi", ["烏帽子", "えぼし", "taishō eboshi", "taisho eboshi", "court cap"]],
     ["hoshi-kabuto", ["兜", "かぶと", "kabuto", "helmet"]],
     ["daki-shuro", ["棕櫚", "しゅろ", "shuro", "palm"]],
-    ["niwa-hiyodori", ["鵯", "ひよどり", "hiyodori", "bulbul"]],
+    ["nihiki-hiyoko", ["ひよこ", "hiyoko", "chick"]],
     ["tomari-taka", ["鷹", "たか", "taka", "hawk"]],
   ])("finds %s by the family's kanji, kana, romaji and English name", (id, words) => {
     for (const word of words) {

@@ -15,6 +15,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-myoga-kuzushi` name | Tres myogas estilizados | 三つ茗荷崩し (みつみょうがくずし) | Three stylized myoga |
 | `mitsu-oi-myoga` name | Tres myogas que se persiguen | 三つ追い茗荷 (みつおいみょうが) | Three chasing myoga |
 | `mitsu-yose-myoga` name | Tres myogas agrupados | 三つ寄せ茗荷 (みつよせみょうが) | Three gathered myoga |
-| `musubi-mitsu-myoga` name | Tres myogas anudados | 結び三つ茗荷 (むすびみつみょうが) | Knotted three myoga |
+| `muko-mitsu-myoga` name | Tres brotes de myoga enfrentados | 向こう三つ茗荷 (むこうみつみょうが) | Three facing ginger buds |
 | `myoga-tomoe` name | Remolino de myoga | 茗荷巴 (みょうがどもえ) | Myoga whirl |
 | `inagaki-myoga` name | Myoga de los Inagaki | 稲垣茗荷 (いながきみょうが) | Inagaki myoga |

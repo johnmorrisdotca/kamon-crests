@@ -19,18 +19,18 @@ export const uzumiKiri = defineCrest({
   },
 });
 
-export const oribeKiri = defineCrest({
-  id: "oribe-kiri",
-  name: { en: "Oribe paulownia", ja: "織部桐" },
-  reading: "おりべぎり",
-  romaji: "oribe giri",
+export const taishuGiri = defineCrest({
+  id: "taishu-giri",
+  name: { en: "Tsushima paulownia", ja: "対州桐" },
+  reading: "たいしゅうぎり",
+  romaji: "taishū giri",
   frame: "none",
   motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
   families: [],
-  aliases: ["織部きり"],
+  aliases: ["對州きり"],
   construction: { en: "Three heavily veined leaves spread under three spikes of round-lobed flowers. The middle spike has seven flowers and each side has five.", ja: "葉脈を太く抜いた葉を三枚広げ、その上に丸い裂片をもつ花穂を三本立てます。中央には花を七つ、左右には五つずつ置きます。" },
   measured: "The top flowers and the paired florets have broader rounded outlines than the common five-seven paulownia. The left spike is a little taller than the right in the paper.",
-  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, third row, second column from the right: 織部きり", ja: "左頁、三段目、右から二列目「織部きり」" }, read: "2026-11-26", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, third row, second column from the right: 對州きり", ja: "左頁、三段目、右から二列目「對州きり」" }, read: "2026-11-26", measured: true },
   build(c) {
     oribeKiriBuild(c);
   },

@@ -10,5 +10,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-suhama` name | 花飾洲濱 | 花州浜 (はなすはま) | Flower sandbar tray |
 | `hanagata-suhama` name | 花形洲濱 | 花形州浜 (はながたすはま) | Flower-shaped sandbar tray |
 | `oboro-suhama` name | 朦朧的洲濱 | 朧洲浜 (おぼろすはま) | Soft sandbar tray |
-| `suhama-kirikuchi` name | 洲濱的切面 | 州浜切り口 (すはまきりくち) | Cut face of a sandbar tray |
+| `tsuru-suhama` name | 蔓洲濱 | 蔓州浜 (つるすはま) | Vine sandbar |
 | `maru-ni-suhama` name | 圓框內的洲濱 | 丸に州浜 (まるにすはま) | Sandbar tray in a circle |

@@ -58,20 +58,20 @@ export const kakitsubataHanaNoMaru = defineCrest({
   build: kakitsubataHanaNoMaruBuild,
 });
 
-export const oriKakitsubata = defineCrest({
-  id: "ori-kakitsubata",
-  name: { en: "Folded iris", ja: "折り杜若" },
-  reading: "おりかきつばた",
-  romaji: "ori kakitsubata",
+export const nebikiKakitsubata = defineCrest({
+  id: "nebiki-kakitsubata",
+  name: { en: "Uprooted iris", ja: "根引き杜若" },
+  reading: "ねびきかきつばた",
+  romaji: "nebiki kakitsubata",
   frame: "none",
   motifs: [{ motif: "rock-iris", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["折杜若"],
+  aliases: ["根引杜若"],
   construction: {
-    en: "A folded spray of iris rises from a broad blade. The open flower at upper left has rounded falls and a fan of narrow standards. A partly closed flower on the right bends back over the blade. The lines between the petals and the folds of the leaves are left white.",
-    ja: "幅の広い折れた葉のあいだから、杜若の花が立ち上がります。左上の花には、丸い大きな花びらと、扇のように並ぶ細い花びらがあります。右の半開きの花は葉の上に折り返します。花びらの境と葉の折れ目は白く残します。",
+    en: "An iris pulled up whole, its flowers rising from a broad blade. The open flower at upper left has rounded falls and a fan of narrow standards. A partly closed flower on the right bends back over the blade. The lines between the petals and the folds of the leaves are left white.",
+    ja: "根ごと引き抜いた杜若です。幅の広い折れた葉のあいだから、花が立ち上がります。左上の花には、丸い大きな花びらと、扇のように並ぶ細い花びらがあります。右の半開きの花は葉の上に折り返します。花びらの境と葉の折れ目は白く残します。",
   },
   measured: "Traced from frame 17, left page, row 4, column 1, at 1.65 scan pixels to a unit, about 188 units wide and 176 tall. The flowers, stalks and leaves join as they do in print. The printed lines between petals, stalks and leaves are kept as paper cuts, and their wiggles are smoothed. The tips of the thinnest leaves stop a little short of the print.",
-  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "left page, fourth row, first column from the right: 折り杜若", ja: "左頁、四段目、右から一列目「折り杜若」" }, read: "2026-12-22", vectorised: true },
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "left page, fourth row, first column from the right: 根引杜若", ja: "左頁、四段目、右から一列目「根引杜若」" }, read: "2026-12-22", vectorised: true },
   build: oriKakitsubataBuild,
 });

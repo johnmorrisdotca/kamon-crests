@@ -55,10 +55,6 @@ export const WARRIOR_HOUSES: readonly WarriorHouse[] = [
         { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/asano_k.html" },
         { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E9%B7%B9%E3%81%AE%E7%BE%BD" },
       ] },
-      { id: "geishu-takanoha", sources: [
-        { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E6%B5%85%E9%87%8E%E6%B0%8F" },
-        { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/asano_k.html" },
-      ] },
     ],
   },
   {

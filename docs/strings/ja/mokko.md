@@ -45,6 +45,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kokumochi-uri` name | 石持ち瓜 (こくもちうり) | Melon on a black disc |
 | `kokumochi-uri` construction | 黒い円から五つの白い裂片を抜きます。抜いた部分の内側に丸い白地を残し、五枚の花びらのまわりに細い巻きを置きます。花びらには白いしべを入れます。 | Strike the black disc and cut five pale lobes from it. Leave a circular field inside the openings. Set narrow curls around the five-petal flower, with a white stamen cut into each petal. |
 | `kokumochi-uri` source, place | 右頁、三段目、右から二列目「石持瓜」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, second column from the right: 石持瓜 (measured, and drawn with compass and ruler) |
+| `hananashi-kan-mokko` name | 花なし鐶木瓜 (はななしかんもっこう) | Quince of drawer handles, no flower |
+| `hananashi-kan-mokko` construction | 上下には幅の広い帯を、左右には深く曲がる帯を弧で描きます。それぞれの両端を接する弧で丸く巻き、隣の帯との間に細いすき間を残します。 | Strike two broad compass bands above and below the centre and two deeper bends at the sides. Round their ends with tangent arcs and leave a short gap where the bands approach one another. |
+| `hananashi-kan-mokko` source, place | 左頁、二段目、右から二列目「くわんもつくわ」 | left page, second row, second column from the right: くわんもつくわ |
 | `kan-mokko` name | 環木瓜 (かんもっこう) | Quince blossom of curled bands |
 | `kan-mokko` construction | 中央に四枚の花びらの花を、長い二枚を横に、短い二枚を縦にして置きます。花びらはどれも、直線の境の間に、丸い胴と、先と両肩の三つのふくらみを作ります。そのまわりを、木瓜の外の形の代わりに、幅の広い巻き端の帯四本で囲みます。上下には長く浅い帯、左右には深い帯を置きます。帯はどれも、中心が同じ二つの円の間の形で、両端は丸くふくらんで花の方へ巻き込みます。 | A four-petalled flower stands in the middle, its two long petals level and its two short ones upright. Each petal is a round body with a tip lobe and two shoulders between ruled seams. Four broad curled bands surround it in place of the quince's lobes: a long shallow band above and below, and a deeper band at each side. Each band is the space between two circles about one centre, and each end swells into a round bulb that rolls in towards the flower. |
 | `kan-mokko` source, place | 左頁、一段目、右から二列目「くワん木瓜」 | left page, first row, second column from the right: くワん木瓜 |
@@ -57,9 +60,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ken-mokko` source, place | 左頁、三段目、右から二列目「剣木瓜」 | left page, third row, second column from the right: 剣木瓜 |
 | `ken-mokko` family | 佐野 (さの) | Sano |
 | `ken-mokko` family source | 佐野（藤原氏秀郷流） — 沼田頼輔『日本紋章学』685コマ | Sano (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 685 |
-| `maru-ni-tachi-mokko` name | 丸に立ち木瓜 (まるにたちもっこう) | Upright quince blossom in a circle |
-| `maru-ni-tachi-mokko` construction | 輪の中心で四枚の丸い花びらを合わせます。各花びらには三重の白い弧があり、定規で引いた二本のすき間の間で細くなります。左右の花びらは上下より長く伸びます。 | Four round petals meet at the centre of a ring. Each petal has three nested white arcs and narrows between two ruled seams. The side petals are longer than the upper and lower pair. |
-| `maru-ni-tachi-mokko` source, place | 左頁、四段目、右から二列目「丸に立木瓜」 | left page, fourth row, second column from the right: 丸に立木瓜 |
+| `maru-ni-tama-mokko` name | 丸に玉木瓜 (まるにたまもっこう) | Jewel quince blossom in a circle |
+| `maru-ni-tama-mokko` construction | 輪の中心で四枚の丸い花びらを合わせます。各花びらには三重の白い弧があり、定規で引いた二本のすき間の間で細くなります。左右の花びらは上下より長く伸びます。 | Four round petals meet at the centre of a ring. Each petal has three nested white arcs and narrows between two ruled seams. The side petals are longer than the upper and lower pair. |
+| `maru-ni-tama-mokko` source, place | 左頁、四段目、右から二列目「丸ニ玉木瓜」 | left page, fourth row, second column from the right: 丸ニ玉木瓜 |
+| `ka` name | 窠 (か) | Melon-frame flower |
+| `ka` construction | 外円に沿って五つの幅広い裂片を置きます。各裂片には二つの丸い肩があり、その内側に両端を巻いた帯を置きます。短い白いしべと三つの丸い先端を持つ花びらが五枚あり、小さな円い中心を囲みます。 | Five broad lobes about the outside circle. Each lobe has two rounded shoulders and a curled band inside it. Five three-tipped petals, each with a short white stamen, meet around the small round heart. |
+| `ka` source, place | 右頁、四段目、右から二列目「くわ」（窠） | right page, fourth row, second column from the right: くわ (窠) |
 | `mokko-ni-ume-bachi` name | 木瓜に梅鉢 (もっこうにうめばち) | Plum bowl in a lobed frame |
 | `mokko-ni-ume-bachi` construction | 小さな円を囲んで丸い花びらを五枚置き、中心との間に短いしべを入れます。各花びらの外側に丸い裂片と両端を巻いた帯を置き、外の五組を5分の1回転ずつ離します。 | Place five round petals around a small central disc. Short filaments stand in the gaps around the heart. Each petal has a rounded lobe and a hooked band beyond it, and the five outer pieces stand one fifth of a turn apart. |
 | `mokko-ni-ume-bachi` source, place | 右頁、二段目、右から二列目「瓜ニ梅ばち」（寸法を測り、コンパスと定規で描いたもの） | right page, row 2, second column from the right: 瓜ニ梅ばち (measured, and drawn with compass and ruler) |
@@ -68,16 +74,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oda-mokko` note | 紋帳の二つの図では、花の真ん中に小さい丸が一つあるだけで、そのまわりにもう一本の線はありません。この絵の、中心の円のまわりの白い輪（外円の半径の0.08から0.14まで）は、この絵のために決めた幅で、紋帳から測ったものではありません。図とくらべて、これから決め直します。 | The book's two cells print one small ring at the centre of the flower and no second line round it. The white ring round the centre disc in this drawing (from 0.08 to 0.14 of the outer radius) is a width chosen for the drawing, not a measurement from the book, and is still to be settled against the cells. |
 | `oda-mokko` source, place | 右頁、二段目、右から三列目の五つ木瓜に唐花（名前の文字はまだ読み切れていません。寸法を測り、コンパスと定規で描いたもの） | right page, second row, third column from the right: the five-lobed quince with a five-petalled flower, its label not read for certain (measured, and drawn with compass and ruler) |
 | `oda-mokko` family | 織田 (おだ) | Oda |
-| `uri` name | 瓜 (うり) | Melon |
-| `uri` construction | 外円に沿って五つの幅広い裂片を置きます。各裂片には二つの丸い肩があり、その内側に両端を巻いた帯を置きます。短い白いしべと三つの丸い先端を持つ花びらが五枚あり、小さな円い中心を囲みます。 | Five broad lobes about the outside circle. Each lobe has two rounded shoulders and a curled band inside it. Five three-tipped petals, each with a short white stamen, meet around the small round heart. |
-| `uri` source, place | 右頁、四段目、右から二列目「くわ」（窠、五つの裂片を持つ瓜） | right page, fourth row, second column from the right: くわ (窠), the five-lobed melon |
 | `mitsu-uri` name | 三つ瓜 (みつうり) | Three melons |
 | `mitsu-uri` construction | 外円に沿って三つの幅広い裂片を並べ、うち一つを上に置きます。各裂片の内側には巻いた帯と三つの丸い先端を持つ小さな花びらを置き、花びらは円い中心を共有します。 | Three broad lobes on the compass circle, with one at the top. A curled band and a small three-tipped petal sit inside each lobe. The petals share a round heart. |
 | `mitsu-uri` source, place | 右頁、二段目、右から四列目「三ッ瓜」 | right page, second row, fourth column from the right: 三ッ瓜 |
-| `ryo-no-mokko` name | りょうの木瓜 (りょうのもっこう) | Ryō quince |
-| `ryo-no-mokko` construction | 中心のまわりに、輪の円を二つ描きます。中心の形は丸を三つ合わせた形で、舌形と舌形の間に一つずつあり、それぞれ中心から少し外にずらした点を中心にして描きます。ふくらみは丸を三つ合わせた形で、真ん中の丸がいちばん外に出ます。これを輪の上に重ねます。舌形は、円の両わきから中心へ直線を引いて作り、真ん中に白い筋を一本入れます。これをふくらみと中心の形の上に重ねます。上にふくらみと舌形を作り、そのとなりに中心の丸を一つ作り、それぞれ三分の一回転ずつ回して、あと二か所にも作ります。 | Strike the two circles of the band about the centre. The heart is three round lobes, one in each gap between two tongues, each struck about its own centre a little out from the middle. Each cap is three round lobes, the middle one farthest out, laid over the band. Each tongue is a circle with a ruled side from each flank to the centre and a white vein down its middle, laid over its cap and the heart. Build the cap and the tongue at the top and one lobe of the heart beside them, then each again at each third turn. |
-| `ryo-no-mokko` note | 紋帳の三つの舌形とふくらみと中心の丸は、大きさも向きも少しずつ違います。まっすぐ立つ舌形と、ふくらみ一つと、中心の丸一つを、三分の一回転ずつ回して描きました。 | The print's three tongues, caps and heart lobes differ in size and lean. The drawing repeats the upright tongue, one cap and one lobe of the heart at exact thirds. |
-| `ryo-no-mokko` source, place | 右頁、三段目、右から一列目「りやうの瓜」 | right page, third row, first column from the right: りやうの瓜 |
 | `maru-ni-neji-mokko` name | 丸に捻じ木瓜 (まるにねじもっこう) | Twisted quince whirl in a circle |
 | `maru-ni-neji-mokko` construction | 紋帳の輪は直径約304画素、幅約10画素なので、半径96単位、幅6.2単位とします。五つのふくらみは中心から約125〜140画素まで届くので、1画素を0.64単位とし、等間隔に並べて真ん中を白くあけます。 | The printed ring is about 304 pixels across with a band about 10 pixels wide, set here to a 96-unit radius and 6.2-unit width. The five printed reaches range from about 125 to 140 pixels, so the lobes repeat by exact fifths at 0.64 units per pixel and leave the centre open. |
 | `maru-ni-neji-mokko` note | ふくらみの片側に先の巻いた帯が沿います。五組を等間隔に置き、真ん中に小さなすき間を残します。 | Each lobe has a hooked band along one edge. Five equal turns leave the small centre open. |

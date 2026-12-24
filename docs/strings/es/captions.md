@@ -103,6 +103,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `horn` | Cuerno | 角 | Horn |
 | part `turtle` | Tortuga | 亀 | Turtle |
 | part `sparrow` | Gorrión | 雀 | Sparrow |
+| part `chick` | Polluelo | ひよこ | Chick |
 | part `plover` | Chorlito | 千鳥 | Plover |
 | part `dove` | Paloma | 鳩 | Dove |
 | part `crane` | Grulla | 鶴 | Crane |
@@ -140,7 +141,9 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `noshi` | Noshi | 熨斗 | Folded gift strip |
 | part `mallet` | Mazo | 槌 | Mallet |
 | part `pot-stand` | Soporte para olla | 釜敷 | Pot stand |
+| part `net` | Malla de red | 網 | Net mesh |
 | part `folded-letter` | Carta plegada | 結び文 | Folded letter |
+| part `charcoal` | Carbón vegetal | 炭 | Charcoal |
 | part `cotton-bundle` | Haz de algodón | 結綿 | Knotted cotton bundle |
 | part `bow` | Arco | 弓 | Bow |
 | part `bag` | Bolsa | 袋 | Bag |
@@ -149,6 +152,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `paper-lantern` | Farol de papel | 提灯 | Paper lantern |
 | part `weaving-beam` | Enjulio | 榺 | Weaving beam |
 | part `horse-bit` | Bocado | 轡 | Horse bit |
+| part `harness-leaf` | Hoja de arnés | 杏葉 | Harness leaf |
 | part `promoted-shogi-pawn` | Peón promovido | と金 | Promoted shogi pawn |
 | part `shogi-piece` | Pieza de shogi | 将棋駒 | Shogi piece |
 | part `fan-paper` | Hoja de abanico | 地紙 | Fan paper |
@@ -156,6 +160,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `paddle` | Remo | 櫂 | Paddle |
 | part `feather-brush` | Escobilla de plumas | 羽箒 | Feather brush |
 | part `shuttlecock` | Volante de bádminton | 羽根 | Shuttlecock |
+| part `battledore` | Pala de volante | 羽子板 | Battledore |
 | part `thread-spool` | Carrete de hilo | 糸巻 | Thread spool |
 | part `sail` | Vela | 帆 | Sail |
 | part `measuring-box` | Caja medidora | 枡 | Measuring box |

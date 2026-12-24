@@ -75,16 +75,16 @@ export const yotsuKaraKanBishi = defineCrest({
   build: yotsuKaraKanBishiBuild,
 });
 
-export const kanWaTsunagi = defineCrest({
-  id: "kan-wa-tsunagi",
-  name: { en: "Linked curled bands", ja: "環輪つなぎ" },
-  reading: "かんわつなぎ",
-  romaji: "kan wa tsunagi",
+export const hananashiKanMokko = defineCrest({
+  id: "hananashi-kan-mokko",
+  name: { en: "Quince of drawer handles, no flower", ja: "花なし鐶木瓜" },
+  reading: "はななしかんもっこう",
+  romaji: "hananashi kan mokkō",
   frame: "none",
   motifs: [{ motif: "curled-band", count: 4, arrangement: "ring" }],
   families: [],
-  aliases: ["くワんわつなぎ"],
-  source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "left page, second row, second column from the right: くワんわつなぎ", ja: "左頁、二段目、右から二列目「くワんわつなぎ」" }, read: "2026-11-27", measured: true },
+  aliases: ["くわんもつくわ", "鐶木瓜"],
+  source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "left page, second row, second column from the right: くわんもつくわ", ja: "左頁、二段目、右から二列目「くわんもつくわ」" }, read: "2026-11-27", measured: true },
   measured: "Four curled bands form a broad outline. The top and bottom bands are wider than the upright pair. On the 200-unit layout each side bowl has a centre radius of about 33 and a band width of about 10. Its sweep is about 214 degrees and the rounded ends are about 9 in radius. The upper and lower bands span about 103 units. The side bowls open towards the middle and opposite bands match by a half turn.",
   construction: {
     en: "Strike two broad compass bands above and below the centre and two deeper bends at the sides. Round their ends with tangent arcs and leave a short gap where the bands approach one another.",

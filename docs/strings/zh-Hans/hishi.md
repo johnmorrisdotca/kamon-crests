@@ -10,7 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `dai-hishi` name | 缺口菱形 | だい菱 (だいひし) | Notched lozenge |
 | `i-no-ji-bishi` name | “イ”字菱形 | イの字菱 (いのじびし) | Lozenge of the character イ |
 | `kage-matsukawa-bishi` name | 阴线松皮菱 | 陰松皮菱 (かげまつかわびし) | Pine-bark lozenge in outline |
-| `sandan-matsukawa-bishi` name | 三层松皮菱 | 三段松皮菱 (さんだんまつかわびし) | Three-tier pine-bark lozenge |
+| `mizoguchi-bishi` name | 沟口菱 | 溝口菱 (みぞぐちびし) | Mizoguchi lozenge |
 | `matsukawa-bishi` name | 松皮菱 | 松皮菱 (まつかわびし) | Pine-bark lozenge |
 | `mitsu-matsukawa-bishi-solid` name | 立方体三面松皮菱 | 三つ松皮菱（立体） (みつまつかわびし) | Three pine-bark lozenges in a cube |
 | `uke-bishi` name | 被四个钩抱住的菱形 | うけ菱 (うけびし) | Lozenge in four hooks |
@@ -32,4 +32,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-ishi` name | 五块石 | 五つ石 (いつついし) | Five stones |
 | `tsunagi-bishi` name | 相连的菱形 | 繋ぎ菱 (つなぎびし) | Linked lozenges |
 | `itowa-ni-mitsu-sangai-bishi` name | 极细圈内折叠的三个三层菱形 | 糸輪に三つ三階菱 (いとわにみつさんがいびし) | Three folded three-tier lozenges in a thread ring |
-| `saizuchi-bishi` name | 带花的才槌菱形 | 才槌菱 (さいづちびし) | Mallet lozenge with a flower |
+| `saiwai-bishi` name | 幸菱 | 幸菱 (さいわいびし) | Good-fortune lozenge |

@@ -15,7 +15,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sumitate-izutsu` name | 모서리를 세운 우물 난간 | 隅立て井筒 (すみたていづつ) | Well curb on point |
 | `maru-ni-izutsu` name | 원 안의 우물 난간 | 丸に井筒 (まるにいづつ) | Well curb in a circle |
 | `maru-ni-sumitate-izutsu` name | 원 안에 모서리를 세운 우물 난간 | 丸に隅立て井筒 (まるにすみたていづつ) | Well curb on point in a circle |
-| `fusen-izutsu` name | 부선(浮線) 우물 난간 | 浮線井筒 (ふせんいづつ) | Floating-line well curb |
 | `kara-izutsu` name | 당풍 우물 난간 | 唐井筒 (からいづつ) | Chinese-style well curb |
 | `wachigai-i` name | 엇걸린 우물 띠 | 輪違い井 (わちがいい) | Linked well bands |
 | `chuwa-ni-musubi-i` name | 중간 고리 안의 매듭 우물 | 中輪に結び井 (ちゅうわにむすびい) | Knotted well in a medium ring |

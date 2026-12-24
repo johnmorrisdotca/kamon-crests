@@ -114,8 +114,8 @@ export const kuchinashiBishiBuild = (c: Builder): void => {
   c.guideCircle(C0, ARCH_TIP[1]);
   c.guideCircle(C0, SIDE.hub);
   c.guideCircle(C0, ARCH.hub);
-  c.fill("gardenia", toPath(upperHalf, PLACING));
-  c.fill("gardenia", toPath(lensInk, PLACING));
-  c.fill("gardenia", toPath(upperHalf.map(turned), PLACING));
-  c.fill("gardenia", toPath(lensInk.map(turned), PLACING));
+  c.fill("helmet-horn", toPath(upperHalf, PLACING));
+  c.fill("helmet-horn", toPath(lensInk, PLACING));
+  c.fill("helmet-horn", toPath(upperHalf.map(turned), PLACING));
+  c.fill("helmet-horn", toPath(lensInk.map(turned), PLACING));
 };

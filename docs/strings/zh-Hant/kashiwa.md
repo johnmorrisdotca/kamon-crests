@@ -8,15 +8,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `kashiwa` description | 這一類別的基本紋樣是「三片槲葉」。題材：樹、草和葉。 | この系統の基本の紋は「三つ柏」です。題材は木、草や葉です。 | The base crest of this family is “Three oak leaves”. Motifs: Tree, Grass and leaf. |
 | `mitsu-gashiwa` name | 三片槲葉 | 三つ柏 (みつがしわ) | Three oak leaves |
 | `imo-kashiwa` name | 三片圓潤的槲葉 | いも柏 (いもかしわ) | Three small-scaled oak leaves |
-| `itowa-ni-musubi-gashiwa` name | 極細圈內打結的槲葉 | 糸輪に結び柏 (いとわにむすびがしわ) | Fine-line knotted oak leaves |
-| `itowa-ni-musubi-gashiwa` description | 三條平滑的帶子交織成結。細帶內側留白，形成三片葉子的形狀。 | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
-| `kabu-gashiwa` name | 三片尖頭的槲葉 | かぶ柏 (かぶかしわ) | Three pointed oak leaves |
+| `itokage-musubi-gashiwa` name | 細陰線的打結槲葉 | 糸陰結び柏 (いとかげむすびがしわ) | Knotted oak leaves in thin outline |
+| `itokage-musubi-gashiwa` description | 三條平滑的帶子交織成結。細帶內側留白，形成三片葉子的形狀。 | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
 | `kashiwa-tomoe` name | 槲葉巴紋 | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` description | 三片寬大的槲葉繞圓形連接處旋轉。每處重疊都有白縫隔開。 | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
 | `maru-ni-demitsu-kashiwa` name | 圓框內外展的三片槲葉 | 丸に出三つ柏 (まるにでみつかしわ) | Three spreading oak leaves in a circle |
 | `maru-ni-demitsu-kashiwa` description | 三片寬槲葉越過圓環內緣，在中央的圓形連接處匯合。 | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |
 | `musubi-gashiwa` name | 打結的槲葉 | 結び柏 (むすびがしわ) | Knotted oak leaves |
 | `musubi-gashiwa` description | 三條波浪邊的帶子交織成槲葉形的結。白色斷口表示哪條帶子從下方穿過。 | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
+| `oni-gashiwa` name | 鬼槲葉 | 鬼柏 (おにがしわ) | Demon oak leaves |
 | `tsuru-gashiwa` name | 帶蔓的槲葉 | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuyo-itowa-tosa-gashiwa` name | 極細圈內的土佐槲葉 | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
 | `tsuyo-itowa-tosa-gashiwa` description | 極細圈圍住三片尖頭槲葉，葉片匯於一個小圓心。 | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |

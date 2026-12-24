@@ -22,13 +22,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `imo-kashiwa` name | いも柏 (いもかしわ) | Three small-scaled oak leaves |
 | `imo-kashiwa` construction | ふくらみのある細い三枚の柏を、小さな丸い中心に合わせます。 | Three narrow, rounded oak leaves meet in a small round joint. |
 | `imo-kashiwa` source, place | 左頁、一段目、右から三列目「いもかしワ」 | left page, first row, third column from the right: いもかしワ |
-| `itowa-ni-musubi-gashiwa` name | 糸輪に結び柏 (いとわにむすびがしわ) | Fine-line knotted oak leaves |
-| `itowa-ni-musubi-gashiwa` construction | 17コマの図から帯のなめらかな弧を測り、先端を中心から約151画素にそろえます。帯を三等分の角度で回し、下を通るところを白く抜きます。 | Frame 17 gives the smooth paired arcs and tips roughly 151 pixels from the centre. The band repeats in three equal turns, and the crossings are cut where each band runs underneath. |
-| `itowa-ni-musubi-gashiwa` note | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
-| `itowa-ni-musubi-gashiwa` source, place | 右頁、三段目、右から一列目「糸にむすび柏」 | right page, third row, first column from the right: 糸にむすび柏 |
-| `kabu-gashiwa` name | かぶ柏 (かぶかしわ) | Three pointed oak leaves |
-| `kabu-gashiwa` construction | 丸い中心から、縁がぎざぎざの柏を三枚、外へ向けて開きます。 | Three jagged oak leaves turn away from a round heart. |
-| `kabu-gashiwa` source, place | 右頁、四段目、右から二列目「かぶかしワ」 | right page, fourth row, second column from the right: かぶかしワ |
+| `itokage-musubi-gashiwa` name | 糸陰結び柏 (いとかげむすびがしわ) | Knotted oak leaves in thin outline |
+| `itokage-musubi-gashiwa` construction | 17コマの図から帯のなめらかな弧を測り、先端を中心から約151画素にそろえます。帯を三等分の角度で回し、下を通るところを白く抜きます。 | Frame 17 gives the smooth paired arcs and tips roughly 151 pixels from the centre. The band repeats in three equal turns, and the crossings are cut where each band runs underneath. |
+| `itokage-musubi-gashiwa` note | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
+| `itokage-musubi-gashiwa` source, place | 右頁、三段目、右から一列目「糸かけむすび柏」 | right page, third row, first column from the right: 糸かけむすび柏 |
 | `kashiwa-tomoe` name | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` construction | 16コマの図から波形の葉、曲がる葉脈、丸い中心を測ります。一枚の葉を三等分の角度で回し、となりの葉に重なるところを白く抜きます。 | Frame 16 gives the scalloped blade, curved ribs and round joint. One blade is turned in three equal places, with white cut along its overlap with the next leaf. |
 | `kashiwa-tomoe` note | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
@@ -41,6 +38,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `musubi-gashiwa` construction | 17コマの図から帯の内外の波形を測り、三つの先端を中心から約168画素の位置にそろえます。帯を三等分の角度で回し、下を通るところに細い白いすき間を残します。 | The scalloped outer and inner edges of each strand come from frame 17, with the three tips about 168 pixels from the centre. The strands turn in even thirds and leave a narrow white break where one runs under another. |
 | `musubi-gashiwa` note | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
 | `musubi-gashiwa` source, place | 右頁、四段目、右から一列目「ゆふむすびかしは」 | right page, fourth row, first column from the right: ゆふむすびかしは |
+| `oni-gashiwa` name | 鬼柏 (おにがしわ) | Demon oak leaves |
+| `oni-gashiwa` construction | 丸い中心から、縁がぎざぎざの柏を三枚、外へ向けて開きます。 | Three jagged oak leaves turn away from a round heart. |
+| `oni-gashiwa` source, place | 右頁、四段目、右から二列目「おにかしわ」 | right page, fourth row, second column from the right: おにかしわ |
 | `tsuru-gashiwa` name | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuru-gashiwa` construction | 丸い中心を三枚の柏で囲み、その間から二股に巻く蔓を三つ伸ばします。 | Three oak leaves surround a round heart. Three paired curls spring from the spaces between them. |
 | `tsuru-gashiwa` source, place | 右頁、二段目、右から二列目「蔓かしは」 | right page, second row, second column from the right: 蔓かしは |

@@ -30,20 +30,20 @@ export const musubicho = defineCrest({
 });
 
 export const jogeMusubicho = defineCrest({
-  id: "joge-no-musubicho",
-  name: { en: "Upper and lower knotted butterflies", ja: "上下の結び蝶" },
-  reading: "じょうげのむすびちょう",
-  romaji: "jōge no musubichō",
+  id: "joge-no-mukai-cho",
+  name: { en: "Butterflies facing up and down", ja: "上下の向かい蝶" },
+  reading: "じょうげのむかいちょう",
+  romaji: "jōge no mukai chō",
   frame: "none",
   motifs: [{ motif: "butterfly", count: 2, arrangement: "facing" }],
   families: [],
-  aliases: ["上下のむすびてふ"],
+  aliases: ["上下のむかひてふ"],
   source: {
     ...SHINSEN_MONCHO,
     frame: 34,
     place: {
-      en: "left page, second row, first column from the right: 上下のむすびてふ",
-      ja: "左頁、二段目、右から一列目「上下のむすびてふ」",
+      en: "left page, second row, first column from the right: 上下のむかひてふ",
+      ja: "左頁、二段目、右から一列目「上下のむかひてふ」",
     },
     read: "2026-11-27",
     measured: true,
@@ -238,21 +238,21 @@ export const bizenCho = defineCrest({
   build: bizenChoBuild,
 });
 
-export const suoCho = defineCrest({
-  id: "suo-cho",
-  name: { en: "Suō butterfly", ja: "周防蝶" },
-  reading: "すおうちょう",
-  romaji: "suō chō",
+export const inshuCho = defineCrest({
+  id: "inshu-cho",
+  name: { en: "Inshū butterfly", ja: "因州蝶" },
+  reading: "いんしゅうちょう",
+  romaji: "inshū chō",
   frame: "ring-thread",
   motifs: [{ motif: "butterfly", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["周防てふ"],
+  aliases: ["因州てふ"],
   source: {
     ...SHINSEN_MONCHO,
     frame: 34,
     place: {
-      en: "right page, second row, first column from the right: 周防てふ",
-      ja: "右頁、二段目、右から一列目「周防てふ」",
+      en: "right page, second row, first column from the right: 因州てふ",
+      ja: "右頁、二段目、右から一列目「因州てふ」",
     },
     read: "2026-11-27",
     measured: true,

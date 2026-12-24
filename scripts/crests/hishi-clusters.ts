@@ -4,20 +4,20 @@ import { mitsuMatsukawaBishiSolidBuild } from "./drawn/mitsu-matsukawa-bishi-sol
 import { sandanMatsukawaBishiBuild } from "./drawn/sandan-matsukawa-bishi.ts";
 import { defineCrest } from "./util.ts";
 
-export const saizuchiBishi = defineCrest({
-  id: "saizuchi-bishi",
-  name: { en: "Mallet lozenge with a flower", ja: "才槌菱" },
-  reading: "さいづちびし",
-  romaji: "saizuchi bishi",
+export const saiwaiBishi = defineCrest({
+  id: "saiwai-bishi",
+  name: { en: "Good-fortune lozenge", ja: "幸菱" },
+  reading: "さいわいびし",
+  romaji: "saiwai bishi",
   frame: "none",
   motifs: [{ motif: "diamond", count: 1, arrangement: "quartered" }, { motif: "flower-lozenge", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["さいづちひし"],
+  aliases: ["さいはいひし"],
   construction: {
     en: "A lozenge has rectangular bites in each side. White diagonal seams lead to the four-petalled flower in its centre. The small white outline around the flower keeps it distinct from the notched field.",
     ja: "菱の四辺に角形の切り欠きを入れます。斜めの白い筋は中央の花菱に向かいます。花菱のまわりに細い白線を残し、外側の菱と分けます。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, third row, second column from the right: さいづちひし", ja: "右頁、三段目、右から二列目「さいづちひし」" }, read: "2026-11-27", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, third row, second column from the right: さいはいひし", ja: "右頁、三段目、右から二列目「さいはいひし」" }, read: "2026-11-27", measured: true },
   measured: "The notched frame is about 317 by 258 pixels. The flower spans roughly half to three fifths of the outer width. Four small bites along each side regularise the printed notches.",
   build: drawn.saizuchiBishiBuild,
 });
@@ -80,24 +80,24 @@ export const mitsuMatsukawaBishiSolid = defineCrest({
   build: mitsuMatsukawaBishiSolidBuild,
 });
 
-export const sandanMatsukawaBishi = defineCrest({
-  id: "sandan-matsukawa-bishi",
-  name: { en: "Three-tier pine-bark lozenge", ja: "三段松皮菱" },
-  reading: "さんだんまつかわびし",
-  romaji: "sandan matsukawa bishi",
+export const mizoguchiBishi = defineCrest({
+  id: "mizoguchi-bishi",
+  name: { en: "Mizoguchi lozenge", ja: "溝口菱" },
+  reading: "みぞぐちびし",
+  romaji: "mizoguchi bishi",
   frame: "none",
   motifs: [{ motif: "diamond", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["□石ひし"],
+  aliases: ["溝口ひし"],
   construction: {
     en: "A lozenge opens into three levels of corners on either side of its centre. The steps and the four principal points come from intersecting ruled lines.",
     ja: "菱の中心から両側へ開き、左右の角を三段にします。段と主な四つの先は、直線の交点で決めます。",
   },
   note: {
-    en: "The working name describes the stepped outline, and part of the printed caption remains unread. Match the opposite steps across both axes.",
-    ja: "名は三段の輪郭を表した仮のもので、紋帳の名には読めない字が残ります。段は縦横の中心線でそろえます。",
+    en: "Match the opposite steps across both axes.",
+    ja: "段は縦横の中心線でそろえます。",
   },
   measured: "The print spans roughly 300 by 270 pixels, with two shoulder notches between each of the four principal points. Use a 188 by 170-unit lozenge, and average the opposite corners and shoulders about the two axes.",
-  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, second row, second column from the right: □石ひし", ja: "右頁、二段目、右から二列目「□石ひし」" }, read: "2026-12-09", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, second row, second column from the right: 溝口ひし", ja: "右頁、二段目、右から二列目「溝口ひし」" }, read: "2026-12-09", measured: true },
   build: sandanMatsukawaBishiBuild,
 });

@@ -56,16 +56,16 @@ export const kumiawaseMitsuKarigane = defineCrest({
   build: kumiawaseMitsuKariganeBuild,
 });
 
-export const chuMitsuKarigane = defineCrest({
-  id: "chu-mitsu-karigane",
-  name: { en: "Medium three wild geese", ja: "中三つ雁金" },
-  reading: "ちゅうみつかりがね",
-  romaji: "chū mitsu karigane",
+export const chuwaNiMitsuKarigane = defineCrest({
+  id: "chuwa-ni-mitsu-karigane",
+  name: { en: "Three wild geese in a medium ring", ja: "中輪に三つ雁金" },
+  reading: "ちゅうわにみつかりがね",
+  romaji: "chūwa ni mitsu karigane",
   frame: "ring-thin",
   motifs: [{ motif: "goose", count: 3, arrangement: "radial" }],
   families: [],
-  aliases: ["中三ッ雁金"],
-  source: cell(18, "right page, row 3, second column from the right: 中三ッ雁金", "右頁、三段目、右から二列目「中三ッ雁金」"),
+  aliases: ["中わ三ツ厂金"],
+  source: cell(18, "right page, row 3, second column from the right: 中わ三ツ厂金", "右頁、三段目、右から二列目「中わ三ツ厂金」"),
   measured: "A light ring surrounds the three-wing group, with a narrow gap between the ring and the outer corners. The three heads have short pointed beaks. The upper wing tip sits just left of the upright axis.",
   construction: {
     en: "Place three joined geese inside a fine ring. Leave a white gap around the wing tips. Set the upper tip just left of the upright axis as the book shows.",

@@ -9,7 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kage-no-masu` name | 윤곽선만 그린 되 | 陰の枡 (かげのます) | Outlined measuring box |
 | `chuwa-ni-masu` name | 중간 고리 안의 되 | 中輪に枡 (ちゅうわにます) | Measuring box in a medium ring |
 | `chuwa-ni-mitsu-masu` name | 중간 고리 안의 되 셋 | 中三つ枡 (ちゅうみつます) | Three measuring boxes in a ring |
-| `chuwa-ni-hitotsu-kasane-masu` name | 중간 고리 안의 겹친 되 하나 | 中輪に一つ重ね枡 (ちゅうわにひとつかさねます) | One nested measuring box in a medium ring |
+| `chuwa-ni-futatsu-kasane-masu` name | 중간 고리 안의 포갠 되 둘 | 中輪に二つ重ね枡 (ちゅうわにふたつかさねます) | Two nested measuring boxes in a medium ring |
 | `itowa-ni-sangai-masu` name | 실 고리 안의 삼층 되 | 糸輪に三階枡 (いとわにさんがいます) | Three-tier measuring box in a thin ring |
 | `kasane-masu-ni-ume` name | 겹친 되 안의 매화 | 重ね枡に梅 (かさねますにうめ) | Plum blossom in two stacked measuring boxes |
 | `mitsu-masu-owari-tsuta` name | 되 셋 안의 크게 갈라진 담쟁이 | 三つ枡大割蔦 (みつますおおわりつた) | Large split ivy in three measuring boxes |

@@ -15,8 +15,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futowa-ni-tsuru-katabami` name | 粗圈内带蔓的酢浆草 | 太輪に蔓片喰 (ふとわにつるかたばみ) | Vine wood sorrel in a thick ring |
 | `futowa-ni-tsuru-katabami` description | 原图的粗圈内有六道细卷纹，分成三对镜像，彼此留白。 | 紋帳の太い輪の内に細い巻きを六つ置きます。左右対称の巻きを三組作り、間を白くあけます。 | Six narrow curls sit inside the print’s heavy ring. The curls mirror in three pairs with white between them. |
 | `ken-katabami` name | 带剑的酢浆草 | 剣片喰 (けんかたばみ) | Sword wood sorrel |
-| `maru-ni-hanare-ken-katabami` name | 圆框内带分离剑的酢浆草 | 丸に離れ剣片喰 (まるにはなれけんかたばみ) | Separated sword wood sorrel in a circle |
-| `maru-ni-hanare-ken-katabami` description | 三片宽剑刃与三片心形叶交替排列。 | 幅広い剣とハート形の葉を三つずつ交互に並べます。 | Three broad blades alternate with three heart-shaped leaves. |
+| `maru-ni-jakushu-katabami` name | 圆框内的若州酢浆草 | 丸に若州片喰 (まるにじゃくしゅうかたばみ) | Wakasa wood sorrel in a circle |
+| `maru-ni-jakushu-katabami` description | 三片宽剑刃与三片心形叶交替排列。 | 幅広い剣とハート形の葉を三つずつ交互に並べます。 | Three broad blades alternate with three heart-shaped leaves. |
 | `maru-ni-ken-katabami` name | 圆框内带剑的酢浆草 | 丸に剣片喰 (まるにけんかたばみ) | Sword wood sorrel in a circle |
 | `kokumochi-katabami` name | 黑圆底上的酢浆草 | 石持ち片喰 (こくもちかたばみ) | Wood sorrel on a black disc |
 | `sakai-katabami` name | 酒井酢浆草 | 酒井片喰 (さかいかたばみ) | Sakai wood sorrel |

@@ -7,6 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `karahana` | 唐花 | 唐花 (からはな) | Karahana (arabesque flower) |
 | family `karahana` description | 這一類別的基本紋樣是「唐花」。題材：花、紋樣。 | この系統の基本の紋は「唐花」です。題材は花、模様です。 | The base crest of this family is “Arabesque flower”. Motifs: Flower, Pattern. |
 | `karahana` name | 唐花 | 唐花 (からはな) | Arabesque flower |
+| `chu-kage-karahana` name | 中陰線的唐花 | 中陰唐花 (ちゅうかげからはな) | Arabesque flower in medium outline |
 | `fusen-hana-ryo` name | 浮線花綾 | 浮線花綾 (ふせんはなりょう) | Floating-line flower roundel |
 | `ken-karahana-kuzushi` name | 帶劍的變形唐花 | 剣唐花崩し (けんからはなくずし) | Stylized sword arabesque flower |
 | `mutsu-karahana` name | 六瓣唐花 | 六つ唐花 (むつからはな) | Six-petalled arabesque flower |

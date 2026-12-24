@@ -9,10 +9,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-tabane-noshi` name | Drei gebündelte Noshi | 三つ束ね熨斗 (みつたばねのし) | Three bundled noshi |
 | `hitotsu-noshi` name | Ein Noshi | 一つ熨斗 (ひとつのし) | Single noshi |
 | `kazari-noshi` name | Zier-Noshi | 飾り熨斗 (かざりのし) | Decorative noshi |
-| `musubi-noshi` name | Geknotetes Noshi | 結び熨斗 (むすびのし) | Knotted noshi |
+| `mukai-noshi` name | Einander zugewandte Noshi | 向かい熨斗 (むかいのし) | Facing noshi |
 | `noshi-cho` name | Schmetterling aus gefaltetem Papier | 熨斗蝶 (のしちょう) | Butterfly of folded paper |
 | `ori-noshi-cho` name | Schmetterling aus gefaltetem Noshi | 折り熨斗蝶 (おりのしちょう) | Folded noshi butterfly |
 | `tabane-noshi` name | Gebündelte Noshi | 束ね熨斗 (たばねのし) | Bundled noshi |
-| `kasane-noshi` name | Überlagerte Noshi | 重ね熨斗 (かさねのし) | Layered noshi |
+| `katabami-noshi` name | Noshi in Sauerkleeform | 片喰熨斗 (かたばみのし) | Noshi wood sorrel |
 | `noshi-no-maru` name | Noshi-Streifen im Kreis | 熨斗の丸 (のしのまる) | Noshi strips in a ring |
 | `yukiwa-ni-chigai-ori-noshi` name | Gekreuzte gefaltete Noshi im Schneering | 雪輪に違い折り熨斗 (ゆきわにちがいおりのし) | Crossed folded noshi in a snow ring |

@@ -25,7 +25,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hatsuki-kiku-bishi` name | 잎 달린 국화 마름모 | 葉付き菊菱 (はつききくびし) | Chrysanthemum lozenge with leaves |
 | `hatsuki-kyo-giku` name | 잎 달린 교토 국화 | 葉付き京菊 (はつききょうぎく) | Kyoto chrysanthemum with leaves |
 | `kaburo-yae-giku` name | 꽃잎이 처진 겹국화 | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
-| `kiku-no-eda` name | 국화 가지 | 菊の枝 (きくのえだ) | Chrysanthemum branch |
+| `kiku-no-orieda` name | 꺾인 가지의 국화 | 菊の折り枝 (きくのおりえだ) | Chrysanthemum on a broken-off branch |
 | `kiku-ori-eda` name | 꺾인 국화 가지 | 菊折り枝 (きくおりえだ) | Broken-off chrysanthemum branch |
 | `kyo-giku` name | 교토 국화 | 京菊 (きょうぎく) | Kyoto chrysanthemum |
 | `mitsuba-ura-hon-giku` name | 세 잎을 곁들인 뒷면 국화 | 三つ葉裏本菊 (みつばうらほんぎく) | Back-view chrysanthemum with three leaf sprays |

@@ -36,7 +36,7 @@ import * as usagiVariants from "./usagi-variants.ts";
 import * as choTomoe from "./cho-tomoe.ts";
 import * as choFlight from "./cho-flight.ts";
 import * as choGuruma from "./cho-guruma.ts";
-import * as mitsuKuruiCho from "./mitsu-kurui-cho.ts";
+import * as mitsuKarahaCho from "./mitsu-kurui-cho.ts";
 import * as choMore from "./cho-more.ts";
 import * as yoshidaCho from "./yoshida-cho.ts";
 import * as oikakeFutatsuKame from "./oikake-futatsu-kame.ts";
@@ -49,7 +49,7 @@ import * as ya from "./ya.ts";
 import * as yaWheels from "./ya-wheels.ts";
 import * as takanohaArrangements from "./takanoha-arrangements.ts";
 import * as izutsuForms from "./izutsu-forms.ts";
-import * as fusenIzutsu from "./fusen-izutsu.ts";
+import * as fusenIcho from "./fusen-izutsu.ts";
 import * as igetaArrangements from "./igeta-arrangements.ts";
 import * as kuwagata from "./kuwagata.ts";
 import * as hoshiKuwagata from "./hoshi-kuwagata.ts";
@@ -64,14 +64,14 @@ import * as itsutsuYamagata from "./itsutsu-yamagata.ts";
 import * as itsutsuYamagataGuruma from "./itsutsu-yamagata-guruma.ts";
 import * as mitsuChigaiYamagata from "./mitsu-chigai-yamagata.ts";
 import * as kenYotsuBoshi from "./ken-yotsu-boshi.ts";
-import * as fukiNoYukiwa from "./fuki-no-yukiwa.ts";
+import * as fubukiNoYukiwa from "./fuki-no-yukiwa.ts";
 import * as janomeWa from "./janome-wa.ts";
 import * as kenYotsume from "./ken-yotsume.ts";
 import * as oboroSuhama from "./oboro-suhama.ts";
 import * as yamaNoJiBishi from "./yama-no-ji-bishi.ts";
 import * as mitsuRinpo from "./mitsu-rinpo.ts";
-import * as mitsuKumiawaseYamagata from "./mitsu-kumiawase-yamagata.ts";
-import * as itowaNiHosoMitsuBoshi from "./itowa-ni-hoso-mitsu-boshi.ts";
+import * as mitsuKashiraAwaseYamagata from "./mitsu-kumiawase-yamagata.ts";
+import * as itowaNiKenMitsuBoshi from "./itowa-ni-hoso-mitsu-boshi.ts";
 import * as ume from "./ume.ts";
 import * as kiku from "./kiku.ts";
 import * as karahana from "./karahana.ts";
@@ -199,7 +199,7 @@ import * as rinpo from "./rinpo.ts";
 
 import * as oikakeBishiKakitsubata from "./oikake-bishi-kakitsubata.ts";
 import * as mitsuwariNadeshiko from "./mitsuwari-nadeshiko.ts";
-const modules: Record<string, unknown>[] = [ichoBishi, mitsuwariNadeshiko, oikakeBishiKakitsubata, fusenryo, daikon, geometric, fuji, dragons, kai, shapes, plainForms, tomoe, flowers, kiku, ume, karahana, mokko, leaves, kiri, objects, arms, natural, birds, oyakoBato, hatoCells, tier1, kikkoVariants, greatLeaves, variants, kakuMeyui, hikiryo, lattice, meyui, ogi, iori, inazuma, uchiwa, gaku, wachigai, shippo, kaku, yukiwa, sakura, kikyo, kikyoKnots, zeni, kaiVariants, manji, kuruma, kikyoCurled, fundo, kariganeVariants, masu, usagiVariants, choVariants, choFlight, mokkoVariants, kikyoProfile, yama, kama, meyuiVariants, ringedCharacters, inazumaVariants, masakariVariants, wachigaiFlowers, kakuMore, kotoji, itomaki, gentianWheels, kan, katabami, suzumeMore, ho, gentianLeaves, inazumaFrets, gentianThread, icho, shogiKoma, goRingo, kariganeWheels, kame, ishidatami, kakuCorners, jigami, omodaka, yamamichi, maribasami, paddles, kamashiki, mapleStream, meyuiSets, chigiri, myoga, dianthus, mokkoArrangements, kutsuwa, kakuWoven, kashiwa, kashiwaLeaves, kase, peonyFaces, tsuta, janome, horns, koma, tsutaArrangements, nashi, tachibanaBoughs, peonyOrbits, suhama, yamagataPairs, hyotan, kotoNoTsume, fumi, chinaPink, tessen, yumi, awaSprays, kuchinashi, heishi, teaFruit, asaArrangements, spatterdock, fukuro, kurumi, warabi, sugi, sumire, renge, asaTail, mamezo, hoju, zukin, gotoku, futowaKoma, shamigoma, spoolToy, tsuzumi, noshi, chigaiMitsuYamagata, chochin, hansho, hane, tsuchi, yuiwata, sanNoJi, mitsuwariKurusu, mitsuTsuruMakuwa, yotsuYamagata, nanten, hoshi, kuyoArrangements, aoiVariants, ya, yaWheels, kikkoArrangements, waClassA, takanohaArrangements, waAndKanawa, kasaneMitsuBoshi, urokoForms, aoiWheels, tsukiClassA, tsuruClassA, hishiForms, hishiClusters, hishiBark, kiriVariants, komochiWa, izutsuForms, hanabishiForms, kuginukiForms, yuiwataBishi, nejiWa, kiriStanding, kiriRosettes, wellLattice, tomoeRings, hanabishiDetail, kiriSplit, kiriWheels, wellProjection, hanabishiClusters, hanabishiDivisions, wellKnots, foldedWells, hanabishiKage, sasaGroups, sasaGeometry, takanohaFramed, sasaStems, kuwagata, matsuFolded, matsuLinked, matsuCurled, matsuCrowns, chojiCircles, chojiSpokes, chojiShaped, rinpo, ogiLattices, spatterdockLozenge, uchiwaPine, kutsuwaBishi, ikari, gionBishi, chojiTomoe, tomoeLinks, kagi, fusenIzutsu, hoshiKuwagata, igetaArrangements, juNoJi, kabutoGai, kurusuBishi, hanabishiEyes, tomoeTwists, choTomoe, hanabishiVines, hanabishiFans, hanabishiRingKnots, hanabishiPanels, hanabishiCornerPanels, kikkoWithFlowers, kikkoShellPanels, sakuraBranches, kasa, rice, orchidBranches, hishiPyramid, hishiLinks, hishiKage, yamagata, hishiUke, iriYamagata, kakuHizumi, karahanaSplit, sashiawaseIriYamagata, itsutsuYamagata, kakuHakkaku, itsutsuYamagataGuruma, karahanaVine, manjiUke, mitsuChigaiYamagata, manjiBishi, antlerPairs, hikiryoTsunagi, kenYotsuBoshi, manjiKnot, hanabishiSplit, kanawaFive, hanabishiCrane, kanSix, fukiNoYukiwa, karahanaFusenRing, karahanaSide, mokkoBands, mokkoSplit, kuyoMusubi, kuyoHosokawa, janomeWa, kenYotsume, yukiwaYamakaze, oboroSuhama, yamaNoJiBishi, shoNoJi, karakasa, chojiVine, chojiKiri, mitsuRinpo, kasumiZuki, tsuruVariants, togarashi, hoya, yamabuki, kakitsubata, mitsuKumiawaseYamagata, hornPairs, itowaNiHosoMitsuBoshi, uriSwords, kotojiKikyo, iNoJiBishi, musubiKarigane, musubiKariganeVariants, asaNoHaGuruma, mitsuwariUmebachi, mukoOmodaka, kokumochiKatabami, hei, choGuruma, mitsuKuruiCho, choMore, yoshidaCho, horaiKame, mukaiEbi, oikakeFutatsuKame];
+const modules: Record<string, unknown>[] = [ichoBishi, mitsuwariNadeshiko, oikakeBishiKakitsubata, fusenryo, daikon, geometric, fuji, dragons, kai, shapes, plainForms, tomoe, flowers, kiku, ume, karahana, mokko, leaves, kiri, objects, arms, natural, birds, oyakoBato, hatoCells, tier1, kikkoVariants, greatLeaves, variants, kakuMeyui, hikiryo, lattice, meyui, ogi, iori, inazuma, uchiwa, gaku, wachigai, shippo, kaku, yukiwa, sakura, kikyo, kikyoKnots, zeni, kaiVariants, manji, kuruma, kikyoCurled, fundo, kariganeVariants, masu, usagiVariants, choVariants, choFlight, mokkoVariants, kikyoProfile, yama, kama, meyuiVariants, ringedCharacters, inazumaVariants, masakariVariants, wachigaiFlowers, kakuMore, kotoji, itomaki, gentianWheels, kan, katabami, suzumeMore, ho, gentianLeaves, inazumaFrets, gentianThread, icho, shogiKoma, goRingo, kariganeWheels, kame, ishidatami, kakuCorners, jigami, omodaka, yamamichi, maribasami, paddles, kamashiki, mapleStream, meyuiSets, chigiri, myoga, dianthus, mokkoArrangements, kutsuwa, kakuWoven, kashiwa, kashiwaLeaves, kase, peonyFaces, tsuta, janome, horns, koma, tsutaArrangements, nashi, tachibanaBoughs, peonyOrbits, suhama, yamagataPairs, hyotan, kotoNoTsume, fumi, chinaPink, tessen, yumi, awaSprays, kuchinashi, heishi, teaFruit, asaArrangements, spatterdock, fukuro, kurumi, warabi, sugi, sumire, renge, asaTail, mamezo, hoju, zukin, gotoku, futowaKoma, shamigoma, spoolToy, tsuzumi, noshi, chigaiMitsuYamagata, chochin, hansho, hane, tsuchi, yuiwata, sanNoJi, mitsuwariKurusu, mitsuTsuruMakuwa, yotsuYamagata, nanten, hoshi, kuyoArrangements, aoiVariants, ya, yaWheels, kikkoArrangements, waClassA, takanohaArrangements, waAndKanawa, kasaneMitsuBoshi, urokoForms, aoiWheels, tsukiClassA, tsuruClassA, hishiForms, hishiClusters, hishiBark, kiriVariants, komochiWa, izutsuForms, hanabishiForms, kuginukiForms, yuiwataBishi, fujiWa, kiriStanding, kiriRosettes, wellLattice, tomoeRings, hanabishiDetail, kiriSplit, kiriWheels, wellProjection, hanabishiClusters, hanabishiDivisions, wellKnots, foldedWells, hanabishiKage, sasaGroups, sasaGeometry, takanohaFramed, sasaStems, kuwagata, matsuFolded, matsuLinked, matsuCurled, matsuCrowns, chojiCircles, chojiSpokes, chojiShaped, rinpo, ogiLattices, spatterdockLozenge, uchiwaPine, kutsuwaBishi, ikari, gionBishi, chojiTomoe, tomoeLinks, kagi, fusenIcho, hoshiKuwagata, igetaArrangements, juNoJi, kabutoGai, kurusuBishi, hanabishiEyes, tomoeTwists, choTomoe, hanabishiVines, hanabishiFans, hanabishiRingKnots, hanabishiPanels, hanabishiCornerPanels, kikkoWithFlowers, kikkoShellPanels, sakuraBranches, kasa, rice, orchidBranches, hishiPyramid, hishiLinks, hishiKage, yamagata, hishiUke, iriYamagata, kakuHizumi, karahanaSplit, sashiawaseIriYamagata, itsutsuYamagata, kakuHakkaku, itsutsuYamagataGuruma, karahanaVine, manjiUke, mitsuChigaiYamagata, manjiBishi, antlerPairs, hikiryoTsunagi, kenYotsuBoshi, manjiKnot, hanabishiSplit, kanawaFive, hanabishiCrane, kanSix, fubukiNoYukiwa, karahanaFusenRing, karahanaSide, mokkoBands, mokkoSplit, kuyoMusubi, kuyoHosokawa, janomeWa, kenYotsume, yukiwaYamakaze, oboroSuhama, yamaNoJiBishi, shoNoJi, karakasa, chojiVine, chojiKiri, mitsuRinpo, kasumiZuki, tsuruVariants, togarashi, hoya, yamabuki, kakitsubata, mitsuKashiraAwaseYamagata, hornPairs, itowaNiKenMitsuBoshi, uriSwords, kotojiKikyo, iNoJiBishi, musubiKarigane, musubiKariganeVariants, asaNoHaGuruma, mitsuwariUmebachi, mukoOmodaka, kokumochiKatabami, hei, choGuruma, mitsuKarahaCho, choMore, yoshidaCho, horaiKame, mukaiEbi, oikakeFutatsuKame];
 import * as ogiLattices from "./ogi-lattices.ts";
 
 import * as spatterdockLozenge from "./spatterdock-lozenge.ts";
@@ -267,7 +267,7 @@ import * as tsukiClassA from "./tsuki-class-a.ts";
 import * as tsuruClassA from "./tsuru-class-a.ts";
 import * as tsuruVariants from "./tsuru-variants.ts";
 import * as komochiWa from "./komochi-wa.ts";
-import * as nejiWa from "./neji-wa.ts";
+import * as fujiWa from "./neji-wa.ts";
 import * as chigaiMitsuYamagata from "./chigai-mitsu-yamagata.ts";
 
 import * as chochin from "./chochin.ts";
@@ -402,8 +402,8 @@ modules.push(oikakeNami);
 import * as mitsuwariNami from "./mitsuwari-nami.ts";
 modules.push(mitsuwariNami);
 
-import * as odoriNami from "./odori-nami.ts";
-modules.push(odoriNami);
+import * as okuriNami from "./odori-nami.ts";
+modules.push(okuriNami);
 
 import * as chuwaNiTachiNami from "./chuwa-ni-tachi-nami.ts";
 modules.push(chuwaNiTachiNami);
@@ -435,8 +435,8 @@ modules.push(futatsuIne);
 import * as dakiAwa from "./daki-awa.ts";
 modules.push(dakiAwa);
 
-import * as kawariYotsuAwa from "./kawari-yotsu-awa.ts";
-modules.push(kawariYotsuAwa);
+import * as yotsuAmi from "./kawari-yotsu-awa.ts";
+modules.push(yotsuAmi);
 
 import * as maruNiHidariHanareAoi from "./maru-ni-hidari-hanare-aoi.ts";
 modules.push(maruNiHidariHanareAoi);
@@ -612,8 +612,8 @@ modules.push(uwajimaZasa);
 import * as hatoNoMaru from "./hato-no-maru.ts";
 modules.push(hatoNoMaru);
 
-import * as komochiSanwaBato from "./komochi-sanwa-bato.ts";
-modules.push(komochiSanwaBato);
+import * as kobatoSanbaBato from "./komochi-sanwa-bato.ts";
+modules.push(kobatoSanbaBato);
 
 import * as mitsuFukuraSuzume from "./mitsu-fukura-suzume.ts";
 modules.push(mitsuFukuraSuzume);
@@ -680,8 +680,8 @@ modules.push(hanaUsagi);
 import * as hiiragiTomoe from "./hiiragi-tomoe.ts";
 modules.push(hiiragiTomoe);
 
-import * as tachiIneAwa from "./tachi-ine-awa.ts";
-modules.push(tachiIneAwa);
+import * as tabaneAwa from "./tachi-ine-awa.ts";
+modules.push(tabaneAwa);
 
 import * as mitsuHiOgi from "./mitsu-hi-ogi.ts";
 modules.push(mitsuHiOgi);

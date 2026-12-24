@@ -22,15 +22,15 @@ export const ipponHei = defineCrest({
   build: ipponHeiBuild,
 });
 
-export const warikakeIpponHei = defineCrest({
-  id: "warikake-ippon-hei",
-  name: { en: "Single gohei wand with split streamers", ja: "割り掛け一本幣" },
-  reading: "わりかけいっぽんへい",
-  romaji: "warikake ippon hei",
+export const kawariIpponHei = defineCrest({
+  id: "kawari-ippon-hei",
+  name: { en: "Variant single gohei wand", ja: "変わり一本幣" },
+  reading: "かわりいっぽんへい",
+  romaji: "kawari ippon hei",
   frame: "none",
   motifs: [{ motif: "hei", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["わりかけ一本へい"],
+  aliases: ["かハり一本へい"],
   construction: {
     en: "A staff stands up the middle in front of a tall five-sided head. On each side three four-sided blocks of paper step outward and down from beside the head, each lying over the next. Under the first block the paper is split into two strips of three blocks each; the middle block of the strip by the staff has a fold across its corner. The head's tip stands on the top of the layout circle, its shoulders 17.5 either side at 89 and its foot 12.5 either side at 22. The staff is 8 wide, from 68, inside the head, down to -95.5. One side is drawn from corners read from the cell and turned over for the other, and the right side's first block alone has a line down it, from its upper corner by the head to the split between the strips; every printed line is a white line 2.5 wide, with sharp corners.",
     ja: "背の高い五角形の頭の前に、串がまっすぐ立ちます。左右それぞれに、四角い紙が三枚、頭の横から外へ下へと段になり、上の紙が次の紙に重なります。一枚目の下では紙が二本に分かれ、それぞれ三枚ずつ下がります。串に近いほうの二枚目には、角を横切る折り目があります。頭の先は割り付けの円のいちばん上にあり、肩は左右に17.5、高さ89、下の角は左右に12.5、高さ22です。串は幅8で、頭の中の高さ68から、下は-95.5までです。片側を図から読んだ角で描き、裏返してもう片側にします。右側の一枚目にだけ、頭の横の上の角から、下で紙が二本に分かれる所まで、斜めの線を入れます。図の線はすべて幅2.5の白い線にし、角はとがらせます。",
@@ -40,6 +40,6 @@ export const warikakeIpponHei = defineCrest({
     en: "The paper and the staff are ink and each printed line is a white line, as the single wand (一本幣) has them. The print's two sides are unlike; one side was drawn from the mean of each pair of corners and turned over, so neither printed side is matched exactly. The slanting line down the right side's first block, which carries the split between the two strips up to the block's upper corner, is kept as a white line on the right only; the left side's first block is plain, as the print has it, so the two first blocks have the same outline but are not alike inside.",
     ja: "紙と串を墨にし、図の線は白い線にしました。一本幣と同じ描き方です。図は左右で形が違うので、左右の角を平均して片側を描き、裏返しました。そのため、図の左右どちらともぴったりは合いません。右側の一枚目にある斜めの線は、下の二本の分かれ目を上の角までのばした線で、右側だけに白い線で入れました。左側の一枚目は、図のとおり線がありません。そのため、左右の一枚目は輪郭は同じですが、中は同じではありません。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 10, place: { en: "left page, third row, fourth column from the right: わりかけ一本へい", ja: "左頁、三段目、右から四列目「わりかけ一本へい」" }, read: "2026-12-22", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 10, place: { en: "left page, third row, fourth column from the right: かハり一本へい", ja: "左頁、三段目、右から四列目「かハり一本へい」" }, read: "2026-12-22", measured: true },
   build: warikakeIpponHeiBuild,
 });

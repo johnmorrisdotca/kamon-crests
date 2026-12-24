@@ -15,7 +15,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sumitate-izutsu` name | Brocal de pozo sobre una esquina | 隅立て井筒 (すみたていづつ) | Well curb on point |
 | `maru-ni-izutsu` name | Brocal de pozo en un círculo | 丸に井筒 (まるにいづつ) | Well curb in a circle |
 | `maru-ni-sumitate-izutsu` name | Brocal de pozo sobre una esquina en un círculo | 丸に隅立て井筒 (まるにすみたていづつ) | Well curb on point in a circle |
-| `fusen-izutsu` name | Brocal de pozo de línea flotante | 浮線井筒 (ふせんいづつ) | Floating-line well curb |
 | `kara-izutsu` name | Brocal de pozo de estilo chino | 唐井筒 (からいづつ) | Chinese-style well curb |
 | `wachigai-i` name | Bandas de pozo enlazadas | 輪違い井 (わちがいい) | Linked well bands |
 | `chuwa-ni-musubi-i` name | Pozo anudado en un aro medio | 中輪に結び井 (ちゅうわにむすびい) | Knotted well in a medium ring |

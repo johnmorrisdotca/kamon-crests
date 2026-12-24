@@ -28,13 +28,17 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yokomi-hana-kikyo` construction | 横から見た花の広い花びらの下に、がくと短く曲がった茎が続きます。上の折れ目には扇状のおしべが見えます。 | The side view has wide petals above a calyx and a short bent stem. The fan of stamens stays visible at the upper fold. |
 | `yokomi-hana-kikyo` note | 茎の傾きと、左右で違う花びらの折れ方を残します。紙の小さな汚れは取り除きました。 | Keep the lean of the stem and the unequal folds of the paired edges. Clear isolated marks on the paper. |
 | `yokomi-hana-kikyo` source, place | 左頁、三段目、右から一列目「よこ見花ききやう」 | left page, third row, first column from the right: よこ見花ききやう |
+| `mitsu-yose-yokomi-kikyo` name | 三つ寄せ横見桔梗 (みつよせよこみききょう) | Three gathered bellflowers seen from the side |
+| `mitsu-yose-yokomi-kikyo` construction | 巻いたがくのまわりに三つの桔梗が寄ります。とがった花びらと、組の境を一緒に回します。 | Three flowers gather round curled calyxes. The pointed petal tips and the seams between the groups turn together. |
+| `mitsu-yose-yokomi-kikyo` note | 上の一組を120度ずつ回します。 | Turn the upper group through exact thirds. |
+| `mitsu-yose-yokomi-kikyo` source, place | 左頁、二段目、右から一列目「三ツよせよこ見きゝやう」 | left page, second row, first column from the right: 三ツよせよこ見きゝやう |
 | `chukage-ura-kikyo` name | 中陰裏桔梗 (ちゅうかげうらききょう) | Outlined reverse bellflower |
 | `chukage-ura-kikyo` construction | 五つのとがった裂片を内外に並べ、花の裏側を囲む帯にします。それぞれの縁はコンパスの弧です。内側には五つの先を持つ小さながくを置き、曲がった茎を右に傾けます。 | Two sets of five pointed lobes form a band around the reverse of the flower. Each edge is a compass arc. A small five-pointed calyx sits inside, with a curved stem leaning to the right. |
 | `chukage-ura-kikyo` source, place | 右頁、三段目、右から四列目「中かげうらききやう」 | right page, third row, fourth column from the right: 中かげうらききやう |
-| `hirakisaki-kikyo` name | 開き咲き桔梗 (ひらきさきききょう) | Open balloon flower |
-| `hirakisaki-kikyo` construction | 開いた花びら五枚が、短い曲がった茎のある中心を囲みます。外の花びらは上の一枚をもとに作ります。 | Five open petals surround a folded middle with a short curved stem. The outer petals are struck from the upright petal. |
-| `hirakisaki-kikyo` note | 花びらを72度ずつ回します。折れた中心には紋帳の茎の傾きを残します。 | Turn the petal 72° at each place. The folded centre keeps the lean of the printed stem. |
-| `hirakisaki-kikyo` source, place | 左頁、二段目、右から二列目「ひらきさきききやう」 | left page, second row, second column from the right: ひらきさきききやう |
+| `hinata-ura-kikyo` name | 日向裏桔梗 (ひなたうらききょう) | Balloon flower from behind, solid form |
+| `hinata-ura-kikyo` construction | 裏から見た花です。開いた花びら五枚が、短い曲がった茎のある中心を囲みます。外の花びらは上の一枚をもとに作ります。 | Seen from behind, five open petals surround a folded middle with a short curved stem. The outer petals are struck from the upright petal. |
+| `hinata-ura-kikyo` note | 花びらを72度ずつ回します。折れた中心には紋帳の茎の傾きを残します。 | Turn the petal 72° at each place. The folded centre keeps the lean of the printed stem. |
+| `hinata-ura-kikyo` source, place | 左頁、二段目、右から二列目「ひなたうらきゝやう」 | left page, second row, second column from the right: ひなたうらきゝやう |
 | `itsutsu-kikyo-gumi` name | 五つ桔梗組み (いつつききょうぐみ) | Five interlocking bellflower petals |
 | `itsutsu-kikyo-gumi` construction | 四つの辺を持つ花びら五枚を、一点のまわりに並べます。中心から切れ込みまで定規で引いた直線に沿って、花びらの間に細い白いすき間を残します。 | Five four-sided petals meet around a point. Ruled lines from the centre to the notches separate the petals, with a narrow white gap along each line. |
 | `itsutsu-kikyo-gumi` source, place | 右頁、二段目、右から四列目「五ッききやう組」 | right page, second row, fourth column from the right: 五ッききやう組 |
@@ -50,22 +54,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yase-kikyo` name | 痩せ桔梗 (やせききょう) | Thin balloon flower |
 | `yase-kikyo` construction | 細長く先のとがった花びら五枚を置きます。各花びらは、同じ大きさの二つの円が重なった部分の形です。根元には短いレンズ形の白いしべを抜き、円い中心のまわりに細いすき間を残します。 | Five slender pointed petals, each a lens between two matching circles. A short lens clears the stamen near the foot. The petals stand just clear of the round heart. |
 | `yase-kikyo` source, place | 左頁、一段目、右から二列目「やせききやう」 | left page, first row, second column from the right: やせききやう |
-| `maru-ni-hitotsu-kikyo` name | 丸に一つ桔梗 (まるにひとつききょう) | One balloon flower in a circle |
-| `maru-ni-hitotsu-kikyo` construction | 輪の中に、横から見た桔梗を一輪立てます。短い巻きのまわりに、先のとがった奥の花びらが立ちます。手前の二枚は杯のような形から広がり、下には短い曲がった足を置きます。 | A single side-view flower stands inside a ring. Pointed rear petals rise around a short curl. The two front petals fan from a chalice-shaped base, which curves down to a short foot. |
-| `maru-ni-hitotsu-kikyo` source, place | 右頁、一段目、右から四列目「丸ニ一ッききやう」 | right page, first row, fourth column from the right: 丸ニ一ッききやう |
-| `kikyo-no-chiru-eda` name | 桔梗の散る枝 (ききょうのちるえだ) | Bellflower sprig |
-| `kikyo-no-chiru-eda` construction | 墨で描いた桔梗を、大きさと向きを変えて三つ置きます。花の筋と枝のすき間を同じ幅で切り、先細りの枝に蕾を五つ置きます。 | Set three solid bellflower cups at different sizes and turns. Cut the rays and stalk seam in one paper width. Five buds sit on the tapering branches. |
-| `kikyo-no-chiru-eda` source, place | 左頁、二段目、右から三列目「桔梗のちる枝」 | left page, second row, third column from the right: 桔梗のちる枝 |
+| `kikyo-no-hana-zuru` name | 桔梗の花鶴 (ききょうのはなづる) | Balloon-flower blossom crane |
+| `kikyo-no-hana-zuru` construction | 桔梗の花で鶴をかたどった紋です。墨で描いた桔梗を、大きさと向きを変えて三つ置きます。花の筋と枝のすき間を同じ幅で切り、先細りの枝に蕾を五つ置きます。 | The label calls this a crane made of balloon flowers. Set three solid bellflower cups at different sizes and turns. Cut the rays and stalk seam in one paper width. Five buds sit on the tapering branches. |
+| `kikyo-no-hana-zuru` note | 紋帳の「つる」はかな書きで、鶴とも蔓とも読めます。花とつぼみが飛ぶ鶴のように並ぶので、「鶴」と考えました。 | The book writes つる in kana, which can be a crane or a vine. As the flowers and buds are set out like a flying crane, we took it as 鶴 (crane). |
+| `kikyo-no-hana-zuru` source, place | 左頁、二段目、右から三列目「桔梗のはな津る」 | left page, second row, third column from the right: 桔梗のはな津る |
 | `mitsu-kumiawase-kikyo` name | 三つ組合せ桔梗 (みつくみあわせききょう) | Three balloon flowers joined together |
 | `mitsu-kumiawase-kikyo` construction | 三つの桔梗の芯を正三角形の頂点に置きます。それぞれの芯から外へ細い花びらを三枚ずつ伸ばし、となり合う二つの芯の間にレンズ形の花びらを一枚ずつ渡します。すべての花びらに、定規で引いた白い筋を入れます。 | Three bellflower centres stand at the corners of an equilateral triangle. Three narrow petals open out from each centre. Each pair of flowers shares one lens petal between its centres. A ruled white vein runs along every petal. |
 | `mitsu-kumiawase-kikyo` source, place | 右頁、三段目、右から三列目「三ッ組合ききやう」 | right page, third row, third column from the right: 三ッ組合ききやう |
-| `mitsu-yose-kikyo-profile` name | 三つ寄せ元見桔梗 (みつよせもとみききょう) | Three gathered balloon flower backs |
-| `mitsu-yose-kikyo-profile` construction | 巻いたがくのまわりに三つの桔梗が寄ります。とがった花びらと、組の境を一緒に回します。 | Three flowers gather round curled calyxes. The pointed petal tips and the seams between the groups turn together. |
-| `mitsu-yose-kikyo-profile` note | もと見は花の付け根から見た形と読みました。上の一組を120度ずつ回します。 | Read もと見 as a view of the flower from the base. Turn the upper group through exact thirds. |
-| `mitsu-yose-kikyo-profile` source, place | 左頁、二段目、右から一列目「三ッよせもと見ききやう」 | left page, second row, first column from the right: 三ッよせもと見ききやう |
-| `mutsu-musubi-kikyo` name | 六つ結び桔梗 (むつむすびききょう) | Six knotted balloon flowers |
-| `mutsu-musubi-kikyo` construction | 先のとがった帯を三本交互にくぐらせ、六つの先を中心のまわりに並べます。各帯は、二組の平行な直線と両端の斜めの直線で囲みます。交わりでは、上と下の帯を細い白いすき間で分けます。中央の空きは六つの先を持ちます。 | Three pointed bands cross in turn, with six ends arranged around the centre. Each band is ruled between two pairs of parallel sides and two angled ends. At the crossings, narrow white gaps separate the band above from the band below. The open centre has six points. |
-| `mutsu-musubi-kikyo` source, place | 左頁、四段目、右から四列目「六ッ結びききやう」 | left page, fourth row, fourth column from the right: 六ッ結びききやう |
 | `hana-kikyo` name | 花桔梗 (はなききょう) | Flower balloon flower |
 | `hana-kikyo` construction | 弧で囲んだ手前の花を、角のある奥の花びら五枚に重ねます。花の下に引いた白い弧の上から、しべ七本を扇状に広げます。中央のしべを軸に左右反転にします。 | The curved front flower covers five angled petals behind it. Seven rays fan out from a broad white bow low across its face. The two sides reflect about the upright ray. |
 | `hana-kikyo` source, place | 左頁、一段目、右から三列目「花ききやう」 | left page, first row, third column from the right: 花ききやう |
@@ -82,25 +77,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-yae-kikyo` construction | 八重桔梗を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The double balloon flower scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-yae-kikyo` source, place | 右頁、二段目、右から四列目「八重ききやう」 | right page, second row, fourth column from the right: 八重ききやう |
 | `maru-ni-yae-kikyo` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の桔梗が並ぶ40・41コマには、輪のない「八重ききやう」（40コマ、右頁、二段目、右から四列目）と、横から見た桔梗を一つ輪に入れたもの（「丸に一ッききやう」、41コマ、右頁、一段目、右から四列目）はありますが、輪に入った八重桔梗はありません。図柄は、紋帳の「八重ききやう」から測った、このパッケージの「八重桔梗」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。手前の花びらの先が、輪の内側の白に接しています。 | No cell of its own in the 1892 crest book: frames 40 and 41, where the book prints its balloon flowers, have 八重ききやう (frame 40, right page, second row, fourth column) with no ring and one balloon flower seen from the side in a ring (丸に一ッききやう, frame 41, right page, first row, fourth column), but not the double flower in a ring. The motif is the package's 八重桔梗 yae-kikyo, measured from its cell, unchanged but for its size, in the package's medium ring (rule 6), the white inside the ring kept. The front petals' tips touch that white. |
-| `chigai-kikyo` name | 違い桔梗 (ちがいききょう) | Crossed balloon flowers |
-| `chigai-kikyo` construction | 花びらが扇状に開く下で、曲がった茎が交わります。手前の花には放射状のおしべを残します。 | Two bent flowering stalks cross between the fan of petals and the low curled feet. The front bloom keeps its radiating stamens. |
-| `chigai-kikyo` note | 交差する形と、曲がった二つの足は紋帳のまま残します。茎の下にあきができます。 | Keep the unequal crossings and the two curved feet. The small spaces beneath the stems remain open. |
-| `chigai-kikyo` source, place | 右頁、三段目、右から四列目「ちがひききやう」 | right page, third row, fourth column from the right: ちがひききやう |
-| `kaku-kobana-kikyo` name | 角枠に小花桔梗 (かくわくにこばなききょう) | Small balloon flowers in a stepped frame |
-| `kaku-kobana-kikyo` construction | 丸い段のある角枠に、上を向いて開いた小さな花を二輪、左右に並べます。花にはそれぞれ六本のしべがあり、先の丸い白い線が一点から扇の形に広がります。二輪の間と下には、先のとがった中央の花びら、その両わきの花びら、左右に長く伸びるがくを置きます。上には花びらを重ねます。左はとがった花びらと巻いた花びら、右は丸い花びらととがった花びらです。紋帳の線はすべて白く残します。枠の四隅はコンパスの弧を二つずつ使います。 | Two small open flowers face up, side by side, in a stepped rounded frame. Each shows six stamens, white lines with round heads that fan out from one point. Between and below the flowers are a pointed middle petal, a petal on each side of it and two long sepals that sweep out to the sides. Above them stands a crown of petals: a pointed one and a rolled one on the left, a rounded one and pointed ones on the right. Every printed line is left white. The four corners of the frame have pairs of compass arcs. |
-| `kaku-kobana-kikyo` note | 枠と花を表す仮の名を付けました。紋帳の名には読めない字が残ります。二輪の花とその下の部分は、左右をまったく同じ形にしました。上の花びらは紋帳のとおりで、左右で形が違います。 | The working name describes the frame and flowers. The print's caption remains partly unread. The two flowers and the parts below them are exact mirror images. The crown of petals is as printed and differs from left to right. |
-| `kaku-kobana-kikyo` source, place | 右頁、二段目、右から四列目「小花□ききやう」 | right page, second row, fourth column from the right: 小花□ききやう |
-| `kasane-tachi-kikyo` name | 重ね立ち桔梗 (かさねたちききょう) | Layered standing balloon flowers |
-| `kasane-tachi-kikyo` construction | 曲がった二つの足の上に花びらを重ね、細い白い筋を入れます。足元の幅の広い葉は、上の細かい重なりと分けます。 | Fine white ribs fill the layered petals above two curled feet. The broad lobes at the foot stand apart from the smaller scales above. |
-| `kasane-tachi-kikyo` note | 重なりと立った形を表す仮の名を付けました。左の輪郭と筋を右にも写しました。 | The working name describes the tiers and upright arrangement. The left contours and rib groups repeat on the right. |
-| `kasane-tachi-kikyo` source, place | 右頁、三段目、右から三列目「□しまききやう」 | right page, third row, third column from the right: □しまききやう |
 | `kikyo-bishi` name | 桔梗菱 (ききょうびし) | Balloon flower lozenge |
 | `kikyo-bishi` construction | 横長の菱の中で、弧で囲んだ二枚の花びらを先が向かい合うように置きます。左右のとがった部分とは白い弧で分けます。上下の先では、弧で仕切った部分に定規で引いた短いしべを三本ずつ入れます。 | A wide lozenge encloses two curved petals facing point to point. White arcs separate them from the pointed sides. At the upper and lower tips, each curved cap has three short ruled rays. |
 | `kikyo-bishi` source, place | 左頁、三段目、右から二列目「桔梗ひし」 | left page, third row, second column from the right: 桔梗ひし |
-| `tachi-hana-kikyo` name | 立ち花桔梗 (たちはなききょう) | Standing balloon flowers |
-| `tachi-hana-kikyo` construction | 重なる花びらの左右に二輪が開きます。おしべは扇状に広がり、下の葉は曲がって丸い足になります。 | Two open flowers flank a crown of layered petals. Their stamens fan outward and the lower lobes curve into two round feet. |
-| `tachi-hana-kikyo` note | 花と扇状の切れ込みを左右でそろえます。中心を通る細いあきを残します。 | Reflect the flowers and their fan-shaped cuts. Keep the thin opening down the upright centre. |
-| `tachi-hana-kikyo` source, place | 右頁、四段目、右から三列目「立花ききやう」 | right page, fourth row, third column from the right: 立花ききやう |
 | `ken-kikyo` name | 剣桔梗 (けんききょう) | Sword balloon flower |
 | `ken-kikyo` construction | 幅広い桔梗の花びら五枚に、短い白いしべを一本ずつ入れます。花びらの間に直線で剣先を描きます。花びらの輪郭に沿う円で、剣の両脇に細い白いすき間を空けます。 | Five broad balloon-flower petals with a short white ray in each. A ruled sword point fills each space between two petals. Circles struck beside each petal leave a narrow white gap along the two sides of a blade. |
 | `ken-kikyo` source, place | 右頁、四段目、右から四列目「釼ききやう」 | right page, fourth row, fourth column from the right: 釼ききやう |

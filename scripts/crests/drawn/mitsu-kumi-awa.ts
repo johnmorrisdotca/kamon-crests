@@ -69,5 +69,5 @@ export function mitsuKumiAwaBuild(c: Builder): void {
     ...corners.flatMap((p) => disc(p, half)),
     ...arcs.flatMap(({ centre }) => [...disc(centre, radius + half), ...disc(centre, radius - half)]),
   ];
-  c.fill("millet", toPath(carveWhere(pieces, (p) => onRuled(p) || onArc(p)), { k: 1 }), "evenodd");
+  c.fill("net", toPath(carveWhere(pieces, (p) => onRuled(p) || onArc(p)), { k: 1 }), "evenodd");
 }

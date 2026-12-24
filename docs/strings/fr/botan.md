@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `eda-botan` name | Rameau de pivoine | 枝牡丹 (えだぼたん) | Peony branch |
 | `eda-ichiyo-botan` name | Rameau de pivoine à une feuille | 枝一葉牡丹 (えだいちようぼたん) | One-leaf peony branch |
 | `itowa-ni-e-botan` name | Pivoine peinte dans un anneau filiforme | 糸輪に絵牡丹 (いとわにえぼたん) | Picture peony in a thin ring |
+| `karakusa-botan-bishi` name | Losange de pivoine à rinceaux | 唐草牡丹菱 (からくさぼたんびし) | Arabesque peony lozenge |
 | `konoe-botan` name | Pivoine des Konoe | 近衛牡丹 (このえぼたん) | Konoe peony |
 | `maru-ni-hashiki-eda-botan` name | Rameau de pivoine sur feuilles dans un cercle | 丸に葉敷き枝牡丹 (まるにはしきえだぼたん) | Peony branch over leaves in a circle |
 | `muko-botan` name | Pivoine de face | 向こう牡丹 (むこうぼたん) | Front-facing peony |
@@ -20,7 +21,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sakari-no-botan` name | Pivoine en pleine floraison | 盛りの牡丹 (さかりのぼたん) | Peony in full bloom |
 | `sendai-botan` name | Pivoine de Sendai | 仙台牡丹 (せんだいぼたん) | Sendai peony |
 | `ura-botan` name | Pivoine vue de dos | 裏牡丹 (うらぼたん) | Back-view peony |
-| `ura-kara-botan-bishi` name | Losange de pivoine de Chine vue de dos | 裏唐牡丹菱 (うらからぼたんびし) | Back-view Chinese peony lozenge |
 | `ha-botan` name | Feuilles de pivoine en rond | 葉牡丹 (はぼたん) | Peony leaves in a round |
 | `yo-botan` name | Pivoine yō | ようぼたん (ようぼたん) | Yō peony |
 | `mukai-botan` name | Pivoines face à face | 向かい牡丹 (むかいぼたん) | Facing peonies |

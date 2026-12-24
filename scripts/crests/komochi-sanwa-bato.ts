@@ -2,19 +2,19 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { komochiSanwaBatoBuild } from "./traced/komochi-sanwa-bato.ts";
 import { defineCrest } from "./util.ts";
 
-export const komochiSanwaBato = defineCrest({
-  id: "komochi-sanwa-bato",
-  name: { en: "Three doves with young", ja: "子持ち三羽鳩" },
-  reading: "こもちさんわばと",
-  romaji: "komochi sanwa bato",
+export const kobatoSanbaBato = defineCrest({
+  id: "kobato-sanba-bato",
+  name: { en: "Three young doves", ja: "子鳩三羽鳩" },
+  reading: "こばとさんばばと",
+  romaji: "kobato sanba bato",
   frame: "none",
   motifs: [{ motif: "dove", count: 3, arrangement: "rows" }],
   families: [],
-  aliases: ["子持三羽はと"],
+  aliases: ["子鳩三羽はと"],
   source: {
     ...SHINSEN_MONCHO,
     frame: 8,
-    place: { en: "right page, second row, third column from the right: 子持三羽はと", ja: "右頁、二段目、右から三列目「子持三羽はと」" },
+    place: { en: "right page, second row, third column from the right: 子鳩三羽はと", ja: "右頁、二段目、右から三列目「子鳩三羽はと」" },
     read: "2026-12-22",
     vectorised: true,
   },

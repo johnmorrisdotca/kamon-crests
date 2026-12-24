@@ -14,7 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsuru-tsuba-ni-aoi` name | 덩굴 코등이 안의 접시꽃 | 蔓鍔に葵 (つるつばにあおい) | Hollyhock in a sword guard of vines |
 | `hitotsu-tsuru-aoi` name | 덩굴 접시꽃 하나 | 一つ蔓葵 (ひとつつるあおい) | One vining hollyhock |
 | `ura-hana-aoi` name | 뒤에서 본 접시꽃 | 裏花葵 (うらはなあおい) | Hollyhock flower from behind |
-| `futaba-furiwake-aoi` name | 벌어진 접시꽃 잎 둘 | 二葉振り分け葵 (ふたばふりわけあおい) | Two parted hollyhock leaves |
+| `futaba-oikake-aoi` name | 뒤쫓는 접시꽃 잎 둘 | 二葉追い掛け葵 (ふたばおいかけあおい) | Two chasing hollyhock leaves |
 | `hanatsuki-itsutsu-aoi` name | 꽃이 달린 다섯 잎 접시꽃 | 花付き五つ葵 (はなつきいつつあおい) | Five hollyhock leaves with flowers |
 | `aoi-guruma` name | 접시꽃 수레바퀴 | 葵車 (あおいぐるま) | Hollyhock wheel |
 | `mutsu-aoi-guruma` name | 접시꽃 여섯의 수레바퀴 | 六つ葵車 (むつあおいぐるま) | Six hollyhocks in a wheel |

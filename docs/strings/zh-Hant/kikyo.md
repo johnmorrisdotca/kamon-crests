@@ -9,27 +9,21 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kikyo` name | 桔梗 | 桔梗 (ききょう) | Bellflower |
 | `kikyo-eda-maru` name | 桔梗枝圍成的圓 | 桔梗枝丸 (ききょうえだまる) | Balloon flower branch round |
 | `yokomi-hana-kikyo` name | 側面桔梗花 | 横見花桔梗 (よこみはなききょう) | Balloon flower seen from the side |
+| `mitsu-yose-yokomi-kikyo` name | 三聚側面桔梗 | 三つ寄せ横見桔梗 (みつよせよこみききょう) | Three gathered bellflowers seen from the side |
 | `chukage-ura-kikyo` name | 中陰線的背面桔梗 | 中陰裏桔梗 (ちゅうかげうらききょう) | Outlined reverse bellflower |
-| `hirakisaki-kikyo` name | 盛開桔梗花 | 開き咲き桔梗 (ひらきさきききょう) | Open balloon flower |
+| `hinata-ura-kikyo` name | 陽紋背面桔梗 | 日向裏桔梗 (ひなたうらききょう) | Balloon flower from behind, solid form |
 | `itsutsu-kikyo-gumi` name | 五片桔梗花瓣相扣 | 五つ桔梗組み (いつつききょうぐみ) | Five interlocking bellflower petals |
 | `kotoji-kikyo` name | 琴柱形桔梗 | 琴柱桔梗 (ことじききょう) | Koto-bridge bellflower |
 | `musubi-kikyo` name | 打結的桔梗 | 結び桔梗 (むすびききょう) | Knotted balloon flower |
 | `tsuru-kikyo` name | 帶蔓的桔梗 | 蔓桔梗 (つるききょう) | Vine balloon flower |
 | `yase-kikyo` name | 纖細的桔梗 | 痩せ桔梗 (やせききょう) | Thin balloon flower |
-| `maru-ni-hitotsu-kikyo` name | 圓框內的一朵桔梗 | 丸に一つ桔梗 (まるにひとつききょう) | One balloon flower in a circle |
-| `kikyo-no-chiru-eda` name | 桔梗花枝 | 桔梗の散る枝 (ききょうのちるえだ) | Bellflower sprig |
+| `kikyo-no-hana-zuru` name | 桔梗花鶴 | 桔梗の花鶴 (ききょうのはなづる) | Balloon-flower blossom crane |
 | `mitsu-kumiawase-kikyo` name | 三朵相扣的桔梗 | 三つ組合せ桔梗 (みつくみあわせききょう) | Three balloon flowers joined together |
-| `mitsu-yose-kikyo-profile` name | 三朵聚攏的背面桔梗花 | 三つ寄せ元見桔梗 (みつよせもとみききょう) | Three gathered balloon flower backs |
-| `mutsu-musubi-kikyo` name | 六朵打結的桔梗 | 六つ結び桔梗 (むつむすびききょう) | Six knotted balloon flowers |
 | `hana-kikyo` name | 花形桔梗 | 花桔梗 (はなききょう) | Flower balloon flower |
 | `yae-kikyo` name | 重瓣桔梗 | 八重桔梗 (やえききょう) | Double balloon flower |
 | `maru-ni-kikyo` name | 圓框內的桔梗 | 丸に桔梗 (まるにききょう) | Bellflower in a circle |
 | `maru-ni-yae-kikyo` name | 圓框內的重瓣桔梗 | 丸に八重桔梗 (まるにやえききょう) | Double balloon flower in a circle |
-| `chigai-kikyo` name | 交叉的桔梗花 | 違い桔梗 (ちがいききょう) | Crossed balloon flowers |
-| `kaku-kobana-kikyo` name | 帶階梯角方框內的小桔梗花 | 角枠に小花桔梗 (かくわくにこばなききょう) | Small balloon flowers in a stepped frame |
-| `kasane-tachi-kikyo` name | 疊放的直立桔梗花 | 重ね立ち桔梗 (かさねたちききょう) | Layered standing balloon flowers |
 | `kikyo-bishi` name | 桔梗菱形 | 桔梗菱 (ききょうびし) | Balloon flower lozenge |
-| `tachi-hana-kikyo` name | 直立桔梗花 | 立ち花桔梗 (たちはなききょう) | Standing balloon flowers |
 | `ken-kikyo` name | 帶劍的桔梗 | 剣桔梗 (けんききょう) | Sword balloon flower |
 | `maru-ni-ken-kikyo` name | 圓框內帶劍的桔梗 | 丸に剣桔梗 (まるにけんききょう) | Sword balloon flower in a circle |
 | `kikyo-cho` name | 桔梗形蝴蝶 | 桔梗蝶 (ききょうちょう) | Balloon flower butterfly |

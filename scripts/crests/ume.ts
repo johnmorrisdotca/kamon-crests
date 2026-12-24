@@ -236,15 +236,15 @@ export const haTsukiMitsuUme = defineCrest({
   },
 });
 
-export const kaoiMukoUme = defineCrest({
-  id: "kaoi-muko-ume",
-  name: { en: "Fragrant front-facing plum blossom", ja: "香い向こう梅" },
-  reading: "かおいむこううめ",
-  romaji: "kaoi mukō ume",
+export const nioiMukoUme = defineCrest({
+  id: "nioi-muko-ume",
+  name: { en: "Fragrant plum seen from the front", ja: "匂い向こう梅" },
+  reading: "においむこううめ",
+  romaji: "nioi mukō ume",
   frame: "none",
   motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
   families: [],
-  aliases: ["かほひむかふ梅", "香ひ向こう梅"],
+  aliases: ["にほひむかふ梅"],
   construction: {
     en: "Five round lobes share one outline. Thirty stamens with round tips surround a small disc, and a triangle of dots sits in each lobe.",
     ja: "五枚の丸い花びらを一つの輪郭でつなぎます。丸い中心のまわりに先の丸いしべを三十本入れ、各花びらに点を三角形に三つ置きます。",
@@ -254,7 +254,7 @@ export const kaoiMukoUme = defineCrest({
     ja: "一枚の輪郭と三つの点を72度ずつ回します。三十本のしべは丸い中心のまわりに等間隔で置きます。",
   },
   measured: "At .59 units per print pixel the round lobes have radii near 40 units with centres 53 units out. The heart has radius about 14. The thirty ray tips are about 49 units from the centre, and the dot groups extend about 63 to 70 units out.",
-  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, third row, fourth column from the right: かほひむかふ梅", ja: "左頁、三段目、右から四列目「かほひむかふ梅」" }, read: "2026-12-09", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, third row, fourth column from the right: にほひむかふ梅", ja: "左頁、三段目、右から四列目「にほひむかふ梅」" }, read: "2026-12-09", measured: true },
   build(c) {
     kaoiMukoUmeBuild(c);
   },
@@ -454,21 +454,21 @@ export const mitsumoriUme = defineCrest({
   },
 });
 
-export const mitsuYoseUraUme = defineCrest({
-  id: "mitsu-yose-ura-ume",
-  name: { en: "Three back-view plums drawn together", ja: "三つ寄せ裏梅" },
-  reading: "みつよせうらうめ",
-  romaji: "mitsu yose ura ume",
+export const mitsuYoseKageUme = defineCrest({
+  id: "mitsu-yose-kage-ume",
+  name: { en: "Three gathered outlined plums", ja: "三つ寄せ陰梅" },
+  reading: "みつよせかげうめ",
+  romaji: "mitsuyose kage ume",
   frame: "none",
   motifs: [{ motif: "plum", count: 3, arrangement: "radial" }],
   families: [],
-  aliases: ["three clustered back-view plum blossoms"],
+  aliases: ["三ツよせかげ梅"],
   construction: {
     en: "Three back-view plums turn towards one another. Five rounded petals, a white calyx and a short curved stalk make each flower.",
     ja: "裏から見た梅を三つ、互いに向けて置きます。丸い花びら五枚、白いがく、短く曲がった柄で、一つの梅を作ります。",
   },
   measured: "Frame 25: the three short stalks point towards the centre of the group. The five petals of each flower retain thin white internal outlines, and the narrow white cuts in the crown are spaced evenly.",
-  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, fourth row, second column from the right: 三ッよせうら梅", ja: "右頁、四段目、右から二列目「三ッよせうら梅」" }, read: "2026-11-26", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, fourth row, second column from the right: 三ツよせかげ梅", ja: "右頁、四段目、右から二列目「三ツよせかげ梅」" }, read: "2026-11-26", measured: true },
   build(c) {
     mitsuYoseUraUmeBuild(c, 93);
   },
@@ -636,24 +636,24 @@ export const maruNiKenUmebachi = defineCrest({
   },
 });
 
-export const tsutsumiUme = defineCrest({
-  id: "tsutsumi-ume",
-  name: { en: "Plum blossoms with folded wrapping", ja: "包み梅" },
-  reading: "つつみうめ",
-  romaji: "tsutsumi ume",
+export const kozutsumiUme = defineCrest({
+  id: "kozutsumi-ume",
+  name: { en: "Incense-wrapper plum", ja: "香包み梅" },
+  reading: "こうづつみうめ",
+  romaji: "kōzutsumi ume",
   frame: "none",
   motifs: [{ motif: "plum", count: 6, arrangement: "rows" }, { motif: "folded-letter", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["folded paper and plum", "□つゝみむめ"],
+  aliases: ["かうつゝみむめ"],
   construction: {
     en: "Rule the edges of the slanted wrapping and leave white lines between its solid folds. Fit six side-view flowers and two buds against white seams where they cross the paper. Leave paper between the stamens in the cups.",
     ja: "斜めの包みの縁を定規で引き、墨で塗った折り面の間に白い線を残します。横見の花六つと蕾二つを置き、包みと重なるところに白いすき間を残します。花の中の雄しべの間も白を残します。",
   },
   note: {
-    en: "The caption is partly legible and the catalogue title describes the wrapping. The folded paper is inked in separate panels, with white cuts along the creases and at the branches. The smallest stamen marks in the print are combined into visible gaps.",
-    ja: "紋帳の名前に読みきれない字があるため、包みを手がかりに名を付けました。包みの面を分けて墨を入れ、折り目と枝に沿って白を残します。原図の細かな雄しべは見える太さの白い切れ目にまとめました。",
+    en: "The folded paper is inked in separate panels, with white cuts along the creases and at the branches. The smallest stamen marks in the print are combined into visible gaps.",
+    ja: "包みの面を分けて墨を入れ、折り目と枝に沿って白を残します。原図の細かな雄しべは見える太さの白い切れ目にまとめました。",
   },
   measured: "Frame 25 R2 C3 supplies the four wrapping corners, the directions and stops of the folds, the six unequal flower silhouettes, two buds, and the branch crossings. The crop runs about 316 pixels high from the upper flower to the lower corner. The drawing takes 0.56 crest units per crop pixel, with about four crop pixels left white along the measured folds. The margins beside the organic shapes follow their measured crossings.",
-  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, second row, third column from the right: □つゝみむめ", ja: "右頁、二段目、右から三列目「□つゝみむめ」" }, read: "2026-12-09", vectorised: true },
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, second row, third column from the right: かうつゝみむめ", ja: "右頁、二段目、右から三列目「かうつゝみむめ」" }, read: "2026-12-09", vectorised: true },
   build: tsutsumiUmeBuild,
 });

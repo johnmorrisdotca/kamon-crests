@@ -35,10 +35,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `gosan-no-kiri` family source | 野田（狛氏）、松村（滋野氏） — 『日本紋章学』（1926年）254コマ | Noda (Koma clan) · Matsumura (Shigeno clan) — Japanese Heraldry (1926), frame 254 |
 | `gosan-no-kiri` family source | 小沢（清和源氏松平支流）、成田 — 『日本紋章学』（1926年）249コマ | Ozawa (Seiwa Genji, Matsudaira branch) · Narita — Japanese Heraldry (1926), frame 249 |
 | `gosan-no-kiri` family source | 尾崎 — 『日本紋章学』（1926年）252コマ | Ozaki — Japanese Heraldry (1926), frame 252 |
-| `chuwa-ni-chochin-giri` name | 中輪に提灯桐 (ちゅうわにちょうちんぎり) | Lantern paulownia in a middle ring |
-| `chuwa-ni-chochin-giri` construction | 寸法を測った輪を打ちます。とがった頂、内へ巻く二つの曲線、波形の下帯を、左右対称の円弧で作ります。中央に四つの穴を抜き、二重の波形の間に白い線を残します。 | Strike the measured ring. Draw the pointed crown, two inward curls and the scalloped lower band from reflected compass arcs. Leave four openings in the centre and a white line between the two scalloped layers. |
-| `chuwa-ni-chochin-giri` note | 紋帳では中輪と呼びます。原図に見える細めの輪を残し、両肩を少し内側に収めて輪との間に白を残しました。 | The book calls this a middle ring. This drawing keeps the lighter printed ring and draws the shoulders in far enough to leave an even separation. |
-| `chuwa-ni-chochin-giri` source, place | 左頁、三段目、右から三列目「中ワニちやうちん桐」 | left page, third row, third column from the right: 中ワニちやうちん桐 |
+| `chuwa-ni-choban-giri` name | 中輪に打板桐 (ちゅうわにちょうばんぎり) | Gong-plate paulownia in a medium ring |
+| `chuwa-ni-choban-giri` construction | 寸法を測った輪を打ちます。とがった頂、内へ巻く二つの曲線、波形の下帯を、左右対称の円弧で作ります。中央に四つの穴を抜き、二重の波形の間に白い線を残します。 | Strike the measured ring. Draw the pointed crown, two inward curls and the scalloped lower band from reflected compass arcs. Leave four openings in the centre and a white line between the two scalloped layers. |
+| `chuwa-ni-choban-giri` note | 紋帳では中輪と呼びます。原図に見える細めの輪を残し、両肩を少し内側に収めて輪との間に白を残しました。 | The book calls this a middle ring. This drawing keeps the lighter printed ring and draws the shoulders in far enough to leave an even separation. |
+| `chuwa-ni-choban-giri` source, place | 左頁、三段目、右から三列目「中わにちやうはん桐」 | left page, third row, third column from the right: 中わにちやうはん桐 |
 | `agemaki-kiri` name | 総角桐 (あげまきぎり) | Paulownia cord knot |
 | `agemaki-kiri` construction | 結び目から紐を左右と下に輪にして広げます。斜めの茎についた小さな花二つの間に、もう一つの輪を立てます。 | A cord loops to each side and hangs below the knot. Another loop rises between two small flowers on slanting stems. |
 | `agemaki-kiri` source, place | 左頁、二段目、右から一列目「あげまきぎり」 | left page, second row, first column from the right: あげまきぎり |
@@ -105,12 +105,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `midare-kiri` construction | 幅の広い手前の葉は左右の葉に重なります。最も高い花穂は中心より少し左に立ち、先の丸いつぼみの下に花が八対並びます。 | The broad front leaf passes over a leaf on each side. The largest spike rises just left of the centre, with eight pairs of florets below its round terminal bud. |
 | `midare-kiri` note | 図の三枚の葉は、それぞれ違う向きに開きます。葉の向きと脇の小さな花房は図のままにし、高い花穂の小花は丸みをそろえました。 | The cell's three leaves turn at different angles. Keep those angles and the small side clusters, with equal floret profiles along the tall spike. |
 | `midare-kiri` source, place | 右頁、三段目、右から四列目「乱れきり」 | right page, third row, fourth column from the right: 乱れきり |
-| `oribe-kiri` name | 織部桐 (おりべぎり) | Oribe paulownia |
-| `oribe-kiri` construction | 葉脈を太く抜いた葉を三枚広げ、その上に丸い裂片をもつ花穂を三本立てます。中央には花を七つ、左右には五つずつ置きます。 | Three heavily veined leaves spread under three spikes of round-lobed flowers. The middle spike has seven flowers and each side has five. |
-| `oribe-kiri` source, place | 左頁、三段目、右から二列目「織部きり」 | left page, third row, second column from the right: 織部きり |
 | `taiko-kiri` name | 太閤桐 (たいこうぎり) | Taikō paulownia |
 | `taiko-kiri` construction | 細長い葉を三枚、垂らして並べ、それぞれの葉の上に花穂を一本ずつ立てます。中央の葉は、上が平らで、左右に丸い肩があります。肩の下はくぼみで、その下はまっすぐな辺になり、下の端は丸くなります。左右の葉は、外側の大きい円と付け根の小さい円を二本の直線でつないだ形で、外へ傾けます。付け根の上に中央の葉を重ね、間に細い白を残します。それぞれの葉に、白い線で囲んだ、葉脈を入れる部分を作ります。その中に、二本の白い線で中肋を通し、中肋から葉先の方へ斜めに、白い葉脈を定規で引きます。花穂の茎は定規で引きます。茎の先にとがったつぼみを一つ、その下の左右に、短い枝の先のつぼみを一つずつ付けます。この左右一対が、中央の茎では三段、左右の茎では二段です。つぼみは、同じ大きさの二つの円が重なる部分です。右半分を作図し、左半分はその鏡写しにします。 | Three long leaves hang side by side, and a flower stalk stands on each. The middle leaf has a flat top, a round shoulder each side, straight sides below a hollow, and a round foot. Each side leaf is a taut band round a larger circle at its foot and a smaller one at its stalk end, leaning outward, with the middle leaf lying over its stalk end; a white line parts them. On each leaf a panel is opened by a white line, and inside it run a midrib of two white lines and white veins ruled back from the midrib toward the foot. Each stalk is a ruled stem with a pointed bud on top and pairs of buds on short ruled branches, three pairs on the middle stalk and two on the others; a bud is what two equal circles share. The right half is struck and the left half is its mirror. |
 | `taiko-kiri` source, place | 左頁、二段目、右から四列目「たいこうきり」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, fourth column from the right: たいこうきり (measured, and drawn with compass and ruler) |
+| `taishu-giri` name | 対州桐 (たいしゅうぎり) | Tsushima paulownia |
+| `taishu-giri` construction | 葉脈を太く抜いた葉を三枚広げ、その上に丸い裂片をもつ花穂を三本立てます。中央には花を七つ、左右には五つずつ置きます。 | Three heavily veined leaves spread under three spikes of round-lobed flowers. The middle spike has seven flowers and each side has five. |
+| `taishu-giri` source, place | 左頁、三段目、右から二列目「對州きり」 | left page, third row, second column from the right: 對州きり |
 | `uzumi-kiri` name | 埋み桐 (うずみぎり) | Buried-flower paulownia |
 | `uzumi-kiri` construction | 下に葉脈のある広い葉を三枚置き、丸い節のすぐ上に丸く刻んだ花を三つ並べます。それぞれの花に細い切れ目を入れて筋を表します。 | Three large veined leaves fill the lower half, with three broad lobed flowers just above their round joint. Narrow cuts inside each blossom follow its ribs. |
 | `uzumi-kiri` source, place | 左頁、一段目、右から一列目「うづみきり」 | left page, first row, first column from the right: うづみきり |
@@ -153,10 +153,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-kiri-guruma` name | 花桐車 (はなきりぐるま) | Paulownia flower wheel |
 | `hana-kiri-guruma` construction | 葉脈のある葉を六枚、小さな丸い軸のまわりに回して置きます。細長い葉の先を外へ向け、葉脈は丸く刻んだ縁の手前で止めます。 | Six veined leaves turn around a small circular hub. The narrow lobes point outward and the white veins stop before the scalloped edges. |
 | `hana-kiri-guruma` source, place | 左頁、三段目、右から一列目「花きりぐるま」 | left page, third row, first column from the right: 花きりぐるま |
-| `kiri-no-hana-guruma` name | 桐の花車 (きりのはなぐるま) | Paulownia wheel with inward flower spikes |
-| `kiri-no-hana-guruma` construction | 三対の葉脈がある広い葉六枚を外へ向け、葉ごとに花を五つつけた花穂を内へ向けます。図の上の葉は横約137画素、縦約80画素で、作図では幅78、奥行き47単位です。 | Six broad leaves with three pairs of veins face out, each with a five-floret spike pointing in. The top leaf measures about 137 × 80 pixels in the cell, giving a width of 78 and a depth of 47 units. |
-| `kiri-no-hana-guruma` note | 図の六枚の葉は中心から155〜167画素に達します。作図では60度ずつ回して95単位にそろえ、葉脈と花の間を幅2単位残しました。 | The print's six spokes reach 155–167 pixels. Set them at 60° intervals and 95 units from the centre, with 2-unit veins and floret seams. |
-| `kiri-no-hana-guruma` source, place | 左頁、一段目、右から二列目「きりのとう車」 | left page, first row, second column from the right: きりのとう車 |
+| `kiri-no-to-guruma` name | 桐のとう車 (きりのとうぐるま) | Wheel of paulownia flower stalks |
+| `kiri-no-to-guruma` construction | 三対の葉脈がある広い葉六枚を外へ向け、葉ごとに花を五つつけた花穂を内へ向けます。図の上の葉は横約137画素、縦約80画素で、作図では幅78、奥行き47単位です。 | Six broad leaves with three pairs of veins face out, each with a five-floret spike pointing in. The top leaf measures about 137 × 80 pixels in the cell, giving a width of 78 and a depth of 47 units. |
+| `kiri-no-to-guruma` note | 図の六枚の葉は中心から155〜167画素に達します。作図では60度ずつ回して95単位にそろえ、葉脈と花の間を幅2単位残しました。 | The print's six spokes reach 155–167 pixels. Set them at 60° intervals and 95 units from the centre, with 2-unit veins and floret seams. |
+| `kiri-no-to-guruma` source, place | 左頁、一段目、右から二列目「きりのとう車」 | left page, first row, second column from the right: きりのとう車 |
 | `kokumochi-gosan-no-kiri` name | 石持ち五三桐 (こくもちごさんのきり) | Three-five-three paulownia on a black disc |
 | `kokumochi-gosan-no-kiri` construction | 黒い円から五三桐を白く抜きます。花の茎と丸く刻んだ葉を白くし、葉脈を黒く残します。 | The three-five-three paulownia opens in a solid disc. The flower stalks and scalloped leaves are cut out in white, leaving the veins dark. |
 | `kokumochi-gosan-no-kiri` source, place | 左頁、二段目、右から二列目「こくもち五三きり」 | left page, second row, second column from the right: こくもち五三きり |

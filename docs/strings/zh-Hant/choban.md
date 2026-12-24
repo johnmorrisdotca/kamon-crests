@@ -1,0 +1,16 @@
+# Temple gong plate · 打板
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | zh-Hant | 日本語 | English |
+| --- | --- | --- | --- |
+| family `choban` | 雲板 | 打板 (ちょうばん) | Temple gong plate |
+| family `choban` description | 這一類別的基本紋樣是「雲板」。題材：物品、宗教或吉祥紋樣。 | この系統の基本の紋は「打板」です。題材は物、信仰や縁起です。 | The base crest of this family is “Temple gong plate”. Motifs: Object, Religious or lucky motif. |
+| `choban` name | 雲板 | 打板 (ちょうばん) | Temple gong plate |
+| `choban-bishi` name | 菱形雲板 | 打板菱 (ちょうばんびし) | Temple gong plate lozenge |
+| `dansen-choban` name | 團扇形雲板 | 団扇打板 (だんせんちょうばん) | Fan-shaped temple gong plate |
+| `itowa-ni-choban-bishi` name | 極細圈內的菱形雲板 | 糸輪に打板菱 (いとわにちょうばんびし) | Temple gong plate lozenge in a thin ring |
+| `mitsu-choban` name | 三個雲板 | 三つ打板 (みつちょうばん) | Three temple gong plates |
+| `mitsu-wari-choban` name | 三分雲板 | 三つ割り打板 (みつわりちょうばん) | Temple gong plate in three parts |
+| `maru-ni-choban` name | 圓框內的雲板 | 丸に打板 (まるにちょうばん) | Temple gong plate in a circle |
+| `futowa-ni-choban` name | 粗圈內的雲板 | 太輪に打板 (ふとわにちょうばん) | Temple gong plate in a thick ring |

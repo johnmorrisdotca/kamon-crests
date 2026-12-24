@@ -10,12 +10,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chuwa-ni-wari-kikko` name | Caparazón de tortuga dividido en un aro medio | 中輪に割り亀甲 (ちゅうわにわりきっこう) | Split tortoise shell in a medium ring |
 | `kikko-hanabishi` name | Rombo floral en un círculo y un caparazón de tortuga | 亀甲花菱 (きっこうはなびし) | Flower lozenge in a roundel and tortoise shell |
 | `sorikata-kikko-kuzushi` name | Caparazón de tortuga curvo y abierto | 反り形亀甲崩し (そりかたきっこうくずし) | Open curved tortoise shell |
-| `uneri-kikko` name | Caparazón de tortuga sinuoso | うねり亀甲 (うねりきっこう) | Winding tortoise shell |
+| `kanawa-kikko` name | Caparazón de tortuga de anillo metálico | 金輪亀甲 (かなわきっこう) | Metal-ring tortoise shell |
+| `mutsu-musubi-kikko` name | Seis caparazones de tortuga anudados | 六つ結び亀甲 (むつむすびきっこう) | Six knotted tortoise shells |
 | `bishamon-kikko` name | Caparazón de tortuga de Bishamon | 毘沙門亀甲 (びしゃもんきっこう) | Bishamon tortoise shell |
 | `mitsu-kikko-kuzushi` name | Tres caparazones de tortuga abiertos | 三つ亀甲崩し (みつきっこうくずし) | Three open tortoise shells |
 | `mitsumori-kikko` name | Tres hexágonos | 三つ盛り亀甲 (みつもりきっこう) | Three hexagons |
 | `mitsuyori-kikko-mochi` name | Tres caparazones de tortuga reunidos con aperturas redondas | 三つ寄り亀甲持ち (みつよりきっこうもち) | Three gathered tortoise shells with round openings |
-| `ore-no-mitsu-kumi-kikko` name | Tres caparazones de tortuga doblados y entrelazados | 折れの三つ組亀甲 (おれのみつくみきっこう) | Bent three interlocked tortoise shells |
+| `oboro-mitsu-gumi-kikko` name | Tres caparazones de tortuga entrelazados en bruma | 朧三つ組み亀甲 (おぼろみつぐみきっこう) | Hazy three interlaced tortoise shells |
 | `hako-kikko` name | Caparazón de tortuga en forma de caja | 箱亀甲 (はこきっこう) | Box tortoise shell |
 | `itowa-ni-kikko-kuzushi` name | Caparazón de tortuga estilizado en un aro de hilo | 糸輪に亀甲崩し (いとわにきっこうくずし) | Stylised tortoise shell in a thread ring |
 | `kuzushi-kikko-hanabishi` name | Rombo floral en un caparazón de tortuga modificado | 崩し亀甲花菱 (くずしきっこうはなびし) | Broken-up tortoiseshell with a flower lozenge |

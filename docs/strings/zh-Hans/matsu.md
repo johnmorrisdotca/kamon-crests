@@ -10,10 +10,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-matsuba-chichirin` name | 两簇松针与松果 | 二つ松葉ちちりん (ふたつまつばちちりん) | Two pine needles and a pine cone |
 | `maru-ni-sangai-matsu` name | 圆框内的三层松 | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
 | `matsuba-chichirin` name | 松针与松果 | 松葉ちちりん (まつばちちりん) | Pine needles and pine cone |
-| `mitsu-kuromatsu` name | 三株黑松 | 三つ黒松 (みつくろまつ) | Three black pines |
+| `mitsu-karamatsu` name | 三个唐松 | 三つ唐松 (みつからまつ) | Three larches |
 | `mitsu-matsuba` name | 三簇弯曲的松针 | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba-matsukasa` name | 三簇松针与松果 | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
-| `mitsu-wari-kuro-matsu` name | 三等分的黑松 | 三つ割り黒松 (みつわりくろまつ) | Three divided black pines |
+| `mitsu-wari-karamatsu` name | 三分唐松 | 三つ割り唐松 (みつわりからまつ) | Three-part larch |
 | `mitsuwari-wakamatsu` name | 三等分的嫩松 | 三つ割り若松 (みつわりわかまつ) | Three divided young pines |
 | `mitsuyose-matsuba` name | 三簇聚拢的松针 | 三つ寄せ松葉 (みつよせまつば) | Three clustered pine needles |
 | `rokkaku-matsuba` name | 六角形松针 | 六角松葉 (ろっかくまつば) | Hexagonal pine needles |
@@ -23,7 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `matsuba-guruma` name | 松针车轮 | 松葉車 (まつばぐるま) | Pine-needle wheel |
 | `maru-ni-hitotsu-matsu` name | 圆框内的一株松 | 丸に一つ松 (まるにひとつまつ) | One pine in a circle |
 | `korin-sangai-matsu` name | 光琳三层松 | 光琳三階松 (こうりんさんがいまつ) | Kōrin three-tiered pine |
-| `kuro-matsu` name | 黑松 | 黒松 (くろまつ) | Black pine |
+| `kushi-matsu` name | 梳松 | 櫛松 (くしまつ) | Comb pine |
 | `maru-ni-hitotsu-matsuba` name | 圆框内的一簇松针 | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
 | `sangai-matsu` name | 三层松 | 三階松 (さんがいまつ) | Three-tiered pine |
 | `chichirin-matsuba-bishi` name | 松果松针菱形 | ちちりん松葉菱 (ちちりんまつばびし) | Pine-cone and pine-needle diamond |

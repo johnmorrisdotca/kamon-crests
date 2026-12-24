@@ -77,7 +77,7 @@ export const kumoSnow = (c: Builder): void => {
   const stem = thickSeg([0, 0], root, 3.4);
   for (const angle of [0, -120, -240]) ink(c, stripes, angle);
   const branch = carve([stem, ...leaves], []);
-  for (const angle of [-120, -240, 0]) ink(c, branch, angle);
+  for (const angle of [-120, -240, 0]) c.fill("bamboo-grass", toPath(turnOutline(branch, angle), { k: 1 }), "evenodd");
 };
 
 export const harukazeSnow = (c: Builder): void => {

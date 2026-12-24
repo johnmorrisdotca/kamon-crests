@@ -9,7 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kage-no-masu` name | 陰線方升 | 陰の枡 (かげのます) | Outlined measuring box |
 | `chuwa-ni-masu` name | 中圈內的方升 | 中輪に枡 (ちゅうわにます) | Measuring box in a medium ring |
 | `chuwa-ni-mitsu-masu` name | 中圈內的三個方升 | 中三つ枡 (ちゅうみつます) | Three measuring boxes in a ring |
-| `chuwa-ni-hitotsu-kasane-masu` name | 中圈內套疊的一個方升 | 中輪に一つ重ね枡 (ちゅうわにひとつかさねます) | One nested measuring box in a medium ring |
+| `chuwa-ni-futatsu-kasane-masu` name | 中圈內的兩個套疊方升 | 中輪に二つ重ね枡 (ちゅうわにふたつかさねます) | Two nested measuring boxes in a medium ring |
 | `itowa-ni-sangai-masu` name | 極細圈內的三層方升 | 糸輪に三階枡 (いとわにさんがいます) | Three-tier measuring box in a thin ring |
 | `kasane-masu-ni-ume` name | 疊放方升內的梅花 | 重ね枡に梅 (かさねますにうめ) | Plum blossom in two stacked measuring boxes |
 | `mitsu-masu-owari-tsuta` name | 三個方升中大幅分割的常春藤葉 | 三つ枡大割蔦 (みつますおおわりつた) | Large split ivy in three measuring boxes |

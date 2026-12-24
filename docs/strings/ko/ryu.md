@@ -12,4 +12,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ryo-mitsu-ken-ni-ichi-no-ji` name | 용의 검 셋과 한 일 자 | 竜三つ剣に一の字 (りょうみつけんにいちのじ) | Three dragon swords and a bar |
 | `ryo-mitsu-uroko` name | 용비늘 셋 | 竜三つ鱗 (りょうみつうろこ) | Three dragon scales |
 | `ryo-mitsu-uroko` description | 같은 모양의 뾰족한 비늘 세 개입니다. | 同じ形の鱗です。 | Three matching scale crowns. |
+| `ryu-no-tsume` name | 용의 발톱 | 龍の爪 (りゅうのつめ) | Dragon's claws |
 | `irechigai-amaryo` name | 서로 엇갈린 우룡(雨龍) | 入れ違い雨竜 (いれちがいあまりょう) | Interlocked rain dragons |

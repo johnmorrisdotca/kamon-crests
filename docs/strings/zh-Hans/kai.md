@@ -9,7 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-hamaguri` name | 三个蛤蜊 | 三つ蛤 (みつはまぐり) | Three clams |
 | `maru-ni-futatsu-hamaguri` name | 圆框内的两个蛤蜊 | 丸に二つ蛤 (まるにふたつはまぐり) | Two clams in a circle |
 | `maru-ni-mitsu-hamaguri` name | 圆框内的三个蛤蜊 | 丸に三つ蛤 (まるにみつはまぐり) | Three clams in a circle |
-| `mitsu-kumiawase-itayagai` name | 三个相扣的扇贝 | 三つ組合せ板屋貝 (みつくみあわせいたやがい) | Three scallop shells joined together |
+| `mitsu-kashira-awase-itayagai` name | 三个聚头扇贝 | 三つ頭合わせ板屋貝 (みつかしらあわせいたやがい) | Three scallop shells, heads together |
 | `kabuto-gai` name | 盔形贝 | 兜貝 (かぶとがい) | Helmet shell |
 | `itayagai` name | 扇贝 | 板屋貝 (いたやがい) | Scallop shell |
 | `mukai-itayagai` name | 相对的扇贝 | 向かい板屋貝 (むかいいたやがい) | Facing scallop shells |

@@ -1819,7 +1819,8 @@
   "familyEn": "Pine",
   "tier": 3,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)"
+   "ja.wikipedia 家紋の一覧 (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 30, left page, row 1, column 2 (name only)"
   ],
   "houses": []
  },
@@ -2786,10 +2787,10 @@
   "houses": []
  },
  {
-  "ja": "桐の花車",
-  "reading": "きりのはなぐるま",
-  "romaji": "kiri no hana guruma",
-  "en": "Paulownia wheel with inward flower spikes",
+  "ja": "桐のとう車",
+  "reading": "きりのとうぐるま",
+  "romaji": "kiri no tō guruma",
+  "en": "Wheel of paulownia flower stalks",
   "chapter": "plants",
   "family": "桐",
   "familyReading": "きり",
@@ -4306,7 +4307,21 @@
   "familyEn": "Maple",
   "tier": 3,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)",
+   "ja.wikipedia 家紋の一覧 (name only)"
+  ],
+  "houses": []
+ },
+ {
+  "ja": "丸に立ち紅葉",
+  "reading": "まるにたちもみじ",
+  "romaji": "maru ni tachi momiji",
+  "en": "Standing maple in a circle",
+  "chapter": "plants",
+  "family": "楓",
+  "familyReading": "かえで",
+  "familyEn": "Maple",
+  "tier": 3,
+  "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 44, left page, row 4, column 3 (name only)"
   ],
   "houses": []
@@ -6009,8 +6024,7 @@
   "familyEn": "Gentian",
   "tier": 2,
   "sources": [
-   "benricho.org 家紋 index (name only)",
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 13, right page, row 3, column 4 (name only)"
+   "benricho.org 家紋 index (name only)"
   ],
   "houses": []
  },
@@ -13367,9 +13381,7 @@
   "sources": [
    "ja.wikipedia 家紋の一覧 (name list)"
   ],
-  "houses": [
-   "松浦"
-  ]
+  "houses": ["松浦"]
  },
  {
   "ja": "六曜",
@@ -14286,7 +14298,8 @@
   "familyEn": "Umbrella",
   "tier": 3,
   "sources": [
-   "benricho.org 家紋の図鑑 name index (name only)"
+   "benricho.org 家紋の図鑑 name index (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 16, left page, row 1, column 1 (name only)"
   ],
   "houses": []
  },
@@ -15331,22 +15344,6 @@
    "ja.wikipedia 家紋の一覧 (name only)"
   ],
   "houses": []
- },
- {
-  "ja": "提灯",
-  "reading": "ちょうちん",
-  "romaji": "chōchin",
-  "en": "Paper lantern",
-  "chapter": "objects",
-  "family": "提灯",
-  "familyReading": "ちょうちん",
-  "familyEn": "Paper lantern",
-  "tier": 3,
-  "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 11, left page, row 4, column 2 from the right: ちやうちん"
-  ],
-  "houses": [],
-  "bookSpelling": "ちやうちん"
  },
  {
   "ja": "五徳",
@@ -16576,16 +16573,17 @@
  },
  {
   "ja": "打板",
-  "reading": "うちいた",
-  "romaji": "uchiita",
-  "en": "Striking board",
+  "reading": "ちょうばん",
+  "romaji": "chōban",
+  "en": "Temple gong plate",
   "chapter": "objects",
   "family": "打板",
-  "familyReading": "うちいた",
-  "familyEn": "Striking board",
+  "familyReading": "ちょうばん",
+  "familyEn": "Temple gong plate",
   "tier": 3,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)"
+   "ja.wikipedia 家紋の一覧 (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 11, left page, row 4, column 2 from the right: ちやうはん"
   ],
   "houses": []
  },
@@ -17961,7 +17959,21 @@
   "familyEn": "Noshi (ceremonial strip)",
   "tier": 2,
   "sources": [
-   "benricho.org 家紋の図鑑 name index (name only)",
+   "benricho.org 家紋の図鑑 name index (name only)"
+  ],
+  "houses": []
+ },
+ {
+  "ja": "向かい熨斗",
+  "reading": "むかいのし",
+  "romaji": "mukai noshi",
+  "en": "Facing noshi",
+  "chapter": "objects",
+  "family": "熨斗",
+  "familyReading": "のし",
+  "familyEn": "Noshi (ceremonial strip)",
+  "tier": 2,
+  "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 26, right page, row 1, column 4 (name only)"
   ],
   "houses": []
@@ -18146,21 +18158,7 @@
   "tier": 1,
   "sources": [
    "benricho.org 家紋の図鑑 name index (name only)",
-   "ja.wikipedia 家紋の一覧 (name only)"
-  ],
-  "houses": []
- },
- {
-  "ja": "押し琴柱",
-  "reading": "おしことじ",
-  "romaji": "oshi kotoji",
-  "en": "Upright koto bridge",
-  "chapter": "objects",
-  "family": "琴柱",
-  "familyReading": "ことじ",
-  "familyEn": "Koto bridge",
-  "tier": 2,
-  "sources": [
+   "ja.wikipedia 家紋の一覧 (name only)",
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 33, left page, row 2, column 1 (name and drawing)"
   ],
   "houses": []
@@ -19446,22 +19444,6 @@
   "houses": []
  },
  {
-  "ja": "花笠米沢",
-  "reading": "はながさよねざわ",
-  "romaji": "hanagasa yonezawa",
-  "en": "Yonezawa flower hat",
-  "chapter": "objects",
-  "family": "笠",
-  "familyReading": "かさ",
-  "familyEn": "Hat",
-  "tier": 3,
-  "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 16, left page, row 1, column 1 (name only)"
-  ],
-  "houses": [],
-  "bookSpelling": "花かさよねざは"
- },
- {
   "ja": "深編笠",
   "reading": "ふかあみがさ",
   "romaji": "fuka amigasa",
@@ -19749,21 +19731,6 @@
   "houses": []
  },
  {
-  "ja": "三つ入れ子糸巻",
-  "reading": "みついれこいとまき",
-  "romaji": "mitsu ireko itomaki",
-  "en": "Three nested thread spools",
-  "chapter": "objects",
-  "family": "糸巻",
-  "familyReading": "いとまき",
-  "familyEn": "Thread spool",
-  "tier": 3,
-  "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 7, left page, row 2, column 2 (name and drawing)"
-  ],
-  "houses": []
- },
- {
   "ja": "三つ重ね糸巻",
   "reading": "みつがさねいとまき",
   "romaji": "mitsu gasane itomaki",
@@ -19774,7 +19741,8 @@
   "familyEn": "Thread spool",
   "tier": 3,
   "sources": [
-   "benricho.org 家紋の図鑑 name index (name only)"
+   "benricho.org 家紋の図鑑 name index (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 7, left page, row 2, column 2 (name and drawing)"
   ],
   "houses": []
  },
@@ -22026,7 +21994,8 @@
   "familyEn": "Helmet horns",
   "tier": 3,
   "sources": [
-   "benricho.org 家紋の図鑑 name index (name only)"
+   "benricho.org 家紋の図鑑 name index (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 27, left page, row 4, column 4 (name only)"
   ],
   "houses": []
  },
@@ -23096,22 +23065,6 @@
   "bookSpelling": "五ッ唐環井げた"
  },
  {
-  "ja": "折り井桁",
-  "reading": "おりいげた",
-  "romaji": "ori igeta",
-  "en": "Folded well frame",
-  "chapter": "buildings",
-  "family": "井桁",
-  "familyReading": "いげた",
-  "familyEn": "Well frame (square lattice)",
-  "tier": 3,
-  "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 6, right page, row 3, column 3"
-  ],
-  "houses": [],
-  "bookSpelling": "折いげた"
- },
- {
   "ja": "丸に井桁",
   "reading": "まるにいげた",
   "romaji": "maru ni igeta",
@@ -23138,7 +23091,8 @@
   "familyEn": "Well frame (square lattice)",
   "tier": 2,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)"
+   "ja.wikipedia 家紋の一覧 (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 6, right page, row 3, column 3"
   ],
   "houses": []
  },
@@ -28717,7 +28671,8 @@
   "familyEn": "Lozenge",
   "tier": 2,
   "sources": [
-   "ja.wikipedia 菱 (article)"
+   "ja.wikipedia 菱 (article)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 43, right page, row 3, column 2 (name only)"
   ],
   "houses": []
  },
@@ -33002,10 +32957,10 @@
   "bookSpelling": "蔓かしは"
  },
  {
-  "ja": "糸輪に結び柏",
-  "reading": "いとわにむすびがしわ",
-  "romaji": "itowa ni musubigashiwa",
-  "en": "Knotted oak leaves in a thin ring",
+  "ja": "糸陰結び柏",
+  "reading": "いとかげむすびがしわ",
+  "romaji": "itokage musubi gashiwa",
+  "en": "Knotted oak leaves in thin outline",
   "chapter": "plants",
   "family": "柏",
   "familyReading": "かしわ",
@@ -33014,8 +32969,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 17, right page, row 3, column 1 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "糸にむすび柏"
+  "houses": []
  },
  {
   "ja": "結び柏",
@@ -33163,10 +33117,10 @@
   "bookSpelling": "三ッ橘くづし"
  },
  {
-  "ja": "結び橘",
-  "reading": "むすびたちばな",
-  "romaji": "musubi tachibana",
-  "en": "Knotted tachibana",
+  "ja": "向かい橘",
+  "reading": "むかいたちばな",
+  "romaji": "mukai tachibana",
+  "en": "Facing mandarin oranges",
   "chapter": "plants",
   "family": "橘",
   "familyReading": "たちばな",
@@ -33175,8 +33129,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 20, left page, row 2, column 1 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "むすびたちばな"
+  "houses": []
  },
  {
   "ja": "橘崩し",
@@ -33418,10 +33371,10 @@
   "houses": []
  },
  {
-  "ja": "結び南天",
-  "reading": "むすびなんてん",
-  "romaji": "musubi nanten",
-  "en": "Knotted nandina",
+  "ja": "向こう南天",
+  "reading": "むこうなんてん",
+  "romaji": "mukō nanten",
+  "en": "Nandina seen from the front",
   "chapter": "plants",
   "family": "南天",
   "familyReading": "なんてん",
@@ -33430,8 +33383,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 23, left page, row 4, column 3 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "むすび南天"
+  "houses": []
  },
  {
   "ja": "抱き南天",
@@ -33623,10 +33575,10 @@
   "bookSpelling": "三ッワリむめ"
  },
  {
-  "ja": "香い向こう梅",
-  "reading": "かおいむこううめ",
-  "romaji": "kaoi mukō ume",
-  "en": "Fragrant front-facing plum blossom",
+  "ja": "匂い向こう梅",
+  "reading": "においむこううめ",
+  "romaji": "nioi mukō ume",
+  "en": "Fragrant plum seen from the front",
   "chapter": "plants",
   "family": "梅",
   "familyReading": "うめ",
@@ -33635,8 +33587,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 24, left page, row 3, column 4 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "かほひむかふ梅"
+  "houses": []
  },
  {
   "ja": "幼剣梅鉢",
@@ -33813,22 +33764,6 @@
   "bookSpelling": "三ッ組くちなし"
  },
  {
-  "ja": "梔子菱",
-  "reading": "くちなしびし",
-  "romaji": "kuchinashibishi",
-  "en": "Gardenia lozenge",
-  "chapter": "plants",
-  "family": "梔子",
-  "familyReading": "くちなし",
-  "familyEn": "Gardenia",
-  "tier": 3,
-  "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 27, left page, row 4, column 4 (name only)"
-  ],
-  "houses": [],
-  "bookSpelling": "くちなしびし"
- },
- {
   "ja": "瓜に違い鷹の羽",
   "reading": "うりにちがいたかのは",
   "romaji": "uri ni chigai takanoha",
@@ -33907,10 +33842,10 @@
   "houses": []
  },
  {
-  "ja": "花山吹",
-  "reading": "はなやまぶき",
-  "romaji": "hana yamabuki",
-  "en": "Flower kerria",
+  "ja": "抱き山吹",
+  "reading": "だきやまぶき",
+  "romaji": "daki yamabuki",
+  "en": "Embracing kerria",
   "chapter": "plants",
   "family": "山吹",
   "familyReading": "やまぶき",
@@ -33937,22 +33872,6 @@
   "houses": []
  },
  {
-  "ja": "黒松",
-  "reading": "くろまつ",
-  "romaji": "kuromatsu",
-  "en": "Black pine",
-  "chapter": "plants",
-  "family": "松",
-  "familyReading": "まつ",
-  "familyEn": "Pine",
-  "tier": 3,
-  "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 30, left page, row 1, column 2 (name only)"
-  ],
-  "houses": [],
-  "bookSpelling": "くろ松"
- },
- {
   "ja": "三つ若松",
   "reading": "みつわかまつ",
   "romaji": "mitsu wakamatsu",
@@ -33969,10 +33888,10 @@
   "bookSpelling": "三ッ若まつ"
  },
  {
-  "ja": "三つ黒松",
-  "reading": "みつくろまつ",
-  "romaji": "mitsu kuromatsu",
-  "en": "Three black pines",
+  "ja": "三つ唐松",
+  "reading": "みつからまつ",
+  "romaji": "mitsu karamatsu",
+  "en": "Three larches",
   "chapter": "plants",
   "family": "松",
   "familyReading": "まつ",
@@ -33981,8 +33900,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 30, left page, row 2, column 4 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "三ッくろ松"
+  "houses": []
  },
  {
   "ja": "釣り松",
@@ -34048,10 +33966,10 @@
   "bookSpelling": "向ひいたや貝"
  },
  {
-  "ja": "三つ組合せ板屋貝",
-  "reading": "みつくみあわせいたやがい",
-  "romaji": "mitsu kumiawase itayagai",
-  "en": "Three scallop shells joined together",
+  "ja": "三つ頭合わせ板屋貝",
+  "reading": "みつかしらあわせいたやがい",
+  "romaji": "mitsu kashira awase itayagai",
+  "en": "Three scallop shells, heads together",
   "chapter": "animals",
   "family": "貝",
   "familyReading": "かい",
@@ -34060,8 +33978,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 7, right page, row 3, column 1 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "三ッ組合いたや貝"
+  "houses": []
  },
  {
   "ja": "四つ板屋貝",
@@ -34266,10 +34183,10 @@
   "bookSpelling": "大ぜんかりがね"
  },
  {
-  "ja": "中三つ雁金",
-  "reading": "ちゅうみつかりがね",
-  "romaji": "chū mitsu karigane",
-  "en": "Medium three wild geese",
+  "ja": "中輪に三つ雁金",
+  "reading": "ちゅうわにみつかりがね",
+  "romaji": "chūwa ni mitsu karigane",
+  "en": "Three wild geese in a medium ring",
   "chapter": "animals",
   "family": "雁金",
   "familyReading": "かりがね",
@@ -34312,10 +34229,10 @@
   "houses": []
  },
  {
-  "ja": "変わり亀の丸",
-  "reading": "かわりかめのまる",
-  "romaji": "kawari kame no maru",
-  "en": "Variant turtles in a ring",
+  "ja": "登り亀の丸",
+  "reading": "のぼりがめのまる",
+  "romaji": "nobori kame no maru",
+  "en": "Climbing turtle circle",
   "chapter": "animals",
   "family": "亀",
   "familyReading": "かめ",
@@ -34324,8 +34241,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 19, left page, row 1, column 1 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "変り亀の丸"
+  "houses": []
  },
  {
   "ja": "三つ亀の丸",
@@ -34917,10 +34833,10 @@
   "bookSpelling": "八重くも"
  },
  {
-  "ja": "三つ組合せ山形",
-  "reading": "みつくみあわせやまがた",
-  "romaji": "mitsu kumiawase yamagata",
-  "en": "Three mountain forms joined together",
+  "ja": "三つ頭合わせ山形",
+  "reading": "みつかしらあわせやまがた",
+  "romaji": "mitsu kashira awase yamagata",
+  "en": "Three mountain forms, heads together",
   "chapter": "nature",
   "family": "山形",
   "familyReading": "やまがた",
@@ -34929,8 +34845,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 28, left page, row 1, column 3 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "三ッ組合山がた"
+  "houses": []
  },
  {
   "ja": "四つ入れ子山菱",
@@ -35583,10 +35498,10 @@
   "bookSpelling": "三ッたばねのし"
  },
  {
-  "ja": "重ね熨斗",
-  "reading": "かさねのし",
-  "romaji": "kasane noshi",
-  "en": "Stacked noshi",
+  "ja": "片喰熨斗",
+  "reading": "かたばみのし",
+  "romaji": "katabami noshi",
+  "en": "Noshi wood sorrel",
   "chapter": "objects",
   "family": "熨斗",
   "familyReading": "のし",
@@ -35595,8 +35510,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 26, left page, row 1, column 1 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "かさねのし"
+  "houses": []
  },
  {
   "ja": "捻じ轡",
@@ -36997,20 +36911,19 @@
   "bookSpelling": "糸に三ッ割りんだう"
  },
  {
-  "ja": "朝顔竜胆",
-  "reading": "あさがおりんどう",
-  "romaji": "asagao rindō",
-  "en": "Morning-glory gentian",
-  "chapter": "plants",
-  "family": "竜胆",
-  "familyReading": "りんどう",
-  "familyEn": "Gentian",
+  "ja": "麻形輪宝",
+  "reading": "あさがたりんぽう",
+  "romaji": "asagata rinpō",
+  "en": "Hemp-leaf Dharma wheel",
+  "chapter": "objects",
+  "family": "輪宝",
+  "familyReading": "りんぽう",
+  "familyEn": "Dharma wheel (rinpo)",
   "tier": 3,
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 13, right page, row 4, column 4 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "あさがほりんだう"
+  "houses": []
  },
  {
   "ja": "竜胆菱",
@@ -37267,10 +37180,10 @@
   "bookSpelling": "八ッふぢ"
  },
  {
-  "ja": "結び藤",
-  "reading": "むすびふじ",
-  "romaji": "musubi fuji",
-  "en": "Knotted wisteria",
+  "ja": "向かい藤",
+  "reading": "むかいふじ",
+  "romaji": "mukai fuji",
+  "en": "Facing wisteria",
   "chapter": "plants",
   "family": "藤",
   "familyReading": "ふじ",
@@ -37279,8 +37192,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 32, right page, row 4, column 4 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "むすびふぢ"
+  "houses": []
  },
  {
   "ja": "藤花菱",
@@ -37476,20 +37388,19 @@
   "bookSpelling": "たちあわ"
  },
  {
-  "ja": "三つ粟",
-  "reading": "みつあわ",
-  "romaji": "mitsu awa",
-  "en": "Three millet",
-  "chapter": "plants",
-  "family": "粟",
-  "familyReading": "あわ",
-  "familyEn": "Millet",
+  "ja": "三つ網",
+  "reading": "みつあみ",
+  "romaji": "mitsu ami",
+  "en": "Three net meshes",
+  "chapter": "objects",
+  "family": "網",
+  "familyReading": "あみ",
+  "familyEn": "Net",
   "tier": 3,
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 35, right page, row 4, column 3 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "三ッあわ"
+  "houses": []
  },
  {
   "ja": "葵車",
@@ -37982,10 +37893,10 @@
   "bookSpelling": "ゆきもちささ"
  },
  {
-  "ja": "米津笹",
-  "reading": "よねづざさ",
-  "romaji": "yonezuzasa",
-  "en": "Yonezu bamboo grass",
+  "ja": "米沢笹",
+  "reading": "よねざわざさ",
+  "romaji": "yonezawa zasa",
+  "en": "Yonezawa bamboo grass",
   "chapter": "plants",
   "family": "笹",
   "familyReading": "ささ",
@@ -37994,8 +37905,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 38, right page, row 4, column 2 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "米津ささ"
+  "houses": []
  },
  {
   "ja": "向かい桐菱",
@@ -38253,10 +38163,10 @@
   "bookSpelling": "だききくの葉"
  },
  {
-  "ja": "菊の枝",
-  "reading": "きくのえだ",
-  "romaji": "kiku no eda",
-  "en": "Chrysanthemum branch",
+  "ja": "菊の折り枝",
+  "reading": "きくのおりえだ",
+  "romaji": "kiku no orieda",
+  "en": "Broken-off chrysanthemum branch",
   "chapter": "plants",
   "family": "菊",
   "familyReading": "きく",
@@ -38265,8 +38175,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 40, right page, row 1, column 2 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "きくの枝"
+  "houses": []
  },
  {
   "ja": "菊の丸",
@@ -38506,58 +38415,55 @@
   "houses": []
  },
  {
-  "ja": "六つ結び桔梗",
-  "reading": "むつむすびききょう",
-  "romaji": "mutsu musubi kikyō",
-  "en": "Six knotted balloon flowers",
-  "chapter": "plants",
-  "family": "桔梗",
-  "familyReading": "ききょう",
-  "familyEn": "Balloon flower",
+  "ja": "六つ結び亀甲",
+  "reading": "むつむすびきっこう",
+  "romaji": "mutsu musubi kikkō",
+  "en": "Six knotted tortoise shells",
+  "chapter": "patterns",
+  "family": "亀甲",
+  "familyReading": "きっこう",
+  "familyEn": "Tortoise shell",
   "tier": 3,
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 40, left page, row 4, column 4 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "六ッ結びききやう"
+  "houses": []
  },
  {
-  "ja": "丸に一つ桔梗",
-  "reading": "まるにひとつききょう",
-  "romaji": "maru ni hitotsu kikyō",
-  "en": "One balloon flower in a circle",
-  "chapter": "plants",
-  "family": "桔梗",
-  "familyReading": "ききょう",
-  "familyEn": "Balloon flower",
+  "ja": "丸に一つ杏葉",
+  "reading": "まるにひとつぎょうよう",
+  "romaji": "maru ni hitotsu gyōyō",
+  "en": "One harness leaf in a circle",
+  "chapter": "objects",
+  "family": "杏葉",
+  "familyReading": "ぎょうよう",
+  "familyEn": "Horse-harness leaf",
   "tier": 3,
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 41, right page, row 1, column 4 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "丸に一ッききやう"
+  "houses": []
  },
  {
-  "ja": "違い桔梗",
-  "reading": "ちがいききょう",
-  "romaji": "chigai kikyō",
-  "en": "Crossed balloon flowers",
-  "chapter": "plants",
-  "family": "桔梗",
-  "familyReading": "ききょう",
-  "familyEn": "Balloon flower",
+  "ja": "違い杏葉",
+  "reading": "ちがいぎょうよう",
+  "romaji": "chigai gyōyō",
+  "en": "Crossed harness leaves",
+  "chapter": "objects",
+  "family": "杏葉",
+  "familyReading": "ぎょうよう",
+  "familyEn": "Horse-harness leaf",
   "tier": 3,
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 41, right page, row 3, column 4 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "ちがひききやう"
+  "houses": []
  },
  {
-  "ja": "結び三つ茗荷",
-  "reading": "むすびみつみょうが",
-  "romaji": "musubi mitsu myōga",
-  "en": "Knotted three myoga",
+  "ja": "向こう三つ茗荷",
+  "reading": "むこうみつみょうが",
+  "romaji": "mukō mitsu myōga",
+  "en": "Three facing ginger buds",
   "chapter": "plants",
   "family": "茗荷",
   "familyReading": "みょうが",
@@ -38566,8 +38472,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 42, right page, row 1, column 4 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "むすび三ッめうが"
+  "houses": []
  },
  {
   "ja": "三つ追い茗荷",
@@ -38793,10 +38698,10 @@
   "bookSpelling": "丸にちがひ柊"
  },
  {
-  "ja": "結び瓢箪",
-  "reading": "むすびひょうたん",
-  "romaji": "musubi hyōtan",
-  "en": "Knotted gourd",
+  "ja": "向かい瓢箪",
+  "reading": "むかいひょうたん",
+  "romaji": "mukai hyōtan",
+  "en": "Facing gourds",
   "chapter": "plants",
   "family": "瓢箪",
   "familyReading": "ひょうたん",
@@ -38805,8 +38710,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 44, right page, row 3, column 3 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "むすびひようたん"
+  "houses": []
  },
  {
   "ja": "子持ち柊",
@@ -39238,10 +39142,10 @@
   "bookSpelling": "丸に上羽てふ"
  },
  {
-  "ja": "上下の結び蝶",
-  "reading": "じょうげのむすびちょう",
-  "romaji": "jōge no musubi chō",
-  "en": "Up-and-down knotted butterflies",
+  "ja": "上下の向かい蝶",
+  "reading": "じょうげのむかいちょう",
+  "romaji": "jōge no mukai chō",
+  "en": "Butterflies facing up and down",
   "chapter": "animals",
   "family": "蝶",
   "familyReading": "ちょう",
@@ -39250,8 +39154,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 34, left page, row 2, column 1 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "上下のむすびてふ"
+  "houses": []
  },
  {
   "ja": "蝶車",
@@ -39365,20 +39268,19 @@
   "bookSpelling": "すずめびし"
  },
  {
-  "ja": "蔓雀",
-  "reading": "つるすずめ",
-  "romaji": "tsuru suzume",
-  "en": "Vine sparrow",
-  "chapter": "animals",
-  "family": "雀",
-  "familyReading": "すずめ",
-  "familyEn": "Sparrow",
+  "ja": "蔓州浜",
+  "reading": "つるすはま",
+  "romaji": "tsuru suhama",
+  "en": "Vine sandbar",
+  "chapter": "objects",
+  "family": "州浜",
+  "familyReading": "すはま",
+  "familyEn": "Sandbar tray",
   "tier": 3,
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 45, left page, row 4, column 3 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "つるすずめ"
+  "houses": []
  },
  {
   "ja": "三つ星崩し",
@@ -39538,10 +39440,10 @@
   "bookSpelling": "山谷のゆきわ"
  },
  {
-  "ja": "花車雪輪",
-  "reading": "はなぐるまゆきわ",
-  "romaji": "hanaguruma yukiwa",
-  "en": "Flower-wheel snow ring",
+  "ja": "花形雪輪",
+  "reading": "はながたゆきわ",
+  "romaji": "hanagata yukiwa",
+  "en": "Flower-shaped snow ring",
   "chapter": "nature",
   "family": "雪輪",
   "familyReading": "ゆきわ",
@@ -39550,8 +39452,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 41, left page, row 2, column 1 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "花ぐるまゆきわ"
+  "houses": []
  },
  {
   "ja": "水の雪輪",
@@ -39602,10 +39503,10 @@
   "bookSpelling": "三ッワリ羽根"
  },
  {
-  "ja": "三つ羽根",
-  "reading": "みつはね",
-  "romaji": "mitsu hane",
-  "en": "Three shuttlecocks",
+  "ja": "一つ羽根",
+  "reading": "ひとつはね",
+  "romaji": "hitotsu hane",
+  "en": "One shuttlecock",
   "chapter": "objects",
   "family": "羽根",
   "familyReading": "はね",
@@ -39872,10 +39773,10 @@
   "bookSpelling": "六ッ輪宝くづし"
  },
  {
-  "ja": "剣輪宝",
-  "reading": "けんりんぽう",
-  "romaji": "ken rinpō",
-  "en": "Sword Dharma wheel",
+  "ja": "陰輪宝",
+  "reading": "かげりんぽう",
+  "romaji": "kage rinpō",
+  "en": "Outlined Dharma wheel",
   "chapter": "objects",
   "family": "輪宝",
   "familyReading": "りんぽう",
@@ -39884,8 +39785,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 13, left page, row 2, column 2 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "けん輪宝"
+  "houses": []
  },
  {
   "ja": "三つ輪宝",
@@ -39929,7 +39829,8 @@
   "familyEn": "Dharma wheel (rinpo)",
   "tier": 3,
   "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 13, left page, row 4, column 2 (name only)"
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 13, left page, row 4, column 2 (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 13, right page, row 3, column 4 (name only)"
   ],
   "houses": []
  },
@@ -40225,10 +40126,10 @@
   "bookSpelling": "五ッちうけいあふぎ"
  },
  {
-  "ja": "秋田花扇",
-  "reading": "あきたはなおうぎ",
-  "romaji": "akita hana ōgi",
-  "en": "Akita flower fan",
+  "ja": "秋田檜扇",
+  "reading": "あきたひおうぎ",
+  "romaji": "akita hi ōgi",
+  "en": "Akita cypress fan",
   "chapter": "objects",
   "family": "扇",
   "familyReading": "おうぎ",
@@ -40237,14 +40138,13 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 35, left page, row 1, column 1 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "秋田花あふぎ"
+  "houses": []
  },
  {
-  "ja": "三つ組合せ扇",
-  "reading": "みつくみあわせおうぎ",
-  "romaji": "mitsu kumiawase ōgi",
-  "en": "Three fans joined together",
+  "ja": "三つ尻合わせ扇",
+  "reading": "みつしりあわせおうぎ",
+  "romaji": "mitsu shiri awase ōgi",
+  "en": "Three fans, handles together",
   "chapter": "objects",
   "family": "扇",
   "familyReading": "おうぎ",
@@ -40253,8 +40153,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 35, left page, row 1, column 2 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "三ッ組合あふぎ"
+  "houses": []
  },
  {
   "ja": "井桁扇",
@@ -40432,10 +40331,10 @@
   "bookSpelling": "扇くるま"
  },
  {
-  "ja": "幣扇",
-  "reading": "ぬさおうぎ",
-  "romaji": "nusa ōgi",
-  "en": "Ritual-paper fan",
+  "ja": "房扇",
+  "reading": "ふさおうぎ",
+  "romaji": "fusa ōgi",
+  "en": "Tasselled fan",
   "chapter": "objects",
   "family": "扇",
   "familyReading": "おうぎ",
@@ -40444,8 +40343,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 36, right page, row 2, column 1 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "ぬさあふぎ"
+  "houses": []
  },
  {
   "ja": "丸に地紙",
@@ -40559,20 +40457,19 @@
   "bookSpelling": "花がたすは濱"
  },
  {
-  "ja": "州浜切り口",
-  "reading": "すはまきりくち",
-  "romaji": "suhama kirikuchi",
-  "en": "Cut face of a sandbar tray",
+  "ja": "炭の切り口",
+  "reading": "すみのきりくち",
+  "romaji": "sumi no kirikuchi",
+  "en": "Cut end of charcoal",
   "chapter": "objects",
-  "family": "州浜",
-  "familyReading": "すはま",
-  "familyEn": "Sandbar tray",
+  "family": "炭",
+  "familyReading": "すみ",
+  "familyEn": "Charcoal",
   "tier": 3,
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 45, left page, row 2, column 4 (name and drawing)"
   ],
-  "houses": [],
-  "bookSpelling": "すはま切くち"
+  "houses": []
  },
  {
   "ja": "花州浜",
@@ -40784,10 +40681,10 @@
   "bookSpelling": "花びし崩"
  },
  {
-  "ja": "結び花菱",
-  "reading": "むすびはなびし",
-  "romaji": "musubi hanabishi",
-  "en": "Knotted flower lozenge",
+  "ja": "蕨花菱",
+  "reading": "わらびはなびし",
+  "romaji": "warabi hanabishi",
+  "en": "Bracken flower lozenge",
   "chapter": "patterns",
   "family": "花菱",
   "familyReading": "はなびし",
@@ -40796,8 +40693,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 8, left page, row 4, column 3 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "むすび花びし"
+  "houses": []
  },
  {
   "ja": "裏花菱",
@@ -41089,22 +40985,6 @@
   "bookSpelling": "五ッひし"
  },
  {
-  "ja": "才槌菱",
-  "reading": "さいづちびし",
-  "romaji": "saizuchibishi",
-  "en": "Mallet lozenge",
-  "chapter": "patterns",
-  "family": "菱",
-  "familyReading": "ひし",
-  "familyEn": "Lozenge",
-  "tier": 3,
-  "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 43, right page, row 3, column 2 (name only)"
-  ],
-  "houses": [],
-  "bookSpelling": "さいづちひし"
- },
- {
   "ja": "松皮菱",
   "reading": "まつかわびし",
   "romaji": "matsukawa bishi",
@@ -41288,10 +41168,10 @@
   "bookSpelling": "中巴びし"
  },
  {
-  "ja": "三つ寄り一つ巴",
-  "reading": "みつよりひとつどもえ",
-  "romaji": "mitsuyori hitotsudomoe",
-  "en": "Three gathered single-comma tomoe",
+  "ja": "三つ盛り一つ巴",
+  "reading": "みつもりひとつどもえ",
+  "romaji": "mitsumori hitotsudomoe",
+  "en": "Three clustered single-comma tomoe",
   "chapter": "patterns",
   "family": "巴",
   "familyReading": "ともえ",
@@ -41300,8 +41180,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 11, right page, row 3, column 3 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "三ッより一ッ巴"
+  "houses": []
  },
  {
   "ja": "結び巴",
@@ -41498,10 +41377,10 @@
   "bookSpelling": "古文字亀"
  },
  {
-  "ja": "糸輪に四つ角違い",
-  "reading": "いとわによつかくちがい",
-  "romaji": "itowa ni yotsu kaku chigai",
-  "en": "Four crossed squares in a thread ring",
+  "ja": "糸輪に五つ角違い",
+  "reading": "いとわにいつつかくちがい",
+  "romaji": "itowa ni itsutsu kaku chigai",
+  "en": "Five interlaced squares in a thread ring",
   "chapter": "patterns",
   "family": "角",
   "familyReading": "かく",
@@ -41510,8 +41389,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 16, right page, row 2, column 2 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "糸ワニ四ッ角違"
+  "houses": []
  },
  {
   "ja": "蔓木瓜",
@@ -41643,10 +41521,10 @@
   "bookSpelling": "三ッりんこ"
  },
  {
-  "ja": "三つ陣頭巾",
-  "reading": "みつじんずきん",
-  "romaji": "mitsu jin zukin",
-  "en": "Three campaign hoods",
+  "ja": "三つ頭巾",
+  "reading": "みつずきん",
+  "romaji": "mitsu zukin",
+  "en": "Three hoods",
   "chapter": "objects",
   "family": "頭巾",
   "familyReading": "ずきん",
@@ -41655,8 +41533,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 23, right page, row 2, column 4 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "三ッ陣づきん"
+  "houses": []
  },
  {
   "ja": "中輪に一つ頭巾",
@@ -41870,20 +41747,19 @@
   "bookSpelling": "中ワニ一ッいかり"
  },
  {
-  "ja": "槍違い打ち締め",
-  "reading": "やりちがいうちしめ",
-  "romaji": "yari chigai uchishime",
-  "en": "Crossed spears",
+  "ja": "遣り違い釘抜",
+  "reading": "やりちがいくぎぬき",
+  "romaji": "yari chigai kuginuki",
+  "en": "Crossed nail-puller tongs",
   "chapter": "objects",
-  "family": "槍",
-  "familyReading": "やり",
-  "familyEn": "Spear",
+  "family": "釘抜",
+  "familyReading": "くぎぬき",
+  "familyEn": "Nail puller",
   "tier": 3,
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 27, right page, row 4, column 1 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "やりちがひ打メ"
+  "houses": []
  },
  {
   "ja": "浮線綾",
@@ -41902,19 +41778,18 @@
   "bookSpelling": "ふせんりやう"
  },
  {
-  "ja": "二羽鵯",
-  "reading": "にわひよどり",
-  "romaji": "niwa hiyodori",
-  "en": "Two bulbuls",
+  "ja": "二匹ひよこ",
+  "reading": "にひきひよこ",
+  "romaji": "nihiki hiyoko",
+  "en": "Two chicks",
   "chapter": "animals",
-  "family": "鵯",
-  "familyReading": "ひよどり",
-  "familyEn": "Bulbul",
+  "family": "ひよこ",
+  "familyReading": "ひよこ",
+  "familyEn": "Chick",
   "tier": 3,
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 44, right page, row 4, column 4 (name and drawing)"
   ],
-  "houses": [],
-  "bookSpelling": "二ひきひよとり"
+  "houses": []
  }
 ]

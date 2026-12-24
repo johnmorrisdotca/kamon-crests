@@ -10,7 +10,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `gangi-wa` name | 階梯狀的圓環 | 雁木輪 (がんぎわ) | Stepped ring |
 | `genji-wa` name | 源氏圓環 | 源氏輪 (げんじわ) | Genji ring |
 | `janome-wa` name | 蛇目圓環 | 蛇の目輪 (じゃのめわ) | Snake's-eye ring |
-| `neji-wa` name | 扭轉的圓環 | 捻じ輪 (ねじわ) | Twisted ring |
 | `oboro-wa` name | 朦朧的圓環 | 朧輪 (おぼろわ) | Misty ring |
 | `so-no-fuji-wa` name | 簡化紫藤環 | 草の藤輪 (そうのふじわ) | Simplified wisteria ring |
 | `hyojun-hosowa` name | 標準細圈 | 標準細輪 (ひょうじゅんほそわ) | Standard thin ring |

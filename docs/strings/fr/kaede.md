@@ -14,6 +14,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-momiji` name | Feuille d’érable dans un cercle | 丸に紅葉 (まるにもみじ) | Maple leaf in a circle |
 | `chigai-momiji` name | Feuilles d’érable croisées | 違い紅葉 (ちがいもみじ) | Crossed maple leaves |
 | `itowa-ni-mitsu-momiji` name | Trois feuilles d’érable dans un anneau filiforme | 糸輪に三つ紅葉 (いとわにみつもみじ) | Three maple leaves in a thread ring |
-| `maru-ni-mitsu-momiji` name | Trois feuilles d’érable sur un tronc dans un cercle | 丸に三つ紅葉 (まるにみつもみじ) | Three maple leaves on a trunk in a circle |
+| `maru-ni-tachi-momiji` name | Érable dressé dans un cercle | 丸に立ち紅葉 (まるにたちもみじ) | Standing maple in a circle |
 | `kaede-kiri` name | Érable en forme de paulownia | 楓桐 (かえできり) | Maple paulownia |
 | `tatsutagawa` name | Érable de la rivière Tatsuta | 立田川 (たつたがわ) | Tatsuta River maple |
