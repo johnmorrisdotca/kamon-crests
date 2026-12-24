@@ -567,6 +567,7 @@ const markReady = (panel: HTMLElement) => {
 };
 let colours: ReturnType<typeof mountColours> | null = null;
 const render = () => {
+  document.title = `Kamon Crests 家紋${language.lang === "ja" ? "：" : " — "}${say("home_title")}`;
   sayAll();
   colours?.refresh();
   refresh();

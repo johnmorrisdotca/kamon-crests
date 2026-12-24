@@ -231,6 +231,7 @@ const refresh = async () => {
 };
 let sayPlayer: () => void = () => undefined;
 const render = () => {
+  document.title = `Kamon Crests 家紋${language.lang === "ja" ? "：" : " — "}${say("bld_title")}`;
   sayAll();
   sayPlayer();
   colours?.refresh();
