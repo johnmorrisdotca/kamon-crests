@@ -20,7 +20,7 @@ const turned = (region: Region, deg: number): Region => region.map((edge) => rot
 
 const bones = [-3, -1, 1, 3].map((n) => (n * spread) / 5);
 const [l0, l1, r1, r0] = [reach(-spread, inner, -bar / 2), reach(-spread, outer, -bar / 2), at(spread, outer), at(spread, inner)];
-const sheet: Region = [seg(l0, l1), shortArc({ c: [0, 0], r: outer }, l1, r1), seg(r1, r0), shortArc({ c: [0, 0], r: inner }, r0, l0)];
+const sheet: Region = [shortArc({ c: [0, 0], r: outer }, l1, r1), seg(r1, r0), shortArc({ c: [0, 0], r: inner }, r0, l0), seg(l0, l1)];
 const ribs = [turned(fanRibOutline(inner + 2, bar, bar, "square"), -spread), ...bones.map((deg) => turned(fanRibOutline(inner + 2, 1.6, 7.6, "square"), deg))];
 const butts = (more: number): Region[] => [-spread, ...bones].map((deg) => turned(fanRibOutline(heel, 2 + 2 * more, 5.8 + 2 * more, "round"), deg + 180));
 

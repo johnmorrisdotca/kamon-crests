@@ -25,7 +25,7 @@ const cross = (deg: number, off: number, hint: V): V => nearest(lineCircle(at(de
 
 const [l0, r0] = [cross(leftDeg, -bar / 2, [-42, 36]), cross(guardDeg, 0, [42, 40])];
 const edge = Array.from({ length: 9 }, (_, i) => jag(i - 4));
-const sheet: Region = [seg(l0, start), ...edge.slice(1).map((p, i) => seg(edge[i], p)), seg(end, r0), shortArc(window, r0, l0)];
+const sheet: Region = [...edge.slice(1).map((p, i) => seg(edge[i], p)), seg(end, r0), shortArc(window, r0, l0), seg(l0, start)];
 const bones = [-37.5, 0, 37.5];
 const leftRib: Region = [seg(at(leftDeg, 0, -bar / 2), at(leftDeg, 46, -bar / 2)), seg(at(leftDeg, 46, -bar / 2), at(leftDeg, 46, bar / 2)), seg(at(leftDeg, 46, bar / 2), at(leftDeg, 0, bar / 2)), seg(at(leftDeg, 0, bar / 2), at(leftDeg, 0, -bar / 2))];
 const ribs = bones.map((deg) => placed(fanRibOutline(36, 2, 8.6, "square"), deg));
