@@ -1457,6 +1457,7 @@ export default {
     "maru-ni-i-no-kanji": "圆框内的“井”字",
     "chuwa-ni-futatsu-suzu": "中圈内的两个铃铛",
     "wari-tsuno": "分割的鹿角",
+    "mitsumori-tsuno": "三叠鹿角",
   },
   families: {
     "hagoita": "羽子板",

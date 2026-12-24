@@ -1457,6 +1457,7 @@ export default {
     "maru-ni-i-no-kanji": "Caractère « puits » dans un cercle",
     "chuwa-ni-futatsu-suzu": "Deux grelots dans un anneau moyen",
     "wari-tsuno": "Bois fendus",
+    "mitsumori-tsuno": "Trois bois groupés",
   },
   families: {
     "hagoita": "Raquette de volant",

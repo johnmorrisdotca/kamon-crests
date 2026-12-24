@@ -917,4 +917,7 @@ modules.push(chuwaNiFutatsuSuzu);
 import * as wariTsuno from "./wari-tsuno.ts";
 modules.push(wariTsuno);
 
+import * as mitsumoriTsuno from "./mitsumori-tsuno.ts";
+modules.push(mitsumoriTsuno);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

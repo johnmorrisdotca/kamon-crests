@@ -1457,6 +1457,7 @@ export default {
     "maru-ni-i-no-kanji": "원 안의 「井」 자",
     "chuwa-ni-futatsu-suzu": "중간 고리 안의 방울 둘",
     "wari-tsuno": "갈라진 뿔",
+    "mitsumori-tsuno": "쌓아 모은 뿔 셋",
   },
   families: {
     "hagoita": "하고이타",

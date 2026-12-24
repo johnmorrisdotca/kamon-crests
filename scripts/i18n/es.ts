@@ -1457,6 +1457,7 @@ export default {
     "maru-ni-i-no-kanji": "Carácter pozo en un círculo",
     "chuwa-ni-futatsu-suzu": "Dos cascabeles en un aro medio",
     "wari-tsuno": "Astas divididas",
+    "mitsumori-tsuno": "Tres astas agrupadas",
   },
   families: {
     "hagoita": "Pala de volante",

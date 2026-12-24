@@ -1457,6 +1457,7 @@ export default {
     "maru-ni-i-no-kanji": "Zeichen „Brunnen“ im Kreis",
     "chuwa-ni-futatsu-suzu": "Zwei Schellen im mittleren Ring",
     "wari-tsuno": "Geteiltes Geweih",
+    "mitsumori-tsuno": "Drei gehäufte Geweihe",
   },
   families: {
     "hagoita": "Federballschläger",
