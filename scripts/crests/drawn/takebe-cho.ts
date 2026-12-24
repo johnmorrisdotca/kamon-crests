@@ -1,4 +1,4 @@
-// 遠部蝶 from frame 34 R r4c1. Marks are quarter pixels of the frame from the crest's middle: across from the bodies' line, and up from the line between the two butterflies, each the mean of the four printed quarters.
+// 建部蝶 from frame 34 R r4c1. Marks are quarter pixels of the frame from the crest's middle: across from the bodies' line, and up from the line between the two butterflies, each the mean of the four printed quarters.
 import type { Builder } from "../../construct/builder.ts";
 import { carve, disc, mirrored, rotated, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
