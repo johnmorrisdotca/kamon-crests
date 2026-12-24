@@ -21,7 +21,7 @@ export const oikuzushiGionMamori = defineCrest({
   measured: "Two rolled scrolls meet at a slant, each tied near its end with a cord bow. Round them run a ribbon at the top, a scalloped leaf on the left, a broad hooked band at the foot and a long leaf with two curls on the right, all bending the same way round. Nothing repeats, so nothing is mirrored. The print gives everything in outline and leaves several lines open; here each shape is solid, the printed lines are white lines of one width, and the open edge of the right leaf beside the bow is closed with a short straight line. Two small corners behind the bows are left out.",
   construction: {
     en: "Draw the two scrolls with the cord bows that tie them, the bows in front. Then set the ribbon, the leaves and the hooked band round them so that they follow one another in a circle. Cut each shape back by a thin white line where another lies in front of it.",
-    ja: "まず、斜めに合わさる二本の巻物と、それを結ぶ紐を描きます。結び目は手前に置きます。そのまわりに、上の帯、左右の葉、下の鉤形の太い帯を、同じ向きに追いかけるように並べます。重なる所は、後ろの形を細い白い線の幅だけ切ります。",
+    ja: "まず、斜めに交わる二本の巻物と、それを結ぶ紐を描きます。結び目は手前に置きます。そのまわりに、上の帯、左右の葉、下の鉤形の太い帯を、同じ向きに追いかけるように並べます。重なる所は、後ろの形を細い白い線の幅だけ切ります。",
   },
   build: oikuzushiGionMamoriBuild,
 });

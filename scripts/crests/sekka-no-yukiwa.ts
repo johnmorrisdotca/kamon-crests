@@ -12,8 +12,8 @@ export const sekkaNoYukiwa = defineCrest({
   families: [],
   aliases: ["雪家のゆきわ", "雪華の雪輪"],
   note: {
-    en: "The book writes the name 雪家. It is read here as 雪華 (sekka), a snowflake, after the drawing.",
-    ja: "紋帳は「雪家」と書いています。図が雪の結晶の形なので、「雪華」（せっか）と読みました。",
+    en: "The book writes 雪家 and gives no reading. As the drawing is a snow crystal, we took it as a sound spelling of 雪華 (sekka, snow crystal).",
+    ja: "紋帳には「雪家」とあり、読み方は書かれていません。図が雪の結晶の形なので、「雪華」（せっか、雪の結晶）の当て字と考えました。",
   },
   source: {
     ...SHINSEN_MONCHO,

@@ -21,7 +21,7 @@ export const mushikuiSanbonYa = defineCrest({
   measured: "One upright arrow stands in front of two that cross behind it. The feathers are barred by pairs of lines and pierced all over with small holes. The print is uneven from side to side, and where the crossing feathers overlap it puts the lower one in front on the left and the upper one on the right; here the right half is mirrored, so the upper one is in front on both sides, and one of the two bar lines of the lower feather falls together with its edge. The printed holes are scattered, about two hundred and ten; here a hundred and fifty-two stand in even rows.",
   construction: {
     en: "Rule the upright arrow with slanting bars across its feather. Rule one slanting arrow behind it on each side, above and below, and cut every part back by a white line where another lies in front. Pierce the feathers with rows of small round holes, and make the two halves even.",
-    ja: "まっすぐな矢を引き、羽根に斜めの線を二本ずつ入れます。その後ろに、左右の上下へ伸びる斜めの矢を二本置き、手前の矢に沿って白い線の幅だけ切ります。羽根に小さな丸い穴を並べてあけ、左右を同じ形にします。",
+    ja: "まっすぐな矢を引き、羽根に斜めの線を二本ずつ入れます。その後ろに、斜めに上下へ伸びる矢を左右に一本ずつ置き、手前の矢に沿って白い線の幅だけ切ります。羽根に小さな丸い穴を並べてあけ、左右を同じ形にします。",
   },
   build: mushikuiSanbonYaBuild,
 });

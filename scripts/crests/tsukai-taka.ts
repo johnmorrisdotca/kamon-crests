@@ -5,8 +5,8 @@ import { defineCrest } from "./util.ts";
 export const tsukaiTaka = defineCrest({
   id: "tsukai-taka",
   name: { en: "Hawk used for hawking", ja: "使い鷹" },
-  reading: "つかいだか",
-  romaji: "tsukai daka",
+  reading: "つかいたか",
+  romaji: "tsukai taka",
   frame: "none",
   motifs: [{ motif: "hawk", count: 1, arrangement: "single" }, { motif: "perch", count: 1, arrangement: "single" }],
   families: [],
