@@ -16,5 +16,6 @@ export const mukaiTachibanaBishi = defineCrest({
     en: "Two tachibana fruits with heart-shaped tops face each other, one of them upside down, inside a lozenge. The small leaves on their tips meet at the centre, and two more leaves from each fruit reach out to the sides. Long leaves run along the four edges, white lines part them, and each stalk widens into the top or bottom corner.",
     ja: "菱形の中で、上がハート形にくぼんだ橘の実二つが、一つは逆さになって向かい合います。それぞれの実の先にある小さな葉が真ん中で触れ合い、どちらの実からも左右へ葉が一枚ずつ伸びます。四つの辺に沿って長い葉を置き、白い線で分けます。茎は上と下の角へ広がります。",
   },
+  placementBuild: { module: new URL("./drawn/mukai-tachibana-bishi.ts", import.meta.url), export: "mukaiTachibanaBishiBuild" },
   build: mukaiTachibanaBishiBuild,
 });

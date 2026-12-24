@@ -16,5 +16,6 @@ export const futamataDaikon = defineCrest({
     en: "One radish bent round to fill a circle. The thick root starts at a netted crown on the right, runs round the foot of the circle and splits into two legs that point to the left, a short one inside and a long one along the edge. Short root hairs stand along the legs. One long leaf goes from the crown over the top and down the left side, and its tip hangs in the middle. Three smaller leaves point left from the crown. Every leaf has a white midrib and side veins.",
     ja: "大根一本を丸く曲げて円にした紋です。太い根は、右にある網目の入った付け根から円の下をまわり、左を向く二本の足に分かれます。内側の足は短く、外側の足は円の縁に沿って長く伸びます。足には短いひげ根が並びます。長い葉が一枚、付け根から円の上を越えて左へ下り、その先が真ん中に垂れます。付け根からは、小さめの葉も三枚、左へ伸びます。どの葉にも白い筋を入れます。",
   },
+  placementBuild: { module: new URL("./drawn/futamata-daikon.ts", import.meta.url), export: "futamataDaikonBuild" },
   build: futamataDaikonBuild,
 });
