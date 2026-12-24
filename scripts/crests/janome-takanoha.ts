@@ -4,7 +4,7 @@ import { defineCrest } from "./util.ts";
 
 export const janomeTakanoha = defineCrest({
   id: "janome-takanoha",
-  name: { en: "Hawk feathers in a bull's-eye ring", ja: "蛇の目鷹の羽" },
+  name: { en: "Snake's eye of hawk feathers", ja: "蛇の目鷹の羽" },
   reading: "じゃのめたかのは",
   romaji: "janome taka no ha",
   frame: "none",
