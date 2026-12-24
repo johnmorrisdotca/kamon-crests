@@ -28,6 +28,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `inari-bato` construction | 丸い頭に輪の形の目を置き、胸をふくらませた左向きの鳩です。たたんだ翼には短い弧を二段に並べ、その下に長く曲がる筋を入れます。翼の下から三枚の尾羽を広げ、足には、指が三本ある同じ形を二つ使います。 | A left-facing dove with a round head, a ringed eye and a full breast. The folded wing carries two rows of short scallops above longer curled marks. The three tail feathers spread below it. The feet repeat one three-toed outline. |
 | `inari-bato` note | 紋帳では二本の足の形が少しちがいますが、ここでは両方に同じ三本指の形を使いました。 | The print’s feet differ slightly. Both use one three-toed outline here. |
 | `inari-bato` source, place | 右頁、一段目、右から四列目「いなりはと」 | right page, first row, fourth column from the right: いなりはと |
-| `komochi-sanwa-bato` name | 子持ち三羽鳩 (こもちさんわばと) | Three doves with young |
-| `komochi-sanwa-bato` construction | 翼をたたんだ大きな鳩を上に、翼を上げた小さな鳩二羽を下に置きます。上と右下の鳩は左を、左下の鳩は右を向きます。 | A large dove with a folded wing sits above two smaller doves with raised wings. The large dove and the lower right one face left, and the lower left one faces right. |
-| `komochi-sanwa-bato` source, place | 右頁、二段目、右から三列目「子持三羽はと」 | right page, second row, third column from the right: 子持三羽はと |
+| `kobato-sanba-bato` name | 子鳩三羽鳩 (こばとさんばばと) | Three young doves |
+| `kobato-sanba-bato` construction | 翼をたたんだ大きな鳩を上に、翼を上げた小さな鳩二羽を下に置きます。上と右下の鳩は左を、左下の鳩は右を向きます。 | A large dove with a folded wing sits above two smaller doves with raised wings. The large dove and the lower right one face left, and the lower left one faces right. |
+| `kobato-sanba-bato` source, place | 右頁、二段目、右から三列目「子鳩三羽はと」 | right page, second row, third column from the right: 子鳩三羽はと |

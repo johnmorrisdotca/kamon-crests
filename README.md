@@ -18,10 +18,10 @@ Every crest is described by its frame, its motif, how many of it there are and h
 
 <p align="center" lang="ja"><a href="https://johnmorrisdotca.github.io/kamon-crests/"><strong>試してみる →</strong></a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/api.html">API リファレンス</a> · <a href="./docs/guides/ja/getting-started.md">はじめに</a> · <a href="#which-guide-do-i-need--どのガイドを読めばよいか">どのガイドを読めばよいか</a> · <a href="./docs/guides/ja/how-crests-are-constructed.md">家紋の作図</a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/samurai/">武将とその家紋</a></p>
 
-<p align="center"><strong><!-- count:coverage-missing -->1,670<!-- /count --> crests are still waiting to be drawn, and you can draw one.</strong><br>
+<p align="center"><strong><!-- count:coverage-missing -->1,661<!-- /count --> crests are still waiting to be drawn, and you can draw one.</strong><br>
 Take a crest from the <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">draw a crest issues</a> (the <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">easy ones</a> to start, or a <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">famous samurai's</a>), build it from the 1892 crest book with your favourite AI agent, and your name goes on it here and on the demo. <a href="./docs/guides/draw-a-crest.md"><strong>How to help →</strong></a></p>
 
-<p align="center" lang="ja"><strong>まだ描かれていない家紋が <!-- count:coverage-missing -->1,670<!-- /count --> 点あります。あなたもその一つを描けます。</strong><br><a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">家紋を描く Issue</a> から一つ選んでください。<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">取りかかりやすいもの</a>や、<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">有名な武将の家紋</a>もあります。使い慣れた AI エージェントと一緒に1892年の紋帳をもとに描くと、ここにもデモにも、描いた方として名前が載ります。 <a href="./docs/guides/ja/draw-a-crest.md"><strong>協力する方法 →</strong></a></p>
+<p align="center" lang="ja"><strong>まだ描かれていない家紋が <!-- count:coverage-missing -->1,661<!-- /count --> 点あります。あなたもその一つを描けます。</strong><br><a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">家紋を描く Issue</a> から一つ選んでください。<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">取りかかりやすいもの</a>や、<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">有名な武将の家紋</a>もあります。使い慣れた AI エージェントと一緒に1892年の紋帳をもとに描くと、ここにもデモにも、描いた方として名前が載ります。 <a href="./docs/guides/ja/draw-a-crest.md"><strong>協力する方法 →</strong></a></p>
 
 <p align="center">
 <picture>
@@ -171,11 +171,11 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
 | --- | --- |
 | Crests<br>家紋 | 1377 |
 | Crests in a ring<br>輪の付いた家紋 | 340 |
-| Crests of a plant<br>植物紋 | 622 |
+| Crests of a plant<br>植物紋 | 613 |
 | Crests of an animal<br>動物紋 | 125 |
-| Crests of a made thing<br>器物紋 | 430 |
-| Crests of a plain shape<br>図形紋 | 228 |
-| Motifs in the vocabulary<br>用語集の図柄 | 178 |
+| Crests of a made thing<br>器物紋 | 441 |
+| Crests of a plain shape<br>図形紋 | 227 |
+| Motifs in the vocabulary<br>用語集の図柄 | 184 |
 | Crests with a present-day user, with its source<br>現在の使用者を出典付きで記録した家紋 | 3 |
 
 <p align="center">

@@ -103,6 +103,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `horn` | Corne | 角 | Horn |
 | part `turtle` | Tortue | 亀 | Turtle |
 | part `sparrow` | Moineau | 雀 | Sparrow |
+| part `chick` | Polluelo | ひよこ | Chick |
 | part `plover` | Pluvier | 千鳥 | Plover |
 | part `dove` | Colombe | 鳩 | Dove |
 | part `crane` | Grue | 鶴 | Crane |
@@ -139,21 +140,26 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `noshi` | Noshi | 熨斗 | Folded gift strip |
 | part `mallet` | Maillet | 槌 | Mallet |
 | part `pot-stand` | Dessous de marmite | 釜敷 | Pot stand |
+| part `net` | Malla de red | 網 | Net mesh |
 | part `folded-letter` | Lettre pliée | 結び文 | Folded letter |
+| part `charcoal` | Carbón vegetal | 炭 | Charcoal |
 | part `cotton-bundle` | Coton noué | 結綿 | Knotted cotton bundle |
 | part `bow` | Arc | 弓 | Bow |
 | part `bag` | Sac | 袋 | Bag |
 | part `mamezo-doll` | Poupée d'équilibre | 豆蔵 | Balancing doll |
 | part `spool-toy` | Diabolo à ficelle | 輪鼓 | String-spun spool |
 | part `paper-lantern` | Lanterne en papier | 提灯 | Paper lantern |
+| part `gong-plate` | Placa de gong de templo | 打板 | Temple gong plate |
 | part `weaving-beam` | Ensouple | 榺 | Weaving beam |
 | part `horse-bit` | Mors | 轡 | Horse bit |
+| part `harness-leaf` | Hoja de arnés | 杏葉 | Harness leaf |
 | part `promoted-shogi-pawn` | Pion promu | と金 | Promoted shogi pawn |
 | part `shogi-piece` | Pièce de shogi | 将棋駒 | Shogi piece |
 | part `fan-paper` | Feuille d'éventail | 地紙 | Fan paper |
 | part `ball-holder` | Porte-balle | 鞠挟み | Ball holder |
 | part `paddle` | Pagaie | 櫂 | Paddle |
 | part `shuttlecock` | Volant | 羽根 | Shuttlecock |
+| part `battledore` | Pala de volante | 羽子板 | Battledore |
 | part `thread-spool` | Bobine de fil | 糸巻 | Thread spool |
 | part `sail` | Voile | 帆 | Sail |
 | part `measuring-box` | Boisseau | 枡 | Measuring box |

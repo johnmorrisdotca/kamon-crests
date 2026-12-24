@@ -8,10 +8,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `matsu` description | La forma básica de esta familia es «Un pino». Temas: Árbol. | この系統の基本の紋は「一つ松」です。題材は木です。 | The base crest of this family is “One pine”. Motifs: Tree. |
 | `hitotsu-matsu` name | Un pino | 一つ松 (ひとつまつ) | One pine |
 | `maru-ni-sangai-matsu` name | Pino de tres niveles en un círculo | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
-| `mitsu-kuromatsu` name | Tres pinos negros | 三つ黒松 (みつくろまつ) | Three black pines |
+| `mitsu-karamatsu` name | Tres alerces | 三つ唐松 (みつからまつ) | Three larches |
 | `mitsu-matsuba` name | Tres agujas de pino curvas | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba-matsukasa` name | Tres agujas de pino y conos | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
-| `mitsu-wari-kuro-matsu` name | Tres pinos negros divididos | 三つ割り黒松 (みつわりくろまつ) | Three divided black pines |
+| `mitsu-wari-karamatsu` name | Alerce en tres partes | 三つ割り唐松 (みつわりからまつ) | Three-part larch |
 | `mitsuwari-wakamatsu` name | Tres pinos jóvenes divididos | 三つ割り若松 (みつわりわかまつ) | Three divided young pines |
 | `mitsuyose-matsuba` name | Tres agujas de pino agrupadas | 三つ寄せ松葉 (みつよせまつば) | Three clustered pine needles |
 | `rokkaku-matsuba` name | Agujas de pino hexagonales | 六角松葉 (ろっかくまつば) | Hexagonal pine needles |
@@ -21,7 +21,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `matsuba-guruma` name | Rueda de agujas de pino | 松葉車 (まつばぐるま) | Pine-needle wheel |
 | `maru-ni-hitotsu-matsu` name | Un pino en un círculo | 丸に一つ松 (まるにひとつまつ) | One pine in a circle |
 | `korin-sangai-matsu` name | Pino de tres niveles de Kōrin | 光琳三階松 (こうりんさんがいまつ) | Kōrin three-tiered pine |
-| `kuro-matsu` name | Pino negro | 黒松 (くろまつ) | Black pine |
+| `kushi-matsu` name | Pino en forma de peine | 櫛松 (くしまつ) | Comb pine |
 | `maru-ni-hitotsu-matsuba` name | Una aguja de pino en un círculo | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
 | `sangai-matsu` name | Pino de tres niveles | 三階松 (さんがいまつ) | Three-tiered pine |
 | `daki-wakamatsu` name | Pinos jóvenes abrazados | 抱き若松 (だきわかまつ) | Embracing young pines |

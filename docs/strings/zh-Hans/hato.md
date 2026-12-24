@@ -12,4 +12,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hato-no-maru` name | 圆形的鸽子 | 鳩の丸 (はとのまる) | Dove roundel |
 | `maru-ni-tsue-bato` name | 圆框内杖上的鸽子 | 丸に杖鳩 (まるにつえばと) | Dove on a staff in a ring |
 | `inari-bato` name | 稻荷鸽 | 稲荷鳩 (いなりばと) | Inari dove |
-| `komochi-sanwa-bato` name | 子母三鸽 | 子持ち三羽鳩 (こもちさんわばと) | Three doves with young |
+| `kobato-sanba-bato` name | 三只幼鸽 | 子鳩三羽鳩 (こばとさんばばと) | Three young doves |

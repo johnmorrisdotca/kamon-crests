@@ -24,6 +24,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kamei-zasa` name | 가메이 조릿대 | 亀井笹 (かめいざさ) | Kamei bamboo grass |
 | `maru-ni-kiri-take-zasa` name | 원 안의 자른 대나무와 조릿대 | 丸に切竹笹 (まるにきりたけざさ) | Cut bamboo and bamboo grass in a circle |
 | `uesugi-zasa` name | 우에스기 조릿대 | 上杉笹 (うえすぎざさ) | Uesugi bamboo grass |
-| `yonezu-zasa` name | 요네즈 조릿대 | 米津笹 (よねづざさ) | Yonezu bamboo grass |
+| `yonezawa-zasa` name | 요네자와 조릿대 | 米沢笹 (よねざわざさ) | Yonezawa bamboo grass |
 | `yoshida-zasa` name | 요시다 조릿대 | 吉田笹 (よしだざさ) | Yoshida bamboo grass |
 | `kiri-take-zasa` name | 자른 대나무와 조릿대 | 切竹笹 (きりたけざさ) | Cut bamboo and bamboo grass |

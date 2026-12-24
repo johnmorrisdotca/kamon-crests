@@ -10,5 +10,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-suhama` name | Bandeja de banco de arena en forma de flor | 花州浜 (はなすはま) | Flower sandbar tray |
 | `hanagata-suhama` name | Bandeja de banco de arena en forma de flor | 花形州浜 (はながたすはま) | Flower-shaped sandbar tray |
 | `oboro-suhama` name | Bandeja de banco de arena brumosa | 朧洲浜 (おぼろすはま) | Soft sandbar tray |
-| `suhama-kirikuchi` name | Corte de una bandeja de banco de arena | 州浜切り口 (すはまきりくち) | Cut face of a sandbar tray |
+| `tsuru-suhama` name | Banco de arena de zarcillo | 蔓州浜 (つるすはま) | Vine sandbar |
 | `maru-ni-suhama` name | Bandeja de banco de arena en un círculo | 丸に州浜 (まるにすはま) | Sandbar tray in a circle |

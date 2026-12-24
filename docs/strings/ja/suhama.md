@@ -26,9 +26,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oboro-suhama` name | 朧洲浜 (おぼろすはま) | Soft sandbar tray |
 | `oboro-suhama` construction | 同じ大きさの円を三つ、半径32で、中心を64離して、上、左下、右下に描きます。となり合う二つの円の間に、半径61の円を、両方に外側から接するように、中心をその間の外側に置いて描きます。形は、三つの円とそれをつなぐ胴で、外の三つの円を切り取った残りです。どの辺も、一つの円から次の円へなめらかにへこんで続きます。 | Strike three equal circles of 32 across the radius, centred 64 out at the top, lower left and lower right. Between each pair strike a circle of 61 across the radius that touches both from outside, with its centre out between them. The shape is the three lobes and the body joining them, with the three outer circles cut away, so each side is a smooth hollow running from one lobe into the next. |
 | `oboro-suhama` source, place | 左頁、一段目、右から四列目「おぼろ洲濱」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, fourth column from the right: おぼろ洲濱 (measured, and drawn with compass and ruler) |
-| `suhama-kirikuchi` name | 州浜切り口 (すはまきりくち) | Cut face of a sandbar tray |
-| `suhama-kirikuchi` construction | 黒い円の中心を丸く抜きます。中心と縁の間に白い筋を二本ずつ十二組抜き、縁に近づくほど広げます。 | Open a round centre in the black disc. Set twelve pairs of white ribs between the centre and rim, each pair spreading towards the rim. |
-| `suhama-kirikuchi` source, place | 左頁、二段目、右から四列目「すはま切くち」 | left page, second row, fourth column from the right: すはま切くち |
+| `tsuru-suhama` name | 蔓州浜 (つるすはま) | Vine sandbar |
+| `tsuru-suhama` construction | コンパスの弧三本をつないで、巻いた帯を一つ作ります。二つの丸いふくらみの上に、幅の広いふくらみを置きます。下の両端を中央のそばで上へ曲げ、先を丸くします。 | Three compass arcs make a single curled band. One broad lobe rises above two round lower lobes. The lower ends curve up beside the middle and finish in two rounded tips. |
+| `tsuru-suhama` source, place | 左頁、四段目、右から三列目「津るすはま」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, third column from the right: 津るすはま (measured, and drawn with compass and ruler) |
 | `maru-ni-suhama` name | 丸に州浜 (まるにすはま) | Sandbar tray in a circle |
 | `maru-ni-suhama` construction | 半径の約6分の1の太さの輪の中に州浜を収め、下の二つのふくらみを輪に触れさせます。円は三つ。中心の17.4上の点を中心にした半径53.7の円と、中心から左右に38.9、下に21.7の二点を中心にした半径36の円です。すき間の屋根は二本の直線です。 | The sandbar tray inside a ring about a sixth of the radius thick, its lower lobes touching the ring. Its three circles are 53.7 about a point 17.4 above the centre and 36 about the two points 38.9 either side and 21.7 below it; the roof of the slit is two ruled lines. |
 | `maru-ni-suhama` source, place | 左頁、一段目、右から三列目「丸にすはま」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, third column counted from the right: 丸にすはま (measured, and drawn with compass and ruler) |

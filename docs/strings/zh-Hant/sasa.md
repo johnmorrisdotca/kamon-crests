@@ -24,6 +24,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kamei-zasa` name | 龜井竹葉 | 亀井笹 (かめいざさ) | Kamei bamboo grass |
 | `maru-ni-kiri-take-zasa` name | 圓框內的截竹與竹葉 | 丸に切竹笹 (まるにきりたけざさ) | Cut bamboo and bamboo grass in a circle |
 | `uesugi-zasa` name | 上杉竹葉 | 上杉笹 (うえすぎざさ) | Uesugi bamboo grass |
-| `yonezu-zasa` name | 米津竹葉 | 米津笹 (よねづざさ) | Yonezu bamboo grass |
+| `yonezawa-zasa` name | 米澤竹葉 | 米沢笹 (よねざわざさ) | Yonezawa bamboo grass |
 | `yoshida-zasa` name | 吉田竹葉 | 吉田笹 (よしだざさ) | Yoshida bamboo grass |
 | `kiri-take-zasa` name | 截竹與竹葉 | 切竹笹 (きりたけざさ) | Cut bamboo and bamboo grass |

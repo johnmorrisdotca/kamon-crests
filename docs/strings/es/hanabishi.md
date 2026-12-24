@@ -9,16 +9,16 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanabishi` name | Rombo floral | 花菱 (はなびし) | Flower lozenge |
 | `hanabishi-kuzushi` name | Rombo floral de trazo libre | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
 | `maru-ni-kikko-ni-hanabishi` name | Rombo floral en un hexágono dentro de un círculo | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
-| `musubi-hanabishi` name | Rombo floral anudado | 結び花菱 (むすびはなびし) | Knotted flower lozenge |
 | `shiho-hanabishi` name | Rombo floral de cuatro direcciones | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
 | `shiho-tsuru-hanabishi` name | Rombo floral de cuatro direcciones con zarcillos | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
 | `ura-hanabishi` name | Rombo floral del revés | 裏花菱 (うらはなびし) | Reverse flower lozenge |
+| `warabi-hanabishi` name | Rombo floral de helecho | 蕨花菱 (わらびはなびし) | Bracken flower lozenge |
 | `yotsume-hanabishi` name | Rombo floral de cuatro ojos | 四つ目花菱 (よつめはなびし) | Four-eye flower lozenge |
 | `chu-kage-hanabishi-kuzushi` name | Rombo floral de trazo libre en contorno medio | 中陰花菱崩し (ちゅうかげはなびしくずし) | Freely drawn flower lozenge in medium shadow |
 | `futokage-hanabishi` name | Rombo floral en contorno ancho | 太陰花菱 (ふとかげはなびし) | Flower lozenge in broad shadow outline |
 | `mitsu-hanabishi` name | Tres rombos florales | 三つ花菱 (みつはなびし) | Three flower lozenges |
 | `mitsu-wari-hanabishi` name | Rombo floral dividido en tres partes | 三つ割り花菱 (みつわりはなびし) | Three-part flower lozenge |
-| `mitsu-wari-musubi-hanabishi` name | Rombo floral anudado dividido en tres partes | 三つ割り結び花菱 (みつわりむすびはなびし) | Three-part knotted flower lozenge |
+| `mitsu-wari-warabi-hanabishi` name | Rombo floral de helecho en tres partes | 三つ割り蕨花菱 (みつわりわらびはなびし) | Three-part bracken flower lozenge |
 | `mitsu-yose-hanabishi` name | Tres rombos florales juntos | 三つ寄せ花菱 (みつよせはなびし) | Three gathered flower lozenges |
 | `sumi-tate-wari-yotsu-hanabishi` name | Cuatro rombos florales divididos con una esquina hacia arriba | 隅立て割り四花菱 (すみたてわりよつはなびし) | Corner-up four split flower lozenges |
 | `hanabishi-fusen-ryo` name | Rombo floral con borde de línea flotante | 花菱浮線綾 (はなびしふせんりょう) | Flower lozenge with a floating figured border |

@@ -15,8 +15,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-mitsu-wari-rindo` name | 极细圈内三等分的龙胆 | 糸輪に三つ割り竜胆 (いとわにみつわりりんどう) | Three-part gentian in a thread ring |
 | `mitsuba-rindo` name | 三叶龙胆 | 三つ葉竜胆 (みつばりんどう) | Three-leaf gentian |
 | `itowa-ni-yotsu-rindo` name | 极细圈内的四朵龙胆 | 糸輪に四つ竜胆 (いとわによつりんどう) | Four gentians in a thread ring |
-| `asagao-rindo` name | 牵牛花形龙胆 | 朝顔竜胆 (あさがおりんどう) | Morning-glory gentian |
-| `rindo` name | 龙胆 | 竜胆 (りんどう) | Gentian |
 | `mitsu-rindo` name | 三朵龙胆 | 三つ竜胆 (みつりんどう) | Three gentians |
 | `mitsu-sasa-rindo` name | 三组竹叶与龙胆 | 三つ笹竜胆 (みつささりんどう) | Three bamboo-grass gentians |
 | `rikyu-rindo` name | 利休龙胆 | 利休竜胆 (りきゅうりんどう) | Rikyū gentian |

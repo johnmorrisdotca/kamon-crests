@@ -103,6 +103,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `horn` | 뿔 | 角 | Horn |
 | part `turtle` | 거북 | 亀 | Turtle |
 | part `sparrow` | 참새 | 雀 | Sparrow |
+| part `chick` | 병아리 | ひよこ | Chick |
 | part `plover` | 물떼새 | 千鳥 | Plover |
 | part `dove` | 비둘기 | 鳩 | Dove |
 | part `crane` | 학 | 鶴 | Crane |
@@ -139,21 +140,26 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `noshi` | 노시 | 熨斗 | Folded gift strip |
 | part `mallet` | 망치 | 槌 | Mallet |
 | part `pot-stand` | 솥깔개 | 釜敷 | Pot stand |
+| part `net` | 그물눈 | 網 | Net mesh |
 | part `folded-letter` | 묶은 편지 | 結び文 | Folded letter |
+| part `charcoal` | 숯 | 炭 | Charcoal |
 | part `cotton-bundle` | 묶은 솜 | 結綿 | Knotted cotton bundle |
 | part `bow` | 활 | 弓 | Bow |
 | part `bag` | 주머니 | 袋 | Bag |
 | part `mamezo-doll` | 오뚝이 | 豆蔵 | Balancing doll |
 | part `spool-toy` | 죽방울 | 輪鼓 | String-spun spool |
 | part `paper-lantern` | 초롱 | 提灯 | Paper lantern |
+| part `gong-plate` | 타판 | 打板 | Temple gong plate |
 | part `weaving-beam` | 베틀 도투마리 | 榺 | Weaving beam |
 | part `horse-bit` | 재갈 | 轡 | Horse bit |
+| part `harness-leaf` | 행엽 | 杏葉 | Harness leaf |
 | part `promoted-shogi-pawn` | 도킨(승급한 보병) | と金 | Promoted shogi pawn |
 | part `shogi-piece` | 쇼기 말 | 将棋駒 | Shogi piece |
 | part `fan-paper` | 부채 종이 | 地紙 | Fan paper |
 | part `ball-holder` | 공 받침대 | 鞠挟み | Ball holder |
 | part `paddle` | 노 | 櫂 | Paddle |
 | part `shuttlecock` | 제기 | 羽根 | Shuttlecock |
+| part `battledore` | 하고이타 | 羽子板 | Battledore |
 | part `thread-spool` | 실감개 | 糸巻 | Thread spool |
 | part `sail` | 돛 | 帆 | Sail |
 | part `measuring-box` | 되 | 枡 | Measuring box |

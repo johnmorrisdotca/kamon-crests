@@ -15,7 +15,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sumitate-izutsu` name | Margelle sur la pointe | 隅立て井筒 (すみたていづつ) | Well curb on point |
 | `maru-ni-izutsu` name | Margelle dans un cercle | 丸に井筒 (まるにいづつ) | Well curb in a circle |
 | `maru-ni-sumitate-izutsu` name | Margelle sur la pointe dans un cercle | 丸に隅立て井筒 (まるにすみたていづつ) | Well curb on point in a circle |
-| `fusen-izutsu` name | Margelle à lignes flottantes | 浮線井筒 (ふせんいづつ) | Floating-line well curb |
 | `kara-izutsu` name | Margelle de style chinois | 唐井筒 (からいづつ) | Chinese-style well curb |
 | `wachigai-i` name | Bandes de puits entrelacées | 輪違い井 (わちがいい) | Linked well bands |
 | `chuwa-ni-musubi-i` name | Margelle nouée dans un anneau moyen | 中輪に結び井 (ちゅうわにむすびい) | Knotted well in a medium ring |

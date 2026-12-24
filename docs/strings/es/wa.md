@@ -10,7 +10,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `gangi-wa` name | Aro escalonado | 雁木輪 (がんぎわ) | Stepped ring |
 | `genji-wa` name | Aro Genji | 源氏輪 (げんじわ) | Genji ring |
 | `janome-wa` name | Aro de ojo de serpiente | 蛇の目輪 (じゃのめわ) | Snake's-eye ring |
-| `neji-wa` name | Aro retorcido | 捻じ輪 (ねじわ) | Twisted ring |
 | `oboro-wa` name | Aro brumoso | 朧輪 (おぼろわ) | Misty ring |
 | `hyojun-hosowa` name | Aro fino estándar | 標準細輪 (ひょうじゅんほそわ) | Standard thin ring |
 | `hosowa` name | Aro fino | 細輪 (ほそわ) | Thin ring |

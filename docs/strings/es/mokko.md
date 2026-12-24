@@ -8,15 +8,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `mokko` description | La forma básica de esta familia es «Flor de membrillo». Temas: Flor, Figura geométrica. | この系統の基本の紋は「木瓜」です。題材は花、図形です。 | The base crest of this family is “Quince blossom”. Motifs: Flower, Geometric shape. |
 | `mokko` name | Flor de membrillo | 木瓜 (もっこう) | Quince blossom |
 | `kokumochi-uri` name | Melón sobre disco negro | 石持ち瓜 (こくもちうり) | Melon on a black disc |
+| `hananashi-kan-mokko` name | Membrillo de tiradores sin flor | 花なし鐶木瓜 (はななしかんもっこう) | Quince of drawer handles, no flower |
 | `kan-mokko` name | Flor de membrillo de bandas enrolladas | 環木瓜 (かんもっこう) | Quince blossom of curled bands |
 | `kara-mokko` name | Flor de membrillo china | 唐木瓜 (からもっこう) | Chinese quince blossom |
 | `ken-mokko` name | Flor de membrillo con espada | 剣木瓜 (けんもっこう) | Sword quince blossom |
-| `maru-ni-tachi-mokko` name | Flor de membrillo erguida en un círculo | 丸に立ち木瓜 (まるにたちもっこう) | Upright quince blossom in a circle |
+| `maru-ni-tama-mokko` name | Flor de membrillo en joya dentro de un círculo | 丸に玉木瓜 (まるにたまもっこう) | Jewel quince blossom in a circle |
+| `ka` name | Nido (ka) | 窠 (か) | Melon-frame flower |
 | `mokko-ni-ume-bachi` name | Cuenco de flor de ciruelo en un marco lobulado | 木瓜に梅鉢 (もっこうにうめばち) | Plum bowl in a lobed frame |
 | `oda-mokko` name | Flor de membrillo de los Oda | 織田木瓜 (おだもっこう) | Oda quince |
-| `uri` name | Melón | 瓜 (うり) | Melon |
 | `mitsu-uri` name | Tres melones | 三つ瓜 (みつうり) | Three melons |
-| `ryo-no-mokko` name | Flor de membrillo de Ryō | りょうの木瓜 (りょうのもっこう) | Ryō quince |
 | `maru-ni-neji-mokko` name | Flor de membrillo retorcida en un círculo | 丸に捻じ木瓜 (まるにねじもっこう) | Twisted quince whirl in a circle |
 | `maru-ni-neji-mokko` description | Cada lóbulo lleva una cinta en gancho en uno de sus bordes. Los cinco giros iguales dejan abierto el pequeño centro. | ふくらみの片側に先の巻いた帯が沿います。五組を等間隔に置き、真ん中に小さなすき間を残します。 | Each lobe has a hooked band along one edge. Five equal turns leave the small centre open. |
 | `neji-mokko` name | Flor de membrillo retorcida | 捻じ木瓜 (ねじもっこう) | Twisted quince blossom |

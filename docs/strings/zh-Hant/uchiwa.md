@@ -10,7 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ha-uchiwa` name | 羽毛團扇 | 羽団扇 (はうちわ) | Feather fan |
 | `hitotsu-kara-uchiwa` name | 一把唐團扇 | 一つ唐団扇 (ひとつからうちわ) | One Chinese round fan |
 | `kuwana-uchiwa` name | 桑名團扇 | 桑名団扇 (くわなうちわ) | Kuwana round fan |
-| `shuro-uchiwa` name | 棕櫚葉團扇 | 棕櫚団扇 (しゅろうちわ) | Palm-leaf fan |
+| `takanoha-uchiwa` name | 鷹羽團扇 | 鷹の羽団扇 (たかのはうちわ) | Hawk-feather fan |
 | `teasobi-uchiwa` name | 手玩團扇 | 手遊び団扇 (てあそびうちわ) | Hand-play round fan |
 | `tsuru-uchiwa` name | 帶葉蔓的團扇 | 蔓団扇 (つるうちわ) | Round fan with a leafy vine |
 | `hosowa-ni-nihon-uchiwa` name | 細圈內的兩把團扇 | 細輪に二本団扇 (ほそわににほんうちわ) | Two round fans in a thin ring |

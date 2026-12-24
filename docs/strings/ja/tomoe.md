@@ -94,10 +94,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kumi-tomoe` construction | 一つの巴を輪の形に巻きます。外側は、尾の先から丸い頭まで一つの円で、頭はその円に内側から接します。帯は尾の先から頭へ向かって、だんだん太くなります。この巴を三つ、三分の一回転ずつ回して組み合わせます。重なるところでは、どの巴も次の巴の上を通り、三つの頭の間に小さなあきができます。 | Each tomoe is curled into a ring. Its outer edge is one circle, from the tip of the tail round to the round head, which touches that circle from inside, and its band widens all the way from the tip to the head. Three of them, a third of a turn apart, are linked through one another. Wherever two meet, each passes over the next one round, and the heads enclose a small opening in the middle. |
 | `kumi-tomoe` note | 一つの巴を120度ずつ回します。白い切れ目は、上を通る巴のふちに沿います。 | Turn a single tomoe by equal thirds. The white cuts follow the edge of the tomoe that passes over. |
 | `kumi-tomoe` source, place | 右頁、四段目、右から三列目「組ともゑ」 | right page, fourth row, third column from the right: 組ともゑ |
-| `suji-iri-mitsu-domoe` name | 筋入り三つ巴 (すじいりみつどもえ) | Three ribbed tomoe |
-| `suji-iri-mitsu-domoe` construction | 丸い中心と巻き込む一つ分を作ります。曲がりは接する二つの円弧で作り、曲がった面に筋を扇状に引きます。一つ分を120度ずつ回します。 | Strike a round hub and a hooked sector. Its bend has two tangent circular arcs, with ruled ribs splayed across the curved panels. Repeat the sector by thirds of a turn. |
-| `suji-iri-mitsu-domoe` note | 名前のはじめは三つ巴と読めますが、後ろには読みきれない字があります。筋を手がかりに名を付け、原図のばらばらな間隔は、一つ分を回して整えました。 | The caption begins with three tomoe and its ending remains uncertain. The title describes the ribs. The irregular spacing of the print is made even by turning the first sector. |
-| `suji-iri-mitsu-domoe` source, place | 右頁、三段目、右から二列目「三ッ巴□せを」 | right page, third row, second column from the right: 三ッ巴□せを |
 | `migi-mitsu-tomoe` name | 右三つ巴 (みぎみつどもえ) | Right three-comma tomoe |
 | `migi-mitsu-tomoe` construction | 外円を三等分します。丸い頭を、頭に接する肩の弧で外円につなぎます。次の外円上の点から尾の内側の弧を頭まで引き、先のとがった白いすき間を残します。同じ巴を三分の一回転ずつ回して置きます。 | Divide the outer circle into three equal arcs. Join each round head to the rim with a tangent shoulder. Sweep the inner tail from the next rim point to the head, leaving a pointed paper channel. Repeat the same comma at each third turn. |
 | `migi-mitsu-tomoe` source, place | 右頁、三段目、右から二列目「右三ッともゑ」 | right page, third row, second column from the right: 右三ッともゑ |
@@ -120,9 +116,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kanawa-tomoe` name | 金輪巴 (かなわともえ) | Three interlaced metal-ring tomoe |
 | `kanawa-tomoe` construction | 大きく巻いた頭を持つ輪を三つ、中央の小さな空きのまわりに組みます。それぞれの帯が下を通る箇所に白いすき間を残します。 | Three linked rings with large curled heads weave around a small central opening. White gaps mark the places where each band passes under another. |
 | `kanawa-tomoe` source, place | 右頁、四段目、右から二列目「金ワともゑ」 | right page, fourth row, second column from the right: 金ワともゑ |
-| `mitsuyori-hitotsu-tomoe` name | 三つ寄り一つ巴 (みつよりひとつどもえ) | Three gathered single-comma tomoe |
-| `mitsuyori-hitotsu-tomoe` construction | 円周を三等分し、上に一つ、下に二つの一つ巴を置きます。三つとも同じ向きで、尾は右下へ向かいます。 | Set three equal one-comma tomoe on a circle, with one at the top and two below. Turn their tails to the lower right, keeping all three units parallel. |
-| `mitsuyori-hitotsu-tomoe` source, place | 右頁、三段目、右から三列目「三ッより一ッ巴」 | right page, third row, third column from the right: 三ッより一ッ巴 |
+| `mitsumori-hitotsu-tomoe` name | 三つ盛り一つ巴 (みつもりひとつどもえ) | Three clustered single-comma tomoe |
+| `mitsumori-hitotsu-tomoe` construction | 円周を三等分し、上に一つ、下に二つの一つ巴を置きます。三つとも同じ向きで、尾は右下へ向かいます。 | Set three equal one-comma tomoe on a circle, with one at the top and two below. Turn their tails to the lower right, keeping all three units parallel. |
+| `mitsumori-hitotsu-tomoe` source, place | 右頁、三段目、右から三列目「三ツもり一ツ巴」 | right page, third row, third column from the right: 三ツもり一ツ巴 |
 | `musubi-tomoe` name | 結び巴 (むすびともえ) | Knotted tomoe |
 | `musubi-tomoe` construction | 三角形の空きのまわりに、広い頭を持つ曲がった帯を三つ置きます。それぞれの帯は片方のとなりの帯の上、もう片方の下を通り、交差する箇所に白いすき間を残します。 | Three curved bands with broad comma heads surround a triangular opening. Each band passes over one neighbour and under the other, with white gaps at the crossings. |
 | `musubi-tomoe` source, place | 右頁、三段目、右から四列目「むすびともゑ」 | right page, third row, fourth column from the right: むすびともゑ |

@@ -7,16 +7,16 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ogi` | 쥘부채 | 扇 (おうぎ) | Folding fan |
 | family `ogi` description | 이 계통의 기본 무늬는 ‘쥘부채’입니다. 소재는 물건입니다. | この系統の基本の紋は「扇」です。題材は物です。 | The base crest of this family is “Open fan”. Motifs: Object. |
 | `ogi` name | 쥘부채 | 扇 (おうぎ) | Open fan |
+| `fusa-ogi` name | 술 달린 부채 | 房扇 (ふさおうぎ) | Tasselled fan |
+| `gangi-hi-ogi` name | 계단 모양 노송 부채 | 雁木檜扇 (がんぎひおうぎ) | Stepped cypress fan |
 | `gangi-ogi` name | 계단 모양 쥘부채 | 雁木扇 (がんぎおうぎ) | Stepped folding fan |
-| `genji-hi-ogi` name | 겐지 편백 부채 | 源氏檜扇 (げんじひおうぎ) | Genji cypress fan |
 | `gohonbone-ogi` name | 살 다섯 쥘부채 | 五本骨扇 (ごほんぼねおうぎ) | Five-rib fan |
 | `hako-ogi` name | 상자 위의 쥘부채 | 筥扇 (はこおうぎ) | Folding fan on a casket |
 | `hiraki-sue-ogi` name | 계단 가장자리의 펼친 쥘부채 | 開き末扇 (ひらきすえおうぎ) | Open folding fan with a stepped edge |
 | `niwa-ogi` name | 니와 쥘부채 | 丹羽扇 (にわおうぎ) | Niwa folding fan |
-| `nusa-ogi` name | 술 늘어진 쥘부채 | 幣扇 (ぬさおうぎ) | Folding fan with trailing tassels |
 | `ogi-cho` name | 쥘부채 나비 | 扇蝶 (おうぎちょう) | Fan butterfly |
 | `mitsu-hi-ogi` name | 편백 부채 셋 | 三つ檜扇 (みつひおうぎ) | Three cypress fans |
-| `mitsu-kumiawase-ogi` name | 맞물린 쥘부채 셋 | 三つ組合せ扇 (みつくみあわせおうぎ) | Three folding fans joined together |
+| `mitsu-shiri-awase-ogi` name | 손잡이를 맞댄 부채 셋 | 三つ尻合わせ扇 (みつしりあわせおうぎ) | Three fans, handles together |
 | `itsutsu-chukei-ogi` name | 반쯤 펼친 쥘부채 다섯 | 五つ中啓扇 (いつつちゅうけいおうぎ) | Five half-open fans |
 | `itsutsu-ogi` name | 쥘부채 다섯 | 五つ扇 (いつつおうぎ) | Five fans |
 | `mutsu-ogi` name | 쥘부채 여섯 | 六つ扇 (むつおうぎ) | Six fans |
@@ -32,7 +32,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-suehiro` name | 스에히로 부채 셋 | 三つ末広 (みつすえひろ) | Three suehiro fans |
 | `sanbon-chigai-ogi` name | 엇갈린 쥘부채 셋 | 三本違い扇 (さんぼんちがいおうぎ) | Three crossed folding fans |
 | `igeta-ogi` name | 우물 틀 안의 쥘부채 | 井桁扇 (いげたおうぎ) | Folding fans in a well frame |
-| `akita-hana-ogi` name | 아키타 꽃 쥘부채 | 秋田花扇 (あきたはなおうぎ) | Akita flower fan |
+| `akita-hi-ogi` name | 아키타 편백 부채 | 秋田檜扇 (あきたひおうぎ) | Akita cypress fan |
 | `hinomaru-ogi` name | 히노마루 쥘부채 | 日の丸扇 (ひのまるおうぎ) | Sun-disc fan |
 | `maru-ni-hinomaru-ogi` name | 원 안의 히노마루 쥘부채 | 丸に日の丸扇 (まるにひのまるおうぎ) | Sun-disc fan in a circle |
 | `yashima-ogi` name | 야시마 부채 | 八島扇 (やしまおうぎ) | Yashima fan |

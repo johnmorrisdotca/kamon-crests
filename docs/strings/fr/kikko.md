@@ -10,12 +10,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chuwa-ni-wari-kikko` name | Carapace de tortue divisée dans un anneau moyen | 中輪に割り亀甲 (ちゅうわにわりきっこう) | Split tortoise shell in a medium ring |
 | `kikko-hanabishi` name | Losange fleuri en rond et carapace de tortue | 亀甲花菱 (きっこうはなびし) | Flower lozenge in a roundel and tortoise shell |
 | `sorikata-kikko-kuzushi` name | Carapace de tortue ouverte et courbe | 反り形亀甲崩し (そりかたきっこうくずし) | Open curved tortoise shell |
-| `uneri-kikko` name | Carapace de tortue ondulante | うねり亀甲 (うねりきっこう) | Winding tortoise shell |
+| `kanawa-kikko` name | Écaille de tortue à anneaux de métal | 金輪亀甲 (かなわきっこう) | Metal-ring tortoise shell |
+| `mutsu-musubi-kikko` name | Six écailles de tortue nouées | 六つ結び亀甲 (むつむすびきっこう) | Six knotted tortoise shells |
 | `bishamon-kikko` name | Carapace de tortue de Bishamon | 毘沙門亀甲 (びしゃもんきっこう) | Bishamon tortoise shell |
 | `mitsu-kikko-kuzushi` name | Trois carapaces de tortue ouvertes | 三つ亀甲崩し (みつきっこうくずし) | Three open tortoise shells |
 | `mitsumori-kikko` name | Trois hexagones | 三つ盛り亀甲 (みつもりきっこう) | Three hexagons |
 | `mitsuyori-kikko-mochi` name | Trois carapaces de tortue réunies à ouvertures rondes | 三つ寄り亀甲持ち (みつよりきっこうもち) | Three gathered tortoise shells with round openings |
-| `ore-no-mitsu-kumi-kikko` name | Trois carapaces de tortue repliées et entrelacées | 折れの三つ組亀甲 (おれのみつくみきっこう) | Bent three interlocked tortoise shells |
+| `oboro-mitsu-gumi-kikko` name | Trois écailles de tortue entrelacées dans la brume | 朧三つ組み亀甲 (おぼろみつぐみきっこう) | Hazy three interlaced tortoise shells |
 | `hako-kikko` name | Carapace de tortue en forme de boîte | 箱亀甲 (はこきっこう) | Box tortoise shell |
 | `itowa-ni-kikko-kuzushi` name | Carapace de tortue stylisée dans un anneau filiforme | 糸輪に亀甲崩し (いとわにきっこうくずし) | Stylised tortoise shell in a thread ring |
 | `mitsuwari-kumiawase-kikko` name | Carapaces de tortue assemblées et divisées en trois | 三つ割り組合せ亀甲 (みつわりくみあわせきっこう) | Three-way split joined tortoise shells |

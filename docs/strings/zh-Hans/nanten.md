@@ -12,6 +12,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsuwari-nanten` name | 三等分的南天竹 | 三つ割り南天 (みつわりなんてん) | Three-part nandina |
 | `eda-nanten` name | 南天竹枝 | 枝南天 (えだなんてん) | Nandina spray |
 | `kikko-nanten` name | 龟甲南天竹 | 亀甲南天 (きっこうなんてん) | Tortoise-shell nandina |
-| `musubi-nanten` name | 打结的南天竹 | 結び南天 (むすびなんてん) | Knotted nandina |
+| `muko-nanten` name | 正面南天 | 向こう南天 (むこうなんてん) | Nandina seen from the front |
 | `daki-nanten` name | 相抱的南天竹 | 抱き南天 (だきなんてん) | Embracing nandina |
 | `nanten-bishi` name | 南天竹菱形 | 南天菱 (なんてんびし) | Nandina lozenge |

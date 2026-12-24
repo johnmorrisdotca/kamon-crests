@@ -23,7 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `choji-tsuru-bishi` name | 丁香与蔓组成的菱形 | 丁子蔓菱 (ちょうじつるびし) | Clove and vine lozenge |
 | `futowa-ni-choji-giri` name | 粗圈内的丁香与桐 | 太輪に丁子桐 (ふとわにちょうじぎり) | Clove paulownia in a thick ring |
 | `maru-ni-mitsumori-choji` name | 圆框内簇拥的三枚丁香 | 丸に三つ盛り丁子 (まるにみつもりちょうじ) | Three gathered cloves in a ring |
-| `itowa-ni-choji-guruma` name | 极细圈内的丁香车轮 | 糸輪に丁子車 (いとわにちょうじぐるま) | Clove wheel in a thread ring |
+| `itowa-ni-choji-giri` name | 极细圈内的丁子桐 | 糸輪に丁子桐 (いとわにちょうじぎり) | Clove paulownia in a thread ring |
 | `hidari-hitotsu-choji-tomoe` name | 左旋的单枚丁香巴 | 左一つ丁子巴 (ひだりひとつちょうじともえ) | Left single clove comma |
 | `hidari-futatsu-choji-tomoe` name | 左旋的两枚丁香巴 | 左二つ丁子巴 (ひだりふたつちょうじともえ) | Left pair of clove commas |
 | `kumiawase-futatsu-choji` name | 两枚相扣的丁香 | 組合せ二つ丁子 (くみあわせふたつちょうじ) | Two joined cloves |

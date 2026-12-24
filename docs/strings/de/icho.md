@@ -13,6 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-icho-bishi` name | Ginkgoraute im Fadenring | 糸輪に銀杏菱 (いとわにいちょうびし) | Ginkgo lozenge in a thin ring |
 | `itsutsu-icho` name | Fünf Ginkgoblätter | 五つ銀杏 (いつついちょう) | Five ginkgo leaves |
 | `maru-ni-mitsu-icho` name | Drei Ginkgoblätter im Kreis | 丸に三つ銀杏 (まるにみついちょう) | Three ginkgo leaves in a circle |
+| `fusen-icho` name | Ginkgo mit Schwebelinien | 浮線銀杏 (ふせんいちょう) | Floating-line ginkgo |
 | `chigai-icho` name | Gekreuzte Ginkgoblätter | 違い銀杏 (ちがいいちょう) | Crossed ginkgo leaves |
 | `icho-bishi` name | Ginkgoraute | 銀杏菱 (いちょうびし) | Ginkgo lozenge |
 | `itowa-ni-mitsu-icho-bishi` name | Raute aus drei Ginkgoblättern im Fadenring | 糸輪に三つ銀杏菱 (いとわにみついちょうびし) | Three ginkgo leaves as a lozenge in a thin ring |

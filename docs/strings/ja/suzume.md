@@ -11,9 +11,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `suzume-bishi` name | 雀菱 (すずめびし) | Sparrow lozenge |
 | `suzume-bishi` construction | 左を向いた雀が翼を広げ、菱形をいっぱいに埋めます。羽は四つの辺に向かって伸び、胸にはうろこのような羽を重ねます。頭の上の、翼と翼のあいだは白く残します。 | A sparrow facing left spreads its wings to fill a lozenge. Its feathers run out to all four edges, its breast is covered with overlapping scales, and the gap above its head stays white. |
 | `suzume-bishi` source, place | 左頁、三段目、右から二列目「すゞめひし」 | left page, third row, second column from the right: すゞめひし |
-| `tsuru-suzume` name | 蔓雀 (つるすずめ) | Vine sparrow |
-| `tsuru-suzume` construction | コンパスの弧三本をつないで、巻いた帯を一つ作ります。二つの丸いふくらみの上に、幅の広いふくらみを置きます。下の両端を中央のそばで上へ曲げ、先を丸くします。 | Three compass arcs make a single curled band. One broad lobe rises above two round lower lobes. The lower ends curve up beside the middle and finish in two rounded tips. |
-| `tsuru-suzume` source, place | 左頁、四段目、右から三列目「つるすゞめ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, third column from the right: つるすゞめ (measured, and drawn with compass and ruler) |
 | `mitsu-fukura-suzume` name | 三つふくら雀 (みつふくらすずめ) | Three puffed sparrows |
 | `mitsu-fukura-suzume` construction | 三羽のふくら雀が円の中心から外を向き、翼と尾で円を埋めます。一羽を描き、等しい角度で回して三羽にします。 | Three puffed sparrows face outward from the middle of a circle, with their wings and tails filling it. One bird is drawn and turned to make three. |
 | `mitsu-fukura-suzume` source, place | 左頁、二段目、右から二列目「三ッふくら雀」 | left page, second row, second column from the right: 三ッふくら雀 |

@@ -11,6 +11,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kan-bishi` name | Raute aus Bandringen | 環菱 (かんびし) | Lozenge of curled bands |
 | `itsutsu-kan` name | Fünf Bandringe | 五つ環 (いつつかん) | Five curled bands |
 | `mutsu-kan` name | Sechs Bandringe | 六つ環 (むつかん) | Six curled bands |
-| `kan-wa-tsunagi` name | Verbundene Bandringe | 環輪つなぎ (かんわつなぎ) | Linked curled bands |
 | `yotsu-kara-kan-bishi` name | Raute aus vier chinesischen Bandringen | 四つ唐環菱 (よつからかんびし) | Lozenge of four Kara bands |
 | `ireko-kan-izutsu` name | Brunneneinfassung in verschachtelten Ringen | 入れ子環井筒 (いれこかんいづつ) | Well curb in nested rings |

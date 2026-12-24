@@ -16,5 +16,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-hitotsu-cha-no-mi` name | Eine Teefrucht im Kreis | 丸に一つ茶の実 (まるにひとつちゃのみ) | One tea fruit in a circle |
 | `futowa-ni-katamomi-cha-no-mi` name | Katamomi-Teefrucht im dicken Ring | 太輪に片もみ茶の実 (ふとわにかたもみちゃのみ) | Katamomi tea fruit in a thick ring |
 | `maru-ni-mukai-cha-no-mi` name | Einander zugewandte Teefrüchte im Kreis | 丸に向かい茶の実 (まるにむかいちゃのみ) | Facing tea fruits in a circle |
-| `rokkaku-cha-no-mi` name | Sechseckige Teefrucht | 六角茶の実 (ろっかくちゃのみ) | Hexagonal tea fruit |
 | `itowa-ni-mitsu-ken-cha-no-mi` name | Drei Teefrüchte mit Schwertern im Fadenring | 糸輪に三つ剣茶の実 (いとわにみつけんちゃのみ) | Three sword tea fruits in a thread ring |

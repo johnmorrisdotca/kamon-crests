@@ -13,7 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sashiawase-iri-yamagata` name | 相互嵌合的山形 | 差し合わせ入り山形 (さしあわせいりやまがた) | Interlocked inset mountain form |
 | `chigai-mitsu-yamagata` name | 交叉的三座山形 | 違い三つ山形 (ちがいみつやまがた) | Crossed three mountain forms |
 | `mitsu-chigai-yamagata` name | 交织的三座山形 | 三つ違い山形 (みつちがいやまがた) | Three woven mountain forms |
-| `mitsu-kumiawase-yamagata` name | 三座相扣的山形 | 三つ組合せ山形 (みつくみあわせやまがた) | Three mountain forms joined together |
+| `mitsu-kashira-awase-yamagata` name | 三个聚头山形 | 三つ頭合わせ山形 (みつかしらあわせやまがた) | Three mountain forms, heads together |
 | `yotsu-ireko-yamabishi` name | 四组套叠的山形菱形 | 四つ入れ子山菱 (よついれこやまびし) | Four nested mountain groups |
 | `yotsu-yamagata` name | 四座山形 | 四つ山形 (よつやまがた) | Four mountain forms |
 | `yotsu-yamagata-ori` name | 四个交织山形 | 織り四つ山形 (おりよつやまがた) | Four woven mountain forms |

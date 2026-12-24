@@ -22,5 +22,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kage-kaku` name | 阴线方框 | 陰角 (かげかく) | Shadow square |
 | `maru-ni-uke` name | 圆框内被四个钩抱住的方框 | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
 | `yatsu-ireko-kaku` name | 八个套叠的方框 | 八つ入れ子角 (やついれこかく) | Eight nested square frames |
-| `itowa-ni-yotsu-kaku-chigai` name | 极细圈内交叉的四个方框 | 糸輪に四つ角違い (いとわによつかくちがい) | Four crossed squares in a thread ring |
-| `sumikiri-kaku-ni-mitsu-hikiryo` name | 切角方框内的三道横条 | 隅切り角に三つ引両 (すみきりかくにみつひきりょう) | Three bars in a cut-corner square |
+| `itowa-ni-itsutsu-kaku-chigai` name | 极细圈内的五个交错方框 | 糸輪に五つ角違い (いとわにいつつかくちがい) | Five interlaced squares in a thread ring |
+| `sumikiri-kaku-ni-futatsu-hikiryo` name | 切角方框内的两道横条 | 隅切り角に二つ引両 (すみきりかくにふたつひきりょう) | Two bars in a cut-corner square |

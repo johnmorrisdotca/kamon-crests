@@ -9,16 +9,16 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanabishi` name | 花菱 | 花菱 (はなびし) | Flower lozenge |
 | `hanabishi-kuzushi` name | 自由变形的花菱 | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
 | `maru-ni-kikko-ni-hanabishi` name | 圆框内龟甲中的花菱 | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
-| `musubi-hanabishi` name | 打结的花菱 | 結び花菱 (むすびはなびし) | Knotted flower lozenge |
 | `shiho-hanabishi` name | 四方花菱 | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
 | `shiho-tsuru-hanabishi` name | 四方带蔓的花菱 | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
 | `ura-hanabishi` name | 背面花菱 | 裏花菱 (うらはなびし) | Reverse flower lozenge |
+| `warabi-hanabishi` name | 蕨花菱 | 蕨花菱 (わらびはなびし) | Bracken flower lozenge |
 | `yotsume-hanabishi` name | 四眼花菱 | 四つ目花菱 (よつめはなびし) | Four-eye flower lozenge |
 | `chu-kage-hanabishi-kuzushi` name | 中阴线的自由变形花菱 | 中陰花菱崩し (ちゅうかげはなびしくずし) | Freely drawn flower lozenge in medium shadow |
 | `futokage-hanabishi` name | 粗阴线的花菱 | 太陰花菱 (ふとかげはなびし) | Flower lozenge in broad shadow outline |
 | `mitsu-hanabishi` name | 三个花菱 | 三つ花菱 (みつはなびし) | Three flower lozenges |
 | `mitsu-wari-hanabishi` name | 三等分的花菱 | 三つ割り花菱 (みつわりはなびし) | Three-part flower lozenge |
-| `mitsu-wari-musubi-hanabishi` name | 三等分打结的花菱 | 三つ割り結び花菱 (みつわりむすびはなびし) | Three-part knotted flower lozenge |
+| `mitsu-wari-warabi-hanabishi` name | 三分蕨花菱 | 三つ割り蕨花菱 (みつわりわらびはなびし) | Three-part bracken flower lozenge |
 | `mitsu-yose-hanabishi` name | 三个聚拢的花菱 | 三つ寄せ花菱 (みつよせはなびし) | Three gathered flower lozenges |
 | `sumi-tate-wari-yotsu-hanabishi` name | 斜置的四等分花菱 | 隅立て割り四花菱 (すみたてわりよつはなびし) | Corner-up four split flower lozenges |
 | `hanabishi-fusen-ryo` name | 镶浮线绫边的花菱 | 花菱浮線綾 (はなびしふせんりょう) | Flower lozenge with a floating figured border |

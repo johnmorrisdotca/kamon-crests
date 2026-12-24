@@ -12,4 +12,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ryo-mitsu-ken-ni-ichi-no-ji` name | Tres espadas de dragón y una barra | 竜三つ剣に一の字 (りょうみつけんにいちのじ) | Three dragon swords and a bar |
 | `ryo-mitsu-uroko` name | Tres escamas de dragón | 竜三つ鱗 (りょうみつうろこ) | Three dragon scales |
 | `ryo-mitsu-uroko` description | Tres escamas de la misma forma. | 同じ形の鱗です。 | Three matching scale crowns. |
+| `ryu-no-tsume` name | Garras de dragón | 龍の爪 (りゅうのつめ) | Dragon's claws |
 | `irechigai-amaryo` name | Dragones de lluvia entrelazados | 入れ違い雨竜 (いれちがいあまりょう) | Interlocked rain dragons |

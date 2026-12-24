@@ -8,18 +8,24 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `rinpo-kuzushi` name | 輪宝崩し (りんぽうくずし) | Altered Dharma wheel |
 | `rinpo-kuzushi` construction | 軸と輪を打ち、八等分します。輻を直線で引き、外で広がる肩を弧で打ちます。外には大小のとがりを交互に置き、大きいとがりの根に丸い小穴を開けます。 | Strike the hub and rim and divide them into eight positions. Rule each spoke and strike its curved shoulders. Add alternating large and small outer points and a small round opening at each large point. |
 | `rinpo-kuzushi` source, place | 左頁、一段目、右から一列目「りんぼうくづし」 | left page, first row, first column from the right: りんぼうくづし |
+| `asagata-rinpo` name | 麻形輪宝 (あさがたりんぽう) | Hemp-leaf Dharma wheel |
+| `asagata-rinpo` construction | 角のある区画八つで丸い軸を囲みます。白く抜く切れ目を定規で引き、細い根元から外側へ広げます。太い輪の外には角のある先を八つ置きます。 | Eight faceted panels surround a round hub. The white cuts are ruled, with narrow necks that spread towards the rim. Eight angular points stand outside the broad band. |
+| `asagata-rinpo` source, place | 右頁、四段目、右から四列目「あさがたりんぼう」 | right page, fourth row, fourth column from the right: あさがたりんぼう |
 | `itsutsu-rinpo` name | 五つ輪宝 (いつつりんぽう) | Five-spoked Dharma wheel |
 | `itsutsu-rinpo` construction | 軸と輪の内外二つの円を打ちます。その間に外で広がる輻を五本、等間隔に置きます。輪の外では各輻の先に大きいとがりを一つ、その間に小さいとがりを二つずつ引きます。 | Strike the centre and the two edges of a rim. Set five equal flared spokes between them. Around the outer edge, rule one large tip above each spoke and two small tips between them. |
 | `itsutsu-rinpo` source, place | 左頁、四段目、右から一列目「五ッりんぼう」 | left page, fourth row, first column from the right: 五ッりんぼう |
-| `ken-rinpo` name | 剣輪宝 (けんりんぽう) | Sword Dharma wheel |
-| `ken-rinpo` construction | 軸と輪を打って六等分します。各区画に大きな剣を一つと小さなとがりを二つ引き、白い小穴を置きます。剣の根に沿って輪にも丸い穴を置きます。 | Strike the hub and rim and divide them into six. Rule one large sword and two small points in each sector, adding small white openings. Place a round hole in the rim behind each large sword. |
-| `ken-rinpo` source, place | 左頁、二段目、右から二列目「けんりんぼう」 | left page, second row, second column from the right: けんりんぼう |
+| `kage-rinpo` name | 陰輪宝 (かげりんぽう) | Outlined Dharma wheel |
+| `kage-rinpo` construction | 軸と輪を打って六等分します。各区画に大きな剣を一つと小さなとがりを二つ引き、白い小穴を置きます。剣の根に沿って輪にも丸い穴を置きます。 | Strike the hub and rim and divide them into six. Rule one large sword and two small points in each sector, adding small white openings. Place a round hole in the rim behind each large sword. |
+| `kage-rinpo` source, place | 左頁、二段目、右から二列目「かげりんぼう」 | left page, second row, second column from the right: かげりんぼう |
 | `mitsu-rinpo` name | 三つ輪宝 (みつりんぽう) | Dharma wheel with six knobs |
 | `mitsu-rinpo` construction | 輪と軸を打ち、六等分します。軸から細い輻を六本、直線で引き、輪の近くでそれぞれ二本のまっすぐな肩に分けます。輻と輻の間の窓は六角形のような直線の形になり、肩の分かれ目には三角のすき間ができます。輻と輻の間ごとに、とがった突起を輪の上に立てます。 | Strike a ring and a hub, and divide them into six. Rule six narrow spokes from the hub, each forking near the ring into two straight cheeks, so that the windows between the spokes are straight-sided, like hexagons, and a three-sided opening lies in each fork. Between each pair of spokes stand a pointed knob on the ring. |
 | `mitsu-rinpo` source, place | 左頁、三段目、右から一列目「三ッりんぼう」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, first column from the right: 三ッりんぼう (measured, and drawn with compass and ruler) |
 | `mutsu-rinpo-kuzushi` name | 六つ輪宝崩し (むつりんぽうくずし) | Six-spoked altered Dharma wheel |
 | `mutsu-rinpo-kuzushi` construction | 輪を六等分し、各半径に直線の輻と弧の肩を置きます。六つの大きいとがりを引き、その間に小さいとがりを二つずつ置きます。 | Divide the rim into six. Set one curved shoulder and ruled stem on each radius. Rule the six large tips with two smaller ones between each pair. |
 | `mutsu-rinpo-kuzushi` source, place | 左頁、二段目、右から一列目「六ッりんぼうくづし」 | left page, second row, first column from the right: 六ッりんぼうくづし |
+| `rinpo` name | 輪宝 (りんぽう) | Dharma wheel |
+| `rinpo` construction | 丸い軸から輪に向けて、輻を八本伸ばします。輪の外に中心を置いた八本の弧が輻の先で交わり、輪の内側の帯を、八つの区画と、その間の八つの折り目に分けます。輻の間は白く抜きます。輪の外には、区画の上に大きなとがりを八つ置き、その間に小さなとがりを二つずつ並べます。 | Eight spokes run from a round hub to a ring. Eight arcs, each struck from a point outside the ring, cross at the spoke tips and part the band inside the ring into eight panels and the eight folds between them. The ground between the spokes is open. Outside the ring stand eight large points, one over each panel, with two small ones between each pair. |
+| `rinpo` source, place | 右頁、三段目、右から四列目「りんぼう」 | right page, third row, fourth column from the right: りんぼう |
 | `rinpo-bishi` name | 輪宝菱 (りんぽうびし) | Dharma wheel lozenge |
 | `rinpo-bishi` construction | 菱形を引き、中央に丸い軸を打ちます。縦横に大きな刃を四つ、その間に小さな刃を四つ引きます。菱形の各辺の外に小さなとがりを三つずつ置きます。大きい刃と外側のとがりに細い白線を残します。 | Rule the lozenge and strike its round hub. Rule four large blades on the axes and four small blades between them. Place three small points outside each sloping edge. Leave narrow white facets in the four main blades and the outer points. |
 | `rinpo-bishi` source, place | 左頁、三段目、右から二列目「りんぼうひし」 | left page, third row, second column from the right: りんぼうひし |

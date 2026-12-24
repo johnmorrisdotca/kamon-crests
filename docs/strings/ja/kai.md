@@ -14,9 +14,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mitsu-hamaguri` name | 丸に三つ蛤 (まるにみつはまぐり) | Three clams in a circle |
 | `maru-ni-mitsu-hamaguri` construction | 口が細く開き、短い成長線を入れた蛤を三つ、中心のまわりに並べ、細輪に収めます。 | Three clams, each with a narrow opening and short growth marks, turn inside a thin ring. |
 | `maru-ni-mitsu-hamaguri` source, place | 左頁、四段目、右から三列目「丸ニ三ッ蛤」 | left page, fourth row, third column from the right: 丸ニ三ッ蛤 |
-| `mitsu-kumiawase-itayagai` name | 三つ組合せ板屋貝 (みつくみあわせいたやがい) | Three scallop shells joined together |
-| `mitsu-kumiawase-itayagai` construction | 板屋貝を三つ、蝶番から中心へ向けて広げます。端の筋を長くし、貝の間に三角形の空きを残します。 | Three scallop shells open from their hinges towards the centre. The outer ribs are longer, leaving a three-sided opening between the shells. |
-| `mitsu-kumiawase-itayagai` source, place | 右頁、三段目、右から一列目「三ッ組合いたや貝」 | right page, third row, first column from the right: 三ッ組合いたや貝 |
+| `mitsu-kashira-awase-itayagai` name | 三つ頭合わせ板屋貝 (みつかしらあわせいたやがい) | Three scallop shells, heads together |
+| `mitsu-kashira-awase-itayagai` construction | 板屋貝を三つ、蝶番から中心へ向けて広げます。端の筋を長くし、貝の間に三角形の空きを残します。 | Three scallop shells open from their hinges towards the centre. The outer ribs are longer, leaving a three-sided opening between the shells. |
+| `mitsu-kashira-awase-itayagai` source, place | 右頁、三段目、右から一列目「三ツ頭合いたら貝」 | right page, third row, first column from the right: 三ツ頭合いたら貝 |
 | `kabuto-gai` name | 兜貝 (かぶとがい) | Helmet shell |
 | `kabuto-gai` construction | なめらかな貝と筋のある貝を七枚ずつ交互に置き、高い位置の蝶番から広げます。手前の貝を奥の貝に重ね、細い白いすき間で分けます。 | Seven smooth shells alternate with seven ribbed shells. The shells fan out from a high hinge, with the front shells overlapping the ones behind along fine white seams. |
 | `kabuto-gai` source, place | 右頁、一段目、右から三列目「かぶと貝」 | right page, first row, third column from the right: かぶと貝 |

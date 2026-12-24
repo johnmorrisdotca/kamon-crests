@@ -10,7 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ha-uchiwa` name | Éventail de plumes | 羽団扇 (はうちわ) | Feather fan |
 | `hitotsu-kara-uchiwa` name | Un éventail rond chinois | 一つ唐団扇 (ひとつからうちわ) | One Chinese round fan |
 | `kuwana-uchiwa` name | Éventail rond de Kuwana | 桑名団扇 (くわなうちわ) | Kuwana round fan |
-| `shuro-uchiwa` name | Éventail en feuille de palmier | 棕櫚団扇 (しゅろうちわ) | Palm-leaf fan |
+| `takanoha-uchiwa` name | Éventail en plumes de faucon | 鷹の羽団扇 (たかのはうちわ) | Hawk-feather fan |
 | `teasobi-uchiwa` name | Éventail rond de jeu | 手遊び団扇 (てあそびうちわ) | Hand-play round fan |
 | `tsuru-uchiwa` name | Éventail rond à vrilles | 蔓団扇 (つるうちわ) | Round fan with a leafy vine |
 | `hosowa-ni-nihon-uchiwa` name | Deux éventails ronds dans un anneau fin | 細輪に二本団扇 (ほそわににほんうちわ) | Two round fans in a thin ring |

@@ -9,17 +9,17 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ume-bachi` name | Cuenco de flor de ciruelo | 梅鉢 (うめばち) | Plum bowl |
 | `goyo-ume` name | Flor de ciruelo de cinco secciones | 五用梅 (ごよううめ) | Five-panel plum blossom |
 | `kage-neji-ume` name | Flor de ciruelo retorcida, en contorno | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
-| `kaoi-muko-ume` name | Flor de ciruelo fragante, de frente | 香い向こう梅 (かおいむこううめ) | Fragrant front-facing plum blossom |
 | `maru-ni-ume-bachi` name | Cuenco de flor de ciruelo en un círculo | 丸に梅鉢 (まるにうめばち) | Plum bowl in a circle |
 | `muko-neji-ume` name | Flor de ciruelo retorcida, de frente | 向こう捻じ梅 (むこうねじうめ) | Twisted front-facing plum blossom |
 | `muko-ume-kuzushi` name | Flor de ciruelo de frente estilizada | 向こう梅崩し (むこううめくずし) | Stylised front-facing plum blossom |
+| `nioi-muko-ume` name | Flor de ciruelo fragante de frente | 匂い向こう梅 (においむこううめ) | Fragrant plum seen from the front |
 | `ura-neji-ume` name | Flor de ciruelo retorcida vista por detrás | 裏捻じ梅 (うらねじうめ) | Twisted rear-facing plum blossom |
 | `utena-umebachi` name | Cuenco de flor de ciruelo con cáliz | うてな梅鉢 (うてなうめばち) | Calyx plum bowl |
 | `wari-umebachi` name | Cuenco de flor de ciruelo dividido | 割り梅鉢 (わりうめばち) | Split plum bowl |
 | `kimura-hana-ume` name | Ciruelo en flor de los Kimura | 木村花梅 (きむらはなうめ) | Kimura flowering plum |
 | `ha-tsuki-mitsu-ume` name | Tres flores de ciruelo con hojas | 葉付き三つ梅 (はつきみつうめ) | Three leafy plum blossoms |
 | `mitsu-wari-ume` name | Tres flores de ciruelo divididas | 三つ割り梅 (みつわりうめ) | Three cut plum blossoms |
-| `mitsu-yose-ura-ume` name | Tres flores de ciruelo vistas por detrás, juntas | 三つ寄せ裏梅 (みつよせうらうめ) | Three back-view plums drawn together |
+| `mitsu-yose-kage-ume` name | Tres flores de ciruelo reunidas en contorno | 三つ寄せ陰梅 (みつよせかげうめ) | Three gathered outlined plums |
 | `mitsumori-ume` name | Tres flores de ciruelo agrupadas | 三つ盛り梅 (みつもりうめ) | Three clustered plum blossoms |
 | `mitsuwari-umebachi` name | Tres cuencos de flor de ciruelo divididos | 三つ割り梅鉢 (みつわりうめばち) | Three split plum bowls |
 | `ume-eda-maru` name | Rama de ciruelo en círculo | 梅枝丸 (うめえだまる) | Plum branch round |
@@ -37,5 +37,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ken-umebachi` name | Cuenco de flor de ciruelo con espadas | 剣梅鉢 (けんうめばち) | Sword plum bowl |
 | `maru-ni-ken-umebachi` name | Cuenco de flor de ciruelo con espadas en un círculo | 丸に剣梅鉢 (まるにけんうめばち) | Sword plum bowl in a circle |
 | `youken-umebachi` name | Cuenco de flor de ciruelo con espadas cortas | 幼剣梅鉢 (ようけんうめばち) | Short-sword plum bowl |
-| `tsutsumi-ume` name | Flores de ciruelo con envoltura plegada | 包み梅 (つつみうめ) | Plum blossoms with folded wrapping |
+| `kozutsumi-ume` name | Flores de ciruelo en envoltorio de incienso | 香包み梅 (こうづつみうめ) | Incense-wrapper plum |
 | `kaga-umebachi` name | Cuenco de flor de ciruelo de Kaga | 加賀梅鉢 (かがうめばち) | Kaga plum bowl |

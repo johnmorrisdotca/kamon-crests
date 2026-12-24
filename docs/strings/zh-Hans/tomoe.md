@@ -18,13 +18,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hidari-mitsu-tomoe` name | 左旋三巴 | 左三つ巴 (ひだりみつどもえ) | Left three-comma tomoe |
 | `komochi-mitsu-domoe` name | 子母三巴 | 子持ち三つ巴 (こもちみつどもえ) | Three tomoe with children |
 | `kumi-tomoe` name | 交织的巴 | 組み巴 (くみともえ) | Interlaced tomoe |
-| `suji-iri-mitsu-domoe` name | 带筋三巴 | 筋入り三つ巴 (すじいりみつどもえ) | Three ribbed tomoe |
 | `migi-mitsu-tomoe` name | 右旋三巴 | 右三つ巴 (みぎみつどもえ) | Right three-comma tomoe |
 | `maru-ni-hidari-futatsu-tomoe` name | 圆框内的左旋双巴 | 丸に左二つ巴 (まるにひだりふたつどもえ) | Left two-comma tomoe in a circle |
 | `maru-ni-migi-futatsu-tomoe` name | 圆框内的右旋双巴 | 丸に右二つ巴 (まるにみぎふたつどもえ) | Right two-comma tomoe in a circle |
 | `wachigai-tomoe` name | 相扣的两个巴环 | 輪違い巴 (わちがいともえ) | Two interlaced tomoe rings |
 | `kanawa-tomoe` name | 相扣的三个金环巴 | 金輪巴 (かなわともえ) | Three interlaced metal-ring tomoe |
-| `mitsuyori-hitotsu-tomoe` name | 三个聚拢的单巴 | 三つ寄り一つ巴 (みつよりひとつどもえ) | Three gathered single-comma tomoe |
+| `mitsumori-hitotsu-tomoe` name | 三叠单巴 | 三つ盛り一つ巴 (みつもりひとつどもえ) | Three clustered single-comma tomoe |
 | `musubi-tomoe` name | 打结的巴 | 結び巴 (むすびともえ) | Knotted tomoe |
 | `tomoe-shichiyo` name | 单巴七曜 | 巴七曜 (ともえしちよう) | Seven luminaries of single-comma tomoe |
 | `itakura-tomoe` name | 板仓巴 | 板倉巴 (いたくらともえ) | Itakura tomoe |

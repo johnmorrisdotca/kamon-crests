@@ -15,7 +15,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sumitate-izutsu` name | 斜置的井筒 | 隅立て井筒 (すみたていづつ) | Well curb on point |
 | `maru-ni-izutsu` name | 圆框内的井筒 | 丸に井筒 (まるにいづつ) | Well curb in a circle |
 | `maru-ni-sumitate-izutsu` name | 圆框内斜置的井筒 | 丸に隅立て井筒 (まるにすみたていづつ) | Well curb on point in a circle |
-| `fusen-izutsu` name | 浮线井筒 | 浮線井筒 (ふせんいづつ) | Floating-line well curb |
 | `kara-izutsu` name | 唐式井筒 | 唐井筒 (からいづつ) | Chinese-style well curb |
 | `wachigai-i` name | 相连的井字环带 | 輪違い井 (わちがいい) | Linked well bands |
 | `chuwa-ni-musubi-i` name | 中圈内打结的井 | 中輪に結び井 (ちゅうわにむすびい) | Knotted well in a medium ring |

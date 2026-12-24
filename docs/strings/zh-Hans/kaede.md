@@ -14,6 +14,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-momiji` name | 圆框内的枫叶 | 丸に紅葉 (まるにもみじ) | Maple leaf in a circle |
 | `chigai-momiji` name | 交叉的枫叶 | 違い紅葉 (ちがいもみじ) | Crossed maple leaves |
 | `itowa-ni-mitsu-momiji` name | 极细圈内的三片枫叶 | 糸輪に三つ紅葉 (いとわにみつもみじ) | Three maple leaves in a thread ring |
-| `maru-ni-mitsu-momiji` name | 圆框内枝干上的三片枫叶 | 丸に三つ紅葉 (まるにみつもみじ) | Three maple leaves on a trunk in a circle |
+| `maru-ni-tachi-momiji` name | 圆框内的立红叶 | 丸に立ち紅葉 (まるにたちもみじ) | Standing maple in a circle |
 | `kaede-kiri` name | 枫叶桐 | 楓桐 (かえできり) | Maple paulownia |
 | `tatsutagawa` name | 龙田川枫叶 | 立田川 (たつたがわ) | Tatsuta River maple |

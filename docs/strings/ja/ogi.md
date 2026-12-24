@@ -10,12 +10,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ogi` variant source | 1892年の紋帳に、この紋そのものの図はありません。「扇」とだけ書かれた図はなく、35コマ、左頁、二段目、右から二列目の「ひらき末扇」は別の扇です。いちばん近い五本骨の扇は「五本骨日の丸扇」（35コマ、右頁、三段目、右から四列目）の扇で、このパッケージの「五本骨扇」はこの図から測っています。この紋の寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: no cell is captioned 扇 alone, and 35 L r2 c2 ひらき末扇 is another fan. The nearest five-ribbed fan is the fan of 五本骨日の丸扇 (frame 35, right page, third row, fourth column), the cell the package's 五本骨扇 gohonbone-ogi is measured from. Its proportions are not recorded as measured from the book. |
 | `ogi` family | 丸山 (まるやま) | Maruyama |
 | `ogi` family source | 丸山（嵯峨源氏） — 沼田頼輔『日本紋章学』565コマ | Maruyama (Saga Genji) — Numata, Japanese Heraldry, frame 565 |
+| `fusa-ogi` name | 房扇 (ふさおうぎ) | Tasselled fan |
+| `fusa-ogi` construction | 広い扇面と内側の弧を打ち、要から骨を引きます。左右の親骨の下に短い紐を掛け、要の下には結び目と房のついた二本の長い紐を曲げて引きます。 | Strike the broad fan face and the inner arc. Rule the ribs about the pivot. Loop the short cords under the two guards, and curve two longer cords below the pivot, each ending in a knotted tassel. |
+| `fusa-ogi` source, place | 右頁、二段目、右から一列目「婦さあふぎ」 | right page, second row, first column from the right: 婦さあふぎ |
+| `gangi-hi-ogi` name | 雁木檜扇 (がんぎひおうぎ) | Stepped cypress fan |
+| `gangi-hi-ogi` construction | 段を付けた八枚の骨を引き、七つの留め具のある弧の帯を重ねます。模様のある親骨に小さな要の穴を開け、輪にした紐から二対の結び房を下げます。 | Rule eight stepped slats and a curved belt with seven bindings. Lay the decorated guard over the fan and pierce a small eye. Hang two pairs of knotted pendants from looped cords. |
+| `gangi-hi-ogi` source, place | 右頁、一段目、右から一列目「がんぎひあふぎ」 | right page, first row, first column from the right: がんぎひあふぎ |
 | `gangi-ogi` name | 雁木扇 (がんぎおうぎ) | Stepped folding fan |
 | `gangi-ogi` construction | 地紙の上を段のある直線で作り、下を円弧で切ります。六本の骨の右に親骨を置き、その間に細い白を残します。 | The paper has a ruled stepped rim and a circular cut along its foot. The guard stands to the right of the six other ribs, with a narrow white gap between. |
 | `gangi-ogi` source, place | 右頁、一段目、右から四列目「がんぎあふぎ」 | right page, first row, fourth column from the right: がんぎあふぎ |
-| `genji-hi-ogi` name | 源氏檜扇 (げんじひおうぎ) | Genji cypress fan |
-| `genji-hi-ogi` construction | 段を付けた八枚の骨を引き、七つの留め具のある弧の帯を重ねます。模様のある親骨に小さな要の穴を開け、輪にした紐から二対の結び房を下げます。 | Rule eight stepped slats and a curved belt with seven bindings. Lay the decorated guard over the fan and pierce a small eye. Hang two pairs of knotted pendants from looped cords. |
-| `genji-hi-ogi` source, place | 右頁、一段目、右から一列目「げんぢひあふぎ」 | right page, first row, first column from the right: げんぢひあふぎ |
 | `gohonbone-ogi` name | 五本骨扇 (ごほんぼねおうぎ) | Five-rib fan |
 | `gohonbone-ogi` construction | 五本の骨のある、開いた扇です。地紙は、要を中心とする二つの円にはさまれた帯で、左は左端の骨の外側の縁から、右は親骨のわきの白までです。骨は28度おきに並べ、親骨は右に置いた平らな棒で、両側に細い白を残します。ほかの四本は親骨の下を通り、地紙より下にも見えて、要を越えたところで先の丸い骨尻になり、付け根は細くなります。 | An open folding fan of five bones. The paper is the band between two circles about the pivot, from the outer edge of the left bone to the white beside the guard on the right; the bones stand at 28 degrees from one another, the guard a plain bar on top with a white either side of it. The other four pass under the guard, showing below the paper, and come out beyond the pivot as round-ended butts that are narrow where they start. |
 | `gohonbone-ogi` source, place | 右頁、三段目、右から四列目「五本骨日の丸扇」（日の丸を除いた扇） | right page, third row, fourth column from the right: 五本骨日の丸扇 (the fan, without its sun disc) |
@@ -34,18 +37,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `niwa-ogi` name | 丹羽扇 (にわおうぎ) | Niwa folding fan |
 | `niwa-ogi` construction | 広い扇面を打ち、ひだと、その間の短い印を引きます。丸い親骨を地紙に重ね、要に穴をあけます。地紙の下に輪にした紐を置き、端に房を下げます。 | Strike a broad fan face and rule its folds, with short marks between the folds. Cross the paper with a rounded guard, pierced at the pivot. Set looped cords beneath the paper and hang a tassel from each end. |
 | `niwa-ogi` source, place | 左頁、三段目、右から二列目「丹羽扇」 | left page, third row, second column from the right: 丹羽扇 |
-| `nusa-ogi` name | 幣扇 (ぬさおうぎ) | Folding fan with trailing tassels |
-| `nusa-ogi` construction | 広い扇面と内側の弧を打ち、要から骨を引きます。左右の親骨の下に短い紐を掛け、要の下には結び目と房のついた二本の長い紐を曲げて引きます。 | Strike the broad fan face and the inner arc. Rule the ribs about the pivot. Loop the short cords under the two guards, and curve two longer cords below the pivot, each ending in a knotted tassel. |
-| `nusa-ogi` source, place | 右頁、二段目、右から一列目「ぬさあふぎ」 | right page, second row, first column from the right: ぬさあふぎ |
 | `ogi-cho` name | 扇蝶 (おうぎちょう) | Fan butterfly |
 | `ogi-cho` construction | 一つの要の上に角のある羽を三つ置きます。それぞれの羽に骨を引き、重なりに細い白い線を残します。両方の親骨の下に巻いた紐を通します。 | Lay three angular wings above a common hinge. Carry one group of ruled slats into each wing. Leave a narrow paper line along their overlapping sides and curl the cords under both guards. |
 | `ogi-cho` source, place | 左頁、二段目、右から四列目「あふぎてふ」 | left page, second row, fourth column from the right: あふぎてふ |
 | `mitsu-hi-ogi` name | 三つ檜扇 (みつひおうぎ) | Three cypress fans |
 | `mitsu-hi-ogi` construction | 八枚の板の檜扇三本を一つの中心のまわりに回し、円をいっぱいに埋めます。それぞれ七枚の板に窓があり、端の広い板に要の丸が付きます。その板のふちから結んだひもが下がり、ひもの輪が中央の近くに集まります。 | Three open fans of eight slats turn round one centre and fill a circle. Seven slats of each have a window, and the broad end slat has a rivet. A tied cord hangs from the edge of that slat, and its loops gather near the centre. |
 | `mitsu-hi-ogi` source, place | 左頁、四段目、右から四列目「三ッ檜扇」 | left page, fourth row, fourth column from the right: 三ッ檜扇 |
-| `mitsu-kumiawase-ogi` name | 三つ組合せ扇 (みつくみあわせおうぎ) | Three folding fans joined together |
-| `mitsu-kumiawase-ogi` construction | 閉じた扇を三本、中心に小さな空きを残して並べ、一本を真上に、残りの二本を左右に等しい角度で置きます。扇は先の広い二枚の地紙とまっすぐな親骨で作り、親骨の両側に細い白い線を残します。 | Three closed fans radiate from a small opening, one upright and the other two set equally to either side. Each has two tapered panels of paper and a straight spine, with a white seam on either side. |
-| `mitsu-kumiawase-ogi` source, place | 左頁、一段目、右から二列目「三ッ組合あふぎ」 | left page, first row, second column from the right: 三ッ組合あふぎ |
+| `mitsu-shiri-awase-ogi` name | 三つ尻合わせ扇 (みつしりあわせおうぎ) | Three fans, handles together |
+| `mitsu-shiri-awase-ogi` construction | 閉じた扇を三本、中心に小さな空きを残して並べ、一本を真上に、残りの二本を左右に等しい角度で置きます。扇は先の広い二枚の地紙とまっすぐな親骨で作り、親骨の両側に細い白い線を残します。 | Three closed fans radiate from a small opening, one upright and the other two set equally to either side. Each has two tapered panels of paper and a straight spine, with a white seam on either side. |
+| `mitsu-shiri-awase-ogi` source, place | 左頁、一段目、右から二列目「三ツ尻合あふぎ」 | left page, first row, second column from the right: 三ツ尻合あふぎ |
 | `itsutsu-chukei-ogi` name | 五つ中啓扇 (いつつちゅうけいおうぎ) | Five half-open fans |
 | `itsutsu-chukei-ogi` construction | 小さな丸い要（かなめ）のまわりに、半分開いた扇が五本並びます。どの扇も、閉じた親骨の細長い形を、骨と地紙の上に重ねたものです。親骨の形は、中心と、軸の上で中心から104のところにある点を通る、半径142の二つの円にはさまれた部分で、外のはしは地紙のふちで切れます。親骨の左側にそった内側の線は、軸の上で中心から7.5と90.5のところを通る、半径146の円の一部です。親骨の時計回りの側には、中心を通る線の上に骨が五本、16度から8度ごとに並び、骨の先のぎざぎざまでのびます。このぎざぎざは、一周を五つに分けた一つごとに四つで、半径47.5と53の円の間にあります。その外の地紙のふちは、五つに分けた一つごとに七つのぎざぎざです。とがった先は半径96の外の円の上に、へこみは半径90.5の円の上にあり、親骨の先の外側にへこみが来ます。本に刷られた線は、すべて幅2.5の白い線にします。線を引く場所は、親骨のまわりと内側の線、骨と骨の先のぎざぎざ、真ん中の半径9の要のまわりです。上から左へ36度のところに親骨がある扇を一本作図し、時計回りに五回まわして並べます。要は最後に塗ります。 | Five half-open fans turn round a small round pivot, each a long lens of closed guards laid over a fan of ribs and paper. A lens is the space between two circles of 142 through the centre and a point 104 out on its axis; the paper's edge cuts off its outer end. A third circle, of 146, through points 7.5 and 90.5 out on the axis, gives the inner line along the lens's left side. Clockwise of each lens, five ribs on lines through the centre, every 8 degrees from 16, run out to the ribs' toothed ends: four teeth in each fifth of the turn, between circles of 47.5 and 53. Beyond them the paper ends in seven teeth in each fifth, their points on the layout circle at 96 and their valleys on a circle of 90.5, with a valley under each lens's tip. Every printed line is a white line 2.5 wide: round each lens and down its inner line, along each rib and the ribs' ends, and round a pivot of 9 at the middle. One fan, its lens 36 degrees left of the top, is drawn, then stepped round five times, clockwise; the pivot is inked last. |
 | `itsutsu-chukei-ogi` source, place | 右頁、四段目、右から四列目「五ツちうけいあふぎ」 | right page, fourth row, fourth column from the right: 五ツちうけいあふぎ |
@@ -93,9 +93,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `igeta-ogi` name | 井桁扇 (いげたおうぎ) | Folding fans in a well frame |
 | `igeta-ogi` construction | 畳んだ扇の表裏の紙と中央の親骨を直線で引きます。四本を直角に組み、内側に正方形の空きを残します。四隅ではとなりの扇に重なるところに細い白筋を残します。 | Rule the two faces and the central guard of each folded fan. Set four fans at right angles and leave a square opening between their inner edges. At each corner leave a narrow clearance where one fan passes over the next. |
 | `igeta-ogi` source, place | 左頁、一段目、右から四列目「いげた扇」 | left page, first row, fourth column from the right: いげた扇 |
-| `akita-hana-ogi` name | 秋田花扇 (あきたはなおうぎ) | Akita flower fan |
-| `akita-hana-ogi` construction | 地紙を打ち、骨と穴のある親骨を引きます。弧で丸い先につないだ同じ鷹の羽を二枚交差させ、羽枝を引きます。輪にした紐に四つの結び房を付けます。 | Strike the fan and rule the ribs and pierced guard. Cross two equal hawk feathers on the fan. Bow their sides into round ends and rule the barbs. Tie the four pendants to the looped cords. |
-| `akita-hana-ogi` source, place | 左頁、一段目、右から一列目「秋田花あふぎ」 | left page, first row, first column from the right: 秋田花あふぎ |
+| `akita-hi-ogi` name | 秋田檜扇 (あきたひおうぎ) | Akita cypress fan |
+| `akita-hi-ogi` construction | 地紙を打ち、骨と穴のある親骨を引きます。弧で丸い先につないだ同じ鷹の羽を二枚交差させ、羽枝を引きます。輪にした紐に四つの結び房を付けます。 | Strike the fan and rule the ribs and pierced guard. Cross two equal hawk feathers on the fan. Bow their sides into round ends and rule the barbs. Tie the four pendants to the looped cords. |
+| `akita-hi-ogi` source, place | 左頁、一段目、右から一列目「秋田桧あふぎ」 | left page, first row, first column from the right: 秋田桧あふぎ |
 | `hinomaru-ogi` name | 日の丸扇 (ひのまるおうぎ) | Sun-disc fan |
 | `hinomaru-ogi` construction | 五本骨の開いた扇の地紙に、日の丸を入れます。日の丸は扇の中心線の上にある円で、まわりを白い線で囲みます。その白い線は下の端で地紙の内側の縁に接し、上の端は地紙の外側の縁のすぐ下にあります。 | The open five-bone fan with a sun disc in its paper. The disc is a circle on the fan's axis, with a white line all round it; the white touches the paper's inner edge at the foot, and the top stands just under the paper's outer edge. |
 | `hinomaru-ogi` source, place | 右頁、三段目、右から四列目「五本骨日の丸扇」 | right page, third row, fourth column from the right: 五本骨日の丸扇 |

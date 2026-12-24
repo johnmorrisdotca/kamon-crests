@@ -18,13 +18,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hidari-mitsu-tomoe` name | Tomoe de tres comas a la izquierda | 左三つ巴 (ひだりみつどもえ) | Left three-comma tomoe |
 | `komochi-mitsu-domoe` name | Tres tomoe acompañados de tomoe pequeños | 子持ち三つ巴 (こもちみつどもえ) | Three tomoe with children |
 | `kumi-tomoe` name | Tomoe entrelazados | 組み巴 (くみともえ) | Interlaced tomoe |
-| `suji-iri-mitsu-domoe` name | Tres tomoe estriados | 筋入り三つ巴 (すじいりみつどもえ) | Three ribbed tomoe |
 | `migi-mitsu-tomoe` name | Tomoe de tres comas a la derecha | 右三つ巴 (みぎみつどもえ) | Right three-comma tomoe |
 | `maru-ni-hidari-futatsu-tomoe` name | Tomoe de dos comas a la izquierda en un círculo | 丸に左二つ巴 (まるにひだりふたつどもえ) | Left two-comma tomoe in a circle |
 | `maru-ni-migi-futatsu-tomoe` name | Tomoe de dos comas a la derecha en un círculo | 丸に右二つ巴 (まるにみぎふたつどもえ) | Right two-comma tomoe in a circle |
 | `wachigai-tomoe` name | Dos aros de tomoe entrelazados | 輪違い巴 (わちがいともえ) | Two interlaced tomoe rings |
 | `kanawa-tomoe` name | Tomoe de tres anillos metálicos entrelazados | 金輪巴 (かなわともえ) | Three interlaced metal-ring tomoe |
-| `mitsuyori-hitotsu-tomoe` name | Tres tomoe de una coma reunidos | 三つ寄り一つ巴 (みつよりひとつどもえ) | Three gathered single-comma tomoe |
+| `mitsumori-hitotsu-tomoe` name | Tres tomoe de una coma apilados | 三つ盛り一つ巴 (みつもりひとつどもえ) | Three clustered single-comma tomoe |
 | `musubi-tomoe` name | Tomoe anudado | 結び巴 (むすびともえ) | Knotted tomoe |
 | `tomoe-shichiyo` name | Siete luminares de tomoe de una coma | 巴七曜 (ともえしちよう) | Seven luminaries of single-comma tomoe |
 | `itakura-tomoe` name | Tomoe de los Itakura | 板倉巴 (いたくらともえ) | Itakura tomoe |

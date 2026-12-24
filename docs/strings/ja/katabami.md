@@ -57,10 +57,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ken-katabami` family source | 松岡（清和源氏） — 『日本紋章学』（1926年）316コマ | Matsuoka (Seiwa Genji) — Japanese Heraldry (1926), frame 316 |
 | `ken-katabami` family source | 早川 — 『日本紋章学』（1926年）317コマ | Hayakawa — Japanese Heraldry (1926), frame 317 |
 | `ken-katabami` family source | 西田 — 『日本紋章学』（1926年）317コマ | Nishida — Japanese Heraldry (1926), frame 317 |
-| `maru-ni-hanare-ken-katabami` name | 丸に離れ剣片喰 (まるにはなれけんかたばみ) | Separated sword wood sorrel in a circle |
-| `maru-ni-hanare-ken-katabami` construction | 紋帳の輪は直径約299画素、幅19〜20画素なので、直径192単位に対して幅12.5単位にします。剣先は中心から81単位、肩は軸から22単位とし、葉は（±19、50）を中心とする半径23単位の円で作り、半径13単位の芯と約2単位の白ですき間をそろえます。 | The 299-pixel cell has a band about 19–20 pixels wide; on the 192-unit circle it is 12.5 units. The averaged blade tips reach 81 units, their shoulders stand 22 units from the axis, and the leaf lobes use 23-unit circles at (±19, 50); a 13-unit heart and about 2 units of white separate the parts. |
-| `maru-ni-hanare-ken-katabami` note | 幅広い剣とハート形の葉を三つずつ交互に並べます。間隔をそろえ、輪は紋帳の太さを保ちます。 | Three broad blades alternate with three heart-shaped leaves. The turns are equal and the ring keeps the print’s width. |
-| `maru-ni-hanare-ken-katabami` source, place | 左頁、三段目、右から四列目 | left page, third row, fourth column from the right |
+| `maru-ni-jakushu-katabami` name | 丸に若州片喰 (まるにじゃくしゅうかたばみ) | Wakasa wood sorrel in a circle |
+| `maru-ni-jakushu-katabami` construction | 紋帳の輪は直径約299画素、幅19〜20画素なので、直径192単位に対して幅12.5単位にします。剣先は中心から81単位、肩は軸から22単位とし、葉は（±19、50）を中心とする半径23単位の円で作り、半径13単位の芯と約2単位の白ですき間をそろえます。 | The 299-pixel cell has a band about 19–20 pixels wide; on the 192-unit circle it is 12.5 units. The averaged blade tips reach 81 units, their shoulders stand 22 units from the axis, and the leaf lobes use 23-unit circles at (±19, 50); a 13-unit heart and about 2 units of white separate the parts. |
+| `maru-ni-jakushu-katabami` note | 幅広い剣とハート形の葉を三つずつ交互に並べます。間隔をそろえ、輪は紋帳の太さを保ちます。 | Three broad blades alternate with three heart-shaped leaves. The turns are equal and the ring keeps the print’s width. |
+| `maru-ni-jakushu-katabami` source, place | 左頁、三段目、右から四列目 | left page, third row, fourth column from the right |
 | `maru-ni-ken-katabami` name | 丸に剣片喰 (まるにけんかたばみ) | Sword wood sorrel in a circle |
 | `maru-ni-ken-katabami` construction | ハート形の葉と剣を三つずつ輪の中に収めます。上を向く剣は輪の内側の近くまで伸び、残りの二本もそれぞれの位置で同じところまで伸びます。 | Three heart-shaped leaves and three blades in a circular band. The upright blade reaches almost to the inside of the band, and the other two do the same where they stand. |
 | `maru-ni-ken-katabami` source, place | 左頁、二段目、右から四列目「丸に剣片ばミ」 | left page, second row, fourth column from the right: 丸に剣片ばミ |

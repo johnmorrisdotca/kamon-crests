@@ -23,7 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `choji-tsuru-bishi` name | Clou de girofle et vrille dans un losange | 丁子蔓菱 (ちょうじつるびし) | Clove and vine lozenge |
 | `futowa-ni-choji-giri` name | Paulownia de clous de girofle dans un anneau épais | 太輪に丁子桐 (ふとわにちょうじぎり) | Clove paulownia in a thick ring |
 | `maru-ni-mitsumori-choji` name | Trois clous de girofle groupés dans un anneau | 丸に三つ盛り丁子 (まるにみつもりちょうじ) | Three gathered cloves in a ring |
-| `itowa-ni-choji-guruma` name | Roue de clous de girofle dans un anneau filiforme | 糸輪に丁子車 (いとわにちょうじぐるま) | Clove wheel in a thread ring |
+| `itowa-ni-choji-giri` name | Paulownia en clous de girofle dans un anneau filiforme | 糸輪に丁子桐 (いとわにちょうじぎり) | Clove paulownia in a thread ring |
 | `hidari-hitotsu-choji-tomoe` name | Virgule de clou de girofle à gauche | 左一つ丁子巴 (ひだりひとつちょうじともえ) | Left single clove comma |
 | `hidari-futatsu-choji-tomoe` name | Deux virgules de clou de girofle à gauche | 左二つ丁子巴 (ひだりふたつちょうじともえ) | Left pair of clove commas |
 | `kumiawase-futatsu-choji` name | Deux clous de girofle assemblés | 組合せ二つ丁子 (くみあわせふたつちょうじ) | Two joined cloves |

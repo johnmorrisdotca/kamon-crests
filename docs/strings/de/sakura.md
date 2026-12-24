@@ -8,7 +8,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `sakura` description | Die Grundform dieser Familie ist „Bergkirsche“. Motive: Blüte, Baum. | この系統の基本の紋は「山桜」です。題材は花、木です。 | The base crest of this family is “Mountain cherry”. Motifs: Flower, Tree. |
 | `yamazakura` name | Bergkirsche | 山桜 (やまざくら) | Mountain cherry |
 | `fusen-zakura` name | Kirschblüte mit schwebendem Muster | 浮線桜 (ふせんざくら) | Floating-pattern cherry blossom |
-| `chu-kage-kara-zakura` name | Chinesische Kirschblüte in mittlerer Umrissform | 中陰唐桜 (ちゅうかげからざくら) | Kara cherry blossom in middle shadow |
 | `chu-kage-sakura` name | Kirschblüte in mittlerer Umrissform | 中陰桜 (ちゅうかげざくら) | Cherry blossom in middle shadow |
 | `chu-kage-ura-sakura` name | Rückseite einer Kirschblüte in mittlerer Umrissform | 中陰裏桜 (ちゅうかげうらざくら) | Back of a cherry blossom in middle shadow |
 | `edo-sakura` name | Edo-Kirschblüte | 江戸桜 (えどざくら) | Edo cherry blossom |

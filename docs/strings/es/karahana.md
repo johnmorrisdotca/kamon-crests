@@ -7,6 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `karahana` | Karahana (arabesco) | 唐花 (からはな) | Karahana (arabesque flower) |
 | family `karahana` description | La forma básica de esta familia es «Flor de arabesco». Temas: Flor, Motivo. | この系統の基本の紋は「唐花」です。題材は花、模様です。 | The base crest of this family is “Arabesque flower”. Motifs: Flower, Pattern. |
 | `karahana` name | Flor de arabesco | 唐花 (からはな) | Arabesque flower |
+| `chu-kage-karahana` name | Flor de arabesco en contorno medio | 中陰唐花 (ちゅうかげからはな) | Arabesque flower in medium outline |
 | `ken-karahana-kuzushi` name | Flor de arabesco con espada, estilizada | 剣唐花崩し (けんからはなくずし) | Stylized sword arabesque flower |
 | `mutsu-karahana` name | Flor de arabesco de seis pétalos | 六つ唐花 (むつからはな) | Six-petalled arabesque flower |
 | `tsuru-karahana` name | Flor de arabesco con zarcillos | 蔓唐花 (つるからはな) | Vine arabesque flower |

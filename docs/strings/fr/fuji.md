@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `shibata-fuji` name | Glycine des Shibata | 柴田藤 (しばたふじ) | Shibata wisteria |
 | `tsuru-fuji` name | Glycine à vrilles | 蔓藤 (つるふじ) | Vine wisteria |
 | `maru-ni-sagari-fuji` name | Glycine retombante dans un cercle | 丸に下がり藤 (まるにさがりふじ) | Hanging wisteria in a circle |
+| `fuji-wa` name | Anneau de glycine | 藤輪 (ふじわ) | Wisteria ring |
 | `katate-fuji` name | Glycine à une seule tige | 片手藤 (かたてふじ) | One-hand wisteria |
 | `agari-fuji` name | Glycine montante | 上がり藤 (あがりふじ) | Rising wisteria |
 | `maru-ni-agari-fuji` name | Glycine montante dans un cercle | 丸に上がり藤 (まるにあがりふじ) | Rising wisteria in a circle |
@@ -19,7 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `fuji-no-maru` name | Couronne de glycine | 藤の丸 (ふじのまる) | Wisteria wreath |
 | `futatsu-fuji` name | Deux grappes de glycine | 二つ藤 (ふたつふじ) | Two wisteria sprays |
 | `futatsu-fuji-domoe` name | Deux tomoe de glycine | 二つ藤巴 (ふたつふじどもえ) | Two wisteria tomoe |
-| `musubi-fuji` name | Glycine nouée | 結び藤 (むすびふじ) | Knotted wisteria |
+| `mukai-fuji` name | Glycines face à face | 向かい藤 (むかいふじ) | Facing wisteria |
 | `yatsu-fuji` name | Huit grappes de glycine | 八つ藤 (やつふじ) | Eight wisteria sprays |
 | `ando-fuji` name | Glycine des Andō | 安藤藤 (あんどうふじ) | Andō wisteria |
 | `naito-fuji` name | Glycine des Naitō | 内藤藤 (ないとうふじ) | Naitō wisteria |

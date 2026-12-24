@@ -8,7 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `asa` description | 这一类别的基本纹样是“麻叶”。题材：草和叶。 | この系統の基本の紋は「麻の葉」です。題材は草や葉です。 | The base crest of this family is “Hemp leaf”. Motifs: Grass and leaf. |
 | `asa-no-ha` name | 麻叶 | 麻の葉 (あさのは) | Hemp leaf |
 | `hoso-asa-no-ha` name | 细长麻叶 | 細麻の葉 (ほそあさのは) | Slender hemp leaf |
-| `nama-no-asa-no-ha-kuzushi` name | 变形的自然麻叶 | 生の麻の葉崩し (なまのあさのはくずし) | Stylized natural hemp leaf |
+| `shin-no-asa-no-ha-kuzushi` name | 真麻叶变形 | 真の麻の葉崩し (しんのあさのはくずし) | Stylized true hemp leaf |
 | `mitsuwari-asa-no-ha` name | 三等分的麻叶 | 三つ割り麻の葉 (みつわりあさのは) | Three-part hemp leaf |
 | `maru-ni-asa-no-ha` name | 圆框内的麻叶 | 丸に麻の葉 (まるにあさのは) | Hemp leaf in a circle |
 | `hosowa-ni-asa-no-ha` name | 细圈内的麻叶 | 細輪に麻の葉 (ほそわにあさのは) | Hemp foliage in a fine ring |

@@ -8,6 +8,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `gion-mamori` description | Die Grundform dieser Familie ist „Gion-Amulett“. Motive: Gegenstand, Religiöses Motiv oder Glückszeichen. | この系統の基本の紋は「祇園守」です。題材は物、信仰や縁起です。 | The base crest of this family is “Gion amulet”. Motifs: Object, Religious or lucky motif. |
 | `gion-mamori` name | Gion-Amulett | 祇園守 (ぎおんまもり) | Gion amulet |
 | `gion-mamori-bishi` name | Gion-Amulett in der Raute | 祇園守菱 (ぎおんまもりびし) | Gion amulet in a lozenge |
-| `mitsu-hana-mamori` name | Amulett mit drei Blüten | 三つ花守り (みつはなまもり) | Three-flower amulet |
+| `tachibana-mamori` name | Tachibana-Amulett | 立花守 (たちばなまもり) | Tachibana amulet |
 | `tate-mamori` name | Aufrechtes Amulett | たてまもり (たてまもり) | Upright amulet |
 | `tsuru-kuzushi-gion-mamori` name | Gion-Amulett zwischen geschwungenen Ranken | 蔓崩し祇園守 (つるくずしぎおんまもり) | Gion amulet amid curling vines |

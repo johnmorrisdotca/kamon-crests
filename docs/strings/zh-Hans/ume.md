@@ -9,17 +9,17 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ume-bachi` name | 梅钵 | 梅鉢 (うめばち) | Plum bowl |
 | `goyo-ume` name | 五瓣分区梅花 | 五用梅 (ごよううめ) | Five-panel plum blossom |
 | `kage-neji-ume` name | 阴线扭转的梅花 | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
-| `kaoi-muko-ume` name | 正面香梅 | 香い向こう梅 (かおいむこううめ) | Fragrant front-facing plum blossom |
 | `maru-ni-ume-bachi` name | 圆框内的梅钵 | 丸に梅鉢 (まるにうめばち) | Plum bowl in a circle |
 | `muko-neji-ume` name | 正面扭转的梅花 | 向こう捻じ梅 (むこうねじうめ) | Twisted front-facing plum blossom |
 | `muko-ume-kuzushi` name | 变形的正面梅花 | 向こう梅崩し (むこううめくずし) | Stylised front-facing plum blossom |
+| `nioi-muko-ume` name | 正面香梅 | 匂い向こう梅 (においむこううめ) | Fragrant plum seen from the front |
 | `ura-neji-ume` name | 背面扭转的梅花 | 裏捻じ梅 (うらねじうめ) | Twisted rear-facing plum blossom |
 | `utena-umebachi` name | 带花萼的梅钵 | うてな梅鉢 (うてなうめばち) | Calyx plum bowl |
 | `wari-umebachi` name | 分割的梅钵 | 割り梅鉢 (わりうめばち) | Split plum bowl |
 | `kimura-hana-ume` name | 木村花梅 | 木村花梅 (きむらはなうめ) | Kimura flowering plum |
 | `ha-tsuki-mitsu-ume` name | 三朵带叶梅花 | 葉付き三つ梅 (はつきみつうめ) | Three leafy plum blossoms |
 | `mitsu-wari-ume` name | 三等分的梅花 | 三つ割り梅 (みつわりうめ) | Three cut plum blossoms |
-| `mitsu-yose-ura-ume` name | 三朵聚拢的背面梅花 | 三つ寄せ裏梅 (みつよせうらうめ) | Three back-view plums drawn together |
+| `mitsu-yose-kage-ume` name | 三聚阴梅 | 三つ寄せ陰梅 (みつよせかげうめ) | Three gathered outlined plums |
 | `mitsumori-ume` name | 三朵簇拥的梅花 | 三つ盛り梅 (みつもりうめ) | Three clustered plum blossoms |
 | `mitsuwari-umebachi` name | 三等分的梅钵 | 三つ割り梅鉢 (みつわりうめばち) | Three split plum bowls |
 | `ume-eda-maru` name | 梅枝围成的圆 | 梅枝丸 (うめえだまる) | Plum branch round |
@@ -37,5 +37,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ken-umebachi` name | 带剑的梅钵 | 剣梅鉢 (けんうめばち) | Sword plum bowl |
 | `maru-ni-ken-umebachi` name | 圆框内带剑的梅钵 | 丸に剣梅鉢 (まるにけんうめばち) | Sword plum bowl in a circle |
 | `youken-umebachi` name | 带短剑的梅钵 | 幼剣梅鉢 (ようけんうめばち) | Short-sword plum bowl |
-| `tsutsumi-ume` name | 折纸包裹的梅花 | 包み梅 (つつみうめ) | Plum blossoms with folded wrapping |
+| `kozutsumi-ume` name | 香包梅 | 香包み梅 (こうづつみうめ) | Incense-wrapper plum |
 | `kaga-umebachi` name | 加贺梅钵 | 加賀梅鉢 (かがうめばち) | Kaga plum bowl |

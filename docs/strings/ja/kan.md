@@ -20,9 +20,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mutsu-kan` name | 六つ環 (むつかん) | Six curled bands |
 | `mutsu-kan` construction | コンパスで六つの帯を描き、共通の白い中心のまわりに並べます。どの帯も丸い側を中心へ向け、開いた方を外へ向け、両端を丸く内へ巻き込みます。帯は六分の一回転ずつ離します。 | Six compass bands turn about a common white middle. Each crowns towards the middle and opens outward, and ends in two rounded hooks that curl back towards the middle. The bands stand a sixth of a turn apart. |
 | `mutsu-kan` source, place | 左頁、四段目、右から二列目「六ッ環」（白い中心のまわりの六つの巻いた帯。寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, second column counted from the right: 六ッ環 (six curled bands round a white middle; measured, and drawn with compass and ruler) |
-| `kan-wa-tsunagi` name | 環輪つなぎ (かんわつなぎ) | Linked curled bands |
-| `kan-wa-tsunagi` construction | 上下には幅の広い帯を、左右には深く曲がる帯を弧で描きます。それぞれの両端を接する弧で丸く巻き、隣の帯との間に細いすき間を残します。 | Strike two broad compass bands above and below the centre and two deeper bends at the sides. Round their ends with tangent arcs and leave a short gap where the bands approach one another. |
-| `kan-wa-tsunagi` source, place | 左頁、二段目、右から二列目「くワんわつなぎ」 | left page, second row, second column from the right: くワんわつなぎ |
 | `yotsu-kara-kan-bishi` name | 四つ唐環菱 (よつからかんびし) | Lozenge of four Kara bands |
 | `yotsu-kara-kan-bishi` construction | 一つの帯は、中央の山と両肩の巻きを接する弧でつないで作ります。帯を中央のまわりに四つ置き、左右の帯は少し外側に寄せます。 | Strike a crown and two curled shoulders for each curved band, joining them with tangent arcs. Turn four copies about the open centre, placing the two side bands a little farther out. |
 | `yotsu-kara-kan-bishi` source, place | 左頁、三段目、右から二列目「四ッ唐くワんひし」 | left page, third row, second column from the right: 四ッ唐くワんひし |

@@ -27,16 +27,14 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chigai-takanoha` family source | 西村（藤原氏支流）、山口（多多良氏）、山本（藤原氏支流） — 沼田頼輔『日本紋章学』454コマ | Nishimura (Fujiwara branch) · Yamaguchi (Tatara clan) · Yamamoto (Fujiwara branch) — Numata, Japanese Heraldry, frame 454 |
 | `chigai-takanoha` family source | 永井（平氏）、早川（源氏・支流不明）、富田 — 『日本紋章学』（1926年）453コマ | Nagai (Taira) · Hayakawa (Genji, branch unrecorded) · Tomita — Japanese Heraldry (1926), frame 453 |
 | `chigai-takanoha` family source | 岡（小野氏）、八木（日下部氏） — 『日本紋章学』（1926年）454コマ | Oka (Ono clan) · Yagi (Kusakabe clan) — Japanese Heraldry (1926), frame 454 |
-| `daki-iri-takanoha` name | 抱き入り鷹の羽 (だきいりたかのは) | Crossed spotted hawk feathers with folded ends |
-| `daki-iri-takanoha` construction | 21コマの図から羽二枚の輪郭と斜めの軸を測り、左の両端に二本ずつ折り返しの弧を置きます。斑の直径は約12〜15画素なので半径6.3画素にそろえ、中心から最長164画素の図柄を半径96単位の円に収めます。 | Frame 21 gives the two profiles and their diagonal shafts, with two curved fold lines at each left end. The spots measure about 12–15 pixels across and use a common 6.3-pixel radius, with the longest reach of 164 pixels fitted inside the 96-unit layout circle. |
-| `daki-iri-takanoha` note | 交差した二枚の羽の区切りに丸い斑を入れます。左には二つの折り返しが見えます。 | Round spots fill the panels of two crossed feathers. The two folded ends remain visible on the left. |
-| `daki-iri-takanoha` source, place | 右頁、一段目、右から二列目、抱入たか | right page, first row, second column from the right, 抱入たか |
-| `geishu-takanoha` name | 芸州鷹の羽 (げいしゅうたかのは) | Geishū crossed hawk feathers |
-| `geishu-takanoha` construction | 紋帳の輪は直径約322画素、幅約15画素なので、幅を9.2単位にします。二枚の羽を直角に重ね、線で区切った羽弁に半径5.5〜22画素の弧で渦を作ります。 | The ring is about 322 pixels across and its band about 15 pixels thick, set to 9.2 units. The two feathers cross at a right angle, with 5.5- to 22-pixel arcs repeating in the panels between the ruled divisions. |
-| `geishu-takanoha` note | 輪の中で羽が二枚交差します。白い線で区切った羽弁に渦を入れます。 | Two feathers cross inside the ring. Curled marks fill the panels between the white divisions. |
-| `geishu-takanoha` source, place | 右頁、三段目、右から一列目、げいしう鷹（と思われる） | right page, third row, first column from the right, げいしう鷹 (likely) |
-| `geishu-takanoha` family | 浅野 (あさの) | Asano |
-| `geishu-takanoha` family source | 広島の浅野家 — 日本語版ウィキペディア「浅野氏」に本家の紋として芸州鷹の羽が載っています。 | Asano of Hiroshima — Japanese Wikipedia, Asano clan, names the Geishu hawk feathers for the main house |
+| `abe-takanoha` name | 阿部鷹の羽 (あべたかのは) | Abe hawk feathers |
+| `abe-takanoha` construction | 紋帳の輪は直径約322画素、幅約15画素なので、幅を9.2単位にします。二枚の羽を直角に重ね、線で区切った羽弁に半径5.5〜22画素の弧で渦を作ります。 | The ring is about 322 pixels across and its band about 15 pixels thick, set to 9.2 units. The two feathers cross at a right angle, with 5.5- to 22-pixel arcs repeating in the panels between the ruled divisions. |
+| `abe-takanoha` note | 輪の中で羽が二枚交差します。白い線で区切った羽弁に渦を入れます。 | Two feathers cross inside the ring. Curled marks fill the panels between the white divisions. |
+| `abe-takanoha` source, place | 右頁、三段目、右から一列目「あべ鷹」 | right page, third row, first column from the right, あべ鷹 |
+| `fuiri-takanoha` name | 斑入り鷹の羽 (ふいりたかのは) | Speckled hawk feathers |
+| `fuiri-takanoha` construction | 21コマの図から羽二枚の輪郭と斜めの軸を測り、左の両端に二本ずつ折り返しの弧を置きます。斑の直径は約12〜15画素なので半径6.3画素にそろえ、中心から最長164画素の図柄を半径96単位の円に収めます。 | Frame 21 gives the two profiles and their diagonal shafts, with two curved fold lines at each left end. The spots measure about 12–15 pixels across and use a common 6.3-pixel radius, with the longest reach of 164 pixels fitted inside the 96-unit layout circle. |
+| `fuiri-takanoha` note | 交差した二枚の羽の区切りに丸い斑を入れます。左には二つの折り返しが見えます。 | Round spots fill the panels of two crossed feathers. The two folded ends remain visible on the left. |
+| `fuiri-takanoha` source, place | 右頁、一段目、右から二列目、ふ入たか | right page, first row, second column from the right, ふ入たか |
 | `kokumochi-chigai-takanoha` name | 石持ち違い鷹の羽 (こくもちちがいたかのは) | Crossed hawk feathers in a solid disc |
 | `kokumochi-chigai-takanoha` construction | 黒い円の中に、二枚の鷹の羽を白く抜きます。羽は円の真ん中で直角に交差させ、それぞれ垂直から45度傾け、先が右上を向く羽を手前にします。羽は、定規で引いた二本の辺と、羽と同じ幅の半円二つでできます。羽先と羽軸の端は、円のふちのすぐ内側に置きます。羽軸は二本の黒い線で表します。斑は二か所で、それぞれ四本の黒い山形です。山形の腕は、紙面の縦と横に合わせます。根元の円を羽の内側にあと三回描き、その三本の弧を、綿毛として黒い線で入れます。 | A solid disc with two crossed feathers left white in it, crossed at right angles at the disc's middle, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width, its tip and the end of its shaft just inside the disc's edge. The shaft is two black lines, and two bars of four black chevrons cross the feather, their arms upright and level on the page. The quill end's circle is struck three more times inside the feather, as three black arcs of down. |
 | `kokumochi-chigai-takanoha` source, place | 右頁、三段目、右から二列目「石持違鷹」 | right page, third row, second column from the right: 石持違鷹 |

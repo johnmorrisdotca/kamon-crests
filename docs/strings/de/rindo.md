@@ -15,8 +15,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-mitsu-wari-rindo` name | Dreifach geteilter Enzian im Fadenring | 糸輪に三つ割り竜胆 (いとわにみつわりりんどう) | Three-part gentian in a thread ring |
 | `mitsuba-rindo` name | Dreiblättriger Enzian | 三つ葉竜胆 (みつばりんどう) | Three-leaf gentian |
 | `itowa-ni-yotsu-rindo` name | Vier Enziane im Fadenring | 糸輪に四つ竜胆 (いとわによつりんどう) | Four gentians in a thread ring |
-| `asagao-rindo` name | Prunkwinden-Enzian | 朝顔竜胆 (あさがおりんどう) | Morning-glory gentian |
-| `rindo` name | Enzian | 竜胆 (りんどう) | Gentian |
 | `mitsu-rindo` name | Drei Enziane | 三つ竜胆 (みつりんどう) | Three gentians |
 | `mitsu-sasa-rindo` name | Drei Enziane mit Zwergbambus | 三つ笹竜胆 (みつささりんどう) | Three bamboo-grass gentians |
 | `rikyu-rindo` name | Rikyū-Enzian | 利休竜胆 (りきゅうりんどう) | Rikyū gentian |

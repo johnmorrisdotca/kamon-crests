@@ -9,7 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-hamaguri` name | Trois palourdes | 三つ蛤 (みつはまぐり) | Three clams |
 | `maru-ni-futatsu-hamaguri` name | Deux palourdes dans un cercle | 丸に二つ蛤 (まるにふたつはまぐり) | Two clams in a circle |
 | `maru-ni-mitsu-hamaguri` name | Trois palourdes dans un cercle | 丸に三つ蛤 (まるにみつはまぐり) | Three clams in a circle |
-| `mitsu-kumiawase-itayagai` name | Trois coquilles Saint-Jacques assemblées | 三つ組合せ板屋貝 (みつくみあわせいたやがい) | Three scallop shells joined together |
+| `mitsu-kashira-awase-itayagai` name | Trois coquilles Saint-Jacques, têtes réunies | 三つ頭合わせ板屋貝 (みつかしらあわせいたやがい) | Three scallop shells, heads together |
 | `kabuto-gai` name | Coquillage-casque | 兜貝 (かぶとがい) | Helmet shell |
 | `itayagai` name | Coquille Saint-Jacques | 板屋貝 (いたやがい) | Scallop shell |
 | `mukai-itayagai` name | Coquilles Saint-Jacques face à face | 向かい板屋貝 (むかいいたやがい) | Facing scallop shells |

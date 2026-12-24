@@ -13,6 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-icho-bishi` name | 极细圈内的银杏菱形 | 糸輪に銀杏菱 (いとわにいちょうびし) | Ginkgo lozenge in a thin ring |
 | `itsutsu-icho` name | 五片银杏叶 | 五つ銀杏 (いつついちょう) | Five ginkgo leaves |
 | `maru-ni-mitsu-icho` name | 圆框内的三片银杏叶 | 丸に三つ銀杏 (まるにみついちょう) | Three ginkgo leaves in a circle |
+| `fusen-icho` name | 浮线银杏 | 浮線銀杏 (ふせんいちょう) | Floating-line ginkgo |
 | `chigai-icho` name | 交叉的银杏叶 | 違い銀杏 (ちがいいちょう) | Crossed ginkgo leaves |
 | `icho-bishi` name | 银杏菱形 | 銀杏菱 (いちょうびし) | Ginkgo lozenge |
 | `itowa-ni-mitsu-icho-bishi` name | 极细圈内的三银杏叶菱形 | 糸輪に三つ銀杏菱 (いとわにみついちょうびし) | Three ginkgo leaves as a lozenge in a thin ring |

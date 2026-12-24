@@ -27,10 +27,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kage-neji-ume` name | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
 | `kage-neji-ume` construction | 丸い中心のまわりで五枚の花びらを同じ向きに回します。各花びらに二本の円弧と先の曲がった短い雄しべを置きます。 | Five open petals turn in one direction around a round heart. Two arcs and a short hooked stamen mark each petal. |
 | `kage-neji-ume` source, place | 右頁、一段目、右から四列目「かげ捻ぢむめ」 | right page, first row, fourth column from the right: かげ捻ぢむめ |
-| `kaoi-muko-ume` name | 香い向こう梅 (かおいむこううめ) | Fragrant front-facing plum blossom |
-| `kaoi-muko-ume` construction | 五枚の丸い花びらを一つの輪郭でつなぎます。丸い中心のまわりに先の丸いしべを三十本入れ、各花びらに点を三角形に三つ置きます。 | Five round lobes share one outline. Thirty stamens with round tips surround a small disc, and a triangle of dots sits in each lobe. |
-| `kaoi-muko-ume` note | 一枚の輪郭と三つの点を72度ずつ回します。三十本のしべは丸い中心のまわりに等間隔で置きます。 | Turn one outline and dot group at 72° intervals. Space the thirty rays equally around the heart. |
-| `kaoi-muko-ume` source, place | 左頁、三段目、右から四列目「かほひむかふ梅」 | left page, third row, fourth column from the right: かほひむかふ梅 |
 | `maru-ni-ume-bachi` name | 丸に梅鉢 (まるにうめばち) | Plum bowl in a circle |
 | `maru-ni-ume-bachi` construction | 直径の約10分の1の太さの輪の中に、同じ大きさの円を五つ、中心のまわりの円の上に並べます。中央に小さな円を置き、となり合う円の間には、先を外に向けた小さな正五角形を一つずつ、中央の円から少し離して置きます。正五角形の角は、コンパスで描いた小さな円の上にとります。 | Inside a ring about a tenth of the diameter thick, five equal discs on a circle round the centre, a small disc in the middle, and between neighbouring discs a small regular pentagon pointing outwards, its corners on a small struck circle, its base a white line clear of the middle disc. |
 | `maru-ni-ume-bachi` source, place | 左頁、四段目、右から一列目「丸にむめばち」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, first column from the right: 丸にむめばち (measured, and drawn with compass and ruler) |
@@ -41,6 +37,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `muko-ume-kuzushi` name | 向こう梅崩し (むこううめくずし) | Stylised front-facing plum blossom |
 | `muko-ume-kuzushi` construction | 大きな円のまわりに、先のとがった花びらを五枚並べます。一枚目は真上に置きます。各花びらは、同じ大きさの二つの円が重なった部分の形です。縁に沿った帯だけを描き、内側は白く残します。大きな円は輪として描き、花びらの帯をその輪につなげます。輪の中には、中央の近くから外へ、線を等しい角度で32本、定規で引きます。中央には小さな輪を置きます。花びらを一枚作図し、5分の1回転ずつ回して、中心のまわりに五枚並べます。 | Five pointed petals stand round a large disc, the first straight up. Each petal is what two equal circles share, and is drawn as a band along its edge with the inside left white. The disc is drawn as a ring, which the petals' bands run into. Inside it, thirty-two rays are ruled out from near the middle at equal angles, and a small ring lies in the middle. One petal is struck and stepped round the centre by fifths of a turn until there are five. |
 | `muko-ume-kuzushi` source, place | 右頁、三段目、右から一列目「むかふ梅くづし」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, first column from the right: むかふ梅くづし (measured, and drawn with compass and ruler) |
+| `nioi-muko-ume` name | 匂い向こう梅 (においむこううめ) | Fragrant plum seen from the front |
+| `nioi-muko-ume` construction | 五枚の丸い花びらを一つの輪郭でつなぎます。丸い中心のまわりに先の丸いしべを三十本入れ、各花びらに点を三角形に三つ置きます。 | Five round lobes share one outline. Thirty stamens with round tips surround a small disc, and a triangle of dots sits in each lobe. |
+| `nioi-muko-ume` note | 一枚の輪郭と三つの点を72度ずつ回します。三十本のしべは丸い中心のまわりに等間隔で置きます。 | Turn one outline and dot group at 72° intervals. Space the thirty rays equally around the heart. |
+| `nioi-muko-ume` source, place | 左頁、三段目、右から四列目「にほひむかふ梅」 | left page, third row, fourth column from the right: にほひむかふ梅 |
 | `ura-neji-ume` name | 裏捻じ梅 (うらねじうめ) | Twisted rear-facing plum blossom |
 | `ura-neji-ume` construction | 輪になった五枚の花びらを時計回りに重ねます。中央のがくには長く曲がる先を一つと、曲がった筋を二本入れます。 | Five hollow petals overlap clockwise around a calyx with one long hook and two curved seams. |
 | `ura-neji-ume` note | 花びら一枚を72度ずつ回し、がくは図にある形に沿って別に描きました。 | Turn one petal at 72° intervals and give the calyx its own outline from the print. |
@@ -65,9 +65,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-wari-ume` construction | 三つに割った梅を一つの円の縁に沿って置きます。それぞれに半円の花の中心としべを三本置き、中央の花びらは空いたほうへ向けます。 | Three cut blossoms meet along one circular edge. Each has a half-heart and three rays, and the three middle petals face the open centre. |
 | `mitsu-wari-ume` note | 図では下の二つの花が数度傾いています。作図では120度ずつ回して置き、花びらが近づくところは白く残しました。 | The two lower blossoms tilt a few degrees in the print. Set all three 120° apart and keep the gaps where their petals approach. |
 | `mitsu-wari-ume` source, place | 右頁、二段目、右から一列目「三ッワリむめ」 | right page, second row, first column from the right: 三ッワリむめ |
-| `mitsu-yose-ura-ume` name | 三つ寄せ裏梅 (みつよせうらうめ) | Three back-view plums drawn together |
-| `mitsu-yose-ura-ume` construction | 裏から見た梅を三つ、互いに向けて置きます。丸い花びら五枚、白いがく、短く曲がった柄で、一つの梅を作ります。 | Three back-view plums turn towards one another. Five rounded petals, a white calyx and a short curved stalk make each flower. |
-| `mitsu-yose-ura-ume` source, place | 右頁、四段目、右から二列目「三ッよせうら梅」 | right page, fourth row, second column from the right: 三ッよせうら梅 |
+| `mitsu-yose-kage-ume` name | 三つ寄せ陰梅 (みつよせかげうめ) | Three gathered outlined plums |
+| `mitsu-yose-kage-ume` construction | 裏から見た梅を三つ、互いに向けて置きます。丸い花びら五枚、白いがく、短く曲がった柄で、一つの梅を作ります。 | Three back-view plums turn towards one another. Five rounded petals, a white calyx and a short curved stalk make each flower. |
+| `mitsu-yose-kage-ume` source, place | 右頁、四段目、右から二列目「三ツよせかげ梅」 | right page, fourth row, second column from the right: 三ツよせかげ梅 |
 | `mitsumori-ume` name | 三つ盛り梅 (みつもりうめ) | Three clustered plum blossoms |
 | `mitsumori-ume` construction | 三つの梅を、どれも上向きのまま三角形の頂点に置きます。梅は一つずつ、上に三つの丸いふくらみ、下に二枚の小さな花びらを置き、細い白いしべを扇状に九本広げます。 | Three upright plums stand on a triangle. Each has a crown of three rounded lobes, two smaller petals below, and nine white rays that open like a fan. |
 | `mitsumori-ume` source, place | 左頁、四段目、右から四列目「三ッ盛むめ」 | left page, fourth row, fourth column from the right: 三ッ盛むめ |
@@ -134,10 +134,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `youken-umebachi` construction | 小さな丸い中心のまわりに、円の花びらを五枚置き、それぞれの手前に短い柄を引きます。柄と柄の間には短い剣を一つずつ置きます。 | Five circular petals have short ruled stalks beside a small central disc. Five short swords alternate with the stalks, within the spaces between the petal circles. |
 | `youken-umebachi` note | 円の花びらを72度ずつ回して置きます。剣は先を短くとがらせ、柄の両端には細い白を残します。 | Set the petal circles at 72° intervals. Give the swords their short points and keep white lines at the ends of the stalks. |
 | `youken-umebachi` source, place | 左頁、三段目、右から一列目「やうけんむめばち」 | left page, third row, first column from the right: やうけんむめばち |
-| `tsutsumi-ume` name | 包み梅 (つつみうめ) | Plum blossoms with folded wrapping |
-| `tsutsumi-ume` construction | 斜めの包みの縁を定規で引き、墨で塗った折り面の間に白い線を残します。横見の花六つと蕾二つを置き、包みと重なるところに白いすき間を残します。花の中の雄しべの間も白を残します。 | Rule the edges of the slanted wrapping and leave white lines between its solid folds. Fit six side-view flowers and two buds against white seams where they cross the paper. Leave paper between the stamens in the cups. |
-| `tsutsumi-ume` note | 紋帳の名前に読みきれない字があるため、包みを手がかりに名を付けました。包みの面を分けて墨を入れ、折り目と枝に沿って白を残します。原図の細かな雄しべは見える太さの白い切れ目にまとめました。 | The caption is partly legible and the catalogue title describes the wrapping. The folded paper is inked in separate panels, with white cuts along the creases and at the branches. The smallest stamen marks in the print are combined into visible gaps. |
-| `tsutsumi-ume` source, place | 右頁、二段目、右から三列目「□つゝみむめ」 | right page, second row, third column from the right: □つゝみむめ |
+| `kozutsumi-ume` name | 香包み梅 (こうづつみうめ) | Incense-wrapper plum |
+| `kozutsumi-ume` construction | 斜めの包みの縁を定規で引き、墨で塗った折り面の間に白い線を残します。横見の花六つと蕾二つを置き、包みと重なるところに白いすき間を残します。花の中の雄しべの間も白を残します。 | Rule the edges of the slanted wrapping and leave white lines between its solid folds. Fit six side-view flowers and two buds against white seams where they cross the paper. Leave paper between the stamens in the cups. |
+| `kozutsumi-ume` note | 包みの面を分けて墨を入れ、折り目と枝に沿って白を残します。原図の細かな雄しべは見える太さの白い切れ目にまとめました。 | The folded paper is inked in separate panels, with white cuts along the creases and at the branches. The smallest stamen marks in the print are combined into visible gaps. |
+| `kozutsumi-ume` source, place | 右頁、二段目、右から三列目「かうつゝみむめ」 | right page, second row, third column from the right: かうつゝみむめ |
 | `kaga-umebachi` name | 加賀梅鉢 (かがうめばち) | Kaga plum bowl |
 | `kaga-umebachi` construction | 同じ大きさの円を五つ、中心のまわりの円の上に並べます。中央に円を置き、そのまわりに、外へ向かって広がる短い台形を十個並べます。そのうち、花びらの間に向く五つは、ほかの五つより長くします。 | Five equal discs on a circle round the centre, and in the middle a disc with ten short blocks round it that widen outwards, the five that point between the petals the longer. |
 | `kaga-umebachi` source, place | 左頁、二段目、右から二列目「加賀むめばち」 | left page, second row, second column from the right: 加賀むめばち |

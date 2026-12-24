@@ -63,9 +63,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kaburo-yae-giku` name | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
 | `kaburo-yae-giku` construction | 中心を中央より上にとり、先で交わる二つの弧で花弁をとがらせます。下の花弁を長くとり、その間から見える二重目との境に細い白いすき間をあけます。 | Set the hub above the middle and draw pointed petals with two arcs meeting at each tip. Lengthen the lower petals and leave thin paper divisions where the second row shows between them. |
 | `kaburo-yae-giku` source, place | 左頁、三段目、右から二列目「かふろ八重きく」 | left page, third row, second column from the right: かふろ八重きく |
-| `kiku-no-eda` name | 菊の枝 (きくのえだ) | Chrysanthemum branch |
-| `kiku-no-eda` construction | 先細りの枝に葉脈のある六枚の葉を付け、丸い花びらで囲んだ楕円形の花芯を上に置きます。 | Six veined leaves grow on a tapering branch below a flower of rounded petals around an oval seed head. |
-| `kiku-no-eda` source, place | 右頁、一段目、右から二列目「きくの枝」 | right page, first row, second column from the right: きくの枝 |
+| `kiku-no-orieda` name | 菊の折り枝 (きくのおりえだ) | Broken-off chrysanthemum branch |
+| `kiku-no-orieda` construction | 先細りの枝に葉脈のある六枚の葉を付け、丸い花びらで囲んだ楕円形の花芯を上に置きます。 | Six veined leaves grow on a tapering branch below a flower of rounded petals around an oval seed head. |
+| `kiku-no-orieda` source, place | 右頁、一段目、右から二列目「きくの折枝」 | right page, first row, second column from the right: きくの折枝 |
 | `kyo-giku` name | 京菊 (きょうぎく) | Kyoto chrysanthemum |
 | `kyo-giku` construction | 左右一対ずつの葉の間に二十四枚の花びらを広げます。上の葉の間は曲がった帯で閉じ、柄は二枚の小葉を添えた下の台につなぎます。 | Twenty-four petals spread between pairs of leaves. A curved band closes the space between the upper leaves, and the stalk meets a low foot with two small blades. |
 | `kyo-giku` source, place | 右頁、一段目、右から三列目「きやうきく」 | right page, first row, third column from the right: きやうきく |

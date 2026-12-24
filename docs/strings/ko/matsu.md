@@ -8,10 +8,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `matsu` description | 이 계통의 기본 무늬는 ‘소나무 하나’입니다. 소재는 나무입니다. | この系統の基本の紋は「一つ松」です。題材は木です。 | The base crest of this family is “One pine”. Motifs: Tree. |
 | `hitotsu-matsu` name | 소나무 하나 | 一つ松 (ひとつまつ) | One pine |
 | `maru-ni-sangai-matsu` name | 원 안의 삼층 소나무 | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
-| `mitsu-kuromatsu` name | 곰솔 셋 | 三つ黒松 (みつくろまつ) | Three black pines |
+| `mitsu-karamatsu` name | 낙엽송 셋 | 三つ唐松 (みつからまつ) | Three larches |
 | `mitsu-matsuba` name | 굽은 솔잎 셋 | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba-matsukasa` name | 솔잎 셋과 솔방울 | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
-| `mitsu-wari-kuro-matsu` name | 삼등분한 곰솔 | 三つ割り黒松 (みつわりくろまつ) | Three divided black pines |
+| `mitsu-wari-karamatsu` name | 삼등분한 낙엽송 | 三つ割り唐松 (みつわりからまつ) | Three-part larch |
 | `mitsuwari-wakamatsu` name | 삼등분한 어린 소나무 | 三つ割り若松 (みつわりわかまつ) | Three divided young pines |
 | `mitsuyose-matsuba` name | 모은 솔잎 셋 | 三つ寄せ松葉 (みつよせまつば) | Three clustered pine needles |
 | `rokkaku-matsuba` name | 육각 솔잎 | 六角松葉 (ろっかくまつば) | Hexagonal pine needles |
@@ -21,7 +21,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `matsuba-guruma` name | 솔잎 수레바퀴 | 松葉車 (まつばぐるま) | Pine-needle wheel |
 | `maru-ni-hitotsu-matsu` name | 원 안의 소나무 하나 | 丸に一つ松 (まるにひとつまつ) | One pine in a circle |
 | `korin-sangai-matsu` name | 고린 삼층 소나무 | 光琳三階松 (こうりんさんがいまつ) | Kōrin three-tiered pine |
-| `kuro-matsu` name | 곰솔 | 黒松 (くろまつ) | Black pine |
+| `kushi-matsu` name | 빗 소나무 | 櫛松 (くしまつ) | Comb pine |
 | `maru-ni-hitotsu-matsuba` name | 원 안의 솔잎 하나 | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
 | `sangai-matsu` name | 삼층 소나무 | 三階松 (さんがいまつ) | Three-tiered pine |
 | `daki-wakamatsu` name | 감싸 안은 어린 소나무 | 抱き若松 (だきわかまつ) | Embracing young pines |

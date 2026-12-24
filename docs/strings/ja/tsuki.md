@@ -19,7 +19,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsuki-hoshi` family | 千葉 (ちば) | Chiba |
 | `tsuki-hoshi` family source | 遠藤（遠藤宗家の但馬守を名乗った系統） — 遠藤宗家「由緒」 | Endo (Tajima-no-kami branch of the Endō head house) — Endō head house, family history |
 | `tsuki-hoshi` family source | 千葉（下総の千葉氏。妙見信仰） — 千葉市「千葉氏入門Q&A」 | Chiba (Chiba clan of Shimōsa, Myōken worship) — Chiba City, Chiba clan Q&A |
-| `tsuki-ni-nanatsu-boshi` name | 月に七つ星 (つきにななつぼし) | Crescent with seven linked stars |
-| `tsuki-ni-nanatsu-boshi` construction | 二つの円から三日月を作り、同じ大きさの星を七つ打って直線で結びます。右上の星に四角い飾りを下げます。 | Strike the crescent from two circles, then join seven equal star discs with ruled links. A four-sided pendant hangs at the upper right. |
-| `tsuki-ni-nanatsu-boshi` note | 読みきれない名前は、索引に写された字に従い、七つの星にちなむ名を付けました。月の先端と小さな飾りは原図に従います。 | The partially legible caption is recorded as printed in the index. The title describes the seven stars. The taper and the small pendant follow the cell. |
-| `tsuki-ni-nanatsu-boshi` source, place | 右頁、二段目、右から三列目「月ニ□ぐん星」 | right page, second row, third column from the right: 月ニ□ぐん星 |
+| `tsuki-ni-hagunsei` name | 月に破軍星 (つきにはぐんせい) | Crescent moon and the Big Dipper |
+| `tsuki-ni-hagunsei` construction | 二つの円から三日月を作り、同じ大きさの星を七つ打って直線で結びます。右上の星に四角い飾りを下げます。 | Strike the crescent from two circles, then join seven equal star discs with ruled links. A four-sided pendant hangs at the upper right. |
+| `tsuki-ni-hagunsei` source, place | 右頁、二段目、右から三列目「月にはぐん星」 | right page, second row, third column from the right: 月にはぐん星 |

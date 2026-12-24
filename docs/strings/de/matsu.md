@@ -8,10 +8,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `matsu` description | Die Grundform dieser Familie ist „Eine Kiefer“. Motive: Baum. | この系統の基本の紋は「一つ松」です。題材は木です。 | The base crest of this family is “One pine”. Motifs: Tree. |
 | `hitotsu-matsu` name | Eine Kiefer | 一つ松 (ひとつまつ) | One pine |
 | `maru-ni-sangai-matsu` name | Dreistufige Kiefer im Kreis | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
-| `mitsu-kuromatsu` name | Drei Schwarzkiefern | 三つ黒松 (みつくろまつ) | Three black pines |
+| `mitsu-karamatsu` name | Drei Lärchen | 三つ唐松 (みつからまつ) | Three larches |
 | `mitsu-matsuba` name | Drei gebogene Kiefernnadeln | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba-matsukasa` name | Drei Kiefernnadeln und Zapfen | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
-| `mitsu-wari-kuro-matsu` name | Drei geteilte Schwarzkiefern | 三つ割り黒松 (みつわりくろまつ) | Three divided black pines |
+| `mitsu-wari-karamatsu` name | Dreigeteilte Lärche | 三つ割り唐松 (みつわりからまつ) | Three-part larch |
 | `mitsuwari-wakamatsu` name | Drei geteilte junge Kiefern | 三つ割り若松 (みつわりわかまつ) | Three divided young pines |
 | `mitsuyose-matsuba` name | Drei gehäufte Kiefernnadeln | 三つ寄せ松葉 (みつよせまつば) | Three clustered pine needles |
 | `rokkaku-matsuba` name | Sechseckige Kiefernnadeln | 六角松葉 (ろっかくまつば) | Hexagonal pine needles |
@@ -21,7 +21,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `matsuba-guruma` name | Kiefernnadelrad | 松葉車 (まつばぐるま) | Pine-needle wheel |
 | `maru-ni-hitotsu-matsu` name | Eine Kiefer im Kreis | 丸に一つ松 (まるにひとつまつ) | One pine in a circle |
 | `korin-sangai-matsu` name | Dreistufige Kōrin-Kiefer | 光琳三階松 (こうりんさんがいまつ) | Kōrin three-tiered pine |
-| `kuro-matsu` name | Schwarzkiefer | 黒松 (くろまつ) | Black pine |
+| `kushi-matsu` name | Kamm-Kiefer | 櫛松 (くしまつ) | Comb pine |
 | `maru-ni-hitotsu-matsuba` name | Eine Kiefernnadel im Kreis | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
 | `sangai-matsu` name | Dreistufige Kiefer | 三階松 (さんがいまつ) | Three-tiered pine |
 | `daki-wakamatsu` name | Sich umarmende junge Kiefern | 抱き若松 (だきわかまつ) | Embracing young pines |

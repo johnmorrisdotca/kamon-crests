@@ -24,6 +24,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kamei-zasa` name | Bambú enano de los Kamei | 亀井笹 (かめいざさ) | Kamei bamboo grass |
 | `maru-ni-kiri-take-zasa` name | Bambú cortado y bambú enano en un círculo | 丸に切竹笹 (まるにきりたけざさ) | Cut bamboo and bamboo grass in a circle |
 | `uesugi-zasa` name | Bambú enano de los Uesugi | 上杉笹 (うえすぎざさ) | Uesugi bamboo grass |
-| `yonezu-zasa` name | Bambú enano de los Yonezu | 米津笹 (よねづざさ) | Yonezu bamboo grass |
+| `yonezawa-zasa` name | Bambú enano de Yonezawa | 米沢笹 (よねざわざさ) | Yonezawa bamboo grass |
 | `yoshida-zasa` name | Bambú enano de los Yoshida | 吉田笹 (よしだざさ) | Yoshida bamboo grass |
 | `kiri-take-zasa` name | Bambú cortado y bambú enano | 切竹笹 (きりたけざさ) | Cut bamboo and bamboo grass |

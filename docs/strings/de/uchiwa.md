@@ -10,7 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ha-uchiwa` name | Federfächer | 羽団扇 (はうちわ) | Feather fan |
 | `hitotsu-kara-uchiwa` name | Ein chinesischer Rundfächer | 一つ唐団扇 (ひとつからうちわ) | One Chinese round fan |
 | `kuwana-uchiwa` name | Kuwana-Rundfächer | 桑名団扇 (くわなうちわ) | Kuwana round fan |
-| `shuro-uchiwa` name | Palmblattfächer | 棕櫚団扇 (しゅろうちわ) | Palm-leaf fan |
+| `takanoha-uchiwa` name | Fächer aus Habichtsfedern | 鷹の羽団扇 (たかのはうちわ) | Hawk-feather fan |
 | `teasobi-uchiwa` name | Spiel-Rundfächer | 手遊び団扇 (てあそびうちわ) | Hand-play round fan |
 | `tsuru-uchiwa` name | Rundfächer mit Blattranke | 蔓団扇 (つるうちわ) | Round fan with a leafy vine |
 | `hosowa-ni-nihon-uchiwa` name | Zwei Rundfächer im dünnen Ring | 細輪に二本団扇 (ほそわににほんうちわ) | Two round fans in a thin ring |

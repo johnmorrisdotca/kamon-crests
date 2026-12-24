@@ -15,12 +15,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `igeta` family source | 永井 — 『日本紋章学』（1926年）610コマ | Nagai — Japanese Heraldry (1926), frame 610 |
 | `igeta` used by | 住友グループ | Sumitomo Group |
 | `igeta` used by, note | 住友の商標は井桁（井戸の木枠のような菱形の格子）で、1590年に蘇我理右衛門が京都で始めた銅の商いに用いたのが最初です。1913年に住友独自の比率で描き直したものが現在のマークです。 | The Sumitomo trademark is an igeta, a diamond-shaped grid like a well's wooden frame, first used for Riemon Soga's Kyoto copper business in 1590; in 1913 Sumitomo drew its own version with proportions of its own, which is the mark in use. |
+| `futo-igeta` name | 太井桁 (ふといげた) | Thick well frame |
+| `futo-igeta` construction | 斜めの帯を二組交差させ、中央の菱のまわりで交互に上と下を通します。外側の各帯に短い折り返しを添えます。 | Cross two pairs of sloping bands. Let the bands alternate over and under around the central lozenge. Place a short folded return beside each outer run. |
+| `futo-igeta` source, place | 右頁、三段目、右から三列目「太いげた」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, third column from the right: 太いげた (measured, and drawn with compass and ruler) |
 | `musubi-igeta` name | 結び井桁 (むすびいげた) | Knotted well frame |
 | `musubi-igeta` construction | 隅立ての四角の四辺を引き、それぞれを角の先までのばします。角の先で二本の辺は小さな円に沿って外へ曲がり、少し開きながら進み、半円で閉じて、同じしずく形の輪を四つ作ります。どの角でも、右上がりの辺が上を通り、その両側に細い白いすき間を残します。 | Rule the four sides of a square on its corners and run each on past its corners. Past each corner the two sides bend outward through a small circle, open a little and close round a half circle, so the cord makes four equal teardrop loops. At each corner the side that rises to the right passes over, with a narrow white gap on both sides of it. |
 | `musubi-igeta` source, place | 右頁、二段目、右から三列目「むすびいげた」（寸法を測り、コンパスと定規で描いたもの） | right page, second row, third column from the right: むすびいげた (measured, and drawn with compass and ruler) |
-| `ori-igeta` name | 折り井桁 (おりいげた) | Folded well frame |
-| `ori-igeta` construction | 斜めの帯を二組交差させ、中央の菱のまわりで交互に上と下を通します。外側の各帯に短い折り返しを添えます。 | Cross two pairs of sloping bands. Let the bands alternate over and under around the central lozenge. Place a short folded return beside each outer run. |
-| `ori-igeta` source, place | 右頁、三段目、右から三列目「折いげた」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, third column from the right: 折いげた (measured, and drawn with compass and ruler) |
 | `mitsu-igeta` name | 三つ井桁 (みついげた) | Three well frames |
 | `mitsu-igeta` construction | 三つの開いた井桁で等角図の一つの角を分け合います。三つの面で材が交わり、その外に短い端が出ます。 | Three open well frames share the corner of an isometric figure. Their straight rails overlap in three planes, with short ends extending past the crossings. |
 | `mitsu-igeta` source, place | 右頁、二段目、右から四列目「三ッいげた」 | right page, second row, fourth column from the right: 三ッいげた |

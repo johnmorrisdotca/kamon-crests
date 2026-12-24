@@ -10,12 +10,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chuwa-ni-wari-kikko` name | 중간 고리 안의 나눈 귀갑 | 中輪に割り亀甲 (ちゅうわにわりきっこう) | Split tortoise shell in a medium ring |
 | `kikko-hanabishi` name | 귀갑 안의 둥근 꽃마름모 | 亀甲花菱 (きっこうはなびし) | Flower lozenge in a roundel and tortoise shell |
 | `sorikata-kikko-kuzushi` name | 휘어서 열린 귀갑 | 反り形亀甲崩し (そりかたきっこうくずし) | Open curved tortoise shell |
-| `uneri-kikko` name | 굽이치는 귀갑 | うねり亀甲 (うねりきっこう) | Winding tortoise shell |
+| `kanawa-kikko` name | 쇠고리 귀갑 | 金輪亀甲 (かなわきっこう) | Metal-ring tortoise shell |
+| `mutsu-musubi-kikko` name | 여섯 매듭 귀갑 | 六つ結び亀甲 (むつむすびきっこう) | Six knotted tortoise shells |
 | `bishamon-kikko` name | 비샤몬 귀갑 | 毘沙門亀甲 (びしゃもんきっこう) | Bishamon tortoise shell |
 | `mitsu-kikko-kuzushi` name | 열린 귀갑 셋 | 三つ亀甲崩し (みつきっこうくずし) | Three open tortoise shells |
 | `mitsumori-kikko` name | 모아 놓은 귀갑 셋 | 三つ盛り亀甲 (みつもりきっこう) | Three hexagons |
 | `mitsuyori-kikko-mochi` name | 둥근 구멍을 둔 귀갑 셋 | 三つ寄り亀甲持ち (みつよりきっこうもち) | Three gathered tortoise shells with round openings |
-| `ore-no-mitsu-kumi-kikko` name | 꺾어 맞물린 귀갑 셋 | 折れの三つ組亀甲 (おれのみつくみきっこう) | Bent three interlocked tortoise shells |
+| `oboro-mitsu-gumi-kikko` name | 흐릿한 세 겹 얽은 귀갑 | 朧三つ組み亀甲 (おぼろみつぐみきっこう) | Hazy three interlaced tortoise shells |
 | `hako-kikko` name | 상자 모양 귀갑 | 箱亀甲 (はこきっこう) | Box tortoise shell |
 | `itowa-ni-kikko-kuzushi` name | 실 고리 안의 변형 귀갑 | 糸輪に亀甲崩し (いとわにきっこうくずし) | Stylised tortoise shell in a thread ring |
 | `mitsuwari-kumiawase-kikko` name | 삼등분해 맞물린 귀갑 | 三つ割り組合せ亀甲 (みつわりくみあわせきっこう) | Three-way split joined tortoise shells |

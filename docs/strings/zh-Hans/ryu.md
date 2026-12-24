@@ -12,4 +12,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ryo-mitsu-ken-ni-ichi-no-ji` name | 三把龙剑与横条 | 竜三つ剣に一の字 (りょうみつけんにいちのじ) | Three dragon swords and a bar |
 | `ryo-mitsu-uroko` name | 三片龙鳞 | 竜三つ鱗 (りょうみつうろこ) | Three dragon scales |
 | `ryo-mitsu-uroko` description | 三片形状相同的鳞。 | 同じ形の鱗です。 | Three matching scale crowns. |
+| `ryu-no-tsume` name | 龙爪 | 龍の爪 (りゅうのつめ) | Dragon's claws |
 | `irechigai-amaryo` name | 交缠雨龙 | 入れ違い雨竜 (いれちがいあまりょう) | Interlocked rain dragons |

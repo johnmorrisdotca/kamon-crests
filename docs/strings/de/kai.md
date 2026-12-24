@@ -9,7 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-hamaguri` name | Drei Venusmuscheln | 三つ蛤 (みつはまぐり) | Three clams |
 | `maru-ni-futatsu-hamaguri` name | Zwei Venusmuscheln im Kreis | 丸に二つ蛤 (まるにふたつはまぐり) | Two clams in a circle |
 | `maru-ni-mitsu-hamaguri` name | Drei Venusmuscheln im Kreis | 丸に三つ蛤 (まるにみつはまぐり) | Three clams in a circle |
-| `mitsu-kumiawase-itayagai` name | Drei verbundene Kammmuscheln | 三つ組合せ板屋貝 (みつくみあわせいたやがい) | Three scallop shells joined together |
+| `mitsu-kashira-awase-itayagai` name | Drei Kammmuscheln mit den Köpfen zusammen | 三つ頭合わせ板屋貝 (みつかしらあわせいたやがい) | Three scallop shells, heads together |
 | `kabuto-gai` name | Helmschnecke | 兜貝 (かぶとがい) | Helmet shell |
 | `itayagai` name | Kammmuschelschale | 板屋貝 (いたやがい) | Scallop shell |
 | `mukai-itayagai` name | Einander zugewandte Kammmuscheln | 向かい板屋貝 (むかいいたやがい) | Facing scallop shells |

@@ -10,7 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `dai-hishi` name | Rombo con muescas | だい菱 (だいひし) | Notched lozenge |
 | `i-no-ji-bishi` name | Rombo del carácter イ | イの字菱 (いのじびし) | Lozenge of the character イ |
 | `kage-matsukawa-bishi` name | Rombo de corteza de pino en contorno | 陰松皮菱 (かげまつかわびし) | Pine-bark lozenge in outline |
-| `sandan-matsukawa-bishi` name | Rombo de corteza de pino de tres niveles | 三段松皮菱 (さんだんまつかわびし) | Three-tier pine-bark lozenge |
+| `mizoguchi-bishi` name | Rombo de Mizoguchi | 溝口菱 (みぞぐちびし) | Mizoguchi lozenge |
 | `matsukawa-bishi` name | Rombo de corteza de pino | 松皮菱 (まつかわびし) | Pine-bark lozenge |
 | `mitsu-matsukawa-bishi-solid` name | Tres rombos de corteza de pino que forman un cubo | 三つ松皮菱（立体） (みつまつかわびし) | Three pine-bark lozenges in a cube |
 | `uke-bishi` name | Rombo en cuatro ganchos | うけ菱 (うけびし) | Lozenge in four hooks |
@@ -32,4 +32,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-ishi` name | Cinco piedras | 五つ石 (いつついし) | Five stones |
 | `tsunagi-bishi` name | Rombos enlazados | 繋ぎ菱 (つなぎびし) | Linked lozenges |
 | `itowa-ni-mitsu-sangai-bishi` name | Tres rombos de tres niveles plegados en un aro de hilo | 糸輪に三つ三階菱 (いとわにみつさんがいびし) | Three folded three-tier lozenges in a thread ring |
-| `saizuchi-bishi` name | Rombo de mazo con flor | 才槌菱 (さいづちびし) | Mallet lozenge with a flower |
+| `saiwai-bishi` name | Rombo de la buena fortuna | 幸菱 (さいわいびし) | Good-fortune lozenge |

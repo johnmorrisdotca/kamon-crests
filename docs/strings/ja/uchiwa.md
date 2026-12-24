@@ -18,9 +18,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kuwana-uchiwa` name | 桑名団扇 (くわなうちわ) | Kuwana round fan |
 | `kuwana-uchiwa` construction | 白い内縁のある二つの面を打ち、その間に柄を引きます。一方から松葉のある松を五つ抜き、もう一方から一本の枝に付く細い葉の束を五つ抜きます。 | Strike two inked faces with pale inset rims and rule the handle between them. Cut out five needled pines and five veined sprays rooted in one branch. |
 | `kuwana-uchiwa` source, place | 左頁、二段目、右から四列目「桑名うちは」 | left page, second row, fourth column from the right: 桑名うちは |
-| `shuro-uchiwa` name | 棕櫚団扇 (しゅろうちわ) | Palm-leaf fan |
-| `shuro-uchiwa` construction | 中央の一枚を真上に置き、折り目のある棕櫚の葉を左右に広げます。葉先を丸くし、白い中肋と三つのV字の折り目を入れます。柄には小さな巻きを二つ置きます。 | Pleated palm blades spread in pairs around the upright one. Each blade has a rounded tip, a white midrib and three V-shaped pleats. The handle has two small scrolls. |
-| `shuro-uchiwa` source, place | 右頁、一段目、右から二列目「棕櫚うちは」（「しゅろ」の振り仮名） | right page, first row, second column from the right: 棕櫚うちは, with しゅろ beside the kanji |
+| `takanoha-uchiwa` name | 鷹の羽団扇 (たかのはうちわ) | Hawk-feather fan |
+| `takanoha-uchiwa` construction | 中央の羽を真上に置き、鷹の羽を左右に広げます。羽の先を丸くし、白い軸と三つのV字の模様を入れます。柄には小さな巻きを二つ置きます。 | Hawk feathers spread in pairs around the upright one. Each feather has a rounded tip, a white shaft and three V-shaped marks. The handle has two small scrolls. |
+| `takanoha-uchiwa` source, place | 右頁、一段目、右から二列目「鷹はうちハ」 | right page, first row, second column from the right: 鷹はうちハ |
 | `teasobi-uchiwa` name | 手遊び団扇 (てあそびうちわ) | Hand-play round fan |
 | `teasobi-uchiwa` construction | まっすぐな骨のある丸い団扇に、くびれた柄と垂らした紐を付けます。二つの紐の端にそれぞれ小さな房を置きます。 | A round fan with ruled slats has a shaped handle and hanging cords. A small tassel ends each of the two cord paths. |
 | `teasobi-uchiwa` source, place | 右頁、二段目、右から三列目「手あそびうちは」 | right page, second row, third column from the right: 手あそびうちは |

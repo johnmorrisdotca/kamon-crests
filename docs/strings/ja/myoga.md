@@ -45,10 +45,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-yose-myoga` construction | 三本の茗荷が丸い中心に集まります。幅広い葉が二枚ずつ、中心からひだのある先へ伸びます。 | Three leafy shoots gather at a round centre. Broad paired scales lead out from the disc toward frilled ends. |
 | `mitsu-yose-myoga` note | 上の茗荷を120度ずつ回し、中心を真円にします。とがった葉の切れ込みを残します。 | Turn the upper shoot by equal thirds and give the hub a true circle. Keep the cuts on the pointed bracts. |
 | `mitsu-yose-myoga` source, place | 右頁、四段目、右から四列目「三ッよせめうが」 | right page, fourth row, fourth column from the right: 三ッよせめうが |
-| `musubi-mitsu-myoga` name | 結び三つ茗荷 (むすびみつみょうが) | Knotted three myoga |
-| `musubi-mitsu-myoga` construction | 幅広く曲がった茗荷を三つ置き、小さくあいた中心を囲みます。その間と後ろに小さなとがった葉を詰めます。 | Three broad curling shoots turn toward a small open middle. Smaller pointed scales crowd between and behind them. |
-| `musubi-mitsu-myoga` note | 三つの茗荷を120度ずつ回します。曲がった先の間にできる小さなすき間は白く残します。 | Use equal thirds for the three curling shoots. The small openings between their ends stay white. |
-| `musubi-mitsu-myoga` source, place | 右頁、一段目、右から四列目「むすび三ッめうが」 | right page, first row, fourth column from the right: むすび三ッめうが |
+| `muko-mitsu-myoga` name | 向こう三つ茗荷 (むこうみつみょうが) | Three facing ginger buds |
+| `muko-mitsu-myoga` construction | 幅広く曲がった茗荷を三つ置き、小さくあいた中心を囲みます。その間と後ろに小さなとがった葉を詰めます。 | Three broad curling shoots turn toward a small open middle. Smaller pointed scales crowd between and behind them. |
+| `muko-mitsu-myoga` note | 三つの茗荷を120度ずつ回します。曲がった先の間にできる小さなすき間は白く残します。 | Use equal thirds for the three curling shoots. The small openings between their ends stay white. |
+| `muko-mitsu-myoga` source, place | 右頁、一段目、右から四列目「むかふ三ツめうが」 | right page, first row, fourth column from the right: むかふ三ツめうが |
 | `myoga-tomoe` name | 茗荷巴 (みょうがどもえ) | Myoga whirl |
 | `myoga-tomoe` construction | 曲がった茗荷を三つ回して丸い巴を作ります。丸い先の間にはとがった葉が並びます。 | Three curling shoots form a round whirl. Pointed scales fill the spaces between their rounded inner ends. |
 | `myoga-tomoe` note | 一つの部分を120度ずつ回し、葉の細い白を残します。三つの部分が合う外側の曲線を整えました。 | Turn one sector by equal thirds and keep its fine white veins. Smooth the outer curve where the three places meet. |

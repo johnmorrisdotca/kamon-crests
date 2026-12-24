@@ -20,5 +20,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-tachibana` name | 원 안의 다치바나 귤 | 丸に橘 (まるにたちばな) | Tachibana orange in a circle |
 | `itowa-ni-tachibana` name | 실 고리 안의 다치바나 | 糸輪に橘 (いとわにたちばな) | Tachibana in a thin ring |
 | `daki-tachibana` name | 감싸 안은 다치바나 | 抱き橘 (だきたちばな) | Embracing tachibana |
-| `musubi-tachibana` name | 매듭 다치바나 | 結び橘 (むすびたちばな) | Knotted tachibana |
+| `mukai-tachibana` name | 마주 보는 귤 | 向かい橘 (むかいたちばな) | Facing mandarin oranges |
 | `hikone-tachibana` name | 히코네 다치바나 | 彦根橘 (ひこねたちばな) | Hikone tachibana |

@@ -7,16 +7,16 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ogi` | Éventail pliant | 扇 (おうぎ) | Folding fan |
 | family `ogi` description | Forme de base de cette famille : Éventail ouvert. Motifs : Objet. | この系統の基本の紋は「扇」です。題材は物です。 | The base crest of this family is “Open fan”. Motifs: Object. |
 | `ogi` name | Éventail ouvert | 扇 (おうぎ) | Open fan |
+| `fusa-ogi` name | Éventail à glands | 房扇 (ふさおうぎ) | Tasselled fan |
+| `gangi-hi-ogi` name | Éventail de cyprès à degrés | 雁木檜扇 (がんぎひおうぎ) | Stepped cypress fan |
 | `gangi-ogi` name | Éventail pliant en gradins | 雁木扇 (がんぎおうぎ) | Stepped folding fan |
-| `genji-hi-ogi` name | Éventail de cyprès des Genji | 源氏檜扇 (げんじひおうぎ) | Genji cypress fan |
 | `gohonbone-ogi` name | Éventail à cinq brins | 五本骨扇 (ごほんぼねおうぎ) | Five-rib fan |
 | `hako-ogi` name | Éventail pliant sur un coffret | 筥扇 (はこおうぎ) | Folding fan on a casket |
 | `hiraki-sue-ogi` name | Éventail pliant ouvert à bord en gradins | 開き末扇 (ひらきすえおうぎ) | Open folding fan with a stepped edge |
 | `niwa-ogi` name | Éventail pliant des Niwa | 丹羽扇 (にわおうぎ) | Niwa folding fan |
-| `nusa-ogi` name | Éventail pliant à franges pendantes | 幣扇 (ぬさおうぎ) | Folding fan with trailing tassels |
 | `ogi-cho` name | Papillon d’éventail | 扇蝶 (おうぎちょう) | Fan butterfly |
 | `mitsu-hi-ogi` name | Trois éventails de cyprès | 三つ檜扇 (みつひおうぎ) | Three cypress fans |
-| `mitsu-kumiawase-ogi` name | Trois éventails pliants assemblés | 三つ組合せ扇 (みつくみあわせおうぎ) | Three folding fans joined together |
+| `mitsu-shiri-awase-ogi` name | Trois éventails, poignées réunies | 三つ尻合わせ扇 (みつしりあわせおうぎ) | Three fans, handles together |
 | `itsutsu-chukei-ogi` name | Cinq éventails entrouverts | 五つ中啓扇 (いつつちゅうけいおうぎ) | Five half-open fans |
 | `itsutsu-ogi` name | Cinq éventails | 五つ扇 (いつつおうぎ) | Five fans |
 | `mutsu-ogi` name | Six éventails | 六つ扇 (むつおうぎ) | Six fans |
@@ -32,7 +32,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-suehiro` name | Trois éventails suehiro | 三つ末広 (みつすえひろ) | Three suehiro fans |
 | `sanbon-chigai-ogi` name | Trois éventails pliants croisés | 三本違い扇 (さんぼんちがいおうぎ) | Three crossed folding fans |
 | `igeta-ogi` name | Éventails pliants dans un cadre de puits | 井桁扇 (いげたおうぎ) | Folding fans in a well frame |
-| `akita-hana-ogi` name | Éventail fleuri d’Akita | 秋田花扇 (あきたはなおうぎ) | Akita flower fan |
+| `akita-hi-ogi` name | Éventail en cyprès d’Akita | 秋田檜扇 (あきたひおうぎ) | Akita cypress fan |
 | `hinomaru-ogi` name | Éventail au disque solaire | 日の丸扇 (ひのまるおうぎ) | Sun-disc fan |
 | `maru-ni-hinomaru-ogi` name | Éventail au disque solaire dans un cercle | 丸に日の丸扇 (まるにひのまるおうぎ) | Sun-disc fan in a circle |
 | `yashima-ogi` name | Éventail de Yashima | 八島扇 (やしまおうぎ) | Yashima fan |

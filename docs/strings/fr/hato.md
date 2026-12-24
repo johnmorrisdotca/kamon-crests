@@ -12,4 +12,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hato-no-maru` name | Colombe en rond | 鳩の丸 (はとのまる) | Dove roundel |
 | `maru-ni-tsue-bato` name | Colombe sur un bâton dans un cercle | 丸に杖鳩 (まるにつえばと) | Dove on a staff in a ring |
 | `inari-bato` name | Colombe d’Inari | 稲荷鳩 (いなりばと) | Inari dove |
-| `komochi-sanwa-bato` name | Trois colombes, parent et petits | 子持ち三羽鳩 (こもちさんわばと) | Three doves with young |
+| `kobato-sanba-bato` name | Trois jeunes colombes | 子鳩三羽鳩 (こばとさんばばと) | Three young doves |

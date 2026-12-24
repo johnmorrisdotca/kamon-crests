@@ -11,6 +11,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kan-bishi` name | 环形菱形 | 環菱 (かんびし) | Lozenge of curled bands |
 | `itsutsu-kan` name | 五个环 | 五つ環 (いつつかん) | Five curled bands |
 | `mutsu-kan` name | 六个环 | 六つ環 (むつかん) | Six curled bands |
-| `kan-wa-tsunagi` name | 相连的环 | 環輪つなぎ (かんわつなぎ) | Linked curled bands |
 | `yotsu-kara-kan-bishi` name | 四个唐环组成的菱形 | 四つ唐環菱 (よつからかんびし) | Lozenge of four Kara bands |
 | `ireko-kan-izutsu` name | 套环井筒 | 入れ子環井筒 (いれこかんいづつ) | Well curb in nested rings |

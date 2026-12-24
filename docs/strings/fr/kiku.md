@@ -25,7 +25,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hatsuki-kiku-bishi` name | Losange de chrysanthème avec feuilles | 葉付き菊菱 (はつききくびし) | Chrysanthemum lozenge with leaves |
 | `hatsuki-kyo-giku` name | Chrysanthème de Kyoto avec feuilles | 葉付き京菊 (はつききょうぎく) | Kyoto chrysanthemum with leaves |
 | `kaburo-yae-giku` name | Chrysanthème à pétales superposés et retombants | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
-| `kiku-no-eda` name | Rameau de chrysanthème | 菊の枝 (きくのえだ) | Chrysanthemum branch |
+| `kiku-no-orieda` name | Rameau coupé de chrysanthème | 菊の折り枝 (きくのおりえだ) | Broken-off chrysanthemum branch |
 | `kyo-giku` name | Chrysanthème de Kyoto | 京菊 (きょうぎく) | Kyoto chrysanthemum |
 | `mitsuba-ura-hon-giku` name | Chrysanthème de dos à trois rameaux de feuilles | 三つ葉裏本菊 (みつばうらほんぎく) | Back-view chrysanthemum with three leaf sprays |
 | `ran-giku` name | Chrysanthème orchidée | 蘭菊 (らんぎく) | Orchid chrysanthemum |

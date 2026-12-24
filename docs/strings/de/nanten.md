@@ -12,6 +12,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsuwari-nanten` name | Dreifach geteilte Nandine | 三つ割り南天 (みつわりなんてん) | Three-part nandina |
 | `eda-nanten` name | Nandinazweig | 枝南天 (えだなんてん) | Nandina spray |
 | `kikko-nanten` name | Nandine im Schildkrötenpanzer | 亀甲南天 (きっこうなんてん) | Tortoise-shell nandina |
-| `musubi-nanten` name | Geknotete Nandine | 結び南天 (むすびなんてん) | Knotted nandina |
+| `muko-nanten` name | Nandine von vorn | 向こう南天 (むこうなんてん) | Nandina seen from the front |
 | `daki-nanten` name | Sich umarmende Nandinen | 抱き南天 (だきなんてん) | Embracing nandina |
 | `nanten-bishi` name | Nandinenraute | 南天菱 (なんてんびし) | Nandina lozenge |

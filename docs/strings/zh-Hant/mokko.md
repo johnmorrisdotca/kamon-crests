@@ -8,15 +8,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `mokko` description | 這一類別的基本紋樣是「木瓜紋」。題材：花、幾何圖形。 | この系統の基本の紋は「木瓜」です。題材は花、図形です。 | The base crest of this family is “Quince blossom”. Motifs: Flower, Geometric shape. |
 | `mokko` name | 木瓜紋 | 木瓜 (もっこう) | Quince blossom |
 | `kokumochi-uri` name | 黑圓底上的瓜 | 石持ち瓜 (こくもちうり) | Melon on a black disc |
+| `hananashi-kan-mokko` name | 無花環木瓜 | 花なし鐶木瓜 (はななしかんもっこう) | Quince of drawer handles, no flower |
 | `kan-mokko` name | 環形木瓜 | 環木瓜 (かんもっこう) | Quince blossom of curled bands |
 | `kara-mokko` name | 唐木瓜 | 唐木瓜 (からもっこう) | Chinese quince blossom |
 | `ken-mokko` name | 帶劍的木瓜 | 剣木瓜 (けんもっこう) | Sword quince blossom |
-| `maru-ni-tachi-mokko` name | 圓框內直立的木瓜 | 丸に立ち木瓜 (まるにたちもっこう) | Upright quince blossom in a circle |
+| `maru-ni-tama-mokko` name | 圓圈內的玉木瓜 | 丸に玉木瓜 (まるにたまもっこう) | Jewel quince blossom in a circle |
+| `ka` name | 窠紋 | 窠 (か) | Melon-frame flower |
 | `mokko-ni-ume-bachi` name | 木瓜框內的梅缽 | 木瓜に梅鉢 (もっこうにうめばち) | Plum bowl in a lobed frame |
 | `oda-mokko` name | 織田木瓜 | 織田木瓜 (おだもっこう) | Oda quince |
-| `uri` name | 瓜 | 瓜 (うり) | Melon |
 | `mitsu-uri` name | 三個瓜 | 三つ瓜 (みつうり) | Three melons |
-| `ryo-no-mokko` name | 「りょう」木瓜 | りょうの木瓜 (りょうのもっこう) | Ryō quince |
 | `maru-ni-neji-mokko` name | 圓框內扭轉的木瓜 | 丸に捻じ木瓜 (まるにねじもっこう) | Twisted quince whirl in a circle |
 | `maru-ni-neji-mokko` description | 每個圓瓣的一側都有一條鉤形帶。五組按相等間隔旋轉排列，中央留出小空隙。 | ふくらみの片側に先の巻いた帯が沿います。五組を等間隔に置き、真ん中に小さなすき間を残します。 | Each lobe has a hooked band along one edge. Five equal turns leave the small centre open. |
 | `neji-mokko` name | 扭轉的木瓜 | 捻じ木瓜 (ねじもっこう) | Twisted quince blossom |
