@@ -2,7 +2,6 @@
 // the 1891 crest book; each side is the mean of the two printed ones.
 import type { Builder } from "../../construct/builder.ts";
 import { carve, mirrored, toPath } from "../../construct/compass.ts";
-import type { Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
 import type { Mark, Part } from "../../construct/smooth-run.ts";
