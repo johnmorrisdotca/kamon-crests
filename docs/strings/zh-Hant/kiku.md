@@ -26,10 +26,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hatsuki-kyo-giku` name | 帶葉的京菊 | 葉付き京菊 (はつききょうぎく) | Kyoto chrysanthemum with leaves |
 | `kaburo-yae-giku` name | 花瓣下垂的重瓣菊花 | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
 | `kiku-no-orieda` name | 折枝菊 | 菊の折り枝 (きくのおりえだ) | Broken-off chrysanthemum branch |
+| `kiku-ori-eda` name | 折下的菊枝 | 菊折り枝 (きくおりえだ) | Broken-off chrysanthemum branch |
 | `kyo-giku` name | 京菊 | 京菊 (きょうぎく) | Kyoto chrysanthemum |
 | `mitsuba-ura-hon-giku` name | 帶三葉的背面菊花 | 三つ葉裏本菊 (みつばうらほんぎく) | Back-view chrysanthemum with three leaf sprays |
 | `ran-giku` name | 蘭菊 | 蘭菊 (らんぎく) | Orchid chrysanthemum |
 | `shitaba-giku` name | 葉在花下的菊花 | 下葉菊 (したばぎく) | Chrysanthemum with leaves below |
+| `wari-daki-ha-giku` name | 分割葉抱菊花 | 割り抱き葉菊 (わりだきはぎく) | Chrysanthemum embraced by divided leaves |
 | `hatsuki-kiku-guruma` name | 帶葉的菊花車輪 | 葉付き菊車 (はつききくぐるま) | Chrysanthemum wheel with leaves |
 | `mitsu-kiku-bishi` name | 三朵菊花組成的菱形 | 三つ菊菱 (みつきくびし) | Three chrysanthemum lozenges |
 | `mitsuba-giku` name | 三葉菊花 | 三つ葉菊 (みつばぎく) | Three-leaf chrysanthemum |
@@ -42,6 +44,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-futatsu-wari-kiku` name | 圓框內的兩個半朵菊花 | 丸に二つ割り菊 (まるにふたつわりぎく) | Two half chrysanthemums in a circle |
 | `kiku-ni-mizu` name | 菊與水 | 菊に水 (きくにみず) | Chrysanthemum and water |
 | `kiku-zuru` name | 菊花與鶴 | 菊鶴 (きくづる) | Chrysanthemum crane |
+| `mizu-ni-hashiki-giku` name | 流水中的襯葉菊花 | 水に葉敷き菊 (みずにはしきぎく) | Chrysanthemum on leaves over water |
 | `kiku-ichi` name | 菊花與一字橫線 | 菊一 (きくいち) | Chrysanthemum and bar |
 | `maru-ni-kiku-ichi` name | 圓框內的菊花與一字橫線 | 丸に菊一 (まるにきくいち) | Chrysanthemum and bar in a circle |
 | `kiku-sui` name | 流水上的菊花 | 菊水 (きくすい) | Chrysanthemum on water |

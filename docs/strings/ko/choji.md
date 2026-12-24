@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hitotsu-choji` name | 정향 하나 | 一つ丁子 (ひとつちょうじ) | One clove |
 | `futowa-ni-tsuru-choji` name | 굵은 고리 안의 덩굴 정향 | 太輪に蔓丁子 (ふとわにつるちょうじ) | Vine cloves in a thick ring |
 | `mitsu-choji` name | 정향 셋 | 三つ丁子 (みつちょうじ) | Three cloves |
+| `oikake-choji` name | 서로 뒤쫓는 정향 | 追いかけ丁子 (おいかけちょうじ) | Chasing cloves |
 | `sumitate-yotsu-choji` name | 모서리를 세운 정향 넷 | 隅立て四つ丁子 (すみたてよつちょうじ) | Four cloves in a corner-up layout |
 | `itsutsu-choji` name | 정향 다섯 | 五つ丁子 (いつつちょうじ) | Five cloves |
 | `mutsu-choji` name | 정향 여섯 | 六つ丁子 (むつちょうじ) | Six cloves |

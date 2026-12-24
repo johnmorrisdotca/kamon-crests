@@ -17,4 +17,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-yotsu-rindo` name | 极细圈内的四朵龙胆 | 糸輪に四つ竜胆 (いとわによつりんどう) | Four gentians in a thread ring |
 | `mitsu-rindo` name | 三朵龙胆 | 三つ竜胆 (みつりんどう) | Three gentians |
 | `mitsu-sasa-rindo` name | 三组竹叶与龙胆 | 三つ笹竜胆 (みつささりんどう) | Three bamboo-grass gentians |
+| `mitsu-yose-mitsuba-rindo` name | 相聚的三枝三叶龙胆 | 三つ寄せ三つ葉竜胆 (みつよせみつばりんどう) | Three grouped three-leaf gentians |
 | `rikyu-rindo` name | 利休龙胆 | 利休竜胆 (りきゅうりんどう) | Rikyū gentian |

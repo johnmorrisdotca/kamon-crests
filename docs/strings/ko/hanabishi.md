@@ -8,9 +8,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `hanabishi` description | 이 계통의 기본 무늬는 ‘꽃마름모’입니다. 소재는 꽃, 기하학 도형입니다. | この系統の基本の紋は「花菱」です。題材は花、図形です。 | The base crest of this family is “Flower lozenge”. Motifs: Flower, Geometric shape. |
 | `hanabishi` name | 꽃마름모 | 花菱 (はなびし) | Flower lozenge |
 | `hanabishi-kuzushi` name | 자유롭게 그린 꽃마름모 | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
+| `kawari-hanabishi-kuzushi` name | 자유롭게 그린 꽃마름모, 변형 | 変わり花菱崩し (かわりはなびしくずし) | Variant freely drawn flower lozenge |
 | `maru-ni-kikko-ni-hanabishi` name | 원 안의 귀갑에 든 꽃마름모 | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
+| `oni-hanabishi` name | 거친 꽃마름모 | 鬼花菱 (おにはなびし) | Rough flower lozenge |
 | `shiho-hanabishi` name | 사방 꽃마름모 | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
 | `shiho-tsuru-hanabishi` name | 덩굴 사방 꽃마름모 | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
+| `tsuru-hanabishi` name | 덩굴 꽃마름모 | 蔓花菱 (つるはなびし) | Vine flower lozenge |
 | `ura-hanabishi` name | 뒤집힌 꽃마름모 | 裏花菱 (うらはなびし) | Reverse flower lozenge |
 | `warabi-hanabishi` name | 고사리 꽃마름모 | 蕨花菱 (わらびはなびし) | Bracken flower lozenge |
 | `yotsume-hanabishi` name | 네 눈 꽃마름모 | 四つ目花菱 (よつめはなびし) | Four-eye flower lozenge |

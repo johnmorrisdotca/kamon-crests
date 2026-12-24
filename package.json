@@ -1,6 +1,6 @@
 {
   "name": "@johnmorrisdotca/kamon-crests",
-  "version": "1.27.0",
+  "version": "1.29.0",
   "description": "Kamon Crests 家紋 — Japanese family crests as SVG: drawn from their traditional compass-and-ruler construction, broken into searchable parts (frame, motif, count, arrangement), each able to draw itself step by step. One module per crest, lazy loading, an optional custom element. Zero dependencies.",
   "keywords": [
     "kamon",
@@ -186,7 +186,7 @@
     "@angular/platform-browser": "^22.3.3",
     "@axe-core/playwright": "4.14.1",
     "@biomejs/biome": "2.6.10",
-    "@johnmorrisdotca/kazoku-ui": "1.12.0",
+    "@johnmorrisdotca/kazoku-ui": "1.13.0",
     "@playwright/test": "1.64.0",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@types/node": "^24.0.0",
@@ -203,7 +203,7 @@
     "svelte": "^5.61.1",
     "tsup": "^8.5.0",
     "typescript": "~5.9.0",
-    "vite": "^8.3.8",
+    "vite": "^8.4.4",
     "vitest": "5.1.1",
     "vue": "^3.5.47"
   },

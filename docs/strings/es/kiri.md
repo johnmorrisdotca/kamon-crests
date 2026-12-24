@@ -7,7 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `kiri` | Paulownia | 桐 (きり) | Paulownia |
 | family `kiri` description | La forma básica de esta familia es «Paulownia, tres-cinco-tres». Temas: Flor, Árbol. | この系統の基本の紋は「五三桐」です。題材は花、木です。 | The base crest of this family is “Paulownia, three-five-three”. Motifs: Flower, Tree. |
 | `gosan-no-kiri` name | Paulownia, tres-cinco-tres | 五三桐 (ごさんのきり) | Paulownia, three-five-three |
-| `chuwa-ni-choban-giri` name | Paulownia en forma de placa de gong en un aro medio | 中輪に打板桐 (ちゅうわにちょうばんぎり) | Gong-plate paulownia in a medium ring |
+| `chuwa-ni-choban-giri` name | Paulownia en forma de gong plano en un aro medio | 中輪に打板桐 (ちゅうわにちょうばんぎり) | Gong-plate paulownia in a medium ring |
 | `agemaki-kiri` name | Paulownia con nudo de cordón | 総角桐 (あげまきぎり) | Paulownia cord knot |
 | `chukage-kiri` name | Paulownia en contorno medio | 中陰桐 (ちゅうかげぎり) | Mid-shadow paulownia |
 | `chukage-oni-kiri` name | Paulownia dentada en contorno medio | 中陰鬼桐 (ちゅうかげおにきり) | Mid-shadow serrated paulownia |

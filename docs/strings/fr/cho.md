@@ -29,7 +29,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `cho-guruma` name | Roue de papillons | 蝶車 (ちょうぐるま) | Butterfly wheel |
 | `fusen-cho-bishi` name | Losange de papillon à lignes flottantes | 浮線蝶菱 (ふせんちょうびし) | Floating-line butterfly diamond |
 | `joge-no-mukai-cho` name | Papillons face à face en haut et en bas | 上下の向かい蝶 (じょうげのむかいちょう) | Butterflies facing up and down |
+| `mukai-bizen-cho` name | Papillons de Bizen face à face | 向かい備前蝶 (むかいびぜんちょう) | Facing Bizen butterflies |
 | `mukai-cho` name | Papillons face à face | 対い蝶 (むかいちょう) | Facing butterflies |
 | `sayu-no-mukai-cho` name | Papillons face à face, à gauche et à droite | 左右の対い蝶 (さゆうのむかいちょう) | Left and right facing butterflies |
+| `takebe-cho` name | Papillons des Takebe | 建部蝶 (たけべちょう) | Takebe butterflies |
 | `mitsu-tobi-cho` name | Trois papillons en vol | 三つ飛び蝶 (みつとびちょう) | Three flying butterflies |
 | `yoshida-cho` name | Papillons des Yoshida | 吉田蝶 (よしだちょう) | Yoshida butterflies |

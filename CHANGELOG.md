@@ -6,11 +6,9 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
-### Added
+## [1.29.0] - 2026-12-24
 
-- **Eight crests can be found by another of their names:** 竹に雀 for 仙台笹 (`sendai-zasa`), 五本骨扇に月丸 and 佐竹扇 for 日の丸扇 (`hinomaru-ogi`), 折敷に三文字 for 隅切り角に三の字 (`sumikiri-kaku-ni-san-no-ji`), 隅立て四つ目 for 四つ目結 (`yotsume-yui`), 丸に一文字 for 丸に一の字 (`maru-ni-ichi-no-ji`), 唐花菱 for 花菱 (`hanabishi`), 対い鶴 for 向かい鶴 (`mukai-zuru`) and 筋違 and 直違 for 丹羽違い棒 (`niwa-chigai-bo`). 八つの家紋を、よく使われる別の名前でも探せるようにしました。
-
-### Fixed
+### Changed
 
 - **110 crest names were misread from the 1892 crest book and are corrected,** with their readings, English names, notes, families and translations. Every old id keeps working. No drawing changes. 1892年の紋帳の名前を読み違えていた紋110個の名前を直しました。読み、英語名、説明、紋の分類、翻訳も合わせて直しています。古いidはそのまま使えます。紋の形は変わりません。
 
@@ -127,10 +125,94 @@ All notable changes to this project are written here. The format follows
   | `maru-ni-tachi-mokko` | `maru-ni-tama-mokko` | 丸に玉木瓜 (Jewel quince blossom in a circle) |
   | `futatsu-kugishime-kannuki` | `futatsu-kuginuki-ni-kannuki` | 二つ釘抜に閂 (Two nail pullers with a door bar) |
 
-  The families 提灯, 鵯 and 槍 are gone, as no crest is left in them; 打板, 羽子板, 網, 杏葉, 炭 and ひよこ are new. 提灯・鵯・槍の分類は紋がなくなったのでなくし、打板・羽子板・網・杏葉・炭・ひよこの分類を加えました。阿部鷹の羽 (`abe-takanoha`) is no longer recorded as a crest of the Asano house. 阿部鷹の羽を浅野家の紋とする記録は外しました。
+  The families 提灯, 鵯 and 槍 are gone, as no crest is left in them; 打板, 羽子板, 網, 杏葉, 炭 and ひよこ are new. The four gong plates of 1.28.0 move from 鐘 to 打板. 提灯・鵯・槍の分類は紋がなくなったのでなくし、打板・羽子板・網・杏葉・炭・ひよこの分類を加えました。1.28.0の打板四つは、鐘から打板の分類へ移しました。阿部鷹の羽 (`abe-takanoha`) is no longer recorded as a crest of the Asano house. 阿部鷹の羽を浅野家の紋とする記録は外しました。
+
+## [1.28.0] - 2026-12-24
+
+### Added
+
+- **68 new crests from the 1892 crest book,** listed below. 1892年の紋帳から描いた新しい紋68個を、下に並べました。
+- **Every cell of the 1892 book but one is now drawn:** 1,295 of 1,296. 1892年の紋帳の1,296こまのうち、1,295こまの紋を描きました。まだ描いていないのは1こまだけです。
+- **Eight crests can be found by another of their names:** 竹に雀 for 仙台笹 (`sendai-zasa`), 五本骨扇に月丸 and 佐竹扇 for 日の丸扇 (`hinomaru-ogi`), 折敷に三文字 for 隅切り角に三の字 (`sumikiri-kaku-ni-san-no-ji`), 隅立て四つ目 for 四つ目結 (`yotsume-yui`), 丸に一文字 for 丸に一の字 (`maru-ni-ichi-no-ji`), 唐花菱 for 花菱 (`hanabishi`), 対い鶴 for 向かい鶴 (`mukai-zuru`) and 筋違 and 直違 for 丹羽違い棒 (`niwa-chigai-bo`). 八つの家紋を、よく使われる別の名前でも探せるようにしました。
+- **Two new motifs and one new family:** the temple gong plate (`gong-plate`), the feather brush (`feather-brush`) and the feather brush family (`haboki`, 羽箒). 図柄の「打板」と「羽箒」、紋の種類の「羽箒」を加えました。
+- **違い矢尻 (`chigai-yajiri`).** Three round arrowheads and three forked ones alternate round a small disc. Vectorised from frame 29 of the 1892 crest book. 丸い矢尻三つと二股の矢尻三つを、小さな丸のまわりに交互に並べます。1892年の紋帳の29コマから描き起こしました。
+- **折り替え (`orikae`).** Squares nested one inside the other, each turned by an eighth, like a sheet folded in again and again. Measured from frame 14 of the 1892 crest book. 紙の角を何度も内へ折ったように、正方形を八分の一回転ずつ回しながら入れ子にします。1892年の紋帳の14コマの図から寸法を取りました。
+- **太史角 (`taishi-kaku`).** A wide solid rectangle with one short white line inside each side. Measured from frame 19 of the 1892 crest book. 横長の黒い四角の、四つの辺の内側に短い白い線を一本ずつ入れます。1892年の紋帳の19コマの図から寸法を取りました。
+- **草の藤輪 (`so-no-fuji-wa`).** A round ring whose opening has three round lobes. Measured from frame 15 of the 1892 crest book. 内側を三つの丸い花びら形に抜いた輪です。1892年の紋帳の15コマの図から寸法を取りました。
+- **離れ雪輪 (`hanare-yukiwa`).** A broad snow ring of eighteen bumps, with six round drops at its notches and a plain round opening. Measured from frame 15 of the 1892 crest book. 十八の丸い波と六つの小さな抜きがある、幅の広い雪輪です。中央は丸く抜けています。1892年の紋帳の15コマの図から寸法を取りました。
+- **糸輪に重ね山道 (`itowa-ni-kasane-yamamichi`).** A broad zigzag path and a narrow one lie one above the other across a thin ring. Measured from frame 29 of the 1892 crest book. 細い輪の中に、太い山道と細い山道を上下に重ねて渡します。1892年の紋帳の29コマの図から寸法を取りました。
+- **追いかけ丁子 (`oikake-choji`).** Three bent cloves follow one another in a circle. Vectorised from frame 12 of the 1892 crest book. 曲がった丁子が三つ、追いかけ合うように円く並びます。1892年の紋帳の12コマから描き起こしました。
+- **割り矢 (`wari-ya`).** Two half-feathered arrows with bent shafts cross, their feathers barred in three places. Vectorised from frame 29 of the 1892 crest book. 羽根が片側だけの曲がった矢を二本交差させ、羽根の三か所に線を入れます。1892年の紋帳の29コマから描き起こしました。
+- **松葉ちちりん (`matsuba-chichirin`).** One large pine cone on a bent branch, with needles spread on both sides behind it. Vectorised from frame 31 of the 1892 crest book. 曲がった枝に大きな松かさが一つ立ち、後ろの左右に松葉が広がります。1892年の紋帳の31コマから描き起こしました。
+- **二つ松葉ちちりん (`futatsu-matsuba-chichirin`).** Two bent pairs of pine needles circle and cross over one pine cone. Vectorised from frame 31 of the 1892 crest book. 曲がった松葉二組が輪になり、一つの松かさの上で交わります。1892年の紋帳の31コマから描き起こしました。
+- **ちちりん松葉菱 (`chichirin-matsuba-bishi`).** Pine needles spread from the top and the foot and meet as a diamond, with two small pine cones inside. Vectorised from frame 31 of the 1892 crest book. 上下から広がる松葉が左右で出合って菱形になり、中に小さな松かさが二つ向かい合います。1892年の紋帳の31コマから描き起こしました。
+- **虫喰い三本矢 (`mushikui-sanbon-ya`).** One upright and two slanting arrows, their feathers pierced with small holes as if worm-eaten. Vectorised from frame 29 of the 1892 crest book. まっすぐな矢一本と斜めの矢二本の羽根に、虫が喰ったような小さな穴を並べます。1892年の紋帳の29コマから描き起こしました。
+- **銀杏崩し祇園守 (`icho-kuzushi-gion-mamori`).** Crossed scrolls on a ring, with ginkgo leaves in place of the ribbons. Vectorised from frame 31 of the 1892 crest book. 輪の上で巻物が交わり、まわりの飾りを銀杏の葉に替えた祇園守です。1892年の紋帳の31コマから描き起こしました。
+- **神宝笠 (`shinpo-gasa`).** A wide hat with a cloth patterned with vines, loops of cord and two tassels. Vectorised from frame 16 of the 1892 crest book. 蔓模様の布を下げ、紐の輪と二つの房を付けた笠です。1892年の紋帳の16コマから描き起こしました。
+- **折り熨斗蝶 (`ori-noshi-cho`).** Three folded paper packets tied with cord in the shape of a butterfly. Vectorised from frame 26 of the 1892 crest book. 折った紙の包み三つを紐で結び、蝶の形にした熨斗です。1892年の紋帳の26コマから描き起こしました。
+- **三宅輪宝 (`miyake-rinpo`).** A wheel of eight faceted spokes, with eight round holes in its ring and twenty-four pointed teeth outside. Measured from frame 13 of the 1892 crest book. 白い線で面に分けた八本の輻と、八つの穴がある輪、外側の二十四のとがりを持つ輪宝です。1892年の紋帳の13コマの図から寸法を取りました。
+- **角立て兜 (`tsunotate-kabuto`).** A samurai helmet with a pair of deer antlers and a laced neck guard. Vectorised from frame 19 of the 1892 crest book. 鹿の角を二本立て、しころを左右に広げた兜です。1892年の紋帳の19コマから描き起こしました。
+- **龍頭兜 (`tatsugashira-kabuto`).** A samurai helmet with a dragon's head between two broad horns. Vectorised from frame 19 of the 1892 crest book. 幅の広い二本の角の間に龍の頭を付けた兜です。1892年の紋帳の19コマから描き起こしました。
+- **追い崩し祇園守 (`oikuzushi-gion-mamori`).** Two tied scrolls with ribbons and leaves that chase one another round them. Vectorised from frame 32 of the 1892 crest book. 紐で結んだ二本の巻物のまわりを、帯と葉が追いかけるように回る祇園守です。1892年の紋帳の32コマから描き起こしました。
+- **松葉蝶 (`matsuba-cho`).** Pine needles bent into the shape of a butterfly. Vectorised from frame 31 of the 1892 crest book. 松葉を曲げて、蝶の形にした紋です。1892年の紋帳の31コマから描き起こしました。
+- **剣蛇の目 (`ken-janome`).** Three thick rings and three broad sword points stand round a small disc. Measured from frame 42 of the 1892 crest book. 小さな丸のまわりに、三つの太い輪と、先の広い三本の剣が並ぶ紋です。1892年の紋帳の42コマから測って描きました。
+- **破れ麻の葉 (`yabure-asa-no-ha`).** Two hemp stars stand side by side with some of their leaves torn away. Measured from frame 34 of the 1892 crest book. 葉がところどころ欠けた麻の葉が二つ並ぶ紋です。1892年の紋帳の34コマから測って描きました。
+- **崩し亀甲花菱 (`kuzushi-kikko-hanabishi`).** A flower lozenge lies over a tall tortoise shell laid across a wide one. Measured from frame 41 of the 1892 crest book. 縦長と横長の亀甲を重ね、その上に花菱を置いた紋です。1892年の紋帳の41コマから測って描きました。
+- **島原扇 (`shimabara-ogi`).** Two open fans lie one above the other. Measured from frame 35 of the 1892 crest book. 開いた扇を上下に二本重ねた紋です。1892年の紋帳の35コマから測って描きました。
+- **高崎扇 (`takasaki-ogi`).** Three open fans with jagged edges turn round the middle and make a star of twelve points. Measured from frame 35 of the 1892 crest book. 先がぎざぎざの扇を三本、輪になるように並べた紋です。1892年の紋帳の35コマから測って描きました。
+- **棕櫚 (`shuro`).** One open palm leaf with fourteen leaflets stands on a short stalk. Measured from frame 42 of the 1892 crest book. 十四枚に分かれて開いた棕櫚の葉を一枚立てた紋です。1892年の紋帳の42コマから測って描きました。
+- **杵屋桜 (`kineya-zakura`).** Seven small cherry blossoms stand on long curved stalks. Measured from frame 37 of the 1892 crest book. 長く曲がった茎の先に、小さな桜の花が七つ咲く紋です。1892年の紋帳の37コマから測って描きました。
+- **雪家の雪輪 (`sekka-no-yukiwa`).** Six stems with small paired leaves spread like a snow crystal. Measured from frame 41 of the 1892 crest book. 小さな葉の付いた六本の茎が、雪の結晶のように広がる紋です。1892年の紋帳の41コマから測って描きました。
+- **落葉船 (`ochiba-bune`).** A curled fallen leaf makes a boat, and a second leaf stands in it as the sail. Vectorised from frame 32 of the 1892 crest book. 反った落ち葉を船に、もう一枚の葉を帆に見立てた紋です。1892年の紋帳の32コマから描き起こしました。
+- **公家烏帽子 (`kuge-eboshi`).** A soft court cap lies folded back over its band, with looped cords and two tassels. Vectorised from frame 42 of the 1892 crest book. やわらかい烏帽子が後ろへ折れ、縁の下に紐の輪と房が下がる紋です。1892年の紋帳の42コマから描き起こしました。
+- **神主烏帽子 (`kannushi-eboshi`).** A long, soft priest's cap leans back over its band, with looped cords and two tassels. Vectorised from frame 43 of the 1892 crest book. 長くやわらかい烏帽子が後ろへ寝て、縁の下に紐の輪と房が下がる紋です。1892年の紋帳の43コマから描き起こしました。
+- **侍烏帽子 (`samurai-eboshi`).** A three-cornered front plate stands before a fan of upright pleats, with crossing cords and two tassels below. Vectorised from frame 42 of the 1892 crest book. 三角の前板の後ろに縦の折りひだが広がり、下に紐の輪と二つの房が付く紋です。1892年の紋帳の42コマから描き起こしました。
+- **蔓鍔に葵 (`tsuru-tsuba-ni-aoi`).** Three curling vines make a sword guard of six lobes, with a hollyhock leaf in each pair of curls. Measured from frame 36 of the 1892 crest book. 三本の蔓が巻いて六つのふくらみの鍔の形になり、中に葵の葉が三枚付く紋です。1892年の紋帳の36コマから測って描きました。
+- **水に葉敷き菊 (`mizu-ni-hashiki-giku`).** Half a chrysanthemum with two leaves rises out of a folded stream. Vectorised from frame 39 of the 1892 crest book. 折り返して流れる水から、半分の菊と二枚の葉がのぞく紋です。1892年の紋帳の39コマから描き起こしました。
+- **割り抱き葉菊 (`wari-daki-ha-giku`).** Two halves of a leaf cross their stalks and hold a twelve-petalled chrysanthemum between them. Vectorised from frame 39 of the 1892 crest book. 半分ずつに割れた葉が柄を交わらせ、十二枚の花びらの菊を抱く紋です。1892年の紋帳の39コマから描き起こしました。
+- **菊折り枝 (`kiku-ori-eda`).** A torn branch carries an open chrysanthemum, a half-open one and its leaves. Vectorised from frame 39 of the 1892 crest book. 折った枝に、開いた菊と半分開いた菊、葉が付く紋です。1892年の紋帳の39コマから描き起こしました。
+- **浮線花綾 (`fusen-hana-ryo`).** A flower with curled stamens stands between two winglike groups of petals. Vectorised from frame 32 of the 1892 crest book. 巻いたしべのある花を、羽のような花びらが両わきから囲む紋です。1892年の紋帳の32コマから描き起こしました。
+- **向かい備前蝶 (`mukai-bizen-cho`).** Two butterflies stand face to face, their forelegs joined and their feelers curled. Vectorised from frame 33 of the 1892 crest book. 二羽の蝶が前脚をつなぎ、触角を巻いて向かい合う紋です。1892年の紋帳の33コマから描き起こしました。
+- **三つ寄せ三つ葉竜胆 (`mitsu-yose-mitsuba-rindo`).** Three gentian sprays, each with three leaves and three flowers, meet at the centre. Vectorised from frame 13 of the 1892 crest book. 葉三枚と花三つの竜胆を、三組寄せ合わせた紋です。1892年の紋帳の13コマから描き起こしました。
+- **中輪に抱き沢瀉 (`chuwa-ni-daki-omodaka`).** Two arrowhead leaves embrace a flowering stem inside a medium ring, and their stalks cross behind its foot. Measured from frame 14 of the 1892 crest book. 中輪の中で、二枚の沢瀉の葉が花の茎を抱き、柄が茎の根元の後ろで交差する紋です。1892年の紋帳の14コマから測って描きました。
+- **下り亀 (`kudari-kame`).** A turtle hangs head down inside a round mantle of its own long hair. Vectorised from frame 19 of the 1892 crest book. 頭を下にした亀を、丸くまとまった長い蓑毛が包む紋です。1892年の紋帳の19コマから描き起こしました。
+- **使い鷹 (`tsukai-taka`).** A hawk used for hawking stands on a T-shaped perch, with a cord that ends in a bell-like ball and a tassel. Vectorised from frame 21 of the 1892 crest book. 鷹狩りに使う鷹が、丁字形の止まり木に立つ紋です。止まり木のひもの端には、鈴のような玉と房が付きます。1892年の紋帳の21コマから描き起こしました。
+- **えばら三つ鶴 (`ebara-mitsu-zuru`).** Three cranes, each with a small sprig in its bill, follow each other round a circle. Vectorised from frame 22 of the 1892 crest book. 小さな枝をくわえた三羽の鶴が、円を描いて互いを追う紋です。1892年の紋帳の22コマから描き起こしました。
+- **六角竹笹折り鶴 (`rokkaku-take-sasa-ori-zuru`).** A folded crane stands inside a hexagon of six bamboo pieces. Vectorised from frame 37 of the 1892 crest book. 六本の竹で作った六角の中に、折り鶴が立つ紋です。1892年の紋帳の37コマから描き起こしました。
+- **房きり扇丸 (`fusa-kiri-ogi-maru`).** An open fan fills the top of a ring, and its two tassels meet below. Vectorised from frame 36 of the 1892 crest book. 開いた扇が輪の上半分を埋め、二つの房が下で向き合う紋です。1892年の紋帳の36コマから描き起こしました。
+- **中入り五つ金輪 (`nakairi-itsutsu-kanawa`).** Five equal rings link together, one of them in the middle. Measured from frame 16 of the 1892 crest book. 同じ大きさの金輪を五つ、一つを中央に置いて組んだ紋です。1892年の紋帳の16コマから測って描きました。
+- **三つ割り窠 (`mitsuwari-ka`).** One circle cuts three quinces in half, and straight white lines part their lobes. Measured from frame 28 of the 1892 crest book. 一つの円が三つの木瓜を半分に切り、まっすぐな白い線が裂片を分ける紋です。1892年の紋帳の28コマから測って描きました。
+- **筒守 (`tsutsu-mamori`).** Two scrolls cross over a thin ring and three level cords, inside a cord that ends in beads. Measured from frame 31 of the 1892 crest book. 二本の巻物が、細い輪と横のひも三本の上で交差する紋です。まわりのひもの端には玉が付きます。1892年の紋帳の31コマから測って描きました。
+- **花入り三つ亀甲崩し (`hanairi-mitsu-kikko-kuzushi`).** Three hexagons join in one thick outline round a flower of three petals. Measured from frame 41 of the 1892 crest book. 三つの六角形を一本の太い帯でつなぎ、中央に三枚の花びらの花を置く紋です。1892年の紋帳の41コマから測って描きました。
+- **建部蝶 (`takebe-cho`).** Two butterflies head to head, their wings making a diamond and their feelers crossing at both sides. Measured from frame 34 of the 1892 crest book. 二羽の蝶が上下で頭を向かい合わせ、羽で菱の形を作る紋です。触角は左右で交わります。1892年の紋帳の34コマから測って描きました。
+- **中輪に土屋石 (`chuwa-ni-tsuchiya-ishi`).** Three square stones, one above two, meet at their corners inside a medium ring. Measured from frame 7 of the 1892 crest book. 中輪の中で、上に一つ、下に二つの四角い石が、角でふれ合う紋です。1892年の紋帳の7コマを測って描きました。
+- **変わり花菱崩し (`kawari-hanabishi-kuzushi`).** A flower lozenge with rounded shoulders, parted by four slim pointed openings. Measured from frame 8 of the 1892 crest book. 肩の丸い花菱を、先のとがった細い空き四つで分けた紋です。1892年の紋帳の8コマを測って描きました。
+- **鬼花菱 (`oni-hanabishi`).** Four petals with sharp shoulders and pointed tips, set wide apart. Measured from frame 9 of the 1892 crest book. 肩も先もとがった四枚の花びらを、間を空けて並べた紋です。1892年の紋帳の9コマを測って描きました。
+- **ようぼたん (`yo-botan`).** Five toothed peony leaves join round a small disc. Measured from frame 9 of the 1892 crest book. ぎざぎざの牡丹の葉五枚が、小さな丸のまわりにつながる紋です。1892年の紋帳の9コマを測って描きました。
+- **五つ桜錨 (`itsutsu-sakura-ikari`).** Five anchors stand in a circle, and the white between them makes a cherry blossom. Measured from frame 7 of the 1892 crest book. 錨を五つ丸く並べ、間に残る白が桜の花になる紋です。1892年の紋帳の7コマを測って描きました。
+- **片喰三つ錨 (`katabami-mitsu-ikari`).** Three thick anchors stand round a small disc, with a stamen between each pair. Measured from frame 7 of the 1892 crest book. 太い錨を三つ、小さな丸のまわりに並べ、間にしべを一本ずつ置いた紋です。1892年の紋帳の7コマを測って描きました。
+- **錨桐 (`ikari-giri`).** An anchor with two pairs of flukes takes the place of the paulownia leaves, with three stalks of small flukes above. Measured from frame 7 of the 1892 crest book. 桐の葉の代わりに爪が二対ある錨を置き、上に小さな爪の茎を三本立てた紋です。1892年の紋帳の7コマを測って描きました。
+- **蔓花菱 (`tsuru-hanabishi`).** A round-lobed flower lozenge with a curling vine at the end of each parting line. Measured from frame 8 of the 1892 crest book. 先の丸い花菱で、花びらの分かれ目の先に巻いた蔓が付く紋です。1892年の紋帳の8コマを測って描きました。
+- **蔓銀杏菱 (`tsuru-icho-bishi`).** Two ginkgo leaves make a lozenge, with a pair of vines above and below. Measured from frame 5 of the 1892 crest book. 二枚の銀杏の葉で菱を作り、上下に二本ずつの蔓を添えた紋です。1892年の紋帳の5コマを測って描きました。
+- **団扇打板 (`dansen-choban`).** A temple gong plate with a pointed head, a curling rim, a heart-shaped opening and a round hole. Measured from frame 11 of the 1892 crest book. 先のとがった頭と巻いた縁を持ち、ハート形の穴と丸い穴をあけた打板の紋です。1892年の紋帳の11コマを測って描きました。
+- **三つ割り打板 (`mitsu-wari-choban`).** Three temple gong plates share a disc, parted by three hooked arms. Measured from frame 11 of the 1892 crest book. 三枚の打板を一つの円に合わせ、先の曲がった三本の腕で分けた紋です。1892年の紋帳の11コマを測って描きました。
+- **打板菱 (`choban-bishi`).** A lozenge-shaped temple gong plate with curled openings and a flower on vines. Measured from frame 11 of the 1892 crest book. 左右から渦巻き形の切れ込みが入る菱形の打板に、蔓の付いた花を描いた紋です。1892年の紋帳の11コマを測って描きました。
+- **糸輪に打板菱 (`itowa-ni-choban-bishi`).** A lozenge-shaped temple gong plate with a flower and curled openings hangs in a thin ring. Measured from frame 11 of the 1892 crest book. 細い輪の中に、花を描き、左右から渦巻き形の切れ込みを入れた菱形の打板を置いた紋です。1892年の紋帳の11コマを測って描きました。
+- **雪輪形半鐘 (`yukiwa-gata-hansho`).** A small hanging bell with petals on its shoulders and a wide rim cut like a snow ring. Measured from frame 8 of the 1892 crest book. 肩に花びらをかぶせ、広がった裾の縁を雪輪の形にした半鐘の紋です。1892年の紋帳の8コマを測って描きました。
+- **違い羽箒 (`chigai-haboki`).** Two feather brushes with round knobs and looped cords cross like an X. Measured from frame 7 of the 1892 crest book. 丸い玉と紐の付いた羽箒を二本、Xの字に交差させた紋です。1892年の紋帳の7コマを測って描きました。
+- **抱き羽箒 (`daki-haboki`).** Two feather brushes curve toward each other and fill a circle. Measured from frame 7 of the 1892 crest book. 二本の羽箒を左右から抱き合わせ、円の形にした紋です。1892年の紋帳の7コマを測って描きました。
+- **丸に葉敷き枝牡丹 (`maru-ni-hashiki-eda-botan`).** An open peony stands on a straight stem over two spread leaves inside a ring. Measured from frame 9 of the 1892 crest book. 輪の中に、牡丹の花を一輪立て、その下に葉を二枚敷くように広げた紋です。1892年の紋帳の9コマを測って描きました。
+- **盛りの牡丹 (`sakari-no-botan`).** A wide peony lies at the foot with toothed leaves rising round it into a circle. Measured from frame 9 of the 1892 crest book. 大きく開いた牡丹の花から、ぎざぎざの葉が左右に立ち上がって円の形になる紋です。1892年の紋帳の9コマを測って描きました。
+
+### Changed
+
+- **The development tools are up to date:** kazoku-ui 1.13.0 and Vite 8.4.4. What the package installs is not changed by this. 開発に使う kazoku-ui を 1.13.0 に、Vite を 8.4.4 に上げました。パッケージとして入るものは、これによって変わりません。
+
+### Fixed
 
 - **Two labels of the 1892 crest book are read correctly in the coverage list:** 堀田木瓜 (frame 44) and 三つ割り石畳 (frame 7). No crest changes. 収録状況の一覧で、1892年の紋帳の名前を二つ読み違えていたのを直しました（44コマの堀田木瓜、7コマの三つ割り石畳）。紋の形は変わりません。
 - **An arc that shrinks to a point no longer makes a guide circle without a centre.** No crest changes. 弧が点まで縮んだときに、中心のない補助線の円ができないようにしました。紋の形は変わりません。
+- **The note of 丸に抱き沢瀉 (`maru-ni-daki-omodaka`)** now says that frame 14 prints a ringed pair too, drawn differently. No crest changes. 丸に抱き沢瀉の注記に、14コマにも輪に入った抱き沢瀉の図があること（描き方はちがいます）を加えました。紋の形は変わりません。
 
 ## [1.27.0] - 2026-12-23
 
@@ -2593,7 +2675,9 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.27.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.29.0...HEAD
+[1.29.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.28.0...v1.29.0
+[1.28.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.27.0...v1.28.0
 [1.21.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.20.0...v1.21.0
 [1.20.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.19.0...v1.20.0
 [1.19.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.18.0...v1.19.0

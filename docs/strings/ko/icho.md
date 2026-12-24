@@ -16,5 +16,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `fusen-icho` name | 부선(浮線) 은행잎 | 浮線銀杏 (ふせんいちょう) | Floating-line ginkgo |
 | `chigai-icho` name | 엇갈린 은행잎 | 違い銀杏 (ちがいいちょう) | Crossed ginkgo leaves |
 | `icho-bishi` name | 은행잎 마름모 | 銀杏菱 (いちょうびし) | Ginkgo lozenge |
+| `tsuru-icho-bishi` name | 덩굴 은행잎 마름모 | 蔓銀杏菱 (つるいちょうびし) | Vine ginkgo lozenge |
 | `itowa-ni-mitsu-icho-bishi` name | 실 고리 안의 세 은행잎 마름모 | 糸輪に三つ銀杏菱 (いとわにみついちょうびし) | Three ginkgo leaves as a lozenge in a thin ring |
 | `icho-zuru` name | 은행잎 학 | 銀杏鶴 (いちょうづる) | Ginkgo crane |

@@ -7,7 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `kiri` | 오동나무 | 桐 (きり) | Paulownia |
 | family `kiri` description | 이 계통의 기본 무늬는 ‘오동나무, 3-5-3’입니다. 소재는 꽃, 나무입니다. | この系統の基本の紋は「五三桐」です。題材は花、木です。 | The base crest of this family is “Paulownia, three-five-three”. Motifs: Flower, Tree. |
 | `gosan-no-kiri` name | 오동나무, 3-5-3 | 五三桐 (ごさんのきり) | Paulownia, three-five-three |
-| `chuwa-ni-choban-giri` name | 중간 고리 안의 타판 오동나무 | 中輪に打板桐 (ちゅうわにちょうばんぎり) | Gong-plate paulownia in a medium ring |
+| `chuwa-ni-choban-giri` name | 중간 고리 안의 운판 오동나무 | 中輪に打板桐 (ちゅうわにちょうばんぎり) | Gong-plate paulownia in a medium ring |
 | `agemaki-kiri` name | 아게마키 매듭 오동나무 | 総角桐 (あげまきぎり) | Paulownia cord knot |
 | `chukage-kiri` name | 중간 윤곽선의 오동나무 | 中陰桐 (ちゅうかげぎり) | Mid-shadow paulownia |
 | `chukage-oni-kiri` name | 중간 윤곽선의 톱니 오동나무 | 中陰鬼桐 (ちゅうかげおにきり) | Mid-shadow serrated paulownia |

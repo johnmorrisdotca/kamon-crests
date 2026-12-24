@@ -29,7 +29,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `cho-guruma` name | Rueda de mariposas | 蝶車 (ちょうぐるま) | Butterfly wheel |
 | `fusen-cho-bishi` name | Rombo de mariposa de línea flotante | 浮線蝶菱 (ふせんちょうびし) | Floating-line butterfly diamond |
 | `joge-no-mukai-cho` name | Mariposas enfrentadas arriba y abajo | 上下の向かい蝶 (じょうげのむかいちょう) | Butterflies facing up and down |
+| `mukai-bizen-cho` name | Mariposas de Bizen enfrentadas | 向かい備前蝶 (むかいびぜんちょう) | Facing Bizen butterflies |
 | `mukai-cho` name | Mariposas enfrentadas | 対い蝶 (むかいちょう) | Facing butterflies |
 | `sayu-no-mukai-cho` name | Mariposas enfrentadas a izquierda y derecha | 左右の対い蝶 (さゆうのむかいちょう) | Left and right facing butterflies |
+| `takebe-cho` name | Mariposas de los Takebe | 建部蝶 (たけべちょう) | Takebe butterflies |
 | `mitsu-tobi-cho` name | Tres mariposas en vuelo | 三つ飛び蝶 (みつとびちょう) | Three flying butterflies |
 | `yoshida-cho` name | Mariposas de los Yoshida | 吉田蝶 (よしだちょう) | Yoshida butterflies |

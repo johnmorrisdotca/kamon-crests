@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `asa-no-ha` name | Hoja de cáñamo | 麻の葉 (あさのは) | Hemp leaf |
 | `hoso-asa-no-ha` name | Hoja de cáñamo estrecha | 細麻の葉 (ほそあさのは) | Slender hemp leaf |
 | `shin-no-asa-no-ha-kuzushi` name | Hoja de cáñamo verdadera estilizada | 真の麻の葉崩し (しんのあさのはくずし) | Stylized true hemp leaf |
+| `yabure-asa-no-ha` name | Hoja de cáñamo rota | 破れ麻の葉 (やぶれあさのは) | Broken hemp leaf |
 | `mitsuwari-asa-no-ha` name | Hoja de cáñamo dividida en tres | 三つ割り麻の葉 (みつわりあさのは) | Three-part hemp leaf |
 | `maru-ni-asa-no-ha` name | Hoja de cáñamo en un círculo | 丸に麻の葉 (まるにあさのは) | Hemp leaf in a circle |
 | `hosowa-ni-asa-no-ha` name | Follaje de cáñamo en un aro fino | 細輪に麻の葉 (ほそわにあさのは) | Hemp foliage in a fine ring |

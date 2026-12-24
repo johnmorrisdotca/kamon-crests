@@ -27,6 +27,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-kara-mokko` name | 원 안의 당모과 | 丸に唐木瓜 (まるにからもっこう) | Chinese quince blossom in a circle |
 | `maru-ni-ken-mokko` name | 원 안의 검 모과 | 丸に剣木瓜 (まるにけんもっこう) | Sword quince blossom in a circle |
 | `itowa-ni-nozoki-mokko` name | 실 고리 안의 들여다보는 모과 | 糸輪に覗き木瓜 (いとわにのぞきもっこう) | Peeping quince blossom in a thread ring |
+| `mitsuwari-ka` name | 삼등분한 참외 틀 | 三つ割り窠 (みつわりか) | Three split melon frames |
 | `mitsuwari-mokko` name | 삼등분한 모과 | 三つ割り木瓜 (みつわりもっこう) | Three split quince blossoms |
 | `tsuru-mokko` name | 덩굴 모과 | 蔓木瓜 (つるもっこう) | Quince blossom with vines |
 | `uri-ni-chigai-takanoha` name | 참외 안의 엇갈린 매의 깃 | 瓜に違い鷹の羽 (うりにちがいたかのは) | Crossed hawk feathers in a melon |

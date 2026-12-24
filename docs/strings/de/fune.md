@@ -9,3 +9,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hokake-bune` name | Segelschiff | 帆掛け船 (ほかけぶね) | Ship under sail |
 | `fune` name | Boot | 舟 (ふね) | Boat |
 | `fune` description | Ein einzelner Mast ragt über einem gebogenen Rumpf auf. Weiße Stiche verlaufen paarweise entlang des Decks. | 弧を描く船体の中央に一本の帆柱が立ちます。甲板に沿って左右に同じ白い縫い目を並べます。 | A single mast rises above a curved hull. Paired white stitches follow the deck. |
+| `ochiba-bune` name | Boot aus gefallenen Blättern | 落葉船 (おちばぶね) | Fallen-leaf boat |

@@ -14,6 +14,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `shin-no-asa-no-ha-kuzushi` name | 真の麻の葉崩し (しんのあさのはくずし) | Stylized true hemp leaf |
 | `shin-no-asa-no-ha-kuzushi` construction | 小さな丸のまわりに、のこぎりの歯のような縁の葉を六枚、6分の1回転ずつ回して置きます。上を向いた葉を一枚、定規で作図します。左右の縁は、となりの葉との間の線の上で分かれ、外の円の上の葉先まで進み、片側に三つずつ歯があります。歯の長い辺は外へ進んでとがり、短い辺は先の下へ切りこんで戻ります。葉の真ん中には白い筋を一本通し、葉先の手前で止めます。葉と葉の間は白い線で、葉と丸の間は白い円で分けます。この葉をほかの五か所へ回します。 | Six saw-toothed leaves stand round a small disc, a sixth of a turn apart. One leaf is ruled pointing up: its two edges leave its neighbours’ on the lines halfway between the leaves and run to the tip on the outer circle, each with three teeth. A tooth’s long edge runs out to its point, and a short edge cuts back under the point to a notch. A white vein runs up the middle of the leaf and stops short of the tip. White lines part each leaf from the next, and a white circle parts the leaves from the disc. The leaf is turned to the other five places. |
 | `shin-no-asa-no-ha-kuzushi` source, place | 右頁、一段目、右から一列目「真のあさの葉くづし」 | right page, first row, first column from the right: 真のあさの葉くづし |
+| `yabure-asa-no-ha` name | 破れ麻の葉 (やぶれあさのは) | Broken hemp leaf |
+| `yabure-asa-no-ha` construction | 六つの先を持つ麻の葉が二つ、間の半分の葉を一つ共有して並びます。葉はところどころ欠けていて、一枚そろった葉、半分だけの葉、線だけの所が残ります。 | Two six-pointed hemp stars stand side by side and share one half leaf. Some of their leaves are torn away: whole leaves, half leaves and one bare line are left. |
+| `yabure-asa-no-ha` source, place | 左頁、四段目、右から四列目「やぶれあさの葉」 | left page, fourth row, fourth column from the right: やぶれあさの葉 |
 | `mitsuwari-asa-no-ha` name | 三つ割り麻の葉 (みつわりあさのは) | Three-part hemp leaf |
 | `mitsuwari-asa-no-ha` construction | 先のとがった葉の三つの組で、三角の空きを囲みます。 | Three groups of pointed leaves surround a triangular opening. |
 | `mitsuwari-asa-no-ha` source, place | 右頁、四段目、右から一列目「三ッわりあさの葉」 | right page, fourth row, first column from the right: 三ッわりあさの葉 |

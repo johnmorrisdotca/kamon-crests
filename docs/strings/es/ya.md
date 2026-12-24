@@ -9,8 +9,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chigai-ya` name | Flechas cruzadas | 違い矢 (ちがいや) | Crossed arrows |
 | `yahazu` name | Muesca de flecha | 矢筈 (やはず) | Arrow nock |
 | `chigai-yahazu` name | Muescas de flecha cruzadas | 違い矢筈 (ちがいやはず) | Crossed arrow nocks |
+| `wari-ya` name | Flechas divididas | 割り矢 (わりや) | Split arrows |
 | `chuwa-ni-mitsu-yahazu` name | Tres muescas de flecha en un aro medio | 中輪に三つ矢筈 (ちゅうわにみつやはず) | Three arrow nocks in a medium ring |
 | `mitsu-ya-chigai` name | Tres flechas cruzadas | 三つ矢違い (みつやちがい) | Three crossed arrows |
+| `mushikui-sanbon-ya` name | Tres flechas carcomidas | 虫喰い三本矢 (むしくいさんぼんや) | Three worm-eaten arrows |
 | `maru-ni-chigai-ya` name | Flechas cruzadas en un círculo | 丸に違い矢 (まるにちがいや) | Crossed arrows in a circle |
 | `maru-ni-yahazu` name | Muesca de flecha en un círculo | 丸に矢筈 (まるにやはず) | Arrow nock in a circle |
 | `maru-ni-ippon-ya` name | Una flecha en un círculo | 丸に一本矢 (まるにいっぽんや) | One arrow in a circle |
@@ -21,6 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mitsu-chigai-ya` name | Tres flechas cruzadas en un círculo | 丸に三つ違い矢 (まるにみつちがいや) | Three crossed arrows in a circle |
 | `maru-ni-mitsu-ya` name | Tres flechas en un círculo | 丸に三つ矢 (まるにみつや) | Three arrows in a circle |
 | `sanbon-narabi-ya` name | Tres flechas lado a lado | 三本並び矢 (さんぼんならびや) | Three arrows side by side |
+| `chigai-yajiri` name | Puntas de flecha cruzadas | 違い矢尻 (ちがいやじり) | Crossed arrowheads |
 | `yatsu-yaguruma` name | Rueda de ocho flechas | 八つ矢車 (やつやぐるま) | Eight-arrow wheel |
 | `maru-ni-yatsu-yaguruma` name | Rueda de ocho flechas en un círculo | 丸に八つ矢車 (まるにやつやぐるま) | Eight-arrow wheel in a circle |
 | `mitsu-ken-ya` name | Tres flechas con espadas | 三つ剣矢 (みつけんや) | Three sword arrows |

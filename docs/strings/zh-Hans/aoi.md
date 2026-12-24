@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-tsuru-aoi-maru` name | 三片带蔓葵叶围成的圆 | 三つ蔓葵丸 (みつつるあおいまる) | Round of three vining hollyhocks |
 | `mitsu-wari-aoi` name | 三等分的葵叶 | 三つ割り葵 (みつわりあおい) | Three-part split hollyhock |
 | `mitsu-wari-tachi-aoi` name | 三等分的直立葵叶 | 三つ割り立ち葵 (みつわりたちあおい) | Three-part split standing hollyhock |
+| `tsuru-tsuba-ni-aoi` name | 蔓草刀锷中的葵叶 | 蔓鍔に葵 (つるつばにあおい) | Hollyhock in a sword guard of vines |
 | `hitotsu-tsuru-aoi` name | 一片带蔓的葵叶 | 一つ蔓葵 (ひとつつるあおい) | One vining hollyhock |
 | `ura-hana-aoi` name | 背面葵花 | 裏花葵 (うらはなあおい) | Hollyhock flower from behind |
 | `futaba-oikake-aoi` name | 二叶追葵 | 二葉追い掛け葵 (ふたばおいかけあおい) | Two chasing hollyhock leaves |

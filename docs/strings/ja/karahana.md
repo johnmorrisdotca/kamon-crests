@@ -11,6 +11,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chu-kage-karahana` name | 中陰唐花 (ちゅうかげからはな) | Arabesque flower in medium outline |
 | `chu-kage-karahana` construction | 丸いふくらみが連なる輪郭の内側に、先の丸い花びらを五枚置きます。先が丸く中を白く抜いた雄しべを、小さな丸い中心に向けて並べます。 | A scalloped outline surrounds five rounded petals. Hollow, round-tipped stamens lead back towards a small circular heart. |
 | `chu-kage-karahana` source, place | 左頁、四段目、右から二列目「中かげ唐はな」 | left page, fourth row, second column from the right: 中かげ唐はな |
+| `fusen-hana-ryo` name | 浮線花綾 (ふせんはなりょう) | Floating-line flower roundel |
+| `fusen-hana-ryo` construction | 横から見た花が下で開きます。花びらは左右に五枚ずつ、真ん中につぼみがあり、その上で二本のしべが外へ巻きます。両わきには先のとがった花びらが四枚ずつ羽のように立ち、上で寄り合い、その内側に先の丸い触角のような形が一組入ります。羽の根元には、小さな目の付いたくちばしのような形があり、花の左右からは茎が輪になって花の付け根へ戻ります。 | A flower seen from the side opens at the bottom, with five petals to a side, a bud in the middle and two stamens that curl outward above it. Two groups of four pointed petals rise beside it like wings and meet at the top, over a pair of feelers with round ends. A beak-shaped lobe with a small eye stands at the foot of each wing, and a stalk loops down from each side of the flower to its base. |
+| `fusen-hana-ryo` source, place | 左頁、二段目、右から四列目「ふせん花りやう」 | left page, second row, fourth column from the right: ふせん花りやう |
 | `ken-karahana-kuzushi` name | 剣唐花崩し (けんからはなくずし) | Stylized sword arabesque flower |
 | `ken-karahana-kuzushi` construction | 丸い中心のまわりに、丸いふくらみのある花びらをすき間を空けて五枚並べ、その一枚を真下に向けます。各花びらの中に、中心側が細く、先端の手前で広がる白い剣を直線で抜きます。 | Five separated, scalloped petals turn about a round heart, with one pointing down. A white sword is ruled inside each petal, narrow at the heart and flaring before its point. |
 | `ken-karahana-kuzushi` source, place | 左頁、三段目、右から一列目「けんから花くづし」 | left page, third row, first column from the right: けんから花くづし |

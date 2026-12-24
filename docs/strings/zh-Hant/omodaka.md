@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `omodaka` name | 直立的澤瀉 | 立ち沢瀉 (たちおもだか) | Standing water plantain |
 | `itowa-ni-omodaka` name | 極細圈內的澤瀉 | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
 | `maru-ni-omodaka` name | 圓框內直立的澤瀉 | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
+| `chuwa-ni-daki-omodaka` name | 中圈內相抱的澤瀉 | 中輪に抱き沢瀉 (ちゅうわにだきおもだか) | Embracing arrowheads in a medium ring |
 | `mitsu-omodaka-no-maru` name | 三片澤瀉圍成的圓 | 三つ沢瀉の丸 (みつおもだかのまる) | Three water plantains in a round |
 | `mitsumori-omodaka` name | 三片簇擁的澤瀉 | 三つ盛り沢瀉 (みつもりおもだか) | Three clustered water plantains |
 | `mitsuwari-omodaka` name | 三等分的澤瀉 | 三つ割り沢瀉 (みつわりおもだか) | Three split arrowheads |

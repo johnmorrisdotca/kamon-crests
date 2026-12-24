@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-rinpo` name | Fünfspeichiges Dharma-Rad | 五つ輪宝 (いつつりんぽう) | Five-spoked Dharma wheel |
 | `kage-rinpo` name | Dharma-Rad in Umrissform | 陰輪宝 (かげりんぽう) | Outlined Dharma wheel |
 | `mitsu-rinpo` name | Dharma-Rad mit sechs Knäufen | 三つ輪宝 (みつりんぽう) | Dharma wheel with six knobs |
+| `miyake-rinpo` name | Dharma-Rad der Miyake | 三宅輪宝 (みやけりんぽう) | Miyake Dharma wheel |
 | `mutsu-rinpo-kuzushi` name | Sechsspeichiges, abgewandeltes Dharma-Rad | 六つ輪宝崩し (むつりんぽうくずし) | Six-spoked altered Dharma wheel |
 | `rinpo` name | Dharma-Rad | 輪宝 (りんぽう) | Dharma wheel |
 | `rinpo-bishi` name | Dharma-Rad-Raute | 輪宝菱 (りんぽうびし) | Dharma wheel lozenge |

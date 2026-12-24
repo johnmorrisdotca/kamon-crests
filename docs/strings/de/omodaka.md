@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `omodaka` name | Stehendes Pfeilkraut | 立ち沢瀉 (たちおもだか) | Standing water plantain |
 | `itowa-ni-omodaka` name | Pfeilkraut im Fadenring | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
 | `maru-ni-omodaka` name | Stehendes Pfeilkraut im Kreis | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
+| `chuwa-ni-daki-omodaka` name | Sich umarmendes Pfeilkraut im mittleren Ring | 中輪に抱き沢瀉 (ちゅうわにだきおもだか) | Embracing arrowheads in a medium ring |
 | `mitsu-omodaka-no-maru` name | Drei Pfeilkräuter im Kreis | 三つ沢瀉の丸 (みつおもだかのまる) | Three water plantains in a round |
 | `mitsumori-omodaka` name | Drei gehäufte Pfeilkräuter | 三つ盛り沢瀉 (みつもりおもだか) | Three clustered water plantains |
 | `mitsuwari-omodaka` name | Drei geteilte Pfeilkräuter | 三つ割り沢瀉 (みつわりおもだか) | Three split arrowheads |

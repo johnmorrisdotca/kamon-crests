@@ -62,6 +62,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chiri-sakura` name | 散り桜 (ちりざくら) | Scattered cherry blossoms |
 | `chiri-sakura` construction | 離れた三つの桜を斜めに散らします。それぞれに先の割れた花びらを五枚と小さな中心を置き、花びらの間を細い白線で分けます。 | Three detached cherry blossoms descend diagonally. Each has five notched petals, a small centre and narrow white seams between the petals. |
 | `chiri-sakura` source, place | 左頁、二段目、右から一列目「ちり櫻」 | left page, second row, first column from the right: ちり櫻 |
+| `kineya-zakura` name | 杵屋桜 (きねやざくら) | Kineya cherry blossom |
+| `kineya-zakura` construction | 小さな桜の花七つを、長い茎の先に付けて束のように並べます。真ん中の茎はまっすぐで、上の二本はそこから分かれ、残りの四本は下から左右に曲がって伸びます。 | Seven small cherry blossoms stand on long stalks like a bunch. The middle stalk is straight, the top pair branches from it, and two more pairs curve up from the ground. |
+| `kineya-zakura` source, place | 右頁、四段目、右から四列目「きねやさくら」 | right page, fourth row, fourth column from the right: きねやさくら |
 | `hosokawa-sakura` name | 細川桜 (ほそかわざくら) | Hosokawa cherry blossom |
 | `hosokawa-sakura` construction | 丸い中心を囲む幅広い花びら五枚に、先の丸い雄しべを三本ずつ広げます。 | Three round-tipped stamens spread across each of five wide petals around the round centre. |
 | `hosokawa-sakura` source, place | 右頁、三段目、右から二列目「細川さくら」 | right page, third row, second column from the right: 細川さくら |

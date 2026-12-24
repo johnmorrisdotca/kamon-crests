@@ -24,4 +24,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-yamazakura` name | Cerisier de montagne dans un cercle | 丸に山桜 (まるにやまざくら) | Mountain cherry in a circle |
 | `maru-ni-sakura` name | Fleur de cerisier dans un cercle | 丸に桜 (まるにさくら) | Cherry blossom in a circle |
 | `chiri-sakura` name | Fleurs de cerisier éparses | 散り桜 (ちりざくら) | Scattered cherry blossoms |
+| `kineya-zakura` name | Fleur de cerisier des Kineya | 杵屋桜 (きねやざくら) | Kineya cherry blossom |
 | `hosokawa-sakura` name | Fleur de cerisier des Hosokawa | 細川桜 (ほそかわざくら) | Hosokawa cherry blossom |

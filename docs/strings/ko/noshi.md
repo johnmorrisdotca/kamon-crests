@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kazari-noshi` name | 장식 노시 | 飾り熨斗 (かざりのし) | Decorative noshi |
 | `mukai-noshi` name | 마주 보는 노시 | 向かい熨斗 (むかいのし) | Facing noshi |
 | `noshi-cho` name | 접은 종이 나비 | 熨斗蝶 (のしちょう) | Butterfly of folded paper |
+| `ori-noshi-cho` name | 접은 노시 나비 | 折り熨斗蝶 (おりのしちょう) | Folded noshi butterfly |
 | `tabane-noshi` name | 묶은 노시 | 束ね熨斗 (たばねのし) | Bundled noshi |
 | `katabami-noshi` name | 괭이밥 모양 노시 | 片喰熨斗 (かたばみのし) | Noshi wood sorrel |
 | `noshi-no-maru` name | 노시의 원형 | 熨斗の丸 (のしのまる) | Noshi strips in a ring |

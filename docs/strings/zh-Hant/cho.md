@@ -29,7 +29,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `cho-guruma` name | 蝴蝶車輪 | 蝶車 (ちょうぐるま) | Butterfly wheel |
 | `fusen-cho-bishi` name | 浮線蝴蝶菱形 | 浮線蝶菱 (ふせんちょうびし) | Floating-line butterfly diamond |
 | `joge-no-mukai-cho` name | 上下相對蝶 | 上下の向かい蝶 (じょうげのむかいちょう) | Butterflies facing up and down |
+| `mukai-bizen-cho` name | 相對的備前蝴蝶 | 向かい備前蝶 (むかいびぜんちょう) | Facing Bizen butterflies |
 | `mukai-cho` name | 相對的蝴蝶 | 対い蝶 (むかいちょう) | Facing butterflies |
 | `sayu-no-mukai-cho` name | 左右相對的蝴蝶 | 左右の対い蝶 (さゆうのむかいちょう) | Left and right facing butterflies |
+| `takebe-cho` name | 建部蝴蝶 | 建部蝶 (たけべちょう) | Takebe butterflies |
 | `mitsu-tobi-cho` name | 三隻飛蝶 | 三つ飛び蝶 (みつとびちょう) | Three flying butterflies |
 | `yoshida-cho` name | 吉田蝴蝶 | 吉田蝶 (よしだちょう) | Yoshida butterflies |

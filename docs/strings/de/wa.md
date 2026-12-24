@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `genji-wa` name | Genji-Ring | 源氏輪 (げんじわ) | Genji ring |
 | `janome-wa` name | Schlangenaugen-Ring | 蛇の目輪 (じゃのめわ) | Snake's-eye ring |
 | `oboro-wa` name | Ring im Dunst | 朧輪 (おぼろわ) | Misty ring |
+| `so-no-fuji-wa` name | Vereinfachter Glyzinienring | 草の藤輪 (そうのふじわ) | Simplified wisteria ring |
 | `hyojun-hosowa` name | Dünner Standardring | 標準細輪 (ひょうじゅんほそわ) | Standard thin ring |
 | `hosowa` name | Dünner Ring | 細輪 (ほそわ) | Thin ring |
 | `chuwa` name | Mittlerer Ring | 中輪 (ちゅうわ) | Medium ring |

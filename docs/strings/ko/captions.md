@@ -119,6 +119,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `eboshi-cap` | 관모 (에보시) | 烏帽子 | Court cap |
 | part `kabuto-helmet` | 투구 | 兜 | Helmet |
 | part `fire-bell` | 반종(半鐘, 작은 경종) | 半鐘 | Fire bell |
+| part `gong-plate` | 운판(雲板) | 打板 | Temple gong plate |
 | part `conical-hat` | 삿갓 | 笠 | Conical hat |
 | part `umbrella` | 우산 | 傘 | Umbrella |
 | part `round-fan` | 둥근 부채 | 団扇 | Round fan |
@@ -149,7 +150,6 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `mamezo-doll` | 오뚝이 | 豆蔵 | Balancing doll |
 | part `spool-toy` | 죽방울 | 輪鼓 | String-spun spool |
 | part `paper-lantern` | 초롱 | 提灯 | Paper lantern |
-| part `gong-plate` | 타판 | 打板 | Temple gong plate |
 | part `weaving-beam` | 베틀 도투마리 | 榺 | Weaving beam |
 | part `horse-bit` | 재갈 | 轡 | Horse bit |
 | part `harness-leaf` | 행엽 | 杏葉 | Harness leaf |
@@ -158,6 +158,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `fan-paper` | 부채 종이 | 地紙 | Fan paper |
 | part `ball-holder` | 공 받침대 | 鞠挟み | Ball holder |
 | part `paddle` | 노 | 櫂 | Paddle |
+| part `feather-brush` | 깃털 비(羽箒) | 羽箒 | Feather brush |
 | part `shuttlecock` | 제기 | 羽根 | Shuttlecock |
 | part `battledore` | 하고이타 | 羽子板 | Battledore |
 | part `thread-spool` | 실감개 | 糸巻 | Thread spool |

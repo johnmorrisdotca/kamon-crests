@@ -8,6 +8,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `komonji-kame` name | 古文字亀 (こもんじがめ) | Turtle in an old character form |
 | `komonji-kame` construction | 細輪の内側に、円弧で亀の頭と肩、外へ広がる四つの足を作ります。甲羅の左右に、直線で囲んだ小さな穴を四つずつ白く抜きます。左右は中心線を軸に左右反転した形にします。 | Circular arcs draw the turtle's head, the shoulders and the four swept feet inside a thin ring. Four small ruled openings are cut in each half of its shell. The two halves mirror across the upright axis. |
 | `komonji-kame` source, place | 左頁、一段目、右から二列目「古文字亀」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, second column from the right: 古文字亀 (measured, and drawn with compass and ruler) |
+| `kudari-kame` name | 下り亀 (くだりがめ) | Descending turtle |
+| `kudari-kame` construction | 頭を下にした亀を、丸くまとまった長い蓑毛の中に置きます。蓑毛には細い白い筋が三つの流れで入ります。甲羅は細いほうを上にして、中央に甲板を縦に一列、左右に対の甲板を並べます。両肩に足が一本ずつ出て、頭は左を向きます。頭の下は蓑毛が開いて細長い白い所になり、外の円のふちまで届きます。 | A turtle hangs head down inside a round mantle of its own long hair, cut by fine white lines in three sweeps. The shell has its narrow end at the top, with a row of plates down the middle and paired plates at both sides. A foot shows at each shoulder, and the head turns to the left. Below the head the hair opens into a long white space that reaches the rim. |
+| `kudari-kame` source, place | 左頁、三段目、右から一列目「くだり亀」 | left page, third row, first column from the right: くだり亀 |
 | `nobori-kame-no-maru` name | 登り亀の丸 (のぼりがめのまる) | Climbing turtle circle |
 | `nobori-kame-no-maru` construction | 弧の白い筋を亀の甲のまわりに通します。甲の縁の内側に正六角形の甲板を交互の列に並べます。細くとがった先が頭の脇に上がります。 | Sweep curved paper lines around the shell. Lay regular hexagonal plates in staggered rows inside the rim. A narrow tip rises beside the head. |
 | `nobori-kame-no-maru` source, place | 左頁、一段目、右から一列目「登りかめの丸」 | left page, first row, first column from the right: 登りかめの丸 |

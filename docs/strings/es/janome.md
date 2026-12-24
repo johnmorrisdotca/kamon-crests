@@ -11,4 +11,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-neji-janome` name | Cinco ojos de serpiente retorcidos | 五つ捻じ蛇の目 (いつつねじじゃのめ) | Five twisted snake's eyes |
 | `nanatsu-janome` name | Siete ojos de serpiente | 七つ蛇の目 (ななつじゃのめ) | Seven snake's eyes |
 | `maru-ni-janome` name | Ojo de serpiente en un círculo | 丸に蛇の目 (まるにじゃのめ) | Snake's eye in a circle |
+| `ken-janome` name | Ojo de serpiente con puntas de espada | 剣蛇の目 (けんじゃのめ) | Snake's eyes with sword points |
 | `ken-ume-janome` name | Ojos de serpiente de ciruelo con espadas | 剣梅蛇の目 (けんうめじゃのめ) | Sword plum snake's eyes |

@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hitotsu-choji` name | Un clou de girofle | 一つ丁子 (ひとつちょうじ) | One clove |
 | `futowa-ni-tsuru-choji` name | Clous de girofle à vrilles dans un anneau épais | 太輪に蔓丁子 (ふとわにつるちょうじ) | Vine cloves in a thick ring |
 | `mitsu-choji` name | Trois clous de girofle | 三つ丁子 (みつちょうじ) | Three cloves |
+| `oikake-choji` name | Clous de girofle se poursuivant | 追いかけ丁子 (おいかけちょうじ) | Chasing cloves |
 | `sumitate-yotsu-choji` name | Quatre clous de girofle posés sur la pointe | 隅立て四つ丁子 (すみたてよつちょうじ) | Four cloves in a corner-up layout |
 | `itsutsu-choji` name | Cinq clous de girofle | 五つ丁子 (いつつちょうじ) | Five cloves |
 | `mutsu-choji` name | Six clous de girofle | 六つ丁子 (むつちょうじ) | Six cloves |

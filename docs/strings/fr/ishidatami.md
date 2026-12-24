@@ -8,6 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ishidatami` description | Forme de base de cette famille : Roue de dallage. Motifs : Motif, Forme géométrique. | この系統の基本の紋は「石畳車」です。題材は模様、図形です。 | The base crest of this family is “Stone-pavement wheel”. Motifs: Pattern, Geometric shape. |
 | `ishidatami-guruma` name | Roue de dallage | 石畳車 (いしだたみぐるま) | Stone-pavement wheel |
 | `mitsuwari-ishidatami` name | Dallage divisé en trois | 三つ割り石畳 (みつわりいしだたみ) | Three-part paving stones |
+| `chuwa-ni-tsuchiya-ishi` name | Pierres des Tsuchiya dans un anneau moyen | 中輪に土屋石 (ちゅうわにつちやいし) | Tsuchiya stones in a medium ring |
 | `maru-ni-mitsu-ishi` name | Trois pierres dans un cercle | 丸に三つ石 (まるにみついし) | Three stones in a circle |
 | `mitsu-ishi` name | Trois pierres | 三つ石 (みついし) | Three stones |
 | `maru-ni-sumitate-yotsume-ishi` name | Quatre pierres sur la pointe dans un cercle | 丸に隅立て四つ目石 (まるにすみたてよつめいし) | Four stones on point in a circle |

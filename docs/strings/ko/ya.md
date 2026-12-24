@@ -9,8 +9,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chigai-ya` name | 엇갈린 화살 | 違い矢 (ちがいや) | Crossed arrows |
 | `yahazu` name | 화살 오늬 | 矢筈 (やはず) | Arrow nock |
 | `chigai-yahazu` name | 엇갈린 화살 오늬 | 違い矢筈 (ちがいやはず) | Crossed arrow nocks |
+| `wari-ya` name | 갈라진 화살 | 割り矢 (わりや) | Split arrows |
 | `chuwa-ni-mitsu-yahazu` name | 중간 고리 안의 화살 오늬 셋 | 中輪に三つ矢筈 (ちゅうわにみつやはず) | Three arrow nocks in a medium ring |
 | `mitsu-ya-chigai` name | 엇갈린 화살 셋 | 三つ矢違い (みつやちがい) | Three crossed arrows |
+| `mushikui-sanbon-ya` name | 벌레 먹은 화살 셋 | 虫喰い三本矢 (むしくいさんぼんや) | Three worm-eaten arrows |
 | `maru-ni-chigai-ya` name | 원 안의 엇갈린 화살 | 丸に違い矢 (まるにちがいや) | Crossed arrows in a circle |
 | `maru-ni-yahazu` name | 원 안의 화살 오늬 | 丸に矢筈 (まるにやはず) | Arrow nock in a circle |
 | `maru-ni-ippon-ya` name | 원 안의 화살 하나 | 丸に一本矢 (まるにいっぽんや) | One arrow in a circle |
@@ -21,6 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mitsu-chigai-ya` name | 원 안의 엇갈린 화살 셋 | 丸に三つ違い矢 (まるにみつちがいや) | Three crossed arrows in a circle |
 | `maru-ni-mitsu-ya` name | 원 안의 화살 셋 | 丸に三つ矢 (まるにみつや) | Three arrows in a circle |
 | `sanbon-narabi-ya` name | 나란한 화살 셋 | 三本並び矢 (さんぼんならびや) | Three arrows side by side |
+| `chigai-yajiri` name | 엇갈린 화살촉 | 違い矢尻 (ちがいやじり) | Crossed arrowheads |
 | `yatsu-yaguruma` name | 화살 여덟의 수레바퀴 | 八つ矢車 (やつやぐるま) | Eight-arrow wheel |
 | `maru-ni-yatsu-yaguruma` name | 원 안의 화살 여덟의 수레바퀴 | 丸に八つ矢車 (まるにやつやぐるま) | Eight-arrow wheel in a circle |
 | `mitsu-ken-ya` name | 검이 붙은 화살 셋 | 三つ剣矢 (みつけんや) | Three sword arrows |

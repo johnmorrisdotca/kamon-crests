@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `omodaka` name | Sagittaire dressée | 立ち沢瀉 (たちおもだか) | Standing water plantain |
 | `itowa-ni-omodaka` name | Sagittaire dans un anneau filiforme | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
 | `maru-ni-omodaka` name | Sagittaire dressée dans un cercle | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
+| `chuwa-ni-daki-omodaka` name | Sagittaires enlacées dans un anneau moyen | 中輪に抱き沢瀉 (ちゅうわにだきおもだか) | Embracing arrowheads in a medium ring |
 | `mitsu-omodaka-no-maru` name | Trois sagittaires en rond | 三つ沢瀉の丸 (みつおもだかのまる) | Three water plantains in a round |
 | `mitsumori-omodaka` name | Trois sagittaires groupées | 三つ盛り沢瀉 (みつもりおもだか) | Three clustered water plantains |
 | `mitsuwari-omodaka` name | Trois sagittaires divisées | 三つ割り沢瀉 (みつわりおもだか) | Three split arrowheads |

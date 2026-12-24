@@ -19,4 +19,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oboro-mitsu-gumi-kikko` name | 흐릿한 세 겹 얽은 귀갑 | 朧三つ組み亀甲 (おぼろみつぐみきっこう) | Hazy three interlaced tortoise shells |
 | `hako-kikko` name | 상자 모양 귀갑 | 箱亀甲 (はこきっこう) | Box tortoise shell |
 | `itowa-ni-kikko-kuzushi` name | 실 고리 안의 변형 귀갑 | 糸輪に亀甲崩し (いとわにきっこうくずし) | Stylised tortoise shell in a thread ring |
+| `kuzushi-kikko-hanabishi` name | 변형한 귀갑 안의 꽃마름모 | 崩し亀甲花菱 (くずしきっこうはなびし) | Broken-up tortoiseshell with a flower lozenge |
+| `hanairi-mitsu-kikko-kuzushi` name | 꽃을 넣은 열린 귀갑 셋 | 花入り三つ亀甲崩し (はないりみつきっこうくずし) | Three joined tortoise shells with a flower |
 | `mitsuwari-kumiawase-kikko` name | 삼등분해 맞물린 귀갑 | 三つ割り組合せ亀甲 (みつわりくみあわせきっこう) | Three-way split joined tortoise shells |

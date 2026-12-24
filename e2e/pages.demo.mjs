@@ -15,6 +15,7 @@ const pages = [
 
 for (const { name, url, ready, screenshot, mask } of pages) {
   test(`${name} passes the accessibility scan`, async ({ page }) => {
+    test.slow(name === "catalogue", "It checks the tile of every crest.");
     await page.goto(url);
     await expect(page.locator(ready).first()).toBeVisible();
     const { violations } = await new AxeBuilder({ page }).analyze();

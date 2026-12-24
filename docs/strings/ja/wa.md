@@ -20,6 +20,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oboro-wa` name | 朧輪 (おぼろわ) | Misty ring |
 | `oboro-wa` construction | 五つの円で外の山を丸め、となりの円に接する内向きの弧でつなぎます。外縁と同じ中心を使い、糸輪ほどの幅で内縁を描きます。 | Round five lobes with five circles. Join them with five inward arcs tangent to their neighbours. Set the matching curves a thread's width inside the outer edge to leave a band of even width. |
 | `oboro-wa` source, place | 左頁、三段目、右から一列目「おぼろ輪」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, first column from the right: おぼろ輪 (measured, and drawn with compass and ruler) |
+| `so-no-fuji-wa` name | 草の藤輪 (そうのふじわ) | Simplified wisteria ring |
+| `so-no-fuji-wa` construction | 外円と、その内側に半径80の円を打ちます。三分の一ごとに、内側の円に接する半径26の円を左右に打って花びら形を閉じ、隣との境を尖らせます。三つの花びら形の中央は白く抜きます。 | Strike the outer circle and a circle of 80 inside it. In each third, two shoulder circles of 26 touch the inner circle and close the lobe in a point. Leave the three-lobed middle open. |
+| `so-no-fuji-wa` note | 「草」は、手書きのように形をくずして、簡単にかく書き方のことです。この紋帳には、形をきちんと整える「真」を使った名前もあります（20コマの「真の大根」）。 | In the name, 草 (sō) is the free, simplified style, as in handwriting. The book also uses 真 (shin), the formal style, in 真の大根 on frame 20. |
+| `so-no-fuji-wa` source, place | 左頁、一段目、右から三列目「さうのふじわ」 | left page, first row, third column from the right: さうのふじわ |
 | `hyojun-hosowa` name | 標準細輪 (ひょうじゅんほそわ) | Standard thin ring |
 | `hyojun-hosowa` construction | 同じ中心に円を二つ描きます。外側は割付の円、内側はそこから6.4内側の円で、幅は直径の30分の1です。 | Two circles about the centre, the outer the layout circle and the inner struck 6.4 inside it, a thirtieth of the diameter. |
 | `hyojun-hosowa` note | 紋帳の「細ワニ二羽かりがね」（18コマ、右頁、一段目、右から二列目）の、紋を囲む輪は、直径285.5ピクセルで、8.5ピクセル離れた二本の線で描かれています。輪の幅は直径の0.030で、この紋の輪とほぼ同じ太さです。 | The book's 細ワニ二羽かりがね (frame 18, right page, first row, second column from the right) draws its framing ring as two lines 8.5 pixels apart on a ring 285.5 pixels across, 0.030 of its diameter, close to this ring's weight. |

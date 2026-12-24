@@ -8,6 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `karahana` description | Die Grundform dieser Familie ist „Arabeskenblüte“. Motive: Blüte, Muster. | この系統の基本の紋は「唐花」です。題材は花、模様です。 | The base crest of this family is “Arabesque flower”. Motifs: Flower, Pattern. |
 | `karahana` name | Arabeskenblüte | 唐花 (からはな) | Arabesque flower |
 | `chu-kage-karahana` name | Arabeskenblüte in mittlerer Umrissform | 中陰唐花 (ちゅうかげからはな) | Arabesque flower in medium outline |
+| `fusen-hana-ryo` name | Blütenrund mit schwebender Bordüre | 浮線花綾 (ふせんはなりょう) | Floating-line flower roundel |
 | `ken-karahana-kuzushi` name | Stilisierte Arabeskenblüte mit Schwert | 剣唐花崩し (けんからはなくずし) | Stylized sword arabesque flower |
 | `mutsu-karahana` name | Sechsblättrige Arabeskenblüte | 六つ唐花 (むつからはな) | Six-petalled arabesque flower |
 | `tsuru-karahana` name | Rankende Arabeskenblüte | 蔓唐花 (つるからはな) | Vine arabesque flower |

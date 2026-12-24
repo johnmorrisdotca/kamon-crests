@@ -24,4 +24,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-yamazakura` name | 圓框內的山櫻 | 丸に山桜 (まるにやまざくら) | Mountain cherry in a circle |
 | `maru-ni-sakura` name | 圓框內的櫻花 | 丸に桜 (まるにさくら) | Cherry blossom in a circle |
 | `chiri-sakura` name | 飄散的櫻花 | 散り桜 (ちりざくら) | Scattered cherry blossoms |
+| `kineya-zakura` name | 杵屋櫻 | 杵屋桜 (きねやざくら) | Kineya cherry blossom |
 | `hosokawa-sakura` name | 細川櫻 | 細川桜 (ほそかわざくら) | Hosokawa cherry blossom |

@@ -19,4 +19,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oboro-mitsu-gumi-kikko` name | Tres caparazones de tortuga entrelazados en bruma | 朧三つ組み亀甲 (おぼろみつぐみきっこう) | Hazy three interlaced tortoise shells |
 | `hako-kikko` name | Caparazón de tortuga en forma de caja | 箱亀甲 (はこきっこう) | Box tortoise shell |
 | `itowa-ni-kikko-kuzushi` name | Caparazón de tortuga estilizado en un aro de hilo | 糸輪に亀甲崩し (いとわにきっこうくずし) | Stylised tortoise shell in a thread ring |
+| `kuzushi-kikko-hanabishi` name | Rombo floral en un caparazón de tortuga modificado | 崩し亀甲花菱 (くずしきっこうはなびし) | Broken-up tortoiseshell with a flower lozenge |
+| `hanairi-mitsu-kikko-kuzushi` name | Tres caparazones de tortuga abiertos con una flor | 花入り三つ亀甲崩し (はないりみつきっこうくずし) | Three joined tortoise shells with a flower |
 | `mitsuwari-kumiawase-kikko` name | Caparazones de tortuga unidos, divididos en tres | 三つ割り組合せ亀甲 (みつわりくみあわせきっこう) | Three-way split joined tortoise shells |

@@ -44,3 +44,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-yamagata-guruma` name | 五つ山形車 (いつつやまがたぐるま) | Five mountain forms in a wheel |
 | `itsutsu-yamagata-guruma` construction | 二つの端を一本の半径の上に置いた山形の帯を一つ引きます。下の脚は中心へ、上の脚は外の円へ向け、二つの脚の幅をそろえます。それを5分の1回転ずつ四回回し、五つの下の脚を中心で合わせます。 | Rule one chevron band with its two ends on one radius, the lower leg running to the centre and the upper to the layout circle, both legs of one width. Turn it a fifth of the way round four times, so that the five lower legs meet at the centre. |
 | `itsutsu-yamagata-guruma` source, place | 左頁、三段目、右から四列目「五ッ山がたくるま」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, fourth column from the right: 五ッ山がたくるま (measured, and drawn with compass and ruler) |
+| `itowa-ni-kasane-yamamichi` name | 糸輪に重ね山道 (いとわにかさねやまみち) | Layered mountain path in a thin ring |
+| `itowa-ni-kasane-yamamichi` construction | まん中の山が高く、左右の山が少し低い折れ線を、同じ傾きの直線で引きます。それを三段に重ねて太い帯と細い帯を作り、間に細い白い線を残して、両端を輪につなぎます。 | Rule one zigzag with a high fold in the middle and a lower fold on each side, all at the same slope. Set it at three heights for a broad band and a narrow one with a thin white line between them, and join the ends to the ring. |
+| `itowa-ni-kasane-yamamichi` source, place | 右頁、一段目、右から一列目「糸ワかさね山みち」 | right page, first row, first column from the right: 糸ワかさね山みち |

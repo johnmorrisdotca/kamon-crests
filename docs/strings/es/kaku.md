@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oriiri-kaku` name | Cuadrado plegado hacia dentro | 折り入り角 (おりいりかく) | Folded-in square |
 | `sumiiri-kaku` name | Cuadrado con esquinas entrantes | 隅入り角 (すみいりかく) | Inset-corner square |
 | `sumitachi-kaku` name | Cuadrado sobre una esquina | 隅立ち角 (すみたちかく) | Square on its corner |
+| `taishi-kaku` name | Cuadrado Taishi | 太史角 (たいしかく) | Taishi square |
 | `teppo-kaku` name | Cuadrado con apertura redonda | 鉄砲角 (てっぽうかく) | Square with a round opening |
 | `kaku-chigai` name | Marcos cuadrados cruzados | 角違い (かくちがい) | Crossed square frames |
 | `kasane-kaku` name | Cuadrados apilados | 重ね角 (かさねかく) | Stacked squares |
@@ -21,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `musubi-kaku` name | Cuadrado anudado | 結び角 (むすびかく) | Knotted square |
 | `kage-kaku` name | Cuadrado en contorno | 陰角 (かげかく) | Shadow square |
 | `maru-ni-uke` name | Cuadrado en cuatro ganchos en un círculo | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
+| `orikae` name | Cuadrados plegados | 折り替え (おりかえ) | Folded-over squares |
 | `yatsu-ireko-kaku` name | Ocho marcos cuadrados encajados | 八つ入れ子角 (やついれこかく) | Eight nested square frames |
 | `itowa-ni-itsutsu-kaku-chigai` name | Cinco cuadrados entrelazados en un aro de hilo | 糸輪に五つ角違い (いとわにいつつかくちがい) | Five interlaced squares in a thread ring |
 | `sumikiri-kaku-ni-futatsu-hikiryo` name | Dos barras en un cuadrado de esquinas cortadas | 隅切り角に二つ引両 (すみきりかくにふたつひきりょう) | Two bars in a cut-corner square |

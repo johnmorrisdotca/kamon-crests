@@ -119,6 +119,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `eboshi-cap` | Coiffe de cour (eboshi) | 烏帽子 | Court cap |
 | part `kabuto-helmet` | Casque | 兜 | Helmet |
 | part `fire-bell` | Cloche d'alarme | 半鐘 | Fire bell |
+| part `gong-plate` | Gong plat de temple | 打板 | Temple gong plate |
 | part `conical-hat` | Chapeau conique | 笠 | Conical hat |
 | part `umbrella` | Parapluie | 傘 | Umbrella |
 | part `round-fan` | Éventail rond | 団扇 | Round fan |
@@ -149,7 +150,6 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `mamezo-doll` | Poupée d'équilibre | 豆蔵 | Balancing doll |
 | part `spool-toy` | Diabolo à ficelle | 輪鼓 | String-spun spool |
 | part `paper-lantern` | Lanterne en papier | 提灯 | Paper lantern |
-| part `gong-plate` | Placa de gong de templo | 打板 | Temple gong plate |
 | part `weaving-beam` | Ensouple | 榺 | Weaving beam |
 | part `horse-bit` | Mors | 轡 | Horse bit |
 | part `harness-leaf` | Hoja de arnés | 杏葉 | Harness leaf |
@@ -158,6 +158,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `fan-paper` | Feuille d'éventail | 地紙 | Fan paper |
 | part `ball-holder` | Porte-balle | 鞠挟み | Ball holder |
 | part `paddle` | Pagaie | 櫂 | Paddle |
+| part `feather-brush` | Plumeau de cérémonie du thé | 羽箒 | Feather brush |
 | part `shuttlecock` | Volant | 羽根 | Shuttlecock |
 | part `battledore` | Pala de volante | 羽子板 | Battledore |
 | part `thread-spool` | Bobine de fil | 糸巻 | Thread spool |

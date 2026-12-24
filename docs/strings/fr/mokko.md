@@ -27,6 +27,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-kara-mokko` name | Fleur de cognassier chinoise dans un cercle | 丸に唐木瓜 (まるにからもっこう) | Chinese quince blossom in a circle |
 | `maru-ni-ken-mokko` name | Fleur de cognassier à épée dans un cercle | 丸に剣木瓜 (まるにけんもっこう) | Sword quince blossom in a circle |
 | `itowa-ni-nozoki-mokko` name | Fleur de cognassier entrevue dans un anneau filiforme | 糸輪に覗き木瓜 (いとわにのぞきもっこう) | Peeping quince blossom in a thread ring |
+| `mitsuwari-ka` name | Trois cadres lobés divisés | 三つ割り窠 (みつわりか) | Three split melon frames |
 | `mitsuwari-mokko` name | Trois fleurs de cognassier divisées | 三つ割り木瓜 (みつわりもっこう) | Three split quince blossoms |
 | `tsuru-mokko` name | Fleur de cognassier à vrilles | 蔓木瓜 (つるもっこう) | Quince blossom with vines |
 | `uri-ni-chigai-takanoha` name | Plumes de faucon croisées dans un melon | 瓜に違い鷹の羽 (うりにちがいたかのは) | Crossed hawk feathers in a melon |

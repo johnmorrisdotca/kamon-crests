@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-tsuru-aoi-maru` name | 덩굴 접시꽃 셋의 원형 | 三つ蔓葵丸 (みつつるあおいまる) | Round of three vining hollyhocks |
 | `mitsu-wari-aoi` name | 삼등분한 접시꽃 | 三つ割り葵 (みつわりあおい) | Three-part split hollyhock |
 | `mitsu-wari-tachi-aoi` name | 삼등분한 세운 접시꽃 | 三つ割り立ち葵 (みつわりたちあおい) | Three-part split standing hollyhock |
+| `tsuru-tsuba-ni-aoi` name | 덩굴 코등이 안의 접시꽃 | 蔓鍔に葵 (つるつばにあおい) | Hollyhock in a sword guard of vines |
 | `hitotsu-tsuru-aoi` name | 덩굴 접시꽃 하나 | 一つ蔓葵 (ひとつつるあおい) | One vining hollyhock |
 | `ura-hana-aoi` name | 뒤에서 본 접시꽃 | 裏花葵 (うらはなあおい) | Hollyhock flower from behind |
 | `futaba-oikake-aoi` name | 뒤쫓는 접시꽃 잎 둘 | 二葉追い掛け葵 (ふたばおいかけあおい) | Two chasing hollyhock leaves |

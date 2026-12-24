@@ -54,6 +54,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-kikko-kuzushi` name | 糸輪に亀甲崩し (いとわにきっこうくずし) | Stylised tortoise shell in a thread ring |
 | `itowa-ni-kikko-kuzushi` construction | 糸輪の中央に二重の六角形を二つ並べます。上下には花菱を一つずつ置き、花弁のまわりに細いすき間を残します。 | Two double hexagons sit across the middle of a thread ring. A flower lozenge sits above and below, with narrow white gaps around their lobes. |
 | `itowa-ni-kikko-kuzushi` source, place | 左頁、二段目、右から四列目「糸に亀甲くづし」 | left page, second row, fourth column from the right: 糸に亀甲くづし |
+| `kuzushi-kikko-hanabishi` name | 崩し亀甲花菱 (くずしきっこうはなびし) | Broken-up tortoiseshell with a flower lozenge |
+| `kuzushi-kikko-hanabishi` construction | 横に長い亀甲の上に、縦に長い亀甲を重ねます。どちらも太い帯の内側に細い線があります。手前の亀甲は左右が開いていて、花菱の長い花びらがそこから後ろの亀甲の上まで伸びます。 | A tall tortoise shell lies across a wide one. Each has a thick band and a thin line inside it, and the front one is open at both sides, where the long side petals of a flower lozenge reach out over the shell behind. |
+| `kuzushi-kikko-hanabishi` source, place | 右頁、一段目、右から三列目「崩し亀甲花ひし」 | right page, first row, third column from the right: 崩し亀甲花ひし |
+| `hanairi-mitsu-kikko-kuzushi` name | 花入り三つ亀甲崩し (はないりみつきっこうくずし) | Three joined tortoise shells with a flower |
+| `hanairi-mitsu-kikko-kuzushi` construction | 三つの正六角形を中央で合わせ、外まわりを一本の太い帯にします。中央に花を置きます。花びらは三枚で、どれも丸い山が三つあり、小さな花芯を囲みます。花びらにはしべが一本ずつあります。紋帳には「三ッきつかうくづし」とだけあります。花のない同じ名の紋と区別するため、ここでは「花入り」を付けました。 | Three regular hexagons joined at the middle, drawn as one thick outline. In the middle is a flower of three petals, each with three round lobes, round a small centre, with a stamen on each petal. The book calls this crest only 三ッきつかうくづし, three broken tortoise shells; “with a flower” (花入り) is our addition, to tell it from the crest of that name without one. |
+| `hanairi-mitsu-kikko-kuzushi` source, place | 右頁、三段目、右から一列目「三ッきつかうくづし」 | right page, third row, first column from the right: 三ッきつかうくづし |
 | `mitsuwari-kumiawase-kikko` name | 三つ割り組合せ亀甲 (みつわりくみあわせきっこう) | Three-way split joined tortoise shells |
 | `mitsuwari-kumiawase-kikko` construction | 三方に分かれる広い空きのまわりに、亀甲の一部を三つ置きます。折れ曲がる帯と外側の花菱は、同じ円に沿って切り取ります。 | Three part-shells meet around a broad Y-shaped opening. Their angled bands and the small flower at each outer end are clipped by the same circle. |
 | `mitsuwari-kumiawase-kikko` source, place | 左頁、三段目、右から三列目「三ッワリ組合亀甲」 | left page, third row, third column from the right: 三ッワリ組合亀甲 |
