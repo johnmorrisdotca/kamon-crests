@@ -18,10 +18,10 @@ const SIDE: Mark[] = [[0.2, 0.73, 1], [0.42, 0.815], [0.62, 0.72], [0.645, 0.53]
 const SEED: Mark[] = [[0, 0.045, 1], [0.065, 0.13], [0, 0.215], [-0.065, 0.13]];
 const SEEDS: Mark[] = [[0.1, 0.05, 1], [0.24, 0.085], [0.3, 0.19], [0.15, 0.165]];
 
-/** The fruit `half` wide each way from the centre line, from `top` to `foot`, its white lines `w` wide. */
-export const heartFruit = (half: number, top: number, foot: number, w: number, marks = true): Part => {
+/** The fruit `half` wide each way from the centre line, from `top` to `foot`, its white lines `w` wide; `calyx` is cut out of its foot in place of the three marks. */
+export const heartFruit = (half: number, top: number, foot: number, w: number, calyx?: readonly Region[]): Part => {
   const at = (m: readonly Mark[]): Mark[] => m.map(([x, y, corner]): Mark => [x * half, foot + y * (top - foot), corner]);
   const face = both(at(FACE));
-  const seeds = marks ? [smoothRun(at(SEED)), ...pair([smoothRun(at(SEEDS))])] : [];
+  const seeds = calyx ?? [smoothRun(at(SEED)), ...pair([smoothRun(at(SEEDS))])];
   return { ink: carve([face], [...line(at(MIDDLE), w), ...pair(line(at(SIDE), w)), ...seeds]), edge: face };
 };

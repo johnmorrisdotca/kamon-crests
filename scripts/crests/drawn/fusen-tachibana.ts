@@ -41,7 +41,7 @@ export const fusenTachibanaBuild = (c: Builder): void => {
       { ink: carve([upright], line([[0, 52, 1], [0, 2, 1]], W)), edge: upright },
       { ink: [bud], edge: bud },
       ...sides(carve([side], line([[76, 6.8, 1], [66, 0.4], [48, -9.6, 1]], W)), side),
-      heartFruit(52, 9.6, -61, W, false),
+      heartFruit(52, 9.6, -61, W, []),
       ...sides(carve([outer], [outerSeed]), outer),
       { ink: carve([middle], [seed]), edge: middle },
     ], W)) c.fill(motif, toPath(loops, { k: 1 }), "evenodd");

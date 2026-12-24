@@ -1455,6 +1455,7 @@ export default {
     "kawari-tachibana-bishi": "Tachibana-Raute, Variante",
     "mukai-tachibana-bishi": "Raute aus einander zugewandten Tachibana",
     "fusen-tachibana": "Tachibana mit Schwebelinien",
+    "gyoyo-tachibana": "Tachibana als Geschirrblatt",
   },
   families: {
     "hagoita": "Federballschläger",

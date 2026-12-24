@@ -1110,6 +1110,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 変わり橘菱 (`kawari-tachibana-bishi`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, second row, fifth column from the right (かわり橘びし). Read 2026-12-24. / 2026年12月24日に24コマ左頁、二段目、右から五列目「かわり橘びし」を確認しました。
 - 向かい橘菱 (`mukai-tachibana-bishi`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, first row, second column from the right (むかい橘びし). Read 2026-12-24. / 2026年12月24日に24コマ左頁、一段目、右から二列目「むかい橘びし」を確認しました。
 - 浮線橘 (`fusen-tachibana`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, first row, fourth column from the right (ふせんたち花). Read 2026-12-24. / 2026年12月24日に24コマ左頁、一段目、右から四列目「ふせんたち花」を確認しました。
+- 杏葉橘 (`gyoyo-tachibana`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), right page, second row, second column from the right (きやうよう立花). Read 2026-12-24. / 2026年12月24日に25コマ右頁、二段目、右から二列目「きやうよう立花」を確認しました。
 
 ## Names, readings and houses
 

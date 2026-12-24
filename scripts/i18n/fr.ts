@@ -1455,6 +1455,7 @@ export default {
     "kawari-tachibana-bishi": "Losange de tachibana, variante",
     "mukai-tachibana-bishi": "Losange de tachibana face à face",
     "fusen-tachibana": "Tachibana à lignes flottantes",
+    "gyoyo-tachibana": "Tachibana en feuille de harnais",
   },
   families: {
     "hagoita": "Raquette de volant",
