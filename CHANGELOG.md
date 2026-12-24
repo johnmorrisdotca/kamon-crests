@@ -14,6 +14,7 @@ All notable changes to this project are written here. The format follows
 - **桔梗桐 (`kikyo-giri`).** Three petals of a double bellflower stand in place of the paulownia's leaves, with round buds on three stalks above. Measured from frame 40 of the 1891 crest book. 桐の葉の代わりに八重の桔梗の花びらを三枚置き、その上の三本の茎に丸いつぼみを付けた紋です。1891年の紋帳の40コマの図から寸法を取りました。
 - **利休桐 (`rikyu-giri`).** Three leaves joined in one plain outline, with three small drops inside and three pointed buds above. Measured from frame 39 of the 1891 crest book. 三枚の葉をひとつの輪郭にまとめ、中に小さなしずくの形を三つ、上に先のとがったつぼみを三つ置いた紋です。1891年の紋帳の39コマの図から寸法を取りました。
 - **熨斗桐 (`noshi-giri`).** A tied bundle of noshi strips fans out in place of the paulownia's leaves, with round buds on three stalks above. Measured from frame 31 of the 1891 crest book. 桐の葉の代わりに束ね熨斗を広げ、その上の三本の茎に丸いつぼみを付けた紋です。1891年の紋帳の31コマの図から寸法を取りました。
+- **鷺桐 (`sagi-giri`).** Three herons take the place of the paulownia's leaves and flowers, with a new motif, the heron. Measured from frame 39 of the 1891 crest book. 三羽の鷺で桐の葉と花の形をつくった紋です。新しいモチーフ「鷺」も加えました。1891年の紋帳の39コマの図から寸法を取りました。
 
 ### Changed
 

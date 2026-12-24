@@ -1107,6 +1107,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 桔梗桐 (`kikyo-giri`) was measured from [frame 40](https://dl.ndl.go.jp/pid/780551/1/40), right page, second row, fourth column from the right (桔梗きり). Read 2026-12-24. / 2026年12月24日に40コマ右頁、二段目、右から四列目「桔梗きり」を確認しました。
 - 利休桐 (`rikyu-giri`) was measured from [frame 39](https://dl.ndl.go.jp/pid/780551/1/39), right page, second row, fifth column from the right (利久ぎり). Read 2026-12-24. / 2026年12月24日に39コマ右頁、二段目、右から五列目「利久ぎり」を確認しました。
 - 熨斗桐 (`noshi-giri`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, first row, fifth column from the right (のしぎり). Read 2026-12-24. / 2026年12月24日に31コマ右頁、一段目、右から五列目「のしぎり」を確認しました。
+- 鷺桐 (`sagi-giri`) was measured from [frame 39](https://dl.ndl.go.jp/pid/780551/1/39), right page, first row, fifth column from the right (さぎきり). Read 2026-12-24. / 2026年12月24日に39コマ右頁、一段目、右から五列目「さぎきり」を確認しました。
 
 ## Names, readings and houses
 

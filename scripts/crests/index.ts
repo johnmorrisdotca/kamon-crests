@@ -902,4 +902,7 @@ modules.push(rikyuGiri);
 import * as noshiGiri from "./noshi-giri.ts";
 modules.push(noshiGiri);
 
+import * as sagiGiri from "./sagi-giri.ts";
+modules.push(sagiGiri);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

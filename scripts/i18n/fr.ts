@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "sagi-giri": "Hérons en forme de paulownia",
     "noshi-giri": "Noshi en forme de paulownia",
     "rikyu-giri": "Paulownia de Rikyū",
     "kikyo-giri": "Platycodon en forme de paulownia",

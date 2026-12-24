@@ -222,6 +222,7 @@ const FAMILIES_BY_ID = new Map(FAMILIES.map((one) => [one.id, one]));
 const FAMILY_OF: Record<string, string> = {
   "kagi-giri": "kiri",
   "uchiwa-giri": "kiri",
+  "sagi-giri": "kiri",
   "ryo-mitsu-uroko": "ryu",
   "ryo-mitsu-ken-ni-ichi-no-ji": "ryu",
   "kan-mokko": "mokko",
@@ -465,6 +466,7 @@ const MOTIF_TAGS: Readonly<Record<string, readonly TagId[]>> = {
   sword: ["weapon"],
   stream: ["water"],
   perch: ["object"],
+  heron: ["bird"],
   mountain: ["mountain-and-land"],
   "sun-disc": ["sun-moon-and-stars"],
 };
