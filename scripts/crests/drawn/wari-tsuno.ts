@@ -1,6 +1,6 @@
-// Two antlers that make one circle, from frame 28 of the 1891 crest book. The right one is built and the left is its mirror.
+// Two antlers that close one circle, from frame 28 of the 1891 crest book. The right one is built, the left is its mirror, and one outline takes in both.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, arcTo, bowedArc, carve, circleCircle, lineCircle, nearest, onCircle, seg, shortArc, thickArc, thickSeg, toPath, vadd, vmul, vsub } from "../../construct/compass.ts";
+import { DEG, arcTo, bowedArc, carve, circleCircle, lineCircle, mirrored, nearest, onCircle, reversedRun, seg, shortArc, thickArc, thickSeg, toPath, vadd, vmul, vsub } from "../../construct/compass.ts";
 import type { Circle, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
@@ -29,28 +29,29 @@ const tick = ([x, y]: V, [dx, dy]: V): Region => thickSeg([x - dx * 0.4, y - dy 
 /** Where a circle stands at one height, on the side towards `x`. */
 const at = ({ c, r }: Circle, y: number, x: number): V => nearest(lineCircle([-R, y], [R, y], c, r), [x, y]);
 
-const antler = (): Region[] => {
+const antlers = (): Region[] => {
   const rim: Circle = { c: [0, 0], r: R };
-  const [top, foot] = [R, -R].map((y): V => [HALF, Math.sign(y) * Math.sqrt(R ** 2 - HALF ** 2)]);
+  const foot: V = [HALF, -Math.sqrt(R ** 2 - HALF ** 2)];
   const [corner, turn] = [-57.5, 33].map((y) => at(FRONT, y, 0));
   const shoulder: Circle = { c: vadd(turn, vmul(vsub(FRONT.c, turn), SHOULDER / FRONT.r)), r: SHOULDER };
   const tip = nearest(circleCircle(shoulder.c, shoulder.r, TINE.c, TINE.r), [52, 67]);
   const crook: Circle = { c: nearest(circleCircle(BEAM.c, BEAM.r - CROOK, TINE.c, TINE.r - CROOK), [53, -37]), r: CROOK };
   const [onTine, onBeam] = [TINE, BEAM].map(({ c, r }) => vadd(c, vmul(vsub(crook.c, c), r / (r - CROOK))));
-  const beamTop: V = [HALF, BEAM.c[1] + Math.sqrt(BEAM.r ** 2 - HALF ** 2)];
-  const face: Region = [
-    arcTo(rim, top, foot, false),
+  const inner: Region = [
     seg(foot, NOTCH),
     bowedArc(NOTCH, corner, 1),
     shortArc(FRONT, corner, turn),
     shortArc(shoulder, turn, tip),
     shortArc(TINE, tip, onTine),
     shortArc(crook, onTine, onBeam),
-    arcTo(BEAM, onBeam, beamTop, true),
-    seg(beamTop, top),
+  ];
+  const face: Region = [
+    ...inner,
+    arcTo(BEAM, onBeam, [-onBeam[0], onBeam[1]], true),
+    ...reversedRun(inner.map(mirrored)),
+    arcTo(rim, [-foot[0], foot[1]], foot, false),
   ];
   const cuts: Region[] = [
-    thickArc(KNOB.c, KNOB.r, WHITE, 0, Math.PI),
     ...([[25, 53, -67, -4], [39, 42, -66, -2.5], [54, 31, -66, -1.5], [69, 19, -67.5, -1]] as const).map(([angle, x, y, bow]) => curve(onCircle(KNOB.c, KNOB.r, angle * DEG), [x, y], bow)),
     curve([47.5, -48.5], [60.5, -47.5], -1),
     curve([48.5, -55], [60.5, -54], -1),
@@ -61,13 +62,11 @@ const antler = (): Region[] => {
     ...[-18, -25, -32, -39].map((y) => tick(at(FRONT, y, 0), [6.5, 4])),
   ];
 
-  return carve([face], cuts);
+  return carve([face], [thickArc(KNOB.c, KNOB.r, WHITE, 0, Math.PI), ...cuts, ...cuts.map((cut) => cut.map(mirrored))]);
 };
 
 export const wariTsunoBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
-  const right = antler();
-  c.fill("horn", toPath(right, { k: 1 }), "evenodd");
-  c.fill("horn", toPath(right, { k: 1, mirror: true }), "evenodd");
+  c.fill("horn", toPath(antlers(), { k: 1 }), "evenodd");
 };
