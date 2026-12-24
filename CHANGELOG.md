@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **四つ違い石 (`yotsu-chigai-ishi`).** Four squares on their corners, each lying over the next like a pinwheel. Measured from frame 8 of the 1891 crest book. 角を上下左右に向けた正方形を四つ、風車のように順に重ねた紋です。1891年の紋帳の8コマの図から寸法を取りました。
+
 ### Changed
 
 - **Crests can now come from a second public-domain crest book,** 明治新撰伊呂波分紋帳大全 of 1891 ([NDL 780551](https://dl.ndl.go.jp/pid/780551)), when the 1892 book has no cell for them. Each crest's provenance names its book. `origin: "book"` now means drawn from the crest's own cell in either book. 1892年の紋帳に図がない紋は、著作権の切れたもう一冊の紋帳『明治新撰伊呂波分紋帳大全』（1891年）からも描けるようになりました。どちらの紋帳から描いたかは、紋ごとの出典に書いています。`origin: "book"` は、どちらかの紋帳にある、その紋そのものの図から描いた紋という意味になりました。
