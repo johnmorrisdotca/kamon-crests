@@ -1455,6 +1455,7 @@ export default {
     "mitsu-bunsen": "Trois pièces Bunsen",
     "mitsu-tomoe-ji": "Trois caractères « tomoe » sur un cube",
     "maru-ni-i-no-kanji": "Caractère « puits » dans un cercle",
+    "chuwa-ni-futatsu-suzu": "Deux grelots dans un anneau moyen",
   },
   families: {
     "hagoita": "Raquette de volant",
@@ -1630,6 +1631,7 @@ export default {
     "yama-no-ji": "Caractère « montagne »",
     "tomoe-no-ji": "Caractère « tomoe »",
     "i-no-kanji": "Caractère « puits »",
+    "suzu": "Grelot",
   },
   chapters: {
     "plants": "Plantes",

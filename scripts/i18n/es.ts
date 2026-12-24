@@ -1455,6 +1455,7 @@ export default {
     "mitsu-bunsen": "Tres monedas Bunsen",
     "mitsu-tomoe-ji": "Tres caracteres tomoe en un cubo",
     "maru-ni-i-no-kanji": "Carácter pozo en un círculo",
+    "chuwa-ni-futatsu-suzu": "Dos cascabeles en un aro medio",
   },
   families: {
     "hagoita": "Pala de volante",
@@ -1630,6 +1631,7 @@ export default {
     "yama-no-ji": "Carácter «montaña»",
     "tomoe-no-ji": "Carácter «tomoe»",
     "i-no-kanji": "Carácter «pozo»",
+    "suzu": "Cascabel",
   },
   chapters: {
     "plants": "Plantas",

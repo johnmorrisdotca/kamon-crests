@@ -1455,6 +1455,7 @@ export default {
     "mitsu-bunsen": "三枚文錢",
     "mitsu-tomoe-ji": "立方體上的三個「巴」字",
     "maru-ni-i-no-kanji": "圓框內的「井」字",
+    "chuwa-ni-futatsu-suzu": "中圈內的兩個鈴鐺",
   },
   families: {
     "hagoita": "羽子板",
@@ -1630,6 +1631,7 @@ export default {
     "yama-no-ji": "「山」字",
     "tomoe-no-ji": "「巴」字",
     "i-no-kanji": "「井」字",
+    "suzu": "鈴鐺",
   },
   chapters: {
     "plants": "植物",

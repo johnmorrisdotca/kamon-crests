@@ -911,4 +911,7 @@ modules.push(mitsuTomoeJi);
 import * as maruNiINoKanji from "./maru-ni-i-no-kanji.ts";
 modules.push(maruNiINoKanji);
 
+import * as chuwaNiFutatsuSuzu from "./chuwa-ni-futatsu-suzu.ts";
+modules.push(chuwaNiFutatsuSuzu);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

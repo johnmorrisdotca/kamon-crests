@@ -1455,6 +1455,7 @@ export default {
     "mitsu-bunsen": "Drei Bunsen-Münzen",
     "mitsu-tomoe-ji": "Drei Tomoe-Schriftzeichen auf einem Würfel",
     "maru-ni-i-no-kanji": "Zeichen „Brunnen“ im Kreis",
+    "chuwa-ni-futatsu-suzu": "Zwei Schellen im mittleren Ring",
   },
   families: {
     "hagoita": "Federballschläger",
@@ -1630,6 +1631,7 @@ export default {
     "yama-no-ji": "Zeichen „Berg“",
     "tomoe-no-ji": "Zeichen „Tomoe“",
     "i-no-kanji": "Zeichen „Brunnen“",
+    "suzu": "Schelle",
   },
   chapters: {
     "plants": "Pflanzen",

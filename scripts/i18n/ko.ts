@@ -1455,6 +1455,7 @@ export default {
     "mitsu-bunsen": "분센 엽전 세 닢",
     "mitsu-tomoe-ji": "정육면체 위의 「巴」 자 셋",
     "maru-ni-i-no-kanji": "원 안의 「井」 자",
+    "chuwa-ni-futatsu-suzu": "중간 고리 안의 방울 둘",
   },
   families: {
     "hagoita": "하고이타",
@@ -1630,6 +1631,7 @@ export default {
     "yama-no-ji": "「山」 자",
     "tomoe-no-ji": "「巴」 자",
     "i-no-kanji": "「井」 자",
+    "suzu": "방울",
   },
   chapters: {
     "plants": "식물",
