@@ -6,8 +6,13 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **Eight crests can be found by another of their names:** 竹に雀 for 仙台笹 (`sendai-zasa`), 五本骨扇に月丸 and 佐竹扇 for 日の丸扇 (`hinomaru-ogi`), 折敷に三文字 for 隅切り角に三の字 (`sumikiri-kaku-ni-san-no-ji`), 隅立て四つ目 for 四つ目結 (`yotsume-yui`), 丸に一文字 for 丸に一の字 (`maru-ni-ichi-no-ji`), 唐花菱 for 花菱 (`hanabishi`), 対い鶴 for 向かい鶴 (`mukai-zuru`) and 筋違 and 直違 for 丹羽違い棒 (`niwa-chigai-bo`). 八つの家紋を、よく使われる別の名前でも探せるようにしました。
+
 ### Fixed
 
+- **Two labels of the 1892 crest book are read correctly in the coverage list:** 堀田木瓜 (frame 44) and 三つ割り石畳 (frame 7). No crest changes. 収録状況の一覧で、1892年の紋帳の名前を二つ読み違えていたのを直しました（44コマの堀田木瓜、7コマの三つ割り石畳）。紋の形は変わりません。
 - **An arc that shrinks to a point no longer makes a guide circle without a centre.** No crest changes. 弧が点まで縮んだときに、中心のない補助線の円ができないようにしました。紋の形は変わりません。
 
 ## [1.27.0] - 2026-12-23

@@ -10,7 +10,7 @@ export const sendaiZasa = defineCrest({
   frame: "none",
   motifs: [{ motif: "bamboo", count: 2, arrangement: "facing" }, { motif: "sparrow", count: 2, arrangement: "facing" }],
   families: [],
-  aliases: ["仙台ささ"],
+  aliases: ["仙台ささ", "竹に雀"],
   source: {
     ...SHINSEN_MONCHO,
     frame: 38,

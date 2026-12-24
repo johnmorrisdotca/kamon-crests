@@ -10,7 +10,7 @@ export const mukaiZuru = defineCrest({
   frame: "none",
   motifs: [{ motif: "crane", count: 2, arrangement: "facing" }],
   families: [],
-  aliases: ["向ひ鶴"],
+  aliases: ["向ひ鶴", "対い鶴"],
   construction: {
     en: "Two cranes stand face to face and hold one small sprig between their bills. Their wings and tails cross at the top and the bottom and fill a circle.",
     ja: "二羽の鶴が向かい合い、くちばしで小さな枝を一本くわえます。翼の先と尾が上と下で交わり、全体で円を作ります。",
