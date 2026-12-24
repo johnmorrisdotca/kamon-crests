@@ -997,12 +997,13 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | warrior house Yamauchi (Tosa), about | 土佐藩を治めた外様大名の家です。 | Tozama daimyo of Tosa. |
 | warrior house Yamauchi (Tosa), `mitsu-gashiwa` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house Yamauchi (Tosa), `mitsu-gashiwa` source | 日本語版ウィキペディア | Japanese Wikipedia |
+| demo `home_title` | 日本の家紋のSVG | Japanese family crests as SVG |
 | demo `pitch` | 日本の家紋を、割付（コンパスと定規の作図）から描いたSVGで収録しました。構成部品で検索でき、どの家紋も作図の過程をアニメーションで見られます。 | Japanese family crests as SVG, drawn from their compass-and-ruler construction, broken into parts you can search, with every crest able to draw itself step by step. |
 | demo `name` | 家紋（かもん）は、日本の家々の紋章です。 | Kamon 家紋 are the crests of Japan's families. |
-| demo `nameLink` | 名前について（英語） | About the name |
+| demo `nameLink` | 名前について | About the name |
 | demo `foot` | すべての図は、この家紋の作図からこのパッケージのために描いたもので、MITライセンスです。 | Every drawing is made for this package from its crest's construction, and is MIT. |
 | demo `pageDocs` | ドキュメント | Docs |
-| demo `pageApi` | API（英語） | API |
+| demo `pageApi` | API | API |
 | demo `pageCoverage` | 収録状況 | Coverage |
 | demo `pageBook` | 紋帳 | Book |
 | demo `book_title` | 1892年の紋帳 | 1892 crest book |
