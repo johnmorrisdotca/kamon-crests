@@ -14,6 +14,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanaguruma-yukiwa` name | 花車雪輪 (はなぐるまゆきわ) | Flower wheel snow ring |
 | `hanaguruma-yukiwa` construction | 二つの円で車輪を描き、中央の空きに丸い心を置きます。幅広い花びらの足を外の円弧に沿わせ、輪に1だけ重ねます。花びらの三つの丸い山を接線でつなぎ、足元から外へ向けて先の丸い穴を抜きます。同じ花びらを6分の1回転ずつ回して置きます。 | Strike two circles for the rim and set a round hub in the open middle. Seat a broad petal on the outer arc, overlapping the rim by one unit. Its three rounded bumps join along tangents and a round-ended aperture points outward from the foot. Turn the same petal at exact sixths of the circle. |
 | `hanaguruma-yukiwa` source, place | 左頁、二段目、右から一列目「花ぐるまゆきわ」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, first column from the right: 花ぐるまゆきわ (measured, and drawn with compass and ruler) |
+| `hanare-yukiwa` name | 離れ雪輪 (はなれゆきわ) | Separate snow ring |
+| `hanare-yukiwa` construction | 同じ大きさの円を十八個、輪に沿って並べ、その弧で外側の丸い波を作ります。中央を丸く抜き、波の谷の二つおきに、外へ開いた小さな丸い抜きを入れます。 | Set eighteen equal circles round the ring so that their arcs make the bumps. Strike the round opening. Cut a small round drop at every third notch, where it opens to the outside. |
+| `hanare-yukiwa` source, place | 左頁、一段目、右から二列目「はなれゆきワ」 | left page, first row, second column from the right: はなれゆきワ |
 | `haru-no-yuki` name | 春の雪 (はるのゆき) | Spring snow |
 | `haru-no-yuki` construction | 幅の広い雪の裂片を六つ並べ、先を丸くします。裂片の間は内へ曲げ、中央には丸い穴を残します。 | Round the ends of six broad snow lobes and curve their necks inward between the lobes. Leave a round opening at the centre. |
 | `haru-no-yuki` source, place | 左頁、二段目、右から二列目「春雪のゆきワ」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, second column from the right: 春雪のゆきワ (measured, and drawn with compass and ruler) |
@@ -41,6 +44,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `nagare-yukiwa` name | 流れ雪輪 (ながれゆきわ) | Flowing snow ring |
 | `nagare-yukiwa` construction | 細い線を三本、6分の1回転ずつ回して中心で交わらせます。六本の軸の先に小さな丸を置き、そこから短い線を五本、6分の1回転ずつ開いて出し、先にそれぞれ少し大きい丸をつけます。いちばん外の丸は外の円にふれます。どの軸からも、曲がった葉を二枚出します。軸を上に向けたとき、左が長い葉、右が短い葉です。葉は、軸の少し離れた二つの点から出て葉先で合う、二本のコンパスの弧の間です。六本の軸はみな同じなので、葉は中心のまわりを同じ向きに流れます。 | Three thin lines cross at the centre, a sixth of a turn apart. Each of the six spokes ends in a small bead, and five short rays leave the bead a sixth of a turn apart, each tipped with a larger bead; the outermost beads touch the outer circle. From every spoke two curved blades sweep out, a long one on the left and a short one on the right as the spoke points up. Each blade lies between two compass arcs that leave the spoke a little apart and meet at its tip. All six spokes are the same, so the blades turn one way round the centre. |
 | `nagare-yukiwa` source, place | 左頁、四段目、右から三列目「ながれゆきワ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, third column from the right: ながれゆきワ (measured, and drawn with compass and ruler) |
+| `sekka-no-yukiwa` name | 雪家の雪輪 (せっかのゆきわ) | Snowflake snow ring |
+| `sekka-no-yukiwa` construction | 小さな丸から六本の茎が、雪の結晶のように六分の一回転ずつ開きます。どの茎にも細い葉が三組付き、外側ほど大きくなります。先は、くぼみのある丸い形です。 | Six stems spread from a small disc, a sixth of a turn apart, like the arms of a snow crystal. Each carries three pairs of narrow leaves, larger toward the outside, and ends in a rounded head with a dent. |
+| `sekka-no-yukiwa` note | 紋帳には「雪家」とあり、読み方は書かれていません。図が雪の結晶の形なので、「雪華」（せっか、雪の結晶）の当て字と考えました。 | The book writes 雪家 and gives no reading. As the drawing is a snow crystal, we took it as a sound spelling of 雪華 (sekka, snow crystal). |
+| `sekka-no-yukiwa` source, place | 左頁、三段目、右から一列目「雪家のゆきわ」 | left page, third row, first column from the right: 雪家のゆきわ |
 | `tsurara-yukiwa` name | つらら雪輪 (つららゆきわ) | Icicle snow ring |
 | `tsurara-yukiwa` construction | 丸い中心を太い六角形の帯で囲みます。六つの角からまっすぐな軸を一本ずつ伸ばし、三本に分け、それぞれの先に小さな丸を置きます。枝と丸は6分の1回転ずつ回したところに作ります。 | A broad hexagonal band surrounds a central disc. One straight stem rises from each corner and forks into three branches, each tipped with a small disc. The branches and discs repeat at intervals of a sixth of a turn. |
 | `tsurara-yukiwa` source, place | 左頁、四段目、右から二列目「つららゆきワ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, second column from the right: つららゆきワ (measured, and drawn with compass and ruler) |

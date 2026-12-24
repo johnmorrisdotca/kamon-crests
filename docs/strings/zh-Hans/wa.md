@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `janome-wa` name | 蛇目圆环 | 蛇の目輪 (じゃのめわ) | Snake's-eye ring |
 | `neji-wa` name | 扭转的圆环 | 捻じ輪 (ねじわ) | Twisted ring |
 | `oboro-wa` name | 朦胧的圆环 | 朧輪 (おぼろわ) | Misty ring |
+| `so-no-fuji-wa` name | 简化紫藤环 | 草の藤輪 (そうのふじわ) | Simplified wisteria ring |
 | `hyojun-hosowa` name | 标准细圈 | 標準細輪 (ひょうじゅんほそわ) | Standard thin ring |
 | `hosowa` name | 细圈 | 細輪 (ほそわ) | Thin ring |
 | `chuwa` name | 中圈 | 中輪 (ちゅうわ) | Medium ring |

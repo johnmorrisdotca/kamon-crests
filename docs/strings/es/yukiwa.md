@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yukiwa` name | Aro de nieve | 雪輪 (ゆきわ) | Snow ring |
 | `chuwa-kirikomi` name | Aro medio con cortes | 中輪切り込み (ちゅうわきりこみ) | Cut-in medium ring |
 | `hanaguruma-yukiwa` name | Aro de nieve con rueda de flores | 花車雪輪 (はなぐるまゆきわ) | Flower wheel snow ring |
+| `hanare-yukiwa` name | Aro de nieve separado | 離れ雪輪 (はなれゆきわ) | Separate snow ring |
 | `haru-no-yuki` name | Nieve de primavera | 春の雪 (はるのゆき) | Spring snow |
 | `harukaze-no-yukiwa` name | Aro de nieve del viento de primavera | 春風の雪輪 (はるかぜのゆきわ) | Spring wind snow ring |
 | `itsutsu-yukiwa` name | Aro de nieve de cinco lóbulos | 五つ雪輪 (いつつゆきわ) | Snow ring of five |
@@ -18,6 +19,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kumo-no-yukiwa` name | Aro de nieve rayado | くもの雪輪 (くものゆきわ) | Striped snow ring |
 | `maru-yukiwa` name | Disco de nieve con salientes | 丸雪輪 (まるゆきわ) | Bumped snow disc |
 | `nagare-yukiwa` name | Aro de nieve ondulante | 流れ雪輪 (ながれゆきわ) | Flowing snow ring |
+| `sekka-no-yukiwa` name | Aro de nieve con copo | 雪家の雪輪 (せっかのゆきわ) | Snowflake snow ring |
 | `tsurara-yukiwa` name | Aro de nieve con carámbanos | つらら雪輪 (つららゆきわ) | Icicle snow ring |
 | `yamakaze-no-yukiwa` name | Aro de nieve del viento de montaña | 山風の雪輪 (やまかぜのゆきわ) | Mountain-wind snow ring |
 | `yamatani-no-yukiwa` name | Aro de nieve de montes y valles | 山谷の雪輪 (やまたにのゆきわ) | Mountain-and-valley snow ring |

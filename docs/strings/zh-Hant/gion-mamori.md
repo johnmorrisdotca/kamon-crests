@@ -9,5 +9,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `gion-mamori` name | 祇園守 | 祇園守 (ぎおんまもり) | Gion amulet |
 | `gion-mamori-bishi` name | 菱形內的祇園守 | 祇園守菱 (ぎおんまもりびし) | Gion amulet in a lozenge |
 | `mitsu-hana-mamori` name | 三花護符 | 三つ花守り (みつはなまもり) | Three-flower amulet |
+| `oikuzushi-gion-mamori` name | 首尾相隨的變形祇園守 | 追い崩し祇園守 (おいくずしぎおんまもり) | Chasing altered Gion charm |
 | `tate-mamori` name | 直立護符 | たてまもり (たてまもり) | Upright amulet |
 | `tsuru-kuzushi-gion-mamori` name | 捲曲蔓草中的祇園守 | 蔓崩し祇園守 (つるくずしぎおんまもり) | Gion amulet amid curling vines |
+| `tsutsu-mamori` name | 交叉的兩個護符筒 | 筒守 (つつまもり) | Two crossed amulet tubes |
+| `icho-kuzushi-gion-mamori` name | 變形為銀杏葉的祇園守 | 銀杏崩し祇園守 (いちょうくずしぎおんまもり) | Gion charm broken into ginkgo leaves |

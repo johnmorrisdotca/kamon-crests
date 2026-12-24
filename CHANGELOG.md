@@ -6,9 +6,14 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.28.0] - 2026-12-24
+
 ### Added
 
+- **68 new crests from the 1892 crest book,** listed below. 1892年の紋帳から描いた新しい紋68個を、下に並べました。
+- **Every cell of the 1892 book but one is now drawn:** 1,295 of 1,296. 1892年の紋帳の1,296こまのうち、1,295こまの紋を描きました。まだ描いていないのは1こまだけです。
 - **Eight crests can be found by another of their names:** 竹に雀 for 仙台笹 (`sendai-zasa`), 五本骨扇に月丸 and 佐竹扇 for 日の丸扇 (`hinomaru-ogi`), 折敷に三文字 for 隅切り角に三の字 (`sumikiri-kaku-ni-san-no-ji`), 隅立て四つ目 for 四つ目結 (`yotsume-yui`), 丸に一文字 for 丸に一の字 (`maru-ni-ichi-no-ji`), 唐花菱 for 花菱 (`hanabishi`), 対い鶴 for 向かい鶴 (`mukai-zuru`) and 筋違 and 直違 for 丹羽違い棒 (`niwa-chigai-bo`). 八つの家紋を、よく使われる別の名前でも探せるようにしました。
+- **Two new motifs and one new family:** the temple gong plate (`gong-plate`), the feather brush (`feather-brush`) and the feather brush family (`haboki`, 羽箒). 図柄の「打板」と「羽箒」、紋の種類の「羽箒」を加えました。
 - **違い矢尻 (`chigai-yajiri`).** Three round arrowheads and three forked ones alternate round a small disc. Vectorised from frame 29 of the 1892 crest book. 丸い矢尻三つと二股の矢尻三つを、小さな丸のまわりに交互に並べます。1892年の紋帳の29コマから描き起こしました。
 - **折り替え (`orikae`).** Squares nested one inside the other, each turned by an eighth, like a sheet folded in again and again. Measured from frame 14 of the 1892 crest book. 紙の角を何度も内へ折ったように、正方形を八分の一回転ずつ回しながら入れ子にします。1892年の紋帳の14コマの図から寸法を取りました。
 - **太史角 (`taishi-kaku`).** A wide solid rectangle with one short white line inside each side. Measured from frame 19 of the 1892 crest book. 横長の黒い四角の、四つの辺の内側に短い白い線を一本ずつ入れます。1892年の紋帳の19コマの図から寸法を取りました。
@@ -77,6 +82,10 @@ All notable changes to this project are written here. The format follows
 - **抱き羽箒 (`daki-haboki`).** Two feather brushes curve toward each other and fill a circle. Measured from frame 7 of the 1892 crest book. 二本の羽箒を左右から抱き合わせ、円の形にした紋です。1892年の紋帳の7コマを測って描きました。
 - **丸に葉敷き枝牡丹 (`maru-ni-hashiki-eda-botan`).** An open peony stands on a straight stem over two spread leaves inside a ring. Measured from frame 9 of the 1892 crest book. 輪の中に、牡丹の花を一輪立て、その下に葉を二枚敷くように広げた紋です。1892年の紋帳の9コマを測って描きました。
 - **盛りの牡丹 (`sakari-no-botan`).** A wide peony lies at the foot with toothed leaves rising round it into a circle. Measured from frame 9 of the 1892 crest book. 大きく開いた牡丹の花から、ぎざぎざの葉が左右に立ち上がって円の形になる紋です。1892年の紋帳の9コマを測って描きました。
+
+### Changed
+
+- **The development tools are up to date:** kazoku-ui 1.13.0 and Vite 8.4.4. What the package installs is not changed by this. 開発に使う kazoku-ui を 1.13.0 に、Vite を 8.4.4 に上げました。パッケージとして入るものは、これによって変わりません。
 
 ### Fixed
 
@@ -2545,7 +2554,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.27.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.28.0...HEAD
+[1.28.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.27.0...v1.28.0
 [1.21.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.20.0...v1.21.0
 [1.20.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.19.0...v1.20.0
 [1.19.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.18.0...v1.19.0

@@ -7,7 +7,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `matsu` | Pino | 松 (まつ) | Pine |
 | family `matsu` description | La forma básica de esta familia es «Un pino». Temas: Árbol. | この系統の基本の紋は「一つ松」です。題材は木です。 | The base crest of this family is “One pine”. Motifs: Tree. |
 | `hitotsu-matsu` name | Un pino | 一つ松 (ひとつまつ) | One pine |
+| `futatsu-matsuba-chichirin` name | Dos agujas de pino y un cono | 二つ松葉ちちりん (ふたつまつばちちりん) | Two pine needles and a pine cone |
 | `maru-ni-sangai-matsu` name | Pino de tres niveles en un círculo | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
+| `matsuba-chichirin` name | Agujas de pino y cono | 松葉ちちりん (まつばちちりん) | Pine needles and pine cone |
 | `mitsu-kuromatsu` name | Tres pinos negros | 三つ黒松 (みつくろまつ) | Three black pines |
 | `mitsu-matsuba` name | Tres agujas de pino curvas | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba-matsukasa` name | Tres agujas de pino y conos | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
@@ -24,11 +26,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kuro-matsu` name | Pino negro | 黒松 (くろまつ) | Black pine |
 | `maru-ni-hitotsu-matsuba` name | Una aguja de pino en un círculo | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
 | `sangai-matsu` name | Pino de tres niveles | 三階松 (さんがいまつ) | Three-tiered pine |
+| `chichirin-matsuba-bishi` name | Rombo de agujas de pino y conos | ちちりん松葉菱 (ちちりんまつばびし) | Pine-cone and pine-needle diamond |
 | `daki-wakamatsu` name | Pinos jóvenes abrazados | 抱き若松 (だきわかまつ) | Embracing young pines |
 | `matsuba-bishi` name | Rombo de agujas de pino | 松葉菱 (まつばびし) | Pine-needle lozenge |
 | `ori-matsuba-bishi` name | Rombo de agujas de pino plegadas | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
 | `wari-wakamatsu` name | Pino joven dividido | 割り若松 (わりわかまつ) | Split young pine |
 | `hosowa-mitsu-matsu` name | Tres pinos en un aro fino | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |
 | `chuwa-itsutsu-matsu` name | Cinco pinos en un aro medio | 中輪五つ松 (ちゅうわいつつまつ) | Five pines in a medium ring |
+| `matsuba-cho` name | Mariposa de agujas de pino | 松葉蝶 (まつばちょう) | Pine-needle butterfly |
 | `takewa-ni-sangai-matsu` name | Pino de tres niveles en un anillo de bambú | 竹輪に三階松 (たけわにさんがいまつ) | Tiered pine in a bamboo ring |
 | `matsuba-zuru` name | Grulla de agujas de pino | 松葉鶴 (まつばづる) | Pine-needle crane |

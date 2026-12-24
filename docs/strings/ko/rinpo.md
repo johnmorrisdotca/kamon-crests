@@ -10,6 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-rinpo` name | 살 다섯의 윤보 | 五つ輪宝 (いつつりんぽう) | Five-spoked Dharma wheel |
 | `ken-rinpo` name | 검 윤보 | 剣輪宝 (けんりんぽう) | Sword Dharma wheel |
 | `mitsu-rinpo` name | 돌기 여섯의 윤보 | 三つ輪宝 (みつりんぽう) | Dharma wheel with six knobs |
+| `miyake-rinpo` name | 미야케 윤보 | 三宅輪宝 (みやけりんぽう) | Miyake Dharma wheel |
 | `mutsu-rinpo-kuzushi` name | 살 여섯의 변형 윤보 | 六つ輪宝崩し (むつりんぽうくずし) | Six-spoked altered Dharma wheel |
 | `rinpo-bishi` name | 윤보 마름모 | 輪宝菱 (りんぽうびし) | Dharma wheel lozenge |
 | `maru-ni-mitsu-rinpo` name | 원 안의 돌기 여섯의 윤보 | 丸に三つ輪宝 (まるにみつりんぽう) | Dharma wheel with six knobs in a circle |

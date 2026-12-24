@@ -7,7 +7,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `matsu` | Kiefer | 松 (まつ) | Pine |
 | family `matsu` description | Die Grundform dieser Familie ist „Eine Kiefer“. Motive: Baum. | この系統の基本の紋は「一つ松」です。題材は木です。 | The base crest of this family is “One pine”. Motifs: Tree. |
 | `hitotsu-matsu` name | Eine Kiefer | 一つ松 (ひとつまつ) | One pine |
+| `futatsu-matsuba-chichirin` name | Zwei Kiefernnadeln und ein Zapfen | 二つ松葉ちちりん (ふたつまつばちちりん) | Two pine needles and a pine cone |
 | `maru-ni-sangai-matsu` name | Dreistufige Kiefer im Kreis | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
+| `matsuba-chichirin` name | Kiefernnadeln und Zapfen | 松葉ちちりん (まつばちちりん) | Pine needles and pine cone |
 | `mitsu-kuromatsu` name | Drei Schwarzkiefern | 三つ黒松 (みつくろまつ) | Three black pines |
 | `mitsu-matsuba` name | Drei gebogene Kiefernnadeln | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba-matsukasa` name | Drei Kiefernnadeln und Zapfen | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
@@ -24,11 +26,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kuro-matsu` name | Schwarzkiefer | 黒松 (くろまつ) | Black pine |
 | `maru-ni-hitotsu-matsuba` name | Eine Kiefernnadel im Kreis | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
 | `sangai-matsu` name | Dreistufige Kiefer | 三階松 (さんがいまつ) | Three-tiered pine |
+| `chichirin-matsuba-bishi` name | Raute aus Kiefernnadeln und Zapfen | ちちりん松葉菱 (ちちりんまつばびし) | Pine-cone and pine-needle diamond |
 | `daki-wakamatsu` name | Sich umarmende junge Kiefern | 抱き若松 (だきわかまつ) | Embracing young pines |
 | `matsuba-bishi` name | Kiefernnadelraute | 松葉菱 (まつばびし) | Pine-needle lozenge |
 | `ori-matsuba-bishi` name | Gefaltete Kiefernnadelraute | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
 | `wari-wakamatsu` name | Geteilte junge Kiefer | 割り若松 (わりわかまつ) | Split young pine |
 | `hosowa-mitsu-matsu` name | Drei Kiefern im dünnen Ring | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |
 | `chuwa-itsutsu-matsu` name | Fünf Kiefern im mittleren Ring | 中輪五つ松 (ちゅうわいつつまつ) | Five pines in a medium ring |
+| `matsuba-cho` name | Schmetterling aus Kiefernnadeln | 松葉蝶 (まつばちょう) | Pine-needle butterfly |
 | `takewa-ni-sangai-matsu` name | Dreistufige Kiefer im Bambusring | 竹輪に三階松 (たけわにさんがいまつ) | Tiered pine in a bamboo ring |
 | `matsuba-zuru` name | Kranich aus Kiefernnadeln | 松葉鶴 (まつばづる) | Pine-needle crane |

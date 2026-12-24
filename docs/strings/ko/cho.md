@@ -29,7 +29,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `cho-guruma` name | 나비 수레바퀴 | 蝶車 (ちょうぐるま) | Butterfly wheel |
 | `fusen-cho-bishi` name | 부선(浮線) 나비 마름모 | 浮線蝶菱 (ふせんちょうびし) | Floating-line butterfly diamond |
 | `joge-no-musubicho` name | 위아래의 매듭 나비 | 上下の結び蝶 (じょうげのむすびちょう) | Upper and lower knotted butterflies |
+| `mukai-bizen-cho` name | 마주 보는 비젠 나비 | 向かい備前蝶 (むかいびぜんちょう) | Facing Bizen butterflies |
 | `mukai-cho` name | 마주 보는 나비 | 対い蝶 (むかいちょう) | Facing butterflies |
 | `sayu-no-mukai-cho` name | 좌우로 마주 보는 나비 | 左右の対い蝶 (さゆうのむかいちょう) | Left and right facing butterflies |
+| `takebe-cho` name | 다케베 나비 | 建部蝶 (たけべちょう) | Takebe butterflies |
 | `mitsu-hana-cho` name | 꽃 나비 셋 | 三つ花蝶 (みつはなちょう) | Three flower butterflies |
 | `yoshida-cho` name | 요시다 나비 | 吉田蝶 (よしだちょう) | Yoshida butterflies |

@@ -66,6 +66,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kiku-no-eda` name | 菊の枝 (きくのえだ) | Chrysanthemum branch |
 | `kiku-no-eda` construction | 先細りの枝に葉脈のある六枚の葉を付け、丸い花びらで囲んだ楕円形の花芯を上に置きます。 | Six veined leaves grow on a tapering branch below a flower of rounded petals around an oval seed head. |
 | `kiku-no-eda` source, place | 右頁、一段目、右から二列目「きくの枝」 | right page, first row, second column from the right: きくの枝 |
+| `kiku-ori-eda` name | 菊折り枝 (きくおりえだ) | Broken-off chrysanthemum branch |
+| `kiku-ori-eda` construction | 菊の枝を一本、右下で折った形です。先のとがった花びらの多い花が一輪、まわりの葉五枚の上に開きます。左上の細い枝に半分開いた花が付き、下には先のとがった葉が三枚広がります。 | One branch of chrysanthemum, broken off at the lower right with a torn end. An open flower of many pointed petals sits against a ring of five leaves, a half-open flower stands on a side stalk at the upper left, and three pointed leaves spread below. |
+| `kiku-ori-eda` source, place | 右頁、二段目、右から四列目「きくをり枝」 | right page, second row, fourth column from the right: きくをり枝 |
 | `kyo-giku` name | 京菊 (きょうぎく) | Kyoto chrysanthemum |
 | `kyo-giku` construction | 左右一対ずつの葉の間に二十四枚の花びらを広げます。上の葉の間は曲がった帯で閉じ、柄は二枚の小葉を添えた下の台につなぎます。 | Twenty-four petals spread between pairs of leaves. A curved band closes the space between the upper leaves, and the stalk meets a low foot with two small blades. |
 | `kyo-giku` source, place | 右頁、一段目、右から三列目「きやうきく」 | right page, first row, third column from the right: きやうきく |
@@ -78,6 +81,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `shitaba-giku` name | 下葉菊 (したばぎく) | Chrysanthemum with leaves below |
 | `shitaba-giku` construction | 左右を同じ形にした葉を菊の柄に集め、萼の上にとがった花びらを二段に重ねます。 | Two mirrored leaves join one chrysanthemum stalk. Pointed petals form two ranks above the calyx. |
 | `shitaba-giku` source, place | 左頁、一段目、右から二列目「下葉きく」 | left page, first row, second column from the right: 下葉きく |
+| `wari-daki-ha-giku` name | 割り抱き葉菊 (わりだきはぎく) | Chrysanthemum embraced by divided leaves |
+| `wari-daki-ha-giku` construction | 一枚の葉を縦に割ったような二枚の葉が、上で寄り合い、下で柄を交わらせて向かい合います。どちらも丸く三つに分かれ、筋が枝分かれします。間の空いた所に、十二枚の花びらの菊が一つ入ります。 | One leaf, split down its middle, stands as two halves that lean together at the top and cross their stalks below. Each half has three round lobes with branching veins. A chrysanthemum of twelve petals sits in the space between them. |
+| `wari-daki-ha-giku` source, place | 左頁、二段目、右から一列目「わりだきはぎく」 | left page, second row, first column from the right: わりだきはぎく |
 | `hatsuki-kiku-guruma` name | 葉付き菊車 (はつききくぐるま) | Chrysanthemum wheel with leaves |
 | `hatsuki-kiku-guruma` construction | 丸い中心のまわりに、丸い切れ込みのある葉を三枚、茎を三本、交互に並べます。各茎の先で、二つの弧でとがらせた花弁を扇形に開きます。 | Alternate three scalloped leaves with three stems around a round centre. At each stem tip fan out pointed petals made from two arcs each. |
 | `hatsuki-kiku-guruma` source, place | 左頁、三段目、右から一列目「葉つききく車」 | left page, third row, first column from the right: 葉つききく車 |
@@ -114,6 +120,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kiku-zuru` name | 菊鶴 (きくづる) | Chrysanthemum crane |
 | `kiku-zuru` construction | 長い菊の花びらを翼のように広げ、その下に低く曲がる鶴の首を置きます。 | Long chrysanthemum petals rise like spread wings above the low curved neck of a crane. |
 | `kiku-zuru` source, place | 右頁、四段目、右から二列目「きく鶴」 | right page, fourth row, second column from the right: きく鶴 |
+| `mizu-ni-hashiki-giku` name | 水に葉敷き菊 (みずにはしきぎく) | Chrysanthemum on leaves over water |
+| `mizu-ni-hashiki-giku` construction | 水の流れから、菊の花が半分のぞいています。花びらは九枚が見え、左右のいちばん下の二枚は水に接します。右の花びらは、大きい葉に一部が隠れます。右には、筋の入った葉が二枚、水の後ろに重なります。流れは二本の平らな帯で、右で折り返し、左でもう一度折り返します。 | Half a chrysanthemum rises out of a stream. Nine petals show: the lowest one at each side lies on the water, and the larger leaf covers part of those at the right. Two leaves with branching veins lie behind the water at the right. The stream is a pair of flat bands that turns back at the right and again at the left. |
+| `mizu-ni-hashiki-giku` source, place | 左頁、一段目、右から三列目「水ニ葉しき菊」 | left page, first row, third column from the right: 水ニ葉しき菊 |
 | `kiku-ichi` name | 菊一 (きくいち) | Chrysanthemum and bar |
 | `kiku-ichi` construction | 先の丸い花びら九枚で菊の上半分を作ります。その下に、両端が少し広がり、角に小さな弧のある横一文字を置きます。 | Nine rounded petals form the top half of a chrysanthemum. Below is a horizontal brushstroke with slightly flared ends and small corner arcs. |
 | `kiku-ichi` source, place | 左頁、二段目、右から三列目「きく一」 | left page, second row, third column from the right: きく一 |

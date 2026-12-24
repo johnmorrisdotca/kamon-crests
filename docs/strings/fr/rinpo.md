@@ -10,6 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-rinpo` name | Roue du Dharma à cinq rayons | 五つ輪宝 (いつつりんぽう) | Five-spoked Dharma wheel |
 | `ken-rinpo` name | Roue du Dharma à épée | 剣輪宝 (けんりんぽう) | Sword Dharma wheel |
 | `mitsu-rinpo` name | Roue du Dharma à six boutons | 三つ輪宝 (みつりんぽう) | Dharma wheel with six knobs |
+| `miyake-rinpo` name | Roue du Dharma des Miyake | 三宅輪宝 (みやけりんぽう) | Miyake Dharma wheel |
 | `mutsu-rinpo-kuzushi` name | Roue du Dharma modifiée à six rayons | 六つ輪宝崩し (むつりんぽうくずし) | Six-spoked altered Dharma wheel |
 | `rinpo-bishi` name | Losange de roue du Dharma | 輪宝菱 (りんぽうびし) | Dharma wheel lozenge |
 | `maru-ni-mitsu-rinpo` name | Roue du Dharma à six boutons dans un cercle | 丸に三つ輪宝 (まるにみつりんぽう) | Dharma wheel with six knobs in a circle |

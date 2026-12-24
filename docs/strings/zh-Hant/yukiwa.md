@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yukiwa` name | 雪輪 | 雪輪 (ゆきわ) | Snow ring |
 | `chuwa-kirikomi` name | 切口中圈 | 中輪切り込み (ちゅうわきりこみ) | Cut-in medium ring |
 | `hanaguruma-yukiwa` name | 花車雪輪 | 花車雪輪 (はなぐるまゆきわ) | Flower wheel snow ring |
+| `hanare-yukiwa` name | 分離雪輪 | 離れ雪輪 (はなれゆきわ) | Separate snow ring |
 | `haru-no-yuki` name | 春雪 | 春の雪 (はるのゆき) | Spring snow |
 | `harukaze-no-yukiwa` name | 春風雪輪 | 春風の雪輪 (はるかぜのゆきわ) | Spring wind snow ring |
 | `itsutsu-yukiwa` name | 五瓣雪輪 | 五つ雪輪 (いつつゆきわ) | Snow ring of five |
@@ -18,6 +19,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kumo-no-yukiwa` name | 條紋雪輪 | くもの雪輪 (くものゆきわ) | Striped snow ring |
 | `maru-yukiwa` name | 帶凸瓣的雪圓盤 | 丸雪輪 (まるゆきわ) | Bumped snow disc |
 | `nagare-yukiwa` name | 流動雪輪 | 流れ雪輪 (ながれゆきわ) | Flowing snow ring |
+| `sekka-no-yukiwa` name | 雪華雪輪 | 雪家の雪輪 (せっかのゆきわ) | Snowflake snow ring |
 | `tsurara-yukiwa` name | 冰柱雪輪 | つらら雪輪 (つららゆきわ) | Icicle snow ring |
 | `yamakaze-no-yukiwa` name | 山風雪輪 | 山風の雪輪 (やまかぜのゆきわ) | Mountain-wind snow ring |
 | `yamatani-no-yukiwa` name | 山谷雪輪 | 山谷の雪輪 (やまたにのゆきわ) | Mountain-and-valley snow ring |

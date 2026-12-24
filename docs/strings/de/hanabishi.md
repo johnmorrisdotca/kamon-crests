@@ -8,10 +8,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `hanabishi` description | Die Grundform dieser Familie ist „Blütenraute“. Motive: Blüte, Geometrische Form. | この系統の基本の紋は「花菱」です。題材は花、図形です。 | The base crest of this family is “Flower lozenge”. Motifs: Flower, Geometric shape. |
 | `hanabishi` name | Blütenraute | 花菱 (はなびし) | Flower lozenge |
 | `hanabishi-kuzushi` name | Frei gezeichnete Blütenraute | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
+| `kawari-hanabishi-kuzushi` name | Frei gezeichnete Blütenraute, Variante | 変わり花菱崩し (かわりはなびしくずし) | Variant freely drawn flower lozenge |
 | `maru-ni-kikko-ni-hanabishi` name | Blütenraute im Sechseck im Kreis | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
 | `musubi-hanabishi` name | Geknotete Blütenraute | 結び花菱 (むすびはなびし) | Knotted flower lozenge |
+| `oni-hanabishi` name | Grobe Blütenraute | 鬼花菱 (おにはなびし) | Rough flower lozenge |
 | `shiho-hanabishi` name | Vierseitige Blütenraute | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
 | `shiho-tsuru-hanabishi` name | Vierseitige Blütenraute mit Ranken | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
+| `tsuru-hanabishi` name | Blütenraute mit Ranken | 蔓花菱 (つるはなびし) | Vine flower lozenge |
 | `ura-hanabishi` name | Rückseitige Blütenraute | 裏花菱 (うらはなびし) | Reverse flower lozenge |
 | `yotsume-hanabishi` name | Blütenraute mit vier Augen | 四つ目花菱 (よつめはなびし) | Four-eye flower lozenge |
 | `chu-kage-hanabishi-kuzushi` name | Frei gezeichnete Blütenraute in mittlerer Umrissform | 中陰花菱崩し (ちゅうかげはなびしくずし) | Freely drawn flower lozenge in medium shadow |

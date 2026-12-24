@@ -18,10 +18,10 @@ Every crest is described by its frame, its motif, how many of it there are and h
 
 <p align="center" lang="ja"><a href="https://johnmorrisdotca.github.io/kamon-crests/"><strong>試してみる →</strong></a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/api.html">API リファレンス</a> · <a href="./docs/guides/ja/getting-started.md">はじめに</a> · <a href="#which-guide-do-i-need--どのガイドを読めばよいか">どのガイドを読めばよいか</a> · <a href="./docs/guides/ja/how-crests-are-constructed.md">家紋の作図</a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/samurai/">武将とその家紋</a></p>
 
-<p align="center"><strong><!-- count:coverage-missing -->1,670<!-- /count --> crests are still waiting to be drawn, and you can draw one.</strong><br>
+<p align="center"><strong><!-- count:coverage-missing -->1,662<!-- /count --> crests are still waiting to be drawn, and you can draw one.</strong><br>
 Take a crest from the <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">draw a crest issues</a> (the <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">easy ones</a> to start, or a <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">famous samurai's</a>), build it from the 1892 crest book with your favourite AI agent, and your name goes on it here and on the demo. <a href="./docs/guides/draw-a-crest.md"><strong>How to help →</strong></a></p>
 
-<p align="center" lang="ja"><strong>まだ描かれていない家紋が <!-- count:coverage-missing -->1,670<!-- /count --> 点あります。あなたもその一つを描けます。</strong><br><a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">家紋を描く Issue</a> から一つ選んでください。<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">取りかかりやすいもの</a>や、<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">有名な武将の家紋</a>もあります。使い慣れた AI エージェントと一緒に1892年の紋帳をもとに描くと、ここにもデモにも、描いた方として名前が載ります。 <a href="./docs/guides/ja/draw-a-crest.md"><strong>協力する方法 →</strong></a></p>
+<p align="center" lang="ja"><strong>まだ描かれていない家紋が <!-- count:coverage-missing -->1,662<!-- /count --> 点あります。あなたもその一つを描けます。</strong><br><a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">家紋を描く Issue</a> から一つ選んでください。<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">取りかかりやすいもの</a>や、<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">有名な武将の家紋</a>もあります。使い慣れた AI エージェントと一緒に1892年の紋帳をもとに描くと、ここにもデモにも、描いた方として名前が載ります。 <a href="./docs/guides/ja/draw-a-crest.md"><strong>協力する方法 →</strong></a></p>
 
 <p align="center">
 <picture>
@@ -41,9 +41,9 @@ Take a crest from the <a href="https://github.com/johnmorrisdotca/kamon-crests/i
 <br><em lang="ja">スマートフォンで表示した日本語の家紋一覧です。</em>
 </p>
 
-Kamon Crests is the crest set a site can add when it wants a family crest as a real vector, not a clip-art picture: <!-- count:catalogue -->1377 crests<!-- /count -->, every one drawn for this package: the geometric ones from the construction (割付, *wari-tsuke*) that their shape is set out by, with the circles struck with a compass and the lines ruled, and the leaves and flowers vectorised from public-domain Meiji crest books and made exactly symmetric, at proportions and line weights that are the same from one crest to the next. Each crest is a module of its own, so a page carries only the crests it imports.
+Kamon Crests is the crest set a site can add when it wants a family crest as a real vector, not a clip-art picture: <!-- count:catalogue -->1445 crests<!-- /count -->, every one drawn for this package: the geometric ones from the construction (割付, *wari-tsuke*) that their shape is set out by, with the circles struck with a compass and the lines ruled, and the leaves and flowers vectorised from public-domain Meiji crest books and made exactly symmetric, at proportions and line weights that are the same from one crest to the next. Each crest is a module of its own, so a page carries only the crests it imports.
 
-Kamon Crests なら、サイトに家紋をクリップアートではなくベクター画像として載せられます。収録する<!-- count:catalogue-ja -->家紋1377点<!-- /count -->は、すべてこのパッケージのために描いたものです。幾何学的な紋は、その形を決める割付（わりつけ）に沿って、コンパスで円を描き、定規で線を引きます。葉や花の紋は、著作権の切れた明治の紋帳からベクター化し、正確な対称に整えています。比率と線の太さは、家紋どうしでそろえています。家紋ごとにモジュールが分かれているので、ページはインポートした家紋だけを読み込みます。
+Kamon Crests なら、サイトに家紋をクリップアートではなくベクター画像として載せられます。収録する<!-- count:catalogue-ja -->家紋1445点<!-- /count -->は、すべてこのパッケージのために描いたものです。幾何学的な紋は、その形を決める割付（わりつけ）に沿って、コンパスで円を描き、定規で線を引きます。葉や花の紋は、著作権の切れた明治の紋帳からベクター化し、正確な対称に整えています。比率と線の太さは、家紋どうしでそろえています。家紋ごとにモジュールが分かれているので、ページはインポートした家紋だけを読み込みます。
 
 ## The best of it / 特長
 
@@ -146,8 +146,8 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
 
 ## Features / 機能
 
-- <!-- count:catalogue -->1377 crests<!-- /count -->: clan crests (Tokugawa, Takeda, Sanada, Oda, Shimazu, Hojo, Mori, Ashikaga and others), the paulownia and chrysanthemum, and the plants, animals, objects and plain shapes the crests are made of.
-  <br><!-- count:catalogue-ja -->家紋1377点<!-- /count -->を収録しています。徳川家、武田家、真田家、織田家、島津家、北条家、毛利家、足利家などの家紋、桐や菊の紋のほか、植物・動物・器物・単純な図形を図柄にした紋があります。
+- <!-- count:catalogue -->1445 crests<!-- /count -->: clan crests (Tokugawa, Takeda, Sanada, Oda, Shimazu, Hojo, Mori, Ashikaga and others), the paulownia and chrysanthemum, and the plants, animals, objects and plain shapes the crests are made of.
+  <br><!-- count:catalogue-ja -->家紋1445点<!-- /count -->を収録しています。徳川家、武田家、真田家、織田家、島津家、北条家、毛利家、足利家などの家紋、桐や菊の紋のほか、植物・動物・器物・単純な図形を図柄にした紋があります。
 - A vocabulary of parts, in English and Japanese with readings, and every crest described by it. Each part's name is also given in Chinese (Simplified and Traditional), German, French, Spanish and Korean.
   <br>部品の用語を日本語と英語でそろえ、読みも添えています。すべての家紋をこの用語で説明しています。部品名は、中国語（簡体字と繁体字）、ドイツ語、フランス語、スペイン語、韓国語でも表示できます。
 - A construction animation for every crest but the few still being redrawn, which are shown finished. It is plain SVG and CSS.
@@ -169,13 +169,13 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
 
 | What / 項目 | How many / 件数 |
 | --- | --- |
-| Crests<br>家紋 | 1377 |
-| Crests in a ring<br>輪の付いた家紋 | 340 |
-| Crests of a plant<br>植物紋 | 622 |
-| Crests of an animal<br>動物紋 | 125 |
-| Crests of a made thing<br>器物紋 | 430 |
-| Crests of a plain shape<br>図形紋 | 228 |
-| Motifs in the vocabulary<br>用語集の図柄 | 178 |
+| Crests<br>家紋 | 1445 |
+| Crests in a ring<br>輪の付いた家紋 | 345 |
+| Crests of a plant<br>植物紋 | 645 |
+| Crests of an animal<br>動物紋 | 133 |
+| Crests of a made thing<br>器物紋 | 461 |
+| Crests of a plain shape<br>図形紋 | 238 |
+| Motifs in the vocabulary<br>用語集の図柄 | 180 |
 | Crests with a present-day user, with its source<br>現在の使用者を出典付きで記録した家紋 | 3 |
 
 <p align="center">
@@ -333,8 +333,8 @@ The package guide explains [crest colour, background, and ring weights](./docs/g
 
 ## Limits / 制限
 
-- The catalogue is <!-- count:catalogue -->1377 crests<!-- /count -->, not the thousands that exist. Each is a well-known design; more are added by release.
-  <br>数千ある家紋のうち、ここで収録しているのは<!-- count:catalogue-ja -->家紋1377点<!-- /count -->です。どれもよく知られている図案で、リリースのたびに増えていきます。
+- The catalogue is <!-- count:catalogue -->1445 crests<!-- /count -->, not the thousands that exist. Each is a well-known design; more are added by release.
+  <br>数千ある家紋のうち、ここで収録しているのは<!-- count:catalogue-ja -->家紋1445点<!-- /count -->です。どれもよく知られている図案で、リリースのたびに増えていきます。
 - The drawings follow each design's usual construction and are this package's own: another maker's drawing of the same crest will differ in small things. That is how crests have always been: a crest is a design, and each maker draws it afresh.
   <br>このパッケージの図は、家紋ごとの一般的な作図に沿って独自に描いています。同じ家紋でも作者が違えば細部は少し違います。家紋はもともと図案で、作者ごとに描き起こすものです。
 - The families listed are the houses generally recorded as bearing a crest; many crests were borne by many houses.
@@ -400,10 +400,10 @@ The traditional designs belong to no one, and every drawing in this package is m
 ### The family / 関連パッケージ
 
 <!-- family:start (made by kazoku-family-readme from @johnmorrisdotca/kazoku-ui/family-template; change that, not this) -->
-Kamon Crests is one of forty-seven packages, each made for the same site, each at
+Kamon Crests is one of forty-nine packages, each made for the same site, each at
 [github.com/johnmorrisdotca](https://github.com/johnmorrisdotca) or [github.com/spxis](https://github.com/spxis). Each is MIT unless it says otherwise.
 
-Kamon Crests は、同じサイトのために作られた 47 個のパッケージの一つです。どのパッケージも上の2か所のいずれかにあります。特に書かれていなければ、ライセンスは MIT です。
+Kamon Crests は、同じサイトのために作られた 49 個のパッケージの一つです。どのパッケージも上の2か所のいずれかにあります。特に書かれていなければ、ライセンスは MIT です。
 
 **Games — board / ボードゲーム**
 
@@ -522,8 +522,12 @@ Kamon Crests は、同じサイトのために作られた 47 個のパッケー
 
 - [Asanova](https://github.com/johnmorrisdotca/asanova) (アサノヴァ), [demo](https://johnmorrisdotca.github.io/asanova/): a single-case Latin and kana display font.
   欧文大文字とかなの見出し用書体。
-- [Microma JP](https://github.com/johnmorrisdotca/michroma-jp) (ミクロマ): a wide Latin and kana display font.
+- [Kamon Font](https://github.com/johnmorrisdotca/kamon-font) (家紋フォント), [demo](https://johnmorrisdotca.github.io/kamon-font/): Japanese family crests as a font. Not on npm yet.
+  日本の家紋を収録したフォント。npm ではまだ公開していません。
+- [Microma JP](https://github.com/johnmorrisdotca/michroma-jp) (ミクロマ), [demo](https://johnmorrisdotca.github.io/michroma-jp/): a wide Latin and kana display font.
   横長の欧文・かな書体。
+- [Moji Editor](https://github.com/johnmorrisdotca/moji-editor) (文字エディター): an open-source glyph editor.
+  オープンソースの文字エディター。
 
 **Developer tools / 開発ツール**
 
@@ -533,9 +537,9 @@ Kamon Crests は、同じサイトのために作られた 47 個のパッケー
   チケットとテレメトリーのクライアント。
 
 
-**This package is Kamon Crests.** The demos of all forty-seven share one header and footer, so each links the rest.
+**This package is Kamon Crests.** The demos of all forty-nine share one header and footer, so each links the rest.
 
-**このパッケージは Kamon Crests です。** 47 個のデモはすべて同じヘッダーとフッターを使い、どのデモからもほかのデモに移れます。
+**このパッケージは Kamon Crests です。** 49 個のデモはすべて同じヘッダーとフッターを使い、どのデモからもほかのデモに移れます。
 <!-- family:end -->
 
 ## Development / 開発

@@ -11,4 +11,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-neji-janome` name | 비틀린 뱀눈 다섯 | 五つ捻じ蛇の目 (いつつねじじゃのめ) | Five twisted snake's eyes |
 | `nanatsu-janome` name | 뱀눈 일곱 | 七つ蛇の目 (ななつじゃのめ) | Seven snake's eyes |
 | `maru-ni-janome` name | 원 안의 뱀눈 | 丸に蛇の目 (まるにじゃのめ) | Snake's eye in a circle |
+| `ken-janome` name | 칼끝을 곁들인 뱀눈 | 剣蛇の目 (けんじゃのめ) | Snake's eyes with sword points |
 | `ken-ume-janome` name | 검 매화 뱀눈 | 剣梅蛇の目 (けんうめじゃのめ) | Sword plum snake's eyes |

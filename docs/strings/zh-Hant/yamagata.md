@@ -19,3 +19,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yotsu-yamagata-ori` name | 四個交織山形 | 織り四つ山形 (おりよつやまがた) | Four woven mountain forms |
 | `itsutsu-yamagata` name | 五座山形 | 五つ山形 (いつつやまがた) | Five mountain forms |
 | `itsutsu-yamagata-guruma` name | 五座山形組成的車輪 | 五つ山形車 (いつつやまがたぐるま) | Five mountain forms in a wheel |
+| `itowa-ni-kasane-yamamichi` name | 極細圈內的疊放山路 | 糸輪に重ね山道 (いとわにかさねやまみち) | Layered mountain path in a thin ring |

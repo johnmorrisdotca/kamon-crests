@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oriiri-kaku` name | 안으로 접은 네모 | 折り入り角 (おりいりかく) | Folded-in square |
 | `sumiiri-kaku` name | 모서리가 들어간 네모 | 隅入り角 (すみいりかく) | Inset-corner square |
 | `sumitachi-kaku` name | 모서리를 세운 네모 | 隅立ち角 (すみたちかく) | Square on its corner |
+| `taishi-kaku` name | 태사 네모 | 太史角 (たいしかく) | Taishi square |
 | `teppo-kaku` name | 둥근 구멍이 있는 네모 | 鉄砲角 (てっぽうかく) | Square with a round opening |
 | `kaku-chigai` name | 엇갈린 네모 테 | 角違い (かくちがい) | Crossed square frames |
 | `kasane-kaku` name | 쌓은 네모 | 重ね角 (かさねかく) | Stacked squares |
@@ -21,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `musubi-kaku` name | 매듭 네모 | 結び角 (むすびかく) | Knotted square |
 | `kage-kaku` name | 윤곽선만 그린 네모 | 陰角 (かげかく) | Shadow square |
 | `maru-ni-uke` name | 원 안에 갈고리 넷으로 받친 네모 | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
+| `orikae` name | 접어 넣은 네모 | 折り替え (おりかえ) | Folded-over squares |
 | `yatsu-ireko-kaku` name | 겹쳐 끼운 네모 테 여덟 | 八つ入れ子角 (やついれこかく) | Eight nested square frames |
 | `itowa-ni-yotsu-kaku-chigai` name | 실 고리 안의 엇갈린 네모 넷 | 糸輪に四つ角違い (いとわによつかくちがい) | Four crossed squares in a thread ring |
 | `sumikiri-kaku-ni-mitsu-hikiryo` name | 모서리를 깎은 네모 안의 세 줄 | 隅切り角に三つ引両 (すみきりかくにみつひきりょう) | Three bars in a cut-corner square |

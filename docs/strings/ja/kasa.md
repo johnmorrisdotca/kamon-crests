@@ -14,6 +14,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-kasa` name | 丸に笠 (まるにかさ) | Woven hat in a circle |
 | `maru-ni-kasa` construction | 細い輪の中に丸い笠を打ちます。縁の下で紐を二つ巻いて交差させ、それぞれに短い端をつなぎます。 | Strike a rounded woven canopy inside a thin ring. Curve two complete ties under its brim, with one crossing in front and a short tail attached to each. |
 | `maru-ni-kasa` source, place | 右頁、三段目、右から四列目「丸にかさ」 | right page, third row, fourth column from the right: 丸にかさ |
+| `shinpo-gasa` name | 神宝笠 (しんぽうがさ) | Sacred-treasure hat |
+| `shinpo-gasa` construction | 笠の片側を、丸い頭とつば、ふち、下がる布、紐の輪、房の順に描き、左右に返します。布の上には蔓と葉を細い白い線で残します。最後に下で二本の紐を交わらせ、後ろの紐を白い線で切ります。 | Draw one side of the hat: the crown and brim, the rim, the cloth, the loop and the tassel, and mirror it. Leave the vine and the leaves on the cloth as thin white lines. Then cross the two cords below, and cut the back one with a white line. |
+| `shinpo-gasa` source, place | 右頁、四段目、右から四列目「神宝かさ」 | right page, fourth row, fourth column from the right: 神宝かさ |
 | `mitsu-kasa-no-maru` name | 三つ笠の丸 (みつかさのまる) | Three hats in a round |
 | `mitsu-kasa-no-maru` construction | 円を打ち、円周を三つに分ける点を取ります。隣り合う点を、内側へ反る笠のつばの縁でつなぎ、その下にもっと深く反る笠の裏の縁を引いて、間に紐を二本下げます。それぞれの笠の真ん中の上に、小さな頂を円の外へ立てます。 | Strike a round and mark three points on it, a third of a turn apart. Join each pair with a brim's front edge bowing in, and under it the lower edge of the hat's hollow bowing in farther, with two cords hanging between. Stand a small crown on the round over the middle of each hat. |
 | `mitsu-kasa-no-maru` source, place | 左頁、二段目、右から一列目「三ッかさの丸」 | left page, second row, first column from the right: 三ッかさの丸 |

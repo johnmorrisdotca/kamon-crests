@@ -26,10 +26,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hatsuki-kyo-giku` name | Crisantemo de Kioto con hojas | 葉付き京菊 (はつききょうぎく) | Kyoto chrysanthemum with leaves |
 | `kaburo-yae-giku` name | Crisantemo en capas con pétalos caídos | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
 | `kiku-no-eda` name | Rama de crisantemo | 菊の枝 (きくのえだ) | Chrysanthemum branch |
+| `kiku-ori-eda` name | Rama de crisantemo quebrada | 菊折り枝 (きくおりえだ) | Broken-off chrysanthemum branch |
 | `kyo-giku` name | Crisantemo de Kioto | 京菊 (きょうぎく) | Kyoto chrysanthemum |
 | `mitsuba-ura-hon-giku` name | Crisantemo visto por detrás con tres ramitas de hojas | 三つ葉裏本菊 (みつばうらほんぎく) | Back-view chrysanthemum with three leaf sprays |
 | `ran-giku` name | Crisantemo orquídea | 蘭菊 (らんぎく) | Orchid chrysanthemum |
 | `shitaba-giku` name | Crisantemo con hojas debajo | 下葉菊 (したばぎく) | Chrysanthemum with leaves below |
+| `wari-daki-ha-giku` name | Crisantemo abrazado por hojas divididas | 割り抱き葉菊 (わりだきはぎく) | Chrysanthemum embraced by divided leaves |
 | `hatsuki-kiku-guruma` name | Rueda de crisantemo con hojas | 葉付き菊車 (はつききくぐるま) | Chrysanthemum wheel with leaves |
 | `mitsu-kiku-bishi` name | Tres rombos de crisantemo | 三つ菊菱 (みつきくびし) | Three chrysanthemum lozenges |
 | `mitsuba-giku` name | Crisantemo de tres hojas | 三つ葉菊 (みつばぎく) | Three-leaf chrysanthemum |
@@ -42,6 +44,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-futatsu-wari-kiku` name | Dos medios crisantemos en un círculo | 丸に二つ割り菊 (まるにふたつわりぎく) | Two half chrysanthemums in a circle |
 | `kiku-ni-mizu` name | Crisantemo y agua | 菊に水 (きくにみず) | Chrysanthemum and water |
 | `kiku-zuru` name | Grulla de crisantemo | 菊鶴 (きくづる) | Chrysanthemum crane |
+| `mizu-ni-hashiki-giku` name | Crisantemo sobre hojas en agua corriente | 水に葉敷き菊 (みずにはしきぎく) | Chrysanthemum on leaves over water |
 | `kiku-ichi` name | Crisantemo y barra | 菊一 (きくいち) | Chrysanthemum and bar |
 | `maru-ni-kiku-ichi` name | Crisantemo y barra en un círculo | 丸に菊一 (まるにきくいち) | Chrysanthemum and bar in a circle |
 | `kiku-sui` name | Crisantemo sobre el agua | 菊水 (きくすい) | Chrysanthemum on water |

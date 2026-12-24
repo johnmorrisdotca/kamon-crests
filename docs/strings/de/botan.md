@@ -12,12 +12,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `eda-ichiyo-botan` name | Zweig der einblättrigen Pfingstrose | 枝一葉牡丹 (えだいちようぼたん) | One-leaf peony branch |
 | `itowa-ni-e-botan` name | Bild-Pfingstrose im Fadenring | 糸輪に絵牡丹 (いとわにえぼたん) | Picture peony in a thin ring |
 | `konoe-botan` name | Konoe-Pfingstrose | 近衛牡丹 (このえぼたん) | Konoe peony |
+| `maru-ni-hashiki-eda-botan` name | Pfingstrosenzweig über Blättern im Kreis | 丸に葉敷き枝牡丹 (まるにはしきえだぼたん) | Peony branch over leaves in a circle |
 | `muko-botan` name | Pfingstrose, frontal | 向こう牡丹 (むこうぼたん) | Front-facing peony |
 | `neji-botan` name | Gedrehte Pfingstrose | 捻じ牡丹 (ねじぼたん) | Twisted peony |
 | `owari-botan` name | Große geteilte Pfingstrose | 大割り牡丹 (おおわりぼたん) | Large split peony |
 | `rikyu-botan` name | Rikyū-Pfingstrose | 利休牡丹 (りきゅうぼたん) | Rikyū peony |
+| `sakari-no-botan` name | Pfingstrose in voller Blüte | 盛りの牡丹 (さかりのぼたん) | Peony in full bloom |
 | `sendai-botan` name | Sendai-Pfingstrose | 仙台牡丹 (せんだいぼたん) | Sendai peony |
 | `ura-botan` name | Pfingstrose von hinten | 裏牡丹 (うらぼたん) | Back-view peony |
 | `ura-kara-botan-bishi` name | Chinesische Pfingstrosenraute von hinten | 裏唐牡丹菱 (うらからぼたんびし) | Back-view Chinese peony lozenge |
 | `ha-botan` name | Pfingstrosenblätter im Rund | 葉牡丹 (はぼたん) | Peony leaves in a round |
+| `yo-botan` name | Yō-Pfingstrose | ようぼたん (ようぼたん) | Yō peony |
 | `mukai-botan` name | Einander zugewandte Pfingstrosen | 向かい牡丹 (むかいぼたん) | Facing peonies |

@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oriiri-kaku` name | Carré plié vers l’intérieur | 折り入り角 (おりいりかく) | Folded-in square |
 | `sumiiri-kaku` name | Carré à angles rentrants | 隅入り角 (すみいりかく) | Inset-corner square |
 | `sumitachi-kaku` name | Carré sur la pointe | 隅立ち角 (すみたちかく) | Square on its corner |
+| `taishi-kaku` name | Carré Taishi | 太史角 (たいしかく) | Taishi square |
 | `teppo-kaku` name | Carré à ouverture ronde | 鉄砲角 (てっぽうかく) | Square with a round opening |
 | `kaku-chigai` name | Cadres carrés croisés | 角違い (かくちがい) | Crossed square frames |
 | `kasane-kaku` name | Carrés superposés | 重ね角 (かさねかく) | Stacked squares |
@@ -21,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `musubi-kaku` name | Carré noué | 結び角 (むすびかく) | Knotted square |
 | `kage-kaku` name | Carré en contour | 陰角 (かげかく) | Shadow square |
 | `maru-ni-uke` name | Carré dans quatre crochets dans un anneau | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
+| `orikae` name | Carrés repliés | 折り替え (おりかえ) | Folded-over squares |
 | `yatsu-ireko-kaku` name | Huit cadres carrés emboîtés | 八つ入れ子角 (やついれこかく) | Eight nested square frames |
 | `itowa-ni-yotsu-kaku-chigai` name | Quatre carrés croisés dans un anneau filiforme | 糸輪に四つ角違い (いとわによつかくちがい) | Four crossed squares in a thread ring |
 | `sumikiri-kaku-ni-mitsu-hikiryo` name | Trois barres dans un carré aux angles coupés | 隅切り角に三つ引両 (すみきりかくにみつひきりょう) | Three bars in a cut-corner square |

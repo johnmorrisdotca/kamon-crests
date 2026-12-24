@@ -19,4 +19,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `rindo` name | Enzian | 竜胆 (りんどう) | Gentian |
 | `mitsu-rindo` name | Drei Enziane | 三つ竜胆 (みつりんどう) | Three gentians |
 | `mitsu-sasa-rindo` name | Drei Enziane mit Zwergbambus | 三つ笹竜胆 (みつささりんどう) | Three bamboo-grass gentians |
+| `mitsu-yose-mitsuba-rindo` name | Drei zusammengerückte dreiblättrige Enziane | 三つ寄せ三つ葉竜胆 (みつよせみつばりんどう) | Three grouped three-leaf gentians |
 | `rikyu-rindo` name | Rikyū-Enzian | 利休竜胆 (りきゅうりんどう) | Rikyū gentian |

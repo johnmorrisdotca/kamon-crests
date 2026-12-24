@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yukiwa` name | Anneau de neige | 雪輪 (ゆきわ) | Snow ring |
 | `chuwa-kirikomi` name | Anneau moyen entaillé | 中輪切り込み (ちゅうわきりこみ) | Cut-in medium ring |
 | `hanaguruma-yukiwa` name | Anneau de neige à roue fleurie | 花車雪輪 (はなぐるまゆきわ) | Flower wheel snow ring |
+| `hanare-yukiwa` name | Anneau de neige détaché | 離れ雪輪 (はなれゆきわ) | Separate snow ring |
 | `haru-no-yuki` name | Neige de printemps | 春の雪 (はるのゆき) | Spring snow |
 | `harukaze-no-yukiwa` name | Anneau de neige au vent de printemps | 春風の雪輪 (はるかぜのゆきわ) | Spring wind snow ring |
 | `itsutsu-yukiwa` name | Anneau de neige à cinq lobes | 五つ雪輪 (いつつゆきわ) | Snow ring of five |
@@ -18,6 +19,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kumo-no-yukiwa` name | Anneau de neige rayé | くもの雪輪 (くものゆきわ) | Striped snow ring |
 | `maru-yukiwa` name | Disque de neige à bosses | 丸雪輪 (まるゆきわ) | Bumped snow disc |
 | `nagare-yukiwa` name | Anneau de neige ondulant | 流れ雪輪 (ながれゆきわ) | Flowing snow ring |
+| `sekka-no-yukiwa` name | Anneau de neige en forme de flocon | 雪家の雪輪 (せっかのゆきわ) | Snowflake snow ring |
 | `tsurara-yukiwa` name | Anneau de neige à glaçons | つらら雪輪 (つららゆきわ) | Icicle snow ring |
 | `yamakaze-no-yukiwa` name | Anneau de neige au vent de montagne | 山風の雪輪 (やまかぜのゆきわ) | Mountain-wind snow ring |
 | `yamatani-no-yukiwa` name | Anneau de neige aux monts et vallées | 山谷の雪輪 (やまたにのゆきわ) | Mountain-and-valley snow ring |

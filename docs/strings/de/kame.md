@@ -8,6 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `kame` description | Die Grundform dieser Familie ist „Schildkröte in alter Schriftform“. Motive: Tier. | この系統の基本の紋は「古文字亀」です。題材は動物です。 | The base crest of this family is “Turtle in an old character form”. Motifs: Animal. |
 | `komonji-kame` name | Schildkröte in alter Schriftform | 古文字亀 (こもんじがめ) | Turtle in an old character form |
 | `kawari-kame-no-maru` name | Abgewandelter Schildkrötenkreis | 変わり亀の丸 (かわりかめのまる) | Variant turtle circle |
+| `kudari-kame` name | Absteigende Schildkröte | 下り亀 (くだりがめ) | Descending turtle |
 | `horai-kame` name | Hōrai-Schildkröte | 蓬莱亀 (ほうらいがめ) | Hōrai turtle |
 | `oikake-futatsu-kame` name | Zwei Schildkröten, die einander folgen | 追い掛け二つ亀 (おいかけふたつがめ) | Two chasing turtles |
 | `mitsu-kame-no-maru` name | Drei Schildkröten im Kreis | 三つ亀の丸 (みつかめのまる) | Three turtles roundel |

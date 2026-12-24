@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kazari-noshi` name | Noshi ornemental | 飾り熨斗 (かざりのし) | Decorative noshi |
 | `musubi-noshi` name | Noshi noué | 結び熨斗 (むすびのし) | Knotted noshi |
 | `noshi-cho` name | Papillon en papier plié | 熨斗蝶 (のしちょう) | Butterfly of folded paper |
+| `ori-noshi-cho` name | Papillon en noshi plié | 折り熨斗蝶 (おりのしちょう) | Folded noshi butterfly |
 | `tabane-noshi` name | Noshi en gerbe | 束ね熨斗 (たばねのし) | Bundled noshi |
 | `kasane-noshi` name | Noshi superposés | 重ね熨斗 (かさねのし) | Layered noshi |
 | `noshi-no-maru` name | Bandes noshi dans un anneau | 熨斗の丸 (のしのまる) | Noshi strips in a ring |
