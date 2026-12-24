@@ -8,7 +8,7 @@ import type { Mark, Part } from "../../construct/smooth-run.ts";
 const band = "curled-band";
 const flowers = "paulownia";
 const white = 2;
-const k = 0.99;
+const k = 0.985;
 
 const both = (half: readonly Mark[]): Mark[] => [...half, ...half.filter(([x]) => x !== 0).map(([x, y, corner]): Mark => [-x, y, corner]).reverse()];
 /** Marks scaled by `size`, turned clockwise by `turn` degrees about their origin and moved to `to`. */

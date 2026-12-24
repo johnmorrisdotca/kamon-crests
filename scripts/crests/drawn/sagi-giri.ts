@@ -7,7 +7,7 @@ import type { Mark } from "../../construct/smooth-run.ts";
 
 const motif = "heron";
 const white = 2;
-const placing = { k: 1.02, at: [0, 0] as V };
+const placing = { k: 0.95, at: [0, 0] as V };
 
 /** The marks of a feather's round end: an arc of radius `r` between the edge from `a` to `q` and the edge from `q` to `b`. */
 const tip = (a: V, q: V, b: V, r: number): Mark[] => {

@@ -10,7 +10,7 @@ const placing = { k: 1, at: [0, 0] as V };
 const flip = (loops: readonly Region[]): Region[] => loops.map((loop) => loop.map(mirrored));
 const both = (half: readonly Mark[]): Mark[] => [...half, ...half.filter(([x]) => x !== 0).map(([x, y, corner]): Mark => [-x, y, corner]).reverse()];
 /** A white line with round ends. */
-const vein = (marks: readonly Mark[]): Region[] => [...stripRun(marks, white), ...[marks[0], marks[marks.length - 1]].map(([x, y]) => disc([x, y], white / 2))];
+const vein = (marks: readonly Mark[], width: number): Region[] => [...stripRun(marks, width), ...[marks[0], marks[marks.length - 1]].map(([x, y]) => disc([x, y], width / 2))];
 
 // The roof: five bamboo leaves under two straight slopes, the middle one in front and the outer two at the back.
 const peak: V = [0, 80];
@@ -22,9 +22,9 @@ const leaves: Part[] = [
   both([[...peak, 1], slope(13.8), [14.8, 49], [13.2, 28], [6.6, 9], [0, -5.6, 1]]),
 ].map((marks) => ({ ink: [smoothRun(marks)], edge: smoothRun(marks) }));
 const veins: Region[][] = [
-  vein([[34, 41, 1], [52, 31], [68, 20.4], [83.6, 11.4, 1]]),
-  vein([[19.8, 53.6, 1], [24, 42.6], [31, 25.6], [40, 10, 1]]),
-  vein([[0, 73, 1], [0, 4, 1]]),
+  vein([[34, 41, 1], [52, 31], [68, 20.4], [83.6, 11.4, 1]], 2.2),
+  vein([[19.8, 53.6, 1], [24, 42.6], [31, 25.6], [40, 10, 1]], 2.2),
+  vein([[0, 73, 1], [0, 4, 1]], 2.2),
 ];
 // A post: a bamboo stem with one joint, and its cut foot.
 const post = smoothRun([
@@ -46,7 +46,7 @@ const feathers = [-7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7].map((n) =>
 const crown = thickArc([0, -62.4], 14.6, white, 0, Math.PI);
 const face = [
   ...[-1, 1].flatMap((s) => [thickSeg([s * 4.4, -60.4], [s * 8.2, -60.4], 2.8), disc([s * 4.4, -60.4], 1.4), disc([s * 8.2, -60.4], 1.4)]),
-  ...vein([[-3.4, -66, 1], [0, -75, 1], [3.4, -66, 1]]),
+  ...vein([[-3.4, -66, 1], [0, -75, 1], [3.4, -66, 1]], white),
 ];
 
 export const ioriZasaFukuraSuzumeBuild = (c: Builder): void => {
