@@ -919,5 +919,43 @@ modules.push(wariTsuno);
 
 import * as mitsumoriTsuno from "./mitsumori-tsuno.ts";
 modules.push(mitsumoriTsuno);
+import * as asaNoHana from "./asa-no-hana.ts";
+modules.push(asaNoHana);
+
+import * as tsutaBana from "./tsuta-bana.ts";
+modules.push(tsutaBana);
+
+import * as hosowaNiRengeHa from "./hosowa-ni-renge-ha.ts";
+modules.push(hosowaNiRengeHa);
+
+import * as janomeTakanoha from "./janome-takanoha.ts";
+modules.push(janomeTakanoha);
+
+import * as oreTakanoha from "./ore-takanoha.ts";
+modules.push(oreTakanoha);
+
+import * as orebaHiiragi from "./oreba-hiiragi.ts";
+modules.push(orebaHiiragi);
+
+import * as kawariTachibanaBishi from "./kawari-tachibana-bishi.ts";
+modules.push(kawariTachibanaBishi);
+
+import * as mukaiTachibanaBishi from "./mukai-tachibana-bishi.ts";
+modules.push(mukaiTachibanaBishi);
+
+import * as fusenTachibana from "./fusen-tachibana.ts";
+modules.push(fusenTachibana);
+
+import * as gyoyoTachibana from "./gyoyo-tachibana.ts";
+modules.push(gyoyoTachibana);
+
+import * as tachiTachibana from "./tachi-tachibana.ts";
+modules.push(tachiTachibana);
+
+import * as midareBotan from "./midare-botan.ts";
+modules.push(midareBotan);
+
+import * as futamataDaikon from "./futamata-daikon.ts";
+modules.push(futamataDaikon);
 
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

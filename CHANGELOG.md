@@ -20,6 +20,19 @@ All notable changes to this project are written here. The format follows
 - **中輪に二つ鈴 (`chuwa-ni-futatsu-suzu`).** Two round bells in a medium ring, the right one lying over the left. Measured from frame 45 of the 1891 crest book. 中輪の中に丸い鈴を二つ、右の鈴を手前に重ねた紋です。1891年の紋帳の45コマの図から寸法を取りました。
 - **割り角 (`wari-tsuno`).** Two antlers face each other on a split round knob and make one circle. Measured from frame 28 of the 1891 crest book. 割れた丸いこぶの上で二本の角を向かい合わせ、一つの円にした紋です。1891年の紋帳の28コマの図から寸法を取りました。
 - **三つ盛り角 (`mitsumori-tsuno`).** Three antlers bent into loops stand round a black disc, with nine short lines fanned across each bend. Measured from frame 28 of the 1891 crest book. 輪のように曲げた角を三本、黒い円のまわりに置き、曲がったところに短い線を九本ずつ入れた紋です。1891年の紋帳の28コマの図から寸法を取りました。
+- **麻の花 (`asa-no-hana`).** Six broad petals of three round lobes spread round a small disc. Measured from frame 37 of the 1891 crest book. 先が三つの丸い山になった幅の広い花びらを、小さな丸のまわりに六枚並べた紋です。1891年の紋帳の37コマの図から寸法を取りました。
+- **蔦花 (`tsuta-bana`).** Five flowers of three round lobes stand round a disc, a round stamen in each. Measured from frame 27 of the 1891 crest book. 三つの丸い山を持つ花を丸のまわりに五つ並べ、それぞれに丸いしべを一つ入れた紋です。1891年の紋帳の27コマの図から寸法を取りました。
+- **細輪に蓮華葉 (`hosowa-ni-renge-ha`).** One lotus leaf, folded across the middle, in a thin ring. Measured from frame 26 of the 1891 crest book. 真ん中で折れた蓮の葉を一枚、細い輪の中に入れた紋です。1891年の紋帳の26コマの図から寸法を取りました。
+- **蛇の目鷹の羽 (`janome-takanoha`).** Three hawk feathers bend round to make one thick ring with a round hole. Measured from frame 25 of the 1891 crest book. 三枚の鷹の羽を曲げてつなぎ、丸い穴のあいた太い輪にした紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **折れ鷹の羽 (`ore-takanoha`).** One hawk feather folded over near its middle, its tip half in front. Measured from frame 25 of the 1891 crest book. 一枚の鷹の羽を真ん中あたりで二つに折り、先の半分を手前に出した紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **折れ葉柊 (`oreba-hiiragi`).** One holly leaf folded over near its middle, its spiny tip half in front. Measured from frame 43 of the 1891 crest book. 一枚の柊の葉を真ん中あたりで折り、とげのある先の半分を手前に出した紋です。1891年の紋帳の43コマの図から寸法を取りました。
+- **変わり橘菱 (`kawari-tachibana-bishi`).** One tachibana fruit stands upright in a diamond made of its own leaves. Measured from frame 24 of the 1891 crest book. 葉で形づくった菱形の中に、橘の実を一つまっすぐ立てた紋です。1891年の紋帳の24コマの図から寸法を取りました。
+- **向かい橘菱 (`mukai-tachibana-bishi`).** Two tachibana fruits meet tip to tip in a diamond made of their long leaves. Measured from frame 24 of the 1891 crest book. 長い葉で形づくった菱形の中で、二つの橘の実が先を向かい合わせた紋です。1891年の紋帳の24コマの図から寸法を取りました。
+- **浮線橘 (`fusen-tachibana`).** One tachibana fruit with curling tendrils and long leaves that rise round it in a circle. Measured from frame 24 of the 1891 crest book. 橘の実一つのまわりに、巻いたつると長い葉を円く立ち上げた紋です。1891年の紋帳の24コマの図から寸法を取りました。
+- **杏葉橘 (`gyoyo-tachibana`).** One tachibana fruit at the foot of a circle of large pointed leaves, with two small buds at the top. Measured from frame 25 of the 1891 crest book. 先のとがった大きな葉を重ねて円をつくり、下に橘の実を一つ、上に小さなつぼみを二つ置いた紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **立ち橘 (`tachi-tachibana`).** A tachibana tree with a spreading foot, one fruit on top and one on each side. Measured from frame 25 of the 1891 crest book. 根もとの広がった橘の木に、上に一つ、左右に一つずつ実をつけた紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **乱れ牡丹 (`midare-botan`).** A peony with uneven, frilled petals round one heart-shaped petal. Measured from frame 10 of the 1891 crest book. ハート形の花びら一枚のまわりに、大きさのそろわない波打つ花びらが開いた牡丹の紋です。1891年の紋帳の10コマの図から寸法を取りました。
+- **二股大根 (`futamata-daikon`).** One radish whose root splits into two legs, its leaves curling round to close the circle. Measured from frame 25 of the 1891 crest book. 根が二股に分かれた大根を一本描き、葉を丸く回して円の形にした紋です。1891年の紋帳の25コマの図から寸法を取りました。
 
 ### Changed
 

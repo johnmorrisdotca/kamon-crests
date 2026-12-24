@@ -1113,6 +1113,19 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 中輪に二つ鈴 (`chuwa-ni-futatsu-suzu`) was measured from [frame 45](https://dl.ndl.go.jp/pid/780551/1/45), right page, first row, first column from the right (中わ二ツすゞ). Read 2026-12-24. / 2026年12月24日に45コマ右頁、一段目、右から一列目「中わ二ツすゞ」を確認しました。
 - 割り角 (`wari-tsuno`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), right page, first row, first column from the right (わりつの). Read 2026-12-24. / 2026年12月24日に28コマ右頁、一段目、右から一列目「わりつの」を確認しました。
 - 三つ盛り角 (`mitsumori-tsuno`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), right page, first row, second column from the right (三ツもりつの). Read 2026-12-24. / 2026年12月24日に28コマ右頁、一段目、右から二列目「三ツもりつの」を確認しました。
+- 麻の花 (`asa-no-hana`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), right page, second row, first column from the right (あさのはな). Read 2026-12-24. / 2026年12月24日に37コマ右頁、二段目、右から一列目「あさのはな」を確認しました。
+- 蔦花 (`tsuta-bana`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, first row, second column from the right (つた花). Read 2026-12-24. / 2026年12月24日に27コマ左頁、一段目、右から二列目「つた花」を確認しました。
+- 細輪に蓮華葉 (`hosowa-ni-renge-ha`) was measured from [frame 26](https://dl.ndl.go.jp/pid/780551/1/26), right page, first row, fourth column from the right (細わニれんけ葉). Read 2026-12-24. / 2026年12月24日に26コマ右頁、一段目、右から四列目「細わニれんけ葉」を確認しました。
+- 蛇の目鷹の羽 (`janome-takanoha`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), left page, first row, third column from the right (蛇の目たか). Read 2026-12-24. / 2026年12月24日に25コマ左頁、一段目、右から三列目「蛇の目たか」を確認しました。
+- 折れ鷹の羽 (`ore-takanoha`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), left page, second row, second column from the right (折たかの羽). Read 2026-12-24. / 2026年12月24日に25コマ左頁、二段目、右から二列目「折たかの羽」を確認しました。
+- 折れ葉柊 (`oreba-hiiragi`) was measured from [frame 43](https://dl.ndl.go.jp/pid/780551/1/43), left page, first row, second column from the right (おれ葉柊). Read 2026-12-24. / 2026年12月24日に43コマ左頁、一段目、右から二列目「おれ葉柊」を確認しました。
+- 変わり橘菱 (`kawari-tachibana-bishi`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, second row, fifth column from the right (かわり橘びし). Read 2026-12-24. / 2026年12月24日に24コマ左頁、二段目、右から五列目「かわり橘びし」を確認しました。
+- 向かい橘菱 (`mukai-tachibana-bishi`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, first row, second column from the right (むかい橘びし). Read 2026-12-24. / 2026年12月24日に24コマ左頁、一段目、右から二列目「むかい橘びし」を確認しました。
+- 浮線橘 (`fusen-tachibana`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, first row, fourth column from the right (ふせんたち花). Read 2026-12-24. / 2026年12月24日に24コマ左頁、一段目、右から四列目「ふせんたち花」を確認しました。
+- 杏葉橘 (`gyoyo-tachibana`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), right page, second row, second column from the right (きやうよう立花). Read 2026-12-24. / 2026年12月24日に25コマ右頁、二段目、右から二列目「きやうよう立花」を確認しました。
+- 立ち橘 (`tachi-tachibana`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), right page, second row, first column from the right (たち立花). Read 2026-12-24. / 2026年12月24日に25コマ右頁、二段目、右から一列目「たち立花」を確認しました。
+- 乱れ牡丹 (`midare-botan`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), right page, second row, second column from the right (ミだれぼたん). Read 2026-12-24. / 2026年12月24日に10コマ右頁、二段目、右から二列目「ミだれぼたん」を確認しました。
+- 二股大根 (`futamata-daikon`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), right page, second row, third column from the right (二股大根). Read 2026-12-24. / 2026年12月24日に25コマ右頁、二段目、右から三列目「二股大根」を確認しました。
 
 ## Names, readings and houses
 
