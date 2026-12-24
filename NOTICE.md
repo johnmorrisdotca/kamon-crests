@@ -1108,6 +1108,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 糸輪に割り四つ目 (`itowa-ni-wari-yotsume`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), right page, first row, first column from the right (糸わ割四ツ目). Read 2026-12-24. / 2026年12月24日に24コマ右頁、一段目、右から一列目「糸わ割四ツ目」を確認しました。
 - 中津木瓜 (`nakatsu-mokko`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), right page, second row, first column from the right (中津木瓜). Read 2026-12-24. / 2026年12月24日に44コマ右頁、二段目、右から一列目「中津木瓜」を確認しました。
 - 三つ文銭 (`mitsu-bunsen`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, first row, second column from the right (文文銭). Read 2026-12-24. / 2026年12月24日に44コマ左頁、一段目、右から二列目「文文銭」を確認しました。
+- 三つ巴字 (`mitsu-tomoe-ji`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), left page, first row, first column from the right (三ツ巴字). Read 2026-12-24. / 2026年12月24日に12コマ左頁、一段目、右から一列目「三ツ巴字」を確認しました。
 
 ## Names, readings and houses
 

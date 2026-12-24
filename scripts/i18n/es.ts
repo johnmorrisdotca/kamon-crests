@@ -1453,6 +1453,7 @@ export default {
     "itowa-ni-wari-yotsume": "Cuatro ojos divididos en un aro de hilo",
     "nakatsu-mokko": "Flor de membrillo de Nakatsu",
     "mitsu-bunsen": "Tres monedas Bunsen",
+    "mitsu-tomoe-ji": "Tres caracteres tomoe en un cubo",
   },
   families: {
     "hagoita": "Pala de volante",
@@ -1626,6 +1627,7 @@ export default {
     "hiragana": "Hiragana",
     "hon-no-ji": "Carácter «origen»",
     "yama-no-ji": "Carácter «montaña»",
+    "tomoe-no-ji": "Carácter «tomoe»",
   },
   chapters: {
     "plants": "Plantas",

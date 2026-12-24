@@ -1453,6 +1453,7 @@ export default {
     "itowa-ni-wari-yotsume": "Vier gespaltene Knotenaugen im Fadenring",
     "nakatsu-mokko": "Nakatsu-Quittenblüte",
     "mitsu-bunsen": "Drei Bunsen-Münzen",
+    "mitsu-tomoe-ji": "Drei Tomoe-Schriftzeichen auf einem Würfel",
   },
   families: {
     "hagoita": "Federballschläger",
@@ -1626,6 +1627,7 @@ export default {
     "hiragana": "Hiragana",
     "hon-no-ji": "Zeichen „Ursprung“",
     "yama-no-ji": "Zeichen „Berg“",
+    "tomoe-no-ji": "Zeichen „Tomoe“",
   },
   chapters: {
     "plants": "Pflanzen",

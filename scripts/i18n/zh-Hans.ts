@@ -1453,6 +1453,7 @@ export default {
     "itowa-ni-wari-yotsume": "极细圈内分割的四眼",
     "nakatsu-mokko": "中津木瓜",
     "mitsu-bunsen": "三枚文钱",
+    "mitsu-tomoe-ji": "立方体上的三个“巴”字",
   },
   families: {
     "hagoita": "羽子板",
@@ -1626,6 +1627,7 @@ export default {
     "hiragana": "平假名",
     "hon-no-ji": "“本”字",
     "yama-no-ji": "“山”字",
+    "tomoe-no-ji": "“巴”字",
   },
   chapters: {
     "plants": "植物",
