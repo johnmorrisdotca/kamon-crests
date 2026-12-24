@@ -1452,6 +1452,7 @@ export default {
     "kokumochi-i": "黑圆底上的井字框",
     "itowa-ni-wari-yotsume": "极细圈内分割的四眼",
     "nakatsu-mokko": "中津木瓜",
+    "mitsu-bunsen": "三枚文钱",
   },
   families: {
     "hagoita": "羽子板",

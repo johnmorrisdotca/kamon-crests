@@ -14,6 +14,7 @@ All notable changes to this project are written here. The format follows
 - **石持ち井 (`kokumochi-i`).** A black disc with eight round bites in its rim, which leave the eight ends of the character 井. Measured from frame 7 of the 1891 crest book. 黒い円の縁を八か所丸く切り取り、「井」の字の八つの端を残した紋です。1891年の紋帳の7コマの図から寸法を取りました。
 - **糸輪に割り四つ目 (`itowa-ni-wari-yotsume`).** A white X cuts a disc into four quarters in a thread ring, each with half a square eye at the rim. Measured from frame 24 of the 1891 crest book. 糸輪の中の円を白いXの形の線で四つに割り、それぞれの縁に四角い目を半分入れた紋です。1891年の紋帳の24コマの図から寸法を取りました。
 - **中津木瓜 (`nakatsu-mokko`).** The quince blossom with straight-edged lobes set in a wide cross. Measured from frame 44 of the 1891 crest book. 木瓜の四つの裂片を直線の四角にして、横長の十字に置いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
+- **三つ文銭 (`mitsu-bunsen`).** Three coins, one above two, each with a square hole and the brush character 文 above it. Measured from frame 44 of the 1891 crest book. 四角い穴の上に筆で書いた「文」の字を入れた銭を、上に一枚、下に二枚並べた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 
 ### Changed
 

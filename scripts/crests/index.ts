@@ -902,4 +902,7 @@ modules.push(itowaNiWariYotsume);
 import * as nakatsuMokko from "./nakatsu-mokko.ts";
 modules.push(nakatsuMokko);
 
+import * as mitsuBunsen from "./mitsu-bunsen.ts";
+modules.push(mitsuBunsen);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

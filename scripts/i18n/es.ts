@@ -1452,6 +1452,7 @@ export default {
     "kokumochi-i": "Marco de pozo sobre disco negro",
     "itowa-ni-wari-yotsume": "Cuatro ojos divididos en un aro de hilo",
     "nakatsu-mokko": "Flor de membrillo de Nakatsu",
+    "mitsu-bunsen": "Tres monedas Bunsen",
   },
   families: {
     "hagoita": "Pala de volante",

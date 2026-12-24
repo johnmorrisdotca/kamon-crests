@@ -1452,6 +1452,7 @@ export default {
     "kokumochi-i": "검은 원 위의 우물 틀",
     "itowa-ni-wari-yotsume": "실 고리 안의 갈라진 네 눈",
     "nakatsu-mokko": "나카쓰 모과",
+    "mitsu-bunsen": "분센 엽전 세 닢",
   },
   families: {
     "hagoita": "하고이타",

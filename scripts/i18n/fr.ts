@@ -1452,6 +1452,7 @@ export default {
     "kokumochi-i": "Cadre de puits sur disque noir",
     "itowa-ni-wari-yotsume": "Quatre yeux fendus dans un anneau filiforme",
     "nakatsu-mokko": "Fleur de cognassier de Nakatsu",
+    "mitsu-bunsen": "Trois pièces Bunsen",
   },
   families: {
     "hagoita": "Raquette de volant",

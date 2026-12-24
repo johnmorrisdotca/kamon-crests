@@ -1452,6 +1452,7 @@ export default {
     "kokumochi-i": "Brunnenrahmen auf schwarzer Scheibe",
     "itowa-ni-wari-yotsume": "Vier gespaltene Knotenaugen im Fadenring",
     "nakatsu-mokko": "Nakatsu-Quittenblüte",
+    "mitsu-bunsen": "Drei Bunsen-Münzen",
   },
   families: {
     "hagoita": "Federballschläger",
