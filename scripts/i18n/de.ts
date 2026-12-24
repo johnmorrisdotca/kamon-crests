@@ -1447,6 +1447,7 @@ export default {
     "maru-ni-hashiki-eda-botan": "Pfingstrosenzweig über Blättern im Kreis",
     "sakari-no-botan": "Pfingstrose in voller Blüte",
     "yotsu-chigai-ishi": "Vier verschränkte Pflastersteine",
+    "komochi-bishi": "Elternraute mit Kindraute",
   },
   families: {
     "hagoita": "Federballschläger",

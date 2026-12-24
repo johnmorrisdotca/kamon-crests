@@ -1447,6 +1447,7 @@ export default {
     "maru-ni-hashiki-eda-botan": "Rameau de pivoine sur feuilles dans un cercle",
     "sakari-no-botan": "Pivoine en pleine floraison",
     "yotsu-chigai-ishi": "Quatre pavés entrelacés",
+    "komochi-bishi": "Losange parent et losange enfant",
   },
   families: {
     "hagoita": "Raquette de volant",

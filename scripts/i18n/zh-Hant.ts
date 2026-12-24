@@ -1447,6 +1447,7 @@ export default {
     "maru-ni-hashiki-eda-botan": "圓框內的襯葉牡丹枝",
     "sakari-no-botan": "盛開的牡丹",
     "yotsu-chigai-ishi": "四塊交錯的石板",
+    "komochi-bishi": "子母菱形",
   },
   families: {
     "hagoita": "羽子板",

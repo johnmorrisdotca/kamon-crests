@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **四つ違い石 (`yotsu-chigai-ishi`).** Four squares on their corners, each lying over the next like a pinwheel. Measured from frame 8 of the 1891 crest book. 角を上下左右に向けた正方形を四つ、風車のように順に重ねた紋です。1891年の紋帳の8コマの図から寸法を取りました。
+- **子持ち菱 (`komochi-bishi`).** A broad lozenge band with a thin lozenge line inside it. Measured from frame 42 of the 1891 crest book. 太い菱形の枠の内側に、細い菱形の線を一本入れた紋です。1891年の紋帳の42コマの図から寸法を取りました。
 
 ### Changed
 

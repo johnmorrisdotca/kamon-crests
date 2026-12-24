@@ -1447,6 +1447,7 @@ export default {
     "maru-ni-hashiki-eda-botan": "Rama de peonía sobre hojas en un círculo",
     "sakari-no-botan": "Peonía en plena flor",
     "yotsu-chigai-ishi": "Cuatro losas entrelazadas",
+    "komochi-bishi": "Rombo con rombo interior",
   },
   families: {
     "hagoita": "Pala de volante",
