@@ -689,14 +689,14 @@ modules.push(sendaiZasa);
 import * as chigaiYajiri from "./chigai-yajiri.ts";
 modules.push(chigaiYajiri);
 
-import * as orikaeshi from "./orikaeshi.ts";
-modules.push(orikaeshi);
+import * as orikae from "./orikae.ts";
+modules.push(orikae);
 
 import * as taishiKaku from "./taishi-kaku.ts";
 modules.push(taishiKaku);
 
-import * as sagariNoFujiWa from "./sagari-no-fuji-wa.ts";
-modules.push(sagariNoFujiWa);
+import * as soNoFujiWa from "./so-no-fuji-wa.ts";
+modules.push(soNoFujiWa);
 
 import * as hanareYukiwa from "./hanare-yukiwa.ts";
 modules.push(hanareYukiwa);

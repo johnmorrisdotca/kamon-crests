@@ -21,7 +21,7 @@ const lobe = (turn: number): Region => {
   return [arcTo(right, at(CUSP, -60 * DEG), from, true), arcTo(LOBE, from, to, true), arcTo(left, to, at(CUSP, 60 * DEG), true)];
 };
 
-export const sagariNoFujiWaBuild = (c: Builder): void => {
+export const soNoFujiWaBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
   c.fill("plain-ring", toPath([disc([0, 0], R), [0, 120, 240].flatMap((turn) => lobe(turn * DEG))], { k: 1 }), "evenodd");

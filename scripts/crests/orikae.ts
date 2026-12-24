@@ -1,12 +1,12 @@
 import { SHINSEN_MONCHO } from "./books.ts";
-import { orikaeshiBuild } from "./drawn/orikaeshi.ts";
+import { orikaeBuild } from "./drawn/orikae.ts";
 import { defineCrest } from "./util.ts";
 
-export const orikaeshi = defineCrest({
-  id: "orikaeshi",
-  name: { en: "Turned-back folds", ja: "折り返し" },
-  reading: "おりかえし",
-  romaji: "orikaeshi",
+export const orikae = defineCrest({
+  id: "orikae",
+  name: { en: "Folded-over squares", ja: "折り替え" },
+  reading: "おりかえ",
+  romaji: "orikae",
   frame: "none",
   motifs: [{ motif: "square-frame", count: 4, arrangement: "crossed" }],
   families: [],
@@ -23,5 +23,5 @@ export const orikaeshi = defineCrest({
     en: "Rule a square with its corners on the layout circle, at the top, the foot and the sides. Join the middles of its sides for the next square, and do the same twice more. Leave the three inner squares as thin white lines.",
     ja: "外円の上下左右に角を置いた正方形を引きます。辺のまん中どうしを結んで次の正方形を作り、これをあと二回くり返します。内側の三つの正方形は、細い白い線で残します。",
   },
-  build: orikaeshiBuild,
+  build: orikaeBuild,
 });

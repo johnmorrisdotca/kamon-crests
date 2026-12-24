@@ -9,7 +9,7 @@ const upright = (half: number): V[] => [[half, half], [-half, half], [-half, -ha
 const turned = (reach: number): V[] => [[reach, 0], [0, reach], [-reach, 0], [0, -reach]];
 const next = (corners: V[], i: number): V => corners[(i + 1) % corners.length];
 
-export const orikaeshiBuild = (c: Builder): void => {
+export const orikaeBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
   const outer = turned(R);
