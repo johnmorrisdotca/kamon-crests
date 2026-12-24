@@ -139,6 +139,7 @@ const groupButton = (group: string, label: string, count?: number) => {
 };
 
 function render() {
+  document.title = `Kamon Crests 家紋${language.lang === "ja" ? "：" : " — "}${say("search")}`;
   $<HTMLInputElement>("search-lang").value = language.lang;
   const { groups, message } = state;
   const shown = state.group === "all" ? null : groups.find(({ kind }) => kind === state.group) ?? null;

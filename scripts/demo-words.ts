@@ -4,6 +4,7 @@ export type Say = (key: string | undefined, values?: Readonly<Record<string, str
 // The demo's words, in English and Japanese. Every [data-say] element is given words[lang][key] as text, never as HTML.
 const words = {
   en: {
+    home_title: "Japanese family crests as SVG",
     pitch: "Japanese family crests as SVG, drawn from their compass-and-ruler construction, broken into parts you can search, with every crest able to draw itself step by step.",
     name: "Kamon 家紋 are the crests of Japan's families.",
     nameLink: "About the name",
@@ -368,12 +369,13 @@ const words = {
     moreText: "Add the package, import the crests a page shows, and every crest is a module of its own. The element draws one anywhere.",
   },
   ja: {
+    home_title: "日本の家紋のSVG",
     pitch: "日本の家紋を、割付（コンパスと定規の作図）から描いたSVGで収録しました。構成部品で検索でき、どの家紋も作図の過程をアニメーションで見られます。",
     name: "家紋（かもん）は、日本の家々の紋章です。",
-    nameLink: "名前について（英語）",
+    nameLink: "名前について",
     foot: "すべての図は、この家紋の作図からこのパッケージのために描いたもので、MITライセンスです。",
     pageDocs: "ドキュメント",
-    pageApi: "API（英語）",
+    pageApi: "API",
     pageCoverage: "収録状況",
     pageBook: "紋帳",
     book_title: "1892年の紋帳",
