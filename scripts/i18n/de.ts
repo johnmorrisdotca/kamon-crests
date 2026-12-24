@@ -1447,6 +1447,7 @@ export default {
     "maru-ni-hashiki-eda-botan": "Pfingstrosenzweig über Blättern im Kreis",
     "sakari-no-botan": "Pfingstrose in voller Blüte",
     "asa-no-hana": "Hanfblüte",
+    "tsuta-bana": "Efeublüten",
   },
   families: {
     "hagoita": "Federballschläger",

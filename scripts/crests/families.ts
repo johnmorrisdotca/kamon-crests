@@ -312,6 +312,7 @@ const MOTIF_FAMILY: Record<string, string> = {
   ginkgo: "icho",
   maple: "kaede",
   ivy: "tsuta",
+  "ivy-flower": "tsuta",
   gardenia: "kuchinashi",
   bracken: "warabi",
   "pear-section": "nashi",

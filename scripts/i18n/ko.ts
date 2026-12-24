@@ -1447,6 +1447,7 @@ export default {
     "maru-ni-hashiki-eda-botan": "원 안의 잎을 깐 모란 가지",
     "sakari-no-botan": "활짝 핀 모란",
     "asa-no-hana": "삼꽃",
+    "tsuta-bana": "담쟁이꽃",
   },
   families: {
     "hagoita": "하고이타",

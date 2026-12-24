@@ -1447,6 +1447,7 @@ export default {
     "maru-ni-hashiki-eda-botan": "Rameau de pivoine sur feuilles dans un cercle",
     "sakari-no-botan": "Pivoine en pleine floraison",
     "asa-no-hana": "Fleur de chanvre",
+    "tsuta-bana": "Fleurs de lierre",
   },
   families: {
     "hagoita": "Raquette de volant",

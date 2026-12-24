@@ -1447,6 +1447,7 @@ export default {
     "maru-ni-hashiki-eda-botan": "Rama de peonía sobre hojas en un círculo",
     "sakari-no-botan": "Peonía en plena flor",
     "asa-no-hana": "Flor de cáñamo",
+    "tsuta-bana": "Flores de hiedra",
   },
   families: {
     "hagoita": "Pala de volante",
