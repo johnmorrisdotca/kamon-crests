@@ -9,3 +9,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hoshi-kabuto` name | Casque à rivets étoilés | 星兜 (ほしかぶと) | Star-studded helmet |
 | `kawari-torikabuto` name | Casque d’oiseau à tête d’oiseau, variante | 変わり鳥兜 (かわりとりかぶと) | Variant bird helmet with a bird’s head |
 | `torikabuto` name | Casque d’oiseau (danse de cour) | 鳥兜 (とりかぶと) | Bird helmet |
+| `tatsugashira-kabuto` name | Casque à tête de dragon | 龍頭兜 (たつがしらかぶと) | Dragon-head helmet |
+| `tsunotate-kabuto` name | Casque à bois de cerf | 角立て兜 (つのたてかぶと) | Helmet with antlers |

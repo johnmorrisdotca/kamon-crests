@@ -30,6 +30,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sumitachi-kaku` name | 隅立ち角 (すみたちかく) | Square on its corner |
 | `sumitachi-kaku` construction | 角を上下左右に向けた正方形の枠です。外側の角は外円の上、内側の角は外円より26内側の円の上に置き、その間を黒くします。中心を通る縦と横の直線が二つの円と交わる八つの点が角で、八つの辺は端から端まで引きます。 | A square frame stood on its corner: the outer corners on the outer circle, the inner corners on a circle 26 inside it, the black between them. The upright and level lines through the centre meet the two circles in the eight corners, and the eight sides are ruled full length. |
 | `sumitachi-kaku` source, place | 右頁、一段目、右から三列目「すみたち角」（寸法を測り、コンパスと定規で描いたもの） | right page, row 1, third column from the right: すみたち角 (measured, and drawn with compass and ruler) |
+| `taishi-kaku` name | 太史角 (たいしかく) | Taishi square |
+| `taishi-kaku` construction | 外円の上に角を置いて、横長の四角を引きます。四つの辺の内側に短い白い線を一本ずつ残します。上下の線は幅の半分、左右の線は高さの三分の一の長さです。 | Rule a wide rectangle with its corners on the layout circle. Leave a short white line inside each side: the level ones half as long as the width, the upright ones a third as long as the height. |
+| `taishi-kaku` source, place | 右頁、一段目、右から四列目「太史角」 | right page, first row, fourth column from the right: 太史角 |
 | `teppo-kaku` name | 鉄砲角 (てっぽうかく) | Square with a round opening |
 | `teppo-kaku` construction | 角を上下左右に向けた正方形の中心を丸く抜きます。白い円を四辺の中央近くまで広げ、四つの角は広く残します。 | A square stands on its corner around a concentric circular opening. The circle nearly reaches the middle of each ruled side and leaves the four corners broad. |
 | `teppo-kaku` source, place | 右頁、三段目、右から四列目「鉄炮角」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, fourth column from the right: 鉄炮角 (measured, and drawn with compass and ruler) |
@@ -51,6 +54,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-uke` name | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
 | `maru-ni-uke` construction | 並みの太さの輪の中に、正方形を、中心で交わる二本の細い白い筋で同じ形の鉤形四つに分けて置きます。正方形の一辺は輪の外側の直径の0.6倍です。筋は、一つの辺の四分の一のところから入り、四分の一内へ、四分の一横へ進み、中心を通って半分進み、さらに四分の一横へ、四分の一外へ進んで向かいの辺へ出ます。二本目は、一本目を中心のまわりに四分の一回したものです。 | A square cut into four equal hooks by two narrow white seams that cross at the middle, inside the package's medium ring. The square's side is 0.6 of the ring's outer diameter. Each seam starts a quarter of the way along one side, goes a quarter in, a quarter across, a half through the middle, then a quarter across and a quarter out to the opposite side. The second seam is the first turned a quarter-turn about the middle. |
 | `maru-ni-uke` source, place | 左頁、四段目、右から三列目「丸ニうけ」（輪の中の、鉤形四つに分けた正方形。寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, third column counted from the right: 丸ニうけ (a square in four hooks in a ring; measured, and drawn with compass and ruler) |
+| `orikae` name | 折り替え (おりかえ) | Folded-over squares |
+| `orikae` construction | 外円の上下左右に角を置いた正方形を引きます。辺のまん中どうしを結んで次の正方形を作り、これをあと二回くり返します。内側の三つの正方形は、細い白い線で残します。 | Rule a square with its corners on the layout circle, at the top, the foot and the sides. Join the middles of its sides for the next square, and do the same twice more. Leave the three inner squares as thin white lines. |
+| `orikae` source, place | 左頁、一段目、右から三列目「をりかへ」 | left page, first row, third column from the right: をりかへ |
 | `yatsu-ireko-kaku` name | 八つ入れ子角 (やついれこかく) | Eight nested square frames |
 | `yatsu-ireko-kaku` construction | 辺を上下左右に向けた四つの正方形の枠と、角を上下左右に向けた四つの枠を組み合わせます。角を向けた枠は上下左右に置き、先を外円に届かせます。四方とも、帯は交差するたび上下を交代します。 | Four level square frames nest with four square frames on their corners. The latter sit at the top, bottom and either side, with a tip reaching the layout circle. The bands alternate over and under in each quarter. |
 | `yatsu-ireko-kaku` source, place | 右頁、一段目、右から二列目「八入子角」（寸法を測り、コンパスと定規で描いたもの） | right page, row 1, second column from the right: 八入子角 (measured, and drawn with compass and ruler) |

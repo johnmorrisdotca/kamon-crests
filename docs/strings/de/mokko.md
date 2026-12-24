@@ -27,6 +27,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-kara-mokko` name | Chinesische Quittenblüte im Kreis | 丸に唐木瓜 (まるにからもっこう) | Chinese quince blossom in a circle |
 | `maru-ni-ken-mokko` name | Quittenblüte mit Schwert im Kreis | 丸に剣木瓜 (まるにけんもっこう) | Sword quince blossom in a circle |
 | `itowa-ni-nozoki-mokko` name | Hervorlugende Quittenblüte im Fadenring | 糸輪に覗き木瓜 (いとわにのぞきもっこう) | Peeping quince blossom in a thread ring |
+| `mitsuwari-ka` name | Drei geteilte Melonenrahmen | 三つ割り窠 (みつわりか) | Three split melon frames |
 | `mitsuwari-mokko` name | Drei geteilte Quittenblüten | 三つ割り木瓜 (みつわりもっこう) | Three split quince blossoms |
 | `tsuru-mokko` name | Quittenblüte mit Ranken | 蔓木瓜 (つるもっこう) | Quince blossom with vines |
 | `uri-ni-chigai-takanoha` name | Gekreuzte Habichtsfedern in der Melone | 瓜に違い鷹の羽 (うりにちがいたかのは) | Crossed hawk feathers in a melon |

@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mamuki-tsuru-no-maru` name | 원 안의 정면을 향한 학 | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |
 | `ori-zuru` name | 종이학 | 折り鶴 (おりづる) | Folded paper crane |
 | `tobi-zuru` name | 날아가는 학 | 飛び鶴 (とびづる) | Flying crane |
+| `ebara-mitsu-zuru` name | 에바라의 학 셋 | えばら三つ鶴 (えばらみつづる) | Three Ebara cranes |
 | `chuwa-ni-nanbu-zuru` name | 중간 고리 안의 난부 학 | 中輪に南部鶴 (ちゅうわになんぶづる) | Nanbu cranes in a medium ring |
 | `mukai-zuru` name | 마주 보는 학 | 向かい鶴 (むかいづる) | Facing cranes |
 | `tsuru-bishi` name | 학 마름모 | 鶴菱 (つるびし) | Crane lozenge |

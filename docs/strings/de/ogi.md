@@ -7,6 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ogi` | Faltfächer | 扇 (おうぎ) | Folding fan |
 | family `ogi` description | Die Grundform dieser Familie ist „Geöffneter Fächer“. Motive: Gegenstand. | この系統の基本の紋は「扇」です。題材は物です。 | The base crest of this family is “Open fan”. Motifs: Object. |
 | `ogi` name | Geöffneter Fächer | 扇 (おうぎ) | Open fan |
+| `fusa-kiri-ogi-maru` name | Fächerrund mit zwei Quasten | 房きり扇丸 (ふさきりおうぎまる) | Fan roundel with two tassels |
 | `gangi-ogi` name | Gestufter Faltfächer | 雁木扇 (がんぎおうぎ) | Stepped folding fan |
 | `genji-hi-ogi` name | Genji-Zypressenfächer | 源氏檜扇 (げんじひおうぎ) | Genji cypress fan |
 | `gohonbone-ogi` name | Fünfrippiger Fächer | 五本骨扇 (ごほんぼねおうぎ) | Five-rib fan |
@@ -17,6 +18,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ogi-cho` name | Fächer-Schmetterling | 扇蝶 (おうぎちょう) | Fan butterfly |
 | `mitsu-hi-ogi` name | Drei Zypressenfächer | 三つ檜扇 (みつひおうぎ) | Three cypress fans |
 | `mitsu-kumiawase-ogi` name | Drei verbundene Faltfächer | 三つ組合せ扇 (みつくみあわせおうぎ) | Three folding fans joined together |
+| `takasaki-ogi` name | Takasaki-Fächer | 高崎扇 (たかさきおうぎ) | Takasaki fan |
 | `itsutsu-chukei-ogi` name | Fünf halb geöffnete Fächer | 五つ中啓扇 (いつつちゅうけいおうぎ) | Five half-open fans |
 | `itsutsu-ogi` name | Fünf Fächer | 五つ扇 (いつつおうぎ) | Five fans |
 | `mutsu-ogi` name | Sechs Fächer | 六つ扇 (むつおうぎ) | Six fans |
@@ -29,6 +31,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-nihon-ogi` name | Zwei Faltfächer im Kreis | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
 | `nakahiraki-chigai-ogi` name | Zwei gekreuzte, halb geöffnete Faltfächer | 中開き違い扇 (なかひらきちがいおうぎ) | Two crossed half-open folding fans |
 | `ogi-bishi` name | Faltfächerraute | 扇菱 (おうぎびし) | Folding-fan lozenge |
+| `shimabara-ogi` name | Shimabara-Fächer | 島原扇 (しまばらおうぎ) | Shimabara fan |
 | `mitsu-suehiro` name | Drei Suehiro-Fächer | 三つ末広 (みつすえひろ) | Three suehiro fans |
 | `sanbon-chigai-ogi` name | Drei gekreuzte Faltfächer | 三本違い扇 (さんぼんちがいおうぎ) | Three crossed folding fans |
 | `igeta-ogi` name | Faltfächer im Brunnenrahmen | 井桁扇 (いげたおうぎ) | Folding fans in a well frame |

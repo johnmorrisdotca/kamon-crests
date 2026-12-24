@@ -118,6 +118,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `eboshi-cap` | 乌帽子 | 烏帽子 | Court cap |
 | part `kabuto-helmet` | 头盔 | 兜 | Helmet |
 | part `fire-bell` | 火警钟 | 半鐘 | Fire bell |
+| part `gong-plate` | 云板 | 打板 | Temple gong plate |
 | part `conical-hat` | 斗笠 | 笠 | Conical hat |
 | part `umbrella` | 伞 | 傘 | Umbrella |
 | part `round-fan` | 团扇 | 団扇 | Round fan |
@@ -153,6 +154,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `fan-paper` | 扇面 | 地紙 | Fan paper |
 | part `ball-holder` | 夹球架 | 鞠挟み | Ball holder |
 | part `paddle` | 桨 | 櫂 | Paddle |
+| part `feather-brush` | 羽毛帚 | 羽箒 | Feather brush |
 | part `shuttlecock` | 毽子 | 羽根 | Shuttlecock |
 | part `thread-spool` | 线轴 | 糸巻 | Thread spool |
 | part `sail` | 帆 | 帆 | Sail |

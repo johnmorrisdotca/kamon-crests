@@ -29,7 +29,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `cho-guruma` name | Schmetterlingsrad | 蝶車 (ちょうぐるま) | Butterfly wheel |
 | `fusen-cho-bishi` name | Schmetterlingsraute mit Schwebelinien | 浮線蝶菱 (ふせんちょうびし) | Floating-line butterfly diamond |
 | `joge-no-musubicho` name | Oberer und unterer geknoteter Schmetterling | 上下の結び蝶 (じょうげのむすびちょう) | Upper and lower knotted butterflies |
+| `mukai-bizen-cho` name | Einander zugewandte Bizen-Schmetterlinge | 向かい備前蝶 (むかいびぜんちょう) | Facing Bizen butterflies |
 | `mukai-cho` name | Einander zugewandte Schmetterlinge | 対い蝶 (むかいちょう) | Facing butterflies |
 | `sayu-no-mukai-cho` name | Schmetterlinge, links und rechts einander zugewandt | 左右の対い蝶 (さゆうのむかいちょう) | Left and right facing butterflies |
+| `takebe-cho` name | Takebe-Schmetterlinge | 建部蝶 (たけべちょう) | Takebe butterflies |
 | `mitsu-hana-cho` name | Drei Blütenschmetterlinge | 三つ花蝶 (みつはなちょう) | Three flower butterflies |
 | `yoshida-cho` name | Yoshida-Schmetterlinge | 吉田蝶 (よしだちょう) | Yoshida butterflies |

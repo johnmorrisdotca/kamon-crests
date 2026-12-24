@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `asa-no-ha` name | 麻葉 | 麻の葉 (あさのは) | Hemp leaf |
 | `hoso-asa-no-ha` name | 細長麻葉 | 細麻の葉 (ほそあさのは) | Slender hemp leaf |
 | `nama-no-asa-no-ha-kuzushi` name | 變形的自然麻葉 | 生の麻の葉崩し (なまのあさのはくずし) | Stylized natural hemp leaf |
+| `yabure-asa-no-ha` name | 破麻葉 | 破れ麻の葉 (やぶれあさのは) | Broken hemp leaf |
 | `mitsuwari-asa-no-ha` name | 三等分的麻葉 | 三つ割り麻の葉 (みつわりあさのは) | Three-part hemp leaf |
 | `maru-ni-asa-no-ha` name | 圓框內的麻葉 | 丸に麻の葉 (まるにあさのは) | Hemp leaf in a circle |
 | `hosowa-ni-asa-no-ha` name | 細圈內的麻葉 | 細輪に麻の葉 (ほそわにあさのは) | Hemp foliage in a fine ring |

@@ -9,5 +9,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanagasa-yonezawa` name | Sombrero de flores de Yonezawa | 花笠米沢 (はながさよねざわ) | Yonezawa flower hat |
 | `kasa` name | Sombrero de paja | 笠 (かさ) | Woven hat |
 | `maru-ni-kasa` name | Sombrero de paja en un círculo | 丸に笠 (まるにかさ) | Woven hat in a circle |
+| `shinpo-gasa` name | Sombrero de los tesoros sagrados | 神宝笠 (しんぽうがさ) | Sacred-treasure hat |
 | `mitsu-kasa-no-maru` name | Tres sombreros en círculo | 三つ笠の丸 (みつかさのまる) | Three hats in a round |
 | `yagyu-gasa` name | Sombreros de los Yagyū | 柳生笠 (やぎゅうがさ) | Yagyū hats |

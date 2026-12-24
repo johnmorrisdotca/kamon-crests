@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `janome-wa` name | 뱀눈 고리 | 蛇の目輪 (じゃのめわ) | Snake's-eye ring |
 | `neji-wa` name | 비틀린 고리 | 捻じ輪 (ねじわ) | Twisted ring |
 | `oboro-wa` name | 흐릿한 고리 | 朧輪 (おぼろわ) | Misty ring |
+| `so-no-fuji-wa` name | 간략하게 그린 등꽃 고리 | 草の藤輪 (そうのふじわ) | Simplified wisteria ring |
 | `hyojun-hosowa` name | 표준 가는 고리 | 標準細輪 (ひょうじゅんほそわ) | Standard thin ring |
 | `hosowa` name | 가는 고리 | 細輪 (ほそわ) | Thin ring |
 | `chuwa` name | 중간 고리 | 中輪 (ちゅうわ) | Medium ring |

@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mamuki-tsuru-no-maru` name | Grue de face en rond | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |
 | `ori-zuru` name | Grue en origami | 折り鶴 (おりづる) | Folded paper crane |
 | `tobi-zuru` name | Grue en vol | 飛び鶴 (とびづる) | Flying crane |
+| `ebara-mitsu-zuru` name | Trois grues d’Ebara | えばら三つ鶴 (えばらみつづる) | Three Ebara cranes |
 | `chuwa-ni-nanbu-zuru` name | Grues des Nanbu dans un anneau moyen | 中輪に南部鶴 (ちゅうわになんぶづる) | Nanbu cranes in a medium ring |
 | `mukai-zuru` name | Grues face à face | 向かい鶴 (むかいづる) | Facing cranes |
 | `tsuru-bishi` name | Losange de grues | 鶴菱 (つるびし) | Crane lozenge |

@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `janome-wa` name | Aro de ojo de serpiente | 蛇の目輪 (じゃのめわ) | Snake's-eye ring |
 | `neji-wa` name | Aro retorcido | 捻じ輪 (ねじわ) | Twisted ring |
 | `oboro-wa` name | Aro brumoso | 朧輪 (おぼろわ) | Misty ring |
+| `so-no-fuji-wa` name | Aro de glicina simplificado | 草の藤輪 (そうのふじわ) | Simplified wisteria ring |
 | `hyojun-hosowa` name | Aro fino estándar | 標準細輪 (ひょうじゅんほそわ) | Standard thin ring |
 | `hosowa` name | Aro fino | 細輪 (ほそわ) | Thin ring |
 | `chuwa` name | Aro medio | 中輪 (ちゅうわ) | Medium ring |

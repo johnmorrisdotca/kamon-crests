@@ -9,3 +9,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hoshi-kabuto` name | 星钉头盔 | 星兜 (ほしかぶと) | Star-studded helmet |
 | `kawari-torikabuto` name | 变体鸟头形鸟兜 | 変わり鳥兜 (かわりとりかぶと) | Variant bird helmet with a bird’s head |
 | `torikabuto` name | 鸟兜（舞乐冠） | 鳥兜 (とりかぶと) | Bird helmet |
+| `tatsugashira-kabuto` name | 龙首头盔 | 龍頭兜 (たつがしらかぶと) | Dragon-head helmet |
+| `tsunotate-kabuto` name | 立角头盔 | 角立て兜 (つのたてかぶと) | Helmet with antlers |

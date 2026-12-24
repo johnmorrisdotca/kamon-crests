@@ -8,10 +8,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `hanabishi` description | 這一類別的基本紋樣是「花菱」。題材：花、幾何圖形。 | この系統の基本の紋は「花菱」です。題材は花、図形です。 | The base crest of this family is “Flower lozenge”. Motifs: Flower, Geometric shape. |
 | `hanabishi` name | 花菱 | 花菱 (はなびし) | Flower lozenge |
 | `hanabishi-kuzushi` name | 自由變形的花菱 | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
+| `kawari-hanabishi-kuzushi` name | 自由變形的花菱，變體 | 変わり花菱崩し (かわりはなびしくずし) | Variant freely drawn flower lozenge |
 | `maru-ni-kikko-ni-hanabishi` name | 圓框內龜甲中的花菱 | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
 | `musubi-hanabishi` name | 打結的花菱 | 結び花菱 (むすびはなびし) | Knotted flower lozenge |
+| `oni-hanabishi` name | 粗壯花菱 | 鬼花菱 (おにはなびし) | Rough flower lozenge |
 | `shiho-hanabishi` name | 四方花菱 | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
 | `shiho-tsuru-hanabishi` name | 四方帶蔓的花菱 | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
+| `tsuru-hanabishi` name | 帶蔓的花菱 | 蔓花菱 (つるはなびし) | Vine flower lozenge |
 | `ura-hanabishi` name | 背面花菱 | 裏花菱 (うらはなびし) | Reverse flower lozenge |
 | `yotsume-hanabishi` name | 四眼花菱 | 四つ目花菱 (よつめはなびし) | Four-eye flower lozenge |
 | `chu-kage-hanabishi-kuzushi` name | 中陰線的自由變形花菱 | 中陰花菱崩し (ちゅうかげはなびしくずし) | Freely drawn flower lozenge in medium shadow |

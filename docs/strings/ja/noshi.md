@@ -23,6 +23,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `noshi-cho` name | 熨斗蝶 (のしちょう) | Butterfly of folded paper |
 | `noshi-cho` construction | 紙の帯の曲がった両側を打ち、外側の広い端は斜めに切ります。細い端を結び目に集め、その後ろに紐を巻きます。結び目の下に短い帯を二本出します。 | Strike the curved sides of the paper strips, with an angled cut at the wide ends. Set their narrower ends at the knot and curl the cords behind them. Let two short tails leave the knot below. |
 | `noshi-cho` source, place | 右頁、四段目、右から三列目「のしてふ」 | right page, fourth row, third column from the right: のしてふ |
+| `ori-noshi-cho` name | 折り熨斗蝶 (おりのしちょう) | Folded noshi butterfly |
+| `ori-noshi-cho` construction | 折った紙の包みを三つ、まっすぐな線で描きます。縦に長い包みを手前に置きます。折り目と結び目とひだは、同じ太さの白い線で残します。紐の輪は黒く塗り、紐の端は一本の線で描きます。 | Draw the three folded packets with straight lines, the long standing one in front. Leave the folds, the ties and the pleats as white lines of one width. Then add the bows of cord as solid loops and the loose cord ends as single strokes. |
+| `ori-noshi-cho` source, place | 左頁、四段目、右から一列目「おりのし蝶」 | left page, fourth row, first column from the right: おりのし蝶 |
 | `tabane-noshi` name | 束ね熨斗 (たばねのし) | Bundled noshi |
 | `tabane-noshi` construction | 熨斗の紙を真ん中で縞の結びに束ね、上と下に丸く広げます。どの端も外へふくらむ弧で終わります。左右のいちばん外側は、空いた輪のまわりを巻きます。 | Strips of noshi paper are gathered at the middle by a striped tie and spread out above and below it into a round, each ending in an outward arc. The outermost strips at each side curl round an open loop. |
 | `tabane-noshi` source, place | 右頁、三段目、右から三列目「たば糸のし」 | right page, third row, third column from the right: たば糸のし |

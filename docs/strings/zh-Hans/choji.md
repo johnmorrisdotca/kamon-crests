@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hitotsu-choji` name | 单枚丁香 | 一つ丁子 (ひとつちょうじ) | One clove |
 | `futowa-ni-tsuru-choji` name | 粗圈内带蔓的丁香 | 太輪に蔓丁子 (ふとわにつるちょうじ) | Vine cloves in a thick ring |
 | `mitsu-choji` name | 三枚丁香 | 三つ丁子 (みつちょうじ) | Three cloves |
+| `oikake-choji` name | 首尾相随的丁香 | 追いかけ丁子 (おいかけちょうじ) | Chasing cloves |
 | `sumitate-yotsu-choji` name | 以角朝上排列的四枚丁香 | 隅立て四つ丁子 (すみたてよつちょうじ) | Four cloves in a corner-up layout |
 | `itsutsu-choji` name | 五枚丁香 | 五つ丁子 (いつつちょうじ) | Five cloves |
 | `mutsu-choji` name | 六枚丁香 | 六つ丁子 (むつちょうじ) | Six cloves |

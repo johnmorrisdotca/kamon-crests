@@ -131,7 +131,7 @@ export const hinomaruOgi = defineCrest({
     { motif: "sun-disc", count: 1, arrangement: "single" },
   ],
   families: [fam("Satake", "佐竹", "さたけ")],
-  aliases: ["hinomaru fan", "satake", "fan with sun"],
+  aliases: ["hinomaru fan", "satake", "fan with sun", "五本骨扇に月丸", "佐竹扇"],
   construction: {
     en: "The open five-bone fan with a sun disc in its paper. The disc is a circle on the fan's axis, with a white line all round it; the white touches the paper's inner edge at the foot, and the top stands just under the paper's outer edge.",
     ja: "五本骨の開いた扇の地紙に、日の丸を入れます。日の丸は扇の中心線の上にある円で、まわりを白い線で囲みます。その白い線は下の端で地紙の内側の縁に接し、上の端は地紙の外側の縁のすぐ下にあります。",
@@ -450,7 +450,7 @@ export const yotsumeYui = defineCrest({
     { en: "Yokota (Uda Genji, Sasaki junior branch) · Oishi (Uda Genji, Sasaki junior branch) · Konishi · Miyake · Imamura (Uda Genji) · Kawashima (Uda Genji) — Japanese Heraldry (1926), frame 692",
       ja: "横田（宇多源氏佐々木庶流）、大石（宇多源氏佐々木庶流）、小西、三宅、今村（宇多源氏）、川島（宇多源氏） — 『日本紋章学』（1926年）692コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/692" },
   ],
-  aliases: ["four squares", "sasaki", "yotsume"],
+  aliases: ["four squares", "sasaki", "yotsume", "隅立て四つ目"],
   construction: {
     en: "Four squares stood on their corners in a square, a narrow white cross between them, and a small square eye in the middle of each.",
     ja: "角で立てた正方形を四つ、細い白い十字で分けて正方形に並べ、それぞれの中央に小さな四角い目をあけます。",

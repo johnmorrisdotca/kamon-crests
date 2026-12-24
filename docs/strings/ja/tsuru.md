@@ -30,6 +30,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tobi-zuru` name | 飛び鶴 (とびづる) | Flying crane |
 | `tobi-zuru` construction | 重ねた胸の羽の両側に同じ形の翼を広げます。その上に先のとがった尾羽を開き、曲がった足を二本伸ばします。羽のすき間は同じ幅です。 | Spread matching wings around the layered breast. Above it, fan pointed tail feathers and extend two curved legs. Cut the feather divisions in one paper width. |
 | `tobi-zuru` source, place | 右頁、三段目、右から二列目「飛鶴」 | right page, third row, second column from the right: 飛鶴 |
+| `ebara-mitsu-zuru` name | えばら三つ鶴 (えばらみつづる) | Three Ebara cranes |
+| `ebara-mitsu-zuru` construction | 三羽の鶴が、先の分かれた小枝をくわえ、円を描いて互いを追います。広げた翼がふちでつながり、円を作ります。 | Three cranes follow each other round a circle, each holding a small branching sprig in its bill. Their spread wings meet at the edge and close the circle. |
+| `ebara-mitsu-zuru` source, place | 右頁、四段目、右から二列目「ゑばら三ッつる」 | right page, fourth row, second column from the right: ゑばら三ッつる |
 | `chuwa-ni-nanbu-zuru` name | 中輪に南部鶴 (ちゅうわになんぶづる) | Nanbu cranes in a medium ring |
 | `chuwa-ni-nanbu-zuru` construction | 中輪の中で、二羽の鶴が向かい合います。くちばしを並べて下げ、胸に小さなうろこ模様があり、上げた翼が輪に沿います。 | Two cranes stand face to face inside a medium ring. Their bills hang down side by side, rows of small scales mark their breasts, and their raised wings follow the ring. |
 | `chuwa-ni-nanbu-zuru` source, place | 左頁、二段目、右から四列目「中わニ南部つる」 | left page, second row, fourth column from the right: 中わニ南部つる |

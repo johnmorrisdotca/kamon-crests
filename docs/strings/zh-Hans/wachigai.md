@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-wari-wachigai` name | 三等分的交叠环 | 三つ割り輪違い (みつわりわちがい) | Three-way split linked rings |
 | `musubi-wachigai` name | 打结的交叠环 | 結び輪違い (むすびわちがい) | Knotted linked rings |
 | `itsutsu-kanawa` name | 圆环中相连的五个金属环 | 五つ金輪 (いつつかなわ) | Five linked rings in a ring |
+| `nakairi-itsutsu-kanawa` name | 五连环，一环居中 | 中入り五つ金輪 (なかいりいつつかなわ) | Five linked rings, one in the middle |
 | `hana-wachigai` name | 花形交叠环 | 花輪違い (はなわちがい) | Flower ring |
 | `hishi-wachigai` name | 菱形交叠环 | 菱輪違い (ひしわちがい) | Flower lozenge ring |
 | `mitsu-hana-wachigai` name | 三个相连的花形环 | 三つ花輪違い (みつはなわちがい) | Three linked flower rings |

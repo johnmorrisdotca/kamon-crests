@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-tsuru-aoi-maru` name | Círculo de tres malvarrosas con tallo | 三つ蔓葵丸 (みつつるあおいまる) | Round of three vining hollyhocks |
 | `mitsu-wari-aoi` name | Malvarrosa dividida en tres partes | 三つ割り葵 (みつわりあおい) | Three-part split hollyhock |
 | `mitsu-wari-tachi-aoi` name | Malvarrosa erguida dividida en tres partes | 三つ割り立ち葵 (みつわりたちあおい) | Three-part split standing hollyhock |
+| `tsuru-tsuba-ni-aoi` name | Malvarrosa en una guarda de zarcillos | 蔓鍔に葵 (つるつばにあおい) | Hollyhock in a sword guard of vines |
 | `hitotsu-tsuru-aoi` name | Una malvarrosa con tallo | 一つ蔓葵 (ひとつつるあおい) | One vining hollyhock |
 | `ura-hana-aoi` name | Flor de malvarrosa vista por detrás | 裏花葵 (うらはなあおい) | Hollyhock flower from behind |
 | `futaba-furiwake-aoi` name | Dos hojas de malvarrosa separadas | 二葉振り分け葵 (ふたばふりわけあおい) | Two parted hollyhock leaves |

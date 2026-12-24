@@ -15,5 +15,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mitsu-icho` name | Drei Ginkgoblätter im Kreis | 丸に三つ銀杏 (まるにみついちょう) | Three ginkgo leaves in a circle |
 | `chigai-icho` name | Gekreuzte Ginkgoblätter | 違い銀杏 (ちがいいちょう) | Crossed ginkgo leaves |
 | `icho-bishi` name | Ginkgoraute | 銀杏菱 (いちょうびし) | Ginkgo lozenge |
+| `tsuru-icho-bishi` name | Ginkgoraute mit Ranken | 蔓銀杏菱 (つるいちょうびし) | Vine ginkgo lozenge |
 | `itowa-ni-mitsu-icho-bishi` name | Raute aus drei Ginkgoblättern im Fadenring | 糸輪に三つ銀杏菱 (いとわにみついちょうびし) | Three ginkgo leaves as a lozenge in a thin ring |
 | `icho-zuru` name | Ginkgo-Kranich | 銀杏鶴 (いちょうづる) | Ginkgo crane |

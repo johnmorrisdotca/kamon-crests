@@ -9,3 +9,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hokake-bune` name | 揚帆的船 | 帆掛け船 (ほかけぶね) | Ship under sail |
 | `fune` name | 小船 | 舟 (ふね) | Boat |
 | `fune` description | 弧形船身中央豎著一根桅桿，成對的白色針腳沿甲板左右對稱排列。 | 弧を描く船体の中央に一本の帆柱が立ちます。甲板に沿って左右に同じ白い縫い目を並べます。 | A single mast rises above a curved hull. Paired white stitches follow the deck. |
+| `ochiba-bune` name | 落葉船 | 落葉船 (おちばぶね) | Fallen-leaf boat |

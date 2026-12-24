@@ -118,6 +118,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `eboshi-cap` | Tocado cortesano (eboshi) | 烏帽子 | Court cap |
 | part `kabuto-helmet` | Casco | 兜 | Helmet |
 | part `fire-bell` | Campana de alarma | 半鐘 | Fire bell |
+| part `gong-plate` | Gong plano de templo | 打板 | Temple gong plate |
 | part `conical-hat` | Sombrero cónico | 笠 | Conical hat |
 | part `umbrella` | Paraguas | 傘 | Umbrella |
 | part `round-fan` | Abanico redondo | 団扇 | Round fan |
@@ -153,6 +154,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `fan-paper` | Hoja de abanico | 地紙 | Fan paper |
 | part `ball-holder` | Sujeta-pelota | 鞠挟み | Ball holder |
 | part `paddle` | Remo | 櫂 | Paddle |
+| part `feather-brush` | Escobilla de plumas | 羽箒 | Feather brush |
 | part `shuttlecock` | Volante de bádminton | 羽根 | Shuttlecock |
 | part `thread-spool` | Carrete de hilo | 糸巻 | Thread spool |
 | part `sail` | Vela | 帆 | Sail |

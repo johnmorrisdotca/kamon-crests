@@ -9,3 +9,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hoshi-kabuto` name | Helm mit Sternnieten | 星兜 (ほしかぶと) | Star-studded helmet |
 | `kawari-torikabuto` name | Abgewandelter Vogelhelm mit Vogelkopf | 変わり鳥兜 (かわりとりかぶと) | Variant bird helmet with a bird’s head |
 | `torikabuto` name | Vogelhelm (Hoftanz) | 鳥兜 (とりかぶと) | Bird helmet |
+| `tatsugashira-kabuto` name | Helm mit Drachenkopf | 龍頭兜 (たつがしらかぶと) | Dragon-head helmet |
+| `tsunotate-kabuto` name | Helm mit Geweih | 角立て兜 (つのたてかぶと) | Helmet with antlers |

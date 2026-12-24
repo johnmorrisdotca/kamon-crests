@@ -9,5 +9,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `gion-mamori` name | 기온 부적 | 祇園守 (ぎおんまもり) | Gion amulet |
 | `gion-mamori-bishi` name | 마름모 안의 기온 부적 | 祇園守菱 (ぎおんまもりびし) | Gion amulet in a lozenge |
 | `mitsu-hana-mamori` name | 꽃 세 송이 부적 | 三つ花守り (みつはなまもり) | Three-flower amulet |
+| `oikuzushi-gion-mamori` name | 서로 뒤쫓는 변형 기온 부적 | 追い崩し祇園守 (おいくずしぎおんまもり) | Chasing altered Gion charm |
 | `tate-mamori` name | 곧게 세운 부적 | たてまもり (たてまもり) | Upright amulet |
 | `tsuru-kuzushi-gion-mamori` name | 덩굴 사이의 기온 부적 | 蔓崩し祇園守 (つるくずしぎおんまもり) | Gion amulet amid curling vines |
+| `tsutsu-mamori` name | 엇갈린 부적 통 둘 | 筒守 (つつまもり) | Two crossed amulet tubes |
+| `icho-kuzushi-gion-mamori` name | 은행잎으로 변형한 기온 부적 | 銀杏崩し祇園守 (いちょうくずしぎおんまもり) | Gion charm broken into ginkgo leaves |

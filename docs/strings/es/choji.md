@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hitotsu-choji` name | Un clavo de olor | 一つ丁子 (ひとつちょうじ) | One clove |
 | `futowa-ni-tsuru-choji` name | Clavos de olor con zarcillos en un aro grueso | 太輪に蔓丁子 (ふとわにつるちょうじ) | Vine cloves in a thick ring |
 | `mitsu-choji` name | Tres clavos de olor | 三つ丁子 (みつちょうじ) | Three cloves |
+| `oikake-choji` name | Clavos de olor que se persiguen | 追いかけ丁子 (おいかけちょうじ) | Chasing cloves |
 | `sumitate-yotsu-choji` name | Cuatro clavos de olor con una esquina hacia arriba | 隅立て四つ丁子 (すみたてよつちょうじ) | Four cloves in a corner-up layout |
 | `itsutsu-choji` name | Cinco clavos de olor | 五つ丁子 (いつつちょうじ) | Five cloves |
 | `mutsu-choji` name | Seis clavos de olor | 六つ丁子 (むつちょうじ) | Six cloves |

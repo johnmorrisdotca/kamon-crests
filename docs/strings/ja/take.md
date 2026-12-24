@@ -19,3 +19,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sendai-zasa` name | 仙台笹 (せんだいざさ) | Sendai bamboo and sparrows |
 | `sendai-zasa` construction | 二本の竹が下から左右に曲がって輪になり、上で切り口が向き合います。二本線で節を表し、外と内に、葉が一枚ずつ付いた小枝が出ます。輪の中で二羽の雀がくちばしを合わせ、片方の羽を上げて、尾を下へ伸ばします。 | Two bamboo canes bend up from the foot into a ring, and their cut ends stand open at the top. Double lines mark the joints, and twigs with single leaves grow outside and inside. Two sparrows meet beak to beak within, one wing raised and the tail feathers swept to the foot. |
 | `sendai-zasa` source, place | 右頁、一段目、右から三列目「仙台ささ」 | right page, first row, third column from the right: 仙台ささ |
+| `rokkaku-take-sasa-ori-zuru` name | 六角竹笹折り鶴 (ろっかくたけささおりづる) | Folded crane in a bamboo hexagon |
+| `rokkaku-take-sasa-ori-zuru` construction | 端に節と筋のある太い竹六本で六角を作ります。その中に、笹の葉で折った鶴が、頭を左へ曲げ、左右に翼を広げて立ちます。 | Six thick pieces of bamboo, marked with joints and grain at the ends, make a hexagon. A crane folded from bamboo leaf stands in it, with its head bent to the left and its wings spread to both sides. |
+| `rokkaku-take-sasa-ori-zuru` source, place | 左頁、一段目、右から三列目「六角竹ささ折つる」 | left page, first row, third column from the right: 六角竹ささ折つる |

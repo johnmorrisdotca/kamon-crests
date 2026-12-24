@@ -465,6 +465,9 @@ modules.push(mizuOmodaka);
 import * as mitsumoriOmodaka from "./mitsumori-omodaka.ts";
 modules.push(mitsumoriOmodaka);
 
+import * as chuwaNiDakiOmodaka from "./chuwa-ni-daki-omodaka.ts";
+modules.push(chuwaNiDakiOmodaka);
+
 import * as mitsuOmodakaNoMaru from "./mitsu-omodaka-no-maru.ts";
 modules.push(mitsuOmodakaNoMaru);
 
@@ -557,6 +560,9 @@ modules.push(kawariTorikabuto);
 
 import * as mitsugumiKuwagata from "./mitsugumi-kuwagata.ts";
 modules.push(mitsugumiKuwagata);
+
+import * as mitsuYoseMitsubaRindo from "./mitsu-yose-mitsuba-rindo.ts";
+modules.push(mitsuYoseMitsubaRindo);
 
 import * as sekichikuCho from "./sekichiku-cho.ts";
 modules.push(sekichikuCho);
@@ -685,5 +691,197 @@ modules.push(kikuNiMizu);
 
 import * as sendaiZasa from "./sendai-zasa.ts";
 modules.push(sendaiZasa);
+
+import * as chigaiYajiri from "./chigai-yajiri.ts";
+modules.push(chigaiYajiri);
+
+import * as orikae from "./orikae.ts";
+modules.push(orikae);
+
+import * as taishiKaku from "./taishi-kaku.ts";
+modules.push(taishiKaku);
+
+import * as soNoFujiWa from "./so-no-fuji-wa.ts";
+modules.push(soNoFujiWa);
+
+import * as hanareYukiwa from "./hanare-yukiwa.ts";
+modules.push(hanareYukiwa);
+
+import * as itowaNiKasaneYamamichi from "./itowa-ni-kasane-yamamichi.ts";
+modules.push(itowaNiKasaneYamamichi);
+
+import * as oikakeChoji from "./oikake-choji.ts";
+modules.push(oikakeChoji);
+
+import * as wariYa from "./wari-ya.ts";
+modules.push(wariYa);
+
+import * as matsubaChichirin from "./matsuba-chichirin.ts";
+modules.push(matsubaChichirin);
+
+import * as futatsuMatsubaChichirin from "./futatsu-matsuba-chichirin.ts";
+modules.push(futatsuMatsubaChichirin);
+
+import * as chichirinMatsubaBishi from "./chichirin-matsuba-bishi.ts";
+modules.push(chichirinMatsubaBishi);
+
+import * as mushikuiSanbonYa from "./mushikui-sanbon-ya.ts";
+modules.push(mushikuiSanbonYa);
+
+import * as ichoKuzushiGionMamori from "./icho-kuzushi-gion-mamori.ts";
+modules.push(ichoKuzushiGionMamori);
+
+import * as shinpoGasa from "./shinpo-gasa.ts";
+modules.push(shinpoGasa);
+
+import * as oriNoshiCho from "./ori-noshi-cho.ts";
+modules.push(oriNoshiCho);
+
+import * as miyakeRinpo from "./miyake-rinpo.ts";
+modules.push(miyakeRinpo);
+
+import * as tsunotateKabuto from "./tsunotate-kabuto.ts";
+modules.push(tsunotateKabuto);
+
+import * as tatsugashiraKabuto from "./tatsugashira-kabuto.ts";
+modules.push(tatsugashiraKabuto);
+
+import * as oikuzushiGionMamori from "./oikuzushi-gion-mamori.ts";
+modules.push(oikuzushiGionMamori);
+
+import * as matsubaCho from "./matsuba-cho.ts";
+modules.push(matsubaCho);
+
+import * as kudariKame from "./kudari-kame.ts";
+modules.push(kudariKame);
+
+import * as tsukaiTaka from "./tsukai-taka.ts";
+modules.push(tsukaiTaka);
+
+import * as ebaraMitsuZuru from "./ebara-mitsu-zuru.ts";
+modules.push(ebaraMitsuZuru);
+
+import * as rokkakuTakeSasaOriZuru from "./rokkaku-take-sasa-ori-zuru.ts";
+modules.push(rokkakuTakeSasaOriZuru);
+
+import * as fusaKiriOgiMaru from "./fusa-kiri-ogi-maru.ts";
+modules.push(fusaKiriOgiMaru);
+
+import * as mitsuwariKa from "./mitsuwari-ka.ts";
+modules.push(mitsuwariKa);
+
+import * as tsutsuMamori from "./tsutsu-mamori.ts";
+modules.push(tsutsuMamori);
+
+import * as hanairiMitsuKikkoKuzushi from "./hanairi-mitsu-kikko-kuzushi.ts";
+modules.push(hanairiMitsuKikkoKuzushi);
+
+import * as kenJanome from "./ken-janome.ts";
+modules.push(kenJanome);
+
+import * as yabureAsaNoHa from "./yabure-asa-no-ha.ts";
+modules.push(yabureAsaNoHa);
+
+import * as kuzushiKikkoHanabishi from "./kuzushi-kikko-hanabishi.ts";
+modules.push(kuzushiKikkoHanabishi);
+
+import * as shimabaraOgi from "./shimabara-ogi.ts";
+modules.push(shimabaraOgi);
+
+import * as takasakiOgi from "./takasaki-ogi.ts";
+modules.push(takasakiOgi);
+
+import * as shuro from "./shuro.ts";
+modules.push(shuro);
+
+import * as kineyaZakura from "./kineya-zakura.ts";
+modules.push(kineyaZakura);
+
+import * as sekkaNoYukiwa from "./sekka-no-yukiwa.ts";
+modules.push(sekkaNoYukiwa);
+
+import * as ochibaBune from "./ochiba-bune.ts";
+modules.push(ochibaBune);
+
+import * as kugeEboshi from "./kuge-eboshi.ts";
+modules.push(kugeEboshi);
+
+import * as kannushiEboshi from "./kannushi-eboshi.ts";
+modules.push(kannushiEboshi);
+
+import * as samuraiEboshi from "./samurai-eboshi.ts";
+modules.push(samuraiEboshi);
+
+import * as tsuruTsubaNiAoi from "./tsuru-tsuba-ni-aoi.ts";
+modules.push(tsuruTsubaNiAoi);
+
+import * as mizuNiHashikiGiku from "./mizu-ni-hashiki-giku.ts";
+modules.push(mizuNiHashikiGiku);
+
+import * as wariDakiHaGiku from "./wari-daki-ha-giku.ts";
+modules.push(wariDakiHaGiku);
+
+import * as kikuOriEda from "./kiku-ori-eda.ts";
+modules.push(kikuOriEda);
+
+import * as fusenHanaRyo from "./fusen-hana-ryo.ts";
+modules.push(fusenHanaRyo);
+
+import * as mukaiBizenCho from "./mukai-bizen-cho.ts";
+modules.push(mukaiBizenCho);
+
+import * as chuwaNiTsuchiyaIshi from "./chuwa-ni-tsuchiya-ishi.ts";
+modules.push(chuwaNiTsuchiyaIshi);
+
+import * as kawariHanabishiKuzushi from "./kawari-hanabishi-kuzushi.ts";
+modules.push(kawariHanabishiKuzushi);
+
+import * as oniHanabishi from "./oni-hanabishi.ts";
+modules.push(oniHanabishi);
+
+import * as yoBotan from "./yo-botan.ts";
+modules.push(yoBotan);
+
+import * as itsutsuSakuraIkari from "./itsutsu-sakura-ikari.ts";
+modules.push(itsutsuSakuraIkari);
+
+import * as katabamiMitsuIkari from "./katabami-mitsu-ikari.ts";
+modules.push(katabamiMitsuIkari);
+
+import * as ikariGiri from "./ikari-giri.ts";
+modules.push(ikariGiri);
+
+import * as tsuruHanabishi from "./tsuru-hanabishi.ts";
+modules.push(tsuruHanabishi);
+
+import * as tsuruIchoBishi from "./tsuru-icho-bishi.ts";
+modules.push(tsuruIchoBishi);
+
+import * as dansenChoban from "./dansen-choban.ts";
+modules.push(dansenChoban);
+
+import * as mitsuWariChoban from "./mitsu-wari-choban.ts";
+modules.push(mitsuWariChoban);
+
+import * as chobanBishi from "./choban-bishi.ts";
+modules.push(chobanBishi);
+
+import * as itowaNiChobanBishi from "./itowa-ni-choban-bishi.ts";
+modules.push(itowaNiChobanBishi);
+
+import * as yukiwaGataHansho from "./yukiwa-gata-hansho.ts";
+modules.push(yukiwaGataHansho);
+
+import * as chigaiHaboki from "./chigai-haboki.ts";
+modules.push(chigaiHaboki);
+
+import * as dakiHaboki from "./daki-haboki.ts";
+modules.push(dakiHaboki);
+
+import * as maruNiHashikiEdaBotan from "./maru-ni-hashiki-eda-botan.ts";
+modules.push(maruNiHashikiEdaBotan);
+
+import * as sakariNoBotan from "./sakari-no-botan.ts";
+modules.push(sakariNoBotan);
 
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

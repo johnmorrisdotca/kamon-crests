@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mamuki-tsuru-no-maru` name | Kranich, frontal, im Kreis | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |
 | `ori-zuru` name | Gefalteter Papierkranich | 折り鶴 (おりづる) | Folded paper crane |
 | `tobi-zuru` name | Fliegender Kranich | 飛び鶴 (とびづる) | Flying crane |
+| `ebara-mitsu-zuru` name | Drei Ebara-Kraniche | えばら三つ鶴 (えばらみつづる) | Three Ebara cranes |
 | `chuwa-ni-nanbu-zuru` name | Nanbu-Kraniche im mittleren Ring | 中輪に南部鶴 (ちゅうわになんぶづる) | Nanbu cranes in a medium ring |
 | `mukai-zuru` name | Einander zugewandte Kraniche | 向かい鶴 (むかいづる) | Facing cranes |
 | `tsuru-bishi` name | Kraniche in der Raute | 鶴菱 (つるびし) | Crane lozenge |

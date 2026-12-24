@@ -15,6 +15,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-choji` name | 三つ丁子 (みつちょうじ) | Three cloves |
 | `mitsu-choji` construction | とがった丁子を細い先で三つ合わせ、花びらを外へ向けます。 | Three pointed buds meet at their narrow ends and turn the petals outward. |
 | `mitsu-choji` source, place | 右頁、三段目、右から三列目「三ッちやうじ」 | right page, third row, third column from the right: 三ッちやうじ |
+| `oikake-choji` name | 追いかけ丁子 (おいかけちょうじ) | Chasing cloves |
+| `oikake-choji` construction | 丁子を一つ描きます。丸い頭から曲がりながら細く尖る形に、丸い花びらを三つ付け、中央の花びらを手前に大きく置きます。花びらには短い白い線を一本ずつ入れます。これを三分の一回転ずつ三つ並べ、先を次の丁子の背に向けます。 | Draw one clove: a round head that bends and narrows to a point, and three round lobes round the head, the middle one largest and in front. Cut a short white line into each lobe. Turn the clove by thirds so that each point runs to the back of the next. |
+| `oikake-choji` source, place | 右頁、二段目、右から三列目「おひかけちやうじ」 | right page, second row, third column from the right: おひかけちやうじ |
 | `sumitate-yotsu-choji` name | 隅立て四つ丁子 (すみたてよつちょうじ) | Four cloves in a corner-up layout |
 | `sumitate-yotsu-choji` construction | 四つの丁子を、隅を立てた菱形の四隅へ向けます。 | Four clove buds face the four corners of a standing lozenge. |
 | `sumitate-yotsu-choji` source, place | 左頁、二段目、右から二列目「角立四ッ丁子」 | left page, second row, second column from the right: 角立四ッ丁子 |

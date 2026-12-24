@@ -9,5 +9,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanagasa-yonezawa` name | Yonezawa-Blütenhut | 花笠米沢 (はながさよねざわ) | Yonezawa flower hat |
 | `kasa` name | Geflochtener Hut | 笠 (かさ) | Woven hat |
 | `maru-ni-kasa` name | Geflochtener Hut im Kreis | 丸に笠 (まるにかさ) | Woven hat in a circle |
+| `shinpo-gasa` name | Hut der heiligen Schätze | 神宝笠 (しんぽうがさ) | Sacred-treasure hat |
 | `mitsu-kasa-no-maru` name | Drei Hüte im Kreis | 三つ笠の丸 (みつかさのまる) | Three hats in a round |
 | `yagyu-gasa` name | Yagyū-Hüte | 柳生笠 (やぎゅうがさ) | Yagyū hats |

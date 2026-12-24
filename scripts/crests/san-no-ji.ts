@@ -13,7 +13,7 @@ export const sumikiriKakuNiSanNoJi = defineCrest({
     { motif: "cut-corner-square", count: 1, arrangement: "single" },
   ],
   families: [],
-  aliases: ["角切三", "角切り三"],
+  aliases: ["角切三", "角切り三", "折敷に三文字"],
   construction: {
     en: "Two cut-corner squares form an eight-sided frame. Inside it, three horizontal strokes have the longest at the foot and the shortest in the middle.",
     ja: "内外に角を切った四角形を描き、八辺の枠を作ります。その中に、下が最も長く、中央が最も短い三本の横画を置きます。",

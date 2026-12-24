@@ -18,4 +18,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ore-no-mitsu-kumi-kikko` name | Drei geknickte, ineinandergreifende Schildkrötenpanzer | 折れの三つ組亀甲 (おれのみつくみきっこう) | Bent three interlocked tortoise shells |
 | `hako-kikko` name | Kastenförmiger Schildkrötenpanzer | 箱亀甲 (はこきっこう) | Box tortoise shell |
 | `itowa-ni-kikko-kuzushi` name | Stilisierter Schildkrötenpanzer im Fadenring | 糸輪に亀甲崩し (いとわにきっこうくずし) | Stylised tortoise shell in a thread ring |
+| `kuzushi-kikko-hanabishi` name | Blütenraute im abgewandelten Schildkrötenpanzer | 崩し亀甲花菱 (くずしきっこうはなびし) | Broken-up tortoiseshell with a flower lozenge |
+| `hanairi-mitsu-kikko-kuzushi` name | Drei offene Schildkrötenpanzer mit Blüte | 花入り三つ亀甲崩し (はないりみつきっこうくずし) | Three joined tortoise shells with a flower |
 | `mitsuwari-kumiawase-kikko` name | Dreifach geteilte, verbundene Schildkrötenpanzer | 三つ割り組合せ亀甲 (みつわりくみあわせきっこう) | Three-way split joined tortoise shells |

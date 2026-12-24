@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-wari-wachigai` name | Dreifach geteilte verschlungene Ringe | 三つ割り輪違い (みつわりわちがい) | Three-way split linked rings |
 | `musubi-wachigai` name | Geknotete verschlungene Ringe | 結び輪違い (むすびわちがい) | Knotted linked rings |
 | `itsutsu-kanawa` name | Fünf verschlungene Ringe in einem Ring | 五つ金輪 (いつつかなわ) | Five linked rings in a ring |
+| `nakairi-itsutsu-kanawa` name | Fünf verschlungene Ringe, einer in der Mitte | 中入り五つ金輪 (なかいりいつつかなわ) | Five linked rings, one in the middle |
 | `hana-wachigai` name | Blütenring | 花輪違い (はなわちがい) | Flower ring |
 | `hishi-wachigai` name | Blütenrauten-Ring | 菱輪違い (ひしわちがい) | Flower lozenge ring |
 | `mitsu-hana-wachigai` name | Drei verschlungene Blütenringe | 三つ花輪違い (みつはなわちがい) | Three linked flower rings |

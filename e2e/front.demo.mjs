@@ -58,12 +58,12 @@ test("ranks descriptions, filters by first kana, and links to an undrawn book ce
   await page.reload();
   await expect(page.locator("#kana")).toHaveValue("き");
   await page.getByLabel(WORDS.en.search_kana, { exact: true }).selectOption("");
-  await search.fill("matsubachō");
+  await search.fill("mitsuwari kageawase chōji");
   const undrawn = page.getByRole("region", { name: WORDS.en.search_book_title });
-  await expect(undrawn.getByRole("link", { name: "松葉蝶", exact: true })).toBeVisible();
-  await undrawn.getByRole("link", { name: "松葉蝶", exact: true }).click();
+  await expect(undrawn.getByRole("link", { name: "三つ割り陰合わせ丁子", exact: true })).toBeVisible();
+  await undrawn.getByRole("link", { name: "三つ割り陰合わせ丁子", exact: true }).click();
   await expect(page.getByRole("tab", { name: WORDS.en.pageBook })).toHaveAttribute("aria-selected", "true");
-  await expect(page.locator("#cell-31-R-4-4")).toBeFocused();
+  await expect(page.locator("#cell-12-R-3-4")).toBeFocused();
 });
 
 test("folds filters by default, remembers the fold, and lets a closed chip be removed", async ({ page }) => {

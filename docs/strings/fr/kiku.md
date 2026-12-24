@@ -26,10 +26,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hatsuki-kyo-giku` name | Chrysanthème de Kyoto avec feuilles | 葉付き京菊 (はつききょうぎく) | Kyoto chrysanthemum with leaves |
 | `kaburo-yae-giku` name | Chrysanthème à pétales superposés et retombants | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
 | `kiku-no-eda` name | Rameau de chrysanthème | 菊の枝 (きくのえだ) | Chrysanthemum branch |
+| `kiku-ori-eda` name | Rameau de chrysanthème brisé | 菊折り枝 (きくおりえだ) | Broken-off chrysanthemum branch |
 | `kyo-giku` name | Chrysanthème de Kyoto | 京菊 (きょうぎく) | Kyoto chrysanthemum |
 | `mitsuba-ura-hon-giku` name | Chrysanthème de dos à trois rameaux de feuilles | 三つ葉裏本菊 (みつばうらほんぎく) | Back-view chrysanthemum with three leaf sprays |
 | `ran-giku` name | Chrysanthème orchidée | 蘭菊 (らんぎく) | Orchid chrysanthemum |
 | `shitaba-giku` name | Chrysanthème à feuilles dessous | 下葉菊 (したばぎく) | Chrysanthemum with leaves below |
+| `wari-daki-ha-giku` name | Chrysanthème enlacé par des feuilles divisées | 割り抱き葉菊 (わりだきはぎく) | Chrysanthemum embraced by divided leaves |
 | `hatsuki-kiku-guruma` name | Roue de chrysanthème à feuilles | 葉付き菊車 (はつききくぐるま) | Chrysanthemum wheel with leaves |
 | `mitsu-kiku-bishi` name | Trois losanges de chrysanthème | 三つ菊菱 (みつきくびし) | Three chrysanthemum lozenges |
 | `mitsuba-giku` name | Chrysanthème à trois feuilles | 三つ葉菊 (みつばぎく) | Three-leaf chrysanthemum |
@@ -42,6 +44,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-futatsu-wari-kiku` name | Deux demi-chrysanthèmes dans un cercle | 丸に二つ割り菊 (まるにふたつわりぎく) | Two half chrysanthemums in a circle |
 | `kiku-ni-mizu` name | Chrysanthème et eau | 菊に水 (きくにみず) | Chrysanthemum and water |
 | `kiku-zuru` name | Grue de chrysanthème | 菊鶴 (きくづる) | Chrysanthemum crane |
+| `mizu-ni-hashiki-giku` name | Chrysanthème sur feuilles dans l’eau courante | 水に葉敷き菊 (みずにはしきぎく) | Chrysanthemum on leaves over water |
 | `kiku-ichi` name | Chrysanthème et barre | 菊一 (きくいち) | Chrysanthemum and bar |
 | `maru-ni-kiku-ichi` name | Chrysanthème et barre dans un cercle | 丸に菊一 (まるにきくいち) | Chrysanthemum and bar in a circle |
 | `kiku-sui` name | Chrysanthème sur l’eau | 菊水 (きくすい) | Chrysanthemum on water |

@@ -19,4 +19,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `rindo` name | Genciana | 竜胆 (りんどう) | Gentian |
 | `mitsu-rindo` name | Tres gencianas | 三つ竜胆 (みつりんどう) | Three gentians |
 | `mitsu-sasa-rindo` name | Tres gencianas con bambú enano | 三つ笹竜胆 (みつささりんどう) | Three bamboo-grass gentians |
+| `mitsu-yose-mitsuba-rindo` name | Tres gencianas de tres hojas reunidas | 三つ寄せ三つ葉竜胆 (みつよせみつばりんどう) | Three grouped three-leaf gentians |
 | `rikyu-rindo` name | Genciana de Rikyū | 利休竜胆 (りきゅうりんどう) | Rikyū gentian |

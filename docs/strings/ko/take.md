@@ -10,3 +10,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `wakatake-no-maru` name | 어린 대나무의 원형 | 若竹の丸 (わかたけのまる) | Young bamboo roundel |
 | `daki-take-no-maru` name | 감싸 안은 대나무의 원형 | 抱き竹の丸 (だきたけのまる) | Embracing bamboo roundel |
 | `sendai-zasa` name | 센다이 조릿대와 참새 | 仙台笹 (せんだいざさ) | Sendai bamboo and sparrows |
+| `rokkaku-take-sasa-ori-zuru` name | 대나무 육각 안의 접은 학 | 六角竹笹折り鶴 (ろっかくたけささおりづる) | Folded crane in a bamboo hexagon |

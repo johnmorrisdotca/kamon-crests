@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hitotsu-choji` name | Eine Gewürznelke | 一つ丁子 (ひとつちょうじ) | One clove |
 | `futowa-ni-tsuru-choji` name | Rankende Gewürznelken im dicken Ring | 太輪に蔓丁子 (ふとわにつるちょうじ) | Vine cloves in a thick ring |
 | `mitsu-choji` name | Drei Gewürznelken | 三つ丁子 (みつちょうじ) | Three cloves |
+| `oikake-choji` name | Einander folgende Gewürznelken | 追いかけ丁子 (おいかけちょうじ) | Chasing cloves |
 | `sumitate-yotsu-choji` name | Vier Gewürznelken, über Eck gestellt | 隅立て四つ丁子 (すみたてよつちょうじ) | Four cloves in a corner-up layout |
 | `itsutsu-choji` name | Fünf Gewürznelken | 五つ丁子 (いつつちょうじ) | Five cloves |
 | `mutsu-choji` name | Sechs Gewürznelken | 六つ丁子 (むつちょうじ) | Six cloves |

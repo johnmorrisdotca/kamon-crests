@@ -10,3 +10,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `wakatake-no-maru` name | Jeune bambou en rond | 若竹の丸 (わかたけのまる) | Young bamboo roundel |
 | `daki-take-no-maru` name | Tiges de bambou enlacées en rond | 抱き竹の丸 (だきたけのまる) | Embracing bamboo roundel |
 | `sendai-zasa` name | Bambou nain et moineaux de Sendai | 仙台笹 (せんだいざさ) | Sendai bamboo and sparrows |
+| `rokkaku-take-sasa-ori-zuru` name | Grue en origami dans un hexagone de bambou | 六角竹笹折り鶴 (ろっかくたけささおりづる) | Folded crane in a bamboo hexagon |

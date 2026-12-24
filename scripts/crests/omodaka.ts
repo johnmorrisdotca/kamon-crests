@@ -77,8 +77,8 @@ export const dakiOmodaka = defineCrest({
 export const maruNiDakiOmodaka = defineCrest({
   id: "maru-ni-daki-omodaka",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: frame 14, where the book prints its arrowheads, has a thick arrowhead in a ring and one in a thread ring (丸にふと沢瀉 and 糸におもだか) but not two embracing. The motif is the package's 抱き沢瀉 daki-omodaka, measured from its cell, frame 14, right page, fourth row, second column from the right (だき沢瀉), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the crest is scaled, so it reaches about 0.77 of the radius rather than 0.79.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の沢瀉が並ぶ14コマには、輪に入った太い沢瀉と糸輪に入った沢瀉（「丸にふと沢瀉」「糸におもだか」）はありますが、輪に入った抱き沢瀉はありません。図柄は、紋帳の14コマ、右頁、四段目、右から二列目の「だき沢瀉」から測った、このパッケージの「抱き沢瀉」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。紋全体の割合で縮めているので、図柄は半径の0.79倍ではなく、約0.77倍まで届きます。",
+    en: "No cell of its own in the 1892 crest book: frame 14 prints a ringed pair of embracing arrowheads (中ワニだき沢瀉, right page, fourth row, third column from the right), but that is a different drawing. The motif is the package's 抱き沢瀉 daki-omodaka, measured from its cell, frame 14, right page, fourth row, second column from the right (だき沢瀉), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the crest is scaled, so it reaches about 0.77 of the radius rather than 0.79.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。14コマには輪に入った抱き沢瀉の図（右頁、四段目、右から三列目「中ワニだき沢瀉」）がありますが、描き方がちがいます。図柄は、紋帳の14コマ、右頁、四段目、右から二列目の「だき沢瀉」から測った、このパッケージの「抱き沢瀉」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。紋全体と同じ割合で縮めているので、図柄は半径の0.79倍ではなく、約0.77倍まで届きます。",
   },
   name: { en: "Embracing arrowheads in a circle", ja: "丸に抱き沢瀉" },
   reading: "まるにだきおもだか",

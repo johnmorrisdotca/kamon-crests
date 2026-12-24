@@ -8,10 +8,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `hanabishi` description | La forma básica de esta familia es «Rombo floral». Temas: Flor, Figura geométrica. | この系統の基本の紋は「花菱」です。題材は花、図形です。 | The base crest of this family is “Flower lozenge”. Motifs: Flower, Geometric shape. |
 | `hanabishi` name | Rombo floral | 花菱 (はなびし) | Flower lozenge |
 | `hanabishi-kuzushi` name | Rombo floral de trazo libre | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
+| `kawari-hanabishi-kuzushi` name | Rombo floral de trazo libre, variante | 変わり花菱崩し (かわりはなびしくずし) | Variant freely drawn flower lozenge |
 | `maru-ni-kikko-ni-hanabishi` name | Rombo floral en un hexágono dentro de un círculo | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
 | `musubi-hanabishi` name | Rombo floral anudado | 結び花菱 (むすびはなびし) | Knotted flower lozenge |
+| `oni-hanabishi` name | Rombo floral de pétalos puntiagudos | 鬼花菱 (おにはなびし) | Rough flower lozenge |
 | `shiho-hanabishi` name | Rombo floral de cuatro direcciones | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
 | `shiho-tsuru-hanabishi` name | Rombo floral de cuatro direcciones con zarcillos | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
+| `tsuru-hanabishi` name | Rombo floral con zarcillos | 蔓花菱 (つるはなびし) | Vine flower lozenge |
 | `ura-hanabishi` name | Rombo floral del revés | 裏花菱 (うらはなびし) | Reverse flower lozenge |
 | `yotsume-hanabishi` name | Rombo floral de cuatro ojos | 四つ目花菱 (よつめはなびし) | Four-eye flower lozenge |
 | `chu-kage-hanabishi-kuzushi` name | Rombo floral de trazo libre en contorno medio | 中陰花菱崩し (ちゅうかげはなびしくずし) | Freely drawn flower lozenge in medium shadow |

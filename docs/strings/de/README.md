@@ -4,36 +4,36 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 
 | Family | 日本語 | Crests |
 | --- | --- | --- |
-| [Aoi (hollyhock leaf)](aoi.md) | 葵 | 24 |
-| [Hemp](asa.md) | 麻 | 7 |
+| [Aoi (hollyhock leaf)](aoi.md) | 葵 | 25 |
+| [Hemp](asa.md) | 麻 | 8 |
 | [Millet](awa.md) | 粟 | 6 |
-| [Ginkgo](icho.md) | 銀杏 | 11 |
+| [Ginkgo](icho.md) | 銀杏 | 12 |
 | [Rice](ine.md) | 稲 | 6 |
 | [Plum](ume.md) | 梅 | 33 |
-| [Arrowhead (omodaka)](omodaka.md) | 沢瀉 | 18 |
+| [Arrowhead (omodaka)](omodaka.md) | 沢瀉 | 19 |
 | [Maple](kaede.md) | 楓 | 11 |
 | [Rock iris (kakitsubata)](kakitsubata.md) | 杜若 | 7 |
 | [Paper mulberry (kaji)](kaji.md) | 梶 | 10 |
 | [Oak leaf (kashiwa)](kashiwa.md) | 柏 | 22 |
 | [Wood sorrel](katabami.md) | 片喰 | 11 |
-| [Karahana (arabesque flower)](karahana.md) | 唐花 | 13 |
+| [Karahana (arabesque flower)](karahana.md) | 唐花 | 14 |
 | [Balloon flower](kikyo.md) | 桔梗 | 30 |
-| [Chrysanthemum](kiku.md) | 菊 | 40 |
+| [Chrysanthemum](kiku.md) | 菊 | 43 |
 | [Paulownia](kiri.md) | 桐 | 33 |
 | [Gardenia](kuchinashi.md) | 梔子 | 3 |
 | [Walnut](kurumi.md) | 胡桃 | 1 |
 | [Spatterdock (kōhone)](kohone.md) | 河骨 | 12 |
-| [Cherry blossom](sakura.md) | 桜 | 20 |
+| [Cherry blossom](sakura.md) | 桜 | 21 |
 | [Bamboo grass](sasa.md) | 笹 | 21 |
-| [Palm](shuro.md) | 棕櫚 | 2 |
+| [Palm](shuro.md) | 棕櫚 | 3 |
 | [Cedar](sugi.md) | 杉 | 5 |
 | [Violet](sumire.md) | 菫 | 1 |
 | [China pink](sekichiku.md) | 石竹 | 6 |
 | [Radish (daikon)](daikon.md) | 大根 | 3 |
-| [Bamboo](take.md) | 竹 | 4 |
+| [Bamboo](take.md) | 竹 | 5 |
 | [Tachibana citrus](tachibana.md) | 橘 | 16 |
 | [Tea fruit](cha-no-mi.md) | 茶の実 | 12 |
-| [Clove](choji.md) | 丁子 | 23 |
+| [Clove](choji.md) | 丁子 | 24 |
 | [Ivy](tsuta.md) | 蔦 | 16 |
 | [Clematis](tessen.md) | 鉄線 | 6 |
 | [Chili pepper](togarashi.md) | 唐辛子 | 2 |
@@ -46,29 +46,29 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Holly osmanthus](hiiragi.md) | 柊 | 9 |
 | [Gourd](hyotan.md) | 瓢箪 | 8 |
 | [Wisteria](fuji.md) | 藤 | 18 |
-| [Peony](botan.md) | 牡丹 | 15 |
+| [Peony](botan.md) | 牡丹 | 18 |
 | [Mistletoe](hoya.md) | 寄生木 | 1 |
 | [Makuwa melon](makuwa.md) | 真桑 | 1 |
-| [Pine](matsu.md) | 松 | 26 |
+| [Pine](matsu.md) | 松 | 30 |
 | [Myoga ginger](myoga.md) | 茗荷 | 12 |
-| [Quince blossom (mokko)](mokko.md) | 木瓜 | 24 |
+| [Quince blossom (mokko)](mokko.md) | 木瓜 | 25 |
 | [Kerria](yamabuki.md) | 山吹 | 5 |
 | [Orchid](ran.md) | 蘭 | 5 |
-| [Gentian](rindo.md) | 竜胆 | 14 |
+| [Gentian](rindo.md) | 竜胆 | 15 |
 | [Bracken](warabi.md) | 蕨 | 6 |
 | [Rabbit](usagi.md) | 兎 | 5 |
 | [Lobster / shrimp](ebi.md) | 海老 | 3 |
 | [Shell](kai.md) | 貝 | 10 |
-| [Turtle](kame.md) | 亀 | 5 |
+| [Turtle](kame.md) | 亀 | 6 |
 | [Wild goose](karigane.md) | 雁金 | 17 |
 | [Sparrow](suzume.md) | 雀 | 5 |
-| [Hawk](taka.md) | 鷹 | 2 |
+| [Hawk](taka.md) | 鷹 | 3 |
 | [Hawk feather](takanoha.md) | 鷹の羽 | 14 |
 | [Plover](chidori.md) | 千鳥 | 2 |
-| [Butterfly](cho.md) | 蝶 | 27 |
+| [Butterfly](cho.md) | 蝶 | 29 |
 | [Horn](tsuno.md) | 角 | 4 |
 | [Swallow](tsubame.md) | 燕 | 1 |
-| [Crane](tsuru.md) | 鶴 | 13 |
+| [Crane](tsuru.md) | 鶴 | 14 |
 | [Dragonfly](tonbo.md) | 蜻蛉 | 1 |
 | [Dove](hato.md) | 鳩 | 7 |
 | [Bulbul](hiyodori.md) | 鵯 | 1 |
@@ -83,25 +83,25 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Mount Fuji](fuji-yama.md) | 富士 | 1 |
 | [Star](hoshi.md) | 星 | 16 |
 | [Mountain](yama.md) | 山 | 3 |
-| [Mountain form](yamagata.md) | 山形 | 13 |
-| [Snow ring](yukiwa.md) | 雪輪 | 18 |
-| [Anchor](ikari.md) | 錨 | 5 |
+| [Mountain form](yamagata.md) | 山形 | 14 |
+| [Snow ring](yukiwa.md) | 雪輪 | 20 |
+| [Anchor](ikari.md) | 錨 | 8 |
 | [Thread spool](itomaki.md) | 糸巻 | 5 |
 | [Round fan](uchiwa.md) | 団扇 | 13 |
-| [Court cap](eboshi.md) | 烏帽子 | 2 |
-| [Folding fan](ogi.md) | 扇 | 30 |
+| [Court cap](eboshi.md) | 烏帽子 | 5 |
+| [Folding fan](ogi.md) | 扇 | 33 |
 | [Oar](kai-paddle.md) | 櫂 | 3 |
 | [Key](kagi.md) | 鍵 | 4 |
 | [Framed plaque](gaku.md) | 額 | 3 |
 | [Umbrella](karakasa.md) | 傘 | 1 |
-| [Hat](kasa.md) | 笠 | 5 |
+| [Hat](kasa.md) | 笠 | 6 |
 | [Thread reel](kase.md) | 桛 | 2 |
 | [Metal ring](kanawa.md) | 金輪 | 3 |
-| [Bell (temple)](kane.md) | 鐘 | 1 |
-| [Helmet](kabuto.md) | 兜 | 3 |
+| [Bell (temple)](kane.md) | 鐘 | 6 |
+| [Helmet](kabuto.md) | 兜 | 5 |
 | [Sickle](kama.md) | 鎌 | 7 |
 | [Pot stand](kamashiki.md) | 釜敷 | 3 |
-| [Gion amulet](gion-mamori.md) | 祇園守 | 5 |
+| [Gion amulet](gion-mamori.md) | 祇園守 | 8 |
 | [Nail puller](kuginuki.md) | 釘抜 | 9 |
 | [Horse bit](kutsuwa.md) | 轡 | 8 |
 | [Wheel](kuruma.md) | 車 | 7 |
@@ -121,10 +121,11 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Paper lantern](chochin.md) | 提灯 | 4 |
 | [Mallet](tsuchi.md) | 槌 | 6 |
 | [Hand drum](tsuzumi.md) | 鼓 | 5 |
-| [Noshi (ceremonial strip)](noshi.md) | 熨斗 | 9 |
+| [Noshi (ceremonial strip)](noshi.md) | 熨斗 | 10 |
 | [Shuttlecock](hane.md) | 羽根 | 4 |
+| [Feather brush](haboki.md) | 羽箒 | 2 |
 | [Bag](fukuro.md) | 袋 | 7 |
-| [Boat](fune.md) | 船 | 2 |
+| [Boat](fune.md) | 船 | 3 |
 | [Scale weight](fundo.md) | 分銅 | 7 |
 | [Ritual paper streamer](hei.md) | 幣 | 2 |
 | [Sake flask](heishi.md) | 瓶子 | 5 |
@@ -135,35 +136,35 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Balancing doll (mamezō)](mamezo.md) | 豆蔵 | 2 |
 | [Ball clamp](maribasami.md) | 鞠挟 | 3 |
 | [Folded letter](musubi-bumi.md) | 結び文 | 3 |
-| [Arrow](ya.md) | 矢 | 18 |
+| [Arrow](ya.md) | 矢 | 21 |
 | [Spear](yari.md) | 槍 | 1 |
 | [Knotted cotton](yuiwata.md) | 結綿 | 4 |
 | [Bow](yumi.md) | 弓 | 2 |
 | [String-spun spool (ryūgo)](ryugo.md) | 輪鼓 | 7 |
-| [Dharma wheel (rinpo)](rinpo.md) | 輪宝 | 8 |
+| [Dharma wheel (rinpo)](rinpo.md) | 輪宝 | 9 |
 | [Hermitage](iori.md) | 庵 | 1 |
 | [Well frame (square lattice)](igeta.md) | 井桁 | 10 |
 | [Well curb (diamond frame)](izutsu.md) | 井筒 | 14 |
 | [Torii gate](torii.md) | 鳥居 | 1 |
-| [Paving stones](ishidatami.md) | 石畳 | 6 |
+| [Paving stones](ishidatami.md) | 石畳 | 7 |
 | [Single bar](ichimonji.md) | 一文字 | 2 |
 | [Scale](uroko.md) | 鱗 | 7 |
-| [Square](kaku.md) | 角 | 18 |
+| [Square](kaku.md) | 角 | 20 |
 | [Basket eye](kagome.md) | 籠目 | 2 |
 | [Curled band](kan.md) | 環 | 8 |
-| [Tortoise shell](kikko.md) | 亀甲 | 13 |
+| [Tortoise shell](kikko.md) | 亀甲 | 15 |
 | [Seven treasures](shippo.md) | 七宝 | 4 |
-| [Snake's eye](janome.md) | 蛇の目 | 6 |
+| [Snake's eye](janome.md) | 蛇の目 | 7 |
 | [Cross](juji.md) | 十字 | 8 |
 | [Tomoe](tomoe.md) | 巴 | 23 |
-| [Flower lozenge](hanabishi.md) | 花菱 | 29 |
+| [Flower lozenge](hanabishi.md) | 花菱 | 32 |
 | [Bar](hikiryo.md) | 引両 | 11 |
 | [Lozenge](hishi.md) | 菱 | 27 |
 | [Woven-ribbon pattern](fusen-ryo.md) | 浮線綾 | 1 |
 | [Manji](manji.md) | 卍 | 11 |
 | [Knot-eye](meyui.md) | 目結 | 23 |
-| [Ring](wa.md) | 輪 | 17 |
-| [Linked rings](wachigai.md) | 輪違い | 11 |
+| [Ring](wa.md) | 輪 | 18 |
+| [Linked rings](wachigai.md) | 輪違い | 12 |
 | [Character "five"](go-no-ji.md) | 五の字 | 1 |
 | [Character "three"](san-no-ji.md) | 三の字 | 1 |
 | [Character ten](ju-no-ji.md) | 十の字 | 1 |

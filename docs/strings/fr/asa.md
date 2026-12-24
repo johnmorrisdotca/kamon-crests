@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `asa-no-ha` name | Feuille de chanvre | 麻の葉 (あさのは) | Hemp leaf |
 | `hoso-asa-no-ha` name | Feuille de chanvre élancée | 細麻の葉 (ほそあさのは) | Slender hemp leaf |
 | `nama-no-asa-no-ha-kuzushi` name | Feuille de chanvre naturelle stylisée | 生の麻の葉崩し (なまのあさのはくずし) | Stylized natural hemp leaf |
+| `yabure-asa-no-ha` name | Feuille de chanvre brisée | 破れ麻の葉 (やぶれあさのは) | Broken hemp leaf |
 | `mitsuwari-asa-no-ha` name | Feuille de chanvre divisée en trois | 三つ割り麻の葉 (みつわりあさのは) | Three-part hemp leaf |
 | `maru-ni-asa-no-ha` name | Feuille de chanvre dans un cercle | 丸に麻の葉 (まるにあさのは) | Hemp leaf in a circle |
 | `hosowa-ni-asa-no-ha` name | Feuilles de chanvre dans un anneau fin | 細輪に麻の葉 (ほそわにあさのは) | Hemp foliage in a fine ring |

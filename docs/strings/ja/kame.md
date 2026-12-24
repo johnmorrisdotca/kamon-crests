@@ -11,6 +11,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kawari-kame-no-maru` name | 変わり亀の丸 (かわりかめのまる) | Variant turtle circle |
 | `kawari-kame-no-maru` construction | 弧の白い筋を亀の甲のまわりに通します。甲の縁の内側に正六角形の甲板を交互の列に並べます。細くとがった先が頭の脇に上がります。 | Sweep curved paper lines around the shell. Lay regular hexagonal plates in staggered rows inside the rim. A narrow tip rises beside the head. |
 | `kawari-kame-no-maru` source, place | 左頁、一段目、右から一列目「變りかめの丸」 | left page, first row, first column from the right: 變りかめの丸 |
+| `kudari-kame` name | 下り亀 (くだりがめ) | Descending turtle |
+| `kudari-kame` construction | 頭を下にした亀を、丸くまとまった長い蓑毛の中に置きます。蓑毛には細い白い筋が三つの流れで入ります。甲羅は細いほうを上にして、中央に甲板を縦に一列、左右に対の甲板を並べます。両肩に足が一本ずつ出て、頭は左を向きます。頭の下は蓑毛が開いて細長い白い所になり、外の円のふちまで届きます。 | A turtle hangs head down inside a round mantle of its own long hair, cut by fine white lines in three sweeps. The shell has its narrow end at the top, with a row of plates down the middle and paired plates at both sides. A foot shows at each shoulder, and the head turns to the left. Below the head the hair opens into a long white space that reaches the rim. |
+| `kudari-kame` source, place | 左頁、三段目、右から一列目「くだり亀」 | left page, third row, first column from the right: くだり亀 |
 | `horai-kame` name | 蓬莱亀 (ほうらいがめ) | Hōrai turtle |
 | `horai-kame` construction | 二筋の蓑毛を流して、先を一つにまとめます。その上に亀を斜めに置き、頭を左上に向け、爪のある足を三本のぞかせます。甲羅を塗り、甲羅の模様の境目と、幅の広い縁の内側を白く残します。 | Lay two sweeps of hair down to a single point. Set the turtle across them, with its head to the upper left and three exposed clawed feet. Fill the shell and leave white seams along the plates and inside its broad rim. |
 | `horai-kame` source, place | 左頁、二段目、右から二列目「ほうらいかめ」 | left page, second row, second column from the right: ほうらいかめ |

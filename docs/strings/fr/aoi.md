@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-tsuru-aoi-maru` name | Trois roses trémières à vrilles en rond | 三つ蔓葵丸 (みつつるあおいまる) | Round of three vining hollyhocks |
 | `mitsu-wari-aoi` name | Rose trémière divisée en trois | 三つ割り葵 (みつわりあおい) | Three-part split hollyhock |
 | `mitsu-wari-tachi-aoi` name | Rose trémière dressée divisée en trois | 三つ割り立ち葵 (みつわりたちあおい) | Three-part split standing hollyhock |
+| `tsuru-tsuba-ni-aoi` name | Rose trémière dans une garde de sabre à vrilles | 蔓鍔に葵 (つるつばにあおい) | Hollyhock in a sword guard of vines |
 | `hitotsu-tsuru-aoi` name | Une rose trémière à vrilles | 一つ蔓葵 (ひとつつるあおい) | One vining hollyhock |
 | `ura-hana-aoi` name | Fleur de rose trémière vue de dos | 裏花葵 (うらはなあおい) | Hollyhock flower from behind |
 | `futaba-furiwake-aoi` name | Deux feuilles de rose trémière écartées | 二葉振り分け葵 (ふたばふりわけあおい) | Two parted hollyhock leaves |
