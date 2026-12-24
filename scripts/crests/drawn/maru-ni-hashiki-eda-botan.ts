@@ -1,3 +1,4 @@
+import { RING_GAP, RING_WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
 import { carve, disc, mirrored, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
@@ -6,8 +7,9 @@ import { smoothRun, stacked, stripRun } from "../../construct/smooth-run.ts";
 import type { Mark, Part } from "../../construct/smooth-run.ts";
 
 const motif = "peony";
-const white = 1.8;
-const ring = 8.8;
+const foot = 85.4;
+const k = (R - RING_WEIGHT["ring-medium"] - RING_GAP) / foot;
+const white = 1.8 / k;
 const both = (half: readonly Mark[]): Region => smoothRun([...half, ...half.filter(([x]) => x !== 0).map(([x, y, corner]): Mark => [-x, y, corner]).reverse()]);
 const line = (marks: readonly Mark[]): Region[] => [...stripRun(marks, white), ...[marks[0], marks[marks.length - 1]].map(([x, y]) => disc([x, y], white / 2))];
 const pair = (ink: Region[], edge: Region): Part[] => [{ ink, edge }, { ink: ink.map((loop) => loop.map(mirrored)), edge: edge.map(mirrored) }];
@@ -24,7 +26,7 @@ const veins = [
   line([[47.6, -14.6, 1], [50, -5], [53, 3.6, 1]]),
   line([[47.6, -14.6, 1], [54, -13.6], [60.6, -11.6, 1]]),
 ].flat();
-const stem = both([[0, 12, 1], [5.8, 12, 1], [5.8, -46.4, 1], [10.6, -45], [17, -41.4, 1], [18.8, -51.8, 1], [11, -55.4], [6.6, -60.4, 1], [6.8, -74], [7.6, -84.6, 1], [0, -85.4]]);
+const stem = both([[0, 12, 1], [5.8, 12, 1], [5.8, -46.4, 1], [10.6, -45], [17, -41.4, 1], [18.8, -51.8, 1], [11, -55.4], [6.6, -60.4, 1], [6.8, -74], [7.6, -84.6, 1], [0, -foot]]);
 const front = both([[0, 40.2], [5.8, 38.8], [10, 34.2], [12.6, 29.4, 1], [17.4, 27.8], [21.6, 23.6], [23.6, 17.6], [22, 10.8], [17.6, 6.2], [10.4, 3.2], [0, 2.2]]);
 
 const parts: Part[] = [
@@ -38,8 +40,8 @@ const parts: Part[] = [
 
 export const maruNiHashikiEdaBotanBuild = (c: Builder): void => {
   c.precision(3);
-  c.ring("ring-medium", R, ring);
+  c.ring("ring-medium");
   c.group(() => {
-    for (const loops of stacked(parts, white)) c.fill(motif, toPath(loops, { k: 1 }), "evenodd");
+    for (const loops of stacked(parts, white)) c.fill(motif, toPath(loops, { k }), "evenodd");
   });
 };
