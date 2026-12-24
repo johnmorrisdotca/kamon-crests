@@ -893,4 +893,7 @@ modules.push(uchiwaGiri);
 import * as kanGiri from "./kan-giri.ts";
 modules.push(kanGiri);
 
+import * as kikyoGiri from "./kikyo-giri.ts";
+modules.push(kikyoGiri);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

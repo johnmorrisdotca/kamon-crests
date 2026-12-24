@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "kikyo-giri": "桔梗桐",
     "kan-giri": "环桐",
     "uchiwa-giri": "团扇桐",
     "kagi-giri": "钥匙桐",
