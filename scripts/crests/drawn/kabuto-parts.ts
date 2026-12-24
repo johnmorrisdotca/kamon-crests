@@ -19,7 +19,7 @@ export const vein = (marks: readonly Mark[], width: number): Region[] => [...str
 export const stud = (at: V, r: number, width: number): Region => thickArc(at, r, width, 0, 2 * Math.PI);
 
 /** `n` points at equal steps along an open run, its two ends among them. */
-const steps = (marks: readonly Mark[], n: number): V[] => {
+export const steps = (marks: readonly Mark[], n: number): V[] => {
   const run = smoothRun(marks, false);
   const long = run.map((p) => (p.t === "L" ? vdist(p.a, p.b) : p.r * Math.abs(p.a1 - p.a0)));
   const whole = long.reduce((sum, l) => sum + l, 0);

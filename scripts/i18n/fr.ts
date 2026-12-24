@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "goheidate-kabuto": "Casque à bâton rituel gohei",
     "kashidate-kabuto": "Casque à feuilles de chêne",
     "karamomo-kabuto": "Casque en forme de pêche de Chine",
     "iori-zasa-fukura-suzume": "Moineau en boule sous une hutte de bambou nain",

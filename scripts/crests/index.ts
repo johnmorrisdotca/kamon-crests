@@ -914,4 +914,7 @@ modules.push(karamomoKabuto);
 import * as kashidateKabuto from "./kashidate-kabuto.ts";
 modules.push(kashidateKabuto);
 
+import * as goheidateKabuto from "./goheidate-kabuto.ts";
+modules.push(goheidateKabuto);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
