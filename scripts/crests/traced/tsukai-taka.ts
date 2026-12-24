@@ -108,7 +108,7 @@ M49.3 167.9C50.1 168 52.9 172.8 50.1 172.2C49.2 172 46.5 167.3 49.3 167.9Z
 M43.9 156.1C43.5 160.1 40.4 163 36.3 163.1C35.5 165.8 35.5 168.7 37 171.2C44 166.1 46.1 164.6 46.1 155.6C45.4 155.6 44.6 155.9 43.9 156.1Z
 `;
 
-export function tsugaiTakaBuild(c: Builder): void {
+export function tsukaiTakaBuild(c: Builder): void {
   c.precision(1);
   c.guideCircle(C0, R);
   c.fill("hawk", parsePath(hawk), "evenodd");

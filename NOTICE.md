@@ -1620,7 +1620,7 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 三つ組み鍬形 (`mitsugumi-kuwagata`) was vectorised from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (left page, third row, fourth column from the right, 三ッ組くわ形), read on 2026-12-22. 1892年の紋帳27コマ（左頁、三段目、右から四列目「三ッ組くわ形」）を2026年12月22日に読み、図の線を描き起こしました。
 
-三つ寄せ三つ竜胆 (`mitsu-yose-mitsu-rindo`) was vectorised from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, first row, third column from the right, 三ッよせ三ッ□りんどう), read on 2026-12-22. 1892年の紋帳13コマ（右頁、一段目、右から三列目「三ッよせ三ッ□りんどう」）を2026年12月22日に読み、図の線を描き起こしました。
+三つ寄せ三つ葉竜胆 (`mitsu-yose-mitsuba-rindo`) was vectorised from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, first row, third column from the right, 三ッよせ三ッばりんどう), read on 2026-12-22. 1892年の紋帳13コマ（右頁、一段目、右から三列目「三ッよせ三ッばりんどう」）を2026年12月22日に読み、図の線を描き起こしました。
 
 石竹蝶 (`sekichiku-cho`) was vectorised from [frame 45 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/45) (right page, second row, fourth column from the right, 石竹てふ), read on 2026-12-22. 1892年の紋帳45コマ（右頁、二段目、右から四列目「石竹てふ」）を2026年12月22日に読み、図の線を描き起こしました。
 
@@ -1702,7 +1702,7 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 仙台笹 (`sendai-zasa`) was vectorised from [frame 38 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/38) (right page, first row, third column from the right, 仙台ささ), read on 2026-12-23. 1892年の紋帳38コマ（右頁、一段目、右から三列目「仙台ささ」）を2026年12月23日に読み、図の線を描き起こしました。
 
-番い鷹 (`tsugai-taka`) was vectorised from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (right page, fourth row, fourth column from the right, つがひ鷹), read on 2026-12-22. 1892年の紋帳21コマ（右頁、四段目、右から四列目「つがひ鷹」）を2026年12月22日に読み、図の線を描き起こしました。
+使い鷹 (`tsukai-taka`) was vectorised from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (right page, fourth row, fourth column from the right, つかひ鷹), read on 2026-12-22. 1892年の紋帳21コマ（右頁、四段目、右から四列目「つかひ鷹」）を2026年12月22日に読み、図の線を描き起こしました。
 
 えばら三つ鶴 (`ebara-mitsu-zuru`) was vectorised from [frame 22 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/22) (right page, fourth row, second column from the right, ゑばら三ッつる), read on 2026-12-23. 1892年の紋帳22コマ（右頁、四段目、右から二列目「ゑばら三ッつる」）を2026年12月23日に読み、図の線を描き起こしました。
 

@@ -561,8 +561,8 @@ modules.push(kawariTorikabuto);
 import * as mitsugumiKuwagata from "./mitsugumi-kuwagata.ts";
 modules.push(mitsugumiKuwagata);
 
-import * as mitsuYoseMitsuRindo from "./mitsu-yose-mitsu-rindo.ts";
-modules.push(mitsuYoseMitsuRindo);
+import * as mitsuYoseMitsubaRindo from "./mitsu-yose-mitsuba-rindo.ts";
+modules.push(mitsuYoseMitsubaRindo);
 
 import * as sekichikuCho from "./sekichiku-cho.ts";
 modules.push(sekichikuCho);
@@ -695,8 +695,8 @@ modules.push(sendaiZasa);
 import * as kudariKame from "./kudari-kame.ts";
 modules.push(kudariKame);
 
-import * as tsugaiTaka from "./tsugai-taka.ts";
-modules.push(tsugaiTaka);
+import * as tsukaiTaka from "./tsukai-taka.ts";
+modules.push(tsukaiTaka);
 
 import * as ebaraMitsuZuru from "./ebara-mitsu-zuru.ts";
 modules.push(ebaraMitsuZuru);
