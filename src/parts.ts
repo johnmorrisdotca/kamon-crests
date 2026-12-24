@@ -1,3 +1,4 @@
+/** The vocabulary a crest is described in: frames, motifs, counts, arrangements and turns. */
 // The vocabulary a crest is described in: its frame, its motifs, how many of a motif there are and how they are arranged.
 // Every term has its English, its Japanese, the Japanese's reading in hiragana and in romaji, and a line saying what it is.
 // A crest's record names its parts by these ids, so a site can search crests by them and a demo can explain each.

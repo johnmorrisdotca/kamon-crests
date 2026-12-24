@@ -1,6 +1,6 @@
 ---
 title: 要素
-section: reference
+section: how-to
 order: 5
 description: <kamon-crest>の属性、アニメーション、イベントです。
 ---
@@ -40,8 +40,10 @@ description: <kamon-crest>の属性、アニメーション、イベントです
 
 ## 一時停止・再生・手順送り
 
-```ts
-const crest = document.querySelector("kamon-crest");
+```ts no-run
+import "@johnmorrisdotca/kamon-crests/element/define";
+
+const crest = document.querySelector("kamon-crest")!;
 crest.pause();          // アニメーションをその場で止める
 await crest.play();     // 止めたところから続ける（止めていなければ最初から描き直す）
 await crest.step(3);    // 手順0から3までを済ませた状態で止める。-1は何も描いていない状態
@@ -56,7 +58,7 @@ console.log(crest.at, crest.paused); // 3 true
 
 ## 部品を一つだけ見せる
 
-```ts
+```ts no-check
 await crest.isolate("frame");                    // 輪だけをはっきり、ほかは薄く。輪の二つの円も出ます
 await crest.isolate("hollyhock");                // 図柄をIDで指定。その図柄のための補助線をすべて出します
 await crest.isolate("hollyhock", "count");       // 三枚のうちの一枚。次の手順で、ほかの位置に回して写します

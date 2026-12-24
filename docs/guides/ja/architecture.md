@@ -1,6 +1,6 @@
 ---
 title: 構造
-section: concept
+section: explanation
 order: 8
 description: 家紋がどう書かれ、ビルドされ、読み込まれるかです。
 ---

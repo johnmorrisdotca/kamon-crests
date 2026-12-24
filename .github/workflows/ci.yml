@@ -13,7 +13,7 @@ jobs:
       - uses: pnpm/action-setup@v6
       - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - name: Lint, types, build, docs, tests with coverage and the packed package
@@ -35,19 +35,23 @@ jobs:
       - uses: pnpm/action-setup@v6
       - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       # The container's user does not own the checkout, and git refuses to read the tags without this.
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
       - name: The demo site, built
         timeout-minutes: 10
-        run: pnpm site
+        run: pnpm site && pnpm exec kazoku-docs-site build && node scripts/api-anchors.mjs
       - name: The demo in Chromium and WebKit, with screenshots and accessibility checks
         timeout-minutes: 30
         env:
           KAMON_TEST_PORT: 8451
         run: pnpm exec playwright test
+      # Last: it builds the site again.
+      - name: Every way to use it (a script tag, an iframe, Node, TypeScript, Vite, React, Vue, Svelte, Angular), from the package as npm packs it
+        timeout-minutes: 15
+        run: pnpm test:usage
   package:
     runs-on: ${{ matrix.os }}
     strategy:

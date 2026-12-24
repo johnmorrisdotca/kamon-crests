@@ -1,6 +1,6 @@
 ---
 title: 家紋の作図
-section: concept
+section: explanation
 order: 2
 description: 家紋を組み立てるコンパスと定規、そしてどの家紋も一手ずつ自分で描いていく仕組みです。
 ---

@@ -44,9 +44,10 @@ test("draws the crest again only when the crest changes, never when only browsin
   // Every step tab, every kind of motif, the language and back: the picture is not touched.
   for (const name of ["motif", "count", "arrangement", "turn", "frame", "motif"]) await tab(page, name).click();
   for (const kind of ["plant", "animal", "object", "shape", "sky", "plant"]) await page.locator(`#bld-chips [data-value="${kind}"]`).click();
-  await page.locator("header kazoku-menu.fam-menu button.opener").click();
+  await page.locator("header kazoku-language-picker button.opener").click();
   await page.locator('header kazoku-language-picker button[data-v="ja"]').click();
   await expect(page.getByTestId("bld-name")).toHaveText(japanese);
+  await page.locator("header kazoku-language-picker button.opener").click();
   await page.locator('header kazoku-language-picker button[data-v="en"]').click();
   await expect(page.getByTestId("bld-name")).toHaveText(english);
   await page.keyboard.press("Escape");

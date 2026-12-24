@@ -15,7 +15,7 @@ Use the scoped name. It needs Node 24 or later on a server, and any current brow
 
 ## Import one crest
 
-```ts
+```ts no-run
 import aoi from "@johnmorrisdotca/kamon-crests/crests/mitsuba-aoi";
 
 document.querySelector("#crest")!.innerHTML = aoi;

@@ -7,5 +7,25 @@
   "name": {
     "en": "Kamon (家紋) is Japanese for a family crest.",
     "ja": "「家紋（かもん）」は、家の紋章を表す日本語です。"
+  },
+  "entries": {
+    ".": { "en": "Crest ids and SVG painting", "ja": "家紋のIDとSVGの色付け", "platform": "neutral" },
+    "./load": { "en": "Loading a crest by its id", "ja": "IDで家紋を読み込む", "platform": "neutral" },
+    "./export": { "en": "SVG and PNG artwork", "ja": "SVGとPNGの書き出し", "platform": "browser" },
+    "./manifest": { "en": "Every crest's record", "ja": "全家紋のレコード", "platform": "neutral" },
+    "./parts": { "en": "The words for a crest's parts", "ja": "家紋の部品の用語", "platform": "neutral" },
+    "./search": { "en": "Search", "ja": "検索", "platform": "neutral" },
+    "./similar": { "en": "Similar crests", "ja": "似ている家紋", "platform": "neutral" },
+    "./names": { "en": "Crest names", "ja": "家紋の名前", "platform": "neutral" },
+    "./i18n/zh-Hans": { "en": "Simplified Chinese names and words", "ja": "簡体字中国語の名前と文言", "platform": "neutral" },
+    "./i18n/zh-Hant": { "en": "Traditional Chinese names and words", "ja": "繁体字中国語の名前と文言", "platform": "neutral" },
+    "./i18n/de": { "en": "German names and words", "ja": "ドイツ語の名前と文言", "platform": "neutral" },
+    "./i18n/fr": { "en": "French names and words", "ja": "フランス語の名前と文言", "platform": "neutral" },
+    "./i18n/es": { "en": "Spanish names and words", "ja": "スペイン語の名前と文言", "platform": "neutral" },
+    "./i18n/ko": { "en": "Korean names and words", "ja": "韓国語の名前と文言", "platform": "neutral" },
+    "./animate": { "en": "The construction animation", "ja": "作図アニメーション", "platform": "neutral" },
+    "./element": { "en": "The <kamon-crest> element", "ja": "<kamon-crest> 要素", "platform": "browser" },
+    "./element/define": { "en": "Registering the element", "ja": "要素の登録", "platform": "browser" },
+    "./jsx": { "en": "JSX types for React", "ja": "React の JSX の型", "platform": "neutral" }
   }
 }

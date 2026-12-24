@@ -16,7 +16,8 @@ import { type Construction, type Shape, fullBuilt, isolated, stepCaption, stepSv
 import { type CrestCount, type CrestQuery, GRADES, facets, findCrests, rankCrests } from "../src/search.js";
 import { BOOK_PARAMS, mountBook } from "./book.js";
 import { type Colours, mountColours } from "./colours.js";
-import { copyText, mountExportPanel } from "./export-panel.js";
+import { mountEmbed } from "./embed-section.js";
+import { mountExportPanel } from "./export-panel.js";
 import { keepOpen, mountFold, wasOpen } from "./fold.js";
 import { japanese as LATEST_JAPANESE, releases as LATEST_RELEASES } from "./latest-data.js";
 import { mountSamurai } from "./samurai.js";
@@ -829,7 +830,6 @@ const fillDetail = async (id: string, { play = false, similar = false, push = fa
   cardExport.clear();
   $<HTMLButtonElement>("detail-shortlist").disabled = true;
   $("detail-shortlist-status").textContent = "";
-  $("copied").textContent = "";
   remember(push);
   const [steps, text] = await Promise.all([crestSteps(id), crestConstruction(id)]);
   if (request !== detailRequest || !$<DetailViewElement>("detail").open) return;
@@ -939,9 +939,7 @@ const fillDetail = async (id: string, { play = false, similar = false, push = fa
           return item;
         })),
   );
-  const embed = [`<kamon-crest crest="${id}" size="96" animate></kamon-crest>`, `import svg from "@johnmorrisdotca/kamon-crests/crests/${id}";`, `const svg = await crest("${id}");   // from "@johnmorrisdotca/kamon-crests/load"`, `const steps = await crestSteps("${id}");   // the construction`];
-  $("embed").replaceChildren(...embed.map((line) => make("code", { textContent: line })));
-  $("embed-copy").dataset.text = embed[0];
+  embed.show(id);
   paintPart();
   void paintSimilar(record, focus && similar);
   // A link can name the part to show alone (`part=count`: the first chip of that sort, or a chip's own key), once, for the crest it opens.
@@ -1014,6 +1012,8 @@ const cardExport = mountExportPanel({
     };
   },
 });
+
+const embed = mountEmbed({ say, lang: () => language.lang, name: (id) => nameOf(manifest(id)!) });
 
 // Two folds under the speed row, both closed to begin with and kept as they were left on this device: Options (the colours, then the
 // switches few people need) and Parts (the crest's parts, which show one alone). The Options fold was once called Advanced, and its
@@ -1306,14 +1306,6 @@ const init = () => {
       crestElement().setAttribute("speed", String(detail.speed));
     });
   }
-  $("embed-copy").addEventListener("click", async (event) => {
-    try {
-      await copyText((event.currentTarget as HTMLButtonElement).dataset.text ?? "");
-      $("copied").textContent = say("copied");
-    } catch {
-      $("copied").textContent = say("copy_failed");
-    }
-  });
   render();
   if (state.tab === "book" && state.open === null) bookPanel.focusCell();
   if (state.tab === "samurai" && location.hash.startsWith("#sam-")) {

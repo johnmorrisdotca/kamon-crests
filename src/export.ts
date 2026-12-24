@@ -1,4 +1,4 @@
-// The optional export entry prepares finished artwork from the same paths as the catalogue.
+/** Prepares finished artwork, SVG or PNG, from the same paths as the catalogue. */
 import { crestConstruction, crestSteps } from "./load.js";
 import { manifest } from "./manifest.js";
 import { edgesOf, pointAt, TAU } from "./path-geometry";
@@ -207,7 +207,8 @@ export async function exportCrestSvg(id: string, options: CrestExportOptions = {
  * import { exportCrestPng } from "@johnmorrisdotca/kamon-crests/export";
  *
  * const file = await exportCrestPng("kikyo", 512, { color: "#264568" });
- * if (file) image.src = URL.createObjectURL(file.data);
+ * const picture = new Image();
+ * if (file) picture.src = URL.createObjectURL(file.data);
  * ```
  */
 export async function exportCrestPng(id: string, pixels: number, options: CrestExportOptions = {}): Promise<CrestExport<Blob> | null> {

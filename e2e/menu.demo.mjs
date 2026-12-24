@@ -1,4 +1,4 @@
-// The header every page of the demo shows: the same pages in the same order with the current one marked, the Resources menu, and
+// The header every page of the demo shows (api.html is the docs site's index of the reference, so it has none): the same pages in the same order with the current one marked, the Resources menu, and
 // the family's Menu. The Menu's own behaviour (open, close, keys, placement) is tested in kazoku-ui; this checks the pages and that
 // the language and the cloth chosen in it follow the visitor from page to page.
 import { expect, test } from "@playwright/test";
@@ -8,7 +8,6 @@ import { WORDS } from "../scripts/demo-words.ts";
 const PAGES = [
   ["/", "demo"],
   ["/search.html", "search"],
-  ["/api.html", "api"],
   ["/coverage/", "coverage"],
   ["/build/", "build"],
 ];
@@ -19,6 +18,10 @@ const REPO = "https://github.com/johnmorrisdotca/kamon-crests";
 
 const pageLinks = (page) => page.locator("header nav a[data-say]:not([data-say='nameLink'])");
 const menuOf = (page) => page.locator("header kazoku-menu.fam-menu");
+const speak = async (page, lang) => {
+  await page.locator("header kazoku-language-picker button.opener").click();
+  await page.locator(`header kazoku-language-picker button[data-v="${lang}"]`).click();
+};
 
 for (const [path, here] of PAGES) {
   test(`${path} shows the same pages in the same order, with this one marked`, async ({ page }) => {
@@ -26,16 +29,16 @@ for (const [path, here] of PAGES) {
     const links = pageLinks(page);
     await expect(links).toHaveText(ORDER.map((name) => WORDS.en[SAY[name]]));
     // The pages beside the Resources menu are pills; docs, API and help are in the Resources menu.
-    await expect(page.locator("header nav > a")).toHaveText(ORDER.filter((name) => !RESOURCES.includes(name)).map((name) => WORDS.en[SAY[name]]));
+    await expect(page.locator("header nav > a[data-say]")).toHaveText(ORDER.filter((name) => !RESOURCES.includes(name)).map((name) => WORDS.en[SAY[name]]));
     await expect(page.locator("header kazoku-menu[which=resources] > a")).toHaveText(RESOURCES.map((name) => WORDS.en[SAY[name]]));
     // Exactly one is the current page, and it is this one: a pill, or the Resources menu's button when it is one of its links.
     const marked = RESOURCES.includes(here) ? page.locator("header kazoku-menu[which=resources]") : page.locator(`header nav > a[data-say="${SAY[here]}"]`);
-    await expect(page.locator('header nav > [aria-current="page"]')).toHaveCount(1);
+    await expect(page.locator('header nav > :is(a[data-say], kazoku-menu)[aria-current="page"]')).toHaveCount(1);
     await expect(marked).toHaveAttribute("aria-current", "page");
     // The same links go to the same places from every page.
     const where = await links.evaluateAll((nodes) => nodes.map((node) => new URL(node.href).href));
     const origin = new URL(page.url()).origin;
-    expect(where).toEqual([`${origin}/`, `${origin}/search.html`, `${origin}/build/`, `${origin}/coverage/`, `${REPO}/tree/main/docs/guides`, `${origin}/api.html`, `${REPO}/blob/main/docs/guides/draw-a-crest.md`]);
+    expect(where).toEqual([`${origin}/`, `${origin}/search.html`, `${origin}/build/`, `${origin}/coverage/`, `${origin}/docs/`, `${origin}/api.html`, `${REPO}/blob/main/docs/guides/draw-a-crest.md`]);
   });
 }
 
@@ -46,11 +49,11 @@ test("says the pages in Japanese, on every page", async ({ page }) => {
   }
 });
 
-test("changes the language and the cloth from the Menu, and both stay on the next page", async ({ page }) => {
+test("changes the language in the header and the cloth in the Menu, and both stay on the next page", async ({ page }) => {
   await page.goto("/?lang=en");
-  await menuOf(page).locator("button.opener").click();
-  await menuOf(page).locator('kazoku-language-picker button[data-v="ja"]').click();
+  await speak(page, "ja");
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
+  await menuOf(page).locator("button.opener").click();
   await expect(menuOf(page).locator("[data-cloth]")).toHaveCount(5);
   await menuOf(page).locator('[data-cloth="black"]').click();
   await expect(page.locator("html")).toHaveAttribute("data-cloth", "black");
@@ -64,13 +67,13 @@ test("changes the language and the cloth from the Menu, and both stay on the nex
 test("all five cloth swatches fit and stay tappable when a phone switches languages", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/?lang=en");
-  await menuOf(page).locator("button.opener").click();
   const patches = menuOf(page).locator("button[data-cloth]");
   await expect(patches).toHaveCount(5);
 
   for (const lang of ["en", "ja", "en"]) {
-    await menuOf(page).locator(`kazoku-language-picker button[data-v="${lang}"]`).click();
+    await speak(page, lang);
     await expect(page.locator("html")).toHaveAttribute("lang", lang);
+    await menuOf(page).locator("button.opener").click();
     const boxes = await patches.evaluateAll((nodes) => nodes.map((node) => {
       const { left, right, top, bottom, width, height } = node.getBoundingClientRect();
       const centerX = (left + right) / 2;
@@ -100,5 +103,6 @@ test("all five cloth swatches fit and stay tappable when a phone switches langua
       await patch.click();
       await expect(patch).toHaveAttribute("aria-checked", "true");
     }
+    await page.keyboard.press("Escape");
   }
 });

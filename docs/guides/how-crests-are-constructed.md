@@ -1,6 +1,6 @@
 ---
 title: How crests are constructed
-section: concept
+section: explanation
 order: 2
 description: The compass and ruler a crest is set out with, and how every crest draws itself step by step.
 ---

@@ -1,6 +1,6 @@
 ---
 title: Using these crests
-section: concept
+section: explanation
 order: 7
 description: Where the drawings come from, the licence, and two notes on particular crests.
 ---

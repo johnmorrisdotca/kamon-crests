@@ -1,4 +1,4 @@
-// Builds the static demo for GitHub Pages into ./site: the page, written here from the family's shared header and footer,
+// Builds the static demo for GitHub Pages into ./site: the pages, written here (the front page from demo/index.html) from the family's shared header and footer,
 // with the family's stylesheet, Kamon Crests' own, the page's script and its words, and the built package beside it.
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -6,16 +6,16 @@ import process from "node:process";
 import { build } from "esbuild";
 
 import { WORDS } from "./demo-words.ts";
-import { API_CSS, API_WORDS, apiBody, apiPage } from "./api.mjs";
 import { bookData } from "./book-data.mjs";
 import { coverage } from "./coverage-data.mjs";
 import { contributedBy } from "./contributors.mjs";
 import { latestReleases } from "./latest-data.mjs";
 import { SAMURAI, wantedLink } from "./samurai.mjs";
 import { playerMarkup, speedMarkup } from "./player-markup.mjs";
-import { NAV_KEYS, partsScript, siteHeader } from "./site-header.mjs";
+import { partsScript, siteHeader } from "./site-header.mjs";
 import { shortlistArchive } from "./shortlist-archive.mjs";
 import { FAMILY_SCRIPT, familyFooter, familyHead, familyUnreviewed } from "@johnmorrisdotca/kazoku-ui/family-template";
+import { pageCreditsHtml, pageHeaderHtml } from "@johnmorrisdotca/kazoku-ui/page-frame";
 
 const id = "kamon-crests";
 const { MANIFEST, MOTIF_FAMILIES } = await import(new URL("../dist/manifest.js", import.meta.url).href);
@@ -40,6 +40,24 @@ const latestJapanese = Object.fromEntries(await Promise.all([...latestIds].map(a
   return [id, note];
 })));
 const revisionHistory = JSON.parse(readFileSync("dist/revisions.json", "utf8")).crests;
+
+const REPO = "https://github.com/johnmorrisdotca/kamon-crests";
+// Each page's line under its header, saying what it shows, and the credit line (kazoku-ui's page frame).
+const frameTexts = (what, description, whatJa, descriptionJa) => ({ en: { name: "Kamon Crests", what, description }, ja: { name: "Kamon Crests 家紋", what: whatJa, description: descriptionJa } });
+const FRAME_TEXTS = {
+  demo: frameTexts("The catalogue", "The catalogue of Japanese family crests, drawn from their compass-and-ruler construction.", "家紋一覧", "コンパスと定規で作図した、日本の家紋の一覧です。"),
+  search: frameTexts("Search the crests", "Find a crest by its name, reading, parts, clan or book page.", "家紋の検索", "名前、読み、部品、一族、紋帳のページから家紋を探します。"),
+  build: frameTexts("Build a crest", "Put a frame and a motif together and watch the crest draw itself.", "家紋の組み立て", "枠と図柄を組み合わせて、家紋が描かれていく様子を見られます。"),
+  coverage: frameTexts("Drawn and still to draw", "The crests the crest books list, with the ones drawn and the ones still to draw.", "収録状況", "紋帳に載る家紋のうち、描いたものとこれから描くものを示します。"),
+};
+const FRAME_CREDITS = {
+  en: "Crest drawings made for this package (MIT), from the 1892 crest book.",
+  ja: "家紋の図は、1892年の紋帳をもとに、このパッケージのために描いたものです（MIT）。",
+};
+
+// The line is the header's last row, so it comes before the header closes.
+const framedHeader = (page, base) => `${siteHeader({ id, page, base }).replace(/\s*<\/header>\s*$/, "")}\n      ${pageHeaderHtml(FRAME_TEXTS[page], { home: `${base}index.html` })}\n      </header>`;
+const frameCredits = () => pageCreditsHtml(FRAME_CREDITS, { href: `${REPO}/blob/main/NOTICE.md` });
 
 // A hollyhock-like trefoil of rings in the family's green.
 const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232f5d4a'/%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='%23f3efe4' stroke-width='6'/%3E%3Cg fill='%23f3efe4'%3E%3Ccircle cx='50' cy='34' r='9'/%3E%3Ccircle cx='36' cy='58' r='9'/%3E%3Ccircle cx='64' cy='58' r='9'/%3E%3C/g%3E%3C/svg%3E";
@@ -146,99 +164,6 @@ const shortlistPanel = `<section class="fam-panel shortlist" id="shortlist-panel
       ${exportPanel("shortlist-")}
     </section>`;
 
-const dialog = `<kazoku-detail-view id="detail" class="detail" data-testid="detail" has-prev has-next>
-      <div slot="subject" class="stage-pic"><kamon-crest id="detail-crest" data-testid="detail-crest" animate replay="off" loading="eager"></kamon-crest></div>
-      <div slot="player" class="detail-player" id="detail-player" data-testid="detail-player">
-        <p class="caption" id="caption" data-testid="caption" aria-live="polite"></p>
-        ${playerMarkup()}
-        <div class="player-more">
-          ${speedMarkup()}
-          <button type="button" class="fam-button" id="guides" data-testid="guides" aria-pressed="true" data-say="guides"></button>
-        </div>
-      </div>
-      <h2 slot="title" id="detail-title" data-testid="detail-title"></h2>
-      <p slot="subtitle" class="detail-other" id="detail-other" data-testid="detail-other"></p>
-      <span slot="badge" class="detail-badge" id="detail-badge" data-testid="detail-badge" hidden></span>
-      <section slot="tab" id="detail-about" data-tab="about" data-testid="tab-about" data-label="About" data-label-ja="概要">
-        <p class="detail-facts" id="detail-facts" data-testid="detail-facts"></p>
-        <div class="fam-actions">
-          <button type="button" class="fam-button" id="detail-shortlist"></button>
-          <button type="button" class="fam-button" id="detail-view-shortlist"></button>
-        </div>
-        <p class="fam-fine export-status" id="detail-shortlist-status" role="status"></p>
-        <div class="detail-source">
-          <p class="detail-origin" id="detail-origin" data-testid="detail-origin" hidden></p>
-          <p class="detail-book" id="detail-book" data-testid="detail-book" hidden></p>
-          <p class="detail-by" id="detail-by" data-testid="detail-by" hidden></p>
-        </div>
-        <p class="detail-family" id="detail-family" data-testid="detail-family"></p>
-        <h3 data-say="construction"></h3>
-        <p id="construction-note" data-testid="construction-note"></p>
-        <p id="crest-note" class="fam-fine" data-testid="crest-note" hidden></p>
-        <h3 data-say="families"></h3>
-        <ul class="plain" id="families" data-testid="families"></ul>
-        <h3 data-say="used_by"></h3>
-        <ul class="users" id="used-by" data-testid="used-by"></ul>
-        <p class="fam-fine" data-say="used_note"></p>
-      </section>
-      <section slot="tab" id="detail-draw" data-tab="draw" data-testid="tab-draw" data-label="Draw" data-label-ja="作図">
-        <div class="controls">
-          <div class="card-folds" id="card-folds" data-testid="card-folds">
-            <div class="fold-buttons">
-              <button type="button" class="fam-button" id="options" data-testid="options" aria-expanded="false" aria-controls="options-panel"><span data-say="options"></span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></button>
-              <button type="button" class="fam-button" id="card-parts" data-testid="card-parts" aria-expanded="false" aria-controls="card-parts-panel"><span data-say="parts"></span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></button>
-            </div>
-            <div class="fold-panel" id="options-panel" data-testid="options-panel" role="group" data-say-label="options" hidden>
-              <div id="colours" data-testid="colours-host"></div>
-              <div class="fam-actions" id="options-switches" data-testid="options-switches">
-                <button type="button" class="fam-button" id="centres" data-testid="centres" aria-pressed="true" data-say="centres"></button>
-                <button type="button" class="fam-button" id="widths" data-testid="widths" aria-pressed="true" data-say="widths"></button>
-                <button type="button" class="fam-button" id="fill" data-testid="fill" aria-pressed="true" data-say="fill"></button>
-                <button type="button" class="fam-button" id="compass-arm" data-testid="compass-arm" aria-pressed="true" data-say="compass_arm"></button>
-                <button type="button" class="fam-button" id="widths-key" data-testid="widths-key" aria-pressed="true" data-say="widths_key"></button>
-                <button type="button" class="fam-button" id="ink-draw" data-testid="ink-draw" aria-pressed="true" data-say="ink_draw"></button>
-                <button type="button" class="fam-button" id="full-build" data-testid="full-build" aria-pressed="false" data-say="full_build"></button>
-                <button type="button" class="fam-button" id="exits" data-testid="exits" aria-pressed="true" data-say="exits"></button>
-                <button type="button" class="fam-button" id="invert" data-testid="invert" aria-pressed="false" data-say="invert"></button>
-              </div>
-            </div>
-            <div class="fold-panel" id="card-parts-panel" data-testid="card-parts-panel" hidden>
-              <div id="parts-row" data-testid="parts-row" role="group" data-say-label="parts"></div>
-              <p class="part-about" id="part-about" data-testid="part-about" aria-live="polite"></p>
-              <div class="fam-actions" id="part-actions" hidden>
-                <button type="button" class="fam-button" id="draw-part" data-testid="draw-part" data-say="draw_part"></button>
-                <a id="more-part" data-testid="more-part" data-say="more_part"></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="facts" id="stats" data-testid="stats"></div>
-      </section>
-      <section slot="tab" id="variants-block" data-tab="variants" data-testid="variants-block" data-label="Variants" data-label-ja="バリエーション" data-off>
-        <p class="variants-count" id="variants-count" data-testid="variants-count"></p>
-        <div class="variants-row" id="variants" data-testid="variants" role="group" data-say-label="variants"></div>
-        <p class="variants-name" id="variants-name" data-testid="variants-name" aria-hidden="true"></p>
-      </section>
-      <section slot="tab" id="similar-section" data-tab="similar" data-testid="similar" data-label="Similar crests" data-label-ja="似ている家紋">
-        <div class="similar-head">
-          <h3 id="similar-title" tabindex="-1" data-say="similar_link"></h3>
-          <div class="fam-seg similar-modes" id="similar-modes" role="group" data-say-label="similar_by">${["all", "shape", "motif", "frame", "arrangement"].map((mode) => `<button type="button" data-mode="${mode}" aria-pressed="${mode === "all"}" data-say="similar_${mode}"></button>`).join("")}</div>
-        </div>
-        <div class="similar-body">
-          <p id="similar-status" class="fam-fine" role="status"></p>
-          <ol class="similar-row" id="similar-list" data-testid="similar-list"></ol>
-        </div>
-      </section>
-      <section slot="tab" id="detail-use" data-tab="use" data-testid="tab-use" data-label="Use" data-label-ja="使い方">
-        <h3 data-say="use_title"></h3>
-        <div class="embed" id="embed" data-testid="embed"></div>
-        <div class="fam-actions downloads">
-          <button type="button" class="fam-button" id="embed-copy" data-testid="embed-copy" data-say="copy_embed"></button>
-        </div>
-        <p class="fam-fine export-status" id="copied" data-testid="copied" role="status"></p>
-        ${exportPanel("", "100")}
-      </section>
-    </kazoku-detail-view>`;
 
 const uses = [
   `import crest from "@johnmorrisdotca/kamon-crests/crests/mitsuba-aoi";  // one crest, one module`,
@@ -298,63 +223,44 @@ const samuraiData = SAMURAI.map((one) => ({
   ...one, wanted: (one.wanted ?? []).map((want) => ({ ...want, link: wantedLink(want) })),
 }));
 
-const page = (archived) => `<!doctype html>
-<html lang="en">
-  <head>
-    ${familyHead({
+const similarModes = ["all", "shape", "motif", "frame", "arrangement"].map((mode) => `<button type="button" data-mode="${mode}" aria-pressed="${mode === "all"}" data-say="similar_${mode}"></button>`).join("");
+
+// The front page is demo/index.html; each <!--family:…-->, <!--frame:…--> and <!--site:…--> in it is filled here.
+const page = (archived) => {
+  const values = {
+    "family:head": familyHead({
       id,
       title: "Kamon Crests 家紋 — Japanese family crests as SVG",
       description: "Japanese family crests as SVG, drawn from their compass-and-ruler construction and broken into parts you can search: frame, motif, count and arrangement. Every crest can draw itself step by step. One module per crest, an element to embed one anywhere. Free and open source.",
       ogTitle: "Kamon Crests 家紋 — Japanese family crests as SVG",
       ogDescription: `${MANIFEST.length} crests drawn from their construction, searchable by their parts, each able to draw itself step by step, in English and Japanese.`,
-    })}
-    <link rel="icon" href="${ICON}" />
-    <link rel="stylesheet" href="family.css" />
-    <link rel="stylesheet" href="accessibility.css" />
-    <link rel="stylesheet" href="kamon.css" />
-    <link rel="stylesheet" href="samurai.css" />
-    <link rel="stylesheet" href="book.css" />
-  </head>
-  <body>
-    <main class="demo-main">
-      ${siteHeader({ id, page: "demo", base: "" })}
-      <div class="fam-tabs demo-tabs" id="tabs" role="tablist" data-testid="tabs">
-        <button type="button" role="tab" id="tab-catalogue" aria-controls="catalogue-panel" data-tab="catalogue" data-say="tab_catalogue"></button>
-        <button type="button" role="tab" id="tab-samurai" aria-controls="samurai-panel" data-tab="samurai" data-say="pageSamurai"></button>
-        <button type="button" role="tab" id="tab-latest" aria-controls="latest-panel" data-tab="latest" data-say="tab_latest"></button>
-        <button type="button" role="tab" id="tab-book" aria-controls="book-panel" data-tab="book" data-say="pageBook"></button>
-        <button type="button" role="tab" id="tab-complexity" aria-controls="catalogue-panel" data-tab="complexity" data-say="tab_complexity"></button>
-        <button type="button" role="tab" id="tab-parts" aria-controls="parts-panel" data-tab="parts" data-say="tab_parts"></button>
-        <button type="button" role="tab" id="tab-shortlist" aria-controls="shortlist-panel" data-tab="shortlist" data-say="tab_shortlist"></button>
-      </div>
-      ${catalogue}
-      ${samuraiPanel}
-      ${latestPanel}
-      ${bookPanel}
-      ${parts}
-      ${shortlistPanel}
-      ${familyUnreviewed({ id })}
-      <section class="more" aria-labelledby="more-title">
-        <h2 id="more-title" data-say="moreTitle"></h2>
-        <p data-say="moreText"></p>
-        <ul class="uses">
-          ${uses.map((line) => `<li><code>${escapeHtml(line)}</code></li>`).join("\n          ")}
-        </ul>
-      </section>
-      ${familyFooter({ id })}
-    </main>
-    ${dialog}
-    <script type="application/json" id="contributors-data">${JSON.stringify(contributedBy()).replace(/</g, "\\u003c")}</script>
-    <script>${FAMILY_SCRIPT}</script>
-    ${partsScript("")}
-    <script type="application/json" id="book-links">${inlineJson(book.links)}</script>
-    <script type="application/json" id="archived-revisions">${inlineJson(archived)}</script>
-    <script type="application/json" id="book-data">${inlineJson({ cells: book.cells, families: book.families, counts: book.counts })}</script>
-    <script type="application/json" id="samurai-data">${inlineJson(samuraiData)}</script>
-    <script type="module" src="demo.js"></script>
-  </body>
-</html>
-`;
+    }),
+    "frame:credits": frameCredits(),
+    "site:icon": ICON,
+    // The page's own line is the header's last row, so it comes before the header closes.
+    "site:header": siteHeader({ id, page: "demo", base: "" }).replace(/\s*<\/header>\s*$/, ""),
+    "frame:header": `${pageHeaderHtml(FRAME_TEXTS.demo)}\n      </header>`,
+    "site:panels": [catalogue, samuraiPanel, latestPanel, bookPanel, parts, shortlistPanel].join("\n      "),
+    "site:unreviewed": familyUnreviewed({ id }),
+    "site:uses": uses.map((line) => `<li><code>${escapeHtml(line)}</code></li>`).join("\n          "),
+    "site:footer": familyFooter({ id }),
+    "site:player": playerMarkup(),
+    "site:speed": speedMarkup(),
+    "site:similar-modes": similarModes,
+    "site:export": exportPanel("", "100"),
+    "site:contributors": JSON.stringify(contributedBy()).replace(/</g, "\\u003c"),
+    "site:scripts": `<script>${FAMILY_SCRIPT}</script>\n    ${partsScript("")}`,
+    "site:book-links": inlineJson(book.links),
+    "site:archived": inlineJson(archived),
+    "site:book-data": inlineJson({ cells: book.cells, families: book.families, counts: book.counts }),
+    "site:samurai-data": inlineJson(samuraiData),
+  };
+
+  return readFileSync("demo/index.html", "utf8").replace(/<!--((?:family|frame|site):[a-z-]+)-->/g, (_mark, key) => {
+    if (!(key in values)) throw new Error(`demo/index.html asks for ${key}, which scripts/site.mjs does not make`);
+    return values[key];
+  });
+};
 
 // The Coverage page: every named crest of the crest books, each ours (a drawing, linked to the catalogue) or still to draw (a dashed
 // placeholder). Its list is the page's own JSON, with short keys: j ja, r reading, o romaji, e en, c chapter, f family, fe family in
@@ -385,7 +291,7 @@ const coveragePage = (list) => {
   </head>
   <body>
     <main>
-      ${siteHeader({ id, page: "coverage", base: "../" })}
+      ${framedHeader("coverage", "../")}
       <section class="fam-panels" aria-labelledby="cov-title">
         <div class="fam-panel">
           <h2 id="cov-title" data-say="cov_title"></h2>
@@ -410,6 +316,7 @@ const coveragePage = (list) => {
         </div>
       </section>
       ${familyUnreviewed({ id })}
+      ${frameCredits()}
       ${familyFooter({ id })}
     </main>
     <script type="application/json" id="coverage-data">${data}</script>
@@ -450,7 +357,7 @@ const searchPage = `<!doctype html>
   </head>
   <body>
     <main>
-      ${siteHeader({ id, page: "search", base: "" })}
+      ${framedHeader("search", "")}
       <section class="fam-panel search-page" aria-labelledby="search-title">
         <h2 id="search-title" data-say="search"></h2>
         <p class="search-intro" data-say="search_intro"></p>
@@ -466,6 +373,7 @@ const searchPage = `<!doctype html>
         <div id="search-results" data-testid="search-results"></div>
       </section>
       ${familyUnreviewed({ id })}
+      ${frameCredits()}
       ${familyFooter({ id })}
     </main>
     <script>${FAMILY_SCRIPT}</script>
@@ -500,7 +408,7 @@ const buildPage = () => {
   </head>
   <body>
     <main>
-      ${siteHeader({ id, page: "build", base: "../" })}
+      ${framedHeader("build", "../")}
       <section class="fam-panels" aria-labelledby="bld-title">
         <div class="fam-panel">
           <h2 id="bld-title" data-say="bld_title"></h2>
@@ -540,6 +448,7 @@ const buildPage = () => {
         </div>
       </section>
       ${familyUnreviewed({ id })}
+      ${frameCredits()}
       ${familyFooter({ id })}
     </main>
     <script>${FAMILY_SCRIPT}</script>
@@ -574,7 +483,7 @@ await build({
     __LATEST_JAPANESE__: JSON.stringify(latestJapanese),
   },
 });
-// The shared detail view, from the installed kazoku-ui (KAZOKU_UI_DIST names another build): only the files it imports are copied.
+// The shared detail view and embed panel, from the installed kazoku-ui (KAZOKU_UI_DIST names another build): only the files it imports are copied.
 const kazokuDist = process.env.KAZOKU_UI_DIST ?? "node_modules/@johnmorrisdotca/kazoku-ui/dist";
 const kazokuFiles = new Set();
 const collectKazoku = (file) => {
@@ -582,7 +491,7 @@ const collectKazoku = (file) => {
   kazokuFiles.add(file);
   for (const [, , , target] of readFileSync(join(kazokuDist, file), "utf8").matchAll(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js)\2/g)) collectKazoku(join(file, "..", target).replaceAll("\\", "/"));
 };
-collectKazoku("detail-view/define.js");
+for (const entry of ["detail-view/define.js", "embed-panel/define.js", "embed-panel/index.js"]) collectKazoku(entry);
 for (const file of kazokuFiles) {
   mkdirSync(join("site/kazoku-ui", file, ".."), { recursive: true });
   cpSync(join(kazokuDist, file), join("site/kazoku-ui", file));
@@ -602,17 +511,6 @@ mkdirSync("site/build", { recursive: true });
 writeFileSync("site/build/index.html", buildPage());
 mkdirSync("site/samurai", { recursive: true });
 writeFileSync("site/samurai/index.html", redirectTab("samurai", `${WORDS.en.pageSamurai} · ${WORDS.ja.pageSamurai}`));
-// The API reference, made from the source: every export of every entry point, and a word on the crests' own entries.
-const api = apiBody();
-api.html = `<section class="api-entry" id="crests-"><h2><code>@johnmorrisdotca/kamon-crests/crests/&lt;id&gt;</code></h2>
-        <p>One module for each of the ${MANIFEST.length} crests, named by its id: <code>/crests/mitsuba-aoi</code>, <code>/crests/janome</code>. Each exports the crest's SVG string as its default export and as <code>svg</code>. The same SVG is a file at <code>@johnmorrisdotca/kamon-crests/svg/&lt;id&gt;.svg</code>, every crest's record is in <code>@johnmorrisdotca/kamon-crests/manifest.json</code>, and each crest's revisions are in <code>@johnmorrisdotca/kamon-crests/revisions.json</code>. <code>/steps/&lt;id&gt;</code> is the crest's construction, loaded only when it is drawn step by step.</p>
-        <pre>import aoi from "@johnmorrisdotca/kamon-crests/crests/mitsuba-aoi";
-import construction from "@johnmorrisdotca/kamon-crests/steps/mitsuba-aoi";</pre>
-      </section>\n${api.html}`;
-writeFileSync("site/api.css", API_CSS);
-// The reference page says the pages' names and the Menu's words as the demo does.
-const apiWords = Object.fromEntries(["en", "ja"].map((lang) => [lang, { ...API_WORDS[lang], ...Object.fromEntries(NAV_KEYS.map((key) => [key, WORDS[lang][key]])) }]));
-writeFileSync("site/api.html", apiPage({ id, name: "Kamon Crests", icon: ICON, api, header: siteHeader({ id, page: "api", base: "" }), head: '<link rel="stylesheet" href="accessibility.css" />', words: apiWords }));
 // GitHub Pages lets a browser keep a file for ten minutes, so the page of a new build could run the script of the last one. Every
 // local script and stylesheet address says which build it is from, in the pages and in each module's own imports (every import
 // of a module the same, or it would be loaded twice): the commit on Pages, the version in a build made by hand.
@@ -621,14 +519,14 @@ for (const name of readdirSync("site", { recursive: true })) {
   const file = join("site", name);
   if (name.endsWith(".js")) {
     const isDemo = Object.hasOwn(entryPoints, name.slice(0, -3));
-    const source = readFileSync(file, "utf8").replace(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js|@johnmorrisdotca\/kazoku-ui\/detail-view\/define)\2/g, (_match, prefix, quote, target) => {
+    const source = readFileSync(file, "utf8").replace(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js|@johnmorrisdotca\/kazoku-ui\/[a-z-]+(?:\/define)?)\2/g, (_match, prefix, quote, target) => {
       let address = target;
       if (isDemo) {
         if (target === "../src/white-order.js") address = "./white-order.js";
         else if (target.startsWith("../src/")) address = target.replace("../src/", "./dist/");
         else if (target === "../scripts/construct/path-writer.js") address = "./path-writer.js";
         else if (target === "../scripts/demo-words.js") address = "./words.js";
-        else if (target === "@johnmorrisdotca/kazoku-ui/detail-view/define") address = "./kazoku-ui/detail-view/define.js";
+        else if (target.startsWith("@johnmorrisdotca/kazoku-ui/")) address = `./kazoku-ui/${target.split("/")[2]}/${target.split("/")[3] ?? "index"}.js`;
       }
       return `${prefix}${quote}${address}?v=${stamp}${quote}`;
     });

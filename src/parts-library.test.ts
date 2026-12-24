@@ -2,6 +2,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { beforeAll, describe, expect, it } from "vitest";
 
 import { Builder } from "../scripts/construct/builder.ts";
+import { Path } from "../scripts/construct/geo.ts";
 import { make } from "../scripts/construct/make.ts";
 import { ALL } from "../scripts/crests/index.ts";
 import { berry } from "../scripts/crests/library/berry.ts";
@@ -64,6 +65,15 @@ describe("the geometric parts library", () => {
     expect(layered.shapes[0].d.match(/[mM]/g)).toHaveLength(2);
     expect(layered.shapes[1].d).toBe(whole.shapes[0].d);
     expect(layered.guides.every(({ d }) => !/NaN|Infinity/.test(d))).toBe(true);
+  });
+
+  it("strikes no circle for an arc that has shrunk to a point", () => {
+    const [whole, shrunk] = [new Builder(), new Builder()];
+    const drop = (): Path => new Path().M([90, 90]).L([110, 90]);
+    whole.fill("berry", drop().A(10, 0, 1, [90, 90]).Z());
+    shrunk.fill("berry", drop().A(.57, 0, 1, [110, 90]).A(10, 0, 1, [90, 90]).Z());
+
+    expect(shrunk.guides).toEqual(whole.guides);
   });
 
   it("holds the paper width when a leaf or berry changes size", () => {

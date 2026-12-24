@@ -1,6 +1,6 @@
 ---
 title: Troubleshooting
-section: how-to
+section: troubleshooting
 order: 9
 description: A crest that is black, missing, or not moving.
 ---

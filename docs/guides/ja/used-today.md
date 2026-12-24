@@ -1,6 +1,6 @@
 ---
 title: 現在の使用
-section: concept
+section: explanation
 order: 6
 description: 家紋を今使っている者を、出典付きの事実として示します。
 ---

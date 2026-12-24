@@ -1,6 +1,6 @@
 ---
 title: Parts and search
-section: concept
+section: explanation
 order: 3
 description: A crest's frame, motif, count and arrangement are data, so a page can search them.
 ---

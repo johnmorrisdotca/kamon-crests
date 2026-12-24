@@ -1,6 +1,6 @@
 ---
 title: The element
-section: reference
+section: how-to
 order: 5
 description: <kamon-crest>, its attributes, its animation, and its events.
 ---
@@ -40,8 +40,10 @@ Every attribute is also a property, and `play()` draws the construction again an
 
 ## Pause, play and step
 
-```ts
-const crest = document.querySelector("kamon-crest");
+```ts no-run
+import "@johnmorrisdotca/kamon-crests/element/define";
+
+const crest = document.querySelector("kamon-crest")!;
 crest.pause();          // hold the animation where it is
 await crest.play();     // go on from there (or, when it is not held, draw it again from the start)
 await crest.step(3);    // hold the drawing with steps 0 to 3 done; -1 is the empty page
@@ -56,7 +58,7 @@ Keys, when the element has focus: Space holds the drawing or lets it go on, the 
 
 ## One part alone
 
-```ts
+```ts no-check
 await crest.isolate("frame");                    // the ring at full strength, the rest faint, its two circles shown
 await crest.isolate("hollyhock");                // a motif by its id, with every guide struck for it
 await crest.isolate("hollyhock", "count");       // one leaf of the three; the next step turns it to its other places

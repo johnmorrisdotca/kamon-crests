@@ -15,7 +15,7 @@ npm install @johnmorrisdotca/kamon-crests
 
 ## 家紋を一つ読み込む
 
-```ts
+```ts no-run
 import aoi from "@johnmorrisdotca/kamon-crests/crests/mitsuba-aoi";
 
 document.querySelector("#crest")!.innerHTML = aoi;

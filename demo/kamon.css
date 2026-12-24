@@ -1,7 +1,7 @@
 /* Kamon Crests' own look, after family.css: the filters, the grid of crests, the glossary and the construction panel. */
 /* A quick second tap on a phone presses again; it does not zoom the page (pinch still zooms). */
 html { touch-action: manipulation; }
-:root { --intro-room: 14rem; --intro-room-wide: 7rem; --tile: 150px; }
+:root { --tile: 150px; }
 @media (max-width: 520px) { :root { --tile: 128px; } }
 
 .fam-tabs { margin: 0 0 12px; gap: 4px; }
@@ -19,7 +19,7 @@ html { touch-action: manipulation; }
 .choices .n { margin-left: 6px; color: var(--muted); font-weight: 400; }
 .choices button[aria-pressed="true"] .n { color: inherit; opacity: .7; }
 /* The search stays in view, with one fold for the choices. */
-.demo-main { --intro-room: 0; --intro-room-wide: 0; --tile: 128px; }
+.demo-main { --tile: 128px; }
 .demo-tabs { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
 .demo-tabs button { overflow-wrap: anywhere; }
 .demo-main .fam-panel > h2 { font-size: 1.2rem; }
@@ -154,8 +154,9 @@ kazoku-detail-view { --_full: min(100vw, 43dvh); }
 .users { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: .9rem; }
 .users li { display: grid; gap: 4px; }
 .users p { margin: 0; line-height: 1.45; }
-.embed { display: grid; gap: 6px; }
-.embed code { display: block; padding: 6px 8px; border-radius: 8px; background: color-mix(in srgb, var(--ink) 6%, transparent); overflow-x: auto; white-space: pre; font-size: .8rem; }
+.embed-options { display: grid; gap: 8px; }
+.embed-languages { flex-wrap: wrap; }
+kazoku-embed-panel kamon-crest[controls] { width: 100%; }
 .downloads { margin-top: 8px; gap: 10px; }
 .export-panel { display: grid; gap: 10px; margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--rule); }
 .export-panel h3, .export-status { margin: 0; }

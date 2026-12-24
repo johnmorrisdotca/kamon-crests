@@ -10,19 +10,16 @@ export const PAGES = [
   { page: "search", at: "search.html", say: "search" },
   { page: "build", at: "build/", say: "pageBuild" },
   { page: "coverage", at: "coverage/", say: "pageCoverage" },
-  { page: "docs", href: `${REPO}/tree/main/docs/guides`, say: "pageDocs", group: "resources" },
+  { page: "docs", at: "docs/", say: "pageDocs", group: "resources" },
   { page: "api", at: "api.html", say: "pageApi", group: "resources" },
   { page: "help", href: `${REPO}/blob/main/docs/guides/draw-a-crest.md`, say: "pageHelp", group: "resources" },
 ];
-
-/** The words the pages' links and the Menu say, which every page's word table has. */
-export const NAV_KEYS = PAGES.map((one) => one.say);
 
 const hrefOf = (one, base) => one.href ?? (one.at === "" ? (base === "" ? "./" : base) : `${base}${one.at}`);
 
 /**
  * The header of a page. `page` is which page this is (one of `PAGES`); `base` is the way back to the site's root from there: "" on the
- * front page and the API page, "../" on the pages in folders.
+ * front and search pages, "../" on the pages in folders.
  */
 export function siteHeader({ id, page, base }) {
   if (!PAGES.some((one) => one.page === page)) throw new Error(`site-header: no page called ${page}`);

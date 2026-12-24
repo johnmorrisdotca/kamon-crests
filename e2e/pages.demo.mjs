@@ -10,11 +10,12 @@ const pages = [
   { name: "search", url: "/search.html?lang=en&q=paulownia", ready: "#search-results [data-group='crests'] .search-tile", screenshot: true },
   { name: "build", url: "/build/?lang=en", ready: "#bld-pic svg", screenshot: true },
   { name: "coverage", url: "/coverage/?lang=en&ch=animals&tier=1", ready: "main[data-ready='true']" },
-  { name: "API", url: "/api.html?lang=en", ready: ".api-contents" },
+  { name: "API", url: "/api.html", ready: ".api-entry" },
 ];
 
 for (const { name, url, ready, screenshot, mask } of pages) {
   test(`${name} passes the accessibility scan`, async ({ page }) => {
+    test.slow(name === "catalogue", "It checks the tile of every crest.");
     await page.goto(url);
     await expect(page.locator(ready).first()).toBeVisible();
     const { violations } = await new AxeBuilder({ page }).analyze();

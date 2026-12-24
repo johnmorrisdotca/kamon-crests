@@ -1,6 +1,6 @@
 ---
 title: 部品と検索
-section: concept
+section: explanation
 order: 3
 description: 家紋の枠・図柄・数・配置はデータなので、ページで検索できます。
 ---

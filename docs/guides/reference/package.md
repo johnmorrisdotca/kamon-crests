@@ -94,34 +94,9 @@ match tag labels and search words in either language, after exact crest names.
 
 ## Versions / バージョン
 
-From 1.0.0 the package follows [semantic versioning](https://semver.org/):
+The version rules are in [Upgrading and versions](../upgrading.md).
 
-1.0.0 以降は[セマンティックバージョニング](https://semver.org/)に従います。
-
-| Version / バージョン | What changes in it / 変更内容 |
-| --- | --- |
-| Patch (1.0.**1**) | Fixes that do not change any drawing.<br>図を変えない修正です。 |
-| Minor (1.**1**.0) | New crests, crests redrawn, and new options. A redrawn crest is always named in the [changelog](../../../CHANGELOG.md) and its `revision` goes up in `revisions.json`.<br>家紋の追加、描き直し、設定の追加です。描き直した家紋は必ず[変更履歴](../../../CHANGELOG.md)に載せ、`revisions.json` の `revision` を上げます。 |
-| Major (**2**.0.0) | Removing a crest id or an export, or a breaking change to the API.<br>家紋 ID やエクスポートの削除、または互換性が失われる API の変更です。 |
-
-A crest id is a promise: it is never removed, and never renamed so that it stops working. If a crest is renamed, the old id loads the same crest and `RENAMED_IDS` (in `/manifest`) lists it.
-
-家紋の ID は使い続けられます。ID を削除したり、名前を変えて使えなくしたりはしません。名前を変えたときも、以前の ID で同じ家紋を読み込めます。`/manifest` の `RENAMED_IDS` に以前の ID を載せています。
-
-Each crest has a `revision` (1, 2, 3 and on) and `revisedIn`, the version where its current drawing first shipped. Both are on the crest's record, and `@johnmorrisdotca/kamon-crests/revisions.json` holds the whole history:
-
-家紋ごとに `revision`（1、2、3と増える改訂番号）と `revisedIn`（現在の図が初めて入ったバージョン）があります。どちらも家紋のレコードに入り、`@johnmorrisdotca/kamon-crests/revisions.json` にはすべての履歴があります。
-
-```ts
-import { manifest } from "@johnmorrisdotca/kamon-crests/manifest";
-
-const record = manifest("janome");
-console.log(record?.revision, record?.revisedIn); // 1 "0.1.0"
-```
-
-If your pages need a crest to look exactly as it does today, pin an exact version (`"@johnmorrisdotca/kamon-crests": "1.0.0"`, or `kamon-crests@1.0.0` in a CDN address) rather than a range or `@1`. Old versions stay on npm and on the CDN. The package does not keep old drawings inside itself.
-
-ページ上の家紋を今とまったく同じ姿で表示し続けたい場合は、範囲や `@1` で指定する代わりに、バージョンを固定してください（`"@johnmorrisdotca/kamon-crests": "1.0.0"`、CDN のアドレスでは `kamon-crests@1.0.0`）。以前のバージョンは npm と CDN に残ります。パッケージ自体には以前の図は入っていません。
+バージョンの決まりは、[更新とバージョン](../ja/upgrading.md)にまとめています。
 
 ## Theming / 色と背景
 

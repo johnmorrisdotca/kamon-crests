@@ -8,6 +8,8 @@
       "!!src/steps",
       "!!src/data",
       "!!docs/parts-library",
+      "!scripts/check-standard.mjs",
+      "!demo/index.html",
       "!docs/catalogue.md",
       "!docs/coverage.md",
       "!docs/provenance.md",
@@ -31,6 +33,10 @@
     {
       "includes": ["demo/**/*.ts"],
       "javascript": { "globals": ["familyHelp", "familyLanguage"] }
+    },
+    {
+      "includes": ["examples/**/*.svelte", "examples/**/*.vue"],
+      "linter": { "rules": { "correctness": { "noUnusedVariables": "off", "noUnusedImports": "off" } } }
     }
   ]
 }
