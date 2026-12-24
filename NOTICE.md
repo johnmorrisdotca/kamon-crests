@@ -1105,6 +1105,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 子持ち菱 (`komochi-bishi`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), right page, first row, first column from the right (子持いし). Read 2026-12-24. / 2026年12月24日に42コマ右頁、一段目、右から一列目「子持いし」を確認しました。
 - 寄せ角 (`yose-kaku`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), right page, first row, second column from the right (よせ角). Read 2026-12-24. / 2026年12月24日に23コマ右頁、一段目、右から二列目「よせ角」を確認しました。
 - 石持ち井 (`kokumochi-i`) was measured from [frame 7](https://dl.ndl.go.jp/pid/780551/1/7), right page, first row, third column from the right (こく持井). Read 2026-12-24. / 2026年12月24日に7コマ右頁、一段目、右から三列目「こく持井」を確認しました。
+- 糸輪に割り四つ目 (`itowa-ni-wari-yotsume`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), right page, first row, first column from the right (糸わ割四ツ目). Read 2026-12-24. / 2026年12月24日に24コマ右頁、一段目、右から一列目「糸わ割四ツ目」を確認しました。
 
 ## Names, readings and houses
 

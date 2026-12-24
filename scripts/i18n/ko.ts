@@ -1450,6 +1450,7 @@ export default {
     "komochi-bishi": "어미와 새끼 마름모",
     "yose-kaku": "모아 붙인 네모",
     "kokumochi-i": "검은 원 위의 우물 틀",
+    "itowa-ni-wari-yotsume": "실 고리 안의 갈라진 네 눈",
   },
   families: {
     "hagoita": "하고이타",

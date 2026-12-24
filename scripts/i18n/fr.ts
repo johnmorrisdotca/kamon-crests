@@ -1450,6 +1450,7 @@ export default {
     "komochi-bishi": "Losange parent et losange enfant",
     "yose-kaku": "Carrés rassemblés",
     "kokumochi-i": "Cadre de puits sur disque noir",
+    "itowa-ni-wari-yotsume": "Quatre yeux fendus dans un anneau filiforme",
   },
   families: {
     "hagoita": "Raquette de volant",

@@ -1450,6 +1450,7 @@ export default {
     "komochi-bishi": "子母菱形",
     "yose-kaku": "聚合的方形",
     "kokumochi-i": "黑圆底上的井字框",
+    "itowa-ni-wari-yotsume": "极细圈内分割的四眼",
   },
   families: {
     "hagoita": "羽子板",

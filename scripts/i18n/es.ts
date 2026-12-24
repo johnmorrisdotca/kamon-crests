@@ -1450,6 +1450,7 @@ export default {
     "komochi-bishi": "Rombo con rombo interior",
     "yose-kaku": "Cuadrados reunidos",
     "kokumochi-i": "Marco de pozo sobre disco negro",
+    "itowa-ni-wari-yotsume": "Cuatro ojos divididos en un aro de hilo",
   },
   families: {
     "hagoita": "Pala de volante",

@@ -1450,6 +1450,7 @@ export default {
     "komochi-bishi": "Elternraute mit Kindraute",
     "yose-kaku": "Zusammengestellte Quadrate",
     "kokumochi-i": "Brunnenrahmen auf schwarzer Scheibe",
+    "itowa-ni-wari-yotsume": "Vier gespaltene Knotenaugen im Fadenring",
   },
   families: {
     "hagoita": "Federballschläger",
