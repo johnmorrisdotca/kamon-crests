@@ -15,13 +15,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `shiho-tsuru-hanabishi` name | Vierseitige Blütenraute mit Ranken | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
 | `tsuru-hanabishi` name | Blütenraute mit Ranken | 蔓花菱 (つるはなびし) | Vine flower lozenge |
 | `ura-hanabishi` name | Rückseitige Blütenraute | 裏花菱 (うらはなびし) | Reverse flower lozenge |
-| `warabi-hanabishi` name | Blumenraute mit Adlerfarn | 蕨花菱 (わらびはなびし) | Bracken flower lozenge |
+| `warabi-hanabishi` name | Blütenraute mit Adlerfarn | 蕨花菱 (わらびはなびし) | Bracken flower lozenge |
 | `yotsume-hanabishi` name | Blütenraute mit vier Augen | 四つ目花菱 (よつめはなびし) | Four-eye flower lozenge |
 | `chu-kage-hanabishi-kuzushi` name | Frei gezeichnete Blütenraute in mittlerer Umrissform | 中陰花菱崩し (ちゅうかげはなびしくずし) | Freely drawn flower lozenge in medium shadow |
 | `futokage-hanabishi` name | Blütenraute in breiter Umrissform | 太陰花菱 (ふとかげはなびし) | Flower lozenge in broad shadow outline |
 | `mitsu-hanabishi` name | Drei Blütenrauten | 三つ花菱 (みつはなびし) | Three flower lozenges |
 | `mitsu-wari-hanabishi` name | Dreifach geteilte Blütenraute | 三つ割り花菱 (みつわりはなびし) | Three-part flower lozenge |
-| `mitsu-wari-warabi-hanabishi` name | Dreigeteilte Blumenraute mit Adlerfarn | 三つ割り蕨花菱 (みつわりわらびはなびし) | Three-part bracken flower lozenge |
+| `mitsu-wari-warabi-hanabishi` name | Dreigeteilte Blütenraute mit Adlerfarn | 三つ割り蕨花菱 (みつわりわらびはなびし) | Three-part bracken flower lozenge |
 | `mitsu-yose-hanabishi` name | Drei zusammengestellte Blütenrauten | 三つ寄せ花菱 (みつよせはなびし) | Three gathered flower lozenges |
 | `sumi-tate-wari-yotsu-hanabishi` name | Vier geteilte Blütenrauten, über Eck gestellt | 隅立て割り四花菱 (すみたてわりよつはなびし) | Corner-up four split flower lozenges |
 | `hanabishi-fusen-ryo` name | Blütenraute mit schwebender Bordüre | 花菱浮線綾 (はなびしふせんりょう) | Flower lozenge with a floating figured border |

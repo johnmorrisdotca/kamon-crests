@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"One member crosses its mirror. A ring with a narrow mouth makes the jaw, and a round eye sits beside it. Two straight legs taper to rounded ends, either side of a long slot with a round crown. Where the parts cross, a white line parts the front from the back, and the rear member's two legs show through the front one's slot.","ja":"片方の形を、左右を入れ替えた同じ形と交差させます。口の開いた輪がはさむ口になり、そのそばに丸い穴をあけます。二本のまっすぐな脚は先へ細まり、先は丸く、間に頭の丸い長いすき間があります。交わるところで手前と後ろを白く分け、手前のすき間から奥の二本の脚をのぞかせます。"};
+const description: { en: string; ja: string } = {"en":"One member crosses its mirror. A ring with a narrow mouth makes the jaw, and a round eye sits beside it. Two straight legs taper to rounded ends, either side of a long slot with a round crown. Where the parts cross, a white line parts the front from the back, and the rear member's two legs show through the front one's slot.","ja":"片方の形を、左右を入れ替えた同じ形と交差させます。口の狭い輪がはさみ口になり、そのそばに丸い穴をあけます。二本のまっすぐな脚は先へ細まり、先は丸く、間に頭の丸い長いすき間があります。交わるところで手前と後ろを白く分け、手前のすき間から奥の二本の脚をのぞかせます。"};
 
 export default construction;
 export { construction, description };

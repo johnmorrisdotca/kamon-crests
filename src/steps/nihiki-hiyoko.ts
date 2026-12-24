@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"The left chick holds its neck upright and lifts one foot. The right chick stretches its neck, showing a small tuft on its head and an open tail. The print also gives the left chick a head tuft, which is not drawn. Each wing has bands and feather divisions measured separately from its part of the cell.","ja":"左のひよこは首を立てて片足を上げます。右のひよこは首を伸ばし、頭の小さな毛と開いた尾を見せます。左のひよこにも紋帳では頭の毛がありますが、描いていません。翼の横筋と羽の分かれ目は、左右それぞれについて別々に測りました。"};
+const description: { en: string; ja: string } = {"en":"The left chick holds its neck upright and lifts one foot. The right chick stretches its neck, showing a small tuft on its head and an open tail. The print also gives the left chick a head tuft, which is not drawn. Each wing has bands and feather divisions measured separately from its part of the cell.","ja":"左のひよこは首を立てて片足を上げます。右のひよこは首を伸ばし、頭の小さな毛と開いた尾を見せます。左のひよこにも紋帳では頭の毛がありますが、描いていません。翼の横筋と羽の分かれ目は、左右別々に測りました。"};
 
 export default construction;
 export { construction, description };

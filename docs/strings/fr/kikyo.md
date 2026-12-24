@@ -9,7 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kikyo` name | Platycodon | 桔梗 (ききょう) | Bellflower |
 | `kikyo-eda-maru` name | Rameau de platycodon en rond | 桔梗枝丸 (ききょうえだまる) | Balloon flower branch round |
 | `yokomi-hana-kikyo` name | Platycodon vu de côté | 横見花桔梗 (よこみはなききょう) | Balloon flower seen from the side |
-| `mitsu-yose-yokomi-kikyo` name | Trois campanules réunies vues de profil | 三つ寄せ横見桔梗 (みつよせよこみききょう) | Three gathered bellflowers seen from the side |
+| `mitsu-yose-yokomi-kikyo` name | Trois platycodons réunis, vus de côté | 三つ寄せ横見桔梗 (みつよせよこみききょう) | Three gathered bellflowers seen from the side |
 | `chukage-ura-kikyo` name | Platycodon de revers en contour moyen | 中陰裏桔梗 (ちゅうかげうらききょう) | Outlined reverse bellflower |
 | `hinata-ura-kikyo` name | Platycodon vu de dos, forme pleine | 日向裏桔梗 (ひなたうらききょう) | Balloon flower from behind, solid form |
 | `itsutsu-kikyo-gumi` name | Cinq pétales de platycodon imbriqués | 五つ桔梗組み (いつつききょうぐみ) | Five interlocking bellflower petals |

@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Two bent harness leaves cross above the low curled feet. The front one keeps its radiating stamens.","ja":"曲がった二枚の杏葉が、低い足の上で交わります。手前の葉には放射状のしべを残します。"};
+const description: { en: string; ja: string } = {"en":"Two bent harness leaves cross above the low curled feet. The front one keeps its radiating stamens.","ja":"曲がった二枚の杏葉が、低い巻いた足の上で交わります。手前の葉には放射状のしべを残します。"};
 
 export default construction;
 export { construction, description };

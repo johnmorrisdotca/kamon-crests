@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"A single harness leaf stands inside a ring. Pointed rear lobes rise around a short curl. The two front parts fan from a chalice-shaped base, which curves down to a short foot.","ja":"輪の中に、杏葉を一つ立てます。短い巻きのまわりに、先のとがった奥の葉が立ちます。手前の二枚は杯のような形から広がり、下には短い曲がった足を置きます。"};
+const description: { en: string; ja: string } = {"en":"A single harness leaf stands inside a ring. Pointed rear lobes rise around a short curl. The two front parts fan from a chalice-shaped base, which curves down to a short foot.","ja":"輪の中に、杏葉を一つ立てます。短い巻きのまわりに、先のとがった奥の部分が立ちます。手前の二つの部分は杯のような形から広がり、下には短い曲がった足を置きます。"};
 
 export default construction;
 export { construction, description };

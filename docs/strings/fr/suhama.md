@@ -10,5 +10,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-suhama` name | Plateau en banc de sable en forme de fleur | 花州浜 (はなすはま) | Flower sandbar tray |
 | `hanagata-suhama` name | Plateau en banc de sable en forme de fleur | 花形州浜 (はながたすはま) | Flower-shaped sandbar tray |
 | `oboro-suhama` name | Plateau en banc de sable adouci | 朧洲浜 (おぼろすはま) | Soft sandbar tray |
-| `tsuru-suhama` name | Banc de sable en vrille | 蔓州浜 (つるすはま) | Vine sandbar |
+| `tsuru-suhama` name | Banc de sable à vrilles | 蔓州浜 (つるすはま) | Vine sandbar |
 | `maru-ni-suhama` name | Plateau en banc de sable dans un cercle | 丸に州浜 (まるにすはま) | Sandbar tray in a circle |

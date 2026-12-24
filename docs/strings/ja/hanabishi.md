@@ -56,7 +56,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ura-hanabishi` construction | 四方花菱の花びらの奥に小さな花びらを並べ、手前の花びらの間からのぞかせます。 | The front four-way flower stands over a rear scalloped row that shows between its petals. |
 | `ura-hanabishi` source, place | 左頁、四段目、右から四列目「うら花びし」 | left page, fourth row, fourth column from the right: うら花びし |
 | `warabi-hanabishi` name | 蕨花菱 (わらびはなびし) | Bracken flower lozenge |
-| `warabi-hanabishi` construction | 丸い花心に横の二枚の花びらと縦の二つの蕨の巻きを合わせます。巻きの先では二本とも内へ巻きます。 | Two opposed flower petals and two open curls of bracken meet at a round heart. Both arms of each curl turn in at the tip. |
+| `warabi-hanabishi` construction | 丸い花心に横の二枚の花びらと縦の二つの蕨の巻きを合わせます。どちらの巻きも、二本の先が内へ丸まります。 | Two opposed flower petals and two open curls of bracken meet at a round heart. Both arms of each curl turn in at the tip. |
 | `warabi-hanabishi` source, place | 左頁、四段目、右から三列目「わらび花ひし」 | left page, fourth row, third column from the right: わらび花ひし |
 | `yotsume-hanabishi` name | 四つ目花菱 (よつめはなびし) | Four-eye flower lozenge |
 | `yotsume-hanabishi` construction | 細い斜めの十字をはさんで、とがった花びらを四枚置きます。それぞれの中の小さな白い目は、中心へ向かって細くなります。 | Four pointed petals meet around a narrow diagonal cross. A small white eye narrows toward the centre inside each petal. |
@@ -74,7 +74,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-wari-hanabishi` construction | 細い丸い縁から広い花弁を三枚、内向きに置きます。花弁の両側には丸い張り出しがあり、中央には三方に分かれる空きが残ります。 | Three broad petals grow inward from a thin circular edge. Each has two scalloped shoulders, and the three groups leave a branched opening at the centre. |
 | `mitsu-wari-hanabishi` source, place | 右頁、二段目、右から一列目「三ッ割花びし」 | right page, second row, first column from the right: 三ッ割花びし |
 | `mitsu-wari-warabi-hanabishi` name | 三つ割り蕨花菱 (みつわりわらびはなびし) | Three-part bracken flower lozenge |
-| `mitsu-wari-warabi-hanabishi` construction | 細い輪から三枚の花弁が内を向きます。花弁の間では空きのある蕨の巻きが輪につながります。 | Three petals face inward from a thin round rim. An open curl of bracken joins the rim between each pair of petals. |
+| `mitsu-wari-warabi-hanabishi` construction | 細い輪から三枚の花弁が内を向きます。花弁の間では先の開いた蕨の巻きが輪につながります。 | Three petals face inward from a thin round rim. An open curl of bracken joins the rim between each pair of petals. |
 | `mitsu-wari-warabi-hanabishi` source, place | 左頁、一段目、右から四列目「三ツわりわらび花びし」 | left page, first row, fourth column from the right: 三ツわりわらび花びし |
 | `mitsu-yose-hanabishi` name | 三つ寄せ花菱 (みつよせはなびし) | Three gathered flower lozenges |
 | `mitsu-yose-hanabishi` construction | 丸い中心のまわりに扇形の花を三つ置きます。それぞれの花弁を細い線で分け、根元に先のとがった小さな萼を置きます。 | Three fans of petals share a round centre. Thin lines separate the petals of each fan, and a small pointed collar sits at its root. |

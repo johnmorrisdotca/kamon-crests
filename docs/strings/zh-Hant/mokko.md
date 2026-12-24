@@ -12,7 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kan-mokko` name | 環形木瓜 | 環木瓜 (かんもっこう) | Quince blossom of curled bands |
 | `kara-mokko` name | 唐木瓜 | 唐木瓜 (からもっこう) | Chinese quince blossom |
 | `ken-mokko` name | 帶劍的木瓜 | 剣木瓜 (けんもっこう) | Sword quince blossom |
-| `maru-ni-tama-mokko` name | 圓圈內的玉木瓜 | 丸に玉木瓜 (まるにたまもっこう) | Jewel quince blossom in a circle |
+| `maru-ni-tama-mokko` name | 圓框內的玉木瓜 | 丸に玉木瓜 (まるにたまもっこう) | Jewel quince blossom in a circle |
 | `ka` name | 窠紋 | 窠 (か) | Melon-frame flower |
 | `mokko-ni-ume-bachi` name | 木瓜框內的梅缽 | 木瓜に梅鉢 (もっこうにうめばち) | Plum bowl in a lobed frame |
 | `oda-mokko` name | 織田木瓜 | 織田木瓜 (おだもっこう) | Oda quince |

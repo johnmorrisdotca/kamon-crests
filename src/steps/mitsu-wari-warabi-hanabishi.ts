@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Three petals face inward from a thin round rim. An open curl of bracken joins the rim between each pair of petals.","ja":"細い輪から三枚の花弁が内を向きます。花弁の間では空きのある蕨の巻きが輪につながります。"};
+const description: { en: string; ja: string } = {"en":"Three petals face inward from a thin round rim. An open curl of bracken joins the rim between each pair of petals.","ja":"細い輪から三枚の花弁が内を向きます。花弁の間では先の開いた蕨の巻きが輪につながります。"};
 
 export default construction;
 export { construction, description };

@@ -21,7 +21,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futokage-hanabishi` name | Rombo floral en contorno ancho | 太陰花菱 (ふとかげはなびし) | Flower lozenge in broad shadow outline |
 | `mitsu-hanabishi` name | Tres rombos florales | 三つ花菱 (みつはなびし) | Three flower lozenges |
 | `mitsu-wari-hanabishi` name | Rombo floral dividido en tres partes | 三つ割り花菱 (みつわりはなびし) | Three-part flower lozenge |
-| `mitsu-wari-warabi-hanabishi` name | Rombo floral de helecho en tres partes | 三つ割り蕨花菱 (みつわりわらびはなびし) | Three-part bracken flower lozenge |
+| `mitsu-wari-warabi-hanabishi` name | Rombo floral de helecho dividido en tres | 三つ割り蕨花菱 (みつわりわらびはなびし) | Three-part bracken flower lozenge |
 | `mitsu-yose-hanabishi` name | Tres rombos florales juntos | 三つ寄せ花菱 (みつよせはなびし) | Three gathered flower lozenges |
 | `sumi-tate-wari-yotsu-hanabishi` name | Cuatro rombos florales divididos con una esquina hacia arriba | 隅立て割り四花菱 (すみたてわりよつはなびし) | Corner-up four split flower lozenges |
 | `hanabishi-fusen-ryo` name | Rombo floral con borde de línea flotante | 花菱浮線綾 (はなびしふせんりょう) | Flower lozenge with a floating figured border |

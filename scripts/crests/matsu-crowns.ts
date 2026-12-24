@@ -64,7 +64,7 @@ export const mitsuWariKaramatsu = defineCrest({
   motifs: [{ motif: "pine", count: 3, arrangement: "radial" }],
   families: [],
   aliases: ["三ツわりから松"],
-  construction: { en: "Three dense fans of straight larch needles cover the round field. Three small white joints stand at the base of each fan.", ja: "密に並ぶまっすぐな唐松の葉の扇を三つ、丸い場に広げます。扇ごとの根元に白い小さな節を三つ残します。" },
+  construction: { en: "Three dense fans of straight larch needles cover the round field. Three small white joints stand at the base of each fan.", ja: "密に並ぶまっすぐな唐松の葉の扇を三つ、丸い面いっぱいに広げます。扇ごとの根元に白い小さな節を三つ残します。" },
   measured: "The labelled cell sets the crowded fan widths, the positions of their white joints and the three separate tips of the central opening. The fans repeat by exact third turns.",
   source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "left page, third row, fourth column from the right: 三ツわりから松", ja: "左頁、三段目、右から四列目「三ツわりから松」" }, read: "2026-11-27", measured: true },
   build: mitsuWariKuroMatsuBuild,
@@ -81,7 +81,7 @@ export const mitsuKaramatsu = defineCrest({
   aliases: ["三ツから松"],
   construction: {
     en: "Three oval larch sprays turn about the centre. Thirty ruled needles leave each round hub, which has three small paper eyes.",
-    ja: "三つの楕円形の唐松の葉を中心のまわりに配します。小さな白い目を三つ残した丸い根元から、三十本の葉を定規で伸ばします。",
+    ja: "唐松の葉の楕円形の束を三つ、中心のまわりに配します。小さな白い点を三つ残した丸い根元から、それぞれ三十本の葉を定規で引きます。",
   },
   measured: "The three hubs, oval spread of the needles and openings between the sprays were measured from the 1892 cell. The three sprays use exact turns of one layout.",
   source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "left page, second row, fourth column from the right: 三ツから松", ja: "左頁、二段目、右から四列目「三ツから松」" }, read: "2026-11-27", measured: true },

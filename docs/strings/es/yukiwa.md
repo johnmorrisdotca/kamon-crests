@@ -25,4 +25,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yamayuki-yukiwa` name | Aro de nieve de montaña | 山雪雪輪 (やまゆきゆきわ) | Mountain snow ring |
 | `fubuki-no-yukiwa` name | Aro de nieve de ventisca | 吹雪の雪輪 (ふぶきのゆきわ) | Blizzard snow ring |
 | `kokumochi-yukiwa` name | Aro de nieve sobre disco negro | 石持ち雪輪 (こくもちゆきわ) | Snow ring on a black disc |
-| `kumazasa-no-yukiwa` name | Anillo de nieve con bambú kumazasa | 熊笹の雪輪 (くまざさのゆきわ) | Bear bamboo-grass snow ring |
+| `kumazasa-no-yukiwa` name | Aro de nieve con bambú kumazasa | 熊笹の雪輪 (くまざさのゆきわ) | Bear bamboo-grass snow ring |

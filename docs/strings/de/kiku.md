@@ -25,7 +25,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hatsuki-kiku-bishi` name | Chrysanthemenraute mit Blättern | 葉付き菊菱 (はつききくびし) | Chrysanthemum lozenge with leaves |
 | `hatsuki-kyo-giku` name | Kyoto-Chrysantheme mit Blättern | 葉付き京菊 (はつききょうぎく) | Kyoto chrysanthemum with leaves |
 | `kaburo-yae-giku` name | Vielschichtige Chrysantheme mit hängenden Blütenblättern | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
-| `kiku-no-orieda` name | Abgebrochener Chrysanthemenzweig | 菊の折り枝 (きくのおりえだ) | Broken-off chrysanthemum branch |
+| `kiku-no-orieda` name | Chrysantheme auf abgebrochenem Zweig | 菊の折り枝 (きくのおりえだ) | Chrysanthemum on a broken-off branch |
 | `kiku-ori-eda` name | Abgebrochener Chrysanthemenzweig | 菊折り枝 (きくおりえだ) | Broken-off chrysanthemum branch |
 | `kyo-giku` name | Kyoto-Chrysantheme | 京菊 (きょうぎく) | Kyoto chrysanthemum |
 | `mitsuba-ura-hon-giku` name | Chrysantheme von hinten mit drei Blattzweigen | 三つ葉裏本菊 (みつばうらほんぎく) | Back-view chrysanthemum with three leaf sprays |

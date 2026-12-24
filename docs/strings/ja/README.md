@@ -427,7 +427,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | term `sparrow` | 雀 (すずめ) | Sparrow |
 | term `sparrow` about | 人のそばでくらす小さな鳥です。寒さにふくらんで翼を広げた姿は「福良雀」と書き、豊かさを願う意味があります。 | A small bird that lives near people; puffed up against the cold with its wings spread, it is a wish for plenty. |
 | term `chick` | ひよこ (ひよこ) | Chick |
-| term `chick` about | 生まれて間もない鳥の子です。 | A young bird, small and round. |
+| term `chick` about | 小さくて丸い、鳥のひなです。 | A young bird, small and round. |
 | term `plover` | 千鳥 (ちどり) | Plover |
 | term `plover` about | ふっくらと丸く、飛ぶ姿に描く、浜辺の小さな鳥です。波と組み合わせることが多く、名前は「千取り」に通じます。 | A small round shore bird, shown plump and in flight; it is drawn with waves, and its name sounds like a thousand catches. |
 | term `dove` | 鳩 (はと) | Dove |
@@ -541,7 +541,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | term `shuttlecock` | 羽根 (はね) | Shuttlecock |
 | term `shuttlecock` about | 羽の根元に小さな重りをつけた遊び道具です。 | A toy with a small weight at the foot of its feathered vane. |
 | term `battledore` | 羽子板 (はごいた) | Battledore |
-| term `battledore` about | 正月に羽根を打って遊ぶ、柄のある板です。 | The wooden bat used to strike a shuttlecock at New Year. |
+| term `battledore` about | 正月に羽根をついて遊ぶ、柄のある板です。 | The wooden bat used to strike a shuttlecock at New Year. |
 | term `thread-spool` | 糸巻 (いとまき) | Thread spool |
 | term `thread-spool` about | 糸を巻く道具です。枠の形だけで、または糸を巻いた姿で表します。 | A spool for winding thread, shown by its shaped frame or with the thread wound around it. |
 | term `sail` | 帆 (ほ) | Sail |

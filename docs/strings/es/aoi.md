@@ -14,7 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsuru-tsuba-ni-aoi` name | Malvarrosa en una guarda de zarcillos | 蔓鍔に葵 (つるつばにあおい) | Hollyhock in a sword guard of vines |
 | `hitotsu-tsuru-aoi` name | Una malvarrosa con tallo | 一つ蔓葵 (ひとつつるあおい) | One vining hollyhock |
 | `ura-hana-aoi` name | Flor de malvarrosa vista por detrás | 裏花葵 (うらはなあおい) | Hollyhock flower from behind |
-| `futaba-oikake-aoi` name | Dos hojas de malva que se persiguen | 二葉追い掛け葵 (ふたばおいかけあおい) | Two chasing hollyhock leaves |
+| `futaba-oikake-aoi` name | Dos hojas de malvarrosa que se persiguen | 二葉追い掛け葵 (ふたばおいかけあおい) | Two chasing hollyhock leaves |
 | `hanatsuki-itsutsu-aoi` name | Cinco hojas de malvarrosa con flores | 花付き五つ葵 (はなつきいつつあおい) | Five hollyhock leaves with flowers |
 | `aoi-guruma` name | Rueda de malvarrosa | 葵車 (あおいぐるま) | Hollyhock wheel |
 | `mutsu-aoi-guruma` name | Seis malvarrosas en rueda | 六つ葵車 (むつあおいぐるま) | Six hollyhocks in a wheel |

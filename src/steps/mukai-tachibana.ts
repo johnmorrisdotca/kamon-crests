@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Two fruits face each other across a small angular crossing. Long bowed leaves extend from their stems and taper at the sides.","ja":"二つの実が、小さな角張った交わりを挟んで向かい合います。茎から長い弧を描く葉が伸び、両側で細くなります。"};
+const description: { en: string; ja: string } = {"en":"Two fruits face each other across a small angular crossing. Long bowed leaves extend from their stems and taper at the sides.","ja":"二つの実が、枝が小さく角ばって交わる所を挟んで向かい合います。茎から長い弧を描く葉が伸び、両側で細くなります。"};
 
 export default construction;
 export { construction, description };

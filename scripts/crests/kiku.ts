@@ -522,7 +522,7 @@ export const kikuZuru = defineCrest({
 
 export const kikuNoOrieda = defineCrest({
   id: "kiku-no-orieda",
-  name: { en: "Broken-off chrysanthemum branch", ja: "菊の折り枝" },
+  name: { en: "Chrysanthemum on a broken-off branch", ja: "菊の折り枝" },
   reading: "きくのおりえだ",
   romaji: "kiku no orieda",
   frame: "none",

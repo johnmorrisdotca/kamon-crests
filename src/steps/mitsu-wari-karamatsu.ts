@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Three dense fans of straight larch needles cover the round field. Three small white joints stand at the base of each fan.","ja":"密に並ぶまっすぐな唐松の葉の扇を三つ、丸い場に広げます。扇ごとの根元に白い小さな節を三つ残します。"};
+const description: { en: string; ja: string } = {"en":"Three dense fans of straight larch needles cover the round field. Three small white joints stand at the base of each fan.","ja":"密に並ぶまっすぐな唐松の葉の扇を三つ、丸い面いっぱいに広げます。扇ごとの根元に白い小さな節を三つ残します。"};
 
 export default construction;
 export { construction, description };

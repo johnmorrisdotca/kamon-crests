@@ -65,7 +65,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-tama-mokko` source, place | 左頁、四段目、右から二列目「丸ニ玉木瓜」 | left page, fourth row, second column from the right: 丸ニ玉木瓜 |
 | `ka` name | 窠 (か) | Melon-frame flower |
 | `ka` construction | 外円に沿って五つの幅広い裂片を置きます。各裂片には二つの丸い肩があり、その内側に両端を巻いた帯を置きます。短い白いしべと三つの丸い先端を持つ花びらが五枚あり、小さな円い中心を囲みます。 | Five broad lobes about the outside circle. Each lobe has two rounded shoulders and a curled band inside it. Five three-tipped petals, each with a short white stamen, meet around the small round heart. |
-| `ka` source, place | 右頁、四段目、右から二列目「くわ」（窠、五つの裂片を持つ瓜） | right page, fourth row, second column from the right: くわ (窠) |
+| `ka` source, place | 右頁、四段目、右から二列目「くわ」（窠） | right page, fourth row, second column from the right: くわ (窠) |
 | `mokko-ni-ume-bachi` name | 木瓜に梅鉢 (もっこうにうめばち) | Plum bowl in a lobed frame |
 | `mokko-ni-ume-bachi` construction | 小さな円を囲んで丸い花びらを五枚置き、中心との間に短いしべを入れます。各花びらの外側に丸い裂片と両端を巻いた帯を置き、外の五組を5分の1回転ずつ離します。 | Place five round petals around a small central disc. Short filaments stand in the gaps around the heart. Each petal has a rounded lobe and a hooked band beyond it, and the five outer pieces stand one fifth of a turn apart. |
 | `mokko-ni-ume-bachi` source, place | 右頁、二段目、右から二列目「瓜ニ梅ばち」（寸法を測り、コンパスと定規で描いたもの） | right page, row 2, second column from the right: 瓜ニ梅ばち (measured, and drawn with compass and ruler) |

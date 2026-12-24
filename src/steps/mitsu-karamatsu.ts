@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Three oval larch sprays turn about the centre. Thirty ruled needles leave each round hub, which has three small paper eyes.","ja":"三つの楕円形の唐松の葉を中心のまわりに配します。小さな白い目を三つ残した丸い根元から、三十本の葉を定規で伸ばします。"};
+const description: { en: string; ja: string } = {"en":"Three oval larch sprays turn about the centre. Thirty ruled needles leave each round hub, which has three small paper eyes.","ja":"唐松の葉の楕円形の束を三つ、中心のまわりに配します。小さな白い点を三つ残した丸い根元から、それぞれ三十本の葉を定規で引きます。"};
 
 export default construction;
 export { construction, description };

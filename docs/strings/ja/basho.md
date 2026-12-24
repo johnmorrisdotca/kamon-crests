@@ -15,5 +15,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hitotsu-ore-basho-no-maru` source, place | 右頁、一段目、右から二列目「一ッばせを丸」 | right page, first row, second column from the right: 一ッばせを丸 |
 | `mitsu-domoe-basho` name | 三つ巴芭蕉 (みつどもえばしょう) | Three swirling plantain leaves |
 | `mitsu-domoe-basho` construction | 丸い中心と巻き込む葉を一枚作ります。曲がりは接する二つの円弧で作り、曲がった面に葉脈を扇状に引きます。葉を120度ずつ回します。 | Strike a round hub and a hooked leaf. Its bend has two tangent circular arcs, with ruled veins splayed across the curved panels. Repeat the leaf by thirds of a turn. |
-| `mitsu-domoe-basho` note | 原図のばらばらな間隔は、葉一枚分を回して整えました。 | The irregular spacing of the print is made even by turning the first leaf. |
+| `mitsu-domoe-basho` note | 一枚目の葉を回して置き、原図のばらばらな間隔をそろえました。 | The irregular spacing of the print is made even by turning the first leaf. |
 | `mitsu-domoe-basho` source, place | 右頁、三段目、右から二列目「三ツ巴はせを」 | right page, third row, second column from the right: 三ツ巴はせを |

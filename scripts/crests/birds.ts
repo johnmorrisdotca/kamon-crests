@@ -254,11 +254,11 @@ export const nihikiHiyoko = defineCrest({
   aliases: ["二ひきひよこ", "ひよこ"],
   note: {
     en: "The chicks turn toward each other with their heads at different heights. The left chick's head tuft is left out.",
-    ja: "二匹は頭の高さを変えて向き合います。左のひよこの頭の毛は描いていません。",
+    ja: "二羽は頭の高さを変えて向き合います。左のひよこの頭の毛は描いていません。",
   },
   construction: {
     en: "The left chick holds its neck upright and lifts one foot. The right chick stretches its neck, showing a small tuft on its head and an open tail. The print also gives the left chick a head tuft, which is not drawn. Each wing has bands and feather divisions measured separately from its part of the cell.",
-    ja: "左のひよこは首を立てて片足を上げます。右のひよこは首を伸ばし、頭の小さな毛と開いた尾を見せます。左のひよこにも紋帳では頭の毛がありますが、描いていません。翼の横筋と羽の分かれ目は、左右それぞれについて別々に測りました。",
+    ja: "左のひよこは首を立てて片足を上げます。右のひよこは首を伸ばし、頭の小さな毛と開いた尾を見せます。左のひよこにも紋帳では頭の毛がありますが、描いていません。翼の横筋と羽の分かれ目は、左右別々に測りました。",
   },
   measured: "From frame 44, in crop pixels. The upright chick's head reaches y = 23 and its beak reaches x = 172. The chick at the right has its beak at (174, 152) and its tail reaches x = 335. The intervening space and the unequal positions of each chick's feet were kept. The two chicks are not repeats and nothing was made equal: the band and tail-bar widths of 3.2 to 5.0 pixels are as measured. The print's wing hatching (about 7 to 8 fine lines against 4 broad bands here), the open beaks, the left chick's head tuft and the toed feet are simplified or left out. The drawing uses 0.503 units per pixel, with most ruled and arced bands 3.2–5.0 crop pixels wide.",
   source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, fourth row, fourth column from the right: 二ひきひよこ", ja: "右頁、四段目、右から四列目「二ひきひよこ」" }, read: "2026-12-09", measured: true },

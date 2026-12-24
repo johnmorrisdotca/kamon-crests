@@ -20,6 +20,10 @@ export const hanagasaYonezawa = defineCrest({
   },
   measured: "The canopy in the print spans roughly 328 pixels, with the leafy crown about 280 pixels wide. The crest uses a 182-unit brim and leaves of one size on paired shoots. The floral band is held apart by the brim and the lower rim.",
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, first row, first column from the right: 花かさ", ja: "左頁、一段目、右から一列目「花かさ」" }, read: "2026-11-27", measured: true },
+  note: {
+    en: "The book writes 花かさ, and かさ can be an umbrella or a hat. As the drawing stands on a pole, we took it as 花傘 (hanagasa, flower umbrella).",
+    ja: "紋帳には「花かさ」とあり、「かさ」は傘とも笠とも読めます。図が柄（え）の上に立っているので、「花傘」（はながさ）と考えました。",
+  },
   build: hanagasaYonezawaBuild,
 });
 

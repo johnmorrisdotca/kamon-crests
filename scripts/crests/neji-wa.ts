@@ -15,7 +15,7 @@ export const fujiWa = defineCrest({
   measured: "Sixteen slanted divisions appear on each side of a narrow concentric strip. The rounded ridges make the outside and inside edges scalloped, with the opening about two thirds of the diameter.",
   construction: {
     en: "Strike the narrow central strip. Set sixteen slanted, rounded wisteria leaves on each side, with white breaks between them. The outer caps face out and the inner caps face the opening.",
-    ja: "中央に細い輪を打ち、その両側に丸みを帯びた斜めの藤の葉を十六ずつ配します。葉の間を細く白く残し、外の葉は外へ、内の葉は中央の空きへ向けます。",
+    ja: "中央に細い輪を打ち、その両側に丸みを帯びた斜めの藤の葉を十六枚ずつ配します。葉の間を細く白く残し、外の葉は外へ、内の葉は中央の空きへ向けます。",
   },
   build(c) {
     c.guideCircle(C0, R);

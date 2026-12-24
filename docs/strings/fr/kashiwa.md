@@ -8,7 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `kashiwa` description | Forme de base de cette famille : Trois feuilles de chêne. Motifs : Arbre, Herbes et feuilles. | この系統の基本の紋は「三つ柏」です。題材は木、草や葉です。 | The base crest of this family is “Three oak leaves”. Motifs: Tree, Grass and leaf. |
 | `mitsu-gashiwa` name | Trois feuilles de chêne | 三つ柏 (みつがしわ) | Three oak leaves |
 | `imo-kashiwa` name | Trois feuilles de chêne à petites écailles | いも柏 (いもかしわ) | Three small-scaled oak leaves |
-| `itokage-musubi-gashiwa` name | Feuilles de chêne nouées en fin contour | 糸陰結び柏 (いとかげむすびがしわ) | Knotted oak leaves in thin outline |
+| `itokage-musubi-gashiwa` name | Feuilles de chêne nouées en contour fin | 糸陰結び柏 (いとかげむすびがしわ) | Knotted oak leaves in thin outline |
 | `itokage-musubi-gashiwa` description | Trois bandes lisses se croisent en un nœud. Leur finesse laisse ouvertes les trois formes de feuilles. | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
 | `kashiwa-tomoe` name | Trois feuilles de chêne en tomoe | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` description | Trois larges feuilles de chêne tournent autour d’une jonction ronde. Un filet blanc sépare les feuilles à chaque chevauchement. | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |

@@ -10,5 +10,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-suhama` name | Blüten-Sandbank-Tablett | 花州浜 (はなすはま) | Flower sandbar tray |
 | `hanagata-suhama` name | Blütenförmiges Sandbank-Tablett | 花形州浜 (はながたすはま) | Flower-shaped sandbar tray |
 | `oboro-suhama` name | Weiches Sandbank-Tablett | 朧洲浜 (おぼろすはま) | Soft sandbar tray |
-| `tsuru-suhama` name | Ranken-Sandbank | 蔓州浜 (つるすはま) | Vine sandbar |
+| `tsuru-suhama` name | Sandbank-Tablett mit Ranken | 蔓州浜 (つるすはま) | Vine sandbar |
 | `maru-ni-suhama` name | Sandbank-Tablett im Kreis | 丸に州浜 (まるにすはま) | Sandbar tray in a circle |

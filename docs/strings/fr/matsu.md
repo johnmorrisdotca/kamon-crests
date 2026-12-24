@@ -13,7 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-karamatsu` name | Trois mélèzes | 三つ唐松 (みつからまつ) | Three larches |
 | `mitsu-matsuba` name | Trois aiguilles de pin courbes | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba-matsukasa` name | Trois aiguilles de pin et cônes | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
-| `mitsu-wari-karamatsu` name | Mélèze en trois parties | 三つ割り唐松 (みつわりからまつ) | Three-part larch |
+| `mitsu-wari-karamatsu` name | Mélèze divisé en trois | 三つ割り唐松 (みつわりからまつ) | Three-part larch |
 | `mitsuwari-wakamatsu` name | Trois jeunes pins divisés | 三つ割り若松 (みつわりわかまつ) | Three divided young pines |
 | `mitsuyose-matsuba` name | Trois aiguilles de pin groupées | 三つ寄せ松葉 (みつよせまつば) | Three clustered pine needles |
 | `rokkaku-matsuba` name | Aiguilles de pin hexagonales | 六角松葉 (ろっかくまつば) | Hexagonal pine needles |

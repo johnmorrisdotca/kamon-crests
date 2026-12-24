@@ -72,7 +72,7 @@ export const maruNiMitsuHagoita = defineCrest({
   aliases: ["丸に三ツはごいた"],
   construction: {
     en: "Three straight-sided battledores point in from a ring to a round knot, a third of a turn apart. The knot's three tabs stand out between them.",
-    ja: "まっすぐな辺の羽子板を三つ、三分の一回転ずつ、輪から丸い結び目へ向けて置きます。結び目の三つのつまみは羽子板の間に出ます。",
+    ja: "まっすぐな辺の羽子板を三つ、三分の一回転ずつ、輪から丸い結び目へ向けて置きます。結び目の三つの出っ張りは羽子板の間に出ます。",
   },
   measured: "The book's crest, in its pixels from the ring's centre: the ring from 125.5 to 149.5, drawn at that width (0.16 of its radius); each battledore's outer corners 121 out and 20 degrees either side of its middle, its inner corners 50 out and 40 degrees either side (the book's lower two lean a little); the knot a disc of 20, its tabs 15 wide and reaching 52 out. The book's knot also shows two small loops of cord beside the lower tab, left out here.",
   source: { ...SHINSEN_MONCHO, frame: 7, place: { en: "left page, first row, third column from the right: 丸に三ツはごいた", ja: "左頁、一段目、右から三列目「丸に三ツはごいた」" }, read: "2026-11-28", measured: true },

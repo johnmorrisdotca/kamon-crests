@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Two opposed flower petals and two open curls of bracken meet at a round heart. Both arms of each curl turn in at the tip.","ja":"丸い花心に横の二枚の花びらと縦の二つの蕨の巻きを合わせます。巻きの先では二本とも内へ巻きます。"};
+const description: { en: string; ja: string } = {"en":"Two opposed flower petals and two open curls of bracken meet at a round heart. Both arms of each curl turn in at the tip.","ja":"丸い花心に横の二枚の花びらと縦の二つの蕨の巻きを合わせます。どちらの巻きも、二本の先が内へ丸まります。"};
 
 export default construction;
 export { construction, description };

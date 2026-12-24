@@ -79,7 +79,7 @@ All notable changes to this project are written here. The format follows
   | `nusa-ogi` | `fusa-ogi` | 房扇 (Tasselled fan) |
   | `futaba-furiwake-aoi` | `futaba-oikake-aoi` | 二葉追い掛け葵 (Two chasing hollyhock leaves) |
   | `oribe-kiri` | `taishu-giri` | 対州桐 (Tsushima paulownia) |
-  | `kiku-no-eda` | `kiku-no-orieda` | 菊の折り枝 (Broken-off chrysanthemum branch) |
+  | `kiku-no-eda` | `kiku-no-orieda` | 菊の折り枝 (Chrysanthemum on a broken-off branch) |
   | `mutsu-musubi-kikyo` | `mutsu-musubi-kikko` | 六つ結び亀甲 (Six knotted tortoise shells) |
   | `mitsu-yose-kikyo-profile` | `mitsu-yose-yokomi-kikyo` | 三つ寄せ横見桔梗 (Three gathered balloon flowers from the side) |
   | `kasane-tachi-kikyo` | `nabeshima-gyoyo` | 鍋島杏葉 (Nabeshima harness leaf) |

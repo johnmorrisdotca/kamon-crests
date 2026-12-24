@@ -192,11 +192,11 @@ export const yariChigaiKuginuki = defineCrest({
   aliases: ["やりちがひ釘〆", "遣り違い釘締め", "crossed nail pincers"],
   note: {
     en: "Two mirrored nail-puller tongs cross. Two strips of the rear leg show through the open slot.",
-    ja: "釘抜のはさみを左右対称に置きます。手前の細長いすき間に奥の脚が二筋見えます。",
+    ja: "左右対称の釘抜を二つ交差させます。手前の細長いすき間に奥の脚が二筋見えます。",
   },
   construction: {
     en: "One member crosses its mirror. A ring with a narrow mouth makes the jaw, and a round eye sits beside it. Two straight legs taper to rounded ends, either side of a long slot with a round crown. Where the parts cross, a white line parts the front from the back, and the rear member's two legs show through the front one's slot.",
-    ja: "片方の形を、左右を入れ替えた同じ形と交差させます。口の開いた輪がはさむ口になり、そのそばに丸い穴をあけます。二本のまっすぐな脚は先へ細まり、先は丸く、間に頭の丸い長いすき間があります。交わるところで手前と後ろを白く分け、手前のすき間から奥の二本の脚をのぞかせます。",
+    ja: "片方の形を、左右を入れ替えた同じ形と交差させます。口の狭い輪がはさみ口になり、そのそばに丸い穴をあけます。二本のまっすぐな脚は先へ細まり、先は丸く、間に頭の丸い長いすき間があります。交わるところで手前と後ろを白く分け、手前のすき間から奥の二本の脚をのぞかせます。",
   },
   measured: "Frame 27, in crop pixels; every size is taken to the centre of the printed outline, with circles and lines fitted to it. The two printed members differ: the rear head sits about 13 pixels higher than the mirror image of the front one, its legs end up to 11 pixels further out, and its mouth opens about 49 degrees above the horizontal against 22. Adopted: one profile, the mean of the front member and the mirrored rear one, mirrored about the vertical axis (rule 16), so each drawn member lies about half those amounts from its print. The jaw is a circle of radius 32.4 with a round opening of radius 18.2 set 4.6 toward the mouth, a slot 5.5 wide at 35.5 degrees. The eye has radius 4.5. The legs are straight, about 16 and 19 pixels wide below the head and 10 and 12 at their rounded ends. The slot's crown is a circle of radius 20.7 eased into the leg, the shoulder one of radius 39 and the flank one of radius 31, each touching its leg line. Not drawn: the narrow band the print leaves between the rear member's opening and the front leg, which has no counterpart on the other side. One crop pixel is 0.62 page units.",
   source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "right page, fourth row, first column from the right: やりちがひ釘〆", ja: "右頁、四段目、右から一列目「やりちがひ釘〆」" }, read: "2026-12-21", measured: true },

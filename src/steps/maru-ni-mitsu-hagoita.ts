@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Three straight-sided battledores point in from a ring to a round knot, a third of a turn apart. The knot's three tabs stand out between them.","ja":"まっすぐな辺の羽子板を三つ、三分の一回転ずつ、輪から丸い結び目へ向けて置きます。結び目の三つのつまみは羽子板の間に出ます。"};
+const description: { en: string; ja: string } = {"en":"Three straight-sided battledores point in from a ring to a round knot, a third of a turn apart. The knot's three tabs stand out between them.","ja":"まっすぐな辺の羽子板を三つ、三分の一回転ずつ、輪から丸い結び目へ向けて置きます。結び目の三つの出っ張りは羽子板の間に出ます。"};
 
 export default construction;
 export { construction, description };

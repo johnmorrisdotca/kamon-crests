@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Two flowers flank a crown of layered harness leaves. Their stamens fan outward and the lower lobes curve into two round feet.","ja":"重なる杏葉の左右に花が二輪開きます。おしべは扇状に広がり、下の部分は曲がって丸い足になります。"};
+const description: { en: string; ja: string } = {"en":"Two flowers flank a crown of layered harness leaves. Their stamens fan outward and the lower lobes curve into two round feet.","ja":"重なる杏葉の左右に花が二輪開きます。雄しべは扇状に広がり、下の部分は曲がって丸い足になります。"};
 
 export default construction;
 export { construction, description };

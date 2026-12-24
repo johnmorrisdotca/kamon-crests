@@ -246,7 +246,7 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `gangi-ogi` | 36 | right page, first row, fourth column from the right: がんぎあふぎ |
 | `nakahiraki-chigai-ogi` | 35 | left page, third row, third column from the right: 中ひらきちがひ扇 |
 | `ha-uchiwa` | 26 | right page, second row, second column from the right: 羽うちは |
-| `takanoha-uchiwa` | 26 | right page, first row, second column from the right: 棕櫚うちは |
+| `takanoha-uchiwa` | 26 | right page, first row, second column from the right: 鷹はうちハ |
 | `mitsu-ken-kara-uchiwa` | 26 | right page, second row, first column from the right: 三ッけん唐うちは |
 | `ni-mon-sen` | 45 | right page, first row, third column from the right: 二文銭 |
 | `hasebe-zeni` | 45 | right page, second row, third column from the right: 長谷部ぜに |

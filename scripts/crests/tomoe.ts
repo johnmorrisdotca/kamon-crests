@@ -527,7 +527,7 @@ export const mitsuDomoeBasho = defineCrest({
   },
   note: {
     en: "The irregular spacing of the print is made even by turning the first leaf.",
-    ja: "原図のばらばらな間隔は、葉一枚分を回して整えました。",
+    ja: "一枚目の葉を回して置き、原図のばらばらな間隔をそろえました。",
   },
   measured: "Frame 8 R3 C2 shows three notched leaves, three contrasting fields of veins in each, and a round hub. The rounded outer edge and the hub measure about 156 and 20 pixels in radius, giving 96 and 12 units. Set the curl with tangent radii 30 and 72 units from its measured bend. The printed notches lie at about 32°, 145°, and 246° from the right. Place them at 23°, 143°, and 263° to repeat the three leaves exactly. The visible cap, sweep and foot veins fan from three separate centres measured in the print, with angular steps of 4.5°, 5.3° and 5.5° to regularise their spacing.",
   source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, third row, second column from the right: 三ツ巴はせを", ja: "右頁、三段目、右から二列目「三ツ巴はせを」" }, read: "2026-12-09", measured: true },

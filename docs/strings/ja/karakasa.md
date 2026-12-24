@@ -10,4 +10,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-sanbon-gasa` source, place | 左頁、三段目、右から一列目「丸ニ三本傘」 | left page, third row, first column from the right: 丸ニ三本傘 |
 | `hanagasa` name | 花傘 (はながさ) | Flower umbrella |
 | `hanagasa` construction | 傘と骨の通る縁を打ち、その下に花模様の帯と柄を置きます。頂のまっすぐな枝を挟んで、左右に同じ小枝を広げます。 | Strike the canopy and its ribbed brim. Hang a band with flowers and ruled stem beneath it. Reflect the side sprigs around an upright sprig at the crown. |
+| `hanagasa` note | 紋帳には「花かさ」とあり、「かさ」は傘とも笠とも読めます。図が柄（え）の上に立っているので、「花傘」（はながさ）と考えました。 | The book writes 花かさ, and かさ can be an umbrella or a hat. As the drawing stands on a pole, we took it as 花傘 (hanagasa, flower umbrella). |
 | `hanagasa` source, place | 左頁、一段目、右から一列目「花かさ」 | left page, first row, first column from the right: 花かさ |

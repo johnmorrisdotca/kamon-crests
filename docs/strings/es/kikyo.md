@@ -9,15 +9,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kikyo` name | Campanilla china | 桔梗 (ききょう) | Bellflower |
 | `kikyo-eda-maru` name | Rama de campanilla china en círculo | 桔梗枝丸 (ききょうえだまる) | Balloon flower branch round |
 | `yokomi-hana-kikyo` name | Flor de campanilla china de perfil | 横見花桔梗 (よこみはなききょう) | Balloon flower seen from the side |
-| `mitsu-yose-yokomi-kikyo` name | Tres campanillas reunidas vistas de lado | 三つ寄せ横見桔梗 (みつよせよこみききょう) | Three gathered bellflowers seen from the side |
+| `mitsu-yose-yokomi-kikyo` name | Tres campanillas chinas reunidas, de perfil | 三つ寄せ横見桔梗 (みつよせよこみききょう) | Three gathered bellflowers seen from the side |
 | `chukage-ura-kikyo` name | Campanilla china del revés, en contorno medio | 中陰裏桔梗 (ちゅうかげうらききょう) | Outlined reverse bellflower |
-| `hinata-ura-kikyo` name | Campanilla vista por detrás, forma maciza | 日向裏桔梗 (ひなたうらききょう) | Balloon flower from behind, solid form |
+| `hinata-ura-kikyo` name | Campanilla china vista por detrás, forma maciza | 日向裏桔梗 (ひなたうらききょう) | Balloon flower from behind, solid form |
 | `itsutsu-kikyo-gumi` name | Cinco pétalos de campanilla entrelazados | 五つ桔梗組み (いつつききょうぐみ) | Five interlocking bellflower petals |
 | `kotoji-kikyo` name | Campanilla china con puente de koto | 琴柱桔梗 (ことじききょう) | Koto-bridge bellflower |
 | `musubi-kikyo` name | Campanilla china anudada | 結び桔梗 (むすびききょう) | Knotted balloon flower |
 | `tsuru-kikyo` name | Campanilla china con tallo | 蔓桔梗 (つるききょう) | Vine balloon flower |
 | `yase-kikyo` name | Campanilla china delgada | 痩せ桔梗 (やせききょう) | Thin balloon flower |
-| `kikyo-no-hana-zuru` name | Grulla de flores de campanilla | 桔梗の花鶴 (ききょうのはなづる) | Balloon-flower blossom crane |
+| `kikyo-no-hana-zuru` name | Grulla de flores de campanilla china | 桔梗の花鶴 (ききょうのはなづる) | Balloon-flower blossom crane |
 | `mitsu-kumiawase-kikyo` name | Tres campanillas chinas unidas | 三つ組合せ桔梗 (みつくみあわせききょう) | Three balloon flowers joined together |
 | `hana-kikyo` name | Flor de campanilla china | 花桔梗 (はなききょう) | Flower balloon flower |
 | `yae-kikyo` name | Campanilla china doble | 八重桔梗 (やえききょう) | Double balloon flower |

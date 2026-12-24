@@ -11,7 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kikko-hanabishi` name | Blütenraute im Schildkrötenpanzer | 亀甲花菱 (きっこうはなびし) | Flower lozenge in a roundel and tortoise shell |
 | `sorikata-kikko-kuzushi` name | Offener, geschwungener Schildkrötenpanzer | 反り形亀甲崩し (そりかたきっこうくずし) | Open curved tortoise shell |
 | `kanawa-kikko` name | Metallring-Schildkrötenpanzer | 金輪亀甲 (かなわきっこう) | Metal-ring tortoise shell |
-| `mutsu-musubi-kikko` name | Sechs verknotete Schildkrötenpanzer | 六つ結び亀甲 (むつむすびきっこう) | Six knotted tortoise shells |
+| `mutsu-musubi-kikko` name | Sechs geknotete Schildkrötenpanzer | 六つ結び亀甲 (むつむすびきっこう) | Six knotted tortoise shells |
 | `bishamon-kikko` name | Bishamon-Schildkrötenpanzer | 毘沙門亀甲 (びしゃもんきっこう) | Bishamon tortoise shell |
 | `mitsu-kikko-kuzushi` name | Drei offene Schildkrötenpanzer | 三つ亀甲崩し (みつきっこうくずし) | Three open tortoise shells |
 | `mitsumori-kikko` name | Drei gehäufte Schildkrötenpanzer | 三つ盛り亀甲 (みつもりきっこう) | Three hexagons |

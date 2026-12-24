@@ -61,7 +61,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-sagari-fuji` source, place | 右頁、四段目、右から二列目「下り藤」 | right page, fourth row, second column counted from the right: 下り藤 |
 | `maru-ni-sagari-fuji` family | 藤原 (ふじわら) | Fujiwara |
 | `fuji-wa` name | 藤輪 (ふじわ) | Wisteria ring |
-| `fuji-wa` construction | 中央に細い輪を打ち、その両側に丸みを帯びた斜めの藤の葉を十六ずつ配します。葉の間を細く白く残し、外の葉は外へ、内の葉は中央の空きへ向けます。 | Strike the narrow central strip. Set sixteen slanted, rounded wisteria leaves on each side, with white breaks between them. The outer caps face out and the inner caps face the opening. |
+| `fuji-wa` construction | 中央に細い輪を打ち、その両側に丸みを帯びた斜めの藤の葉を十六枚ずつ配します。葉の間を細く白く残し、外の葉は外へ、内の葉は中央の空きへ向けます。 | Strike the narrow central strip. Set sixteen slanted, rounded wisteria leaves on each side, with white breaks between them. The outer caps face out and the inner caps face the opening. |
 | `fuji-wa` source, place | 左頁、四段目、右から二列目「ふじ輪」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, second column from the right: ふじ輪 (measured, and drawn with compass and ruler) |
 | `katate-fuji` name | 片手藤 (かたてふじ) | One-hand wisteria |
 | `katate-fuji` construction | 三枚の葉を下に置き、一本の花軸を巻いて囲みます。軸の両側に、小花が巻きに沿って並びます。 | One flower stalk curls around three low leaves. Small florets on either side of the stalk follow the twist. |

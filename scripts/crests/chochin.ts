@@ -11,7 +11,7 @@ export const chochin = defineCrest({
   motifs: [{ motif: "gong-plate", count: 1, arrangement: "single" }],
   families: [],
   aliases: ["ちやうはん"],
-  construction: { en: "A scalloped gong plate has two inward curls and two pierced openings.", ja: "丸みのある打板に、内へ巻く線を二つ入れ、穴を二つ白く抜きます。" },
+  construction: { en: "A scalloped gong plate has two inward curls and two pierced openings.", ja: "ふちが波形の打板に、内へ巻く線を二つ入れ、穴を二つ白く抜きます。" },
   measured: "The curls are mirrored about the line through the upper pointed opening and round lower opening.",
   source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "left page, fourth row, second column from the right: ちやうはん", ja: "左頁、四段目、右から二列目「ちやうはん」" }, read: "2026-11-26", measured: true },
   build(c) {

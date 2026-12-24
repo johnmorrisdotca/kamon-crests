@@ -9,7 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ogi` name | 쥘부채 | 扇 (おうぎ) | Open fan |
 | `fusa-kiri-ogi-maru` name | 술 두 개를 단 둥근 부채 | 房きり扇丸 (ふさきりおうぎまる) | Fan roundel with two tassels |
 | `fusa-ogi` name | 술 달린 부채 | 房扇 (ふさおうぎ) | Tasselled fan |
-| `gangi-hi-ogi` name | 계단 모양 노송 부채 | 雁木檜扇 (がんぎひおうぎ) | Stepped cypress fan |
+| `gangi-hi-ogi` name | 계단 모양 편백 부채 | 雁木檜扇 (がんぎひおうぎ) | Stepped cypress fan |
 | `gangi-ogi` name | 계단 모양 쥘부채 | 雁木扇 (がんぎおうぎ) | Stepped folding fan |
 | `gohonbone-ogi` name | 살 다섯 쥘부채 | 五本骨扇 (ごほんぼねおうぎ) | Five-rib fan |
 | `hako-ogi` name | 상자 위의 쥘부채 | 筥扇 (はこおうぎ) | Folding fan on a casket |

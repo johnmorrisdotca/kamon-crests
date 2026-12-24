@@ -230,7 +230,7 @@
 | 1201 | `hatsuki-kiku-bishi` | book | 葉付き菊菱 | Chrysanthemum lozenge with leaves | kiku | count | none | chrysanthemum ×1 | 4349 |
 | 1301 | `hatsuki-kyo-giku` | book | 葉付き京菊 | Kyoto chrysanthemum with leaves | kiku | count | none | chrysanthemum ×1 | 14708 |
 | 667 | `kaburo-yae-giku` | book | 禿八重菊 | Layered chrysanthemum with drooping petals | kiku | count | none | chrysanthemum ×1 | 4403 |
-| 747 | `kiku-no-orieda` | book | 菊の折り枝 | Broken-off chrysanthemum branch | kiku | count | none | chrysanthemum ×1 | 10078 |
+| 747 | `kiku-no-orieda` | book | 菊の折り枝 | Chrysanthemum on a broken-off branch | kiku | count | none | chrysanthemum ×1 | 10078 |
 | 1414 | `kiku-ori-eda` | book | 菊折り枝 | Broken-off chrysanthemum branch | kiku | count | none | chrysanthemum ×1 | 20575 |
 | 782 | `kyo-giku` | book | 京菊 | Kyoto chrysanthemum | kiku | count | none | chrysanthemum ×1 | 10297 |
 | 696 | `mitsuba-ura-hon-giku` | book | 三つ葉裏本菊 | Back-view chrysanthemum with three leaf sprays | kiku | count | none | chrysanthemum ×1 | 11281 |

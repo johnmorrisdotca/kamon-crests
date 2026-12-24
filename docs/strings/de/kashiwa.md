@@ -8,7 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `kashiwa` description | Die Grundform dieser Familie ist „Drei Eichenblätter“. Motive: Baum, Gräser und Blätter. | この系統の基本の紋は「三つ柏」です。題材は木、草や葉です。 | The base crest of this family is “Three oak leaves”. Motifs: Tree, Grass and leaf. |
 | `mitsu-gashiwa` name | Drei Eichenblätter | 三つ柏 (みつがしわ) | Three oak leaves |
 | `imo-kashiwa` name | Drei kleinschuppige Eichenblätter | いも柏 (いもかしわ) | Three small-scaled oak leaves |
-| `itokage-musubi-gashiwa` name | Verknotete Eichenblätter in feinem Umriss | 糸陰結び柏 (いとかげむすびがしわ) | Knotted oak leaves in thin outline |
+| `itokage-musubi-gashiwa` name | Geknotete Eichenblätter in feinem Umriss | 糸陰結び柏 (いとかげむすびがしわ) | Knotted oak leaves in thin outline |
 | `itokage-musubi-gashiwa` description | Drei glatte Bänder kreuzen sich zu einem Knoten. Die schmalen Bänder lassen die drei Blattformen offen. | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
 | `kashiwa-tomoe` name | Drei Eichenblätter im Wirbel | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` description | Drei breite Eichenblätter drehen sich um einen runden Knotenpunkt. Eine weiße Fuge trennt die Blätter an jeder Überlappung. | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |

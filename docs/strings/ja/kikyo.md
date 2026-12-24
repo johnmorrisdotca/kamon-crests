@@ -56,6 +56,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yase-kikyo` source, place | 左頁、一段目、右から二列目「やせききやう」 | left page, first row, second column from the right: やせききやう |
 | `kikyo-no-hana-zuru` name | 桔梗の花鶴 (ききょうのはなづる) | Balloon-flower blossom crane |
 | `kikyo-no-hana-zuru` construction | 桔梗の花で鶴をかたどった紋です。墨で描いた桔梗を、大きさと向きを変えて三つ置きます。花の筋と枝のすき間を同じ幅で切り、先細りの枝に蕾を五つ置きます。 | The label calls this a crane made of balloon flowers. Set three solid bellflower cups at different sizes and turns. Cut the rays and stalk seam in one paper width. Five buds sit on the tapering branches. |
+| `kikyo-no-hana-zuru` note | 紋帳の「つる」はかな書きで、鶴とも蔓とも読めます。花とつぼみが飛ぶ鶴のように並ぶので、「鶴」と考えました。 | The book writes つる in kana, which can be a crane or a vine. As the flowers and buds are set out like a flying crane, we took it as 鶴 (crane). |
 | `kikyo-no-hana-zuru` source, place | 左頁、二段目、右から三列目「桔梗のはな津る」 | left page, second row, third column from the right: 桔梗のはな津る |
 | `mitsu-kumiawase-kikyo` name | 三つ組合せ桔梗 (みつくみあわせききょう) | Three balloon flowers joined together |
 | `mitsu-kumiawase-kikyo` construction | 三つの桔梗の芯を正三角形の頂点に置きます。それぞれの芯から外へ細い花びらを三枚ずつ伸ばし、となり合う二つの芯の間にレンズ形の花びらを一枚ずつ渡します。すべての花びらに、定規で引いた白い筋を入れます。 | Three bellflower centres stand at the corners of an equilateral triangle. Three narrow petals open out from each centre. Each pair of flowers shares one lens petal between its centres. A ruled white vein runs along every petal. |

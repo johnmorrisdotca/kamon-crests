@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Strike the narrow central strip. Set sixteen slanted, rounded wisteria leaves on each side, with white breaks between them. The outer caps face out and the inner caps face the opening.","ja":"中央に細い輪を打ち、その両側に丸みを帯びた斜めの藤の葉を十六ずつ配します。葉の間を細く白く残し、外の葉は外へ、内の葉は中央の空きへ向けます。"};
+const description: { en: string; ja: string } = {"en":"Strike the narrow central strip. Set sixteen slanted, rounded wisteria leaves on each side, with white breaks between them. The outer caps face out and the inner caps face the opening.","ja":"中央に細い輪を打ち、その両側に丸みを帯びた斜めの藤の葉を十六枚ずつ配します。葉の間を細く白く残し、外の葉は外へ、内の葉は中央の空きへ向けます。"};
 
 export default construction;
 export { construction, description };

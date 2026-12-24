@@ -23,12 +23,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yoroi-cho-bishi` name | Losange de papillon en armure | 鎧蝶菱 (よろいちょうびし) | Armour butterfly diamond |
 | `cho-domoe` name | Papillons en tomoe | 蝶巴 (ちょうどもえ) | Butterflies in a tomoe |
 | `ikeda-cho` name | Papillons des Ikeda | 池田蝶 (いけだちょう) | Ikeda butterflies |
-| `mitsu-hase-cho` name | Trois papillons en course | 三つはせ蝶 (みつはせちょう) | Three racing butterflies |
+| `mitsu-hase-cho` name | Trois papillons faisant la course | 三つはせ蝶 (みつはせちょう) | Three racing butterflies |
 | `mitsu-karaha-cho` name | Trois papillons aux ailes pointues | 三つから羽蝶 (みつからはちょう) | Three butterflies with pointed wings |
 | `mitsu-kocho` name | Trois petits papillons | 三つ小蝶 (みつこちょう) | Three small butterflies |
 | `cho-guruma` name | Roue de papillons | 蝶車 (ちょうぐるま) | Butterfly wheel |
 | `fusen-cho-bishi` name | Losange de papillon à lignes flottantes | 浮線蝶菱 (ふせんちょうびし) | Floating-line butterfly diamond |
-| `joge-no-mukai-cho` name | Papillons face à face en haut et en bas | 上下の向かい蝶 (じょうげのむかいちょう) | Butterflies facing up and down |
+| `joge-no-mukai-cho` name | Papillons face à face, en haut et en bas | 上下の向かい蝶 (じょうげのむかいちょう) | Butterflies facing up and down |
 | `mukai-bizen-cho` name | Papillons de Bizen face à face | 向かい備前蝶 (むかいびぜんちょう) | Facing Bizen butterflies |
 | `mukai-cho` name | Papillons face à face | 対い蝶 (むかいちょう) | Facing butterflies |
 | `sayu-no-mukai-cho` name | Papillons face à face, à gauche et à droite | 左右の対い蝶 (さゆうのむかいちょう) | Left and right facing butterflies |

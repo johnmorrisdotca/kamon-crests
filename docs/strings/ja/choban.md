@@ -6,7 +6,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | --- | --- | --- |
 | family `choban` | 打板 (ちょうばん) | Temple gong plate |
 | `choban` name | 打板 (ちょうばん) | Temple gong plate |
-| `choban` construction | 丸みのある打板に、内へ巻く線を二つ入れ、穴を二つ白く抜きます。 | A scalloped gong plate has two inward curls and two pierced openings. |
+| `choban` construction | ふちが波形の打板に、内へ巻く線を二つ入れ、穴を二つ白く抜きます。 | A scalloped gong plate has two inward curls and two pierced openings. |
 | `choban` source, place | 左頁、四段目、右から二列目「ちやうはん」 | left page, fourth row, second column from the right: ちやうはん |
 | `choban-bishi` name | 打板菱 (ちょうばんびし) | Temple gong plate lozenge |
 | `choban-bishi` construction | 横に広い菱形の打板です。頭の先はとがり、左右に肩があり、下の縁は段のある波形です。頭と胴の間には、左右から空きが入り、内へ巻いて丸く終わります。頭には、先を上にしたハート形の穴をあけ、穴の下の縁から内へ巻いた小さな突起を左右に一つずつ出します。胴には花びら八枚の花を白い線で描き、その上と左右と下に、先を巻いた蔓を添えます。 | The plate is a wide lozenge with a pointed head, two shoulders and a stepped, wavy lower edge. Between head and body an opening enters from each side and curls to a round end. A heart-shaped hole, tip upward, is cut in the head, with two small curls rising into it from its foot. On the body a flower with eight petals is drawn in white line, with curling vines above, at both sides and below. |

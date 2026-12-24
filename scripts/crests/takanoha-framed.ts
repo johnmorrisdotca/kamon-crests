@@ -41,7 +41,7 @@ export const fuiriTakanoha = defineCrest({
   },
   measured: "Frame 21 gives the uneven end profiles, two folds, ruled panel boundaries and the separate spot positions. The dividing lines and crossing are cut once.",
   note: { en: "Round spots fill the panels of two crossed feathers. The two folded ends remain visible on the left.", ja: "交差した二枚の羽の区切りに丸い斑を入れます。左には二つの折り返しが見えます。" },
-  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, first row, second column from the right, ふ入たか", ja: "右頁、一段目、右から二列目、ふ入たか" }, read: "2026-12-09", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, first row, second column from the right: ふ入たか", ja: "右頁、一段目、右から二列目「ふ入たか」" }, read: "2026-12-09", measured: true },
   placementBuild: { module: new URL("./drawn/takanoha-spots.ts", import.meta.url), export: "dakiIriTakanohaBuild" },
   build: dakiIriTakanohaBuild,
 });

@@ -91,6 +91,10 @@ export const mitsuGashiwaHyotan = defineCrest({
   construction: { en: "Three broad bottle gourds turn their narrow stems in toward the same point.", ja: "幅広の瓢箪を三つ並べ、細い茎を同じ中心へ向けます。" },
   measured: "Three axes from the open centre meet the wide ends of the bottles.",
   source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, second row, third column from the right: 三ッがしはひようたん", ja: "右頁、二段目、右から三列目「三ッがしはひようたん」" }, read: "2026-11-26", measured: true },
+  note: {
+    en: "The last letter of がしは in the label is hard to read. As the three gourds are set like the three leaves of 三つ柏 (mitsugashiwa, three oak leaves), we read it as that word.",
+    ja: "紋帳の「がしは」は、最後の字が読みにくくなっています。三つの瓢箪が三つ柏の葉と同じように並ぶので、「三つ柏」と読みました。",
+  },
   build(c) {
     mitsuChigaiHyotanBuild(c);
   },

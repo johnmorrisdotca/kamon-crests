@@ -115,6 +115,10 @@ export const kumazasaNoYukiwa = defineCrest({
     en: "Three straight rays divide the circle into thirds. Parallel bands run from the sloping edges of each sector to the outer circle. At the end of each ray stand three narrow bamboo-grass leaves drawn as compass lenses, with the middle one on the ray.",
     ja: "まっすぐな三本の線で円を三等分します。それぞれの区画の斜めの辺から外円まで、平行な帯を並べます。三本の線の先にはレンズ形の細い熊笹の葉を三枚ずつ置き、真ん中のレンズ形を線の上にそろえます。",
   },
+  note: {
+    en: "Two or three letters of the label run together. We read them as くまさ, for 熊笹 (kumazasa, a bamboo grass), as the small leaves look like bamboo grass, but we are not certain.",
+    ja: "紋帳の名前は二、三字が続いていて読みにくくなっています。小さな葉が笹に見えるので「くまさ」、つまり熊笹（くまざさ）と読みましたが、確かではありません。",
+  },
   build: kumoSnow,
 });
 

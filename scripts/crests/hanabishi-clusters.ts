@@ -33,7 +33,7 @@ export const warabiHanabishi = defineCrest({
   motifs: [{ motif: "flower-lozenge", count: 1, arrangement: "single" }],
   families: [],
   aliases: ["わらび花ひし"],
-  construction: { en: "Two opposed flower petals and two open curls of bracken meet at a round heart. Both arms of each curl turn in at the tip.", ja: "丸い花心に横の二枚の花びらと縦の二つの蕨の巻きを合わせます。巻きの先では二本とも内へ巻きます。" },
+  construction: { en: "Two opposed flower petals and two open curls of bracken meet at a round heart. Both arms of each curl turn in at the tip.", ja: "丸い花心に横の二枚の花びらと縦の二つの蕨の巻きを合わせます。どちらの巻きも、二本の先が内へ丸まります。" },
   source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "left page, fourth row, third column from the right: わらび花ひし", ja: "左頁、四段目、右から三列目「わらび花ひし」" }, read: "2026-11-27", measured: true },
   measured: "The two empty heart-shaped loops distinguish this crest from a row of flowers.",
   build: musubiHanabishiBuild,

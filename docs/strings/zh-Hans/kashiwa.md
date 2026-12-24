@@ -8,7 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `kashiwa` description | 这一类别的基本纹样是“三片槲叶”。题材：树、草和叶。 | この系統の基本の紋は「三つ柏」です。題材は木、草や葉です。 | The base crest of this family is “Three oak leaves”. Motifs: Tree, Grass and leaf. |
 | `mitsu-gashiwa` name | 三片槲叶 | 三つ柏 (みつがしわ) | Three oak leaves |
 | `imo-kashiwa` name | 三片圆润的槲叶 | いも柏 (いもかしわ) | Three small-scaled oak leaves |
-| `itokage-musubi-gashiwa` name | 细阴线结柏 | 糸陰結び柏 (いとかげむすびがしわ) | Knotted oak leaves in thin outline |
+| `itokage-musubi-gashiwa` name | 细阴线的打结槲叶 | 糸陰結び柏 (いとかげむすびがしわ) | Knotted oak leaves in thin outline |
 | `itokage-musubi-gashiwa` description | 三条平滑的带子交织成结。细带内侧留白，形成三片叶子的形状。 | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
 | `kashiwa-tomoe` name | 槲叶巴纹 | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` description | 三片宽大的槲叶绕圆形连接处旋转。每处重叠都有白缝隔开。 | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
@@ -16,7 +16,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-demitsu-kashiwa` description | 三片宽槲叶越过圆环内缘，在中央的圆形连接处汇合。 | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |
 | `musubi-gashiwa` name | 打结的槲叶 | 結び柏 (むすびがしわ) | Knotted oak leaves |
 | `musubi-gashiwa` description | 三条波浪边的带子交织成槲叶形的结。白色断口表示哪条带子从下方穿过。 | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
-| `oni-gashiwa` name | 鬼柏 | 鬼柏 (おにがしわ) | Demon oak leaves |
+| `oni-gashiwa` name | 鬼槲叶 | 鬼柏 (おにがしわ) | Demon oak leaves |
 | `tsuru-gashiwa` name | 带蔓的槲叶 | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuyo-itowa-tosa-gashiwa` name | 极细圈内的土佐槲叶 | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
 | `tsuyo-itowa-tosa-gashiwa` description | 极细圈围住三片尖头槲叶，叶片汇于一个小圆心。 | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |

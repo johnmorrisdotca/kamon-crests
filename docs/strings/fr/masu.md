@@ -9,7 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kage-no-masu` name | Boîte de mesure en contour | 陰の枡 (かげのます) | Outlined measuring box |
 | `chuwa-ni-masu` name | Boîte de mesure dans un anneau moyen | 中輪に枡 (ちゅうわにます) | Measuring box in a medium ring |
 | `chuwa-ni-mitsu-masu` name | Trois boîtes de mesure dans un anneau | 中三つ枡 (ちゅうみつます) | Three measuring boxes in a ring |
-| `chuwa-ni-futatsu-kasane-masu` name | Deux boîtes à mesurer emboîtées dans un anneau moyen | 中輪に二つ重ね枡 (ちゅうわにふたつかさねます) | Two nested measuring boxes in a medium ring |
+| `chuwa-ni-futatsu-kasane-masu` name | Deux boîtes de mesure emboîtées dans un anneau moyen | 中輪に二つ重ね枡 (ちゅうわにふたつかさねます) | Two nested measuring boxes in a medium ring |
 | `itowa-ni-sangai-masu` name | Boîte de mesure à trois étages dans un anneau fin | 糸輪に三階枡 (いとわにさんがいます) | Three-tier measuring box in a thin ring |
 | `kasane-masu-ni-ume` name | Fleur de prunier dans deux boîtes de mesure superposées | 重ね枡に梅 (かさねますにうめ) | Plum blossom in two stacked measuring boxes |
 | `mitsu-masu-owari-tsuta` name | Grand lierre divisé dans trois boîtes de mesure | 三つ枡大割蔦 (みつますおおわりつた) | Large split ivy in three measuring boxes |

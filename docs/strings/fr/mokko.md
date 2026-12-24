@@ -8,12 +8,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `mokko` description | Forme de base de cette famille : Fleur de cognassier. Motifs : Fleur, Forme géométrique. | この系統の基本の紋は「木瓜」です。題材は花、図形です。 | The base crest of this family is “Quince blossom”. Motifs: Flower, Geometric shape. |
 | `mokko` name | Fleur de cognassier | 木瓜 (もっこう) | Quince blossom |
 | `kokumochi-uri` name | Melon sur disque noir | 石持ち瓜 (こくもちうり) | Melon on a black disc |
-| `hananashi-kan-mokko` name | Cognassier en anneaux de tiroir sans fleur | 花なし鐶木瓜 (はななしかんもっこう) | Quince of drawer handles, no flower |
+| `hananashi-kan-mokko` name | Fleur de cognassier en anneaux de tiroir, sans fleur centrale | 花なし鐶木瓜 (はななしかんもっこう) | Quince of drawer handles, no flower |
 | `kan-mokko` name | Fleur de cognassier en rubans enroulés | 環木瓜 (かんもっこう) | Quince blossom of curled bands |
 | `kara-mokko` name | Fleur de cognassier chinoise | 唐木瓜 (からもっこう) | Chinese quince blossom |
 | `ken-mokko` name | Fleur de cognassier à épée | 剣木瓜 (けんもっこう) | Sword quince blossom |
 | `maru-ni-tama-mokko` name | Fleur de cognassier en joyau dans un cercle | 丸に玉木瓜 (まるにたまもっこう) | Jewel quince blossom in a circle |
-| `ka` name | Nid (ka) | 窠 (か) | Melon-frame flower |
+| `ka` name | Fleur dans un cadre lobé (ka) | 窠 (か) | Melon-frame flower |
 | `mokko-ni-ume-bachi` name | Bol de prunier dans un cadre lobé | 木瓜に梅鉢 (もっこうにうめばち) | Plum bowl in a lobed frame |
 | `oda-mokko` name | Fleur de cognassier des Oda | 織田木瓜 (おだもっこう) | Oda quince |
 | `mitsu-uri` name | Trois melons | 三つ瓜 (みつうり) | Three melons |

@@ -9,4 +9,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mikazuki` name | Croissant de lune | 三日月 (みかづき) | Crescent moon |
 | `futsuka-zuki-mitsu-boshi` name | Croissant du deuxième jour et trois étoiles | 二日月三つ星 (ふつかづきみつぼし) | Second-day crescent and three stars |
 | `tsuki-hoshi` name | Croissant de lune et étoile | 月星 (つきほし) | Crescent and star |
-| `tsuki-ni-hagunsei` name | Croissant de lune et la Grande Ourse | 月に破軍星 (つきにはぐんせい) | Crescent moon and the Big Dipper |
+| `tsuki-ni-hagunsei` name | Croissant de lune et Grande Ourse | 月に破軍星 (つきにはぐんせい) | Crescent moon and the Big Dipper |

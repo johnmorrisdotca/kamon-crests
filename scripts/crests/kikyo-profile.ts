@@ -22,7 +22,7 @@ export const maruNiHitotsuGyoyo = defineCrest({
   aliases: ["丸ニ一ツきやうよう"],
   construction: {
     en: "A single harness leaf stands inside a ring. Pointed rear lobes rise around a short curl. The two front parts fan from a chalice-shaped base, which curves down to a short foot.",
-    ja: "輪の中に、杏葉を一つ立てます。短い巻きのまわりに、先のとがった奥の葉が立ちます。手前の二枚は杯のような形から広がり、下には短い曲がった足を置きます。",
+    ja: "輪の中に、杏葉を一つ立てます。短い巻きのまわりに、先のとがった奥の部分が立ちます。手前の二つの部分は杯のような形から広がり、下には短い曲がった足を置きます。",
   },
   measured: "The ring spans approximately 306 pixels. Its two ruled boundaries are about 20 pixels apart where they meet the horizontal centre line, or about 0.065 of the span. The package ring is 16.8 on a span of 192. The leaf extends about 177 pixels across, and from 44 to 301 vertically. Its swept foot and broad front cup are retained. The fan of dark lines becomes seven short ruled white rays.",
   source: {
@@ -60,6 +60,10 @@ export const kikyoNoHanaZuru = defineCrest({
     ja: "桔梗の花で鶴をかたどった紋です。墨で描いた桔梗を、大きさと向きを変えて三つ置きます。花の筋と枝のすき間を同じ幅で切り、先細りの枝に蕾を五つ置きます。",
   },
   placementBuild: { module: new URL("./drawn/kikyo-no-chiru-eda.ts", import.meta.url), export: "kikyoNoChiruEdaBuild" },
+  note: {
+    en: "The book writes つる in kana, which can be a crane or a vine. As the flowers and buds are set out like a flying crane, we took it as 鶴 (crane).",
+    ja: "紋帳の「つる」はかな書きで、鶴とも蔓とも読めます。花とつぼみが飛ぶ鶴のように並ぶので、「鶴」と考えました。",
+  },
   build: kikyoNoChiruEdaBuild,
 });
 
@@ -96,7 +100,7 @@ export const chigaiGyoyo = defineCrest({
   aliases: ["ちがひきやうよう"],
   construction: {
     en: "Two bent harness leaves cross above the low curled feet. The front one keeps its radiating stamens.",
-    ja: "曲がった二枚の杏葉が、低い足の上で交わります。手前の葉には放射状のしべを残します。",
+    ja: "曲がった二枚の杏葉が、低い巻いた足の上で交わります。手前の葉には放射状のしべを残します。",
   },
   note: {
     en: "Keep the unequal crossings and the two curved feet. The small spaces beneath the stems remain open.",
@@ -184,11 +188,11 @@ export const konabeGyoyo = defineCrest({
   aliases: ["小なべきやうよう"],
   construction: {
     en: "A harness leaf with a stepped rounded rim holds two small open flowers, side by side and facing up. Each shows six stamens, white lines with round heads that fan out from one point. Between and below the flowers are a pointed middle petal, a petal on each side of it and two long sepals that sweep out to the sides. Above them stands a crown of petals: a pointed one and a rolled one on the left, a rounded one and pointed ones on the right. Every printed line is left white. The four corners of the frame have pairs of compass arcs.",
-    ja: "丸い段のある縁の杏葉の中に、上を向いて開いた小さな花を二輪、左右に並べます。花にはそれぞれ六本のしべがあり、先の丸い白い線が一点から扇の形に広がります。二輪の間と下には、先のとがった中央の花びら、その両わきの花びら、左右に長く伸びるがくを置きます。上には花びらを重ねます。左はとがった花びらと巻いた花びら、右は丸い花びらととがった花びらです。紋帳の線はすべて白く残します。枠の四隅はコンパスの弧を二つずつ使います。",
+    ja: "丸い段のある縁の杏葉の中に、上を向いて開いた小さな花を二輪、左右に並べます。花にはそれぞれ六本のしべがあり、先の丸い白い線が一点から扇の形に広がります。二輪の間と下には、先のとがった中央の花びら、その両わきの花びら、左右に長く伸びるがくを置きます。上には花びらを重ねます。左はとがった花びらと巻いた花びら、右は丸い花びらととがった花びらです。紋帳の線はすべて白く残します。枠の四隅は、それぞれコンパスの弧二つで描きます。",
   },
   note: {
-    en: "The label calls this a Konabe harness leaf. The two flowers and the parts below them are exact mirror images. The crown of petals is as printed and differs from left to right.",
-    ja: "紋帳の名は小鍋杏葉です。二輪の花とその下の部分は、左右をまったく同じ形にしました。上の花びらは紋帳のとおりで、左右で形が違います。",
+    en: "The label calls this a Konabe harness leaf, a name we have found nowhere else. The two flowers and the parts below them are exact mirror images. The crown of petals is as printed and differs from left to right.",
+    ja: "紋帳の名は小鍋杏葉です。この名前は、ほかの資料では見つかっていません。二輪の花とその下の部分は、左右をまったく同じ形にしました。上の花びらは紋帳のとおりで、左右で形が違います。",
   },
   measured: "The print gives a frame about 268 pixels across with paired 14-unit corner arcs at the adopted scale. Its nested limits are set at .95 and .855 of the construction. The flowers are vectorised from a crop whose corner is at (2100, 570) of the full-size frame, at 0.575 units to the pixel, with the crop's pixel (157, 161.5) at the centre: the print's flowers sit about 5 pixels left of the middle of its frame and are centred here. Each part between the printed lines is one shape, 0.8 pixels larger all round, so a printed line stays as a white line about 2 units wide. The sepals and the middle petal are the mean of the print's left side and its right side mirrored. The open flowers, the small part under the stamens and the side petals are set out between them, with the top edge of the two flowers averaged (the print's two differ by up to 8 pixels) and the lower edge of the crown moved to meet it. The stamens fan from a point 8 pixels below the flower, at -53 degrees and five steps of 19.8 degrees, and reach 30 pixels; their lines are 1.65 units wide and their heads 1.6 units in radius. The extra seam in the print's right flower is left out. The crown is as printed.",
   source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, second row, fourth column from the right: 小なべきやうよう", ja: "右頁、二段目、右から四列目「小なべきやうよう」" }, read: "2026-12-21", vectorised: true },
@@ -224,7 +228,7 @@ export const hanaGyoyo = defineCrest({
   aliases: ["はなきやうよう"],
   construction: {
     en: "Two flowers flank a crown of layered harness leaves. Their stamens fan outward and the lower lobes curve into two round feet.",
-    ja: "重なる杏葉の左右に花が二輪開きます。おしべは扇状に広がり、下の部分は曲がって丸い足になります。",
+    ja: "重なる杏葉の左右に花が二輪開きます。雄しべは扇状に広がり、下の部分は曲がって丸い足になります。",
   },
   note: {
     en: "Reflect the leaves and their fan-shaped cuts. Keep the thin opening down the upright centre.",
