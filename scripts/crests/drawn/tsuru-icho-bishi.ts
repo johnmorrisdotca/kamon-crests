@@ -12,7 +12,7 @@ const lower = (marks: readonly Mark[]): Mark[] => marks.map(([x, y, corner]) => 
 const below = (loop: Region): Region => loop.map((piece) => rotated(mirrored(piece), Math.PI));
 
 const stem: Mark[] = [[7, 10, 1], [13.6, 25], [16.8, 37], [17, 47], [14, 59, 1]];
-const seam: Mark[] = [...stem.slice(0, -1), [14, 59], [12, 65, 1]];
+const seam: Mark[] = [...stem.slice(0, -1), [14, 59], [11.7, 65, 1]];
 const upperRun: Mark[] = [
   ...stem, [21, 58.2], [27.4, 55], [30.4, 50, 1], [36.6, 48.6], [41.4, 44.6], [43.8, 39, 1], [49.6, 36.6], [54, 32.4], [56.6, 27, 1],
   [63.4, 25.8], [69.8, 21.6], [74.4, 13, 1], [82, 11.6], [89.6, 7.2], [95.8, 0, 1],
