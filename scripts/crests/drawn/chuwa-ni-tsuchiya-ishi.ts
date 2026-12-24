@@ -1,12 +1,11 @@
 import type { Builder } from "../../construct/builder.ts";
-import { CX, CY, R, ngon } from "../../construct/geo.ts";
+import { CX, CY, ngon } from "../../construct/geo.ts";
 
-const ring = 10.8;
-const side = 47;
-const joint = CY - 10.5;
+const side = 44.8;
+const joint = CY - 10;
 
 export const chuwaNiTsuchiyaIshiBuild = (c: Builder): void => {
-  c.ring("ring-medium", R, ring);
+  c.ring("ring-medium");
   c.guideLine([CX - side * 1.5, joint], [CX + side * 1.5, joint]);
   for (const x of [CX - side / 2, CX + side / 2]) c.guideLine([x, joint - side], [x, joint + side]);
   const middles = [[CX, joint - side / 2], [CX - side, joint + side / 2], [CX + side, joint + side / 2]] as const;
