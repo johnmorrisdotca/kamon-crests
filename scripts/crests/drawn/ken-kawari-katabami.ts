@@ -13,7 +13,7 @@ export const kenKawariKatabamiBuild = (c: Builder): void => {
   const swords = carve([blade], [root]);
   c.guideCircle(C0, 96);
   c.fill("wood-sorrel", toPath([disc([0, 0], 96), disc([0, 0], 93.5)], { k: 1 }), "evenodd");
-  for (const turn of [0, 120, 240]) c.fill("sword", toPath(swords, { k: 1, turn }));
   for (const turn of [60, 180, 300]) c.fill("wood-sorrel", toPath(leaves, { k: 1, turn }));
+  for (const turn of [0, 120, 240]) c.fill("sword", toPath(swords, { k: 1, turn }));
   c.fill("wood-sorrel", toPath([disc([0, 0], 14)], { k: 1 }));
 };
