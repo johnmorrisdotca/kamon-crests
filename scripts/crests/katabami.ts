@@ -9,6 +9,7 @@ import { kenTsuruKatabamiBuild } from "./drawn/ken-tsuru-katabami.ts";
 import { kasaneKenKatabamiBuild } from "./drawn/kasane-ken-katabami.ts";
 import { futokageKatabamiBuild } from "./drawn/futokage-katabami.ts";
 import { rokkakuKumichigaiKatabamiBuild } from "./drawn/rokkaku-kumichigai-katabami.ts";
+import { kenKawariKatabamiBuild } from "./drawn/ken-kawari-katabami.ts";
 
 export const maruNiJakushuKatabami = defineCrest({
   id: "maru-ni-jakushu-katabami",
@@ -247,4 +248,22 @@ export const rokkakuKumichigaiKatabami = defineCrest({
     ja: "六角形の角に一つおきに丸い根元を置きます。そこから三枚の葉を内側に向け、各葉の片側に白いがく、反対側に細い空きを入れます。",
   },
   build: rokkakuKumichigaiKatabamiBuild,
+});
+
+export const kenKawariKatabami = defineCrest({
+  id: "ken-kawari-katabami",
+  name: { en: "Wood sorrel with fan-shaped swords", ja: "剣変り片喰" },
+  reading: "けんかわりかたばみ",
+  romaji: "ken kawari katabami",
+  frame: "none",
+  motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }, { motif: "sword", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: [],
+  source: { ...MEIJI_MONCHO, frame: 18, place: { en: "right page, second row, first column from the right: けんかハりかたばミ", ja: "右頁、二段目、右から一列目「けんかハりかたばミ」" }, read: "2026-12-26", measured: true },
+  measured: "The single outer line is read as a fine rim of radius 96. The leaves reach about 87 and the three broad blades about 84. The disc is 14 in radius. The blades have three lobes at the wide end and narrow towards the centre. These and the leaves repeat by thirds and their two sides are matched.",
+  construction: {
+    en: "Three heart-shaped leaves and three fan-shaped blades alternate round a disc. Each blade has a rounded middle and two outer tips. A fine circle surrounds the design.",
+    ja: "丸い芯を囲んで、ハート形の葉と扇形の剣を三つずつ交互に並べます。剣の先は中央が丸く、両脇に角があります。全体を細い円で囲みます。",
+  },
+  build: kenKawariKatabamiBuild,
 });

@@ -268,6 +268,7 @@ export default {
     "maru-ni-ken-katabami": "Oxalide à épée dans un cercle",
     "kokumochi-katabami": "Oxalide sur disque noir",
     "sakai-katabami": "Oxalide de Sakai",
+    "ken-kawari-katabami": "Oxalide à épées en éventail",
     "rokkaku-kumichigai-katabami": "Oxalide entrelacée en hexagone",
     "futokage-katabami": "Oxalide à large ombre",
     "kasane-ken-katabami": "Oxalide à épées et double contour",
