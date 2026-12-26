@@ -25,6 +25,7 @@ All notable changes to this project are written here. The format follows
 - **太輪に瓶子 (`futowa-ni-heishi`).** A small gourd-shaped sake bottle with a paper cap, in a very broad ring. Measured from frame 11 of the 1891 crest book. とても太い輪の中に、紙をかぶせたくびれのある瓶子を置いた紋です。1891年の紋帳の11コマの図から寸法を取りました。
 - **一つ瓶子 (`hitotsu-heishi`).** One sake bottle under a cap of folded cloth, a tassel hanging on each side. Measured from frame 11 of the 1891 crest book. 布をかぶせて紐で結んだ瓶子を一つ立て、左右に房を下げた紋です。1891年の紋帳の11コマの図から寸法を取りました。
 - **三つ割り玉 (`mitsuwari-tama`).** Three jewels with curved white lines sharing a disc, a three-sided space in the middle. Measured from frame 26 of the 1891 crest book. 弓形の白い線を入れた玉を三つ、丸い形の中に回して並べた紋です。1891年の紋帳の26コマの図から寸法を取りました。
+- **束ね竜胆 (`tabane-rindo`).** Three gentians above a bundle of straight stalks. Measured from frame 14 of the 1891 crest book. 束ねた茎の上に竜胆の花を三輪置いた紋です。1891年の紋帳の14コマの図から寸法を取りました。
 - **竜胆車 (`rindo-guruma`).** Five gentian flowers and five pointed leaves around a disc. Measured from frame 14 of the 1891 crest book. 丸い芯を囲んで竜胆の花と葉を五つずつ並べた紋です。1891年の紋帳の14コマの図から寸法を取りました。
 - **稲妻 (`hira-inazuma`).** A square spiral resting on its side. Measured from frame 7 of the 1891 crest book. 一辺を下にして角ばった渦を描いた紋です。1891年の紋帳の7コマの図から寸法を取りました。
 - **剣変り片喰 (`ken-kawari-katabami`).** Three fan-shaped blades alternating with three leaves inside a fine circle. Measured from frame 18 of the 1891 crest book. 細い円の中に扇形の剣と葉を三つずつ交互に並べた紋です。1891年の紋帳の18コマの図から寸法を取りました。

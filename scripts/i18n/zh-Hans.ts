@@ -687,6 +687,7 @@ export default {
     "maru-ni-futatsu-rindo": "圆框内的两朵龙胆",
     "itowa-ni-mitsu-wari-rindo": "极细圈内三等分的龙胆",
     "mitsuba-rindo": "三叶龙胆",
+    "tabane-rindo": "束茎龙胆",
     "rindo-guruma": "龙胆轮",
     "itowa-ni-yotsu-rindo": "极细圈内的四朵龙胆",
     "asagata-rinpo": "麻叶形法轮",

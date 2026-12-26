@@ -4,6 +4,7 @@ import { mitsuRindoBuild, mitsuSasaRindoBuild, rikyuRindoBuild } from "./drawn/g
 import { shochikubaiRindoBuild } from "./drawn/shochikubai-rindo.ts";
 import { defineCrest } from "./util.ts";
 import { rindoGurumaBuild } from "./drawn/rindo-guruma.ts";
+import { tabaneRindoBuild } from "./drawn/tabane-rindo.ts";
 
 export const mitsubaRindo = defineCrest({
   id: "mitsuba-rindo",
@@ -147,4 +148,22 @@ export const rindoGuruma = defineCrest({
     ja: "小さな円のまわりに、まっすぐな茎のついた花五輪と先のとがった葉五枚を交互に並べます。各葉に白い筋を一本、各花に白い弧を一本と短い筋を三本入れます。",
   },
   build: rindoGurumaBuild,
+});
+
+export const tabaneRindo = defineCrest({
+  id: "tabane-rindo",
+  name: { en: "Gentian with bundled stalks", ja: "束ね竜胆" },
+  reading: "たばねりんどう",
+  romaji: "tabane rindō",
+  frame: "none",
+  motifs: [{ motif: "gentian", count: 3, arrangement: "upright" }, { motif: "bamboo-grass", count: 5, arrangement: "upright" }],
+  families: [],
+  aliases: [],
+  source: { ...MEIJI_MONCHO, frame: 14, place: { en: "left page, second row, first column from the right: うづりんどう", ja: "左頁、二段目、右から一列目「うづりんどう」" }, read: "2026-12-26", measured: true },
+  measured: "The print has a broad central flower, two smaller flowers and a straight-ended bundle. Nine visible divisions give ten stalks. The left outer leaf is clear and the right one is mostly hidden. The two sides are mirrored around the central flower and leaf. The pointed leaves use the lens leaf of frames 23 and 38 of the 1892 book and the side flowers its frame 13 gentian. The first kana is uncertain.",
+  construction: {
+    en: "A large gentian overlaps two smaller ones. Five pointed leaves hang below, the middle one in front. Ten straight stalks form a bundle with a flat end.",
+    ja: "大きな竜胆の花が二輪の小さな花に重なります。下に先のとがった葉を五枚垂らし、中央の葉を手前に置きます。まっすぐな茎十本を束ね、下端をそろえます。",
+  },
+  build: tabaneRindoBuild,
 });

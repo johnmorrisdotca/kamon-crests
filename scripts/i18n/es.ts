@@ -687,6 +687,7 @@ export default {
     "maru-ni-futatsu-rindo": "Dos gencianas en un círculo",
     "itowa-ni-mitsu-wari-rindo": "Genciana dividida en tres en un aro de hilo",
     "mitsuba-rindo": "Genciana de tres hojas",
+    "tabane-rindo": "Genciana con tallos agrupados",
     "rindo-guruma": "Rueda de gencianas",
     "itowa-ni-yotsu-rindo": "Cuatro gencianas en un aro de hilo",
     "asagata-rinpo": "Rueda del Dharma en forma de hoja de cáñamo",

@@ -687,6 +687,7 @@ export default {
     "maru-ni-futatsu-rindo": "원 안의 용담 둘",
     "itowa-ni-mitsu-wari-rindo": "실 고리 안의 삼등분한 용담",
     "mitsuba-rindo": "세 잎 용담",
+    "tabane-rindo": "줄기를 묶은 용담",
     "rindo-guruma": "용담 바퀴",
     "itowa-ni-yotsu-rindo": "실 고리 안의 용담 넷",
     "asagata-rinpo": "삼잎 모양 윤보",

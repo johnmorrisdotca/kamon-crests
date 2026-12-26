@@ -687,6 +687,7 @@ export default {
     "maru-ni-futatsu-rindo": "Deux gentianes dans un cercle",
     "itowa-ni-mitsu-wari-rindo": "Gentiane divisée en trois dans un anneau filiforme",
     "mitsuba-rindo": "Gentiane à trois feuilles",
+    "tabane-rindo": "Gentiane aux tiges groupées",
     "rindo-guruma": "Roue de gentianes",
     "itowa-ni-yotsu-rindo": "Quatre gentianes dans un anneau filiforme",
     "asagata-rinpo": "Roue du Dharma en feuille de chanvre",

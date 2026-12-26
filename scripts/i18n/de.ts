@@ -687,6 +687,7 @@ export default {
     "maru-ni-futatsu-rindo": "Zwei Enziane im Kreis",
     "itowa-ni-mitsu-wari-rindo": "Dreifach geteilter Enzian im Fadenring",
     "mitsuba-rindo": "Dreiblättriger Enzian",
+    "tabane-rindo": "Enzian mit gebündelten Stängeln",
     "rindo-guruma": "Enzianrad",
     "itowa-ni-yotsu-rindo": "Vier Enziane im Fadenring",
     "asagata-rinpo": "Dharma-Rad in Hanfblattform",
