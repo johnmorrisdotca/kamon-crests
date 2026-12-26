@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **輪違い崩し (`wachigai-kuzushi`).** Four curved lenses surround a white four-pointed star. Eight smaller curved panels spread out to the edge of the circle, two beside each lens. Measured from frame 16 of the 1891 crest book. 四つのレンズ形で、先が四つある白い星を囲みます。それぞれの外側から小さな弧の形を二つずつ、合わせて八つ、円の縁まで広げます。1891年の紋帳の16コマの図から寸法を取りました。
 - **光琳抱き茗荷 (`korin-daki-myoga`).** Two myoga buds meet at the foot. Each has a small lobed tip, overlapping scales with broad openings and a long outer scale that curls inward at the bottom. Measured from frame 41 of the 1891 crest book. 茗荷のつぼみを二つ、根元で寄せます。それぞれの先には小さな丸い山があり、幅広く白く抜いた葉が重なります。外側の長い葉は下で内側へ巻きます。1891年の紋帳の41コマの図から寸法を取りました。
 - **抱き茗荷崩し (`daki-myoga-kuzushi`).** Two myoga buds face each other. Each has a scalloped arch with a curled tip above two overlapping scales. The outer scales curl inward at the base. Measured from frame 41 of the 1891 crest book. 茗荷のつぼみを二つ向かい合わせにします。それぞれ二枚の葉を重ね、その上に波形の弧を伸ばして先を巻きます。外側の葉は根元で内側に巻きます。1891年の紋帳の41コマの図から寸法を取りました。
 - **中輪に痩せ万字 (`chuwa-ni-yase-manji`).** Four slender arms bend to the left around a small centre. The figure stands on a corner in a medium ring, with its left and right tips farther out than the other two. Measured from frame 34 of the 1891 crest book. 細い腕が四本、中央から伸びて左に曲がります。中輪の中で隅を立て、左右の先を上下の先より外まで伸ばします。1891年の紋帳の34コマの図から寸法を取りました。

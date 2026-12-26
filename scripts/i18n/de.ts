@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "wachigai-kuzushi": "Stilisierte verschlungene Ringe",
     "korin-daki-myoga": "Sich umarmende Myoga im Korin-Stil",
     "daki-myoga-kuzushi": "Stilisierte, sich umarmende Myoga",
     "chuwa-ni-yase-manji": "Schlankes Manji im mittleren Ring",
