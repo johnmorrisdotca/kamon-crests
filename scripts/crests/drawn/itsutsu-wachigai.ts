@@ -16,7 +16,7 @@ export const itsutsuWachigaiBuild = (c: Builder): void => {
   const over = turn(thickArc(top, radius, width + gap * 2, -145 * DEG, -35 * DEG), 72);
   const field = disc(centre, room + 1);
   const arc = carveWhere([...band, ...over, ...field], (p) => inside(band, p) && !inside(over, p) && inside(field, p));
-  const seam = thickArc(top, radius + width / 2, gap, -65 * DEG, -30 * DEG);
+  const seam = thickArc(top, radius + width / 2 + gap / 2, gap, -65 * DEG, -30 * DEG);
   const angles = [0, 72, 144, 216, 288];
   const rim = carve([disc(centre, R)], [disc(centre, room), ...angles.map((angle) => turn(seam, angle))]);
   c.precision(3);
