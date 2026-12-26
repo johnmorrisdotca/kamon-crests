@@ -384,6 +384,7 @@ export default {
     "mitsuwari-kuchinashi": "三等分的栀子",
     "kuwagata-bishi": "锹形菱",
     "maru-ni-mitsu-kuchinashi": "圆框内的三朵栀子",
+    "itowa-ni-muko-kuchinashi": "极细圈内的正面栀子花",
     "mitsu-kurumi": "三颗核桃",
     "mitsu-kohone": "三朵萍蓬草",
     "tsuru-kohone": "带蔓的萍蓬草",

@@ -384,6 +384,7 @@ export default {
     "mitsuwari-kuchinashi": "삼등분한 치자",
     "kuwagata-bishi": "투구 뿔 마름모",
     "maru-ni-mitsu-kuchinashi": "원 안의 치자 셋",
+    "itowa-ni-muko-kuchinashi": "실 고리 안의 정면에서 본 치자꽃",
     "mitsu-kurumi": "호두 셋",
     "mitsu-kohone": "개연꽃 셋",
     "tsuru-kohone": "덩굴 개연꽃",

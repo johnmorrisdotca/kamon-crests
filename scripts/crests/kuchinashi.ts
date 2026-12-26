@@ -1,6 +1,7 @@
 import { mitsuwariKuchinashiBuild, maruNiMitsuKuchinashiBuild } from "./drawn/kuchinashi.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { kuchinashiBishiBuild } from "./drawn/kuchinashi-bishi.ts";
+import { itowaNiMukoKuchinashiBuild } from "./drawn/muko-kuchinashi.ts";
 import { defineCrest } from "./util.ts";
 
 export const mitsuwariKuchinashi = defineCrest({
@@ -54,4 +55,22 @@ export const kuwagataBishi = defineCrest({
     "From the cell, in its pixels (1.591 to a unit, the side tips on the layout circle, the centre where the lens lines cross). The outline's outer edge, along rays from the centre in each quarter: the side lobes of the upper two quarters and the lower right lie within 2.4 of ours, an arc of 72 through the tip with its centre 52 from the centre; the lower left lobe bulges up to 7.2 further out, 15 to 40 degrees below the axis, and ours follows the other three. The upper arch's tip is 78.5 out and the lower one's 72.9; ours stands at their mean, 76, on arcs of 48 with their centres 31 from the centre, so the upper arch's edge is up to 4.1 outside ours, and the lower arch, which the print sets about 3 to the right, is up to 5.6 inside ours on its left and up to 4.1 outside on its right. The eggs, to the middle of their lines: the upper one's round end 14.8 out, at its widest 15.5 either side; the lower one's end 12.8 out, at its widest 13.2, its middle about 3.3 to the right; both pointed at the arch's tip. Ours is one egg, mirrored: its end 14 out, a round end of 13 and sides of 75, within 2.4 of the upper egg's half width and 3 of the lower one's. The lens lines rise to about 10.3 from the axis, 55 to 60 out; ours, circles of 125 through the centre and the tip, are within 2.9 of their mean, the print's lines lying flatter near the centre. The rings' centres are 7.5 above and 5.7 below the centre, their lines about 2.4 from their centres (ours 6.5 and 2.5). The print's lines are about 2.5 wide; ours are white lines 2.5 wide down their middles.",
   source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "left page, fourth row, fourth column from the right: くわがたびし", ja: "左頁、四段目、右から四列目「くわがたびし」" }, read: "2026-12-06", measured: true },
   build: kuchinashiBishiBuild,
+});
+
+export const itowaNiMukoKuchinashi = defineCrest({
+  id: "itowa-ni-muko-kuchinashi",
+  name: { en: "Front-facing gardenia in a thread ring", ja: "糸輪に向こう梔子" },
+  reading: "いとわにむこうくちなし",
+  romaji: "itowa ni mukō kuchinashi",
+  frame: "ring-thread",
+  motifs: [{ motif: "gardenia", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["糸わむかふくちなし"],
+  source: { ...MEIJI_MONCHO, frame: 32, place: { en: "left page, first row, second column from the right: 糸わむかふくちなし", ja: "左頁、一段目、右から二列目「糸わむかふくちなし」" }, read: "2026-12-26", measured: true },
+  measured: "In print pixels from the ring's centre the petal tips stand about 152 out, on the ring's inner edge, the notches between them 80 to 106 and the small circle 16 to 23. The twelve printed half petals differ by up to 24; here all are equal, each edge one arc, with the notches at 0.61 of the reach. The ring is the package's thread ring with its usual white inside; the print's is about 11 wide and the petals touch it. The dot in the middle is the compass mark and is left out.",
+  construction: {
+    en: "One gardenia seen from the front, inside a thread ring. Six equal pointed petals spread from the middle, one of them straight up, and a white circle marks the heart.",
+    ja: "糸輪の中に、正面から見た梔子の花を一つ描きます。先のとがった同じ形の花びらを六枚、一枚を真上に向けて開き、真ん中に白い円を一本入れて花の芯にします。",
+  },
+  build: itowaNiMukoKuchinashiBuild,
 });

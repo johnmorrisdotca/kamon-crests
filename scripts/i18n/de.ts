@@ -384,6 +384,7 @@ export default {
     "mitsuwari-kuchinashi": "Dreifach geteilte Gardenie",
     "kuwagata-bishi": "Raute aus Helmhörnern",
     "maru-ni-mitsu-kuchinashi": "Drei Gardenien im Kreis",
+    "itowa-ni-muko-kuchinashi": "Gardenie, frontal, im Fadenring",
     "mitsu-kurumi": "Drei Walnüsse",
     "mitsu-kohone": "Drei Teichrosen",
     "tsuru-kohone": "Rankende Teichrose",

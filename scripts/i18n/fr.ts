@@ -384,6 +384,7 @@ export default {
     "mitsuwari-kuchinashi": "Gardénia divisé en trois",
     "kuwagata-bishi": "Losange de cornes de casque",
     "maru-ni-mitsu-kuchinashi": "Trois gardénias dans un cercle",
+    "itowa-ni-muko-kuchinashi": "Gardénia de face dans un anneau filiforme",
     "mitsu-kurumi": "Trois noix",
     "mitsu-kohone": "Trois nénuphars jaunes",
     "tsuru-kohone": "Nénuphar jaune à vrilles",
