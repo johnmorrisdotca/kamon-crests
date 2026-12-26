@@ -99,6 +99,7 @@ export default {
     "itowa-ni-e-botan": "Pivoine peinte dans un anneau filiforme",
     "hatsuki-kyo-giku": "Chrysanthème de Kyoto avec feuilles",
     "korin-zuru": "Grue de Kōrin",
+    "chuwa-ni-tsukuri-zuru": "Grue stylisée dans un anneau moyen",
     "mamuki-tsuru-no-maru": "Grue de face en rond",
     "mai-zuru": "Grue dansante",
     "matsuba-maru-ni-kiri-zuru": "Grue de paulownia dans un anneau d’aiguilles de pin",

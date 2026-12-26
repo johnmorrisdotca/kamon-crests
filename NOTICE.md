@@ -1101,6 +1101,8 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 (明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
 used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
+- 中輪に作り鶴 (`chuwa-ni-tsukuri-zuru`) was measured from [frame 26](https://dl.ndl.go.jp/pid/780551/1/26), left page, second row, second column from the right (中わつくりつる). Read 2026-12-26. / 2026年12月26日に26コマ左頁、二段目、右から二列目「中わつくりつる」を確認しました。
+
 - 重ね銀杏 (`kasane-icho`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780551/1/6), right page, second row, second column from the right (かさねいてふ). Read 2026-12-26. / 2026年12月26日に6コマ右頁、二段目、右から二列目「かさねいてふ」を確認しました。
 
 - 剣銀杏 (`ken-icho`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780551/1/6), right page, second row, first column from the right (けんいてふ). Read 2026-12-26. / 2026年12月26日に6コマ右頁、二段目、右から一列目「けんいてふ」を確認しました。

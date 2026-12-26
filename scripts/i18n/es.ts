@@ -99,6 +99,7 @@ export default {
     "itowa-ni-e-botan": "Peonía dibujada en un aro de hilo",
     "hatsuki-kyo-giku": "Crisantemo de Kioto con hojas",
     "korin-zuru": "Grulla de Kōrin",
+    "chuwa-ni-tsukuri-zuru": "Grulla estilizada en un aro medio",
     "mamuki-tsuru-no-maru": "Grulla de frente en un círculo",
     "mai-zuru": "Grulla danzante",
     "matsuba-maru-ni-kiri-zuru": "Grulla de paulownia en un aro de agujas de pino",

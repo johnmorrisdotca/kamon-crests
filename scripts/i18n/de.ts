@@ -99,6 +99,7 @@ export default {
     "itowa-ni-e-botan": "Bild-Pfingstrose im Fadenring",
     "hatsuki-kyo-giku": "Kyoto-Chrysantheme mit Blättern",
     "korin-zuru": "Kōrin-Kranich",
+    "chuwa-ni-tsukuri-zuru": "Stilisierter Kranich im mittleren Ring",
     "mamuki-tsuru-no-maru": "Kranich, frontal, im Kreis",
     "mai-zuru": "Tanzender Kranich",
     "matsuba-maru-ni-kiri-zuru": "Paulownien-Kranich im Kiefernnadelring",

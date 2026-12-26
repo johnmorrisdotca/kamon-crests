@@ -99,6 +99,7 @@ export default {
     "itowa-ni-e-botan": "실 고리 안의 그림 모란",
     "hatsuki-kyo-giku": "잎 달린 교토 국화",
     "korin-zuru": "고린 학",
+    "chuwa-ni-tsukuri-zuru": "중간 고리 안의 양식화한 학",
     "mamuki-tsuru-no-maru": "원 안의 정면을 향한 학",
     "mai-zuru": "춤추는 학",
     "matsuba-maru-ni-kiri-zuru": "솔잎 고리 안의 오동나무 학",

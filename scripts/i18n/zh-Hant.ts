@@ -99,6 +99,7 @@ export default {
     "itowa-ni-e-botan": "極細圈內的繪牡丹",
     "hatsuki-kyo-giku": "帶葉的京菊",
     "korin-zuru": "光琳鶴",
+    "chuwa-ni-tsukuri-zuru": "中圈內的變形鶴",
     "mamuki-tsuru-no-maru": "圓形的正面鶴",
     "mai-zuru": "舞鶴",
     "matsuba-maru-ni-kiri-zuru": "松葉圈內的桐鶴",
