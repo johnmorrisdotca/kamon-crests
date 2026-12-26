@@ -1356,6 +1356,7 @@ export default {
     "migi-hitotsu-tomoe": "Tomoe droit à une virgule",
     "hoso-mitsu-domoe": "Trois tomoe élancés",
     "maru-ni-hidari-mitsu-tomoe": "Tomoe gauche à trois virgules dans un cercle",
+    "tsuru-tomoe": "Trois tomoe dans un anneau divisé",
     "maru-ni-migi-mitsu-tomoe": "Tomoe droit à trois virgules dans un cercle",
     "neji-tomoe": "Tomoe torsadé",
     "hidari-futatsu-tomoe": "Tomoe gauche à deux virgules",

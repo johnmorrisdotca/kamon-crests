@@ -1356,6 +1356,7 @@ export default {
     "migi-hitotsu-tomoe": "Tomoe de una coma a la derecha",
     "hoso-mitsu-domoe": "Tres tomoe esbeltos",
     "maru-ni-hidari-mitsu-tomoe": "Tomoe de tres comas a la izquierda en un círculo",
+    "tsuru-tomoe": "Tres tomoe en un aro dividido",
     "maru-ni-migi-mitsu-tomoe": "Tomoe de tres comas a la derecha en un círculo",
     "neji-tomoe": "Tomoe retorcido",
     "hidari-futatsu-tomoe": "Tomoe de dos comas a la izquierda",

@@ -1356,6 +1356,7 @@ export default {
     "migi-hitotsu-tomoe": "Rechtes Einzel-Tomoe",
     "hoso-mitsu-domoe": "Drei schlanke Tomoe",
     "maru-ni-hidari-mitsu-tomoe": "Linkes Drei-Tomoe im Kreis",
+    "tsuru-tomoe": "Drei Tomoe im geteilten Ring",
     "maru-ni-migi-mitsu-tomoe": "Rechtes Drei-Tomoe im Kreis",
     "neji-tomoe": "Gedrehtes Tomoe",
     "hidari-futatsu-tomoe": "Linkes Zwei-Tomoe",

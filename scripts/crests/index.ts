@@ -1067,6 +1067,9 @@ modules.push(itsutsuWachigai);
 import * as itowachigaiKanawa from "./itowachigai-kanawa.ts";
 modules.push(itowachigaiKanawa);
 
+import * as tomoeForms from "./tomoe-forms.ts";
+modules.push(tomoeForms);
+
 import * as kakuFrames from "./kaku-frames.ts";
 modules.push(kakuFrames);
 

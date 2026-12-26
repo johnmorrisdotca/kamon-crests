@@ -1356,6 +1356,7 @@ export default {
     "migi-hitotsu-tomoe": "右旋单巴",
     "hoso-mitsu-domoe": "细长三巴",
     "maru-ni-hidari-mitsu-tomoe": "圆框内的左旋三巴",
+    "tsuru-tomoe": "分环内的三巴",
     "maru-ni-migi-mitsu-tomoe": "圆框内的右旋三巴",
     "neji-tomoe": "扭转的巴",
     "hidari-futatsu-tomoe": "左旋双巴",

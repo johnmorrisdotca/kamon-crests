@@ -1356,6 +1356,7 @@ export default {
     "migi-hitotsu-tomoe": "오른쪽 도모에 하나",
     "hoso-mitsu-domoe": "가느다란 도모에 셋",
     "maru-ni-hidari-mitsu-tomoe": "원 안의 왼쪽 도모에 셋",
+    "tsuru-tomoe": "위아래가 나뉜 고리 안의 도모에 셋",
     "maru-ni-migi-mitsu-tomoe": "원 안의 오른쪽 도모에 셋",
     "neji-tomoe": "비틀린 도모에",
     "hidari-futatsu-tomoe": "왼쪽 도모에 둘",
