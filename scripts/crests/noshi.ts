@@ -179,10 +179,10 @@ export const chigaiNoshi = defineCrest({
   families: [],
   aliases: ["違ひのし"],
   source: { ...MEIJI_MONCHO, frame: 31, place: { en: "right page, first row, second column from the right: 違ひのし", ja: "右頁、一段目、右から二列目「違ひのし」" }, read: "2026-12-26", measured: true },
-  measured: "The two bundles span about 321 pixels from the left to the right folds. The three lower strips fan out at each foot. The top flaps are about 42 to 46 pixels wide. The angles and lengths on the two sides are averaged. The strip from the left passes over the one from the right at the crossing. The paper is solid with one white line at each fold.",
+  measured: "The two bundles span about 321 pixels from the left to the right folds. The three lower strips fan out at each foot. The top flaps are about 42 to 46 pixels wide. The angles and lengths on the two sides are averaged. The strip from the left passes over the one from the right. A single white line runs up from the lower left across the three strips at the crossing, as in the print.",
   construction: {
-    en: "Two bundles of noshi cross near the foot. On each side a broad strip curves down in front of a folded end, and another folded strip reaches out to the side. Each foot spreads into three strips. The bundle from the left lies over the other.",
-    ja: "熨斗を二つ、下のほうで交差させます。左右とも太い帯を折り返した端の手前に曲げ、もう一つの折り端を横に出します。下では帯を三本に広げ、左からの熨斗を手前に重ねます。",
+    en: "Two bundles of noshi cross near the foot. Each has an upright strip, a folded end at the top and a strip that reaches out to the side. The left bundle lies in front. A fold runs across the three strips at the crossing, and the strips fan out below it.",
+    ja: "熨斗を二つ、下のほうで交差させます。それぞれに立ち上がる帯、上で折り返した端、横に伸びる帯があります。左からの熨斗を手前に重ねます。交差するところで三本の帯を横切る折り目を入れ、その下で帯を広げます。",
   },
   build: chigaiNoshiBuild,
 });
