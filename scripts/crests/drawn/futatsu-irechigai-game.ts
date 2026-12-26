@@ -42,12 +42,12 @@ function plates(c: Builder): Region[] {
 export function futatsuIrechigaiGameBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0,R);
-  const hair = carve(clip(tail),[...strands,...line([[29,18,1],[60,-13],[89,-36,1]],6)]);
+  const hair = carve(clip(tail),[...strands,...line([[29,19,1],[60,-12],[89,-35,1]],7)]);
   const eye = disc([15,76],2.6);
   const face = carve([head],[eye,thickSeg([0,64],[9,69],2),thickSeg([5,60],[13,67],2)]);
   const armour = carve(clip(shell),[plateField]);
   const tiles = plates(c);
-  c.fill('turtle',toPath([rim,disc([0,0],94)],{k:1}),'evenodd');
+  c.fill("turtle",toPath([rim,disc([0,0],94)],{k:1}),"evenodd");
   for(const turn of [0,180]) {
     c.group(()=>{
       for(const part of [hair,face,[claw],armour,tiles]) c.fill("turtle",toPath(part,{k:1,turn}),"evenodd");
