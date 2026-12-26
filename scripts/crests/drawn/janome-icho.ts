@@ -25,7 +25,7 @@ export const janomeIchoBuild = (c: Builder): void => {
     ...line([[0, 29, 1], [-18, 43], [-30, 51], [-45, 55, 1]], white),
     ...line([[8, 31, 1], [2, 52], [-2, 73, 1]], white),
     ...line([[16, 31, 1], [20, 50], [29, 69, 1]], white),
-    disc([8, 87], 3.6), ...line([[8, 87, 1], [11, 99, 1]], white),
+    disc([-40, 78], 3.6), ...line([[-40, 78, 1], [-45, 88, 1]], white),
   ]);
   const stalk = carve([neck], [heart, ...seam]);
   c.precision(3);
