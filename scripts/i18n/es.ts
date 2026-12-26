@@ -306,6 +306,7 @@ export default {
     "itowa-ni-ken-mitsu-karahana": "Flor de arabesco de tres pétalos con espadas en un aro de hilo",
     "mitsuwari-karahana": "Tres flores de arabesco divididas",
     "ken-karahana": "Flor de arabesco con espada",
+    "ken-yotsu-karahana": "Flor de arabesco de cuatro pétalos con espadas",
     "kikyo": "Campanilla china",
     "kikyo-eda-maru": "Rama de campanilla china en círculo",
     "yokomi-hana-kikyo": "Flor de campanilla china de perfil",

@@ -306,6 +306,7 @@ export default {
     "itowa-ni-ken-mitsu-karahana": "Fleur d’arabesque à trois pétales et épées dans un anneau filiforme",
     "mitsuwari-karahana": "Trois fleurs d’arabesque divisées",
     "ken-karahana": "Fleur d’arabesque à épée",
+    "ken-yotsu-karahana": "Fleur d’arabesque à quatre pétales et épées",
     "kikyo": "Platycodon",
     "kikyo-eda-maru": "Rameau de platycodon en rond",
     "yokomi-hana-kikyo": "Platycodon vu de côté",

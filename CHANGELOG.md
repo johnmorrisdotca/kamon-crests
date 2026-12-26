@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **剣四つ唐花 (`ken-yotsu-karahana`).** Four petals alternate with four sword points around one disc. Measured from frame 21 of the 1891 crest book. 丸い中心のまわりに花びらと剣先を四つずつ交互に並べた紋です。1891年の紋帳の21コマの図から寸法を取りました。
+
 - **糸輪に剣三つ唐花 (`itowa-ni-ken-mitsu-karahana`).** Three petals alternate with three swords in a thread ring. Measured from frame 21 of the 1891 crest book. 糸輪の中に花びらと剣を三つずつ交互に並べた紋です。1891年の紋帳の21コマの図から寸法を取りました。
 
 - **中輪に作り鶴 (`chuwa-ni-tsukuri-zuru`).** A crane faces left inside a rounded arch in a medium ring. Measured from frame 26 of the 1891 crest book. 中輪の中で、上の丸い枠の中に左向きの鶴を描いた紋です。1891年の紋帳の26コマの図から寸法を取りました。

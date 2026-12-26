@@ -306,6 +306,7 @@ export default {
     "itowa-ni-ken-mitsu-karahana": "Dreiblättrige Arabeskenblüte mit Schwertern im Fadenring",
     "mitsuwari-karahana": "Drei geteilte Arabeskenblüten",
     "ken-karahana": "Arabeskenblüte mit Schwert",
+    "ken-yotsu-karahana": "Vierblättrige Arabeskenblüte mit Schwertern",
     "kikyo": "Ballonblume",
     "kikyo-eda-maru": "Ballonblumenzweig im Rund",
     "yokomi-hana-kikyo": "Ballonblume in Seitenansicht",

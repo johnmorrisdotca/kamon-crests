@@ -306,6 +306,7 @@ export default {
     "itowa-ni-ken-mitsu-karahana": "極細圈內帶劍的三瓣唐花",
     "mitsuwari-karahana": "三等分的唐花",
     "ken-karahana": "帶劍的唐花",
+    "ken-yotsu-karahana": "帶劍的四瓣唐花",
     "kikyo": "桔梗",
     "kikyo-eda-maru": "桔梗枝圍成的圓",
     "yokomi-hana-kikyo": "側面桔梗花",
