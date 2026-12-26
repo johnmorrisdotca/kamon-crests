@@ -232,6 +232,7 @@ export default {
     "mitsuba-kaji-no-ha": "Tres hojas de morera de papel",
     "maru-ni-kaji-no-ha": "Hoja de morera de papel en un círculo",
     "wari-kaji-no-ha": "Hojas partidas de morera de papel",
+    "mitsu-oi-kaji-no-ha": "Tres hojas de morera de papel en rueda",
     "daki-kaji-no-ha": "Hojas de morera de papel abrazadas",
     "maru-ni-daki-kaji-no-ha": "Hojas de morera de papel abrazadas en un círculo",
     "hosowa-ni-mitsu-kaji": "Tres hojas de morera de papel en un aro fino",

@@ -232,6 +232,7 @@ export default {
     "mitsuba-kaji-no-ha": "三片構樹葉",
     "maru-ni-kaji-no-ha": "圓框內的構樹葉",
     "wari-kaji-no-ha": "分開的構樹葉",
+    "mitsu-oi-kaji-no-ha": "三片相追的構樹葉",
     "daki-kaji-no-ha": "相抱的構樹葉",
     "maru-ni-daki-kaji-no-ha": "圓框內相抱的構樹葉",
     "hosowa-ni-mitsu-kaji": "細圈內的三片構樹葉",

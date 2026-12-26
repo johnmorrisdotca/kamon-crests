@@ -2,6 +2,7 @@ import { dakiKajiNoHaBuild } from "./drawn/daki-kaji-no-ha.ts";
 // Crests of leaves and sprays: oak, hollyhock, sword-leaf, ginkgo, maple, bamboo grass, ivy, ginger, the nine bamboo-grass leaves, the pine, the clove, the paper-mulberry leaf.
 import { R } from "../construct/geo.ts";
 import { READ, MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { mitsuOiKajiNoHaBuild } from "./drawn/mitsu-oi-kaji-no-ha.ts";
 import { wariKajiNoHaBuild } from "./drawn/wari-kaji-no-ha.ts";
 import { aoiBuild } from "./drawn/aoi.ts";
 import { TACHI_AOI_REACH, tachiAoiStandingBuild } from "./drawn/tachi-aoi-standing.ts";
@@ -838,4 +839,23 @@ export const wariKajiNoHa = defineCrest({
     ja: "梶の葉を二つに分けて向かい合わせます。それぞれに外側を回る長い裂片が一つ、中央へ伸びる小さい裂片が二つあります。白い葉脈を左右から枝分かれさせ、下のすき間に二つに割れた柄を置きます。",
   },
   build: wariKajiNoHaBuild,
+});
+
+export const mitsuOiKajiNoHa = defineCrest({
+  id: "mitsu-oi-kaji-no-ha",
+  name: { en: "Three chasing paper-mulberry leaves", ja: "三つ追い梶の葉" },
+  reading: "みつおいかじのは",
+  romaji: "mitsu oi kaji no ha",
+  frame: "none",
+  motifs: [{ motif: "paper-mulberry", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツおひかぢのは"],
+  source: { ...MEIJI_MONCHO, frame: 20, place: { en: "left page, first row, fourth column from the right: 三ツおひかぢのは", ja: "左頁、一段目、右から四列目「三ツおひかぢのは」" }, read: "2026-12-26", measured: true },
+  measured: "The three bent leaves follow a circle about 318 pixels wide. Each has a long main rib, smaller veins spreading into four side lobes, and a short rounded stalk at the end. The three leaves differ by a few pixels at the tips. The drawing uses one leaf turned by 120 degrees, with matching veins and equal spaces between the leaves.",
+  construction: {
+    en: "Three paper-mulberry leaves chase one another round an open middle. Each has a rounded stalk and a long white vein that curves towards the next stalk. Smaller white veins branch into the lobes on either side.",
+    ja: "梶の葉を三枚、中央を空けて追いかけるように並べます。丸い柄から長い白い葉脈を曲げて、次の葉の柄のほうへ伸ばします。左右の裂片には細い白い葉脈を枝分かれさせます。",
+  },
+  placementBuild: { module: new URL("./drawn/mitsu-oi-kaji-no-ha.ts", import.meta.url), export: "mitsuOiKajiNoHaBuild" },
+  build: mitsuOiKajiNoHaBuild,
 });

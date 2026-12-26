@@ -232,6 +232,7 @@ export default {
     "mitsuba-kaji-no-ha": "Trois feuilles de mûrier à papier",
     "maru-ni-kaji-no-ha": "Feuille de mûrier à papier dans un cercle",
     "wari-kaji-no-ha": "Feuilles de mûrier à papier fendues",
+    "mitsu-oi-kaji-no-ha": "Trois feuilles de mûrier à papier en ronde",
     "daki-kaji-no-ha": "Feuilles de mûrier à papier enlacées",
     "maru-ni-daki-kaji-no-ha": "Feuilles de mûrier à papier enlacées dans un cercle",
     "hosowa-ni-mitsu-kaji": "Trois feuilles de mûrier à papier dans un anneau fin",
