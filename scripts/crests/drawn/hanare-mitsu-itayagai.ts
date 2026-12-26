@@ -1,0 +1,33 @@
+import type { Builder } from "../../construct/builder.ts";
+import { bowedArc, DEG, disc, mirrored, reversedRun, rotated, toPath } from "../../construct/compass.ts";
+import type { Region } from "../../construct/compass.ts";
+import { C0, R } from "../../construct/geo.ts";
+import { smoothRun, stacked } from "../../construct/smooth-run.ts";
+import { both, line, pair } from "./heart-tachibana.ts";
+import { mirroredParts, solid } from "./solid-parts.ts";
+
+export const hanareMitsuItayagaiBuild = (c: Builder): void => {
+  const W = 2;
+  c.precision(3);
+  c.guideCircle(C0, R);
+  const side: Region = [
+    bowedArc([17, 88], [41, 80], 5.2),
+    bowedArc([41, 80], [69, 62], 6.2),
+    bowedArc([69, 62], [21, 26], -6.1),
+    bowedArc([21, 26], [15, 20], -0.8),
+    bowedArc([15, 20], [0, 19], 1),
+  ];
+  const fan = [bowedArc([-17, 88], [17, 88], 6), ...side, ...reversedRun(side.map(mirrored))];
+  const ribs = pair([
+    ...line([[17.2, 89, 1], [10, 72], [5, 50], [4, 23, 1]], W),
+    ...line([[41.6, 81, 1], [28, 70], [17, 51], [10, 22, 1]], W),
+  ]);
+  const cup = both([[0, 29], [8, 27], [16, 22, 1], [9, 13], [0, 9]]);
+  const ear = smoothRun([[15, 17, 1], [26, 22], [32, 34], [29, 49, 1], [18, 43, 1], [11, 23, 1]]);
+  const parts = [solid(ear), ...mirroredParts([solid(ear)]), solid(fan, ribs), solid(cup)];
+  const groundParts = [cup, ear, ear.map(mirrored)];
+  const [ground] = stacked([{ ink: [disc([0, 0], 23)] }, ...[0, 120, 240].flatMap((a) => groundParts.map((edge) => solid(edge.map((p) => rotated(p, -a * DEG)))))], W);
+  c.fill("shell", toPath(ground, { k: 1 }), "evenodd");
+  const shell = stacked(parts, W).flat();
+  for (const turn of [0, 120, 240]) c.fill("shell", toPath(shell, { k: 1, turn }), "evenodd");
+};

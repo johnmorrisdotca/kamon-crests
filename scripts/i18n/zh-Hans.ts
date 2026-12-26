@@ -697,6 +697,7 @@ export default {
     "maru-ni-futatsu-hamaguri": "圆框内的两个蛤蜊",
     "maru-ni-mitsu-hamaguri": "圆框内的三个蛤蜊",
     "mitsu-itayagai": "三个扇贝",
+    "hanare-mitsu-itayagai": "三个分开的扇贝",
     "mitsu-kashira-awase-itayagai": "三个聚头扇贝",
     "kabuto-gai": "盔形贝",
     "itayagai": "扇贝",

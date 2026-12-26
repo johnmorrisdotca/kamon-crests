@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **離れ三つ板屋貝 (`hanare-mitsu-itayagai`).** Three separate scallops open out from a small disc. Measured from frame 7 of the 1891 crest book. 小さな円のまわりに板屋貝を三つ離して並べた紋です。1891年の紋帳の7コマの図から寸法を取りました。
 - **三つ板屋貝 (`mitsu-itayagai`).** Three scallops with curved bands on their ribs form a roundel. Measured from frame 7 of the 1891 crest book. 筋に弧の帯を入れた板屋貝を三つ、丸く並べた紋です。1891年の紋帳の7コマの図から寸法を取りました。
 - **浮線南天 (`fusen-nanten`).** Two arching leaves frame six nandina berries and three pointed leaves. Measured from frame 28 of the 1891 crest book. 弓なりの葉二枚の中に南天の実六つと先のとがった葉三枚を置いた紋です。1891年の紋帳の28コマの図から寸法を取りました。
 - **六角轡 (`rokkaku-kutsuwa`).** A horse bit with eight sides and four triangular openings. Measured from frame 31 of the 1891 crest book. 八つの辺を持つ轡に三角の穴を四つ開けた紋です。1891年の紋帳の31コマの図から寸法を取りました。

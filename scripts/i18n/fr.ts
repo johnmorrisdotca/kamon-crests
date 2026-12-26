@@ -697,6 +697,7 @@ export default {
     "maru-ni-futatsu-hamaguri": "Deux palourdes dans un cercle",
     "maru-ni-mitsu-hamaguri": "Trois palourdes dans un cercle",
     "mitsu-itayagai": "Trois coquilles Saint-Jacques",
+    "hanare-mitsu-itayagai": "Trois coquilles Saint-Jacques séparées",
     "mitsu-kashira-awase-itayagai": "Trois coquilles Saint-Jacques, têtes réunies",
     "kabuto-gai": "Coquillage-casque",
     "itayagai": "Coquille Saint-Jacques",

@@ -1161,6 +1161,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 六角轡 (`rokkaku-kutsuwa`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), left page, second row, third column from the right (六角くつわ). Read 2026-12-26. / 2026年12月26日に31コマ左頁、二段目、右から三列目「六角くつわ」を確認しました。
 - 浮線南天 (`fusen-nanten`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), left page, second row, second column from the right (布仙南天). Read 2026-12-26. / 2026年12月26日に28コマ左頁、二段目、右から二列目「布仙南天」を確認しました。
 - 三つ板屋貝 (`mitsu-itayagai`) was measured from [frame 7](https://dl.ndl.go.jp/pid/780551/1/7), left page, first row, third column from the right (三ツいたら貝). Read 2026-12-26. / 2026年12月26日に7コマ左頁、一段目、右から三列目「三ツいたら貝」を確認しました。
+- 離れ三つ板屋貝 (`hanare-mitsu-itayagai`) was measured from [frame 7](https://dl.ndl.go.jp/pid/780551/1/7), left page, first row, fourth column from the right (はなれ三ツいたら貝). Read 2026-12-26. / 2026年12月26日に7コマ左頁、一段目、右から四列目「はなれ三ツいたら貝」を確認しました。
 
 ## Names, readings and houses
 
