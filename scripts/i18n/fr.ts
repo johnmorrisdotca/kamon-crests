@@ -185,6 +185,7 @@ export default {
     "muko-ume-kuzushi": "Fleur de prunier stylisée, de face",
     "ura-neji-ume": "Fleur de prunier torsadée, de dos",
     "utena-umebachi": "Bol de prunier à calice",
+    "inyo-ura-ume": "Fleur de prunier yin et yang vue de dos",
     "wari-umebachi": "Bol de prunier divisé",
     "kimura-hana-ume": "Prunier en fleurs des Kimura",
     "ha-tsuki-mitsu-ume": "Trois fleurs de prunier avec feuilles",

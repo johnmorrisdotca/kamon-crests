@@ -185,6 +185,7 @@ export default {
     "muko-ume-kuzushi": "변형한 정면 매화",
     "ura-neji-ume": "뒷면에서 본 비틀린 매화",
     "utena-umebachi": "꽃받침 우메바치",
+    "inyo-ura-ume": "음양 뒷면 매화",
     "wari-umebachi": "갈라진 우메바치",
     "kimura-hana-ume": "기무라 꽃매화",
     "ha-tsuki-mitsu-ume": "잎 달린 매화 셋",

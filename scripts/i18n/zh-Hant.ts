@@ -185,6 +185,7 @@ export default {
     "muko-ume-kuzushi": "變形的正面梅花",
     "ura-neji-ume": "背面扭轉的梅花",
     "utena-umebachi": "帶花萼的梅缽",
+    "inyo-ura-ume": "陰陽背面梅花",
     "wari-umebachi": "分割的梅缽",
     "kimura-hana-ume": "木村花梅",
     "ha-tsuki-mitsu-ume": "三朵帶葉梅花",

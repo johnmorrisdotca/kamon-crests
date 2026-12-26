@@ -185,6 +185,7 @@ export default {
     "muko-ume-kuzushi": "Stilisierte Pflaumenblüte, frontal",
     "ura-neji-ume": "Gedrehte Pflaumenblüte von hinten",
     "utena-umebachi": "Pflaumenschale mit Kelch",
+    "inyo-ura-ume": "Yin-Yang-Pflaumenblüte von hinten",
     "wari-umebachi": "Geteilte Pflaumenschale",
     "kimura-hana-ume": "Blühende Kimura-Pflaume",
     "ha-tsuki-mitsu-ume": "Drei Pflaumenblüten mit Blättern",

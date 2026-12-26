@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **陰陽裏梅 (`inyo-ura-ume`).** Five rounded petals form a single face with five more peeking out behind them. A five-pointed calyx lies over the middle, with two white curves and a short stalk bending to the right. Measured from frame 30 of the 1891 crest book. 丸い花びら五枚が一つにつながり、奥からさらに五枚の花びらがのぞきます。中央に先のとがった五つのがくを重ね、白い曲線を二本入れ、短い柄を右に曲げます。1891年の紋帳の30コマの図から寸法を取りました。
 - **中陰星梅鉢 (`chu-kage-hoshi-umebachi`).** Five equal rings surround a smaller ring. The middle of each ring is open, and a narrow white gap separates each from its neighbours. Measured from frame 29 of the 1891 crest book. 同じ大きさの輪五つで、小さな輪を一つ囲みます。どの輪も中を白く抜き、隣り合う輪の間に細い白いすき間を残します。1891年の紋帳の29コマの図から寸法を取りました。
 - **梅の花 (`ume-no-hana`).** Five rounded petals meet around a small round centre. Each has one short white stamen with a rounded end. Five fine white lines divide the petals. Measured from frame 29 of the 1891 crest book. 小さな丸い中心のまわりに丸い花びらを五枚並べます。それぞれに先の丸い短い白いしべを一本入れ、花びらを細い白線五本で分けます。1891年の紋帳の29コマの図から寸法を取りました。
 - **鎖梅鉢 (`kusari-umebachi`).** Five round rings link in a circle. Each passes over one neighbour and under the other, and all five are threaded through a sixth ring in the middle. Measured from frame 29 of the 1891 crest book. 五つの輪を円形につなぎます。それぞれ片方の隣の輪の上を通り、もう片方の下を通ります。中央の六つ目の輪に五つとも通します。1891年の紋帳の29コマの図から寸法を取りました。

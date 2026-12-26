@@ -3,6 +3,7 @@ import { R } from "../construct/geo.ts";
 import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { inyoUraUmeBuild } from "./drawn/inyo-ura-ume.ts";
 import { chuKageHoshiUmebachiBuild } from "./drawn/chu-kage-hoshi-umebachi.ts";
 import { umeNoHanaBuild } from "./drawn/ume-no-hana.ts";
 import { kusariUmebachiBuild } from "./drawn/kusari-umebachi.ts";
@@ -751,4 +752,22 @@ export const chuKageHoshiUmebachi = defineCrest({
     ja: "同じ大きさの輪五つで、小さな輪を一つ囲みます。どの輪も中を白く抜き、隣り合う輪の間に細い白いすき間を残します。",
   },
   build: chuKageHoshiUmebachiBuild,
+});
+
+export const inyoUraUme = defineCrest({
+  id: "inyo-ura-ume",
+  name: { en: "Yin-yang reverse plum", ja: "陰陽裏梅" },
+  reading: "いんよううらうめ",
+  romaji: "inyō ura ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 10, arrangement: "radial" }],
+  families: [],
+  aliases: ["いんやううら梅"],
+  source: { ...MEIJI_MONCHO, frame: 30, place: { en: "right page, first row, first column from the right: いんやううら梅", ja: "右頁、一段目、右から一列目「いんやううら梅」" }, read: "2026-12-27", measured: true },
+  measured: "At a reach of 96 the front lobes have radii about 38 to 42, the rear ones reach about 92 to 97. Both rows are regularised at intervals of 72 degrees and staggered by 36 degrees. The front lobes join without divisions. The single calyx spans 68 and retains the rightward bend of its stalk.",
+  construction: {
+    en: "Five rounded petals form a single face with five more peeking out behind them. A five-pointed calyx lies over the middle, with two white curves and a short stalk bending to the right.",
+    ja: "丸い花びら五枚が一つにつながり、奥からさらに五枚の花びらがのぞきます。中央に先のとがった五つのがくを重ね、白い曲線を二本入れ、短い柄を右に曲げます。",
+  },
+  build: inyoUraUmeBuild,
 });
