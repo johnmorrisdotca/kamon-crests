@@ -10,5 +10,6 @@ export const kokumochiMitsuBoshiBuild = (c: Builder): void => {
   c.guideCircle(C0, R);
   c.guideCircle(C0, centre);
   c.guideSpokes(6);
-  c.fill("black-disc", toPath([disc([0, 0], R), ...stars], { k: 1 }), "evenodd");
+  c.fill("black-disc", toPath([disc([0, 0], R), disc([0, 0], R - 1)], { k: 1 }), "evenodd");
+  c.fill("star", toPath([disc([0, 0], R - 0.5), ...stars], { k: 1 }), "evenodd");
 };
