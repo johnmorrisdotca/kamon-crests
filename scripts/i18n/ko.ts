@@ -845,6 +845,7 @@ export default {
     "mitsuwari-nami": "삼등분한 파도",
     "okuri-nami": "뒤따르는 물결",
     "chuwa-ni-tachi-nami": "중간 고리 안의 세운 파도",
+    "matsuda-nami": "마쓰다 파도",
     "fuji-no-yama": "후지산",
     "mitsu-boshi": "별 셋",
     "maru-ni-mitsu-boshi": "원 안의 별 셋",

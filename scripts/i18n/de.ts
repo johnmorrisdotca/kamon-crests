@@ -845,6 +845,7 @@ export default {
     "mitsuwari-nami": "Dreifach geteilte Wellen",
     "okuri-nami": "Einander folgende Wellen",
     "chuwa-ni-tachi-nami": "Stehende Wellen im mittleren Ring",
+    "matsuda-nami": "Matsuda-Wellen",
     "fuji-no-yama": "Berg Fuji",
     "mitsu-boshi": "Drei Sterne",
     "maru-ni-mitsu-boshi": "Drei Sterne im Kreis",

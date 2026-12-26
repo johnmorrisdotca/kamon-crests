@@ -30,6 +30,7 @@ All notable changes to this project are written here. The format follows
 - **十文字鎌 (`jumonjigama`).** Four sickles form a disc with a straight cross and four triangular openings. Measured from frame 22 of the 1891 crest book. 四本の鎌を円くつなぎ、まっすぐな十字の間を四か所、三角形に白く抜いた紋です。1891年の紋帳の22コマの図から寸法を取りました。
 - **二つ追い掛け雲 (`futatsu-oikake-gumo`).** Two clouds of unequal size curl around an open middle. Measured from frame 32 of the 1891 crest book. 大きさの違う二つの雲が、中央の空きのまわりを巻く紋です。1891年の紋帳の32コマの図から寸法を取りました。
 - **七つ割り源氏車 (`nanatsu-wari-genji-guruma`).** Seven widening spokes and seven curved blocks inside a rim divided into seven parts. Measured from frame 32 of the 1891 crest book. 七本の広がる輻と七つの輪木を、七つに分かれた外輪で囲んだ紋です。1891年の紋帳の32コマの図から寸法を取りました。
+- **松田波 (`matsuda-nami`).** Three leftward curling waves above three level bands of water in a medium ring. Measured from frame 28 of the 1891 crest book. 中輪の中に左へ巻く波を三つ立て、その下に水の帯を水平に三本並べた紋です。1891年の紋帳の28コマの図から寸法を取りました。
 
 ### Changed
 

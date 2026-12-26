@@ -845,6 +845,7 @@ export default {
     "mitsuwari-nami": "Olas divididas en tres partes",
     "okuri-nami": "Olas que se siguen",
     "chuwa-ni-tachi-nami": "Olas erguidas en un aro medio",
+    "matsuda-nami": "Olas de Matsuda",
     "fuji-no-yama": "Monte Fuji",
     "mitsu-boshi": "Tres estrellas",
     "maru-ni-mitsu-boshi": "Tres estrellas en un círculo",

@@ -845,6 +845,7 @@ export default {
     "mitsuwari-nami": "三等分的波浪",
     "okuri-nami": "相送波",
     "chuwa-ni-tachi-nami": "中圈內直立的波浪",
+    "matsuda-nami": "松田波浪",
     "fuji-no-yama": "富士山",
     "mitsu-boshi": "三星",
     "maru-ni-mitsu-boshi": "圓框內的三星",
