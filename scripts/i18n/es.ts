@@ -1291,6 +1291,7 @@ export default {
     "sumikiri-kaku": "Cuadrado de esquinas cortadas",
     "hakkaku-mochi": "Octágono con apertura redonda",
     "hira-kaku": "Cuadrado de base horizontal",
+    "tayu-kaku": "Marco de Tayū",
     "hizumi-kaku-ni-san": "Tres barras en un cuadrado deformado",
     "kakuiri-kaku": "Cuadrado con esquinas escalonadas",
     "oriiri-kaku": "Cuadrado plegado hacia dentro",

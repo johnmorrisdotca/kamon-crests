@@ -1291,6 +1291,7 @@ export default {
     "sumikiri-kaku": "切角方框",
     "hakkaku-mochi": "带圆孔的八角形",
     "hira-kaku": "平置的方框",
+    "tayu-kaku": "太夫方框",
     "hizumi-kaku-ni-san": "歪斜方框中的三条线",
     "kakuiri-kaku": "带阶梯角的方框",
     "oriiri-kaku": "折入的方框",

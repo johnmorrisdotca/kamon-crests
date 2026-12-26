@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { tayuKakuBuild } from "./drawn/tayu-kaku.ts";
 import { sumitateNadeKakuBuild } from "./drawn/sumitate-nade-kaku.ts";
 import { futatsuKakuChigaiBuild } from "./drawn/futatsu-kaku-chigai.ts";
 import { defineCrest } from "./util.ts";
@@ -37,4 +38,21 @@ export const sumitateNadeKaku = defineCrest({
     ja: "正方形の枠を角が上になるように置きます。四つの角を丸くし、内側の角にはそれぞれ小さな弧を使います。四本の直線で弧をつなぎます。",
   },
   build: sumitateNadeKakuBuild,
+});
+
+export const tayuKaku = defineCrest({
+  id: "tayu-kaku",
+  name: { en: "Tayū frame", ja: "太夫角" },
+  reading: "たゆうかく",
+  romaji: "tayū kaku",
+  frame: "none",
+  motifs: [{ motif: "square-frame", count: 1, arrangement: "single" }],
+  families: [],
+  source: { ...MEIJI_MONCHO, frame: 22, place: { en: "left page, first row, fourth column from the right: 太夫角", ja: "左頁、一段目、右から四列目「太夫角」" }, read: "2026-12-26", measured: true },
+  measured: "The outer rectangle is about 290 by 218 pixels, the opening 193 by 129. At 96 to the outer corners the opening is 102 by 68. The little steps at the four corners of the opening are matched in pairs of arcs of radii 10 and 8. The broken outer lines are read as one solid frame.",
+  construction: {
+    en: "A broad rectangular frame surrounds a low opening. Two short curves meet at each corner of the opening, making a rounded step. The four outside corners are square.",
+    ja: "横長の太い四角い枠の中に、横長の白い穴を空けます。穴の四隅では短い弧を二本ずつ合わせて丸い段を作ります。外側の四隅は直角です。",
+  },
+  build: tayuKakuBuild,
 });

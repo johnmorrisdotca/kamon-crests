@@ -1291,6 +1291,7 @@ export default {
     "sumikiri-kaku": "Carré aux angles coupés",
     "hakkaku-mochi": "Octogone à ouverture ronde",
     "hira-kaku": "Carré à plat",
+    "tayu-kaku": "Cadre de Tayū",
     "hizumi-kaku-ni-san": "Trois barres dans un carré déformé",
     "kakuiri-kaku": "Carré à angles en gradins",
     "oriiri-kaku": "Carré plié vers l’intérieur",

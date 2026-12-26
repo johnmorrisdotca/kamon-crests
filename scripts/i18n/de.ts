@@ -1291,6 +1291,7 @@ export default {
     "sumikiri-kaku": "Quadrat mit abgeschnittenen Ecken",
     "hakkaku-mochi": "Achteck mit runder Öffnung",
     "hira-kaku": "Gerade stehendes Quadrat",
+    "tayu-kaku": "Tayū-Rahmen",
     "hizumi-kaku-ni-san": "Drei Balken im verzogenen Quadrat",
     "kakuiri-kaku": "Quadrat mit gestuften Ecken",
     "oriiri-kaku": "Eingefaltetes Quadrat",
