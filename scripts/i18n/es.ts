@@ -1190,6 +1190,7 @@ export default {
     "mitsu-ireko-ryugo": "Tres carretes de cuerda encajados",
     "mitsu-narabi-ryugo": "Tres carretes de cuerda en fila",
     "mitsu-ryugo": "Tres carretes de cuerda",
+    "maru-ni-mitsu-ryugo": "Tres carretes de cuerda en un círculo",
     "rinpo-kuzushi": "Rueda del Dharma modificada",
     "itsutsu-rinpo": "Rueda del Dharma de cinco radios",
     "kage-rinpo": "Rueda del Dharma en contorno",

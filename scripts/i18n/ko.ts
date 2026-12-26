@@ -1190,6 +1190,7 @@ export default {
     "mitsu-ireko-ryugo": "겹쳐 끼운 류고 셋",
     "mitsu-narabi-ryugo": "나란한 류고 셋",
     "mitsu-ryugo": "류고 셋",
+    "maru-ni-mitsu-ryugo": "원 안의 류고 셋",
     "rinpo-kuzushi": "변형한 윤보",
     "itsutsu-rinpo": "살 다섯의 윤보",
     "kage-rinpo": "윤곽선 윤보",

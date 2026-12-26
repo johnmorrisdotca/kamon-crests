@@ -1190,6 +1190,7 @@ export default {
     "mitsu-ireko-ryugo": "Trois diabolos emboîtés",
     "mitsu-narabi-ryugo": "Trois diabolos alignés",
     "mitsu-ryugo": "Trois diabolos",
+    "maru-ni-mitsu-ryugo": "Trois diabolos dans un cercle",
     "rinpo-kuzushi": "Roue du Dharma modifiée",
     "itsutsu-rinpo": "Roue du Dharma à cinq rayons",
     "kage-rinpo": "Roue du Dharma en contour",

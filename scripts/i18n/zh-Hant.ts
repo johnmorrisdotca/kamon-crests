@@ -1190,6 +1190,7 @@ export default {
     "mitsu-ireko-ryugo": "三個套疊的扯鈴",
     "mitsu-narabi-ryugo": "並排的三個扯鈴",
     "mitsu-ryugo": "三個扯鈴",
+    "maru-ni-mitsu-ryugo": "圓框內的三個扯鈴",
     "rinpo-kuzushi": "變形的法輪",
     "itsutsu-rinpo": "五輻法輪",
     "kage-rinpo": "陰線法輪",

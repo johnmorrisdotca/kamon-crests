@@ -32,6 +32,7 @@ All notable changes to this project are written here. The format follows
 - **七つ割り源氏車 (`nanatsu-wari-genji-guruma`).** Seven widening spokes and seven curved blocks inside a rim divided into seven parts. Measured from frame 32 of the 1891 crest book. 七本の広がる輻と七つの輪木を、七つに分かれた外輪で囲んだ紋です。1891年の紋帳の32コマの図から寸法を取りました。
 - **松田波 (`matsuda-nami`).** Three leftward curling waves above three level bands of water in a medium ring. Measured from frame 28 of the 1891 crest book. 中輪の中に左へ巻く波を三つ立て、その下に水の帯を水平に三本並べた紋です。1891年の紋帳の28コマの図から寸法を取りました。
 - **角雨竜 (`kaku-amaryo`).** A rain dragon coiled into a rounded square with a striped mane in the upper left corner. Measured from frame 15 of the 1891 crest book. 雨竜が角の丸い四角形に巻き、左上の角に筋のあるたてがみを広げた紋です。1891年の紋帳の15コマの図から寸法を取りました。
+- **丸に三つ輪鼓 (`maru-ni-mitsu-ryugo`).** Three crossed spools form a six-pointed star in a ring. Measured from frame 14 of the 1891 crest book. 輪の中で輪鼓を三つ交差させ、六つの先のある星形にした紋です。1891年の紋帳の14コマの図から寸法を取りました。
 
 ### Changed
 

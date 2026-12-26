@@ -1190,6 +1190,7 @@ export default {
     "mitsu-ireko-ryugo": "Drei ineinandergeschachtelte Diabolos",
     "mitsu-narabi-ryugo": "Drei Diabolos in einer Reihe",
     "mitsu-ryugo": "Drei Diabolos",
+    "maru-ni-mitsu-ryugo": "Drei Diabolos im Kreis",
     "rinpo-kuzushi": "Abgewandeltes Dharma-Rad",
     "itsutsu-rinpo": "Fünfspeichiges Dharma-Rad",
     "kage-rinpo": "Dharma-Rad in Umrissform",

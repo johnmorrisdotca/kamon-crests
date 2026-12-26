@@ -1190,6 +1190,7 @@ export default {
     "mitsu-ireko-ryugo": "三个套叠的空竹",
     "mitsu-narabi-ryugo": "并排的三个空竹",
     "mitsu-ryugo": "三个空竹",
+    "maru-ni-mitsu-ryugo": "圆框内的三个空竹",
     "rinpo-kuzushi": "变形的法轮",
     "itsutsu-rinpo": "五辐法轮",
     "kage-rinpo": "阴线法轮",
