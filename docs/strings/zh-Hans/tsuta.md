@@ -11,7 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kokumochi-tsuta` name | 黑圆底上的常春藤叶 | 石持ち蔦 (こくもちつた) | Ivy in a filled roundel |
 | `korin-tsuta` name | 光琳常春藤 | 光琳蔦 (こうりんつた) | Kōrin ivy |
 | `kuzushi-tsuta` name | 变形的常春藤叶 | 崩し蔦 (くずしつた) | Stylised ivy |
-| `oni-tsuta` name | 粗壮的常春藤叶 | 鬼蔦 (おにつた) | Ogre ivy |
+| `oni-tsuta` name | 粗壮的常春藤叶 | 鬼蔦 (おにつた) | Demon ivy |
 | `owari-tsuta` name | 大幅分割的常春藤叶 | 大割蔦 (おおわりつた) | Large split ivy |
 | `tsuta-bishi` name | 常春藤菱形 | 蔦菱 (つたびし) | Ivy lozenge |
 | `tsuta-bana` name | 常春藤花 | 蔦花 (つたばな) | Ivy flowers |

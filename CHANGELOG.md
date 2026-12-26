@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **鬼 (oni) is "demon" in every English name.** Eight crests change their English name only: demon ivy (`oni-tsuta`), the demon flower lozenges (`oni-hanabishi`, `maru-ni-oni-hanabishi`) and the demon paulownias (`goshichi-oni-kiri`, `gosan-oni-kiri`, `maru-ni-gosan-oni-kiri`, `chukage-oni-kiri`, `mitsu-oni-kiri`). The old words, ogre, rough and serrated, still find them. No id and no drawing changes. 英語名の「鬼」を、すべて「demon」にそろえました。変わるのは八つの紋の英語名だけです。前の英語でも検索できます。idと紋の形は変わりません。
+
 ## [1.30.0] - 2026-12-24
 
 ### Added

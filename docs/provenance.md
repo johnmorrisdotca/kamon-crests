@@ -3189,7 +3189,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 99 guides, 5 shapes, 161 steps.
 
-## Mid-shadow serrated paulownia · 中陰鬼桐 (`chukage-oni-kiri`)
+## Mid-shadow demon paulownia · 中陰鬼桐 (`chukage-oni-kiri`)
 
 Three toothed leaves surround the joint. Each has a large hollow interior with a jagged edge. Above the leaves, upright stems divide the three jagged spikes.
 
@@ -3201,15 +3201,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 187 guides, 7 shapes, 221 steps.
 
-## Serrated paulownia, three-five-three · 五三鬼桐 (`gosan-oni-kiri`)
+## Demon paulownia, three-five-three · 五三鬼桐 (`gosan-oni-kiri`)
 
-The five-seven serrated paulownia's three sharp-toothed leaves, with fewer florets on its jagged spikes: on the middle spike two pairs below the top one, five in all, and on each side spike one pair below the top one, three in all. The side spikes are shorter than the five-seven's.
+The five-seven demon paulownia's three sharp-toothed leaves, with fewer florets on its jagged spikes: on the middle spike two pairs below the top one, five in all, and on each side spike one pair below the top one, three in all. The side spikes are shorter than the five-seven's.
 
 五七鬼桐の、鋭く刻んだ三枚の葉はそのままで、ぎざぎざの花穂の花を減らします。中央の花穂は、いちばん上の花の下に二対で五つ、左右の花穂は、いちばん上の花の下に一対で三つずつです。左右の花穂は、五七鬼桐より短くなります。
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, second row, third column from the right: 五七おに桐 (its leaves, and the shape of its spikes) (左頁、二段目、右から三列目「五七おに桐」（葉と、花穂の形）); public domain (保護期間満了); read 2026-12-07.
 
-Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the serrated paulownia plain only as the five-seven (五七おに桐), and as the five-three only in mid-shadow (中陰おに桐). Its leaves are the package's 五七鬼桐 goshichi-oni-kiri's, measured from frame 38, left page, second row, third column (五七おに桐), unchanged. Its spikes are that crest's serrated spikes with a tier fewer each: five florets on the middle one and three on each side one, as the book's 中陰おに桐 (frame 39, right page, fourth row, first column) has them; the middle spike is 五七鬼桐's side spike at the middle spike's size, and a side spike is the same spike with its lower tier left off, standing a little lower so that its foot is still under the side leaf. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマで、鬼桐は、ふつうの形では五七（「五七おに桐」）しかなく、五三の花穂の鬼桐は中陰の形（「中陰おに桐」）だけです。葉は、紋帳の「五七おに桐」（38コマ、左頁、二段目、右から三列目）から測った、このパッケージの「五七鬼桐」の葉と同じです。花穂は、同じ紋のぎざぎざの花穂を一段ずつ減らしたもので、紋帳の「中陰おに桐」（39コマ、右頁、四段目、右から一列目）と同じく、中央に花を五つ、左右に三つずつつけます。中央の花穂は、五七鬼桐の左右の花穂を、中央の花穂と同じ大きさにしたものです。左右の花穂は、その花穂から下の一段を除き、根元が左右の葉の下に隠れるように、少し下げて立てたものです。)
+Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the demon paulownia plain only as the five-seven (五七おに桐), and as the five-three only in mid-shadow (中陰おに桐). Its leaves are the package's 五七鬼桐 goshichi-oni-kiri's, measured from frame 38, left page, second row, third column (五七おに桐), unchanged. Its spikes are that crest's serrated spikes with a tier fewer each: five florets on the middle one and three on each side one, as the book's 中陰おに桐 (frame 39, right page, fourth row, first column) has them; the middle spike is 五七鬼桐's side spike at the middle spike's size, and a side spike is the same spike with its lower tier left off, standing a little lower so that its foot is still under the side leaf. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマで、鬼桐は、ふつうの形では五七（「五七おに桐」）しかなく、五三の花穂の鬼桐は中陰の形（「中陰おに桐」）だけです。葉は、紋帳の「五七おに桐」（38コマ、左頁、二段目、右から三列目）から測った、このパッケージの「五七鬼桐」の葉と同じです。花穂は、同じ紋のぎざぎざの花穂を一段ずつ減らしたもので、紋帳の「中陰おに桐」（39コマ、右頁、四段目、右から一列目）と同じく、中央に花を五つ、左右に三つずつつけます。中央の花穂は、五七鬼桐の左右の花穂を、中央の花穂と同じ大きさにしたものです。左右の花穂は、その花穂から下の一段を除き、根元が左右の葉の下に隠れるように、少し下げて立てたものです。)
 
 191 guides, 7 shapes, 252 steps.
 
@@ -3233,7 +3233,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 107 guides, 8 shapes, 172 steps.
 
-## Serrated paulownia, five-seven-five · 五七鬼桐 (`goshichi-oni-kiri`)
+## Demon paulownia, five-seven-five · 五七鬼桐 (`goshichi-oni-kiri`)
 
 Three sharp-toothed leaves spread below three jagged flower spikes. The centre spike is taller and more deeply divided, and the leaves have fine bowed veins.
 
@@ -3431,15 +3431,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 89 guides, 9 shapes, 160 steps.
 
-## Serrated paulownia, three-five-three, in a circle · 丸に五三鬼桐 (`maru-ni-gosan-oni-kiri`)
+## Demon paulownia, three-five-three, in a circle · 丸に五三鬼桐 (`maru-ni-gosan-oni-kiri`)
 
-The five-three serrated paulownia scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.
+The five-three demon paulownia scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.
 
 五三鬼桐を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, second row, third column from the right: 五七おに桐 (its leaves, and the shape of its spikes) (左頁、二段目、右から三列目「五七おに桐」（葉と、花穂の形）); public domain (保護期間満了); read 2026-12-07.
 
-Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, ring only the plain five-three paulownia (丸に五三きり) and the mid-shadow one (丸ニ中かげきり), never a serrated one. It is the package's 五三鬼桐 gosan-oni-kiri, unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the package's 丸に五三桐 is. Its leaves are the package's 五七鬼桐 goshichi-oni-kiri's, measured from frame 38, left page, second row, third column (五七おに桐), unchanged. Its spikes are that crest's serrated spikes with a tier fewer each: five florets on the middle one and three on each side one, as the book's 中陰おに桐 (frame 39, right page, fourth row, first column) has them; the middle spike is 五七鬼桐's side spike at the middle spike's size, and a side spike is the same spike with its lower tier left off, standing a little lower so that its foot is still under the side leaf. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマで、輪に入っているのは、ふつうの五三桐（「丸に五三きり」）と中陰桐（「丸ニ中かげきり」）だけで、鬼桐はありません。このパッケージの「五三鬼桐」を、このパッケージの「丸に五三桐」と同じように、大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。葉は、紋帳の「五七おに桐」（38コマ、左頁、二段目、右から三列目）から測った、このパッケージの「五七鬼桐」の葉と同じです。花穂は、同じ紋のぎざぎざの花穂を一段ずつ減らしたもので、紋帳の「中陰おに桐」（39コマ、右頁、四段目、右から一列目）と同じく、中央に花を五つ、左右に三つずつつけます。中央の花穂は、五七鬼桐の左右の花穂を、中央の花穂と同じ大きさにしたものです。左右の花穂は、その花穂から下の一段を除き、根元が左右の葉の下に隠れるように、少し下げて立てたものです。)
+Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, ring only the plain five-three paulownia (丸に五三きり) and the mid-shadow one (丸ニ中かげきり), never a demon one. It is the package's 五三鬼桐 gosan-oni-kiri, unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the package's 丸に五三桐 is. Its leaves are the package's 五七鬼桐 goshichi-oni-kiri's, measured from frame 38, left page, second row, third column (五七おに桐), unchanged. Its spikes are that crest's serrated spikes with a tier fewer each: five florets on the middle one and three on each side one, as the book's 中陰おに桐 (frame 39, right page, fourth row, first column) has them; the middle spike is 五七鬼桐's side spike at the middle spike's size, and a side spike is the same spike with its lower tier left off, standing a little lower so that its foot is still under the side leaf. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマで、輪に入っているのは、ふつうの五三桐（「丸に五三きり」）と中陰桐（「丸ニ中かげきり」）だけで、鬼桐はありません。このパッケージの「五三鬼桐」を、このパッケージの「丸に五三桐」と同じように、大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。葉は、紋帳の「五七おに桐」（38コマ、左頁、二段目、右から三列目）から測った、このパッケージの「五七鬼桐」の葉と同じです。花穂は、同じ紋のぎざぎざの花穂を一段ずつ減らしたもので、紋帳の「中陰おに桐」（39コマ、右頁、四段目、右から一列目）と同じく、中央に花を五つ、左右に三つずつつけます。中央の花穂は、五七鬼桐の左右の花穂を、中央の花穂と同じ大きさにしたものです。左右の花穂は、その花穂から下の一段を除き、根元が左右の葉の下に隠れるように、少し下げて立てたものです。)
 
 192 guides, 8 shapes, 256 steps.
 
@@ -3525,9 +3525,9 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 55 guides, 9 shapes, 85 steps.
 
-## Three serrated paulownias · 三つ鬼桐 (`mitsu-oni-kiri`)
+## Three demon paulownias · 三つ鬼桐 (`mitsu-oni-kiri`)
 
-Three serrated paulownias stand round the centre, turned by equal thirds, each with its joint, a small white ring, the same way out from the centre. From each joint a broad middle leaf with a white midrib and veins points outward, two long side leaves reach sideways until their tips come close to the neighbouring paulownias' leaves, and three spikes point in to the centre: a toothed middle spike with a white middle line, and a cluster of florets on each side: two florets in one black toothed shape at the print's size, parted by a thin black stalk with a fine white line on either side, the stalk running up across the white of the side leaf's edge into the leaf. Leaves and spikes are black on the paper, and every printed line inside a leaf or the middle spike is a white line 2 wide. One sixth is drawn, the right half of the upper paulownia, and the rest is that sixth mirrored and turned.
+Three demon paulownias stand round the centre, turned by equal thirds, each with its joint, a small white ring, the same way out from the centre. From each joint a broad middle leaf with a white midrib and veins points outward, two long side leaves reach sideways until their tips come close to the neighbouring paulownias' leaves, and three spikes point in to the centre: a toothed middle spike with a white middle line, and a cluster of florets on each side: two florets in one black toothed shape at the print's size, parted by a thin black stalk with a fine white line on either side, the stalk running up across the white of the side leaf's edge into the leaf. Leaves and spikes are black on the paper, and every printed line inside a leaf or the middle spike is a white line 2 wide. One sixth is drawn, the right half of the upper paulownia, and the rest is that sixth mirrored and turned.
 
 三つの鬼桐を、中心のまわりに三等分の角度で回して置きます。どの桐も、付け根の小さな白い輪を、中心から同じ距離に置きます。付け根から、白い主脈と葉脈のある広い葉を外へ向け、細長い左右の葉を横へ伸ばして、先をとなりの桐の葉のすぐ近くまで届かせます。花穂は三本で、中心へ向けます。中央の花穂はぎざぎざで、まん中に白い線があります。左右の花穂は小さな花の房です。紋帳の図と同じ大きさの、ぎざぎざした黒い形ひとつにします。房の二つの花のあいだには細い黒い茎を通し、その両側に細い白い線を引きます。茎は、横の葉のふちの白い線をこえて葉につなげます。葉と花穂は黒く塗り、葉と中央の花穂の中の印刷された線はどれも、幅2の白い線にします。上の桐の右半分（全体の六分の一）を作図し、ほかは、それを左右反転させたものと、回したものです。
 
@@ -5392,7 +5392,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 17 guides, 3 shapes, 39 steps.
 
-## Ogre ivy · 鬼蔦 (`oni-tsuta`)
+## Demon ivy · 鬼蔦 (`oni-tsuta`)
 
 Five pointed lobes meet around a round joint. The paired upper and side lobes mirror across the downward lobe's midrib.
 
@@ -16646,7 +16646,7 @@ Variant: No cell of its own in the 1892 crest book: frames 40 and 41 have no tor
 
 38 guides, 8 shapes, 61 steps.
 
-## Rough flower lozenge · 鬼花菱 (`oni-hanabishi`)
+## Demon flower lozenge · 鬼花菱 (`oni-hanabishi`)
 
 Four petals stand round a small disc, the side pair longer than the upper and lower pair. Each petal widens to two sharp shoulders, steps in, and ends in a pointed tip. Leave wide openings between the petals and a long rounded stamen white in each.
 
@@ -16846,7 +16846,7 @@ The flower lozenge scaled to fit a ring about a tenth of the diameter thick, a n
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, left page, first row, first column counted from the right: 花びし (measured, and drawn with compass and ruler) (左頁、一段目、右から一列目「花びし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
 
-Variant: No cell of its own in the 1892 crest book: frame 8, where the book prints its flower lozenges, has it in a thread ring (糸に花びし, left page, second row, first column) and the sword and serrated ones in a ring (丸にけん花びし, 丸に鬼花びし), but not the plain flower lozenge in a medium ring. The motif is the package's 花菱 hanabishi, measured from its cell, frame 8, left page, first row, first column from the right (花びし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の花菱が並ぶ8コマには、糸輪に入った花菱（「糸に花びし」、左頁、二段目、右から一列目）と、輪に入った剣花菱と鬼花菱（「丸にけん花びし」「丸に鬼花びし」）はありますが、中輪に入ったふつうの花菱はありません。図柄は、紋帳の8コマ、左頁、一段目、右から一列目の「花びし」から測った、このパッケージの「花菱」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
+Variant: No cell of its own in the 1892 crest book: frame 8, where the book prints its flower lozenges, has it in a thread ring (糸に花びし, left page, second row, first column) and the sword and demon ones in a ring (丸にけん花びし, 丸に鬼花びし), but not the plain flower lozenge in a medium ring. The motif is the package's 花菱 hanabishi, measured from its cell, frame 8, left page, first row, first column from the right (花びし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の花菱が並ぶ8コマには、糸輪に入った花菱（「糸に花びし」、左頁、二段目、右から一列目）と、輪に入った剣花菱と鬼花菱（「丸にけん花びし」「丸に鬼花びし」）はありますが、中輪に入ったふつうの花菱はありません。図柄は、紋帳の8コマ、左頁、一段目、右から一列目の「花びし」から測った、このパッケージの「花菱」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
 
 20 guides, 6 shapes, 43 steps.
 
@@ -16874,7 +16874,7 @@ Variant: No cell of its own in the 1892 crest book: frame 8, where the book prin
 
 14 guides, 6 shapes, 33 steps.
 
-## Rough flower lozenge in a circle · 丸に鬼花菱 (`maru-ni-oni-hanabishi`)
+## Demon flower lozenge in a circle · 丸に鬼花菱 (`maru-ni-oni-hanabishi`)
 
 Four angular petals and their pointed white cuts sit around a round heart inside the enclosing ring.
 

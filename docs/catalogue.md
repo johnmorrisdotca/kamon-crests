@@ -259,10 +259,10 @@
 | 1147 | `chuwa-ni-choban-giri` | book | 中輪に打板桐 | Gong-plate paulownia in a medium ring | kiri | form | ring-medium | paulownia ×1 | 2016 |
 | 679 | `agemaki-kiri` | book | 総角桐 | Paulownia cord knot | kiri | form | none | paulownia ×3 | 2820 |
 | 677 | `chukage-kiri` | book | 中陰桐 | Mid-shadow paulownia | kiri | form | none | paulownia ×3 | 3443 |
-| 676 | `chukage-oni-kiri` | book | 中陰鬼桐 | Mid-shadow serrated paulownia | kiri | form | none | paulownia ×3 | 3471 |
-| 957 | `gosan-oni-kiri` | variant | 五三鬼桐 | Serrated paulownia, three-five-three | kiri | form | none | paulownia ×3 | 4758 |
+| 676 | `chukage-oni-kiri` | book | 中陰鬼桐 | Mid-shadow demon paulownia | kiri | form | none | paulownia ×3 | 3471 |
+| 957 | `gosan-oni-kiri` | variant | 五三鬼桐 | Demon paulownia, three-five-three | kiri | form | none | paulownia ×3 | 4758 |
 | 21 | `goshichi-no-kiri` | book | 五七桐 | Paulownia, five-seven-five | kiri | form | none | paulownia ×3 | 7180 |
-| 678 | `goshichi-oni-kiri` | book | 五七鬼桐 | Serrated paulownia, five-seven-five | kiri | form | none | paulownia ×3 | 5465 |
+| 678 | `goshichi-oni-kiri` | book | 五七鬼桐 | Demon paulownia, five-seven-five | kiri | form | none | paulownia ×3 | 5465 |
 | 673 | `hana-kiri` | book | 花桐 | Star-flowered paulownia | kiri | form | none | paulownia ×3 | 5011 |
 | 978 | `kage-gosan-no-kiri` | variant | 陰五三桐 | Outlined paulownia, three-five-three | kiri | form | none | paulownia ×3 | 9300 |
 | 994 | `kage-goshichi-no-kiri` | variant | 陰五七桐 | Outlined paulownia, five-seven-five | kiri | form | none | paulownia ×3 | 12802 |
@@ -278,7 +278,7 @@
 | 1450 | `uchiwa-giri` | book | 団扇桐 | Round-fan paulownia | kiri | form | none | round-fan ×3 | 5376 |
 | 570 | `uzumi-kiri` | book | 埋み桐 | Buried-flower paulownia | kiri | form | none | paulownia ×3 | 6451 |
 | 22 | `maru-ni-gosan-no-kiri` | book | 丸に五三桐 | Paulownia in a circle | kiri | frame | ring-medium | paulownia ×3 | 5942 |
-| 958 | `maru-ni-gosan-oni-kiri` | variant | 丸に五三鬼桐 | Serrated paulownia, three-five-three, in a circle | kiri | frame | ring-medium | paulownia ×3 | 4844 |
+| 958 | `maru-ni-gosan-oni-kiri` | variant | 丸に五三鬼桐 | Demon paulownia, three-five-three, in a circle | kiri | frame | ring-medium | paulownia ×3 | 4844 |
 | 955 | `maru-ni-goshichi-no-kiri` | variant | 丸に五七桐 | Five-seven-five paulownia in a circle | kiri | frame | ring-medium | paulownia ×3 | 7407 |
 | 700 | `kiri-bishi` | book | 桐菱 | Paulownia lozenge | kiri | arrangement | none | paulownia ×1 | 6477 |
 | 1451 | `rikyu-giri` | book | 利休桐 | Rikyū paulownia | kiri | arrangement | none | paulownia ×1 | 5124 |
@@ -286,7 +286,7 @@
 | 959 | `wari-giri` | book | 割り桐 | Split paulownia | kiri | arrangement | none | paulownia ×2 | 11868 |
 | 577 | `kiri-guruma` | book | 桐車 | Serrated paulownia wheel | kiri | arrangement | none | paulownia ×3 | 5312 |
 | 552 | `mamezo-kiri` | book | 豆蔵桐 | Balancing-doll paulownia | kiri | arrangement | ring-thin | paulownia ×3 | 2630 |
-| 977 | `mitsu-oni-kiri` | book | 三つ鬼桐 | Three serrated paulownias | kiri | arrangement | none | paulownia ×3 | 19931 |
+| 977 | `mitsu-oni-kiri` | book | 三つ鬼桐 | Three demon paulownias | kiri | arrangement | none | paulownia ×3 | 19931 |
 | 578 | `mitsu-wari-kiri` | book | 三つ割り桐 | Three-part divided paulownia | kiri | arrangement | none | paulownia ×3 | 5947 |
 | 569 | `hana-kiri-guruma` | book | 花桐車 | Paulownia flower wheel | kiri | arrangement | none | paulownia ×6 | 7563 |
 | 1096 | `kiri-no-to-guruma` | book | 桐のとう車 | Wheel of paulownia flower stalks | kiri | arrangement | none | paulownia ×6 | 8122 |
@@ -436,7 +436,7 @@
 | 408 | `kokumochi-tsuta` | book | 石持ち蔦 | Ivy in a filled roundel | tsuta | form | none | ivy ×1 | 6004 |
 | 407 | `korin-tsuta` | book | 光琳蔦 | Kōrin ivy | tsuta | form | none | ivy ×1 | 1685 |
 | 210 | `kuzushi-tsuta` | book | 崩し蔦 | Stylised ivy | tsuta | form | none | ivy ×1 | 1387 |
-| 1098 | `oni-tsuta` | book | 鬼蔦 | Ogre ivy | tsuta | form | none | ivy ×1 | 5242 |
+| 1098 | `oni-tsuta` | book | 鬼蔦 | Demon ivy | tsuta | form | none | ivy ×1 | 5242 |
 | 209 | `owari-tsuta` | book | 大割蔦 | Large split ivy | tsuta | form | none | ivy ×1 | 1403 |
 | 1099 | `tsuta-bishi` | book | 蔦菱 | Ivy lozenge | tsuta | form | none | ivy ×1 | 6524 |
 | 1461 | `tsuta-bana` | book | 蔦花 | Ivy flowers | tsuta | form | none | ivy-flower ×5 | 2596 |
@@ -1342,7 +1342,7 @@
 | 580 | `hanabishi-kuzushi` | book | 花菱崩し | Freely drawn flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 699 |
 | 1444 | `kawari-hanabishi-kuzushi` | book | 変わり花菱崩し | Variant freely drawn flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 4235 |
 | 951 | `maru-ni-kikko-ni-hanabishi` | variant | 丸に亀甲に花菱 | Flower lozenge in a hexagon in a circle | hanabishi | form | ring-medium | flower-lozenge ×1 | 1653 |
-| 1445 | `oni-hanabishi` | book | 鬼花菱 | Rough flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 2943 |
+| 1445 | `oni-hanabishi` | book | 鬼花菱 | Demon flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 2943 |
 | 149 | `shiho-hanabishi` | book | 四方花菱 | Four-way flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 1304 |
 | 721 | `shiho-tsuru-hanabishi` | book | 四方蔓花菱 | Four-way vine flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 4531 |
 | 1446 | `tsuru-hanabishi` | book | 蔓花菱 | Vine flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 9249 |
@@ -1361,7 +1361,7 @@
 | 967 | `maru-ni-hanabishi` | variant | 丸に花菱 | Flower lozenge in a circle | hanabishi | frame | ring-medium | flower-lozenge ×1 | 1839 |
 | 133 | `kikko-ni-hanabishi` | book | 亀甲に花菱 | Flower lozenge in a hexagon | hanabishi | frame | hexagon | flower-lozenge ×1 | 1469 |
 | 975 | `maru-ni-shiho-hanabishi` | variant | 丸に四方花菱 | Four-way flower lozenge in a circle | hanabishi | frame | ring-medium | flower-lozenge ×1 | 1487 |
-| 576 | `maru-ni-oni-hanabishi` | book | 丸に鬼花菱 | Rough flower lozenge in a circle | hanabishi | arrangement | ring-medium | flower-lozenge ×1 | 1584 |
+| 576 | `maru-ni-oni-hanabishi` | book | 丸に鬼花菱 | Demon flower lozenge in a circle | hanabishi | arrangement | ring-medium | flower-lozenge ×1 | 1584 |
 | 811 | `wari-hanabishi` | book | 割り花菱 | Split flower lozenge | hanabishi | arrangement | none | flower-lozenge ×2 | 1496 |
 | 952 | `itowa-ni-mitsumori-kikko-ni-hanabishi` | variant | 糸輪に三つ盛り亀甲に花菱 | Flower lozenge in three hexagons in a thread ring | hanabishi | arrangement | ring-thread | flower-lozenge ×3 | 4215 |
 | 134 | `maru-ni-mitsumori-kikko-ni-hanabishi` | variant | 丸に三つ盛り亀甲に花菱 | Flower lozenge in three hexagons in a circle | hanabishi | arrangement | ring-medium | flower-lozenge ×3 | 5334 |

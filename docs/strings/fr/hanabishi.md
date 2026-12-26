@@ -10,7 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanabishi-kuzushi` name | Losange fleuri dessiné librement | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
 | `kawari-hanabishi-kuzushi` name | Losange fleuri dessiné librement, variante | 変わり花菱崩し (かわりはなびしくずし) | Variant freely drawn flower lozenge |
 | `maru-ni-kikko-ni-hanabishi` name | Losange fleuri dans un hexagone, dans un cercle | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
-| `oni-hanabishi` name | Losange fleuri rude | 鬼花菱 (おにはなびし) | Rough flower lozenge |
+| `oni-hanabishi` name | Losange fleuri rude | 鬼花菱 (おにはなびし) | Demon flower lozenge |
 | `shiho-hanabishi` name | Losange fleuri à quatre côtés | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
 | `shiho-tsuru-hanabishi` name | Losange fleuri à quatre côtés et vrilles | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
 | `tsuru-hanabishi` name | Losange fleuri à vrilles | 蔓花菱 (つるはなびし) | Vine flower lozenge |
@@ -29,7 +29,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-hanabishi` name | Losange fleuri dans un cercle | 丸に花菱 (まるにはなびし) | Flower lozenge in a circle |
 | `kikko-ni-hanabishi` name | Losange fleuri dans un hexagone | 亀甲に花菱 (きっこうにはなびし) | Flower lozenge in a hexagon |
 | `maru-ni-shiho-hanabishi` name | Losange fleuri à quatre côtés dans un cercle | 丸に四方花菱 (まるにしほうはなびし) | Four-way flower lozenge in a circle |
-| `maru-ni-oni-hanabishi` name | Losange fleuri rude dans un cercle | 丸に鬼花菱 (まるにおにはなびし) | Rough flower lozenge in a circle |
+| `maru-ni-oni-hanabishi` name | Losange fleuri rude dans un cercle | 丸に鬼花菱 (まるにおにはなびし) | Demon flower lozenge in a circle |
 | `wari-hanabishi` name | Losange fleuri divisé | 割り花菱 (わりはなびし) | Split flower lozenge |
 | `itowa-ni-mitsumori-kikko-ni-hanabishi` name | Losange fleuri dans trois hexagones, dans un anneau filiforme | 糸輪に三つ盛り亀甲に花菱 (いとわにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a thread ring |
 | `maru-ni-mitsumori-kikko-ni-hanabishi` name | Losange fleuri dans trois hexagones dans un cercle | 丸に三つ盛り亀甲に花菱 (まるにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a circle |

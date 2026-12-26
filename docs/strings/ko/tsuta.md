@@ -11,7 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kokumochi-tsuta` name | 검은 원 위의 담쟁이 | 石持ち蔦 (こくもちつた) | Ivy in a filled roundel |
 | `korin-tsuta` name | 고린 담쟁이 | 光琳蔦 (こうりんつた) | Kōrin ivy |
 | `kuzushi-tsuta` name | 변형한 담쟁이 | 崩し蔦 (くずしつた) | Stylised ivy |
-| `oni-tsuta` name | 오니 담쟁이 | 鬼蔦 (おにつた) | Ogre ivy |
+| `oni-tsuta` name | 오니 담쟁이 | 鬼蔦 (おにつた) | Demon ivy |
 | `owari-tsuta` name | 크게 갈라진 담쟁이 | 大割蔦 (おおわりつた) | Large split ivy |
 | `tsuta-bishi` name | 담쟁이 마름모 | 蔦菱 (つたびし) | Ivy lozenge |
 | `tsuta-bana` name | 담쟁이꽃 | 蔦花 (つたばな) | Ivy flowers |

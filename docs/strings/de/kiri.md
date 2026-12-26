@@ -10,10 +10,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chuwa-ni-choban-giri` name | Tempelgong-Paulownia im mittleren Ring | 中輪に打板桐 (ちゅうわにちょうばんぎり) | Gong-plate paulownia in a medium ring |
 | `agemaki-kiri` name | Paulownia mit Schnurknoten | 総角桐 (あげまきぎり) | Paulownia cord knot |
 | `chukage-kiri` name | Paulownia in mittlerer Umrissform | 中陰桐 (ちゅうかげぎり) | Mid-shadow paulownia |
-| `chukage-oni-kiri` name | Gezackte Paulownia in mittlerer Umrissform | 中陰鬼桐 (ちゅうかげおにきり) | Mid-shadow serrated paulownia |
-| `gosan-oni-kiri` name | Gezackte Paulownia, drei-fünf-drei | 五三鬼桐 (ごさんおにきり) | Serrated paulownia, three-five-three |
+| `chukage-oni-kiri` name | Gezackte Paulownia in mittlerer Umrissform | 中陰鬼桐 (ちゅうかげおにきり) | Mid-shadow demon paulownia |
+| `gosan-oni-kiri` name | Gezackte Paulownia, drei-fünf-drei | 五三鬼桐 (ごさんおにきり) | Demon paulownia, three-five-three |
 | `goshichi-no-kiri` name | Paulownia, fünf-sieben-fünf | 五七桐 (ごしちのきり) | Paulownia, five-seven-five |
-| `goshichi-oni-kiri` name | Gezackte Paulownia, fünf-sieben-fünf | 五七鬼桐 (ごしちおにきり) | Serrated paulownia, five-seven-five |
+| `goshichi-oni-kiri` name | Gezackte Paulownia, fünf-sieben-fünf | 五七鬼桐 (ごしちおにきり) | Demon paulownia, five-seven-five |
 | `hana-kiri` name | Sternblütige Paulownia | 花桐 (はなぎり) | Star-flowered paulownia |
 | `kage-gosan-no-kiri` name | Paulownia, drei-fünf-drei, in Umrissform | 陰五三桐 (かげごさんのきり) | Outlined paulownia, three-five-three |
 | `kage-goshichi-no-kiri` name | Paulownia, fünf-sieben-fünf, in Umrissform | 陰五七桐 (かげごしちのきり) | Outlined paulownia, five-seven-five |
@@ -29,7 +29,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `uchiwa-giri` name | Runde Fächer in Paulownienform | 団扇桐 (うちわぎり) | Round-fan paulownia |
 | `uzumi-kiri` name | Paulownia mit eingelassener Blüte | 埋み桐 (うずみぎり) | Buried-flower paulownia |
 | `maru-ni-gosan-no-kiri` name | Paulownia im Kreis | 丸に五三桐 (まるにごさんのきり) | Paulownia in a circle |
-| `maru-ni-gosan-oni-kiri` name | Gezackte Paulownia, drei-fünf-drei, im Kreis | 丸に五三鬼桐 (まるにごさんおにきり) | Serrated paulownia, three-five-three, in a circle |
+| `maru-ni-gosan-oni-kiri` name | Gezackte Paulownia, drei-fünf-drei, im Kreis | 丸に五三鬼桐 (まるにごさんおにきり) | Demon paulownia, three-five-three, in a circle |
 | `maru-ni-goshichi-no-kiri` name | Paulownia, fünf-sieben-fünf, im Kreis | 丸に五七桐 (まるにごしちのきり) | Five-seven-five paulownia in a circle |
 | `kiri-bishi` name | Paulowniaraute | 桐菱 (きりびし) | Paulownia lozenge |
 | `rikyu-giri` name | Rikyū-Paulownie | 利休桐 (りきゅうぎり) | Rikyū paulownia |
@@ -37,7 +37,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `wari-giri` name | Geteilte Paulownia | 割り桐 (わりぎり) | Split paulownia |
 | `kiri-guruma` name | Gezacktes Paulowniarad | 桐車 (きりぐるま) | Serrated paulownia wheel |
 | `mamezo-kiri` name | Paulownia mit Balancierpuppe | 豆蔵桐 (まめぞうぎり) | Balancing-doll paulownia |
-| `mitsu-oni-kiri` name | Drei gezackte Paulownien | 三つ鬼桐 (みつおにきり) | Three serrated paulownias |
+| `mitsu-oni-kiri` name | Drei gezackte Paulownien | 三つ鬼桐 (みつおにきり) | Three demon paulownias |
 | `mitsu-wari-kiri` name | Dreifach geteilte Paulownia | 三つ割り桐 (みつわりぎり) | Three-part divided paulownia |
 | `hana-kiri-guruma` name | Paulownia-Blütenrad | 花桐車 (はなきりぐるま) | Paulownia flower wheel |
 | `kiri-no-to-guruma` name | Rad aus Paulownien-Blütenstängeln | 桐のとう車 (きりのとうぐるま) | Wheel of paulownia flower stalks |

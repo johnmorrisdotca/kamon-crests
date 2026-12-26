@@ -11,7 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kokumochi-tsuta` name | Hiedra sobre disco negro | 石持ち蔦 (こくもちつた) | Ivy in a filled roundel |
 | `korin-tsuta` name | Hiedra de Kōrin | 光琳蔦 (こうりんつた) | Kōrin ivy |
 | `kuzushi-tsuta` name | Hiedra estilizada | 崩し蔦 (くずしつた) | Stylised ivy |
-| `oni-tsuta` name | Hiedra dentada | 鬼蔦 (おにつた) | Ogre ivy |
+| `oni-tsuta` name | Hiedra dentada | 鬼蔦 (おにつた) | Demon ivy |
 | `owari-tsuta` name | Hiedra dividida grande | 大割蔦 (おおわりつた) | Large split ivy |
 | `tsuta-bishi` name | Rombo de hiedra | 蔦菱 (つたびし) | Ivy lozenge |
 | `tsuta-bana` name | Flores de hiedra | 蔦花 (つたばな) | Ivy flowers |

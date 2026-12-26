@@ -12,13 +12,13 @@ import { defineCrest } from "./util.ts";
 
 export const oniTsuta = defineCrest({
   id: "oni-tsuta",
-  name: { en: "Ogre ivy", ja: "鬼蔦" },
+  name: { en: "Demon ivy", ja: "鬼蔦" },
   reading: "おにつた",
   romaji: "oni tsuta",
   frame: "none",
   motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["鬼つた", "demon ivy"],
+  aliases: ["鬼つた", "ogre ivy"],
   construction: {
     en: "Five pointed lobes meet around a round joint. The paired upper and side lobes mirror across the downward lobe's midrib.",
     ja: "とがった五つの裂片を丸い節のまわりに集めます。上と横の裂片は、下の裂片の主脈を軸にして左右対称に置きます。",

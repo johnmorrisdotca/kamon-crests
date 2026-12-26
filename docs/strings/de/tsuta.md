@@ -11,7 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kokumochi-tsuta` name | Efeu auf schwarzer Scheibe | 石持ち蔦 (こくもちつた) | Ivy in a filled roundel |
 | `korin-tsuta` name | Kōrin-Efeu | 光琳蔦 (こうりんつた) | Kōrin ivy |
 | `kuzushi-tsuta` name | Stilisierter Efeu | 崩し蔦 (くずしつた) | Stylised ivy |
-| `oni-tsuta` name | Dämonen-Efeu | 鬼蔦 (おにつた) | Ogre ivy |
+| `oni-tsuta` name | Dämonen-Efeu | 鬼蔦 (おにつた) | Demon ivy |
 | `owari-tsuta` name | Großer geteilter Efeu | 大割蔦 (おおわりつた) | Large split ivy |
 | `tsuta-bishi` name | Efeuraute | 蔦菱 (つたびし) | Ivy lozenge |
 | `tsuta-bana` name | Efeublüten | 蔦花 (つたばな) | Ivy flowers |

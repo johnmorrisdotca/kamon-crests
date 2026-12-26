@@ -11,7 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kokumochi-tsuta` name | Lierre sur disque noir | 石持ち蔦 (こくもちつた) | Ivy in a filled roundel |
 | `korin-tsuta` name | Lierre de Kōrin | 光琳蔦 (こうりんつた) | Kōrin ivy |
 | `kuzushi-tsuta` name | Lierre stylisé | 崩し蔦 (くずしつた) | Stylised ivy |
-| `oni-tsuta` name | Lierre denté | 鬼蔦 (おにつた) | Ogre ivy |
+| `oni-tsuta` name | Lierre denté | 鬼蔦 (おにつた) | Demon ivy |
 | `owari-tsuta` name | Grand lierre divisé | 大割蔦 (おおわりつた) | Large split ivy |
 | `tsuta-bishi` name | Losange de lierre | 蔦菱 (つたびし) | Ivy lozenge |
 | `tsuta-bana` name | Fleurs de lierre | 蔦花 (つたばな) | Ivy flowers |
