@@ -135,10 +135,10 @@ export const hanareMitsuItayagai = defineCrest({
   families: [],
   aliases: ["はなれ三ツいたら貝"],
   source: { ...MEIJI_MONCHO, frame: 7, place: { en: "left page, first row, fourth column from the right: はなれ三ツいたら貝", ja: "左頁、一段目、右から四列目「はなれ三ツいたら貝」" }, read: "2026-12-26", measured: true },
-  measured: "The three fans are about 218 to 231 pixels wide at the tips. Each opens into five ribs with a curved cap and two side ears, with a hinge about 50 pixels wide. The centre disc is about 80 pixels across. The fans are made equal at 120 degrees, and their sides are balanced about the middle rib. The disc sits behind all three hinges.",
+  measured: "The three fans are about 218 to 231 pixels wide at the tips. Each opens into five ribs with a curved cap and two rounded side ears, with a hinge about 50 pixels wide. The centre disc is about 80 pixels across. The fans are made equal at 120 degrees. Each side curves in one arc from the end of the fan to the hinge, exposing the rounded ear behind it. The disc sits behind all three hinges.",
   construction: {
-    en: "Three scallops spread out from a small disc, each with five ribs and an ear on either side of its hinge. The hinges lie over the disc. The wide ends of the shells stand apart.",
-    ja: "小さな円のまわりに板屋貝を三つ広げます。貝には五本の筋があり、蝶番の左右に耳が一つずつ付いています。蝶番を円の上に重ね、広がった先は互いに離します。",
+    en: "Three scallops spread out from a small disc. Each has five ribs and a rounded ear on either side of its hinge. The hinges lie over the disc, and the wide ends of the shells stand apart.",
+    ja: "小さな円のまわりに板屋貝を三つ広げます。貝には五本の筋があり、蝶番の左右に丸い耳が一つずつ付いています。蝶番を円の上に重ね、広がった先は互いに離します。",
   },
   build: hanareMitsuItayagaiBuild,
 });

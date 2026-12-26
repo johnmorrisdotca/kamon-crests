@@ -3,6 +3,7 @@ import { bowedArc, DEG, disc, mirrored, reversedRun, rotated, toPath } from "../
 import type { Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
+import { arcThrough } from "./nanten-frame-leaf.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 import { mirroredParts, solid } from "./solid-parts.ts";
 
@@ -13,8 +14,7 @@ export const hanareMitsuItayagaiBuild = (c: Builder): void => {
   const side: Region = [
     bowedArc([17, 88], [41, 80], 5.2),
     bowedArc([41, 80], [69, 62], 6.2),
-    bowedArc([69, 62], [21, 26], -6.1),
-    bowedArc([21, 26], [15, 20], -0.8),
+    arcThrough([[69, 62], [26, 46], [15, 20]]),
     bowedArc([15, 20], [0, 19], 1),
   ];
   const fan = [bowedArc([-17, 88], [17, 88], 6), ...side, ...reversedRun(side.map(mirrored))];
@@ -23,7 +23,7 @@ export const hanareMitsuItayagaiBuild = (c: Builder): void => {
     ...line([[41.6, 81, 1], [28, 70], [17, 51], [10, 22, 1]], W),
   ]);
   const cup = both([[0, 29], [8, 27], [16, 22, 1], [9, 13], [0, 9]]);
-  const ear = smoothRun([[15, 17, 1], [26, 22], [32, 34], [29, 49, 1], [18, 43, 1], [11, 23, 1]]);
+  const ear = smoothRun([[14, 16, 1], [25, 22], [33, 33], [31, 41], [27, 45], [23, 45], [19, 42], [11, 23, 1]]);
   const parts = [solid(ear), ...mirroredParts([solid(ear)]), solid(fan, ribs), solid(cup)];
   const groundParts = [cup, ear, ear.map(mirrored)];
   const [ground] = stacked([{ ink: [disc([0, 0], 23)] }, ...[0, 120, 240].flatMap((a) => groundParts.map((edge) => solid(edge.map((p) => rotated(p, -a * DEG)))))], W);
