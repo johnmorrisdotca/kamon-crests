@@ -142,6 +142,7 @@ export default {
     "daki-awa": "相抱的粟穗",
     "yotsu-ami": "四目网",
     "mitsu-icho": "三片银杏叶",
+    "mitsu-mawari-icho": "三片环绕的银杏叶",
     "rokkaku-icho": "六角形银杏叶",
     "itsutsu-icho": "五片银杏叶",
     "itotsuki-itomaki": "缠线的线轴",

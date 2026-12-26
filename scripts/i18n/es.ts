@@ -142,6 +142,7 @@ export default {
     "daki-awa": "Mijo abrazado",
     "yotsu-ami": "Cuatro mallas de red",
     "mitsu-icho": "Tres hojas de ginkgo",
+    "mitsu-mawari-icho": "Tres hojas de ginkgo en giro",
     "rokkaku-icho": "Ginkgo hexagonal",
     "itsutsu-icho": "Cinco hojas de ginkgo",
     "itotsuki-itomaki": "Carrete con hilo enrollado",
