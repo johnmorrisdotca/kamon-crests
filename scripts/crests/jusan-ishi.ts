@@ -6,7 +6,7 @@ export const jusanIshi = defineCrest({
   id: "jusan-ishi",
   name: { en: "Thirteen stones", ja: "十三石" },
   reading: "じゅうさんいし",
-  romaji: "jusan ishi",
+  romaji: "jūsan ishi",
   frame: "none",
   motifs: [{ motif: "paving-square", count: 13, arrangement: "rows" }],
   families: [],
