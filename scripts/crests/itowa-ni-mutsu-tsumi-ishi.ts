@@ -5,7 +5,7 @@ import { defineCrest } from "./util.ts";
 export const itowaNiMutsuTsumiIshi = defineCrest({
   id: "itowa-ni-mutsu-tsumi-ishi",
   name: { en: "Six stacked stones in a thread ring", ja: "糸輪に六つ積み石" },
-  reading: "いとわにむっつつみいし",
+  reading: "いとわにむつつみいし",
   romaji: "itowa ni mutsu tsumi ishi",
   frame: "ring-thread",
   motifs: [{ motif: "paving-square", count: 6, arrangement: "stacked" }],
