@@ -1043,6 +1043,7 @@ export default {
     "shogi-koma": "쇼기 말",
     "maru-ni-shogi-koma": "원 안의 쇼기 말",
     "futowa-ni-hitotsu-koma": "굵은 고리 안의 쇼기 말 하나",
+    "itsutsu-koma": "쇼기 말 다섯",
     "mitsu-zukin": "두건 셋",
     "itowa-ni-mutsu-zukin": "실 고리 안의 두건 여섯",
     "chuwa-ni-hitotsu-zukin": "중간 고리 안의 두건 하나",

@@ -1,5 +1,6 @@
 import { RING_GAP } from "../construct/builder.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { itsutsuKomaBuild } from "./drawn/koma-1891.ts";
 import { shogiKomaBuild } from "./drawn/shogi-koma.ts";
 import { defineCrest } from "./util.ts";
 
@@ -46,4 +47,22 @@ export const maruNiShogiKoma = defineCrest({
     c.zoom((inner - RING_GAP) / SHOGI_KOMA_REACH);
     shogiKoma.build(c);
   },
+});
+
+export const itsutsuKoma = defineCrest({
+  id: "itsutsu-koma",
+  name: { en: "Five shogi pieces", ja: "五つ駒" },
+  reading: "いつつごま",
+  romaji: "itsutsu goma",
+  frame: "none",
+  motifs: [{ motif: "shogi-piece", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["五ツこま"],
+  source: { ...MEIJI_MONCHO, frame: 36, place: { en: "right page, second row, second column from the right: 五ツこま", ja: "右頁、二段目、右から二列目「五ツこま」" }, read: "2026-12-26", measured: true },
+  measured: "In units of 1.6 print pixels, from the middle of the five: the outer corners stand 92 to 103 out (mean 98.2) and 23 degrees to either side of each piece's line, the shoulders 41 to 46 (43.3), where two pieces meet, and the points 18 to 23 (20.2). The five are made equal at fifths of the turn. In print neighbours touch at the shoulders; here a white line parts them.",
+  construction: {
+    en: "Five blank shogi pieces stand in a ring at equal fifths, their points to the middle and their feet outwards. Every line is ruled. Neighbours stand shoulder to shoulder with a white line between them, and their points leave a white star in the middle.",
+    ja: "字のない将棋の駒を五枚、先を中心に向け、底を外に向けて、円周を五等分した位置に並べます。線はすべて定規で引きます。となりの駒とは肩を寄せ、間に白い線を一本入れます。駒の先に囲まれた真ん中は、白い星の形に空きます。",
+  },
+  build: itsutsuKomaBuild,
 });

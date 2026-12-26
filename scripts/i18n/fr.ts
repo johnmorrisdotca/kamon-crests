@@ -1043,6 +1043,7 @@ export default {
     "shogi-koma": "Pièce de shogi",
     "maru-ni-shogi-koma": "Pièce de shogi dans un cercle",
     "futowa-ni-hitotsu-koma": "Une pièce de shogi dans un anneau épais",
+    "itsutsu-koma": "Cinq pièces de shogi",
     "mitsu-zukin": "Trois capuches",
     "itowa-ni-mutsu-zukin": "Six capuches dans un anneau filiforme",
     "chuwa-ni-hitotsu-zukin": "Une capuche dans un anneau moyen",

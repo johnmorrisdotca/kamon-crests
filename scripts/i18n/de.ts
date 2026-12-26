@@ -1043,6 +1043,7 @@ export default {
     "shogi-koma": "Shōgi-Stein",
     "maru-ni-shogi-koma": "Shōgi-Stein im Kreis",
     "futowa-ni-hitotsu-koma": "Ein Shōgi-Stein im dicken Ring",
+    "itsutsu-koma": "Fünf Shōgi-Steine",
     "mitsu-zukin": "Drei Kapuzen",
     "itowa-ni-mutsu-zukin": "Sechs Kapuzen im Fadenring",
     "chuwa-ni-hitotsu-zukin": "Eine Kapuze im mittleren Ring",
