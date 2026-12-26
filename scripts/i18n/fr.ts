@@ -562,6 +562,7 @@ export default {
     "daki-nanten": "Nandinas enlacés",
     "fusen-nanten": "Nandina à lignes flottantes",
     "nanten-bishi": "Losange de nandina",
+    "nanten-bishi-hanare-fusa": "Losange de nandina (grappes séparées)",
     "daki-basho": "Feuilles de bananier enlacées",
     "hitotsu-ore-basho-no-maru": "Une feuille de bananier pliée en rond",
     "itsutsu-renge": "Cinq capsules de lotus",

@@ -1170,6 +1170,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 違い熨斗 (`chigai-noshi`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, first row, second column from the right (違ひのし). Read 2026-12-26. / 2026年12月26日に31コマ右頁、一段目、右から二列目「違ひのし」を確認しました。
 - 二つ向かい熨斗 (`futatsu-mukai-noshi`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, second row, second column from the right (二ツむかいのし). Read 2026-12-26. / 2026年12月26日に31コマ右頁、二段目、右から二列目「二ツむかいのし」を確認しました。
 - 熨斗菱 (`noshi-bishi`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, second row, fourth column from the right (のしびし). Read 2026-12-26. / 2026年12月26日に31コマ右頁、二段目、右から四列目「のしびし」を確認しました。
+- 南天菱（離れ房） (`nanten-bishi-hanare-fusa`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), left page, second row, first column from the right (南天びし). Read 2026-12-26. / 2026年12月26日に28コマ左頁、二段目、右から一列目「南天びし」を確認しました。
 
 ## Names, readings and houses
 

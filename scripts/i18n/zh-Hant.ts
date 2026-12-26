@@ -562,6 +562,7 @@ export default {
     "daki-nanten": "相抱的南天竹",
     "fusen-nanten": "浮線南天竹",
     "nanten-bishi": "南天竹菱形",
+    "nanten-bishi-hanare-fusa": "南天竹菱形（分開的果穗）",
     "daki-basho": "相抱的芭蕉葉",
     "hitotsu-ore-basho-no-maru": "一片摺成圓形的芭蕉葉",
     "itsutsu-renge": "五個蓮蓬",

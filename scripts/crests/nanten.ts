@@ -11,6 +11,7 @@ import { mitsuOiNantenBuild } from "./drawn/mitsu-oi-nanten.ts";
 import { mitsuwariNantenBuild } from "./drawn/mitsuwari-nanten.ts";
 import { musubiNantenBuild } from "./drawn/musubi-nanten.ts";
 import { nantenBishiBuild } from "./drawn/nanten-bishi.ts";
+import { nantenBishiHanareFusaBuild } from "./drawn/nanten-bishi-hanare-fusa.ts";
 
 export const mitsuNanten = defineCrest({
   id: "mitsu-nanten",
@@ -28,6 +29,23 @@ export const mitsuNanten = defineCrest({
     ja: "丸い中心のまわりに細い葉を三枚置きます。各葉に白い葉脈を引き、すき間に実の房を一つずつ入れます。",
   },
   build: mitsuNantenBuild,
+});
+
+export const nantenBishiHanareFusa = defineCrest({
+  id: "nanten-bishi-hanare-fusa",
+  name: { en: "Nandina lozenge (separate bunches)", ja: "南天菱（離れ房）" },
+  reading: "なんてんびしはなれふさ",
+  romaji: "nanten bishi hanare fusa",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 2, arrangement: "facing" }],
+  families: [],
+  source: { ...MEIJI_MONCHO, frame: 28, place: { en: "left page, second row, first column from the right: 南天びし", ja: "左頁、二段目、右から一列目「南天びし」" }, read: "2026-12-26", measured: true },
+  measured: "The lozenge is about 310 pixels wide and 255 high. The gap between the bunches is about 50 pixels, or 16 percent of the width. Each bunch has a single berry at the stalk and two rows of three below it. The upper bunch is about 50 pixels wide and the lower about 40. Both are drawn at the mean width, with their centres on the upright axis. The four leaves use the mean of the two sides. The family’s leaf construction and berry highlights come from frame 23 of the 1892 book.",
+  construction: {
+    en: "Four leaves form a lozenge with a node at the top and another at the bottom. Each node has a flared stalk and a bunch of seven berries. One berry sits at the stalk and six more form two rows of three. A wide gap separates the two bunches.",
+    ja: "葉を四枚並べて菱形にし、上下の角に節を一つずつ置きます。それぞれの節から先の広がった軸を出し、実を七つ付けます。軸の先に実を一つ置き、その先に三つずつ二列に並べます。二つの房の間を広く空けます。",
+  },
+  build: nantenBishiHanareFusaBuild,
 });
 
 export const edaNanten = defineCrest({

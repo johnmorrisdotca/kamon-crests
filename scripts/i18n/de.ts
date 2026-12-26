@@ -562,6 +562,7 @@ export default {
     "daki-nanten": "Sich umarmende Nandinen",
     "fusen-nanten": "Nandine mit Schwebelinien",
     "nanten-bishi": "Nandinenraute",
+    "nanten-bishi-hanare-fusa": "Nandinenraute (getrennte Trauben)",
     "daki-basho": "Sich umarmende Bananenblätter",
     "hitotsu-ore-basho-no-maru": "Ein gefaltetes Bananenblatt im Rund",
     "itsutsu-renge": "Fünf Lotoskapseln",

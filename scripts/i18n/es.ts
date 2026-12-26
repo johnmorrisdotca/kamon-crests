@@ -562,6 +562,7 @@ export default {
     "daki-nanten": "Nandinas abrazadas",
     "fusen-nanten": "Nandina de línea flotante",
     "nanten-bishi": "Rombo de nandina",
+    "nanten-bishi-hanare-fusa": "Rombo de nandina (racimos separados)",
     "daki-basho": "Hojas de banano abrazadas",
     "hitotsu-ore-basho-no-maru": "Una hoja de banano doblada en círculo",
     "itsutsu-renge": "Cinco frutos de loto",

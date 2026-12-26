@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **南天菱（離れ房） (`nanten-bishi-hanare-fusa`).** Four leaves form a lozenge around two separate bunches of seven berries. Measured from frame 28 of the 1891 crest book. 葉を四枚並べた菱形の中に、実を七つずつ付けた房を二つ離して置く紋です。1891年の紋帳の28コマの図から寸法を取りました。
+
 - **熨斗菱 (`noshi-bishi`).** Two folded noshi tied at the top and bottom form a lozenge. Measured from frame 31 of the 1891 crest book. 折り返した熨斗を二つ、上下で結んで菱形にした紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **二つ向かい熨斗 (`futatsu-mukai-noshi`).** Two facing noshi with three nested bands and a tie on each side. Measured from frame 31 of the 1891 crest book. 熨斗を二つ向かい合わせ、三重の帯を左右で結んだ紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **違い熨斗 (`chigai-noshi`).** Two folded noshi cross near the foot. Measured from frame 31 of the 1891 crest book. 折り返した熨斗を二つ、下のほうで交差させた紋です。1891年の紋帳の31コマの図から寸法を取りました。

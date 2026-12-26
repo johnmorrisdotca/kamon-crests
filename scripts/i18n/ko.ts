@@ -562,6 +562,7 @@ export default {
     "daki-nanten": "감싸 안은 남천",
     "fusen-nanten": "부선(浮線) 남천",
     "nanten-bishi": "남천 마름모",
+    "nanten-bishi-hanare-fusa": "남천 마름모（떨어진 열매 송이）",
     "daki-basho": "감싸 안은 파초 잎",
     "hitotsu-ore-basho-no-maru": "접힌 파초 잎 하나의 원형",
     "itsutsu-renge": "연밥 다섯",
