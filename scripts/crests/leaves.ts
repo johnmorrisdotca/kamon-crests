@@ -890,9 +890,9 @@ export const nimaiKajiNoHa = defineCrest({
   families: [],
   aliases: ["二枚かぢのは"],
   source: { ...MEIJI_MONCHO, frame: 20, place: { en: "left page, second row, fifth column from the right: 二枚かぢのは", ja: "左頁、二段目、右から五列目「二枚かぢのは」" }, read: "2026-12-26", measured: true },
-  measured: "The pair is about 311 pixels wide and 320 high. The main veins run almost level across the middle of each leaf. The five lobes and the hooked stalk of each are averaged from the two in print. The upper leaf has its stalk on the right. A half turn gives the lower leaf, and the narrow gap between them stays open.",
+  measured: "The pair is about 311 pixels wide and 320 high. The main veins run almost level across each leaf. The five lobes and the hooked stalk are averaged from the two leaves in print. The short veins beside the stalk join the midrib at a single fork. A half turn of the upper leaf gives the lower leaf, leaving a narrow gap between them.",
   construction: {
-    en: "Two paper-mulberry leaves lie one above the other, the upper one pointing left and the lower one pointing right. Each has five lobes, a curved white midrib with branching veins and a short stalk at the other end.",
+    en: "Two paper-mulberry leaves lie one above the other. The upper leaf points left and the lower one points right. Each has five lobes, a curved white midrib with branching veins and a short stalk at the other end.",
     ja: "梶の葉を上下に二枚並べ、上の葉は左、下の葉は右に向けます。葉はそれぞれ五つの裂片に分かれ、曲がる白い主脈から細い葉脈を出します。反対側の端に短い柄を付けます。",
   },
   build: nimaiKajiNoHaBuild,
