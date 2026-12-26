@@ -157,6 +157,18 @@ All notable changes to this project are written here. The format follows
 - **太輪に陰矢筈 (`futowa-ni-kage-yahazu`).** One upright arrow nock in a thick ring. A smaller opening follows the notch at the top and the point at the foot. Measured from frame 33 of the 1891 crest book. 太い輪の中に矢筈を一つ立てます。上の切れ込みと下のとがった先に沿って、内側を一回り小さく白く抜きます。1891年の紋帳の33コマの図から寸法を取りました。
 - **二つ矢筈 (`futatsu-yahazu`).** Two upright arrow nocks stand side by side. Their inner prongs almost meet at the top. The sides draw closer together above the point of each nock. Measured from frame 33 of the 1891 crest book. 矢筈を二つ立てて横に並べます。内側の二つの先が上でほとんど合わさります。どちらも下のとがった先に向けて幅が狭くなります。1891年の紋帳の33コマの図から寸法を取りました。
 - **矢車 (`yaguruma`).** Seven arrows turn around a small round hub. Each shaft has a feather on each side, crossed by two sets of three white lines. Near the hub, the left feather of each arrow overlaps the right feather of the preceding arrow clockwise. Measured from frame 33 of the 1891 crest book. 小さな丸い中心から矢を七本、車輪のように広げます。軸の左右に羽根を一枚ずつ置き、それぞれに白い筋を三本ずつ二か所に入れます。中心の近くでは、時計回りに見て、どの矢も左の羽根が一つ前の矢の右の羽根に重なります。1891年の紋帳の33コマの図から寸法を取りました。
+- **二つ角違い (`futatsu-kaku-chigai`).** A low rectangle and a lozenge interlace at four crossings. Measured from frame 18 of the 1891 crest book. 横長の四角い枠と菱形の枠を四か所で組み合わせた紋です。1891年の紋帳の18コマの図から寸法を取りました。
+- **隅立て撫で角 (`sumitate-nade-kaku`).** A square frame on its corner with four rounded corners. Measured from frame 22 of the 1891 crest book. 角を上に向けた正方形の枠の四隅を丸くした紋です。1891年の紋帳の22コマの図から寸法を取りました。
+- **太夫角 (`tayu-kaku`).** An oblong frame with two short curves at each corner of its opening. Measured from frame 22 of the 1891 crest book. 横長の枠の内側の四隅を二本ずつの短い弧で作った紋です。1891年の紋帳の22コマの図から寸法を取りました。
+- **角立て角 (`kakudate-kaku`).** One solid square standing on a corner. Measured from frame 22 of the 1891 crest book. 角を上に向けた正方形を一つ黒く塗った紋です。1891年の紋帳の22コマの図から寸法を取りました。
+- **これ角 (`kore-kaku`).** A rectangular frame three parts wide and two high. Measured from frame 22 of the 1891 crest book. 横と縦の長さが三対二の四角い枠の紋です。1891年の紋帳の22コマの図から寸法を取りました。
+- **子持ち隅切り角 (`komochi-sumikiri-kaku`).** Two eight-sided frames, the inner one much narrower than the outer one. Measured from frame 45 of the 1891 crest book. 八角形の枠を二重にし、内側の枠を細くした紋です。1891年の紋帳の45コマの図から寸法を取りました。
+- **弦巴 (`tsuru-tomoe`).** Three tomoe inside a ring with two curved openings divided at top and bottom. Measured from frame 12 of the 1891 crest book. 上下のつなぎで左右に二つの弧の形の穴を空けた輪に、巴を三つ入れた紋です。1891年の紋帳の12コマの図から寸法を取りました。
+- **重ね三つ巴 (`kasane-mitsu-domoe`).** Three broad tomoe fill a disc, with three bent lines meeting in the middle. Measured from frame 12 of the 1891 crest book. 三つの太い巴で円を埋め、折れ曲がった白線三本を中心で合わせた紋です。1891年の紋帳の12コマの図から寸法を取りました。
+- **太田桔梗 (`ota-kikyo`).** Five separate pointed petals with short white stamens inside a ring. Measured from frame 40 of the 1891 crest book. 輪の中に先のとがった花びらを五枚離して置き、それぞれに短い白いしべを入れた紋です。1891年の紋帳の40コマの図から寸法を取りました。
+- **割り立ち葵 (`wari-tachi-aoi`).** Two halves of a standing hollyhock leaf flank a long bud above a four-petalled flower. Measured from frame 38 of the 1891 crest book. 立てた葵の葉を左右に分け、間に細長いつぼみ、その下に花びらが四枚の花を置いた紋です。1891年の紋帳の38コマの図から寸法を取りました。
+- **剣瓜（外枠なし） (`ken-uri-nuki`).** Five swords with curved sides divide five petals and five curled bands. Measured from frame 32 of the 1891 crest book. 曲線で描いた剣五本の間に、花びらと両端の巻いた帯を五つずつ置いた紋です。1891年の紋帳の32コマの図から寸法を取りました。
+- **窠菱 (`ka-bishi`).** Two facing halves of a melon-frame flower fill a lozenge. Measured from frame 32 of the 1891 crest book. 窠の半分を二つ向かい合わせ、菱形に収めた紋です。1891年の紋帳の32コマの図から寸法を取りました。
 
 ### Changed
 

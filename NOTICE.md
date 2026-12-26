@@ -1287,6 +1287,18 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 太輪に陰矢筈 (`futowa-ni-kage-yahazu`) was measured from [frame 33](https://dl.ndl.go.jp/pid/780551/1/33), left page, first row, fourth column from the right (太わかけ矢はづ). Read 2026-12-26. / 2026年12月26日に33コマ左頁、一段目、右から四列目「太わかけ矢はづ」を確認しました。
 - 二つ矢筈 (`futatsu-yahazu`) was measured from [frame 33](https://dl.ndl.go.jp/pid/780551/1/33), left page, first row, fifth column from the right (二ツ矢はづ). Read 2026-12-26. / 2026年12月26日に33コマ左頁、一段目、右から五列目「二ツ矢はづ」を確認しました。
 - 矢車 (`yaguruma`) was measured from [frame 33](https://dl.ndl.go.jp/pid/780551/1/33), left page, second row, second column from the right (矢くるま). Read 2026-12-26. / 2026年12月26日に33コマ左頁、二段目、右から二列目「矢くるま」を確認しました。
+- 二つ角違い (`futatsu-kaku-chigai`) was measured from [frame 18](https://dl.ndl.go.jp/pid/780551/1/18), right page, first row, third column from the right (二ツ角ちがひ). Read 2026-12-26. / 2026年12月26日に18コマ右頁、一段目、右から三列目「二ツ角ちがひ」を確認しました。
+- 隅立て撫で角 (`sumitate-nade-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, first row, first column from the right (すミ立なで角). Read 2026-12-26. / 2026年12月26日に22コマ左頁、一段目、右から一列目「すミ立なで角」を確認しました。
+- 太夫角 (`tayu-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, first row, fourth column from the right (太夫角). Read 2026-12-26. / 2026年12月26日に22コマ左頁、一段目、右から四列目「太夫角」を確認しました。
+- 角立て角 (`kakudate-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, second row, second column from the right (角立角). Read 2026-12-26. / 2026年12月26日に22コマ左頁、二段目、右から二列目「角立角」を確認しました。
+- これ角 (`kore-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, second row, third column from the right (これ角). Read 2026-12-26. / 2026年12月26日に22コマ左頁、二段目、右から三列目「これ角」を確認しました。
+- 子持ち隅切り角 (`komochi-sumikiri-kaku`) was measured from [frame 45](https://dl.ndl.go.jp/pid/780551/1/45), right page, first row, fifth column from the right (子持角切). Read 2026-12-26. / 2026年12月26日に45コマ右頁、一段目、右から五列目「子持角切」を確認しました。
+- 弦巴 (`tsuru-tomoe`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), right page, first row, fifth column from the right (つるともへ). Read 2026-12-26. / 2026年12月26日に12コマ右頁、一段目、右から五列目「つるともへ」を確認しました。
+- 重ね三つ巴 (`kasane-mitsu-domoe`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), right page, second row, second column from the right (かさね三ツ巴). Read 2026-12-26. / 2026年12月26日に12コマ右頁、二段目、右から二列目「かさね三ツ巴」を確認しました。
+- 太田桔梗 (`ota-kikyo`) was measured from [frame 40](https://dl.ndl.go.jp/pid/780551/1/40), right page, first row, fourth column from the right (太田きゝやう). Read 2026-12-26. / 2026年12月26日に40コマ右頁、一段目、右から四列目「太田きゝやう」を確認しました。
+- 割り立ち葵 (`wari-tachi-aoi`) was measured from [frame 38](https://dl.ndl.go.jp/pid/780551/1/38), right page, second row, third column from the right (わりたちあふひ). Read 2026-12-26. / 2026年12月26日に38コマ右頁、二段目、右から三列目「わりたちあふひ」を確認しました。
+- 剣瓜（外枠なし） (`ken-uri-nuki`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780551/1/32), left page, first row, third column from the right (けん瓜). Read 2026-12-26. / 2026年12月26日に32コマ左頁、一段目、右から三列目「けん瓜」を確認しました。
+- 窠菱 (`ka-bishi`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780551/1/32), left page, first row, fourth column from the right (くわひし). Read 2026-12-26. / 2026年12月26日に32コマ左頁、一段目、右から四列目「くわひし」を確認しました。
 
 ## Names, readings and houses
 

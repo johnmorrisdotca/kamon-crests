@@ -1141,5 +1141,22 @@ modules.push(futatsuYahazu);
 
 import * as yaguruma from "./yaguruma.ts";
 modules.push(yaguruma);
+import * as kaBishi from "./ka-bishi.ts";
+modules.push(kaBishi);
+
+import * as kenUriNuki from "./ken-uri-nuki.ts";
+modules.push(kenUriNuki);
+
+import * as wariTachiAoi from "./wari-tachi-aoi.ts";
+modules.push(wariTachiAoi);
+
+import * as otaKikyo from "./ota-kikyo.ts";
+modules.push(otaKikyo);
+
+import * as tomoeForms from "./tomoe-forms.ts";
+modules.push(tomoeForms);
+
+import * as kakuFrames from "./kaku-frames.ts";
+modules.push(kakuFrames);
 
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
