@@ -2,6 +2,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { bowedArc, carve, disc, mirrored, reversedRun, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 type Mark = [number, number, number];
 const run = (marks: Mark[], closed = true): Region => marks.slice(0, closed ? marks.length : -1).map(([x, y, bow], i) => {
@@ -34,7 +35,7 @@ export const chukageOniTsutaBuild = (c: Builder): void => {
   c.guideCircle(C0, R);
   const hub: V = [0, 17];
   const panels = [upper, upper.map(mirrored), side, side.map(mirrored), foot];
-  const ivy = carve([rim], [...panels, disc(hub, 16)]);
+  const ivy = carve([rim], [...panels, disc(hub, 16)]).map(clockwiseOutline);
   c.fill("ivy", toPath(ivy, { k: 1 }), "evenodd");
-  c.fill("ivy", toPath([disc(hub, 13.8)], { k: 1 }));
+  c.fill("ivy", toPath([clockwiseOutline(disc(hub, 13.8))], { k: 1 }));
 };
