@@ -693,6 +693,7 @@ export default {
     "mitsu-usagi": "三只兔",
     "ise-ebi": "日本龙虾",
     "mukai-ebi": "相对的双龙虾",
+    "hitotsu-hamaguri": "一个蛤蜊",
     "mitsu-hamaguri": "三个蛤蜊",
     "maru-ni-futatsu-hamaguri": "圆框内的两个蛤蜊",
     "maru-ni-mitsu-hamaguri": "圆框内的三个蛤蜊",

@@ -693,6 +693,7 @@ export default {
     "mitsu-usagi": "토끼 셋",
     "ise-ebi": "일본닭새우",
     "mukai-ebi": "마주 보는 닭새우",
+    "hitotsu-hamaguri": "대합 하나",
     "mitsu-hamaguri": "대합 셋",
     "maru-ni-futatsu-hamaguri": "원 안의 대합 둘",
     "maru-ni-mitsu-hamaguri": "원 안의 대합 셋",

@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **一つ蛤 (`hitotsu-hamaguri`).** One clam with five rows of white dashes. Measured from frame 8 of the 1891 crest book. 白い短い筋を五列に並べた蛤一つの紋です。1891年の紋帳の8コマの図から寸法を取りました。
 - **離れ三つ板屋貝 (`hanare-mitsu-itayagai`).** Three separate scallops open out from a small disc. Measured from frame 7 of the 1891 crest book. 小さな円のまわりに板屋貝を三つ離して並べた紋です。1891年の紋帳の7コマの図から寸法を取りました。
 - **三つ板屋貝 (`mitsu-itayagai`).** Three scallops with curved bands on their ribs form a roundel. Measured from frame 7 of the 1891 crest book. 筋に弧の帯を入れた板屋貝を三つ、丸く並べた紋です。1891年の紋帳の7コマの図から寸法を取りました。
 - **浮線南天 (`fusen-nanten`).** Two arching leaves frame six nandina berries and three pointed leaves. Measured from frame 28 of the 1891 crest book. 弓なりの葉二枚の中に南天の実六つと先のとがった葉三枚を置いた紋です。1891年の紋帳の28コマの図から寸法を取りました。

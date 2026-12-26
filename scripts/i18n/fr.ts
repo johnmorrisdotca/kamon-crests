@@ -693,6 +693,7 @@ export default {
     "mitsu-usagi": "Trois lièvres",
     "ise-ebi": "Langouste japonaise",
     "mukai-ebi": "Langoustes face à face",
+    "hitotsu-hamaguri": "Une palourde",
     "mitsu-hamaguri": "Trois palourdes",
     "maru-ni-futatsu-hamaguri": "Deux palourdes dans un cercle",
     "maru-ni-mitsu-hamaguri": "Trois palourdes dans un cercle",

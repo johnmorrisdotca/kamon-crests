@@ -693,6 +693,7 @@ export default {
     "mitsu-usagi": "Drei Hasen",
     "ise-ebi": "Japanische Languste",
     "mukai-ebi": "Einander zugewandte Langusten",
+    "hitotsu-hamaguri": "Eine Venusmuschel",
     "mitsu-hamaguri": "Drei Venusmuscheln",
     "maru-ni-futatsu-hamaguri": "Zwei Venusmuscheln im Kreis",
     "maru-ni-mitsu-hamaguri": "Drei Venusmuscheln im Kreis",

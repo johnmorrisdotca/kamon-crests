@@ -1,5 +1,6 @@
 import { mitsuHamaguriBuild, maruNiFutatsuHamaguriBuild, maruNiMitsuHamaguriBuild, mitsuKumiawaseItayagaiBuild, yotsuItayagaiBuild, mukaiItayagaiBuild } from "./drawn/kai.ts";
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { hitotsuHamaguriBuild } from "./drawn/hitotsu-hamaguri.ts";
 import { hanareMitsuItayagaiBuild } from "./drawn/hanare-mitsu-itayagai.ts";
 import { mitsuItayagaiBuild } from "./drawn/mitsu-itayagai.ts";
 import { defineCrest } from "./util.ts";
@@ -140,4 +141,22 @@ export const hanareMitsuItayagai = defineCrest({
     ja: "小さな円のまわりに板屋貝を三つ広げます。貝には五本の筋があり、蝶番の左右に耳が一つずつ付いています。蝶番を円の上に重ね、広がった先は互いに離します。",
   },
   build: hanareMitsuItayagaiBuild,
+});
+
+export const hitotsuHamaguri = defineCrest({
+  id: "hitotsu-hamaguri",
+  name: { en: "One clam", ja: "一つ蛤" },
+  reading: "ひとつはまぐり",
+  romaji: "hitotsu hamaguri",
+  frame: "none",
+  motifs: [{ motif: "shell", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["一ツはまぐり"],
+  source: { ...MEIJI_MONCHO, frame: 8, place: { en: "left page, second row, second column from the right: 一ツはまぐり", ja: "左頁、二段目、右から二列目「一ツはまぐり」" }, read: "2026-12-26", measured: true },
+  measured: "The shell is about 312 pixels wide and 221 high. Its curved seam rises from the left end to the top. Five rows of dashes descend across the larger valve, with roughly 13 to 18 marks in a row. The dashes are spaced evenly within each row and made wider towards the foot. The stippling on the left is set in two rows, and the short strokes on the seam and upper right are given equal spacing.",
+  construction: {
+    en: "A clam with a curved seam from its left edge to the top. Two rows of dots follow the smaller valve and short marks fringe the seam. Five rows of white dashes spread across the larger valve, with short curved lines at the top right.",
+    ja: "蛤を一つ描き、左端から上まで弧を引いて殻を分けます。小さい殻に点を二列並べ、殻の境に短い筋を添えます。大きい殻には白い短い筋を五列に広げ、右上に短い弧を入れます。",
+  },
+  build: hitotsuHamaguriBuild,
 });

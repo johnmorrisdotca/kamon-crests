@@ -693,6 +693,7 @@ export default {
     "mitsu-usagi": "Tres conejos",
     "ise-ebi": "Langosta espinosa japonesa",
     "mukai-ebi": "Langostas enfrentadas",
+    "hitotsu-hamaguri": "Una almeja",
     "mitsu-hamaguri": "Tres almejas",
     "maru-ni-futatsu-hamaguri": "Dos almejas en un círculo",
     "maru-ni-mitsu-hamaguri": "Tres almejas en un círculo",
