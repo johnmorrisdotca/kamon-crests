@@ -1156,6 +1156,21 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 太輪に瓶子 (`futowa-ni-heishi`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), left page, first row, third column from the right (大わニへいし). Read 2026-12-26. / 2026年12月26日に11コマ左頁、一段目、右から三列目「大わニへいし」を確認しました。
 - 一つ瓶子 (`hitotsu-heishi`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), left page, second row, second column from the right (一ツへいし). Read 2026-12-26. / 2026年12月26日に11コマ左頁、二段目、右から二列目「一ツへいし」を確認しました。
 - 三つ割り玉 (`mitsuwari-tama`) was measured from [frame 26](https://dl.ndl.go.jp/pid/780551/1/26), right page, first row, third column from the right (三ツわり玉). Read 2026-12-26. / 2026年12月26日に26コマ右頁、一段目、右から三列目「三ツわり玉」を確認しました。
+- 三つ菱轡 (`mitsu-bishi-kutsuwa`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, second row, fifth column from the right (三ツひしくつわ). Read 2026-12-26. / 2026年12月26日に31コマ右頁、二段目、右から五列目「三ツひしくつわ」を確認しました。
+- 万字轡 (`manji-kutsuwa`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), left page, first row, second column from the right (万字くつわ). Read 2026-12-26. / 2026年12月26日に31コマ左頁、一段目、右から二列目「万字くつわ」を確認しました。
+- 六角轡 (`rokkaku-kutsuwa`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), left page, second row, third column from the right (六角くつわ). Read 2026-12-26. / 2026年12月26日に31コマ左頁、二段目、右から三列目「六角くつわ」を確認しました。
+- 浮線南天 (`fusen-nanten`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), left page, second row, second column from the right (布仙南天). Read 2026-12-26. / 2026年12月26日に28コマ左頁、二段目、右から二列目「布仙南天」を確認しました。
+- 三つ板屋貝 (`mitsu-itayagai`) was measured from [frame 7](https://dl.ndl.go.jp/pid/780551/1/7), left page, first row, third column from the right (三ツいたら貝). Read 2026-12-26. / 2026年12月26日に7コマ左頁、一段目、右から三列目「三ツいたら貝」を確認しました。
+- 離れ三つ板屋貝 (`hanare-mitsu-itayagai`) was measured from [frame 7](https://dl.ndl.go.jp/pid/780551/1/7), left page, first row, fourth column from the right (はなれ三ツいたら貝). Read 2026-12-26. / 2026年12月26日に7コマ左頁、一段目、右から四列目「はなれ三ツいたら貝」を確認しました。
+- 一つ蛤 (`hitotsu-hamaguri`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), left page, second row, second column from the right (一ツはまぐり). Read 2026-12-26. / 2026年12月26日に8コマ左頁、二段目、右から二列目「一ツはまぐり」を確認しました。
+- 割り梶の葉 (`wari-kaji-no-ha`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), left page, first row, third column from the right (わりかぢのは). Read 2026-12-26. / 2026年12月26日に20コマ左頁、一段目、右から三列目「わりかぢのは」を確認しました。
+- 三つ追い梶の葉 (`mitsu-oi-kaji-no-ha`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), left page, first row, fourth column from the right (三ツおひかぢのは). Read 2026-12-26. / 2026年12月26日に20コマ左頁、一段目、右から四列目「三ツおひかぢのは」を確認しました。
+- 太陰梶の葉 (`futokage-kaji-no-ha`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), left page, first row, fifth column from the right (太かげかぢのは). Read 2026-12-26. / 2026年12月26日に20コマ左頁、一段目、右から五列目「太かげかぢのは」を確認しました。
+- 二枚梶の葉 (`nimai-kaji-no-ha`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), left page, second row, fifth column from the right (二枚かぢのは). Read 2026-12-26. / 2026年12月26日に20コマ左頁、二段目、右から五列目「二枚かぢのは」を確認しました。
+- 違い熨斗 (`chigai-noshi`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, first row, second column from the right (違ひのし). Read 2026-12-26. / 2026年12月26日に31コマ右頁、一段目、右から二列目「違ひのし」を確認しました。
+- 二つ向かい熨斗 (`futatsu-mukai-noshi`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, second row, second column from the right (二ツむかいのし). Read 2026-12-26. / 2026年12月26日に31コマ右頁、二段目、右から二列目「二ツむかいのし」を確認しました。
+- 熨斗菱 (`noshi-bishi`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, second row, fourth column from the right (のしびし). Read 2026-12-26. / 2026年12月26日に31コマ右頁、二段目、右から四列目「のしびし」を確認しました。
+- 南天菱（離れ房） (`nanten-bishi-hanare-fusa`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), left page, second row, first column from the right (南天びし). Read 2026-12-26. / 2026年12月26日に28コマ左頁、二段目、右から一列目「南天びし」を確認しました。
 
 ## Names, readings and houses
 

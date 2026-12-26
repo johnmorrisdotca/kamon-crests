@@ -1,4 +1,7 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { noshiBishiBuild } from "./drawn/noshi-bishi.ts";
+import { futatsuMukaiNoshiBuild } from "./drawn/futatsu-mukai-noshi.ts";
+import { chigaiNoshiBuild } from "./drawn/chigai-noshi.ts";
 import { noshiChoBuild } from "./drawn/noshi-cho.ts";
 import { mitsuTabaneNoshiBuild } from "./drawn/noshi.ts";
 import { noshiNoMaruBuild } from "./drawn/noshi-no-maru.ts";
@@ -164,4 +167,58 @@ export const katabamiNoshi = defineCrest({
     "Read from its own cell in units of 1.7 pixels of the full-size scan, from the middle of the printed circle at the centre, and drawn 1.06 times that size so that the farthest points stand near the layout circle. What was read as the intent: three equal bundles and three equal loops on exact thirds, each with its left half the mirror of its right. The print's loops point to 35, 153 and 271 degrees and its bundles lie up to 5 degrees off thirds; ours are at 30, 150 and 270, with the bundles at 90, 210 and 330. The six half loops differ: their lobes reach 85 to 95 from the centre, 91 at the mean, and ours reach 90; the hanging loop's halves are 29 and 45 wide in the print, and ours are 38.5. The loop's lines: the outer line's lobe is a circle of 22 centred 16.5 off the axis and 66 out, its side an arc of a circle of 60 that leaves the knot 27 degrees off the axis; the inner line's lobe is a circle of 13.5 centred 12.5 off the axis and 58 out, its side an arc of a circle of 60 from the tongue's root; these lie within about 2 of the mean of the print's half loops. The tongue's shoulders are 8 off the axis and 35 out and its point is 43 out; the print's three tongues reach 42 at the mean. The tie is from 38.5 to 49.5 out with its middle line 44 out, as the upright bundle prints it; the two lower ties' lines bend a little in the print and are ruled straight here. The upright bundle prints three strips below its tie and the lower two print four; ours have four. The middle panel's shoulders are 15 off the axis and 80.5 out and its point 90 out (the print's three are 88 to 94); a side panel's outer corner is 29 off the axis and 84.5 out, and its slanted end runs down under the loop beside it. The printed circle at the centre is 12 to the middle of its line; ours is a black disc inside a white line on that circle. The print's lines are about 2.6 wide; ours are white lines 1.9 wide down their middles. No other drawing was looked at for this crest.",
   source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "left page, first row, first column from the right: かたばミのし", ja: "左頁、一段目、右から一列目「かたばミのし」" }, read: "2026-12-22", measured: true },
   build: kasaneNoshiBuild,
+});
+
+export const chigaiNoshi = defineCrest({
+  id: "chigai-noshi",
+  name: { en: "Crossed noshi", ja: "違い熨斗" },
+  reading: "ちがいのし",
+  romaji: "chigai noshi",
+  frame: "none",
+  motifs: [{ motif: "noshi", count: 2, arrangement: "crossed" }],
+  families: [],
+  aliases: ["違ひのし"],
+  source: { ...MEIJI_MONCHO, frame: 31, place: { en: "right page, first row, second column from the right: 違ひのし", ja: "右頁、一段目、右から二列目「違ひのし」" }, read: "2026-12-26", measured: true },
+  measured: "The two bundles span about 321 pixels from the left to the right folds. The three lower strips fan out at each foot. The top flaps are about 42 to 46 pixels wide. The angles and lengths on the two sides are averaged. The strip from the left passes over the one from the right. A single white line runs up from the lower left across the three strips at the crossing, as in the print.",
+  construction: {
+    en: "Two bundles of noshi cross near the foot. Each has an upright strip, a folded end at the top and a strip that reaches out to the side. The left bundle lies in front. A fold runs across the three strips at the crossing, and the strips fan out below it.",
+    ja: "熨斗を二つ、下のほうで交差させます。それぞれに立ち上がる帯、上で折り返した端、横に伸びる帯があります。左からの熨斗を手前に重ねます。交差するところで三本の帯を横切る折り目を入れ、その下で帯を広げます。",
+  },
+  build: chigaiNoshiBuild,
+});
+
+export const futatsuMukaiNoshi = defineCrest({
+  id: "futatsu-mukai-noshi",
+  name: { en: "Two facing noshi", ja: "二つ向かい熨斗" },
+  reading: "ふたつむかいのし",
+  romaji: "futatsu mukai noshi",
+  frame: "none",
+  motifs: [{ motif: "noshi", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["二ツむかいのし"],
+  source: { ...MEIJI_MONCHO, frame: 31, place: { en: "right page, second row, second column from the right: 二ツむかいのし", ja: "右頁、二段目、右から二列目「二ツむかいのし」" }, read: "2026-12-26", measured: true },
+  measured: "The outer circle is about 315 pixels across. The two pointed folds inside it rise about 109 and 53 pixels above the middle. The open centre reaches 103 pixels below it. The long sides and the two double ties are made equal by taking the mean of the left and right curves. The small central foot tie is set upright.",
+  construction: {
+    en: "Two facing bundles of noshi make a circle around a pear-shaped opening. Three nested bands rise to points at the top. A double tie crosses the bands on each side, and a short upright tie joins them at the foot.",
+    ja: "熨斗を二つ向かい合わせ、中央に梨の形のすき間を残して円を作ります。三重の帯は上でとがります。左右に二本ずつ紐を渡し、下では短い縦の紐で帯をまとめます。",
+  },
+  build: futatsuMukaiNoshiBuild,
+});
+
+export const noshiBishi = defineCrest({
+  id: "noshi-bishi",
+  name: { en: "Noshi lozenge", ja: "熨斗菱" },
+  reading: "のしびし",
+  romaji: "noshi bishi",
+  frame: "none",
+  motifs: [{ motif: "noshi", count: 2, arrangement: "radial" }],
+  families: [],
+  aliases: ["のしびし"],
+  source: { ...MEIJI_MONCHO, frame: 31, place: { en: "right page, second row, fourth column from the right: のしびし", ja: "右頁、二段目、右から四列目「のしびし」" }, read: "2026-12-26", measured: true },
+  measured: "The lozenge is about 319 pixels across and 265 high. A curved band about 38 pixels wide runs down each side of the opening. The short folds at the upper right and lower left turn back along straight edges. Their inner corners reach the centre line. The slanted ties at the top and foot have three panels apiece. The sides are made equal by a half turn. The longer side of each tie follows the sloping edge of the lozenge.",
+  construction: {
+    en: "Two folded noshi make a lozenge with an open middle. Each curved strip has two ends folded inwards. The shorter folds reach towards the centre line. A white line divides each pointed side panel in two. Three short bands tie the strips at the top and three more at the bottom.",
+    ja: "折り返した熨斗を二つ合わせ、中央を空けた菱形にします。左右の曲がった帯は、二つの端を内側へ折り返します。短い折り返しは中央の線に向かって伸ばします。横のとがった部分を白い線で二つに分け、上と下をそれぞれ三本の短い帯で結びます。",
+  },
+  build: noshiBishiBuild,
 });

@@ -1,4 +1,8 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { rokkakuKutsuwaBuild } from "./drawn/rokkaku-kutsuwa.ts";
+import { manjiKutsuwaBuild } from "./drawn/manji-kutsuwa.ts";
+import { MANJI_NOTE } from "./plain-forms.ts";
+import { mitsuBishiKutsuwaBuild } from "./drawn/mitsu-bishi-kutsuwa.ts";
 import { futoKutsuwaBuild, hanaKutsuwaBuild, kakuKutsuwaBuild, maruNiKutsuwaBuild, uchidaKutsuwaBuild, kageNoKutsuwaBuild, nejiKutsuwaBuild } from "./drawn/kutsuwa.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -130,4 +134,60 @@ export const nejiKutsuwa = defineCrest({
   measured: "The overlapping bits leave four curved openings on the forward disc. The front edge obscures part of the upper and left discs. The crossing angles and narrow gaps follow the printed arrangement.",
   source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "left page, first row, second column from the right: 捻ぢくつワ", ja: "左頁、一段目、右から二列目「捻ぢくつワ」" }, read: "2026-11-26", measured: true },
   build: nejiKutsuwaBuild,
+});
+
+export const mitsuBishiKutsuwa = defineCrest({
+  id: "mitsu-bishi-kutsuwa",
+  name: { en: "Three lozenge horse bits", ja: "三つ菱轡" },
+  reading: "みつびしくつわ",
+  romaji: "mitsu bishi kutsuwa",
+  frame: "none",
+  motifs: [{ motif: "horse-bit", count: 3, arrangement: "triangle" }],
+  families: [],
+  aliases: ["三ツひしくつわ"],
+  source: { ...MEIJI_MONCHO, frame: 31, place: { en: "right page, second row, fifth column from the right: 三ツひしくつわ", ja: "右頁、二段目、右から五列目「三ツひしくつわ」" }, read: "2026-12-26", measured: true },
+  measured: "The three faces span about 260 pixels each along their long diagonal and 150 along their short one. The twelve triangular openings range from 42 to 55 pixels along the longer leg. Each face has the same four openings, 30 by 17.3 units, and the three are set a third of a turn apart with a single white line between them. The uneven lower edges are straightened.",
+  construction: {
+    en: "Three lozenges meet like the top and two sides of a cube. Each has four triangular openings, with a cross of ink between them. The long sides of the triangles run parallel to the edges of the lozenge.",
+    ja: "菱を三つ、立方体の上面と左右の面のように並べます。菱ごとに三角の穴を四つ開け、間に十字の黒い部分を残します。三角の長い辺は菱の辺と平行です。",
+  },
+  build: mitsuBishiKutsuwaBuild,
+});
+
+export const manjiKutsuwa = defineCrest({
+  id: "manji-kutsuwa",
+  name: { en: "Manji horse bit", ja: "万字轡" },
+  reading: "まんじくつわ",
+  romaji: "manji kutsuwa",
+  frame: "none",
+  motifs: [{ motif: "horse-bit", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["万字くつわ"],
+  note: MANJI_NOTE,
+  source: { ...MEIJI_MONCHO, frame: 31, place: { en: "left page, first row, second column from the right: 万字くつわ", ja: "左頁、一段目、右から二列目「万字くつわ」" }, read: "2026-12-26", measured: true },
+  measured: "The rim is about 330 pixels across, the inner arcs about 220 across and the arms 58 to 68 wide. The four slits range from 12 to 20 pixels. The arms are made 36 units wide, the slits 8 and the arcs concentric at radii 96 and 65. The four quarters are equal and the speck in the middle is omitted.",
+  construction: {
+    en: "A broad cross fills a round horse bit. A slit runs in from the rim beside each arm and opens into a curved space. The four arms bend to the left at the rim to make a manji.",
+    ja: "丸い轡に太い十字を入れます。四本の腕の脇に、縁から弧のある穴まで切れ込みを入れます。腕は縁に沿って左に折れ、万字の形になります。",
+  },
+  build: manjiKutsuwaBuild,
+});
+
+export const rokkakuKutsuwa = defineCrest({
+  id: "rokkaku-kutsuwa",
+  name: { en: "Hexagonal horse bit", ja: "六角轡" },
+  reading: "ろっかくくつわ",
+  romaji: "rokkaku kutsuwa",
+  frame: "none",
+  motifs: [{ motif: "horse-bit", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["六角くつわ"],
+  note: { en: "The name says six corners. The book draws eight.", ja: "名前は六角ですが、紋帳の図には角が八つあります。" },
+  source: { ...MEIJI_MONCHO, frame: 31, place: { en: "left page, second row, third column from the right: 六角くつわ", ja: "左頁、二段目、右から三列目「六角くつわ」" }, read: "2026-12-26", measured: true },
+  measured: "The label says six corners but the plate has eight. The print is about 309 pixels between opposite straight sides, with the corners cut back by about 91 to 110 pixels. The four triangular openings have legs of 39 to 46 pixels. The eight sides are made equal and the openings have equal legs of 24 units, 23 units out from the axes.",
+  construction: {
+    en: "A horse bit with four corners cut off a square. Four triangular openings leave a broad upright cross. The long side of each opening runs parallel to the nearest cut corner.",
+    ja: "正方形の四隅を切り落とした形の轡です。三角の穴を四つ開け、縦横に太い十字を残します。三角の長い辺は、いちばん近い隅切りの辺と平行です。",
+  },
+  build: rokkakuKutsuwaBuild,
 });

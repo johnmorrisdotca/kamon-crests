@@ -1,7 +1,11 @@
 import { dakiKajiNoHaBuild } from "./drawn/daki-kaji-no-ha.ts";
 // Crests of leaves and sprays: oak, hollyhock, sword-leaf, ginkgo, maple, bamboo grass, ivy, ginger, the nine bamboo-grass leaves, the pine, the clove, the paper-mulberry leaf.
 import { R } from "../construct/geo.ts";
-import { READ, SHINSEN_MONCHO } from "./books.ts";
+import { READ, MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { nimaiKajiNoHaBuild } from "./drawn/nimai-kaji-no-ha.ts";
+import { futokageKajiNoHaBuild } from "./drawn/futokage-kaji-no-ha.ts";
+import { mitsuOiKajiNoHaBuild } from "./drawn/mitsu-oi-kaji-no-ha.ts";
+import { wariKajiNoHaBuild } from "./drawn/wari-kaji-no-ha.ts";
 import { aoiBuild } from "./drawn/aoi.ts";
 import { TACHI_AOI_REACH, tachiAoiStandingBuild } from "./drawn/tachi-aoi-standing.ts";
 import { chojiBuild } from "./drawn/choji.ts";
@@ -819,4 +823,77 @@ export const hosowaNiMitsuKaji = defineCrest({
   measured: "The circle, three leaf poses, straight central support and two curved arms were measured from the printed cell.",
   source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "left page, fourth row, second column from the right: 細ワニ三ッかぢ", ja: "左頁、四段目、右から二列目「細ワニ三ッかぢ」" }, read: "2026-11-27", measured: true },
   build: hosowaNiMitsuKajiBuild,
+});
+
+export const wariKajiNoHa = defineCrest({
+  id: "wari-kaji-no-ha",
+  name: { en: "Split paper-mulberry leaves", ja: "割り梶の葉" },
+  reading: "わりかじのは",
+  romaji: "wari kaji no ha",
+  frame: "none",
+  motifs: [{ motif: "paper-mulberry", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["わりかぢのは"],
+  source: { ...MEIJI_MONCHO, frame: 20, place: { en: "left page, first row, third column from the right: わりかぢのは", ja: "左頁、一段目、右から三列目「わりかぢのは」" }, read: "2026-12-26", measured: true },
+  measured: "The circle is about 310 pixels across. Each half has three lobes, a tall outer one and two smaller ones reaching inward. The small upper lobes touch in print and the lower ones almost touch. They leave one white line between them here. The two halves use the mean of the two outlines and the veins, with four short veins along the top of each outer lobe. The stalk is split down the middle.",
+  construction: {
+    en: "Two halves of a paper-mulberry leaf face each other. Each has a long lobe round the outside and two smaller lobes reaching into the middle. The white veins branch from the sides. A split stalk fills the space at the foot.",
+    ja: "梶の葉を二つに分けて向かい合わせます。それぞれに外側を回る長い裂片が一つ、中央へ伸びる小さい裂片が二つあります。白い葉脈を左右から枝分かれさせ、下のすき間に二つに割れた柄を置きます。",
+  },
+  build: wariKajiNoHaBuild,
+});
+
+export const mitsuOiKajiNoHa = defineCrest({
+  id: "mitsu-oi-kaji-no-ha",
+  name: { en: "Three chasing paper-mulberry leaves", ja: "三つ追い梶の葉" },
+  reading: "みつおいかじのは",
+  romaji: "mitsu oi kaji no ha",
+  frame: "none",
+  motifs: [{ motif: "paper-mulberry", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツおひかぢのは"],
+  source: { ...MEIJI_MONCHO, frame: 20, place: { en: "left page, first row, fourth column from the right: 三ツおひかぢのは", ja: "左頁、一段目、右から四列目「三ツおひかぢのは」" }, read: "2026-12-26", measured: true },
+  measured: "The three bent leaves follow a circle about 318 pixels wide. Each has five lobes, a long midrib, four main side branches and a short rounded stalk. The drawing keeps the main veins and omits some small forks in the print. The tips differ by a few pixels in the cell. One leaf turned by 120 degrees gives matching veins, rounded notches and equal gaps around a slightly wider middle.",
+  construction: {
+    en: "Three paper-mulberry leaves chase one another around an open middle. Each has five lobes and a short rounded stalk. A long white vein curves towards the next stalk, with four main branches spreading into the side lobes.",
+    ja: "梶の葉を三枚、中央を空けて追いかけるように並べます。葉はそれぞれ五つの裂片に分かれ、短い丸い柄が付いています。長い白い葉脈を次の葉の柄のほうへ曲げ、左右の裂片に四本の太い枝を伸ばします。",
+  },
+  placementBuild: { module: new URL("./drawn/mitsu-oi-kaji-no-ha.ts", import.meta.url), export: "mitsuOiKajiNoHaBuild" },
+  build: mitsuOiKajiNoHaBuild,
+});
+
+export const futokageKajiNoHa = defineCrest({
+  id: "futokage-kaji-no-ha",
+  name: { en: "Broad-outline paper-mulberry leaf", ja: "太陰梶の葉" },
+  reading: "ふとかげかじのは",
+  romaji: "futokage kaji no ha",
+  frame: "none",
+  motifs: [{ motif: "paper-mulberry", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["太かげかぢのは"],
+  source: { ...MEIJI_MONCHO, frame: 20, place: { en: "left page, first row, fifth column from the right: 太かげかぢのは", ja: "左頁、一段目、右から五列目「太かげかぢのは」" }, read: "2026-12-26", measured: true },
+  measured: "The leaf is roughly 302 pixels across. The rounded rim is about 19 to 27 pixels wide and the bare space inside it follows the same five lobes. The print gives the central vein two edges and the small branches one. The rim is solid, the inside white, and the veins black. The two halves are averaged, including the three main forks on the upper lobe and the curved vein across the foot.",
+  construction: {
+    en: "A paper-mulberry leaf with a broad black rim around five scalloped lobes. A black vein rises through the middle and forks into the two side lobes. Another curves across the foot and ends in the two lower lobes.",
+    ja: "五つの裂片の縁が波打つ梶の葉を、太い黒の輪郭で描きます。黒い葉脈を中央に立てて左右の裂片に分けます。下ではもう一本の葉脈を弧にして、左右の下の裂片まで伸ばします。",
+  },
+  build: futokageKajiNoHaBuild,
+});
+
+export const nimaiKajiNoHa = defineCrest({
+  id: "nimai-kaji-no-ha",
+  name: { en: "Two paper-mulberry leaves", ja: "二枚梶の葉" },
+  reading: "にまいかじのは",
+  romaji: "nimai kaji no ha",
+  frame: "none",
+  motifs: [{ motif: "paper-mulberry", count: 2, arrangement: "radial" }],
+  families: [],
+  aliases: ["二枚かぢのは"],
+  source: { ...MEIJI_MONCHO, frame: 20, place: { en: "left page, second row, fifth column from the right: 二枚かぢのは", ja: "左頁、二段目、右から五列目「二枚かぢのは」" }, read: "2026-12-26", measured: true },
+  measured: "The pair is about 311 pixels wide and 320 high. The main veins run almost level across each leaf. The five lobes and the hooked stalk are averaged from the two leaves in print. The short veins beside the stalk join the midrib at a single fork. A half turn of the upper leaf gives the lower leaf, leaving a narrow gap between them.",
+  construction: {
+    en: "Two paper-mulberry leaves lie one above the other. The upper leaf points left and the lower one points right. Each has five lobes, a curved white midrib with branching veins and a short stalk at the other end.",
+    ja: "梶の葉を上下に二枚並べ、上の葉は左、下の葉は右に向けます。葉はそれぞれ五つの裂片に分かれ、曲がる白い主脈から細い葉脈を出します。反対側の端に短い柄を付けます。",
+  },
+  build: nimaiKajiNoHaBuild,
 });
