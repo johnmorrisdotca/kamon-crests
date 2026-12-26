@@ -543,6 +543,7 @@ export default {
     "itowa-ni-choji-giri": "極細圈內的丁子桐",
     "hidari-hitotsu-choji-tomoe": "左旋的單枚丁香巴",
     "hidari-futatsu-choji-tomoe": "左旋的兩枚丁香巴",
+    "migi-futatsu-choji-tomoe": "右旋的兩枚丁香巴",
     "kumiawase-futatsu-choji": "兩枚相扣的丁香",
     "ken-ni-mitsu-choji": "劍與三枚丁香",
     "migi-mitsu-choji-tomoe": "右旋的三枚丁香巴",

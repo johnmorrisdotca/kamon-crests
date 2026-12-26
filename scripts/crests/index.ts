@@ -1070,4 +1070,7 @@ modules.push(itowachigaiKanawa);
 import * as kashiwaMeiji from "./kashiwa-meiji.ts";
 modules.push(kashiwaMeiji);
 
+import * as chojiMeiji from "./choji-meiji.ts";
+modules.push(chojiMeiji);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
