@@ -1130,6 +1130,7 @@ export default {
     "kokumochi-hoju": "검은 원 위의 보주",
     "chuwa-ni-tama": "중간 고리 안의 보주",
     "chuwa-ni-mitsu-tama": "중간 고리 안의 보주 셋",
+    "mitsuwari-tama": "삼등분한 보주",
     "chigai-masakari": "엇갈린 큰 도끼",
     "maru-ni-chigai-masakari": "원 안의 엇갈린 큰 도끼",
     "masakari": "큰 도끼",

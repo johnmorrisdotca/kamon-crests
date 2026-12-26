@@ -1130,6 +1130,7 @@ export default {
     "kokumochi-hoju": "黑圓底上的寶珠",
     "chuwa-ni-tama": "中圈內的一顆寶珠",
     "chuwa-ni-mitsu-tama": "中圈內的三顆寶珠",
+    "mitsuwari-tama": "三等分的寶珠",
     "chigai-masakari": "交叉的鉞",
     "maru-ni-chigai-masakari": "圓框內交叉的鉞",
     "masakari": "鉞",

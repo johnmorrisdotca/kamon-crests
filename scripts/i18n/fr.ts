@@ -1130,6 +1130,7 @@ export default {
     "kokumochi-hoju": "Joyau sacré sur disque noir",
     "chuwa-ni-tama": "Joyau sacré dans un anneau moyen",
     "chuwa-ni-mitsu-tama": "Trois joyaux sacrés dans un anneau moyen",
+    "mitsuwari-tama": "Joyau sacré en trois parts",
     "chigai-masakari": "Haches de guerre croisées",
     "maru-ni-chigai-masakari": "Haches de guerre croisées dans un cercle",
     "masakari": "Hache de guerre",

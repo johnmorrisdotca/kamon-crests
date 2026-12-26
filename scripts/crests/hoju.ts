@@ -1,6 +1,7 @@
 import { chuwaNiTamaBuild, itsutsuTamaBuild, chuwaNiMitsuTamaBuild } from "./drawn/hoju.ts";
 import { kokumochiHojuBuild } from "./traced/kokumochi-hoju.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { mitsuwariTamaBuild } from "./drawn/mitsuwari-tama.ts";
 import { defineCrest } from "./util.ts";
 
 export const itsutsuTama = defineCrest({
@@ -80,4 +81,22 @@ export const kokumochiHoju = defineCrest({
     },
   },
   build: kokumochiHojuBuild,
+});
+
+export const mitsuwariTama = defineCrest({
+  id: "mitsuwari-tama",
+  name: { en: "Three-part sacred jewel", ja: "三つ割り玉" },
+  reading: "みつわりたま",
+  romaji: "mitsuwari tama",
+  frame: "none",
+  motifs: [{ motif: "sacred-jewel", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツわり玉"],
+  source: { ...MEIJI_MONCHO, frame: 26, place: { en: "right page, first row, third column from the right: 三ツわり玉", ja: "右頁、一段目、右から三列目「三ツわり玉」" }, read: "2026-12-26", measured: true },
+  measured: "In units of 1.8 print pixels the disc is 95 across the radius. Turned onto one another, the edges of the three printed jewels lie up to 9 from their mean and the white lines up to 13. Ours are that mean, a third of a turn apart: the round end is one circle of 47 and the three lines are circles of 21.5, 32 and 46, each within 1 of the mean. The jewels are ink and the printed lines are white. The small mark in the middle opening is a speck of the print and is left out.",
+  construction: {
+    en: "Three jewels share a disc, a third of a turn apart. The outer edge of each lies on the disc. Its tail runs along the round end of the next jewel to a corner at the rim, and three curved white lines cross it, wider apart towards its own round end. A three-sided space with curved edges stays open in the middle.",
+    ja: "丸い形を三つの玉で分け、三分の一回転ずつ回して並べます。外側の辺は円に沿います。細いほうの端は、となりの玉の丸い端に沿って伸び、円の縁で角になります。どの玉にも、弓形の白い線を三本、丸い端へ向かって間を広げながら入れます。真ん中には、辺の曲がった三角のすき間を空けておきます。",
+  },
+  build: mitsuwariTamaBuild,
 });

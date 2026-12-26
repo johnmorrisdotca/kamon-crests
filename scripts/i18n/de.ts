@@ -1130,6 +1130,7 @@ export default {
     "kokumochi-hoju": "Heiliges Juwel auf einer schwarzen Scheibe",
     "chuwa-ni-tama": "Heiliges Juwel im mittleren Ring",
     "chuwa-ni-mitsu-tama": "Drei heilige Juwelen im mittleren Ring",
+    "mitsuwari-tama": "Dreigeteiltes heiliges Juwel",
     "chigai-masakari": "Gekreuzte Streitäxte",
     "maru-ni-chigai-masakari": "Gekreuzte Streitäxte im Kreis",
     "masakari": "Streitaxt",
