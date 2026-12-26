@@ -1,12 +1,12 @@
 // 三つ帆の丸: three turning sails. Measured from frame 11 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, carveWhere, disc, inside, seg, thickSeg, toPath } from "../../construct/compass.ts";
+import { carve, carveWhere, disc, inside, reversedRun, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import { line } from "./heart-tachibana.ts";
 
 const rim = disc([0,0],R);
-const yard = thickSeg([4,0],[R+2,0],6.6);
+const yard = thickSeg([0,0],[R+2,0],6.6);
 const rigging = [
   thickSeg([26,24],[54,24],6.5),
   thickSeg([40,2],[40,23],7),
@@ -28,10 +28,8 @@ export function mitsuHoNoMaruBuild(c: Builder): void {
   c.guideCircle(C0,R);
   const sail = carve(cloth,[...seams,hollow]);
   const spars = carveWhere([...rim,...yard,...rigging.flat()],p=>inside(rim,p) && [yard,...rigging].some(run=>inside(run,p)));
-  for (const turn of [-8,112,232]) {
-    c.group(()=>{
-      c.fill("sail",toPath(sail,{k:1,turn}),"evenodd");
-      c.fill("sail",toPath(spars,{k:1,turn}),"evenodd");
-    });
+  const unit = [...sail,...spars].map(reversedRun);
+  for (const turn of [232,-8,112]) {
+    c.fill("sail",toPath(unit,{k:1,turn}),"evenodd");
   }
 }

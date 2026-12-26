@@ -147,8 +147,8 @@ export const mitsuHoNoMaru = defineCrest({
   source: { ...MEIJI_MONCHO, frame: 11, place: { en: "right page, first row, fifth column from the right: 三ツ帆丸", ja: "右頁、一段目、右から五列目「三ツ帆丸」" }, read: "2026-12-26", measured: true },
   measured: "The circle is about 306 pixels across. The three yards are about 119 to 122 degrees apart, each 6 to 8 units wide at radius 96. The crossbars are 25 to 29 long. The sails are turned by exact thirds with equal yards and stays. Each inner edge turns in to the next yard, with two seams rising almost to the rim. The broken lines on the left are completed from the right-hand sail.",
   construction: {
-    en: "Three sails turn round a small space at the centre. Each yard runs from the middle to the rim, with a short crossbar, a post and two stays on one side. Two curved seams on each sail sweep towards the next yard.",
-    ja: "三枚の帆を中心の小さなすき間のまわりに回して並べます。帆桁は中心から縁まで伸び、その片側に短い横木と柱、二本の綱を付けます。どの帆にも弧を描く縫い目を二本入れ、次の帆桁に向けて伸ばします。",
+    en: "Three sails turn round the centre of a circle. Their yards meet at the centre and run out to the rim. Each yard has a short crossbar, a post and two stays on one side. Two curved seams on each sail sweep towards the next yard.",
+    ja: "三枚の帆を円の中心のまわりに並べます。三本の帆桁は中心で合わさり、縁まで伸びます。どの帆桁にも片側に短い横木と柱、二本の綱がつきます。帆には弧を描く縫い目を二本ずつ入れ、次の帆桁まで伸ばします。",
   },
   build: mitsuHoNoMaruBuild,
 });
