@@ -24,7 +24,7 @@ export const tabaneRindoBuild = (c: Builder): void => {
     for (const sign of [1, -1]) leafLens.build(c, [sign * 68, 4], -sign * 28, 61, { ...leaf, width: 0.28 });
     for (const sign of [1, -1]) leafLens.build(c, [sign * 36, -3], -sign * 40, 107, { ...leaf, width: 0.3 });
     leafLens.build(c, [0, 8], 0, 100, { ...leaf, width: 0.42 });
-    for (const sign of [1, -1]) gentianFlower.build(c, [sign * 50, 39], sign * 30, 27, { motif: "gentian", form: "even", mark: "veins", keyline: 2, paper: 1.7 });
+    for (const sign of [1, -1]) gentianFlower.build(c, [sign * 53, 39], sign * 30, 27, { motif: "gentian", form: "even", mark: "veins", keyline: 2, paper: 1.7 });
     fillPart(c, "gentian", flower, { k: 1 }, 2);
   }, true);
 };

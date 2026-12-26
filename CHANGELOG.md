@@ -27,7 +27,7 @@ All notable changes to this project are written here. The format follows
 - **三つ割り玉 (`mitsuwari-tama`).** Three jewels with curved white lines sharing a disc, a three-sided space in the middle. Measured from frame 26 of the 1891 crest book. 弓形の白い線を入れた玉を三つ、丸い形の中に回して並べた紋です。1891年の紋帳の26コマの図から寸法を取りました。
 - **鷹の羽団扇（三筋） (`takanoha-uchiwa-misuji`).** A hawk-feather fan with groups of three sloping bars. Measured from frame 30 of the 1891 crest book. 斜めの筋を三本ずつ並べた鷹の羽の団扇です。1891年の紋帳の30コマの図から寸法を取りました。
 - **菊団扇 (`kiku-uchiwa`).** Eleven rounded chrysanthemum petals on a short handle. Measured from frame 30 of the 1891 crest book. 短い柄に丸い菊の花びらを十一枚広げた紋です。1891年の紋帳の30コマの図から寸法を取りました。
-- **束ね竜胆 (`tabane-rindo`).** Three gentians above a bundle of straight stalks. Measured from frame 14 of the 1891 crest book. 束ねた茎の上に竜胆の花を三輪置いた紋です。1891年の紋帳の14コマの図から寸法を取りました。
+- **束ね竜胆 (`tabane-rindo`).** Three gentians above a bundle of stalks with a flat bottom. Measured from frame 14 of the 1891 crest book. 下端をそろえて束ねた茎の上に竜胆の花を三輪置いた紋です。1891年の紋帳の14コマの図から寸法を取りました。
 - **竜胆車 (`rindo-guruma`).** Five gentian flowers and five pointed leaves around a disc. Measured from frame 14 of the 1891 crest book. 丸い芯を囲んで竜胆の花と葉を五つずつ並べた紋です。1891年の紋帳の14コマの図から寸法を取りました。
 - **稲妻 (`hira-inazuma`).** A square spiral resting on its side. Measured from frame 7 of the 1891 crest book. 一辺を下にして角ばった渦を描いた紋です。1891年の紋帳の7コマの図から寸法を取りました。
 - **剣変り片喰 (`ken-kawari-katabami`).** Three fan-shaped blades alternating with three leaves inside a fine circle. Measured from frame 18 of the 1891 crest book. 細い円の中に扇形の剣と葉を三つずつ交互に並べた紋です。1891年の紋帳の18コマの図から寸法を取りました。
