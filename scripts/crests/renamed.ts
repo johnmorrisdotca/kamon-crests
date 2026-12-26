@@ -112,5 +112,4 @@ export const RENAMED: Record<string, string> = {
   "mitsu-chigai-hyotan": "mitsu-gashiwa-hyotan",
   "maru-ni-tachi-mokko": "maru-ni-tama-mokko",
   "futatsu-kugishime-kannuki": "futatsu-kuginuki-ni-kannuki",
-  "mitsu-mawari-icho": "mitsuwari-icho",
 };

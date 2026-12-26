@@ -1,3 +1,4 @@
+import { clockwiseOutline } from "../library/layers.ts";
 import { RING_GAP, type Builder } from "../../construct/builder.ts";
 import { DEG, arcA, carve, disc, mirrored, reversedRun, rotated, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
@@ -18,7 +19,7 @@ export const itowaNiKenMitsuKarahanaBuild = (c: Builder): void => {
   const turned = (angle: number): Region[] => border.map((loop) => loop.map((p) => rotated(p, angle * DEG)));
   const blade = carve([sword], [heart, ...turned(60), ...turned(-60)]);
   c.precision(3);
-  for (const turn of [0, 120, 240]) c.fill("karahana", toPath(flower, { k, turn }));
-  c.fill("karahana", toPath([disc([0, 0], hub)], { k }));
-  for (const turn of [60, 180, 300]) c.fill("sword", toPath(blade, { k, turn }));
+  for (const turn of [0, 120, 240]) c.fill("karahana", toPath(flower.map(clockwiseOutline), { k, turn }));
+  c.fill("karahana", toPath([disc([0, 0], hub)].map(clockwiseOutline), { k }));
+  for (const turn of [60, 180, 300]) c.fill("sword", toPath(blade.map(clockwiseOutline), { k, turn }));
 };

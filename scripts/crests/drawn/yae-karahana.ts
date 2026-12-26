@@ -1,4 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { DEG, bowedArc, carve, disc, mirrored, onCircle, reversedRun, rotated, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -23,7 +24,7 @@ export const yaeKarahanaBuild = (c: Builder): void => {
   const rear = carve(petalRegion(FIVE_LOBES, 5), [disc([0, 0], 68), ...turned(36), ...turned(-36)]);
   c.precision(3);
   c.guideCircle(C0, R);
-  for (const turn of [36, 108, 180, 252, 324]) c.fill("karahana", toPath(rear, { k, turn }));
-  for (const turn of [0, 72, 144, 216, 288]) c.fill("karahana", toPath(front, { k, turn }));
-  c.fill("karahana", toPath([disc([0, 0], hub)], { k }));
+  for (const turn of [36, 108, 180, 252, 324]) c.fill("karahana", toPath(rear.map(clockwiseOutline), { k, turn }));
+  for (const turn of [0, 72, 144, 216, 288]) c.fill("karahana", toPath(front.map(clockwiseOutline), { k, turn }));
+  c.fill("karahana", toPath([disc([0, 0], hub)].map(clockwiseOutline), { k }));
 };

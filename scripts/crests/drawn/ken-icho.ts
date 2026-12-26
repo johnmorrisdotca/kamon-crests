@@ -1,4 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { carve, disc, mirrored, reversedRun, seg, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -25,7 +26,7 @@ export const kenIchoBuild = (c: Builder): void => {
   ];
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("ginkgo", toPath([disc([0, 0], hub)], { k: 1 }));
-  for (const turn of [60, 180, 300]) c.fill("ginkgo", toPath(leaf, { k: 1, turn }), "evenodd");
-  for (const turn of [0, 120, 240]) c.fill("sword", toPath(carve([blade], [heart]), { k: 1, turn }));
+  c.fill("ginkgo", toPath([disc([0, 0], hub)].map(clockwiseOutline), { k: 1 }));
+  for (const turn of [60, 180, 300]) c.fill("ginkgo", toPath(leaf.map(clockwiseOutline), { k: 1, turn }), "evenodd");
+  for (const turn of [0, 120, 240]) c.fill("sword", toPath(carve([blade], [heart]).map(clockwiseOutline), { k: 1, turn }));
 };

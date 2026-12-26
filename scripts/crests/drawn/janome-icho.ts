@@ -1,4 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { DEG, carve, disc, pieceEnd, pieceStart, reversedRun, rotated, seg, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -30,9 +31,9 @@ export const janomeIchoBuild = (c: Builder): void => {
   const stalk = carve([neck], [heart, ...seam]);
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("ginkgo", toPath([disc([0, 0], hub)], { k: 1 }));
+  c.fill("ginkgo", toPath([disc([0, 0], hub)].map(clockwiseOutline), { k: 1 }));
   for (const angle of [0, 120, 240]) c.group(() => {
-    c.fill("ginkgo", toPath(fan, { k: 1, turn: angle }), "evenodd");
-    c.fill("ginkgo", toPath(stalk, { k: 1, turn: angle }));
+    c.fill("ginkgo", toPath(fan.map(clockwiseOutline), { k: 1, turn: angle }), "evenodd");
+    c.fill("ginkgo", toPath(stalk.map(clockwiseOutline), { k: 1, turn: angle }));
   });
 };

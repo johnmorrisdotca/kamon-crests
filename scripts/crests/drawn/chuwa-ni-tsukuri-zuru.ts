@@ -1,3 +1,4 @@
+import { clockwiseOutline } from "../library/layers.ts";
 import { RING_GAP, type Builder } from "../../construct/builder.ts";
 import { carve, disc, toPath } from "../../construct/compass.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
@@ -22,5 +23,5 @@ export const chuwaNiTsukuriZuruBuild = (c: Builder): void => {
     ...line([[-24, 17, 1], [-13, 10], [-5, 7.5], [3, 6, 1]], 2), ...line([[-17, 6, 1], [-6, 1.4], [2, 0.5, 1]], 2),
     ...line([[-17, -45, 1], [-8, -50], [0, -61], [6, -65, 1]], 2),
   ]);
-  c.fill("crane", toPath([...body, eye], { k: reach / Math.hypot(52, 63) }), "evenodd");
+  c.fill("crane", toPath([...body, eye].map(clockwiseOutline), { k: reach / Math.hypot(52, 63) }), "evenodd");
 };
