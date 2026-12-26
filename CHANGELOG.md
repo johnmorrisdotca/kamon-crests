@@ -96,6 +96,7 @@ All notable changes to this project are written here. The format follows
 - **一つ槌 (`hitotsu-tsuchi`).** One mallet head with three rings on its left end. Measured from frame 27 of the 1891 crest book. 左の木口に年輪を三つ入れた槌の頭を一つ描いた紋です。1891年の紋帳の27コマの図から寸法を取りました。
 - **蕨木瓜 (`warabi-mokko`).** Four pairs of bracken curls form a quince flower. Measured from frame 16 of the 1891 crest book. 巻いた蕨の先を二つずつ四組にして木瓜の花を作った紋です。1891年の紋帳の16コマの図から寸法を取りました。
 - **柏菱 (`kashiwa-bishi`).** Two folded oak leaves form a lozenge with an open middle. Each leaf points towards the other leaf’s short stalk. The turned edge crosses the veins on the back of the leaf. Measured from frame 18 of the 1891 crest book. 柏の葉を二枚折り返し、中央の空いた菱形に並べます。葉先はそれぞれ相手の短い柄に向きます。折り返した縁が葉の裏の葉脈を横切ります。1891年の紋帳の18コマの図から寸法を取りました。
+- **五徳柏 (`gotoku-gashiwa`).** Three broad oak leaves meet at a round centre. A band curves behind the leaves. Between each pair it carries one thick curl, making three feet like those of a trivet. Measured from frame 19 of the 1891 crest book. 幅広い柏の葉を三枚、中央の丸い形に寄せます。葉の後ろに弧を描く帯を通し、葉と葉の間に太い巻きを一つずつ出して、五徳のような三本の足を作ります。1891年の紋帳の19コマの図から寸法を取りました。
 
 ### Changed
 

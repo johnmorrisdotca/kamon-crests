@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { gotokuGashiwaBuild } from "./drawn/gotoku-gashiwa.ts";
 import { kashiwaBishiBuild } from "./drawn/kashiwa-bishi.ts";
 import { defineCrest } from "./util.ts";
 
@@ -18,4 +19,22 @@ export const kashiwaBishi = defineCrest({
     ja: "柏の葉を二枚折り返し、中央の空いた菱形に並べます。葉先はそれぞれ相手の短い柄に向きます。折り返した縁が葉の裏の葉脈を横切ります。",
   },
   build: kashiwaBishiBuild,
+});
+
+export const gotokuGashiwa = defineCrest({
+  id: "gotoku-gashiwa",
+  name: { en: "Trivet oak", ja: "五徳柏" },
+  reading: "ごとくがしわ",
+  romaji: "gotoku gashiwa",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["五とくかしは"],
+  source: { ...MEIJI_MONCHO, frame: 19, place: { en: "right page, second row, first column from the right: 五とくかしは", ja: "右頁、二段目、右から一列目「五とくかしは」" }, read: "2026-12-26", measured: true },
+  measured: "The three leaf tips stand about 164, 171 and 169 print pixels from the centre, the hub is 58 across, and the arc behind the leaves is about 20 wide. The two upper curls are about 63 and 66 pixels across, the lower one 61. Each is drawn to their mean, following the lower curl's direction. The lower curl clears the frame. The leaves and feet turn in exact thirds. The broad leaves and the three curled feet are ink, and the four paired veins and midrib in each leaf are white.",
+  construction: {
+    en: "Three broad oak leaves meet at a round centre. A band curves behind the leaves. Between each pair it carries one thick curl, making three feet like those of a trivet.",
+    ja: "幅広い柏の葉を三枚、中央の丸い形に寄せます。葉の後ろに弧を描く帯を通し、葉と葉の間に太い巻きを一つずつ出して、五徳のような三本の足を作ります。",
+  },
+  build: gotokuGashiwaBuild,
 });
