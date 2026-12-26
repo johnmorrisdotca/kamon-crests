@@ -1169,7 +1169,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 据え琴柱 (`sue-kotoji`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780551/1/36), right page, first row, second column from the right (すへことじ). Read 2026-12-26. / 2026年12月26日に36コマ右頁、一段目、右から二列目「すへことじ」を確認しました。
 - 石持ち州浜 (`kokumochi-suhama`) was measured from [frame 45](https://dl.ndl.go.jp/pid/780551/1/45), right page, second row, second column from the right (石持すはま). Read 2026-12-26. / 2026年12月26日に45コマ右頁、二段目、右から二列目「石持すはま」を確認しました。
 - 三つ割り鉄線 (`mitsuwari-tessen`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780551/1/36), left page, first row, fourth column from the right (三ツ割てつせん). Read 2026-12-26. / 2026年12月26日に36コマ左頁、一段目、右から四列目「三ツ割てつせん」を確認しました。
-- 五葉鉄線の中花 (`goyo-tessen-nakabana`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780551/1/36), left page, second row, fifth column from the right (五ようてつせん). Read 2026-12-26. / 2026年12月26日に36コマ左頁、二段目、右から五列目「五ようてつせん」を確認しました。
+- 五葉鉄線（中花） (`goyo-tessen-nakabana`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780551/1/36), left page, second row, fifth column from the right (五ようてつせん). Read 2026-12-26. / 2026年12月26日に36コマ左頁、二段目、右から五列目「五ようてつせん」を確認しました。
 - 一つ槌 (`hitotsu-tsuchi`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, second row, fourth column from the right (一ツつち). Read 2026-12-26. / 2026年12月26日に27コマ左頁、二段目、右から四列目「一ツつち」を確認しました。
 - 蕨木瓜 (`warabi-mokko`) was measured from [frame 16](https://dl.ndl.go.jp/pid/780551/1/16), left page, first row, third column from the right (わらび木瓜). Read 2026-12-26. / 2026年12月26日に16コマ左頁、一段目、右から三列目「わらび木瓜」を確認しました。
 

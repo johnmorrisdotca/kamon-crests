@@ -1,6 +1,6 @@
 // 五葉鉄線: five pointed petals and a smaller flower. Measured from frame 36 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { bowedArc, carve, DEG, rotated, toPath } from "../../construct/compass.ts";
+import { bowedArc, carve, DEG, reversedRun, rotated, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0,R } from "../../construct/geo.ts";
 import { line, pair } from "./heart-tachibana.ts";
@@ -23,6 +23,6 @@ export function goyoTessenNakabanaBuild(c: Builder): void {
   c.guideCircle(C0,R);
   const veins = [0,72,144,216,288].flatMap(turn=>cuts.map(run=>run.map(p=>rotated(p,turn*DEG))));
   const outer = carve([ring(5,96,62,8)],[...veins,ring(6,37.5,27,1.7)]);
-  c.fill("clematis",toPath(outer,{k:1}),"evenodd");
-  c.fill("clematis",toPath(carve([ring(6,35,25,1.6)],marks),{k:1}),"evenodd");
+  c.fill("clematis",toPath(outer.map(reversedRun),{k:1}),"evenodd");
+  c.fill("clematis",toPath(carve([ring(6,35,25,1.6)],marks).map(reversedRun),{k:1}),"evenodd");
 }

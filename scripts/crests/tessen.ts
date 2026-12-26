@@ -150,9 +150,9 @@ export const mitsuwariTessen = defineCrest({
 
 export const goyoTessenNakabana = defineCrest({
   id: "goyo-tessen-nakabana",
-  name: { en: "Five-petalled clematis with a flower at the centre", ja: "五葉鉄線の中花" },
-  reading: "ごようてっせんのなかばな",
-  romaji: "goyō tessen no nakabana",
+  name: { en: "Five-petalled clematis with a flower at the centre", ja: "五葉鉄線（中花）" },
+  reading: "ごようてっせん",
+  romaji: "goyō tessen",
   frame: "none",
   motifs: [{ motif: "clematis", count: 1, arrangement: "single" }],
   families: [],

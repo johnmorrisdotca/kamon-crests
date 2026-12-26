@@ -38,7 +38,7 @@ All notable changes to this project are written here. The format follows
 - **据え琴柱 (`sue-kotoji`).** A broad koto bridge with three curved tips and two openings. Measured from frame 36 of the 1891 crest book. 曲がった先を三つ持ち、二つのすき間がある幅広い琴柱の紋です。1891年の紋帳の36コマの図から寸法を取りました。
 - **石持ち州浜 (`kokumochi-suhama`).** A white sandbar tray of three round lobes on a black disc. Measured from frame 45 of the 1891 crest book. 黒い円の中に三つの丸いふくらみのある州浜を白く抜いた紋です。1891年の紋帳の45コマの図から寸法を取りました。
 - **三つ割り鉄線 (`mitsuwari-tessen`).** Three pointed petals and nine curls in a disc. Measured from frame 36 of the 1891 crest book. 丸い形に先のとがった花びら三枚と九つの巻き目を入れた紋です。1891年の紋帳の36コマの図から寸法を取りました。
-- **五葉鉄線の中花 (`goyo-tessen-nakabana`).** Five pointed petals surround a smaller flower with six points. Measured from frame 36 of the 1891 crest book. 先のとがった五枚の花びらで、六つの先を持つ小さな花を囲んだ紋です。1891年の紋帳の36コマの図から寸法を取りました。
+- **五葉鉄線（中花） (`goyo-tessen-nakabana`).** Five pointed petals surround a smaller flower with six points. Measured from frame 36 of the 1891 crest book. 先のとがった五枚の花びらで、六つの先を持つ小さな花を囲んだ紋です。1891年の紋帳の36コマの図から寸法を取りました。
 - **一つ槌 (`hitotsu-tsuchi`).** One mallet head with three rings on its left end. Measured from frame 27 of the 1891 crest book. 左の木口に年輪を三つ入れた槌の頭を一つ描いた紋です。1891年の紋帳の27コマの図から寸法を取りました。
 - **蕨木瓜 (`warabi-mokko`).** Four pairs of bracken curls form a quince flower. Measured from frame 16 of the 1891 crest book. 巻いた蕨の先を二つずつ四組にして木瓜の花を作った紋です。1891年の紋帳の16コマの図から寸法を取りました。
 
