@@ -44,10 +44,10 @@ export const matsudaNami = defineCrest({
   families: [],
   aliases: ["松田なみ"],
   source: { ...MEIJI_MONCHO, frame: 28, place: { en: "right page, second row, fifth column from the right: 松田なみ", ja: "右頁、二段目、右から五列目「松田なみ」" }, read: "2026-12-26", measured: true },
-  measured: "The printed ring has a radius of about 320 pixels and is about 40 wide. The three crests rise about 217, 325 and 220 pixels from the level line. The side waves are made equal, with three white streaks apiece, and stand 47 units either side of the middle wave, which has five. The outer edges of the side waves are clipped to the inner circle. The three water bands are level and equal. The package's medium ring and its white gap reduce the waves to a radius of 75.7. The print's bands and side waves touch the ring. The ink trail at the top left is left out.",
+  measured: "The printed ring has a radius of about 320 pixels and is about 40 wide. The three crests rise about 217, 325 and 220 pixels from the level line. The side waves are made equal, with three white streaks apiece, and stand 47 units either side of the middle wave, which has four. The fourth streak follows the broken line from the water to the shoulder in one smooth curve. All the streaks are 2 units wide. The outer edges of the side waves are clipped to the inner circle. The three water bands are level and equal. The package's medium ring and its white gap reduce the waves to a radius of 75.7. The print's bands and side waves touch the ring. The ink trail at the top left is left out.",
   construction: {
-    en: "Three waves curl to the left inside a medium ring. The middle wave rises above the other two. Five white streaks run up its face and three run up each side wave. Three straight bands of water run below the waves, with an open space under them.",
-    ja: "中輪の中で三つの波が左へ巻きます。真ん中の波は左右の波より高く立ちます。真ん中の波に白い筋を五本、左右の波には三本ずつ入れます。波の下には水を表す水平の帯を三本置き、その下を白く空けます。",
+    en: "Three waves curl to the left inside a medium ring. The middle wave rises above the other two. Four white streaks run up its face and three run up each side wave. Three straight bands of water run below the waves, with an open space under them.",
+    ja: "中輪の中で三つの波が左へ巻きます。真ん中の波は左右の波より高く立ちます。真ん中の波に白い筋を四本、左右の波には三本ずつ入れます。波の下には水を表す水平の帯を三本置き、その下を白く空けます。",
   },
   build: matsudaNamiBuild,
 });
