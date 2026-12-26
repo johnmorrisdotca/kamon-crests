@@ -2,9 +2,10 @@
 import type { Builder } from "../../construct/builder.ts";
 import { carve, disc, thickSeg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
-import { both, line, pair } from "./heart-tachibana.ts";
+import { smoothRun } from "../../construct/smooth-run.ts";
+import { line, pair } from "./heart-tachibana.ts";
 
-const cloth = both([[0,50,1],[50,50,1],[52,23],[49,3],[41,-10,1],[0,-10,1]]);
+const cloth = smoothRun([[-50,50,1],[50,50,1],[52,23],[49,3],[41,-10,1],[-41,-10,1],[-49,3],[-52,23]]);
 const seams = pair([
   ...line([[31,53,1],[32,22],[25,-13,1]],2.4),
   ...line([[11,53,1],[12,22],[9,-13,1]],2.4),
