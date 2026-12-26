@@ -11,12 +11,12 @@ export const kenIchoBuild = (c: Builder): void => {
   const heart = disc([0, 0], hub + white);
   const side = smoothRun([
     [0, 96], [11, 94.5], [18, 91, 1], [28, 91], [36, 86, 1], [45, 85], [50, 79, 1],
-    [57, 78], [62, 73], [63, 68, 1], [49, 59], [34, 46], [19, 31], [10, 18, 1], [0, 12, 1],
+    [57, 78], [62, 73], [63, 68, 1], [49, 59], [34, 46], [19, 31], [10, 18], [3, 6, 1],
   ], false);
-  const leaf = carve([[...side, ...reversedRun(side.map(mirrored))]], [
+  const leaf = carve([[...side, seg([3, 6], [-3, 6]), ...reversedRun(side.map(mirrored))]], [
     heart, ...line([[0, 16, 1], [0, 81, 1]], white),
     ...pair(line([[5, 16, 1], [18, 40], [25, 69, 1]], white)),
-    ...pair([disc([31, 86], 3.6), ...line([[31, 86, 1], [35, 94, 1]], white)]),
+    ...pair([disc([30, 83], 3.6), ...line([[30, 83, 1], [34, 94, 1]], white)]),
   ]);
   const flank = smoothRun([[2, 16, 1], [5, 43], [13, 65], [25, 83, 1]], false);
   const blade: Region = [
