@@ -3,6 +3,7 @@ import { carve, disc, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stripRun } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { line } from "./heart-tachibana.ts";
 
 const hub: V = [-10, 95];
@@ -15,7 +16,7 @@ const edge = smoothRun([
 const w = 1.8;
 const cuts = [
   ...stripRun([[-12, 86], [-23, 65], [-30, 42], [-31, 17], [-27, 10]], w),
-  ...stripRun([[-5, 86], [5, 69], [17, 56], [31, 51], [42, 51], [53, 48], [76, 52]], w),
+  ...stripRun([[-5, 86], [5, 69], [17, 56], [31, 51], [42, 51], [52, 48], [64, 45]], w),
   ...stripRun([[-11, 86], [-12, 67], [-9, 48], [-3, 35], [1, 9]], w),
   ...line([[-19, 87], [-42, 73], [-62, 59]], w),
   ...line([[-18, 76], [-41, 63], [-62, 43]], w),
@@ -24,10 +25,10 @@ const cuts = [
   ...line([[-13, 83], [-21, 52], [-22, 36], [-19, 22]], w),
   ...line([[-12, 69], [-15, 49], [-11, 23]], w),
   ...stripRun([[-12, 77], [0, 77]], w),
-  ...stripRun([[-12, 69], [7, 68]], w),
+  ...stripRun([[-12, 69], [6, 68]], w),
   ...stripRun([[-11, 56], [6, 54], [30, 42]], w),
   ...stripRun([[-8, 45], [6, 43], [21, 35]], w),
-  ...stripRun([[-4, 36], [11, 26]], w),
+  ...stripRun([[-3.5, 36], [11, 26]], w),
   ...line([[8, 96], [9, 81], [15, 70]], w),
   ...line([[19, 96], [25, 77], [37, 62]], w),
   ...line([[31, 93], [39, 76], [51, 62]], w),
@@ -40,6 +41,6 @@ export const mitsuwariTsutaBuild = (c: Builder): void => {
   const outside = carve([disc([0, 0], 190)], [disc([0, 0], R)]).flat();
   const leaf = carve([edge], [outside, disc(hub, 12), ...cuts]);
   const joint = carve([disc(hub, 10)], [outside]);
-  const unit: Region[] = [...leaf, ...joint];
+  const unit: Region[] = [...leaf, ...joint].map(clockwiseOutline);
   for (const turn of [0, 120, 240]) c.fill("ivy", toPath(unit, { k: 1, turn }), "evenodd");
 };
