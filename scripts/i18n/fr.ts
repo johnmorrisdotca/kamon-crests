@@ -540,6 +540,7 @@ export default {
     "nasu-kiri": "Aubergine coupée",
     "maru-ni-ha-tsuki-nasu": "Aubergine avec feuilles dans un cercle",
     "mitsu-yose-tsuru-nasu": "Trois aubergines à vrilles réunies",
+    "mitsu-oikake-nasu": "Trois aubergines se poursuivant",
     "nadeshiko": "Œillet superbe",
     "edo-nadeshiko": "Œillet superbe d’Edo",
     "nadeshiko-no-maru": "Œillet superbe dans un anneau",

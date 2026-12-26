@@ -540,6 +540,7 @@ export default {
     "nasu-kiri": "Geschnittene Aubergine",
     "maru-ni-ha-tsuki-nasu": "Aubergine mit Blättern im Kreis",
     "mitsu-yose-tsuru-nasu": "Drei zusammengestellte rankende Auberginen",
+    "mitsu-oikake-nasu": "Drei einander folgende Auberginen",
     "nadeshiko": "Prachtnelke",
     "edo-nadeshiko": "Edo-Prachtnelke",
     "nadeshiko-no-maru": "Prachtnelke im Kreis",

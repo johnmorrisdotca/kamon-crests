@@ -1,5 +1,6 @@
 // Eggplants (nasubi), measured from the labelled cells in the 1892 crest book.
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { mitsuOikakeNasuBuild } from "./drawn/mitsu-oikake-nasu.ts";
 import { maruNiHaTsukiNasubiBuild, mitsuYoseTsuruNasubiBuild } from "./drawn/nasubi.ts";
 import { defineCrest } from "./util.ts";
 
@@ -45,4 +46,22 @@ export const mitsuYoseTsuruNasu = defineCrest({
   measured: "Frame 24, in units of the page. The outer line of the vine is 157.3 pixels from the centre to its middle and the inner line 144, so a unit is 1.639 pixels and the vine is 8 wide, every edge drawn on the middle of its printed line. The fruits average 28.4 in radius, their centres 34.5 from the crest's centre, which leaves 3 of white where two fruits come nearest. The calyx points are the mean of the three thirds: tips on the fruit's outline 57 degrees to each side of its stalk, the middle point 10.7 above the fruit's centre, the notches 8.1 to each side. The stalk is 11.2 wide. The tendril's stem is 8 wide and stands 68.5 to 76.5 to the side of the stalk's line; the knobs are means of the three gaps, radius 8.6 about (-67.9, 21.3) and 7.6 about (-48.2, 48.5). The vine leaves the circle 42 degrees round from the stalk on an arc of radius 20, and the next vine's end is cut back on an arc of radius 22.",
   source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "right page, fourth row, third column from the right: 三ッよせつるなすび", ja: "右頁、四段目、右から三列目「三ッよせつるなすび」" }, read: "2026-12-22", measured: true },
   build: mitsuYoseTsuruNasubiBuild,
+});
+
+export const mitsuOikakeNasu = defineCrest({
+  id: "mitsu-oikake-nasu",
+  name: { en: "Three chasing eggplants", ja: "三つ追いかけ茄子" },
+  reading: "みつおいかけなすび",
+  romaji: "mitsu oikake nasubi",
+  frame: "none",
+  motifs: [{ motif: "eggplant", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツおひかけなすび"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "right page, first row, second column from the right: 三ツおひかけなすび", ja: "右頁、一段目、右から二列目「三ツおひかけなすび」" }, read: "2026-12-26", measured: true },
+  measured: "In units of 1.6 print pixels the disc is 99.8 across the radius. Turned onto one another, the inner edges of the three printed eggplants lie up to 9 from their mean, and ours are that mean, a third of a turn apart. The calyx has a point in the middle and one at each edge, as on two of the three; the lower left one prints a point fewer. A second line under the upper eggplant, which bounds nothing, is left out.",
+  construction: {
+    en: "Three plump eggplants chase each other round a disc, a third of a turn apart. The outer edge of each lies on the disc, and its inner edge swings in under the fruit and out along the stem to a point at the next one's round end. A white zigzag line marks the calyx, and the middle stays open.",
+    ja: "太った茄子を三つ、三分の一回転ずつ回して、丸い形の中で追いかけ合うように並べます。外側の辺は円に沿います。内側の辺は、実のところでふくらみ、へたと茎のところで外へ寄って、次の茄子の丸い端でとがります。へたの境は白いぎざぎざの線で表し、真ん中は空けておきます。",
+  },
+  build: mitsuOikakeNasuBuild,
 });

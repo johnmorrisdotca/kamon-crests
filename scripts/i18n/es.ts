@@ -540,6 +540,7 @@ export default {
     "nasu-kiri": "Berenjena cortada",
     "maru-ni-ha-tsuki-nasu": "Berenjena con hojas en un círculo",
     "mitsu-yose-tsuru-nasu": "Tres berenjenas con tallo reunidas",
+    "mitsu-oikake-nasu": "Tres berenjenas que se persiguen",
     "nadeshiko": "Clavelina",
     "edo-nadeshiko": "Clavelina de Edo",
     "nadeshiko-no-maru": "Círculo de clavelina",

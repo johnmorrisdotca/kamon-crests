@@ -540,6 +540,7 @@ export default {
     "nasu-kiri": "切開的茄子",
     "maru-ni-ha-tsuki-nasu": "圓框內帶葉的茄子",
     "mitsu-yose-tsuru-nasu": "三個聚攏的帶蔓茄子",
+    "mitsu-oikake-nasu": "三個首尾相隨的茄子",
     "nadeshiko": "撫子",
     "edo-nadeshiko": "江戶撫子",
     "nadeshiko-no-maru": "圓環中的撫子",
