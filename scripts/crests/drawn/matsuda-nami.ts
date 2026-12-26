@@ -5,6 +5,7 @@ import { carveWhere, disc, inside, moved, seg, toPath } from "../../construct/co
 import type { Region, V } from "../../construct/compass.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import type { Mark } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { line } from "./heart-tachibana.ts";
 
 const water = -20;
@@ -36,7 +37,7 @@ export const matsudaNamiBuild = (c: Builder): void => {
   const band = (top: number, bottom: number): Region => [seg([-90, top], [90, top]), seg([-90, bottom], [90, bottom])];
   for (const y of [water - 2, water - 12, water - 22]) {
     const ink = carveWhere([...edge, ...band(y, y - 8)], (p) => inside(edge, p) && p[1] < y && p[1] > y - 8);
-    c.fill("wave", toPath(ink, { k: 1 }));
+    c.fill("wave", toPath(ink.map(clockwiseOutline), { k: 1 }));
   }
 
   const draw = (body: Region, marks: Mark[][], x: number): void => {

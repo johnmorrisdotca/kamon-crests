@@ -3,6 +3,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { disc, onCircle, seg, toPath } from "../../construct/compass.ts";
 import type { V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 export const kokumochiUrokoBuild = (c: Builder): void => {
   const reach = 94;
@@ -20,5 +21,5 @@ export const kokumochiUrokoBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
   c.stepRound(reach);
-  c.fill("scale", toPath([disc([0, 0], R), ...openings], { k: 1 }), "evenodd");
+  c.fill("scale", toPath([clockwiseOutline(disc([0, 0], R)), ...openings], { k: 1 }), "evenodd");
 };

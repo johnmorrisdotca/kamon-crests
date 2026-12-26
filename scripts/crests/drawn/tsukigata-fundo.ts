@@ -2,6 +2,7 @@
 import type { Builder } from "../../construct/builder.ts";
 import { carveWhere, disc, inside, mirrored, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 export const tsukigataFundoBuild = (c: Builder): void => {
   const rim = disc([0, 0], R);
@@ -10,5 +11,5 @@ export const tsukigataFundoBuild = (c: Builder): void => {
     inside(rim, point) && !inside(notches, [Math.abs(point[0]), point[1]]));
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("weight", toPath(ink, { k: 1 }), "evenodd");
+  c.fill("weight", toPath(ink.map(clockwiseOutline), { k: 1 }), "evenodd");
 };

@@ -3,13 +3,14 @@ import type { Builder } from "../../construct/builder.ts";
 import { carve, disc, seg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { brushOutline } from "./brush-outline.ts";
 import type { BrushCorner } from "./brush-outline.ts";
 
 const brush = (corners: BrushCorner[]): Region =>
   brushOutline(corners.map(([x, y, r]) => [x - 350, 346 - y, r]));
 const character = (strokes: BrushCorner[][], holes: BrushCorner[][] = []): Region[] =>
-  carve(strokes.map(brush), holes.map(brush));
+  carve(strokes.map(brush), holes.map(brush)).map(clockwiseOutline);
 
 const kan = character([
   [[335, 76, 3], [358, 78, 4], [364, 94, 3], [342, 105, 3]],
@@ -72,7 +73,7 @@ const square = (half: number): Region => {
 export const oneMonCoin = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("coin", toPath([disc([0, 0], R), disc([0, 0], R - 13.5)], { k: 1 }), "evenodd");
+  c.fill("coin", toPath([disc([0, 0], R), disc([0, 0], R - 13.5)].map(clockwiseOutline), { k: 1 }), "evenodd");
   const rules = [21, 14];
   for (const half of rules) {
     c.guideCircle(C0, (half + 1) * Math.SQRT2);

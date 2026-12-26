@@ -3,6 +3,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { disc, rotated, seg, toPath } from "../../construct/compass.ts";
 import type { V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 export const jumonjigamaBuild = (c: Builder): void => {
   const half = 15.5;
@@ -13,5 +14,5 @@ export const jumonjigamaBuild = (c: Builder): void => {
   const gaps = [0, 1, 2, 3].map((i) => opening.map((edge) => rotated(edge, -i * Math.PI / 2)));
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("sickle", toPath([disc([0, 0], R), ...gaps], { k: 1 }), "evenodd");
+  c.fill("sickle", toPath([disc([0, 0], R), ...gaps].map(clockwiseOutline), { k: 1 }), "evenodd");
 };
