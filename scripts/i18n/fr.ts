@@ -954,6 +954,7 @@ export default {
     "gaku": "Plaque encadrée",
     "gaku-ni-nihachi": "Plaque aux caractères deux et huit",
     "maru-ni-sanbon-gasa": "Trois parapluies dans un anneau",
+    "sanbon-gasa": "Trois parapluies",
     "hanagasa": "Ombrelle fleurie",
     "kasa": "Chapeau tressé",
     "maru-ni-kasa": "Chapeau tressé dans un cercle",

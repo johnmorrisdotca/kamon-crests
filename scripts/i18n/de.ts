@@ -954,6 +954,7 @@ export default {
     "gaku": "Gerahmte Tafel",
     "gaku-ni-nihachi": "Tafel mit den Zeichen zwei und acht",
     "maru-ni-sanbon-gasa": "Drei Schirme im Kreis",
+    "sanbon-gasa": "Drei Schirme",
     "hanagasa": "Blumenschirm",
     "kasa": "Geflochtener Hut",
     "maru-ni-kasa": "Geflochtener Hut im Kreis",

@@ -954,6 +954,7 @@ export default {
     "gaku": "편액",
     "gaku-ni-nihachi": "「二八」 자를 넣은 편액",
     "maru-ni-sanbon-gasa": "원 안의 우산 셋",
+    "sanbon-gasa": "우산 셋",
     "hanagasa": "꽃우산",
     "kasa": "삿갓",
     "maru-ni-kasa": "원 안의 삿갓",

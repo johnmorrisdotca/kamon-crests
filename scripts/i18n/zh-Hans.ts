@@ -954,6 +954,7 @@ export default {
     "gaku": "匾额",
     "gaku-ni-nihachi": "匾额上的“二”与“八”",
     "maru-ni-sanbon-gasa": "圆框内的三把伞",
+    "sanbon-gasa": "三把伞",
     "hanagasa": "花伞",
     "kasa": "斗笠",
     "maru-ni-kasa": "圆框内的斗笠",
