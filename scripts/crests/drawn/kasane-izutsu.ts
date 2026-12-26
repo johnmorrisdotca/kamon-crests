@@ -17,9 +17,11 @@ const rail = (start: number, end: number, inner: number, outer: number, turn: nu
 export const kasaneIzutsuBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
+  // The outer corner of a return strip sets the scale.
+  const k = R / Math.hypot(0.74 * (63 + 69), 0.67 * (69 - 63));
   for (const turn of [0, 1, 2, 3]) {
     const plank = rail(-19, 73, 21, 57, turn);
     const returnStrip = rail(20, 63, 59, 69, turn);
-    c.fill("well-frame", toPath([plank, returnStrip], { k: R / (0.74 * 132) }));
+    c.fill("well-frame", toPath([plank, returnStrip], { k }));
   }
 };
