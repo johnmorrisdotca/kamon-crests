@@ -42,7 +42,7 @@ export const futatsuIrechigaiGame = defineCrest({
 
 export const noboriKameNoMaruNihonZuno = defineCrest({
   id: "nobori-kame-no-maru-nihon-zuno",
-  name: { en: "Climbing turtle circle with two horns", ja: "登り亀の丸（二本角）" },
+  name: { en: "Climbing turtle circle with five central shell plates", ja: "登り亀の丸（中央の甲板五枚）" },
   reading: "のぼりがめのまる",
   romaji: "nobori kame no maru",
   frame: "none",

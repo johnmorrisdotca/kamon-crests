@@ -1,9 +1,10 @@
 // 三つ帆の丸: three turning sails. Measured from frame 11 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, carveWhere, disc, inside, reversedRun, seg, thickSeg, toPath } from "../../construct/compass.ts";
+import { carve, carveWhere, disc, inside, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import { line } from "./heart-tachibana.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const rim = disc([0,0],R);
 const yard = thickSeg([0,0],[R+2,0],6.6);
@@ -28,7 +29,7 @@ export function mitsuHoNoMaruBuild(c: Builder): void {
   c.guideCircle(C0,R);
   const sail = carve(cloth,[...seams,hollow]);
   const spars = carveWhere([...rim,...yard,...rigging.flat()],p=>inside(rim,p) && [yard,...rigging].some(run=>inside(run,p)));
-  const unit = [...sail,...spars].map(reversedRun);
+  const unit = [...sail,...spars].map(clockwiseOutline);
   for (const turn of [232,-8,112]) {
     c.fill("sail",toPath(unit,{k:1,turn}),"evenodd");
   }

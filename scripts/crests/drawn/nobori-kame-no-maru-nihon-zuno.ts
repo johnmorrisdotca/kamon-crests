@@ -1,11 +1,12 @@
 // 登り亀の丸: the two points on the head and the five central plates. Measured from frame 23 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carve, carveWhere, disc, inside, pieceStart, reversedRun, seg, thickArc, toPath } from "../../construct/compass.ts";
+import { DEG, carve, carveWhere, disc, inside, pieceStart, seg, thickArc, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import { turtlePlateOutline } from "../library/turtle-shell-plate.ts";
 import { line, pair } from "./heart-tachibana.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const rim = disc([0,0],R);
 const opening = smoothRun([[8,93,1],[28,82],[45,54],[47,33],[55,20],[52,-11],[33,-40],[-3,-69,1],[-29,-48],[-46,-20],[-51,13],[-38,48],[-18,83]]);
@@ -55,6 +56,6 @@ export function noboriKameNoMaruNihonZunoBuild(c: Builder): void {
       (!inside(field,p) || tiles.some(tile=>inside(tile,p))))
   );
   c.group(()=>{
-    for (const part of [strands(),face,body]) c.fill("turtle",toPath(part.map(reversedRun),{k:1}),"evenodd");
+    for (const part of [strands(),face,body]) c.fill("turtle",toPath(part.map(clockwiseOutline),{k:1}),"evenodd");
   });
 }

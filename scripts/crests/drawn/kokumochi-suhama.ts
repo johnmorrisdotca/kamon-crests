@@ -1,8 +1,9 @@
 // 石持ち州浜: a sandbar tray left white in a disc. Measured from frame 45 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { arcTo, carveWhere, circleCircle, disc, inside, lineCircle, nearest, reversedRun, seg, toPath } from "../../construct/compass.ts";
+import { arcTo, carveWhere, circleCircle, disc, inside, lineCircle, nearest, seg, toPath } from "../../construct/compass.ts";
 import type { Circle, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 export function kokumochiSuhamaBuild(c: Builder): void {
   const top: Circle = { c:[0,39], r:47 };
@@ -26,6 +27,6 @@ export function kokumochiSuhamaBuild(c: Builder): void {
   const ink = (p: V) => inside(rim,p) && !inside(tray,p);
   const ground = carveWhere([...rim,...overlap,...tray],p=>ink(p)&&!inside(overlap,p));
   const centre = carveWhere([...inner,...tray],p=>ink(p)&&inside(inner,p));
-  c.fill("black-disc",toPath(ground.map(reversedRun),{k:1}),"evenodd");
-  c.fill("sandbar",toPath(centre.map(reversedRun),{k:1}),"evenodd");
+  c.fill("black-disc",toPath(ground.map(clockwiseOutline),{k:1}),"evenodd");
+  c.fill("sandbar",toPath(centre.map(clockwiseOutline),{k:1}),"evenodd");
 }

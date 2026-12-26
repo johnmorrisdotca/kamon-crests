@@ -1,11 +1,12 @@
 // 二つ入れ違い亀: two turtles passing each other. Measured from frame 23 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { bowedArc, carve, carveWhere, disc, inside, pieceStart, reversedRun, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { bowedArc, carve, carveWhere, disc, inside, pieceStart, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import { turtlePlateOutline } from "../library/turtle-shell-plate.ts";
 import { line } from "./heart-tachibana.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const rim = disc([0,0],R);
 const shell = smoothRun([[55,83,1],[29,71],[18,55],[13,42],[29,23],[57,-8],[92,-36,1],[109,36],[83,78]]);
@@ -64,10 +65,10 @@ export function futatsuIrechigaiGameBuild(c: Builder): void {
     ...line([[8,63,1],[13,68,1]],1.8),...line([[13,61,1],[18,65,1]],1.8),
   ]);
   const parts = [hair(),face,armour()];
-  c.fill("turtle",toPath([rim,disc([0,0],94)].map(reversedRun),{k:1}),"evenodd");
+  c.fill("turtle",toPath([rim,disc([0,0],94)].map(clockwiseOutline),{k:1}),"evenodd");
   for(const turn of [0,180]) {
     c.group(()=>{
-      for(const part of parts) c.fill("turtle",toPath(part.map(reversedRun),{k:1,turn}),"evenodd");
+      for(const part of parts) c.fill("turtle",toPath(part.map(clockwiseOutline),{k:1,turn}),"evenodd");
     });
   }
 }

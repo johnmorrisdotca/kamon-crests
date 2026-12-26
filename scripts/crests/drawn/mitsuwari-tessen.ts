@@ -1,9 +1,10 @@
 // 三つ割り鉄線: three pointed petals and nine curls. Measured from frame 36 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, carveWhere, inside, rotated, disc, reversedRun, toPath } from "../../construct/compass.ts";
+import { carve, carveWhere, inside, rotated, disc, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import { both, line } from "./heart-tachibana.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const petal = both([[0,0,1],[11,31],[29,51,1],[11,69],[0,94,1]]);
 const cup = both([[0,99,1],[8,98,1],[12,94],[12,89],[9,85],[0,83]]);
@@ -21,7 +22,7 @@ export function mitsuwariTessenBuild(c: Builder): void {
   const edge = disc([0,0],R-2);
   const field = carveWhere([...edge,...slice],p=>inside(slice,p)&&inside(edge,p));
   const holes = [petal.map(p=>rotated(p,Math.PI/3)),petal.map(p=>rotated(p,-Math.PI/3)),cup,...curls];
-  const part = carve(field,holes).map(reversedRun);
-  c.fill("clematis",toPath(carve([rim],[disc([0,0],R-2.5)]).map(reversedRun),{k:1}),"evenodd");
+  const part = carve(field,holes).map(clockwiseOutline);
+  c.fill("clematis",toPath(carve([rim],[disc([0,0],R-2.5)]).map(clockwiseOutline),{k:1}),"evenodd");
   for(const turn of [0,120,240]) c.fill("clematis",toPath(part,{k:1,turn}),"evenodd");
 }

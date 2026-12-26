@@ -1,9 +1,10 @@
 // 一つ帆の丸: a single sail curled into a disc. Measured from frame 11 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, reversedRun, disc, thickSeg, toPath } from "../../construct/compass.ts";
+import { carve, disc, thickSeg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import { line } from "./heart-tachibana.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const field = disc([0,0],R);
 const opening = smoothRun([[-72,28,1],[-56,50],[-35,63],[-7,70],[21,64],[37,51],[44,34],[45,17],[42,5],[34,-5],[16,-6],[3,-3],[-3,4],[-3,22,1],[-72,22,1]]);
@@ -29,7 +30,7 @@ export function hitotsuHoNoMaruBuild(c: Builder): void {
   c.guideCircle(C0,R);
   c.group(()=>{
     const sail = carve([field],[opening,...seams,thickSeg([-96,24],[41,24],12)]);
-    c.fill("sail",toPath(sail.map(reversedRun),{k:1}),"evenodd");
-    c.fill("sail",toPath(carve([...rigging,...hatching],[]).map(reversedRun),{k:1}),"evenodd");
+    c.fill("sail",toPath(sail.map(clockwiseOutline),{k:1}),"evenodd");
+    c.fill("sail",toPath(carve([...rigging,...hatching],[]).map(clockwiseOutline),{k:1}),"evenodd");
   });
 }

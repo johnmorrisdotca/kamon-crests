@@ -1552,7 +1552,7 @@ export default {
     "kasumi-ni-ho": "Segel über dem Dunst",
     "fusen-ho": "Segel mit Schwebelinien",
     "futatsu-irechigai-game": "Zwei aneinander vorbeischwimmende Schildkröten",
-    "nobori-kame-no-maru-nihon-zuno": "Aufsteigende Schildkröte mit zwei Hörnern im Kreis",
+    "nobori-kame-no-maru-nihon-zuno": "Aufsteigende Schildkröte im Kreis mit fünf mittleren Panzerschilden",
     "sue-kotoji": "Aufgestellter Koto-Steg",
     "kokumochi-suhama": "Sandbank-Tablett auf schwarzer Scheibe",
     "mitsuwari-tessen": "Dreigeteilte Clematis",

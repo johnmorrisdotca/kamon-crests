@@ -1552,7 +1552,7 @@ export default {
     "kasumi-ni-ho": "Vela sobre la bruma",
     "fusen-ho": "Vela con líneas flotantes",
     "futatsu-irechigai-game": "Dos tortugas que se cruzan",
-    "nobori-kame-no-maru-nihon-zuno": "Tortuga ascendente con dos cuernos en círculo",
+    "nobori-kame-no-maru-nihon-zuno": "Tortuga ascendente en círculo con cinco placas centrales en el caparazón",
     "sue-kotoji": "Puente de koto asentado",
     "kokumochi-suhama": "Bandeja en forma de banco de arena sobre disco negro",
     "mitsuwari-tessen": "Clemátide dividida en tres",

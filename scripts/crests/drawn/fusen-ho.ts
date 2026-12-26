@@ -1,9 +1,10 @@
 // 浮線帆: a sail under a pointed arch. Measured from frame 11 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, carveWhere, inside, disc, reversedRun, thickSeg, toPath } from "../../construct/compass.ts";
+import { carve, carveWhere, inside, disc, thickSeg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 import { smoothRun, stripRun } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const cloth = both([[0,-17,1],[43,-17,1],[42,-45],[35,-70],[26,-94,1],[0,-99,1]]);
 const seams = pair(line([[15,-16,1],[15,-53],[8,-96,1]],2.4));
@@ -32,5 +33,5 @@ export function fusenHoBuild(c: Builder): void {
     !inside(inner,p) || (inside(cloth,p) && !seams.some(run=>inside(run,p))) ||
     inside(frame.flat(),p) || yard.some(run=>inside(run,p))
   ));
-  c.fill("sail",toPath(outline.map(reversedRun),{k:1}),"evenodd");
+  c.fill("sail",toPath(outline.map(clockwiseOutline),{k:1}),"evenodd");
 }

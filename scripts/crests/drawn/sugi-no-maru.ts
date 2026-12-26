@@ -1,9 +1,10 @@
 // 杉の丸: a cedar with seven pointed tiers. Measured from frame 44 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, carveWhere, disc, inside, reversedRun, toPath } from "../../construct/compass.ts";
+import { carve, carveWhere, disc, inside, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { stripRun, type Mark } from "../../construct/smooth-run.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const outer = disc([0,0],R);
 const inset = disc([0,8],88);
@@ -41,5 +42,5 @@ export function sugiNoMaruBuild(c: Builder): void {
   const branches = carveWhere([...inset,...cuts.flat()],p=>inside(inset,p) && cuts.some(cut=>inside(cut,p)));
   const foot = carveWhere([...inset,...trunk],p=>inside(inset,p) && inside(trunk,p));
   const ink = carve([outer],[...branches,...crescent,...stems,...foot]);
-  c.fill("cedar",toPath(ink.map(reversedRun),{k:1}),"evenodd");
+  c.fill("cedar",toPath(ink.map(clockwiseOutline),{k:1}),"evenodd");
 }

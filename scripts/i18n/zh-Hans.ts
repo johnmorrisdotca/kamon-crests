@@ -1552,7 +1552,7 @@ export default {
     "kasumi-ni-ho": "霞上的帆",
     "fusen-ho": "浮线帆",
     "futatsu-irechigai-game": "交错而过的两只龟",
-    "nobori-kame-no-maru-nihon-zuno": "双角登龟丸",
+    "nobori-kame-no-maru-nihon-zuno": "登龟丸（背甲中央五片）",
     "sue-kotoji": "安置的琴柱",
     "kokumochi-suhama": "黑圆底上的洲滨",
     "mitsuwari-tessen": "三分铁线莲",

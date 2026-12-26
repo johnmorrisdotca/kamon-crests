@@ -1,9 +1,10 @@
 // 一つ槌: a mallet head with three rings of wood. Measured from frame 27 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { arcTo, carve, carveWhere, inside, reversedRun, thickArc, toPath } from "../../construct/compass.ts";
+import { arcTo, carve, carveWhere, inside, thickArc, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import { both, line } from "./heart-tachibana.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const body = both([[0,81],[46,75],[66,62],[90,29],[96,4],[92,-33],[71,-59],[47,-75],[0,-81]]);
 const cap = both([[0,94],[38,91],[60,84,1],[45,71,1],[0,77]]);
@@ -34,7 +35,7 @@ export function hitotsuTsuchiBuild(c: Builder): void {
       !face.some(run=>inside(run,p)) && !(inside(panel,p) && rings.some(run=>inside(run,p))));
   const seams = both([[0,83.4],[46,77.4],[66,64],[90,29],[96,4],[92,-33],[71,-59],[47,-77.4],[0,-83.4]]);
   c.group(()=>{
-    c.fill("mallet",toPath(carve([cap,foot],[seams]).map(reversedRun),{k:.90}),"evenodd");
-    c.fill("mallet",toPath(ink.map(reversedRun),{k:.90}),"evenodd");
+    c.fill("mallet",toPath(carve([cap,foot],[seams]).map(clockwiseOutline),{k:.90}),"evenodd");
+    c.fill("mallet",toPath(ink.map(clockwiseOutline),{k:.90}),"evenodd");
   });
 }
