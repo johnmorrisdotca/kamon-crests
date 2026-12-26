@@ -16,7 +16,7 @@ export function hitotsuTsuchiBuild(c: Builder): void {
   const ink = carve([body],[...face,...paper]);
   const seams = both([[0,83.4],[46,77.4],[66,64],[90,29],[96,4],[92,-33],[71,-59],[47,-77.4],[0,-83.4]]);
   c.group(()=>{
-    c.fill("mallet",toPath(carve([cap,foot],[seams]),{k:.93}),"evenodd");
-    c.fill("mallet",toPath(ink,{k:.93}),"evenodd");
+    c.fill("mallet",toPath(carve([cap,foot],[seams]),{k:.90}),"evenodd");
+    c.fill("mallet",toPath(ink,{k:.90}),"evenodd");
   });
 }
