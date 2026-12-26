@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { uraIchiMonSenBuild } from "./drawn/ura-ichi-mon-sen.ts";
 import { omoteIchiMonSenBuild } from "./drawn/omote-ichi-mon-sen.ts";
 import { hasebeZeniBuild, nimonSenBuild, shimonSenBuild } from "./drawn/zeni.ts";
 import { defineCrest } from "./util.ts";
@@ -73,4 +74,22 @@ export const omoteIchiMonSen = defineCrest({
     ja: "丸い銭の表に四角い穴があり、そのまわりに細い四角の枠を二重に置きます。筆で書いた「寛永通寶」の四文字を、上に寛、下に永、右に通、左に寶と並べます。",
   },
   build: omoteIchiMonSenBuild,
+});
+
+export const uraIchiMonSen = defineCrest({
+  id: "ura-ichi-mon-sen",
+  name: { en: "Back of a one-mon coin", ja: "裏一文銭" },
+  reading: "うらいちもんせん",
+  romaji: "ura ichi mon sen",
+  frame: "none",
+  motifs: [{ motif: "coin", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["うら一文銭"],
+  source: { ...MEIJI_MONCHO, frame: 44, place: { en: "left page, second row, first column from the right: うら一文銭", ja: "左頁、二段目、右から一列目「うら一文銭」" }, read: "2026-12-26", measured: true },
+  measured: "The coin measures about 148 pixels in radius, with a rim about 21 wide. The square rules are about 65 and 43 pixels across. The two squares are centred and levelled. The rim and both rules match the face of the coin from the same frame, with a rim 13.5 wide and the rules at half-widths 21 and 14 on the 96 layout. The centre dot and stray marks are left out.",
+  construction: {
+    en: "One round coin with a broad rim and two fine square outlines round its central hole. The back of the coin is blank between the squares and the rim.",
+    ja: "丸い銭を一枚描きます。縁は太く、中央の穴には細い四角の枠を二重に置きます。銭の裏には、四角い枠と縁の間に文字がありません。",
+  },
+  build: uraIchiMonSenBuild,
 });

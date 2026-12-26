@@ -1063,6 +1063,7 @@ export default {
     "roku-mon-sen": "六文钱",
     "eiraku-sen": "永乐钱",
     "omote-ichi-mon-sen": "一文钱正面",
+    "ura-ichi-mon-sen": "一文钱背面",
     "ni-mon-sen": "二文钱",
     "maru-ni-roku-mon-sen": "圆框内的六文钱",
     "shi-mon-sen": "四文钱",

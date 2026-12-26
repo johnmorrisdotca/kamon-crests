@@ -1166,6 +1166,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 丸に三つ輪鼓 (`maru-ni-mitsu-ryugo`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780551/1/14), left page, second row, fifth column from the right (丸に三ツりうご). Read 2026-12-26. / 2026年12月26日に14コマ左頁、二段目、右から五列目「丸に三ツりうご」を確認しました。
 - 石持ち鱗 (`kokumochi-uroko`) was measured from [frame 30](https://dl.ndl.go.jp/pid/780551/1/30), right page, second row, fifth column from the right (石持うろこ). Read 2026-12-26. / 2026年12月26日に30コマ右頁、二段目、右から五列目「石持うろこ」を確認しました。
 - 表一文銭 (`omote-ichi-mon-sen`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, first row, first column from the right (おもて一文銭). Read 2026-12-26. / 2026年12月26日に44コマ左頁、一段目、右から一列目「おもて一文銭」を確認しました。
+- 裏一文銭 (`ura-ichi-mon-sen`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, second row, first column from the right (うら一文銭). Read 2026-12-26. / 2026年12月26日に44コマ左頁、二段目、右から一列目「うら一文銭」を確認しました。
 
 ## Names, readings and houses
 

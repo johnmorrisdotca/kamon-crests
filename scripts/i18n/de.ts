@@ -1063,6 +1063,7 @@ export default {
     "roku-mon-sen": "Sechs Münzen",
     "eiraku-sen": "Yongle-Münze",
     "omote-ichi-mon-sen": "Vorderseite einer Ein-Mon-Münze",
+    "ura-ichi-mon-sen": "Rückseite einer Ein-Mon-Münze",
     "ni-mon-sen": "Zwei Münzen",
     "maru-ni-roku-mon-sen": "Sechs Münzen im Kreis",
     "shi-mon-sen": "Vier-Mon-Münze",

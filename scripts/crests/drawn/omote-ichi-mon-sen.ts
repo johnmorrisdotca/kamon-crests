@@ -69,10 +69,14 @@ const square = (half: number): Region => {
   return corners.map((p, i) => seg(p, corners[(i + 1) % 4]));
 };
 
-export const omoteIchiMonSenBuild = (c: Builder): void => {
+export const oneMonCoin = (c: Builder): void => {
   c.precision(3);
   c.ring("ring-thick", R, 13.5);
   for (const half of [21, 14]) c.fill("coin", toPath([square(half + 1), square(half - 1)], { k: 1 }), "evenodd");
+};
+
+export const omoteIchiMonSenBuild = (c: Builder): void => {
+  oneMonCoin(c);
   const k = 0.285;
   c.fill("coin", toPath(kan, { k, at: [0, -1] }), "evenodd");
   c.fill("coin", toPath(tsu, { k: 0.275, at: [4.2, 0] }), "evenodd");
