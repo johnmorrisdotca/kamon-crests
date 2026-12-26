@@ -7,7 +7,7 @@ import { smoothRun, stripRun } from "../../construct/smooth-run.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 
 const brim = both([[0,40],[26,36],[50,23],[68,0,1],[45,11],[0,18]]);
-const back: Region = [bowedArc([-68,0],[68,0],-18), bowedArc([68,0],[-68,0],15)];
+const back: Region = [bowedArc([-68,0],[68,0],-18), bowedArc([68,0],[-68,0],14)];
 const crown = disc([0,35],21);
 const cords = pair(line([[31,15,1],[19,4],[0,-3]],4.6));
 const ends = pair([smoothRun([[35,18,1],[40,1],[58,-19,1],[47,-19,1],[31,-2],[27,18,1]])]);
@@ -20,7 +20,7 @@ export function sangaiGasaBuild(c: Builder): void {
   c.precision(4);
   c.guideCircle(C0,R);
   const cap = carve([brim,...carve([crown],[thickSeg([-40,8],[40,8],26)])],[]);
-  const rear: Region = [bowedArc([-68,0],[68,0],-13), bowedArc([68,0],[-68,0],10)];
+  const rear: Region = [bowedArc([-68,0],[68,0],-13), bowedArc([68,0],[-68,0],9)];
   const behind = carve([rear,...ends],[...stripRun(crossing,9),...stripRun(lower,9)]);
   const bottom = [...behind,...carve(tie,stripRun(crossing,9)),...across];
   const below = [brim,disc([0,35],23)].map(run=>run.map(p=>moved(p,[0,-50])));
