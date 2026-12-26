@@ -1101,6 +1101,8 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 (明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
 used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
+- 丸に五つ石 (`maru-ni-itsutsu-ishi`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), right page, first row, first column from the right (丸ニ五ツ石). Read 2026-12-26. / 2026年12月26日に8コマ右頁、一段目、右から一列目「丸ニ五ツ石」を確認しました。
+
 - 三つ盛り三つ目 (`mitsumori-mitsume`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), right page, second row, fourth column from the right (三ツもり三ツ目). Read 2026-12-26. / 2026年12月26日に24コマ右頁、二段目、右から四列目「三ツもり三ツ目」を確認しました。
 
 - 車四つ目崩し (`kuruma-yotsume-kuzushi`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), right page, second row, first column from the right (くるま四ツ目くづし). Read 2026-12-26. / 2026年12月26日に24コマ右頁、二段目、右から一列目「くるま四ツ目くづし」を確認しました。

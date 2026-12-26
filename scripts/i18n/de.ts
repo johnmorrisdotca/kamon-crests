@@ -1433,6 +1433,7 @@ export default {
     "maru-ni-wari-bishi": "Geteilte Raute im Kreis",
     "itsutsu-bishi": "Fünf Rauten",
     "itsutsu-ishi": "Fünf Steine",
+    "maru-ni-itsutsu-ishi": "Fünf Steine im Kreis",
     "tsunagi-bishi": "Verbundene Rauten",
     "itowa-ni-mitsu-sangai-bishi": "Drei gefaltete dreistufige Rauten im Fadenring",
     "saiwai-bishi": "Glücksraute",

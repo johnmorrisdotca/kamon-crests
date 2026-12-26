@@ -1433,6 +1433,7 @@ export default {
     "maru-ni-wari-bishi": "원 안의 나눈 마름모",
     "itsutsu-bishi": "마름모 다섯",
     "itsutsu-ishi": "돌 다섯",
+    "maru-ni-itsutsu-ishi": "원 안의 돌 다섯",
     "tsunagi-bishi": "이어진 마름모",
     "itowa-ni-mitsu-sangai-bishi": "실 고리 안의 접은 삼층 마름모 셋",
     "saiwai-bishi": "행운 마름모",

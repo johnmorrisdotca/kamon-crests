@@ -1433,6 +1433,7 @@ export default {
     "maru-ni-wari-bishi": "圓框內分割的菱形",
     "itsutsu-bishi": "五個菱形",
     "itsutsu-ishi": "五塊石",
+    "maru-ni-itsutsu-ishi": "圓框內的五塊石",
     "tsunagi-bishi": "相連的菱形",
     "itowa-ni-mitsu-sangai-bishi": "極細圈內折疊的三個三層菱形",
     "saiwai-bishi": "幸菱",
