@@ -4,11 +4,19 @@ import { C0, R } from "../../construct/geo.ts";
 
 // The print's outer rectangle is 270 pixels across and 254 high. The left end of the bottom run is open.
 export const hiraInazumaBuild = (c: Builder): void => {
+  const half = 5 / 2;
   const corners: V[] = [
-    [-70, 66], [70, 66], [70, -66], [-70, -66], [-70, -44], [46, -44],
-    [46, 43], [-46, 43], [-46, -20], [18, -20], [18, 24], [-20, 24],
-    [-20, -1], [-1, -1], [-1, 4], [-14, 4], [-14, 19], [13, 19],
-    [13, -16], [-41, -16], [-41, 39], [41, 39], [41, -40], [-70, -40],
+    [-70, 66], [70, 66], [70, -66], [-70, -66],
+    [-70, -42 - half], [43.5 + half, -42 - half],
+    [43.5 + half, 41 + half], [-43.5 - half, 41 + half],
+    [-43.5 - half, -18 - half], [15.5 + half, -18 - half],
+    [15.5 + half, 21.5 + half], [-17 - half, 21.5 + half],
+    [-17 - half, 1.5 - half], [-1, 1.5 - half],
+    [-1, 1.5 + half], [-17 + half, 1.5 + half],
+    [-17 + half, 21.5 - half], [15.5 - half, 21.5 - half],
+    [15.5 - half, -18 + half], [-43.5 + half, -18 + half],
+    [-43.5 + half, 41 - half], [43.5 - half, 41 - half],
+    [43.5 - half, -42 + half], [-70, -42 + half],
   ];
   const band = corners.map((p, i) => seg(p, corners[(i + 1) % corners.length]));
   c.precision(3);

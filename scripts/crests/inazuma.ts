@@ -138,7 +138,7 @@ export const hiraInazuma = defineCrest({
   families: [],
   aliases: [],
   source: { ...MEIJI_MONCHO, frame: 7, place: { en: "right page, first row, fifth column from the right: いなづま", ja: "右頁、一段目、右から五列目「いなづま」" }, read: "2026-12-26", measured: true },
-  measured: "The cell is about 270 pixels wide and 254 high. Its sides lean about three degrees and are set level and upright here. The outline is 140 by 132 on the drawing grid, with a white channel about 4 to 5 wide. The first turn rises on the right, then crosses the top. The short end of the hook is just left of the centre.",
+  measured: "The cell is about 270 pixels wide and 254 high. Its sides lean about three degrees and are set level and upright here. The outline is 140 by 132 on the drawing grid. The white channel is 5 units wide throughout. The first turn rises on the right, then crosses the top. The short end of the hook is just left of the centre.",
   construction: {
     en: "A broad band winds inward in right angles from the lower left corner. The outer sides are level and upright. A narrow white channel ends in a short hook at the centre.",
     ja: "左下の角から太い帯が直角に折れて内側へ巻き込みます。外側の辺は水平と垂直です。細い白いすき間は中央の短い鉤で終わります。",
