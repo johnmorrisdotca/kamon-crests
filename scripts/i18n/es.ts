@@ -173,6 +173,7 @@ export default {
     "ine-bishi": "Rombo de arroz",
     "daki-ine-no-maru": "Gavillas de arroz abrazadas en círculo",
     "ume-bachi": "Cuenco de flor de ciruelo",
+    "kusari-umebachi": "Cuenco de flor de ciruelo de anillos enlazados",
     "ura-umebachi": "Cuenco de flor de ciruelo visto por detrás",
     "kokumochi-umebachi": "Cuenco de flor de ciruelo sobre disco negro",
     "goyo-ume": "Flor de ciruelo de cinco secciones",

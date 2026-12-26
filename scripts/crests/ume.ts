@@ -3,6 +3,7 @@ import { R } from "../construct/geo.ts";
 import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { kusariUmebachiBuild } from "./drawn/kusari-umebachi.ts";
 import { uraUmebachiBuild } from "./drawn/ura-umebachi.ts";
 import { kokumochiUmebachiBuild } from "./drawn/kokumochi-umebachi.ts";
 import { yaeUmeBuild, utenaPlumBuild, nozokiPlumBuild, nejiPlumBuild, yaeMukoUmeBuild, mitsumoriUmeBuild, mitsuYoseUraUmeBuild, kageNejiUmeBuild, chuKageEbiraUmeBuild } from "./drawn/ume.ts";
@@ -694,4 +695,22 @@ export const uraUmebachi = defineCrest({
     ja: "丸い花びら五枚を、中央を空けて円形に並べます。隣り合う花びらの間に細いすき間を残します。",
   },
   build: uraUmebachiBuild,
+});
+
+export const kusariUmebachi = defineCrest({
+  id: "kusari-umebachi",
+  name: { en: "Chain plum bowl", ja: "鎖梅鉢" },
+  reading: "くさりうめばち",
+  romaji: "kusari umebachi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["わましきむめばち"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, first row, third column from the right: わましきむめばち", ja: "左頁、一段目、右から三列目「わましきむめばち」" }, read: "2026-12-27", measured: true },
+  measured: "The print has six rings, with the outer five about 125 to 136 pixels across and their bands about 8 wide. On a reach of 96 the outer rings are set to radii 40 and 35.5, centred at 56 and spaced by 72 degrees. The clearer crossings on the left give the weave. The central band has a radius of 42 at its middle, slightly larger to keep the crossings clear.",
+  construction: {
+    en: "Five round rings link in a circle. Each passes over one neighbour and under the other, and all five are threaded through a sixth ring in the middle.",
+    ja: "五つの輪を円形につなぎます。それぞれ片方の隣の輪の上を通り、もう片方の下を通ります。中央の六つ目の輪に五つとも通します。",
+  },
+  build: kusariUmebachiBuild,
 });

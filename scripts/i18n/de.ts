@@ -173,6 +173,7 @@ export default {
     "ine-bishi": "Reisraute",
     "daki-ine-no-maru": "Sich umarmende Reisgarben im Rund",
     "ume-bachi": "Pflaumenschale",
+    "kusari-umebachi": "Pflaumenschale aus verschlungenen Ringen",
     "ura-umebachi": "Pflaumenschale von hinten",
     "kokumochi-umebachi": "Pflaumenschale auf schwarzer Scheibe",
     "goyo-ume": "Pflaumenblüte mit fünf Feldern",
