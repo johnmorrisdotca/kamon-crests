@@ -329,6 +329,7 @@ export default {
     "hana-kikyo": "Blüten-Ballonblume",
     "yae-kikyo": "Gefüllte Ballonblume",
     "maru-ni-kikyo": "Ballonblume im Kreis",
+    "ota-kikyo": "Ōta-Ballonblume",
     "maru-ni-yae-kikyo": "Gefüllte Ballonblume im Kreis",
     "chigai-gyoyo": "Gekreuzte Geschirrblätter",
     "konabe-gyoyo": "Konabe-Geschirrblatt",

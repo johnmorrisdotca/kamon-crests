@@ -329,6 +329,7 @@ export default {
     "hana-kikyo": "花形桔梗",
     "yae-kikyo": "重瓣桔梗",
     "maru-ni-kikyo": "圆框内的桔梗",
+    "ota-kikyo": "太田桔梗",
     "maru-ni-yae-kikyo": "圆框内的重瓣桔梗",
     "chigai-gyoyo": "交叉杏叶",
     "konabe-gyoyo": "小锅杏叶",

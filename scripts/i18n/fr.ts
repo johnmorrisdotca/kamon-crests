@@ -329,6 +329,7 @@ export default {
     "hana-kikyo": "Platycodon fleuri",
     "yae-kikyo": "Platycodon double",
     "maru-ni-kikyo": "Platycodon dans un cercle",
+    "ota-kikyo": "Platycodon d’Ōta",
     "maru-ni-yae-kikyo": "Platycodon double dans un cercle",
     "chigai-gyoyo": "Feuilles de harnais croisées",
     "konabe-gyoyo": "Feuille de harnais Konabe",

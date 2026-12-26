@@ -329,6 +329,7 @@ export default {
     "hana-kikyo": "도라지꽃",
     "yae-kikyo": "겹도라지",
     "maru-ni-kikyo": "원 안의 도라지",
+    "ota-kikyo": "오타 도라지",
     "maru-ni-yae-kikyo": "원 안의 겹도라지",
     "chigai-gyoyo": "엇갈린 행엽",
     "konabe-gyoyo": "고나베 행엽",

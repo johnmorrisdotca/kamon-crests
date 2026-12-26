@@ -329,6 +329,7 @@ export default {
     "hana-kikyo": "Flor de campanilla china",
     "yae-kikyo": "Campanilla china doble",
     "maru-ni-kikyo": "Campanilla china en un círculo",
+    "ota-kikyo": "Campanilla china de Ōta",
     "maru-ni-yae-kikyo": "Campanilla china doble en un círculo",
     "chigai-gyoyo": "Hojas de arnés cruzadas",
     "konabe-gyoyo": "Hoja de arnés Konabe",
