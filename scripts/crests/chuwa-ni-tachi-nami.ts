@@ -40,7 +40,7 @@ export const matsudaNami = defineCrest({
   reading: "まつだなみ",
   romaji: "matsuda nami",
   frame: "ring-medium",
-  motifs: [{ motif: "wave", count: 3, arrangement: "row" }],
+  motifs: [{ motif: "wave", count: 3, arrangement: "rows" }],
   families: [],
   aliases: ["松田なみ"],
   source: { ...MEIJI_MONCHO, frame: 28, place: { en: "right page, second row, fifth column from the right: 松田なみ", ja: "右頁、二段目、右から五列目「松田なみ」" }, read: "2026-12-26", measured: true },
