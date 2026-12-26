@@ -234,6 +234,7 @@ export default {
     "maru-ni-kaji-no-ha": "원 안의 닥나무 잎",
     "wari-kaji-no-ha": "갈라진 닥나무 잎",
     "mitsu-oi-kaji-no-ha": "서로 뒤쫓는 닥나무 잎 셋",
+    "nimai-kaji-no-ha": "닥나무 잎 둘",
     "daki-kaji-no-ha": "감싸 안은 닥나무 잎",
     "maru-ni-daki-kaji-no-ha": "원 안에 감싸 안은 닥나무 잎",
     "hosowa-ni-mitsu-kaji": "가는 고리 안의 닥나무 잎 셋",

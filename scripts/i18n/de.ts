@@ -234,6 +234,7 @@ export default {
     "maru-ni-kaji-no-ha": "Papiermaulbeerblatt im Kreis",
     "wari-kaji-no-ha": "Geteilte Papiermaulbeerblätter",
     "mitsu-oi-kaji-no-ha": "Drei einander folgende Papiermaulbeerblätter",
+    "nimai-kaji-no-ha": "Zwei Papiermaulbeerblätter",
     "daki-kaji-no-ha": "Sich umarmende Papiermaulbeerblätter",
     "maru-ni-daki-kaji-no-ha": "Sich umarmende Papiermaulbeerblätter im Kreis",
     "hosowa-ni-mitsu-kaji": "Drei Papiermaulbeerblätter im dünnen Ring",

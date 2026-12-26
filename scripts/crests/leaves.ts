@@ -2,6 +2,7 @@ import { dakiKajiNoHaBuild } from "./drawn/daki-kaji-no-ha.ts";
 // Crests of leaves and sprays: oak, hollyhock, sword-leaf, ginkgo, maple, bamboo grass, ivy, ginger, the nine bamboo-grass leaves, the pine, the clove, the paper-mulberry leaf.
 import { R } from "../construct/geo.ts";
 import { READ, MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { nimaiKajiNoHaBuild } from "./drawn/nimai-kaji-no-ha.ts";
 import { futokageKajiNoHaBuild } from "./drawn/futokage-kaji-no-ha.ts";
 import { mitsuOiKajiNoHaBuild } from "./drawn/mitsu-oi-kaji-no-ha.ts";
 import { wariKajiNoHaBuild } from "./drawn/wari-kaji-no-ha.ts";
@@ -877,4 +878,22 @@ export const futokageKajiNoHa = defineCrest({
     ja: "五つの裂片の縁が波打つ梶の葉を、太い黒の輪郭で描きます。黒い葉脈を中央に立てて左右の裂片に分けます。下ではもう一本の葉脈を弧にして、左右の下の裂片まで伸ばします。",
   },
   build: futokageKajiNoHaBuild,
+});
+
+export const nimaiKajiNoHa = defineCrest({
+  id: "nimai-kaji-no-ha",
+  name: { en: "Two paper-mulberry leaves", ja: "二枚梶の葉" },
+  reading: "にまいかじのは",
+  romaji: "nimai kaji no ha",
+  frame: "none",
+  motifs: [{ motif: "paper-mulberry", count: 2, arrangement: "radial" }],
+  families: [],
+  aliases: ["二枚かぢのは"],
+  source: { ...MEIJI_MONCHO, frame: 20, place: { en: "left page, second row, fifth column from the right: 二枚かぢのは", ja: "左頁、二段目、右から五列目「二枚かぢのは」" }, read: "2026-12-26", measured: true },
+  measured: "The pair is about 311 pixels wide and 320 high. The main veins run almost level across the middle of each leaf. The five lobes and the hooked stalk of each are averaged from the two in print. The upper leaf has its stalk on the right. A half turn gives the lower leaf, and the narrow gap between them stays open.",
+  construction: {
+    en: "Two paper-mulberry leaves lie one above the other, the upper one pointing left and the lower one pointing right. Each has five lobes, a curved white midrib with branching veins and a short stalk at the other end.",
+    ja: "梶の葉を上下に二枚並べ、上の葉は左、下の葉は右に向けます。葉はそれぞれ五つの裂片に分かれ、曲がる白い主脈から細い葉脈を出します。反対側の端に短い柄を付けます。",
+  },
+  build: nimaiKajiNoHaBuild,
 });
