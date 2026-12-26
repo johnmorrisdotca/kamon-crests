@@ -1,6 +1,6 @@
-// 四筋銀杏崩し祇園守, frame 35 of the 1891 crest book. Four ginkgo leaves around the crossed strips.
+// 銀杏崩し祇園守（四筋）, frame 35 of the 1891 crest book. Four ginkgo leaves around the crossed strips.
 import type { Builder } from "../../construct/builder.ts";
-import { arcTo, carve, DEG, disc, rotated, seg, thickArc, toPath } from "../../construct/compass.ts";
+import { arcTo, carve, DEG, disc, onCircle, rotated, seg, thickArc, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
@@ -8,7 +8,15 @@ import { both, line, pair } from "./heart-tachibana.ts";
 import { mirroredParts, solid } from "./solid-parts.ts";
 
 const crown = smoothRun([[-61, 62], [-48, 78], [-21, 89], [4, 93], [31, 89], [52, 77], [61, 62], [53, 48], [32, 38], [0, 32], [-26, 36], [-52, 44]]);
-const crownVeins = [80, 69, 58, 47].map((y) => thickArc([0, y - 92], 92, 1.9, 58 * DEG, 120 * DEG));
+const secondVeinEnd = 114 * DEG;
+const secondVeinCentre = [0, -23] as const;
+const curlRadius = 5;
+const curlCentre = onCircle(secondVeinCentre, 92 - curlRadius, secondVeinEnd);
+const crownVeins = [
+  ...[80, 58, 47].map((y) => thickArc([0, y - 92], 92, 1.9, 58 * DEG, 120 * DEG)),
+  thickArc(secondVeinCentre, 92, 1.9, 58 * DEG, secondVeinEnd),
+  thickArc(curlCentre, curlRadius, 1.9, -55 * DEG, 235 * DEG),
+];
 const foot = both([[0, -18, 1], [16, -32], [20, -48], [29, -61], [51, -73, 1], [39, -80], [32, -82, 1], [26, -87], [17, -87, 1], [10, -92], [0, -96]]);
 const footVeins = [
   ...pair(line([[0, -19, 1], [4, -48], [4, -74], [0, -92, 1]], 1.8)),
@@ -54,7 +62,8 @@ export function yosujiIchoKuzushiGionMamoriBuild(c: Builder): void {
   const band = { ink: ring, edge: disc([0, 0], 51) };
   const upper = stacked([...leaves.slice(0, 3), band, behind, front], 2.2);
   const lower = stacked([leaves[3], behind, front], 2.2)[0];
-  const amulet = stacked([band, leaves[3], behind, front], 1.8);
+  const lowerArc = thickArc([0, 0], 43, 20, 235 * DEG, 305 * DEG);
+  const amulet = stacked([{ ink: carve(ring, [lowerArc]) }, leaves[3], behind, front], 1.8);
   for (const loops of [amulet[0], ...amulet.slice(2)]) c.fill("gion-amulet", toPath(loops, { k: 1 }), "evenodd");
   for (const loops of [...upper.slice(0, 3), lower]) c.fill("ginkgo", toPath(loops, { k: 1 }), "evenodd");
 }

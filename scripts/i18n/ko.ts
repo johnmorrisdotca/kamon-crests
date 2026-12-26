@@ -4,7 +4,7 @@ export default {
     "maru-ni-masu": "원 안의 되",
     "jusan-ishi": "돌 열셋",
     "itowa-ni-mutsu-tsumi-ishi": "실 고리 안에 쌓은 돌 여섯",
-    "yosuji-icho-kuzushi-gion-mamori": "위쪽 잎맥이 네 줄인 은행잎 기온 부적",
+    "yosuji-icho-kuzushi-gion-mamori": "은행잎으로 변형한 기온 부적 (위쪽 잎맥 네 줄)",
     "futasuji-tsutsu-mamori": "엇갈린 부적 통 둘 (끈 두 줄)",
     "fusen-choban": "투각 운판",
     "dansen-choban-sukashi": "구멍이 하나인 부채 모양 운판",

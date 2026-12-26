@@ -4,7 +4,7 @@ export default {
     "maru-ni-masu": "圓框內的方升",
     "jusan-ishi": "十三塊石",
     "itowa-ni-mutsu-tsumi-ishi": "細圈內堆疊的六塊石",
-    "yosuji-icho-kuzushi-gion-mamori": "上方四條葉脈的銀杏葉祇園守",
+    "yosuji-icho-kuzushi-gion-mamori": "變形為銀杏葉的祇園守（上方四條葉脈）",
     "futasuji-tsutsu-mamori": "交叉的兩個護符筒（兩條繩）",
     "fusen-choban": "鏤空雲板",
     "dansen-choban-sukashi": "單孔團扇形雲板",

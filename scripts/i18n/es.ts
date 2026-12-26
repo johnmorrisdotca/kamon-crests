@@ -4,7 +4,7 @@ export default {
     "maru-ni-masu": "Caja medidora en un círculo",
     "jusan-ishi": "Trece piedras",
     "itowa-ni-mutsu-tsumi-ishi": "Seis piedras apiladas en un aro de hilo",
-    "yosuji-icho-kuzushi-gion-mamori": "Amuleto de Gion con hojas de ginkgo y cuatro nervios superiores",
+    "yosuji-icho-kuzushi-gion-mamori": "Amuleto de Gion con hojas de ginkgo (cuatro nervios superiores)",
     "futasuji-tsutsu-mamori": "Dos tubos de amuleto cruzados (dos cordones)",
     "fusen-choban": "Gong plano de templo calado",
     "dansen-choban-sukashi": "Gong plano en abanico con una abertura",
