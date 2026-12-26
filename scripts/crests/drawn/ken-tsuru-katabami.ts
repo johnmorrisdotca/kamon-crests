@@ -19,7 +19,7 @@ export const kenTsuruKatabamiBuild = (c: Builder): void => {
   const blade = both([[0, 86, 1], [27, 65, 1], [20, 54], [15, 37], [9, 21], [0, 10, 1]]);
   const clearance = both([[0, 0, 1], [14, 12], [36, 27], [51, 43], [54, 62], [47, 78], [29, 87], [12, 85], [3, 79], [0, 72, 1]]);
   const flanks: Region[] = [-60, 60].map((angle) => clearance.map((edge) => rotated(edge, angle * Math.PI / 180)));
-  const sword = carve([blade], [disc([0, 0], 19), ...flanks]);
+  const sword = carve([blade], [centre, ...flanks]);
   c.guideCircle(C0, 96);
   for (const turn of turns) c.fill("wood-sorrel", toPath(leaves, { k: 0.99, turn: turn - 60 }), "evenodd");
   for (const turn of turns) c.fill("sword", toPath(sword, { k: 0.99, turn }));
