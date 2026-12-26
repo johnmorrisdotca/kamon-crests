@@ -5,13 +5,11 @@ import { C0, R } from "../../construct/geo.ts";
 
 const corner = (centre: number, radius: number): Region => {
   const offset = radius * Math.SQRT1_2;
-  const mid = centre / 2 + offset;
   const left: V = [-offset, centre + offset];
   const right: V = [offset, centre + offset];
   return [
-    seg([-mid, mid], left),
     arcTo({ c: [0, centre], r: radius }, left, right, false),
-    seg(right, [mid, mid]),
+    seg(right, [centre + offset, offset]),
   ];
 };
 
