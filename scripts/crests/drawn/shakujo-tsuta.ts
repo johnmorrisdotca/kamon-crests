@@ -2,6 +2,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { mirrored, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { both } from "./heart-tachibana.ts";
 
 const outside = both([
@@ -38,5 +39,5 @@ export const shakujoTsutaBuild = (c: Builder): void => {
   c.guideCircle(C0, R);
   const right = [upper, side, curl];
   const openings = [...right, ...right.map((loop) => loop.map(mirrored)), staff];
-  c.fill("ivy", toPath([outside, ...openings], { k: 1 }), "evenodd");
+  c.fill("ivy", toPath([outside, ...openings].map(clockwiseOutline), { k: 1 }), "evenodd");
 };
