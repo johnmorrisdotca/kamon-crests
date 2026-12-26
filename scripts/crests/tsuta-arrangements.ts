@@ -1,3 +1,4 @@
+import { mitsuwariTsutaBuild } from "./drawn/mitsuwari-tsuta.ts";
 import { yukiwaTsutaBuild } from "./drawn/yukiwa-tsuta.ts";
 import { futatsuKumiawaseTsutaBuild } from "./drawn/futatsu-kumiawase-tsuta.ts";
 import { irichigaiWariTsutaBuild } from "./drawn/irichigai-wari-tsuta.ts";
@@ -290,4 +291,22 @@ export const yukiwaTsuta = defineCrest({
     ja: "一枚の蔦の葉の縁を雪輪のように丸く刻みます。白いしずくの形を上に一つ、左右に一つずつ、下に二つ置きます。しずくのとがった先は外を向き、縁のくぼみに接します。",
   },
   build: yukiwaTsutaBuild,
+});
+
+export const mitsuwariTsuta = defineCrest({
+  id: "mitsuwari-tsuta",
+  name: { en: "Three-part split ivy", ja: "三つ割り蔦" },
+  reading: "みつわりつた",
+  romaji: "mitsuwari tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツわりつた"],
+  source: { ...MEIJI_MONCHO, frame: 27, place: { en: "left page, first row, fourth column from the right: 三ツわりつた", ja: "左頁、一段目、右から四列目「三ツわりつた」" }, read: "2026-12-26", measured: true },
+  measured: "The circle is about 318 print pixels across. The upper joint sits about 10 units left of the upright at a radius of 96, and the inner lobes reach to about 12 from the middle. Each leaf is read from the upper one, with its small joint cut off by the rim and the long veins bending to the right. The print varies in the number and length of the short veins. The three leaves are made alike at exact thirds, with white lines of width 1.8 and a white three-armed opening between them.",
+  construction: {
+    en: "Three split ivy leaves fill a circle. Each has a small round joint cut off by the rim. The veins fan inwards and the scalloped edges leave a three-armed white space in the middle.",
+    ja: "割り蔦を三枚、丸い形に収めます。どの葉にも外周で切れた小さな丸い節があります。葉脈は内側に向かって扇形に広がり、丸く刻んだ縁の間に三方へ伸びる白いすき間を残します。",
+  },
+  build: mitsuwariTsutaBuild,
 });

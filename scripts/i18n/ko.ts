@@ -543,6 +543,7 @@ export default {
     "mitsu-tsuru-tsuta": "덩굴에 둘러싸인 담쟁이 셋",
     "mitsu-tsuta": "안으로 향한 담쟁이 셋",
     "futatsu-kumiawase-tsuta": "맞물린 담쟁이 잎 둘",
+    "mitsuwari-tsuta": "삼등분한 담쟁이",
     "itowa-ni-tsuta": "실 고리 안의 담쟁이",
     "maru-ni-tsuta": "원 안의 담쟁이",
     "chuwa-ni-oni-tsuta": "중간 고리 안의 오니 담쟁이",

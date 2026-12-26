@@ -543,6 +543,7 @@ export default {
     "mitsu-tsuru-tsuta": "Trois feuilles de lierre entourées de vrilles",
     "mitsu-tsuta": "Trois feuilles de lierre tournées vers le centre",
     "futatsu-kumiawase-tsuta": "Deux feuilles de lierre entrelacées",
+    "mitsuwari-tsuta": "Lierre divisé en trois parts",
     "itowa-ni-tsuta": "Lierre dans un anneau filiforme",
     "maru-ni-tsuta": "Lierre dans un cercle",
     "chuwa-ni-oni-tsuta": "Lierre denté dans un anneau moyen",

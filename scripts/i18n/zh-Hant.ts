@@ -543,6 +543,7 @@ export default {
     "mitsu-tsuru-tsuta": "三片藤蔓環繞的常春藤葉",
     "mitsu-tsuta": "三片向內的常春藤葉",
     "futatsu-kumiawase-tsuta": "兩片相扣的常春藤葉",
+    "mitsuwari-tsuta": "三等分常春藤葉",
     "itowa-ni-tsuta": "極細圈內的常春藤葉",
     "maru-ni-tsuta": "圓框內的常春藤葉",
     "chuwa-ni-oni-tsuta": "中圈內粗壯的常春藤葉",
