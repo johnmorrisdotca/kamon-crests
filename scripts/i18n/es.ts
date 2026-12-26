@@ -303,6 +303,7 @@ export default {
     "karahana-fusen-ryo": "Flor de arabesco con borde de línea flotante",
     "chuwa-ni-karahana": "Flor de arabesco en un aro medio",
     "itowa-ni-mutsu-karahana": "Flor de arabesco de seis pétalos en un aro de hilo",
+    "itowa-ni-ken-mitsu-karahana": "Flor de arabesco de tres pétalos con espadas en un aro de hilo",
     "mitsuwari-karahana": "Tres flores de arabesco divididas",
     "ken-karahana": "Flor de arabesco con espada",
     "kikyo": "Campanilla china",

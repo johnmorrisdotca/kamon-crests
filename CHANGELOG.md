@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **糸輪に剣三つ唐花 (`itowa-ni-ken-mitsu-karahana`).** Three petals alternate with three swords in a thread ring. Measured from frame 21 of the 1891 crest book. 糸輪の中に花びらと剣を三つずつ交互に並べた紋です。1891年の紋帳の21コマの図から寸法を取りました。
+
 - **中輪に作り鶴 (`chuwa-ni-tsukuri-zuru`).** A crane faces left inside a rounded arch in a medium ring. Measured from frame 26 of the 1891 crest book. 中輪の中で、上の丸い枠の中に左向きの鶴を描いた紋です。1891年の紋帳の26コマの図から寸法を取りました。
 
 - **重ね銀杏 (`kasane-icho`).** Three overlapping ginkgo leaves form a circle. Measured from frame 6 of the 1891 crest book. 三枚の銀杏の葉を重ねて円を作る紋です。1891年の紋帳の6コマの図から寸法を取りました。

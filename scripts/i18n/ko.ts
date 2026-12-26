@@ -303,6 +303,7 @@ export default {
     "karahana-fusen-ryo": "부선능(浮線綾) 당화",
     "chuwa-ni-karahana": "중간 고리 안의 당화",
     "itowa-ni-mutsu-karahana": "실 고리 안의 여섯 꽃잎 당화",
+    "itowa-ni-ken-mitsu-karahana": "실 고리 안의 검이 붙은 세 꽃잎 당화",
     "mitsuwari-karahana": "삼등분한 당화",
     "ken-karahana": "검 당화",
     "kikyo": "도라지",

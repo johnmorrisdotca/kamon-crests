@@ -303,6 +303,7 @@ export default {
     "karahana-fusen-ryo": "Fleur d’arabesque à bordure flottante",
     "chuwa-ni-karahana": "Fleur d’arabesque dans un anneau moyen",
     "itowa-ni-mutsu-karahana": "Fleur d’arabesque à six pétales dans un anneau filiforme",
+    "itowa-ni-ken-mitsu-karahana": "Fleur d’arabesque à trois pétales et épées dans un anneau filiforme",
     "mitsuwari-karahana": "Trois fleurs d’arabesque divisées",
     "ken-karahana": "Fleur d’arabesque à épée",
     "kikyo": "Platycodon",

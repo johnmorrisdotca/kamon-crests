@@ -303,6 +303,7 @@ export default {
     "karahana-fusen-ryo": "鑲浮線綾邊的唐花",
     "chuwa-ni-karahana": "中圈內的唐花",
     "itowa-ni-mutsu-karahana": "極細圈內的六瓣唐花",
+    "itowa-ni-ken-mitsu-karahana": "極細圈內帶劍的三瓣唐花",
     "mitsuwari-karahana": "三等分的唐花",
     "ken-karahana": "帶劍的唐花",
     "kikyo": "桔梗",

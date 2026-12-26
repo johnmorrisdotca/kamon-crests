@@ -303,6 +303,7 @@ export default {
     "karahana-fusen-ryo": "Arabeskenblüte mit schwebender Bordüre",
     "chuwa-ni-karahana": "Arabeskenblüte im mittleren Ring",
     "itowa-ni-mutsu-karahana": "Sechsblättrige Arabeskenblüte im Fadenring",
+    "itowa-ni-ken-mitsu-karahana": "Dreiblättrige Arabeskenblüte mit Schwertern im Fadenring",
     "mitsuwari-karahana": "Drei geteilte Arabeskenblüten",
     "ken-karahana": "Arabeskenblüte mit Schwert",
     "kikyo": "Ballonblume",
