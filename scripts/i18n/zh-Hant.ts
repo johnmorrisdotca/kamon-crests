@@ -609,6 +609,7 @@ export default {
     "fuji-hanabishi": "紫藤花菱",
     "fuji-no-maru": "紫藤花環",
     "futatsu-fuji-kuzushi": "變形的兩串紫藤",
+    "hatsuki-mitsu-fuji": "帶葉的三朵紫藤花",
     "futatsu-fuji": "兩串紫藤",
     "futatsu-fuji-domoe": "兩串紫藤巴紋",
     "mukai-fuji": "相對藤",

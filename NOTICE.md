@@ -1215,6 +1215,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 一つ槌 (`hitotsu-tsuchi`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, second row, fourth column from the right (一ツつち). Read 2026-12-26. / 2026年12月26日に27コマ左頁、二段目、右から四列目「一ツつち」を確認しました。
 - 蕨木瓜 (`warabi-mokko`) was measured from [frame 16](https://dl.ndl.go.jp/pid/780551/1/16), left page, first row, third column from the right (わらび木瓜). Read 2026-12-26. / 2026年12月26日に16コマ左頁、一段目、右から三列目「わらび木瓜」を確認しました。
 - 二つ藤崩し (`futatsu-fuji-kuzushi`) was measured from [frame 35](https://dl.ndl.go.jp/pid/780551/1/35), right page, first row, third column from the right (二ツふぢくづし). Read 2026-12-26. / 2026年12月26日に35コマ右頁、一段目、右から三列目「二ツふぢくづし」を確認しました。
+- 葉付き三つ藤 (`hatsuki-mitsu-fuji`) was measured from [frame 35](https://dl.ndl.go.jp/pid/780551/1/35), right page, first row, fifth column from the right (葉つき三ツふぢ). Read 2026-12-26. / 2026年12月26日に35コマ右頁、一段目、右から五列目「葉つき三ツふぢ」を確認しました。
 
 ## Names, readings and houses
 

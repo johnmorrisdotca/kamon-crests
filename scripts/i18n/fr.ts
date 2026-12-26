@@ -609,6 +609,7 @@ export default {
     "fuji-hanabishi": "Losange de fleurs de glycine",
     "fuji-no-maru": "Couronne de glycine",
     "futatsu-fuji-kuzushi": "Deux glycines stylisées",
+    "hatsuki-mitsu-fuji": "Trois fleurs de glycine avec feuilles",
     "futatsu-fuji": "Deux grappes de glycine",
     "futatsu-fuji-domoe": "Deux tomoe de glycine",
     "mukai-fuji": "Glycines face à face",

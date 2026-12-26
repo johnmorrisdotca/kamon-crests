@@ -609,6 +609,7 @@ export default {
     "fuji-hanabishi": "등꽃 꽃마름모",
     "fuji-no-maru": "등꽃의 원형",
     "futatsu-fuji-kuzushi": "변형한 등꽃 둘",
+    "hatsuki-mitsu-fuji": "잎이 달린 등꽃 셋",
     "futatsu-fuji": "등꽃 두 송이",
     "futatsu-fuji-domoe": "등꽃 도모에 둘",
     "mukai-fuji": "마주 보는 등꽃",
