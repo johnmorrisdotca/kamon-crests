@@ -1007,6 +1007,7 @@ export default {
     "uchida-kutsuwa": "우치다 재갈",
     "kage-no-kutsuwa": "윤곽선만 그린 재갈",
     "mitsu-bishi-kutsuwa": "마름모꼴 재갈 세 개",
+    "manji-kutsuwa": "만자 모양 재갈",
     "neji-kutsuwa": "비틀린 재갈",
     "genji-guruma": "겐지 수레바퀴",
     "kazaguruma": "바람개비",

@@ -1007,6 +1007,7 @@ export default {
     "uchida-kutsuwa": "内田马衔",
     "kage-no-kutsuwa": "阴线马衔",
     "mitsu-bishi-kutsuwa": "三枚菱形马衔",
+    "manji-kutsuwa": "万字形马衔",
     "neji-kutsuwa": "扭转的马衔",
     "genji-guruma": "源氏牛车轮",
     "kazaguruma": "风车",

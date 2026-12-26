@@ -1,4 +1,6 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { manjiKutsuwaBuild } from "./drawn/manji-kutsuwa.ts";
+import { MANJI_NOTE } from "./plain-forms.ts";
 import { mitsuBishiKutsuwaBuild } from "./drawn/mitsu-bishi-kutsuwa.ts";
 import { futoKutsuwaBuild, hanaKutsuwaBuild, kakuKutsuwaBuild, maruNiKutsuwaBuild, uchidaKutsuwaBuild, kageNoKutsuwaBuild, nejiKutsuwaBuild } from "./drawn/kutsuwa.ts";
 import { defineCrest, fam } from "./util.ts";
@@ -149,4 +151,23 @@ export const mitsuBishiKutsuwa = defineCrest({
     ja: "菱を三つ、立方体の上面と左右の面のように並べます。菱ごとに三角の穴を四つ開け、間に十字の黒い部分を残します。三角の長い辺は菱の辺と平行です。",
   },
   build: mitsuBishiKutsuwaBuild,
+});
+
+export const manjiKutsuwa = defineCrest({
+  id: "manji-kutsuwa",
+  name: { en: "Manji horse bit", ja: "万字轡" },
+  reading: "まんじくつわ",
+  romaji: "manji kutsuwa",
+  frame: "none",
+  motifs: [{ motif: "horse-bit", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["万字くつわ"],
+  note: MANJI_NOTE,
+  source: { ...MEIJI_MONCHO, frame: 31, place: { en: "left page, first row, second column from the right: 万字くつわ", ja: "左頁、一段目、右から二列目「万字くつわ」" }, read: "2026-12-26", measured: true },
+  measured: "The rim is about 330 pixels across, the inner arcs about 220 across and the arms 58 to 68 wide. The four slits range from 12 to 20 pixels. The arms are made 36 units wide, the slits 8 and the arcs concentric at radii 96 and 65. The four quarters are equal and the speck in the middle is omitted.",
+  construction: {
+    en: "A broad cross fills a round horse bit. A slit runs in from the rim beside each arm and opens into a curved space. The four arms bend to the left at the rim to make a manji.",
+    ja: "丸い轡に太い十字を入れます。四本の腕の脇に、縁から弧のある穴まで切れ込みを入れます。腕は縁に沿って左に折れ、万字の形になります。",
+  },
+  build: manjiKutsuwaBuild,
 });
