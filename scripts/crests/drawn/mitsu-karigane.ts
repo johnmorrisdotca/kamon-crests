@@ -2,6 +2,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { bowedArc, carve, disc, mirrored, reversedRun, rotated, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const centre: V = [0, 0];
 const tip: V = [77, 77 / Math.sqrt(3)];
@@ -25,7 +26,9 @@ const eye = carve([disc([0, 82], 7.5)], [disc([0, 82], 2.8)]).flat();
 export const mitsuKariganeBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
-  const bird = carve([body, head, beak], [eye, collarGap, seam(inner), seam(mirrored(inner)), thickSeg([-38, 80], [-26, 78], 1.7), thickSeg([-26, 87], [-29, 70], 1.7)]);
+  const bill = carve([beak], [thickSeg([-25, 85], [-28, 68], 3.4), thickSeg([-38, 80], [-26, 78], 1.7)]);
+  const bird = carve([body, head, ...bill], [eye, collarGap, seam(inner), seam(mirrored(inner))]).map(clockwiseOutline);
+  const overlap = carve([lens], lens.map(seam)).map(clockwiseOutline);
   for (const turn of [0, 120, 240]) c.fill("goose", toPath(bird, { k: 1, turn }), "evenodd");
-  for (const turn of [0, 120, 240]) c.fill("goose", toPath(carve([lens], lens.map(seam)), { k: 1, turn }), "evenodd");
+  for (const turn of [0, 120, 240]) c.fill("goose", toPath(overlap, { k: 1, turn }), "evenodd");
 };
