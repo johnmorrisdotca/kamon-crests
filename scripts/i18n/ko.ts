@@ -11,7 +11,7 @@ export default {
     "cha-no-mi-bishi": "찻열매 마름모",
     "maru-ni-mitsu-cha-no-mi": "원 안의 찻열매 셋",
     "kikko-cha-no-mi": "귀갑 모양 찻열매",
-    "nebiki-nirin-kakitsubata": "뿌리째 뽑은 두 송이 제비붓꽃",
+    "nebiki-nirin-kakitsubata": "뿌리째 뽑은 제비붓꽃 (부채꼴 꽃잎 없음)",
     "mukai-kakitsubata": "마주 보는 제비붓꽃",
     "mitsu-kakitsubata": "제비붓꽃 셋",
     "mamuki-kakitsubata": "정면에서 본 제비붓꽃",

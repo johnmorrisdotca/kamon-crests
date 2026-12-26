@@ -4,9 +4,9 @@ import { defineCrest } from "./util.ts";
 
 export const nebikiNirinKakitsubata = defineCrest({
   id: "nebiki-nirin-kakitsubata",
-  name: { en: "Uprooted iris with two flowers", ja: "根引き二輪杜若" },
-  reading: "ねびきにりんかきつばた",
-  romaji: "nebiki nirin kakitsubata",
+  name: { en: "Uprooted iris (no fan)", ja: "根引き杜若（扇なし）" },
+  reading: "ねびきかきつばたおうぎなし",
+  romaji: "nebiki kakitsubata, ōgi nashi",
   frame: "none",
   motifs: [{ motif: "rock-iris", count: 1, arrangement: "single" }],
   families: [],

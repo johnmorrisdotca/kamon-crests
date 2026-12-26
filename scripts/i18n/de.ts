@@ -11,7 +11,7 @@ export default {
     "cha-no-mi-bishi": "Raute aus Teefrüchten",
     "maru-ni-mitsu-cha-no-mi": "Drei Teefrüchte im Kreis",
     "kikko-cha-no-mi": "Teefrüchte im Schildkrötenpanzer",
-    "nebiki-nirin-kakitsubata": "Entwurzelte Iris mit zwei Blüten",
+    "nebiki-nirin-kakitsubata": "Entwurzelte Schwertlilie (ohne Blütenfächer)",
     "mukai-kakitsubata": "Einander zugewandte Iris",
     "mitsu-kakitsubata": "Drei Iris",
     "mamuki-kakitsubata": "Iris von vorn",

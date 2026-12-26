@@ -1,4 +1,4 @@
-// 根引き二輪杜若, frame 20 of the 1891 crest book. The narrow blades and the stem come together at one broad root.
+// 根引き杜若（扇なし）, frame 20 of the 1891 crest book. The narrow blades and the stem come together at one broad root.
 import type { Builder } from "../../construct/builder.ts";
 import { toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";

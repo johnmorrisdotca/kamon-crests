@@ -11,7 +11,7 @@ export default {
     "cha-no-mi-bishi": "茶果菱形",
     "maru-ni-mitsu-cha-no-mi": "圆框内的三颗茶果",
     "kikko-cha-no-mi": "龟甲形茶果",
-    "nebiki-nirin-kakitsubata": "连根拔起的双花燕子花",
+    "nebiki-nirin-kakitsubata": "连根燕子花（无扇形花瓣）",
     "mukai-kakitsubata": "两朵相对的燕子花",
     "mitsu-kakitsubata": "三朵燕子花",
     "mamuki-kakitsubata": "正面的燕子花",

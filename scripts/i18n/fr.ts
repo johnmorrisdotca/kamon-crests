@@ -11,7 +11,7 @@ export default {
     "cha-no-mi-bishi": "Losange de fruits du théier",
     "maru-ni-mitsu-cha-no-mi": "Trois fruits du théier dans un cercle",
     "kikko-cha-no-mi": "Fruits du théier en écaille de tortue",
-    "nebiki-nirin-kakitsubata": "Iris déraciné à deux fleurs",
+    "nebiki-nirin-kakitsubata": "Iris déraciné (sans éventail de pétales)",
     "mukai-kakitsubata": "Iris face à face",
     "mitsu-kakitsubata": "Trois iris",
     "mamuki-kakitsubata": "Iris de face",
