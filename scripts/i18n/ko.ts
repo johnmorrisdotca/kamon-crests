@@ -1062,6 +1062,7 @@ export default {
     "maru-ni-suhama": "원 안의 스하마",
     "roku-mon-sen": "엽전 여섯 닢 (육문전)",
     "eiraku-sen": "영락통보",
+    "omote-ichi-mon-sen": "일문전 앞면",
     "ni-mon-sen": "엽전 두 닢",
     "maru-ni-roku-mon-sen": "원 안의 엽전 여섯 닢",
     "shi-mon-sen": "사문전",

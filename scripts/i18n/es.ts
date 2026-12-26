@@ -1062,6 +1062,7 @@ export default {
     "maru-ni-suhama": "Bandeja de banco de arena en un círculo",
     "roku-mon-sen": "Seis monedas",
     "eiraku-sen": "Moneda Yongle",
+    "omote-ichi-mon-sen": "Anverso de una moneda de un mon",
     "ni-mon-sen": "Dos monedas",
     "maru-ni-roku-mon-sen": "Seis monedas en un círculo",
     "shi-mon-sen": "Moneda de cuatro mon",

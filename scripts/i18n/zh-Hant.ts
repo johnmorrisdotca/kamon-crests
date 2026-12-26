@@ -1062,6 +1062,7 @@ export default {
     "maru-ni-suhama": "圓框內的洲濱",
     "roku-mon-sen": "六文錢",
     "eiraku-sen": "永樂錢",
+    "omote-ichi-mon-sen": "一文錢正面",
     "ni-mon-sen": "二文錢",
     "maru-ni-roku-mon-sen": "圓框內的六文錢",
     "shi-mon-sen": "四文錢",

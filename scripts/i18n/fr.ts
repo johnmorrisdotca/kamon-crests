@@ -1062,6 +1062,7 @@ export default {
     "maru-ni-suhama": "Plateau en banc de sable dans un cercle",
     "roku-mon-sen": "Six pièces",
     "eiraku-sen": "Pièce Yongle",
+    "omote-ichi-mon-sen": "Face d’une pièce d’un mon",
     "ni-mon-sen": "Deux pièces",
     "maru-ni-roku-mon-sen": "Six pièces de monnaie dans un cercle",
     "shi-mon-sen": "Pièce de quatre mon",

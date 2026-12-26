@@ -34,6 +34,7 @@ All notable changes to this project are written here. The format follows
 - **角雨竜 (`kaku-amaryo`).** A rain dragon coiled into a rounded square with a striped mane in the upper left corner. Measured from frame 15 of the 1891 crest book. 雨竜が角の丸い四角形に巻き、左上の角に筋のあるたてがみを広げた紋です。1891年の紋帳の15コマの図から寸法を取りました。
 - **丸に三つ輪鼓 (`maru-ni-mitsu-ryugo`).** Three crossed spools form a six-pointed star in a ring. Measured from frame 14 of the 1891 crest book. 輪の中で輪鼓を三つ交差させ、六つの先のある星形にした紋です。1891年の紋帳の14コマの図から寸法を取りました。
 - **石持ち鱗 (`kokumochi-uroko`).** Three white triangular scales on a black disc, one above two. Measured from frame 30 of the 1891 crest book. 黒い円の中に白い三角形の鱗を上に一つ、下に二つ置いた紋です。1891年の紋帳の30コマの図から寸法を取りました。
+- **表一文銭 (`omote-ichi-mon-sen`).** A round coin with a double square frame and the four characters 寛永通寶. Measured from frame 44 of the 1891 crest book. 四角い穴を二重の枠で囲み、「寛永通寶」の四文字を入れた銭の表を描いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 
 ### Changed
 
