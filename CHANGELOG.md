@@ -74,6 +74,7 @@ All notable changes to this project are written here. The format follows
 - **三つ雁金 (`mitsu-karigane`).** Three wild geese form a rounded triangle with their heads outside and their wings overlapping in the middle. Measured from frame 21 of the 1891 crest book. 三羽の雁金が頭を外側に出し、中央で翼を重ねて丸みのある三角形を作る紋です。1891年の紋帳の21コマの図から寸法を取りました。
 - **中陰鬼蔦 (`chukage-oni-tsuta`).** Five toothed openings surround the round joint of a jagged ivy leaf. Measured from frame 27 of the 1891 crest book. ぎざぎざのある蔦の葉に、丸い節を囲む五つの白抜きを入れた紋です。1891年の紋帳の27コマの図から寸法を取りました。
 - **錫杖蔦 (`shakujo-tsuta`).** A scalloped ivy leaf has a long central opening flanked by two curved slots. Measured from frame 27 of the 1891 crest book. 丸い刻みのある蔦の葉に、長い中央の白抜きと左右の曲がった白抜きを入れた紋です。1891年の紋帳の27コマの図から寸法を取りました。
+- **入り違い割り蔦 (`irichigai-wari-tsuta`).** Two split ivy leaves meet inside a circle, their joints cut off at opposite edges. Measured from frame 27 of the 1891 crest book. 割り蔦を二枚、丸い形に収め、左右の節を外周で切った紋です。1891年の紋帳の27コマの図から寸法を取りました。
 
 ### Changed
 

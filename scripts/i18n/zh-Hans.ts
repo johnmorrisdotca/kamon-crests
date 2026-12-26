@@ -537,6 +537,7 @@ export default {
     "chukage-oni-tsuta": "中阴线的粗壮常春藤叶",
     "shakujo-tsuta": "锡杖常春藤叶",
     "owari-tsuta": "大幅分割的常春藤叶",
+    "irichigai-wari-tsuta": "交错的分瓣常春藤叶",
     "tsuta-bishi": "常春藤菱形",
     "mitsu-tsuru-tsuta": "三片藤蔓环绕的常春藤叶",
     "mitsu-tsuta": "三片向内的常春藤叶",

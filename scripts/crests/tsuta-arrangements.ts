@@ -1,3 +1,4 @@
+import { irichigaiWariTsutaBuild } from "./drawn/irichigai-wari-tsuta.ts";
 import { shakujoTsutaBuild } from "./drawn/shakujo-tsuta.ts";
 import { chukageOniTsutaBuild } from "./drawn/chukage-oni-tsuta.ts";
 import { chuwaNiOniTsutaBuild } from "./drawn/tsuta-arrangements.ts";
@@ -233,4 +234,22 @@ export const shakujoTsuta = defineCrest({
     ja: "丸い刻みのある蔦の葉に、七つの白抜きを入れます。上に二つ、左右に一つずつ置き、その間に細く曲がる白抜きを二つと、上がとがって下が広がる長い白抜きを一つ置きます。丸い節はありません。",
   },
   build: shakujoTsutaBuild,
+});
+
+export const irichigaiWariTsuta = defineCrest({
+  id: "irichigai-wari-tsuta",
+  name: { en: "Interlocked split ivy", ja: "入り違い割り蔦" },
+  reading: "いりちがいわりつた",
+  romaji: "irichigai wari tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 2, arrangement: "radial" }],
+  families: [],
+  aliases: ["入ちがひわりつた"],
+  source: { ...MEIJI_MONCHO, frame: 27, place: { en: "right page, second row, fifth column from the right: 入ちがひわりつた", ja: "右頁、二段目、右から五列目「入ちがひわりつた」" }, read: "2026-12-26", measured: true },
+  measured: "The disc is about 320 print pixels across. In a radius of 96 the two joints stand 86 to either side and 30 above or below the middle. Each is cut off by the circle. The two leaves are brought to the same size and turned half a turn apart. The scalloped inner edges and veins are read from the clearer left half and the upper right lobe. The open spaces between the leaves are white, the edges of their lobes and the veins are white lines of width 1.8.",
+  construction: {
+    en: "Two split ivy leaves fill a circle. The round joints sit at the lower left and upper right, cut off by the rim. The broad outer lobes follow the circle and the smaller lobes reach towards each other in the middle. Curved white veins spread from the joints.",
+    ja: "割り蔦を二枚、丸い形に収めます。丸い節は左下と右上にあり、外周で切れています。広い裂片は円周に沿い、小さい裂片は中央で互いに向かって伸びます。節から白い葉脈が弧を描いて広がります。",
+  },
+  build: irichigaiWariTsutaBuild,
 });
