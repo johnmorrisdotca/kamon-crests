@@ -822,6 +822,7 @@ export default {
     "hitotsu-kumo": "Eine Wolke",
     "mitsu-kasane-kake-gumo": "Drei sich überlagernde Wolken",
     "tomoe-gumo": "Wolken-Tomoe",
+    "futatsu-oikake-gumo": "Zwei einander jagende Wolken",
     "yae-gumo": "Geschichtete Wolken",
     "gohei-gumo": "Gohei-Ritualstab in Wolken",
     "kasumi-zuki": "Mond im Dunst",

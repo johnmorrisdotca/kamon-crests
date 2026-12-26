@@ -822,6 +822,7 @@ export default {
     "hitotsu-kumo": "Un nuage",
     "mitsu-kasane-kake-gumo": "Trois nuages superposés",
     "tomoe-gumo": "Tomoe de nuage",
+    "futatsu-oikake-gumo": "Deux nuages à la poursuite l’un de l’autre",
     "yae-gumo": "Nuages étagés",
     "gohei-gumo": "Bâton rituel gohei dans les nuages",
     "kasumi-zuki": "Lune dans la brume",

@@ -28,6 +28,7 @@ All notable changes to this project are written here. The format follows
 - **石持ち三つ分銅（両欠け） (`kokumochi-mitsu-fundo-ryokake`).** Three white scale weights, each with two round notches, on a black disc. Measured from frame 35 of the 1891 crest book. 黒い円に、左右を丸く欠き取った白い分銅を三つ置いた紋です。1891年の紋帳の35コマの図から寸法を取りました。
 - **剣蛇の目（剣下がり） (`ken-janome-ken-sagari`).** Three rings and three swords around a disc, with a sword pointing straight down. Measured from frame 41 of the 1891 crest book. 小さな丸のまわりに輪と剣を三つずつ並べ、一本の剣をまっすぐ下に向けた紋です。1891年の紋帳の41コマの図から寸法を取りました。
 - **十文字鎌 (`jumonjigama`).** Four sickles form a disc with a straight cross and four triangular openings. Measured from frame 22 of the 1891 crest book. 四本の鎌を円くつなぎ、まっすぐな十字の間を四か所、三角形に白く抜いた紋です。1891年の紋帳の22コマの図から寸法を取りました。
+- **二つ追い掛け雲 (`futatsu-oikake-gumo`).** Two clouds of unequal size curl around an open middle. Measured from frame 32 of the 1891 crest book. 大きさの違う二つの雲が、中央の空きのまわりを巻く紋です。1891年の紋帳の32コマの図から寸法を取りました。
 
 ### Changed
 

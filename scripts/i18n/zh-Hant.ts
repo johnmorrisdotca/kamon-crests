@@ -822,6 +822,7 @@ export default {
     "hitotsu-kumo": "一朵雲",
     "mitsu-kasane-kake-gumo": "重疊的三朵雲",
     "tomoe-gumo": "雲巴紋",
+    "futatsu-oikake-gumo": "兩朵相逐的雲",
     "yae-gumo": "層疊的雲",
     "gohei-gumo": "雲中御幣",
     "kasumi-zuki": "霞中之月",

@@ -822,6 +822,7 @@ export default {
     "hitotsu-kumo": "Una nube",
     "mitsu-kasane-kake-gumo": "Tres nubes superpuestas",
     "tomoe-gumo": "Tomoe de nube",
+    "futatsu-oikake-gumo": "Dos nubes que se persiguen",
     "yae-gumo": "Nubes en capas",
     "gohei-gumo": "Vara ritual gohei entre nubes",
     "kasumi-zuki": "Luna en la bruma",

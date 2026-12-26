@@ -822,6 +822,7 @@ export default {
     "hitotsu-kumo": "구름 하나",
     "mitsu-kasane-kake-gumo": "겹친 구름 셋",
     "tomoe-gumo": "구름 도모에",
+    "futatsu-oikake-gumo": "서로 쫓는 구름 둘",
     "yae-gumo": "겹겹이 쌓인 구름",
     "gohei-gumo": "구름 속 고헤이",
     "kasumi-zuki": "안개 속의 달",
