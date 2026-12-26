@@ -1164,6 +1164,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 一つ帆の丸 (`hitotsu-ho-no-maru`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), right page, first row, third column from the right (一ツ帆丸). Read 2026-12-26. / 2026年12月26日に11コマ右頁、一段目、右から三列目「一ツ帆丸」を確認しました。
 - 三つ帆の丸 (`mitsu-ho-no-maru`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), right page, first row, fifth column from the right (三ツ帆丸). Read 2026-12-26. / 2026年12月26日に11コマ右頁、一段目、右から五列目「三ツ帆丸」を確認しました。
 - 霞に帆 (`kasumi-ni-ho`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), right page, second row, second column from the right (かすみに帆). Read 2026-12-26. / 2026年12月26日に11コマ右頁、二段目、右から二列目「かすみに帆」を確認しました。
+- 浮線帆 (`fusen-ho`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), right page, second row, third column from the right (ふせん帆). Read 2026-12-26. / 2026年12月26日に11コマ右頁、二段目、右から三列目「ふせん帆」を確認しました。
 
 ## Names, readings and houses
 

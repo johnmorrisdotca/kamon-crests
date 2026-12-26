@@ -1509,6 +1509,7 @@ export default {
     "hitotsu-ho-no-maru": "Une voile en rond",
     "mitsu-ho-no-maru": "Trois voiles en rond",
     "kasumi-ni-ho": "Voile au-dessus de la brume",
+    "fusen-ho": "Voile à lignes flottantes",
   },
   families: {
     "hagoita": "Raquette de volant",

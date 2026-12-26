@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { fusenHoBuild } from "./drawn/fusen-ho.ts";
 import { kasumiNiHoBuild } from "./drawn/kasumi-ni-ho.ts";
 import { mitsuHoNoMaruBuild } from "./drawn/mitsu-ho-no-maru.ts";
 import { hitotsuHoNoMaruBuild } from "./drawn/hitotsu-ho-no-maru.ts";
@@ -168,4 +169,22 @@ export const kasumiNiHo = defineCrest({
     ja: "白い丸のある帆を、十三本の霞の筋の上に立てます。丸の左右に弧を描く縫い目を二本ずつ通します。帆桁は帆の両側に突き出ます。短い柱で上の横木を支えます。",
   },
   build: kasumiNiHoBuild,
+});
+
+export const fusenHo = defineCrest({
+  id: "fusen-ho",
+  name: { en: "Open-pattern sail", ja: "浮線帆" },
+  reading: "ふせんほ",
+  romaji: "fusen ho",
+  frame: "none",
+  motifs: [{ motif: "sail", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["ふせん帆"],
+  source: { ...MEIJI_MONCHO, frame: 11, place: { en: "right page, second row, third column from the right: ふせん帆", ja: "右頁、二段目、右から三列目「ふせん帆」" }, read: "2026-12-26", measured: true },
+  measured: "At radius 96 the yard is 106 long and 7 thick, about 17 below the middle. The two seams at its foot, the two side bands and the tips of the arch are mirrored, averaging the two printed sides. The arch is 10 wide, its tip 5 below the rim. The bars above the crossbar are 8 wide and 22 high. The outer line is a rim 2 wide, and the gaps between the side bands and the sail are left open. The side bands meet the arch at one white line on each side.",
+  construction: {
+    en: "A sail hangs from a yard across the lower half of a circle. Two seams run to the foot. A short post and two stays carry the crossbar above it. Two upright bars stand behind the crossbar, under a pointed arch. Two curved bands sweep down on either side.",
+    ja: "円の下半分に帆桁を横に渡して帆を下げます。縫い目を二本、足もとまで通します。短い柱と綱二本で上の横木を支えます。横木の後ろには縦の棒を二本置き、先のとがった弧で囲みます。左右には曲がった帯を二本ずつ垂らします。",
+  },
+  build: fusenHoBuild,
 });

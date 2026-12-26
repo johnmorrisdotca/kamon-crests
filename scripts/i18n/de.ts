@@ -1509,6 +1509,7 @@ export default {
     "hitotsu-ho-no-maru": "Ein Segel im Rund",
     "mitsu-ho-no-maru": "Drei Segel im Rund",
     "kasumi-ni-ho": "Segel über dem Dunst",
+    "fusen-ho": "Segel mit Schwebelinien",
   },
   families: {
     "hagoita": "Federballschläger",

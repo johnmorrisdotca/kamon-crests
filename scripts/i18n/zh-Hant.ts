@@ -1509,6 +1509,7 @@ export default {
     "hitotsu-ho-no-maru": "單帆圓形",
     "mitsu-ho-no-maru": "三帆圓形",
     "kasumi-ni-ho": "霞上的帆",
+    "fusen-ho": "浮線帆",
   },
   families: {
     "hagoita": "羽子板",

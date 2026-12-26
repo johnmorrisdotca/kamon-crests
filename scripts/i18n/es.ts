@@ -1509,6 +1509,7 @@ export default {
     "hitotsu-ho-no-maru": "Una vela en círculo",
     "mitsu-ho-no-maru": "Tres velas en círculo",
     "kasumi-ni-ho": "Vela sobre la bruma",
+    "fusen-ho": "Vela con líneas flotantes",
   },
   families: {
     "hagoita": "Pala de volante",
