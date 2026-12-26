@@ -5,7 +5,7 @@ import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import { line } from "./heart-tachibana.ts";
 
-export const mitsuMawariIchoBuild = (c: Builder): void => {
+export const mitsuwariIchoBuild = (c: Builder): void => {
   const white = 2;
   const inner = 70;
   const rim = (radius: number, angle: number): V => onCircle([0, 0], radius, angle * DEG);

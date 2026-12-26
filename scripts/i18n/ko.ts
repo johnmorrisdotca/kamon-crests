@@ -146,7 +146,7 @@ export default {
     "kasane-icho": "겹친 은행잎",
     "ken-icho": "검이 붙은 은행잎",
     "janome-icho": "뱀눈 은행잎",
-    "mitsu-mawari-icho": "돌아가는 은행잎 셋",
+    "mitsuwari-icho": "삼등분한 은행잎",
     "rokkaku-icho": "육각 은행",
     "kikko-mitsu-icho": "귀갑 모양의 은행잎 셋",
     "itsutsu-icho": "다섯 잎 은행",

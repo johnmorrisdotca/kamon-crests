@@ -1035,8 +1035,8 @@ modules.push(jusanIshi);
 import * as maruNiMasu from "./maru-ni-masu.ts";
 modules.push(maruNiMasu);
 
-import * as mitsuMawariIcho from "./mitsu-mawari-icho.ts";
-modules.push(mitsuMawariIcho);
+import * as mitsuwariIcho from "./mitsuwari-icho.ts";
+modules.push(mitsuwariIcho);
 
 import * as kikkoMitsuIcho from "./kikko-mitsu-icho.ts";
 modules.push(kikkoMitsuIcho);

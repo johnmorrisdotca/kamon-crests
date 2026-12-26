@@ -30,7 +30,7 @@ All notable changes to this project are written here. The format follows
 
 - **亀甲三つ銀杏 (`kikko-mitsu-icho`).** Three ginkgo leaves form a hexagon with hollow sides and a collar at every other corner. Measured from frame 6 of the 1891 crest book. 三枚の銀杏の葉で辺のくぼんだ六角形を作り、一つおきの角に短い節を付けた紋です。1891年の紋帳の6コマの図から寸法を取りました。
 
-- **三つ廻り銀杏 (`mitsu-mawari-icho`).** Three ginkgo leaves circle an open middle, their stalks following the rim. Measured from frame 6 of the 1891 crest book. 三枚の銀杏の葉が中央を空けて巡り、柄が円の縁に沿う紋です。1891年の紋帳の6コマの図から寸法を取りました。
+- **三つ割り銀杏 (`mitsuwari-icho`).** Three ginkgo leaves circle an open middle, their stalks following the rim. Measured from frame 6 of the 1891 crest book. 三枚の銀杏の葉が中央を空けて巡り、柄が円の縁に沿う紋です。1891年の紋帳の6コマの図から寸法を取りました。
 
 - **菫 (`sumire`).** One violet of five round petals, with a small toothed leaf on each side, a tall leaf under it and two broad leaves. Measured from frame 44 of the 1891 crest book. 五つの丸い花びらの菫を一輪描き、両脇に先の分かれた小さな葉、下にまっすぐな葉と幅の広い二枚の葉を添えた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 - **三本傘 (`sanbon-gasa`).** One open umbrella stands over two closed ones, whose sticks cross behind its handle. Measured from frame 18 of the 1891 crest book. 開いた傘を一本立て、その下に閉じた傘を二本、柄を交差させて置いた紋です。1891年の紋帳の18コマの図から寸法を取りました。

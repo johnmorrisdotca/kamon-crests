@@ -146,7 +146,7 @@ export default {
     "kasane-icho": "Sich überlagernde Ginkgoblätter",
     "ken-icho": "Ginkgoblätter mit Schwertern",
     "janome-icho": "Ginkgo mit Schlangenauge",
-    "mitsu-mawari-icho": "Drei kreisende Ginkgoblätter",
+    "mitsuwari-icho": "Dreigeteilter Ginkgo",
     "rokkaku-icho": "Sechseckiges Ginkgoblatt",
     "kikko-mitsu-icho": "Drei Ginkgoblätter in Schildpattform",
     "itsutsu-icho": "Fünf Ginkgoblätter",

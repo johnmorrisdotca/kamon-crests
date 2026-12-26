@@ -1123,7 +1123,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 
 - 亀甲三つ銀杏 (`kikko-mitsu-icho`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780551/1/6), right page, first row, third column from the right (亀甲三ツいてふ). Read 2026-12-26. / 2026年12月26日に6コマ右頁、一段目、右から三列目「亀甲三ツいてふ」を確認しました。
 
-- 三つ廻り銀杏 (`mitsu-mawari-icho`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780551/1/6), right page, first row, second column from the right (三ツ廻りいてふ). Read 2026-12-26. / 2026年12月26日に6コマ右頁、一段目、右から二列目「三ツ廻りいてふ」を確認しました。
+- 三つ割り銀杏 (`mitsuwari-icho`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780551/1/6), right page, first row, second column from the right (三ツわりいてふ). Read 2026-12-26. / 2026年12月26日に6コマ右頁、一段目、右から二列目「三ツわりいてふ」を確認しました。
 
 - 四つ違い石 (`yotsu-chigai-ishi`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), right page, second row, third column from the right (四ツちがい石). Read 2026-12-24. / 2026年12月24日に8コマ右頁、二段目、右から三列目「四ツちがい石」を確認しました。
 - 子持ち菱 (`komochi-bishi`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), right page, first row, first column from the right (子持いし). Read 2026-12-24. / 2026年12月24日に42コマ右頁、一段目、右から一列目「子持いし」を確認しました。

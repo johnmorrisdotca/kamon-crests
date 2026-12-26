@@ -146,7 +146,7 @@ export default {
     "kasane-icho": "重疊的銀杏葉",
     "ken-icho": "帶劍的銀杏葉",
     "janome-icho": "蛇眼銀杏葉",
-    "mitsu-mawari-icho": "三片環繞的銀杏葉",
+    "mitsuwari-icho": "三等分的銀杏葉",
     "rokkaku-icho": "六角形銀杏葉",
     "kikko-mitsu-icho": "龜甲形的三片銀杏葉",
     "itsutsu-icho": "五片銀杏葉",

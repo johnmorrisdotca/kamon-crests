@@ -146,7 +146,7 @@ export default {
     "kasane-icho": "Feuilles de ginkgo superposées",
     "ken-icho": "Feuilles de ginkgo à épées",
     "janome-icho": "Ginkgo à œil de serpent",
-    "mitsu-mawari-icho": "Trois feuilles de ginkgo tournantes",
+    "mitsuwari-icho": "Ginkgo en trois parties",
     "rokkaku-icho": "Ginkgo hexagonal",
     "kikko-mitsu-icho": "Trois feuilles de ginkgo en forme de carapace",
     "itsutsu-icho": "Cinq feuilles de ginkgo",
