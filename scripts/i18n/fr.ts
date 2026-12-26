@@ -1508,6 +1508,7 @@ export default {
     "mitsu-narabi-kodo": "Trois corps de tambour côte à côte",
     "hitotsu-ho-no-maru": "Une voile en rond",
     "mitsu-ho-no-maru": "Trois voiles en rond",
+    "kasumi-ni-ho": "Voile au-dessus de la brume",
   },
   families: {
     "hagoita": "Raquette de volant",

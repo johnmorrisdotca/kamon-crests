@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { kasumiNiHoBuild } from "./drawn/kasumi-ni-ho.ts";
 import { mitsuHoNoMaruBuild } from "./drawn/mitsu-ho-no-maru.ts";
 import { hitotsuHoNoMaruBuild } from "./drawn/hitotsu-ho-no-maru.ts";
 import { dakiHoNoMaruBuild, futatsuHoTomoeBuild, itsutsuYoseHoBuild, maruNiHoBuild } from "./drawn/ho.ts";
@@ -149,4 +150,22 @@ export const mitsuHoNoMaru = defineCrest({
     ja: "三枚の帆を中心の小さなすき間のまわりに回して並べます。帆桁は中心から縁まで伸び、その片側に短い横木と柱、二本の綱を付けます。どの帆にも弧を描く縫い目を二本入れ、次の帆桁に向けて伸ばします。",
   },
   build: mitsuHoNoMaruBuild,
+});
+
+export const kasumiNiHo = defineCrest({
+  id: "kasumi-ni-ho",
+  name: { en: "Sail above mist", ja: "霞に帆" },
+  reading: "かすみにほ",
+  romaji: "kasumi ni ho",
+  frame: "none",
+  motifs: [{ motif: "sail", count: 1, arrangement: "single" }, { motif: "cloud", count: 1, arrangement: "stacked" }],
+  families: [],
+  aliases: ["かすみに帆"],
+  source: { ...MEIJI_MONCHO, frame: 11, place: { en: "right page, second row, second column from the right: かすみに帆", ja: "右頁、二段目、右から二列目「かすみに帆」" }, read: "2026-12-26", measured: true },
+  measured: "The yard is about 225 pixels wide and the cloth about 176 wide by 100 high. The mark is about 55 across and the two pairs of seams are mirrored about it. The mist has thirteen lines about 9 pixels apart, with different ends. The slight upward slope of the yard is removed. The central dot is read as the compass point of the round mark.",
+  construction: {
+    en: "A sail with a round white mark rises above thirteen lines of mist. Two curved seams run down each side of the mark. The yard extends past the sail at both ends. A short post carries a second bar above it.",
+    ja: "白い丸のある帆を、十三本の霞の筋の上に立てます。丸の左右に弧を描く縫い目を二本ずつ通します。帆桁は帆の両側に突き出ます。短い柱で上の横木を支えます。",
+  },
+  build: kasumiNiHoBuild,
 });

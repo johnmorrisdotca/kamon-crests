@@ -1508,6 +1508,7 @@ export default {
     "mitsu-narabi-kodo": "並排的三個鼓身",
     "hitotsu-ho-no-maru": "單帆圓形",
     "mitsu-ho-no-maru": "三帆圓形",
+    "kasumi-ni-ho": "霞上的帆",
   },
   families: {
     "hagoita": "羽子板",

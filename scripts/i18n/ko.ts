@@ -1508,6 +1508,7 @@ export default {
     "mitsu-narabi-kodo": "나란한 북통 셋",
     "hitotsu-ho-no-maru": "돛 하나의 원형",
     "mitsu-ho-no-maru": "돛 셋의 원형",
+    "kasumi-ni-ho": "안개 위의 돛",
   },
   families: {
     "hagoita": "하고이타",
