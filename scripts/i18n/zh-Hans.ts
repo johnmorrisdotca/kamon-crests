@@ -800,6 +800,7 @@ export default {
     "nihiki-hiyoko": "两只雏鸡",
     "hoo": "凤凰",
     "amaryo-no-maru": "圆形的雨龙",
+    "kaku-amaryo": "方形雨龙",
     "ryu-no-maru": "圆形的龙",
     "ryu-no-maru-frame-13": "圆形的正面龙",
     "ryo-mitsu-ken-ni-ichi-no-ji": "三把龙剑与横条",

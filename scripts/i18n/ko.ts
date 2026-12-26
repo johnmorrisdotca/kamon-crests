@@ -800,6 +800,7 @@ export default {
     "nihiki-hiyoko": "병아리 두 마리",
     "hoo": "봉황",
     "amaryo-no-maru": "원 안의 우룡(雨龍)",
+    "kaku-amaryo": "네모난 우룡(雨龍)",
     "ryu-no-maru": "원 안의 용",
     "ryu-no-maru-frame-13": "원 안의 정면을 보는 용",
     "ryo-mitsu-ken-ni-ichi-no-ji": "용의 검 셋과 한 일 자",

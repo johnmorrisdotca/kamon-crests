@@ -800,6 +800,7 @@ export default {
     "nihiki-hiyoko": "Zwei Küken",
     "hoo": "Phönix",
     "amaryo-no-maru": "Regendrache im Kreis",
+    "kaku-amaryo": "Eckiger Regendrache",
     "ryu-no-maru": "Drache im Kreis",
     "ryu-no-maru-frame-13": "Drache, frontal, im Kreis",
     "ryo-mitsu-ken-ni-ichi-no-ji": "Drei Drachenschwerter und ein Balken",

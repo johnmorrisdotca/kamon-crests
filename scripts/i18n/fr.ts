@@ -800,6 +800,7 @@ export default {
     "nihiki-hiyoko": "Deux poussins",
     "hoo": "Phénix",
     "amaryo-no-maru": "Dragon de pluie en rond",
+    "kaku-amaryo": "Dragon de pluie en carré",
     "ryu-no-maru": "Dragon en rond",
     "ryu-no-maru-frame-13": "Dragon de face en rond",
     "ryo-mitsu-ken-ni-ichi-no-ji": "Trois épées de dragon et une barre",
