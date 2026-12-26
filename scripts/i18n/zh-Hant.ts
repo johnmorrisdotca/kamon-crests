@@ -754,6 +754,7 @@ export default {
     "hosowa-ni-niwa-karigane": "細圈內的兩隻雁",
     "mukai-hashiai-karigane": "相對而喙相接的雁",
     "karigane-bishi": "雁菱",
+    "kenjiri-karigane": "劍尾雁",
     "sanba-gan": "三隻雁",
     "sanba-karigane": "三隻飛雁",
     "fukura-suzume": "圓鼓鼓的麻雀",

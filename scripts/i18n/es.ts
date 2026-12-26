@@ -754,6 +754,7 @@ export default {
     "hosowa-ni-niwa-karigane": "Dos gansos salvajes en un aro fino",
     "mukai-hashiai-karigane": "Gansos enfrentados, con los picos unidos",
     "karigane-bishi": "Rombo de gansos salvajes",
+    "kenjiri-karigane": "Ganso salvaje con cola de espada",
     "sanba-gan": "Tres gansos en vuelo",
     "sanba-karigane": "Tres gansos en vuelo",
     "fukura-suzume": "Gorrión esponjado",

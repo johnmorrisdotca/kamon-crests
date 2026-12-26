@@ -1,3 +1,4 @@
+import { kenjiriKariganeBuild } from "./drawn/kenjiri-karigane.ts";
 import { kariganeBishiBuild } from "./drawn/karigane-bishi.ts";
 import { hosowaNiNiwaKariganeBuild } from "./drawn/hosowa-ni-niwa-karigane.ts";
 import { kanawaKariganeBuild } from "./drawn/kanawa-karigane.ts";
@@ -138,4 +139,22 @@ export const kariganeBishi = defineCrest({
     ja: "二羽の雁金の翼で菱形を作ります。上の雁は右を、下の雁は左を向き、丸い頭が中央でほとんど触れ合います。どちらも輪のある目が一つあり、短いくちばしに白い筋を一本入れます。",
   },
   build: kariganeBishiBuild,
+});
+
+export const kenjiriKarigane = defineCrest({
+  id: "kenjiri-karigane",
+  name: { en: "Sword-tailed wild goose", ja: "剣尻雁金" },
+  reading: "けんじりかりがね",
+  romaji: "kenjiri karigane",
+  frame: "none",
+  motifs: [{ motif: "goose", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["けん尻厂金"],
+  source: { ...MEIJI_MONCHO, frame: 21, place: { en: "left page, first row, first column from the right: けん尻厂金", ja: "左頁、一段目、右から一列目「けん尻厂金」" }, read: "2026-12-26", measured: true },
+  measured: "The wing span is about 300 pixels, the height about 200. With the tips 95 either side of the middle the upper edges rise 22 above their chords, the hollows 23. The two wings are drawn alike and level, averaging the print’s tilt. The tail narrows to 24 across, then flares to 40 before its single point at 66 below the middle. The head turns to the left, with a small hollow under its brow and one open eye of radius 5.5. The silhouette is ink and the line between the head and wings is white.",
+  construction: {
+    en: "A wild goose spreads its wings to either side. It has one round eye and a short beak pointing left. Below the wings the body narrows, then flares out to a single sharp point like the tip of a sword.",
+    ja: "雁金が左右に翼を広げます。丸い目が一つあり、短いくちばしは左を向きます。翼の下で胴が細くなり、左右に広がって剣先のような一つのとがった尾で終わります。",
+  },
+  build: kenjiriKariganeBuild,
 });
