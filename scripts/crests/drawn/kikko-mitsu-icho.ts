@@ -10,7 +10,7 @@ export const kikkoMitsuIchoBuild = (c: Builder): void => {
   const x = R * Math.sqrt(3) / 2;
   const side = smoothRun([
     [0, 7, 1], [9, 8.5], [16, 13, 1], [24, 16.5], [30, 20, 1], [39, 24.6], [45, 29.5, 1],
-    [53, 31.6], [58, 36.8, 1], [66, 39.3], [71, 44, 1], [78, 46], [x - 1.3, 48.5, 1],
+    [53, 31.6], [58, 36.8, 1], [66, 39.3], [71, 44, 1], [78, 46], [x, R / 2, 1],
     [64, 49], [44, 55], [27, 65], [15, 78, 1],
   ], false);
   const fan: Region = [...side, seg([15, 78], [-15, 78]), ...reversedRun(side.map(mirrored))];
