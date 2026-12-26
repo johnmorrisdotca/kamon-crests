@@ -4,6 +4,7 @@ import { arcTo, carve, DEG, disc, onCircle, rotated, seg, thickArc, toPath } fro
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 import { mirroredParts, solid } from "./solid-parts.ts";
 
@@ -64,6 +65,6 @@ export function yosujiIchoKuzushiGionMamoriBuild(c: Builder): void {
   const lower = stacked([leaves[3], behind, front], 2.2)[0];
   const lowerArc = thickArc([0, 0], 43, 20, 235 * DEG, 305 * DEG);
   const amulet = stacked([{ ink: carve(ring, [lowerArc]) }, leaves[3], behind, front], 1.8);
-  for (const loops of [amulet[0], ...amulet.slice(2)]) c.fill("gion-amulet", toPath(loops, { k: 1 }), "evenodd");
-  for (const loops of [...upper.slice(0, 3), lower]) c.fill("ginkgo", toPath(loops, { k: 1 }), "evenodd");
+  for (const loops of [amulet[0], ...amulet.slice(2)]) c.fill("gion-amulet", toPath(loops.map(clockwiseOutline), { k: 1 }), "evenodd");
+  for (const loops of [...upper.slice(0, 3), lower]) c.fill("ginkgo", toPath(loops.map(clockwiseOutline), { k: 1 }), "evenodd");
 }

@@ -4,6 +4,7 @@ import { carve, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { stripRun } from "../../construct/smooth-run.ts";
 import type { Mark } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { both } from "./heart-tachibana.ts";
 
 const plate = both([
@@ -22,5 +23,5 @@ export function dansenChobanSukashiBuild(c: Builder): void {
   c.guideCircle(C0, R);
   const seam = [...curl, ...curl.slice(0, -1).reverse().map(([x, y, corner]): Mark => [-x, y, corner])];
   const ink = carve([plate], [eye, ...stripRun(seam, 2.2)]);
-  c.fill("gong-plate", toPath(ink, { k: 1.01 }), "evenodd");
+  c.fill("gong-plate", toPath(ink.map(clockwiseOutline), { k: 1.01 }), "evenodd");
 }

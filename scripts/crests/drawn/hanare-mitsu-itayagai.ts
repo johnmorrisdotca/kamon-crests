@@ -3,6 +3,7 @@ import { bowedArc, DEG, disc, mirrored, reversedRun, rotated, toPath } from "../
 import type { Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { arcThrough } from "./nanten-frame-leaf.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 import { mirroredParts, solid } from "./solid-parts.ts";
@@ -27,7 +28,7 @@ export const hanareMitsuItayagaiBuild = (c: Builder): void => {
   const parts = [solid(ear), ...mirroredParts([solid(ear)]), solid(fan, ribs), solid(cup)];
   const groundParts = [cup, ear, ear.map(mirrored)];
   const [ground] = stacked([{ ink: [disc([0, 0], 23)] }, ...[0, 120, 240].flatMap((a) => groundParts.map((edge) => solid(edge.map((p) => rotated(p, -a * DEG)))))], W);
-  c.fill("shell", toPath(ground, { k: 1 }), "evenodd");
+  c.fill("shell", toPath(ground.map(clockwiseOutline), { k: 1 }), "evenodd");
   const shell = stacked(parts, W).flat();
-  for (const turn of [0, 120, 240]) c.fill("shell", toPath(shell, { k: 1, turn }), "evenodd");
+  for (const turn of [0, 120, 240]) c.fill("shell", toPath(shell.map(clockwiseOutline), { k: 1, turn }), "evenodd");
 };

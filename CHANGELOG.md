@@ -11,7 +11,6 @@ All notable changes to this project are written here. The format follows
 - **菫 (`sumire`).** One violet of five round petals, with a small toothed leaf on each side, a tall leaf under it and two broad leaves. Measured from frame 44 of the 1891 crest book. 五つの丸い花びらの菫を一輪描き、両脇に先の分かれた小さな葉、下にまっすぐな葉と幅の広い二枚の葉を添えた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 - **三本傘 (`sanbon-gasa`).** One open umbrella stands over two closed ones, whose sticks cross behind its handle. Measured from frame 18 of the 1891 crest book. 開いた傘を一本立て、その下に閉じた傘を二本、柄を交差させて置いた紋です。1891年の紋帳の18コマの図から寸法を取りました。
 - **南天菱（離れ房） (`nanten-bishi-hanare-fusa`).** Four leaves form a lozenge around two separate bunches of seven berries. Measured from frame 28 of the 1891 crest book. 葉を四枚並べた菱形の中に、実を七つずつ付けた房を二つ離して置く紋です。1891年の紋帳の28コマの図から寸法を取りました。
-
 - **熨斗菱 (`noshi-bishi`).** Two folded noshi tied at the top and bottom form a lozenge. Measured from frame 31 of the 1891 crest book. 折り返した熨斗を二つ、上下で結んで菱形にした紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **二つ向かい熨斗 (`futatsu-mukai-noshi`).** Two facing noshi with three nested bands and a tie on each side. Measured from frame 31 of the 1891 crest book. 熨斗を二つ向かい合わせ、三重の帯を左右で結んだ紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **違い熨斗 (`chigai-noshi`).** Two folded noshi cross near the foot. Measured from frame 31 of the 1891 crest book. 折り返した熨斗を二つ、下のほうで交差させた紋です。1891年の紋帳の31コマの図から寸法を取りました。
@@ -26,7 +25,6 @@ All notable changes to this project are written here. The format follows
 - **六角轡 (`rokkaku-kutsuwa`).** A horse bit with eight sides and four triangular openings. Measured from frame 31 of the 1891 crest book. 八つの辺を持つ轡に三角の穴を四つ開けた紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **万字轡 (`manji-kutsuwa`).** Four cuts in a round horse bit leave a manji. Measured from frame 31 of the 1891 crest book. 丸い轡に四つの切れ込みを入れ、万字の形を残した紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **三つ菱轡 (`mitsu-bishi-kutsuwa`).** Three lozenge horse bits form the faces of a cube. Measured from frame 31 of the 1891 crest book. 菱形の轡を三つ、立方体の面のように並べた紋です。1891年の紋帳の31コマの図から寸法を取りました。
-- **菫 (`sumire`).** One violet of five round petals, with a small toothed leaf on each side, a tall leaf under it and two broad leaves. Measured from frame 44 of the 1891 crest book. 五つの丸い花びらの菫を一輪描き、両脇に先の分かれた小さな葉、下にまっすぐな葉と幅の広い二枚の葉を添えた紋です。1891年の紋帳の44コマの図から寸法を取りました。- **三本傘 (`sanbon-gasa`).** One open umbrella stands over two closed ones, whose sticks cross behind its handle. Measured from frame 18 of the 1891 crest book. 開いた傘を一本立て、その下に閉じた傘を二本、柄を交差させて置いた紋です。1891年の紋帳の18コマの図から寸法を取りました。
 - **糸輪に向こう梔子 (`itowa-ni-muko-kuchinashi`).** One gardenia of six pointed petals, seen from the front, in a thread ring. Measured from frame 32 of the 1891 crest book. 先のとがった六枚の花びらの梔子を正面から描き、糸輪に入れた紋です。1891年の紋帳の32コマの図から寸法を取りました。
 - **八つ星 (`yatsu-boshi`).** Seven equal discs round a larger one. Measured from frame 10 of the 1891 crest book. 大きめの円のまわりに、同じ大きさの円を七つ置いた紋です。1891年の紋帳の10コマの図から寸法を取りました。
 - **重ね末広 (`kasane-suehiro`).** Five open fans turning about the middle, each laid over the one before it. Measured from frame 37 of the 1891 crest book. 開いた扇を五枚、中心のまわりに回して、順に重ねた紋です。1891年の紋帳の37コマの図から寸法を取りました。

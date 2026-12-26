@@ -3,6 +3,7 @@ import { carve, carveWhere, disc, inside, toPath } from "../../construct/compass
 import { C0, R } from "../../construct/geo.ts";
 import type { Mark } from "../../construct/smooth-run.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 import { mirroredParts, solid } from "./solid-parts.ts";
 
@@ -26,7 +27,7 @@ export const futatsuMukaiNoshiBuild = (c: Builder): void => {
   c.guideCircle(C0, R);
   c.group(() => {
     for (const loops of stacked([band, tie, ...mirroredParts([tie]), solid(bottom)], W)) {
-      c.fill("noshi", toPath(loops, { k: 1 }), "evenodd");
+      c.fill("noshi", toPath(loops.map(clockwiseOutline), { k: 1 }), "evenodd");
     }
   });
 };

@@ -47,5 +47,5 @@ export const fusenNantenBuild = (c: Builder): void => {
     berry.build(c, [0, 28], 0, 12, options);
     for (const x of [-1, 1]) berry.build(c, [x * 22, 14], 0, 12, options);
     berry.build(c, [0, 6], 0, 14, { ...options, highlight: false });
-  }));
+  }, true));
 };

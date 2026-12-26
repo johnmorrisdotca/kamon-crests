@@ -4,6 +4,7 @@ import { bowedArc, carve, disc, mirrored, seg, toPath } from "../../construct/co
 import type { V } from "../../construct/compass.ts";
 import { R } from "../../construct/geo.ts";
 import { stacked } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 
 const fruit = both([[0, 69], [17, 63], [29, 51], [33, 36], [30, 23], [19, 15], [8, 14], [0, 19, 1]]);
@@ -30,9 +31,9 @@ export function kikkoChaNoMiBuild(c: Builder): void {
   const blade = carve([leaf], [...vein, stalk, fruit]);
   for (const turn of [0, 120, 240]) {
     c.group(() => {
-      c.fill("tea-fruit", toPath(blade, { k: 1, turn }), "evenodd");
-      c.fill("tea-fruit", toPath(blade.map((loop) => loop.map(mirrored)), { k: 1, turn }), "evenodd");
-      for (const loops of parts) c.fill("tea-fruit", toPath(loops, { k: 1, turn }), "evenodd");
+      c.fill("tea-fruit", toPath(blade.map(clockwiseOutline), { k: 1, turn }), "evenodd");
+      c.fill("tea-fruit", toPath(blade.map((loop) => loop.map(mirrored)).map(clockwiseOutline), { k: 1, turn }), "evenodd");
+      for (const loops of parts) c.fill("tea-fruit", toPath(loops.map(clockwiseOutline), { k: 1, turn }), "evenodd");
     });
   }
 }

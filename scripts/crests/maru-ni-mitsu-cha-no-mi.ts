@@ -10,7 +10,7 @@ export const maruNiMitsuChaNoMi = defineCrest({
   frame: "ring-medium",
   motifs: [{ motif: "tea-fruit", count: 3, arrangement: "radial" }],
   families: [],
-  aliases: ["りんとうくるま","竜胆車"],
+  aliases: ["りんとうくるま"],
   source: { ...MEIJI_MONCHO, frame: 14, place: { en: "right page, first row, fourth column from the right: りんとうくるま", ja: "右頁、一段目、右から四列目「りんとうくるま」" }, read: "2026-12-26", measured: true },
   measured: "Frame 14, about 1.5 pixels per unit. The printed label reads gentian wheel. The three fruits have the same caps, short stalks and hooked folds as the tea fruits in the adjoining cells. There are no leaves. The printed ring is about 10 wide and the stalks touch it. Each fruit is about 80 across. The lobes are paired and the fruits spaced at thirds. The family's medium ring is 16.8 wide. The group is scaled uniformly from radius 82.9 to 75.7 to leave 3.5 of white inside the ring.",
   construction: {

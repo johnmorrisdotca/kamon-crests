@@ -3,6 +3,7 @@ import { carve, disc, lineCircle, thickSeg, toPath } from "../../construct/compa
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { line } from "./heart-tachibana.ts";
 import { arcThrough } from "./nanten-frame-leaf.ts";
 
@@ -46,5 +47,5 @@ export const hitotsuHamaguriBuild = (c: Builder): void => {
     ...line([[26, 35, 1], [42, 35], [60, 45, 1]], W),
   ];
   const ink = carve([shell], [...seam, ...hatching, ...stipple, ...dashes, ...top]);
-  c.fill("shell", toPath(ink, { k: 1 }), "evenodd");
+  c.fill("shell", toPath(ink.map(clockwiseOutline), { k: 1 }), "evenodd");
 };

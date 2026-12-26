@@ -3,6 +3,7 @@ import { disc, thickSeg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
 import type { Mark } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { line } from "./heart-tachibana.ts";
 import { solid } from "./solid-parts.ts";
 
@@ -27,7 +28,7 @@ export const mitsuOiKajiNoHaBuild = (c: Builder): void => {
     ...vein([61, 54.3, 1], [62, 63, 1]),
     ...vein([24, 64.5, 1], [9, 76], [-12, 86, 1]), ...vein([14, 72.5, 1], [15, 82, 1]), ...vein([5, 78, 1], [3, 86, 1]),
     ...vein([-5, 83, 1], [-7, 88, 1]), ...vein([14, 72.5, 1], [-12, 72, 1]),
-     
+
     ...vein([-22, 65, 1], [-33, 74, 1]), ...vein([-36, 63, 1], [-47, 71, 1]),
     ...vein([-49, 60.7, 1], [-60, 65, 1]), ...vein([-61, 57.7, 1], [-70, 59, 1]),
     ...vein([-9, 66.4, 1], [-15, 54], [-26, 43, 1]), ...vein([-24, 65, 1], [-31, 52], [-44, 40, 1]),
@@ -44,5 +45,5 @@ export const mitsuOiKajiNoHaBuild = (c: Builder): void => {
   const ink = stacked([solid(blade, ribs), solid(stalk)], 1.8).flat();
   c.precision(3);
   c.guideCircle(C0, R);
-  for (const turn of [0, 120, 240]) c.fill("paper-mulberry", toPath(ink, { k: 1, turn }), "evenodd");
+  for (const turn of [0, 120, 240]) c.fill("paper-mulberry", toPath(ink.map(clockwiseOutline), { k: 1, turn }), "evenodd");
 };

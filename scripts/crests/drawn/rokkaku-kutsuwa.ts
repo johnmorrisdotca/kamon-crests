@@ -3,6 +3,7 @@ import { DEG, onCircle, seg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 export const rokkakuKutsuwaBuild = (c: Builder): void => {
   const corners = Array.from({ length: 8 }, (_, i) => onCircle([0, 0], R, (67.5 - i * 45) * DEG));
@@ -16,5 +17,5 @@ export const rokkakuKutsuwaBuild = (c: Builder): void => {
   }
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("horse-bit", toPath([plate, ...eyes], { k: 1 }), "evenodd");
+  c.fill("horse-bit", toPath([plate, ...eyes].map(clockwiseOutline), { k: 1 }), "evenodd");
 };

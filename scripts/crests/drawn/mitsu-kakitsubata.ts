@@ -3,6 +3,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { both } from "./heart-tachibana.ts";
 import { mirroredParts, solid } from "./solid-parts.ts";
 
@@ -30,7 +31,7 @@ export function mitsuKakitsubataBuild(c: Builder): void {
   ], 1.8 / scale);
   for (const turn of [0, 120, 240]) {
     c.group(() => {
-      for (const loops of parts) c.fill("rock-iris", toPath(loops, { k: scale, turn: turn - 3 }), "evenodd");
+      for (const loops of parts) c.fill("rock-iris", toPath(loops.map(clockwiseOutline), { k: scale, turn: turn - 3 }), "evenodd");
     });
   }
 }

@@ -2,6 +2,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { carve, rotated, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { line } from "./heart-tachibana.ts";
 import { solid } from "./solid-parts.ts";
 
@@ -31,5 +32,5 @@ export const noshiBishiBuild = (c: Builder): void => {
   const opposite = parts.map(({ ink, edge }) => ({ ink: ink.map((loop) => loop.map((p) => rotated(p, Math.PI))), edge: edge?.map((p) => rotated(p, Math.PI)) }));
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("noshi", toPath(stacked([body, ...parts, ...opposite], W).flat(), { k: 1 }), "evenodd");
+  c.fill("noshi", toPath(stacked([body, ...parts, ...opposite], W).flat().map(clockwiseOutline), { k: 1 }), "evenodd");
 };

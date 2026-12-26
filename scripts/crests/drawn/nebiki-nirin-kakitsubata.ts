@@ -3,6 +3,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { line } from "./heart-tachibana.ts";
 import { solid } from "./solid-parts.ts";
 
@@ -42,5 +43,5 @@ export function nebikiNirinKakitsubataBuild(c: Builder): void {
     solid(base, line([[37, -48, 1], [40, -22], [46, -4]], 1.8)), ...stalks.map((stalk) => solid(stalk)),
     solid(leaves[2], line([[3, 26], [2, 9], [-1, -9]], 1.7)), solid(leaves[0]), solid(leaves[1]), solid(leaves[3]), ...open, ...bud,
   ], 1.6);
-  for (const loops of parts) c.fill("rock-iris", toPath(loops, { k: 0.98 }), "evenodd");
+  for (const loops of parts) c.fill("rock-iris", toPath(loops.map(clockwiseOutline), { k: 0.98 }), "evenodd");
 }

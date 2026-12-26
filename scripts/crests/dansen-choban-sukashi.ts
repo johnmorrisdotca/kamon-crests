@@ -10,8 +10,8 @@ export const dansenChobanSukashi = defineCrest({
   frame: "none",
   motifs: [{ motif: "gong-plate", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["さんせんちやうちん"],
-  source: { ...MEIJI_MONCHO, frame: 12, place: { en: "left page, first row, fourth column from the right: さんせんちやうちん", ja: "左頁、一段目、右から四列目「さんせんちやうちん」" }, read: "2026-12-26", measured: true },
+  aliases: ["だんせんちやうはん"],
+  source: { ...MEIJI_MONCHO, frame: 12, place: { en: "left page, first row, fourth column from the right: だんせんちやうはん", ja: "左頁、一段目、右から四列目「だんせんちやうはん」" }, read: "2026-12-26", measured: true },
   measured: "Frame 12, about 1.6 pixels per unit. The plate is about 190 across and 180 high. The heart is 26 wide and the two curls, about 36 across, meet through a single line that runs about 13 inside the foot. The two sides are averaged. The bottom is solid and the heart has a plain notch. A stray line over the upper right lobe is omitted.",
   construction: {
     en: "A round temple gong plate has a three-lobed head and a single heart-shaped opening. A fine white line runs from the two curls across the rounded foot.",

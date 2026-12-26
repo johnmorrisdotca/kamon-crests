@@ -3,6 +3,7 @@ import { carveWhere, disc, inside, mirrored, toPath } from "../../construct/comp
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import type { Mark } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { line } from "./heart-tachibana.ts";
 
 const W = 2;
@@ -33,6 +34,6 @@ export const wariKajiNoHaBuild = (c: Builder): void => {
   const leaf = carveWhere([...rim, ...half, ...cuts.flat()], (p) => inside(rim, p) && inside(half, p) && !cuts.some((cut) => inside(cut, p)));
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("paper-mulberry", toPath(leaf, { k: 1 }), "evenodd");
-  c.fill("paper-mulberry", toPath(leaf.map((loop) => loop.map(mirrored)), { k: 1 }), "evenodd");
+  c.fill("paper-mulberry", toPath(leaf.map(clockwiseOutline), { k: 1 }), "evenodd");
+  c.fill("paper-mulberry", toPath(leaf.map((loop) => loop.map(mirrored)).map(clockwiseOutline), { k: 1 }), "evenodd");
 };

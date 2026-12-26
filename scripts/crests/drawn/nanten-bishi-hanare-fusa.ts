@@ -58,5 +58,5 @@ export function nantenBishiHanareFusaBuild(c: Builder): void {
         berry.build(c, [0, up * y], 0, 5.6, options);
       }
     }
-  }));
+  }, true));
 }

@@ -4,6 +4,7 @@ import { arcTo, carve, DEG, disc, rotated, seg, thickSeg, toPath } from "../../c
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 import { solid } from "./solid-parts.ts";
 
@@ -36,7 +37,7 @@ export function futasujiTsutsuMamoriBuild(c: Builder): void {
     return { ink: ink.map(place), edge: edge === undefined ? undefined : place(edge) };
   });
   const parts = stacked([{ ink: inner }, { ink: carve([...cord, ...bars], []) }, ...cross], 1.8);
-  for (const loops of parts) c.fill("gion-amulet", toPath(loops, { k: 1 }), "evenodd");
-  const beads = pair([half, end]);
+  for (const loops of parts) c.fill("gion-amulet", toPath(loops.map(clockwiseOutline), { k: 1 }), "evenodd");
+  const beads = pair([half, end]).map(clockwiseOutline);
   for (const turn of [0, 180]) c.fill("gion-amulet", toPath(beads, { k: 1, turn }), "evenodd");
 }

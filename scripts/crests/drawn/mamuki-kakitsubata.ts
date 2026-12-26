@@ -4,6 +4,7 @@ import { DEG, carve, disc, rotated, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
 import { R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { line, pair } from "./heart-tachibana.ts";
 import { solid } from "./solid-parts.ts";
 
@@ -32,8 +33,8 @@ export function mamukiKakitsubataBuild(c: Builder): void {
   const layers = [rear, side, front];
   for (const turn of [0, 120, 240]) {
     c.group(() => {
-      for (const loops of layers) c.fill(iris, toPath(loops, { k: 0.956, turn }), "evenodd");
+      for (const loops of layers) c.fill(iris, toPath(loops.map(clockwiseOutline), { k: 0.956, turn }), "evenodd");
     });
   }
-  c.fill(iris, toPath([disc([0, 0], 1.8)], { k: 1 }), "evenodd");
+  c.fill(iris, toPath([clockwiseOutline(disc([0, 0], 1.8))], { k: 1 }), "evenodd");
 }

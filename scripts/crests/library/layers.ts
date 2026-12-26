@@ -49,6 +49,11 @@ function areaOf(loop: Region): number {
   return points.reduce((sum, p, i) => sum + (p[0] * points[(i + 1) % points.length][1] - points[(i + 1) % points.length][0] * p[1]) / 2, 0);
 }
 
+/** Set the tracing direction after the parts have been cut and mirrored. */
+export function clockwiseOutline(loop: Region): Region {
+  return areaOf(loop) < 0 ? loop : reversedRun(loop);
+}
+
 /** Lay whole parts from back to front. A later part may leave paper around its outline; `clockwise` writes every outline clockwise. */
 export function layerParts(c: Builder, draw: () => void, clockwise = false): void {
   if (pending.has(c)) {
@@ -69,7 +74,7 @@ export function layerParts(c: Builder, draw: () => void, clockwise = false): voi
       [...layer.ink.flat(), ...paper.flat()],
       (p) => layer.ink.filter((loop) => inside(loop, p)).length % 2 === 1 && !paper.some((loop) => inside(loop, p)),
     );
-    const traced = clockwise ? ink.map((loop) => (areaOf(loop) < 0 ? loop : reversedRun(loop))) : ink;
+    const traced = clockwise ? ink.map(clockwiseOutline) : ink;
     if (traced.length > 0) c.fill(layer.motif, toPath(traced, { k: 1 }), "evenodd");
   }
 }

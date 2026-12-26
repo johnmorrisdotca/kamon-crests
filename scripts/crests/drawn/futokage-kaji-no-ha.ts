@@ -2,6 +2,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { carve, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import type { Mark } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 
 const vein = (...marks: Mark[]) => line(marks, 2.4);
@@ -39,5 +40,5 @@ export const futokageKajiNoHaBuild = (c: Builder): void => {
   ];
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("paper-mulberry", toPath([outer, inner, ...carve(veins, [])], { k: 1 }), "evenodd");
+  c.fill("paper-mulberry", toPath([outer, inner, ...carve(veins, [])].map(clockwiseOutline), { k: 1 }), "evenodd");
 };

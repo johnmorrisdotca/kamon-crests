@@ -3,6 +3,7 @@ import { bowedArc, carve, DEG, mirrored, reversedRun, rotated, seg, thickArc, to
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { stacked } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 import { solid } from "./solid-parts.ts";
 
@@ -41,7 +42,7 @@ export const mitsuItayagaiBuild = (c: Builder): void => {
   const [body] = stacked([back, solid(cup), ...sides], W);
   const folded = carve([flap], folds);
   for (const turn of [0, 120, 240]) {
-    c.fill("shell", toPath([...body, cup], { k: 1, turn }), "evenodd");
-    c.fill("shell", toPath(folded, { k: 1, turn: turn + 60 }));
+    c.fill("shell", toPath([...body, cup].map(clockwiseOutline), { k: 1, turn }), "evenodd");
+    c.fill("shell", toPath(folded.map(clockwiseOutline), { k: 1, turn: turn + 60 }));
   }
 };

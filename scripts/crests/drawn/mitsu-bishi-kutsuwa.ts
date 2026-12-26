@@ -3,6 +3,7 @@ import { DEG, rotated, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 export const mitsuBishiKutsuwaBuild = (c: Builder): void => {
   const height = 46;
@@ -20,6 +21,6 @@ export const mitsuBishiKutsuwaBuild = (c: Builder): void => {
   c.guideCircle(C0, R);
   for (const degrees of [0, 120, 240]) {
     const loops = [face, ...eyes].map((loop) => loop.map((piece) => rotated(piece, -degrees * DEG)));
-    c.fill("horse-bit", toPath(loops, { k: 1 }), "evenodd");
+    c.fill("horse-bit", toPath(loops.map(clockwiseOutline), { k: 1 }), "evenodd");
   }
 };

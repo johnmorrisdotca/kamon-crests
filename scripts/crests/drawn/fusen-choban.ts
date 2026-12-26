@@ -2,6 +2,7 @@
 import type { Builder } from "../../construct/builder.ts";
 import { carve, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 
 const plate = both([
@@ -21,5 +22,5 @@ const scroll = line([
 export function fusenChobanBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("gong-plate", toPath(carve([plate], [opening, ...pair(scroll)]), { k: 1 }), "evenodd");
+  c.fill("gong-plate", toPath(carve([plate], [opening, ...pair(scroll)]).map(clockwiseOutline), { k: 1 }), "evenodd");
 }

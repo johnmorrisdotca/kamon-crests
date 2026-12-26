@@ -3,6 +3,7 @@ import { disc, thickSeg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
 import type { Mark } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { line } from "./heart-tachibana.ts";
 import { solid } from "./solid-parts.ts";
 
@@ -46,5 +47,5 @@ export const nimaiKajiNoHaBuild = (c: Builder): void => {
   const ink = stacked([solid(blade, ribs), solid(stalk)], 1.8).flat();
   c.precision(3);
   c.guideCircle(C0, R);
-  for (const turn of [0, 180]) c.fill("paper-mulberry", toPath(ink, { k: 1, turn }), "evenodd");
+  for (const turn of [0, 180]) c.fill("paper-mulberry", toPath(ink.map(clockwiseOutline), { k: 1, turn }), "evenodd");
 };

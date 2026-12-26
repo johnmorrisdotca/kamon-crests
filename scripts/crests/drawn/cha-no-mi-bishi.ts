@@ -3,6 +3,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { bowedArc, disc, mirrored, seg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { stacked } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 import { solid } from "./solid-parts.ts";
 
@@ -24,7 +25,7 @@ export function chaNoMiBishiBuild(c: Builder): void {
   const parts = stacked([solid(leaf, vein), solid(leaf.map(mirrored), pair(vein)), solid(stem), solid(cap), solid(fruit, folds)], 1.8);
   for (const turn of [0, 180]) {
     c.group(() => {
-      for (const loops of parts) c.fill("tea-fruit", toPath(loops, { k: 1, turn }), "evenodd");
+      for (const loops of parts) c.fill("tea-fruit", toPath(loops.map(clockwiseOutline), { k: 1, turn }), "evenodd");
     });
   }
 }
