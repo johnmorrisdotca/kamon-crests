@@ -206,7 +206,7 @@ export const kasaneKenKatabami = defineCrest({
   families: [],
   aliases: [],
   source: { ...MEIJI_MONCHO, frame: 17, place: { en: "left page, second row, second column from the right: かさねツてふ", ja: "左頁、二段目、右から二列目「かさねツてふ」" }, read: "2026-12-26", measured: true },
-  measured: "The printed border is continuous. Three openings for the leaves and three for the blades alternate in equal thirds. On a 96-unit reach the sword tips inside the band reach 79 and the centre is 14 in radius. The two lobes in a leaf mirror one another. The caption is uncertain and the name describes the pattern.",
+  measured: "The printed border is continuous. The outer sword slopes meet the leaf arcs directly. Three openings for the leaves and three for the blades alternate in equal thirds. On a 96-unit reach the sword tips inside the band reach 79 and the centre is 14 in radius. The two lobes in a leaf mirror one another. The caption is uncertain and the name describes the pattern.",
   construction: {
     en: "A broad border runs around three heart-shaped leaves and three swords. Each leaf has a dark pointed sepal. The round centre, the leaves and the blades are white.",
     ja: "太い縁が三枚のハート形の葉と三本の剣を囲みます。各葉に黒いがくを一つ置き、丸い芯、葉、剣を白く抜きます。",
