@@ -541,6 +541,7 @@ export default {
     "tsuta-bishi": "Efeuraute",
     "mitsu-tsuru-tsuta": "Drei Efeublätter mit umschließenden Ranken",
     "mitsu-tsuta": "Drei nach innen gerichtete Efeublätter",
+    "futatsu-kumiawase-tsuta": "Zwei verschränkte Efeublätter",
     "itowa-ni-tsuta": "Efeu im Fadenring",
     "maru-ni-tsuta": "Efeu im Kreis",
     "chuwa-ni-oni-tsuta": "Gezackter Efeu im mittleren Ring",

@@ -1,3 +1,4 @@
+import { futatsuKumiawaseTsutaBuild } from "./drawn/futatsu-kumiawase-tsuta.ts";
 import { irichigaiWariTsutaBuild } from "./drawn/irichigai-wari-tsuta.ts";
 import { shakujoTsutaBuild } from "./drawn/shakujo-tsuta.ts";
 import { chukageOniTsutaBuild } from "./drawn/chukage-oni-tsuta.ts";
@@ -252,4 +253,22 @@ export const irichigaiWariTsuta = defineCrest({
     ja: "割り蔦を二枚、丸い形に収めます。丸い節は左下と右上にあり、外周で切れています。広い裂片は円周に沿い、小さい裂片は中央で互いに向かって伸びます。節から白い葉脈が弧を描いて広がります。",
   },
   build: irichigaiWariTsutaBuild,
+});
+
+export const futatsuKumiawaseTsuta = defineCrest({
+  id: "futatsu-kumiawase-tsuta",
+  name: { en: "Two interlaced ivy leaves", ja: "二つ組み合わせ蔦" },
+  reading: "ふたつくみあわせつた",
+  romaji: "futatsu kumiawase tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["二ツ組合つた"],
+  source: { ...MEIJI_MONCHO, frame: 27, place: { en: "left page, first row, first column from the right: 二ツ組合つた", ja: "左頁、一段目、右から一列目「二ツ組合つた」" }, read: "2026-12-26", measured: true },
+  measured: "Two leaves span about 295 print pixels and stand about 305 high. The two round joints are set 51 either side of the middle, with a radius of 9 and 2 of white around each. The printed left side is less curved than the right. The two sides are made alike, sharing the scalloped upright panel which narrows twice, at 36 above and 37 below the middle. The four lines running from the joints to that panel and the four outer seams are white.",
+  construction: {
+    en: "Two ivy leaves face each other, with a round joint at the left and another at the right. A scalloped strip runs down the middle. Four curved lines divide the lobes between the joints and the strip, and two lines on each side mark the outer lobes.",
+    ja: "二枚の蔦の葉を向かい合わせ、左右に丸い節を一つずつ置きます。中央には丸い刻みのある帯を縦に通します。節から帯まで四本の弧で裂片を分け、左右の外側の裂片をそれぞれ二本の線で区切ります。",
+  },
+  build: futatsuKumiawaseTsutaBuild,
 });

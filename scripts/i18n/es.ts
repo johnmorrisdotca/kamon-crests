@@ -541,6 +541,7 @@ export default {
     "tsuta-bishi": "Rombo de hiedra",
     "mitsu-tsuru-tsuta": "Tres hojas de hiedra rodeadas de zarcillos",
     "mitsu-tsuta": "Tres hojas de hiedra orientadas hacia dentro",
+    "futatsu-kumiawase-tsuta": "Dos hojas de hiedra entrelazadas",
     "itowa-ni-tsuta": "Hiedra en un aro de hilo",
     "maru-ni-tsuta": "Hiedra en un círculo",
     "chuwa-ni-oni-tsuta": "Hiedra dentada en un aro medio",

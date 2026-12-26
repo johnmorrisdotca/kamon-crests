@@ -75,6 +75,7 @@ All notable changes to this project are written here. The format follows
 - **中陰鬼蔦 (`chukage-oni-tsuta`).** Five toothed openings surround the round joint of a jagged ivy leaf. Measured from frame 27 of the 1891 crest book. ぎざぎざのある蔦の葉に、丸い節を囲む五つの白抜きを入れた紋です。1891年の紋帳の27コマの図から寸法を取りました。
 - **錫杖蔦 (`shakujo-tsuta`).** A scalloped ivy leaf has a long central opening flanked by two curved slots. Measured from frame 27 of the 1891 crest book. 丸い刻みのある蔦の葉に、長い中央の白抜きと左右の曲がった白抜きを入れた紋です。1891年の紋帳の27コマの図から寸法を取りました。
 - **入り違い割り蔦 (`irichigai-wari-tsuta`).** Two split ivy leaves meet inside a circle, their joints cut off at opposite edges. Measured from frame 27 of the 1891 crest book. 割り蔦を二枚、丸い形に収め、左右の節を外周で切った紋です。1891年の紋帳の27コマの図から寸法を取りました。
+- **二つ組み合わせ蔦 (`futatsu-kumiawase-tsuta`).** Two ivy leaves face each other across a scalloped upright strip. Measured from frame 27 of the 1891 crest book. 丸い刻みのある縦の帯を挟んで、二枚の蔦の葉を向かい合わせた紋です。1891年の紋帳の27コマの図から寸法を取りました。
 
 ### Changed
 
