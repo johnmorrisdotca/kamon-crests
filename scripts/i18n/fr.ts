@@ -1207,6 +1207,7 @@ export default {
     "chuwa-ni-mitsu-yahazu": "Trois encoches de flèche dans un anneau moyen",
     "mitsu-ya-chigai": "Trois flèches croisées",
     "maru-ni-chigai-ya": "Flèches croisées dans un cercle",
+    "futowa-ni-kage-yahazu": "Encoche de flèche en contour dans un anneau épais",
     "maru-ni-yahazu": "Encoche de flèche dans un cercle",
     "maru-ni-ippon-ya": "Une flèche dans un cercle",
     "maru-ni-chigai-yahazu": "Encoches de flèche croisées dans un cercle",

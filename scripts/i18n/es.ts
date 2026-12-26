@@ -1207,6 +1207,7 @@ export default {
     "chuwa-ni-mitsu-yahazu": "Tres muescas de flecha en un aro medio",
     "mitsu-ya-chigai": "Tres flechas cruzadas",
     "maru-ni-chigai-ya": "Flechas cruzadas en un círculo",
+    "futowa-ni-kage-yahazu": "Culatín de flecha en contorno dentro de un aro grueso",
     "maru-ni-yahazu": "Muesca de flecha en un círculo",
     "maru-ni-ippon-ya": "Una flecha en un círculo",
     "maru-ni-chigai-yahazu": "Muescas de flecha cruzadas en un círculo",

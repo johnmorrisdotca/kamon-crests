@@ -1207,6 +1207,7 @@ export default {
     "chuwa-ni-mitsu-yahazu": "Drei Pfeilnocken im mittleren Ring",
     "mitsu-ya-chigai": "Drei gekreuzte Pfeile",
     "maru-ni-chigai-ya": "Gekreuzte Pfeile im Kreis",
+    "futowa-ni-kage-yahazu": "Umriss einer Pfeilnocke im dicken Ring",
     "maru-ni-yahazu": "Pfeilnocke im Kreis",
     "maru-ni-ippon-ya": "Ein Pfeil im Kreis",
     "maru-ni-chigai-yahazu": "Gekreuzte Pfeilnocken im Kreis",

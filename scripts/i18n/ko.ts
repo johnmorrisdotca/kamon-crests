@@ -1207,6 +1207,7 @@ export default {
     "chuwa-ni-mitsu-yahazu": "중간 고리 안의 화살 오늬 셋",
     "mitsu-ya-chigai": "엇갈린 화살 셋",
     "maru-ni-chigai-ya": "원 안의 엇갈린 화살",
+    "futowa-ni-kage-yahazu": "굵은 고리 안의 윤곽선 화살오늬",
     "maru-ni-yahazu": "원 안의 화살 오늬",
     "maru-ni-ippon-ya": "원 안의 화살 하나",
     "maru-ni-chigai-yahazu": "원 안의 엇갈린 화살 오늬",

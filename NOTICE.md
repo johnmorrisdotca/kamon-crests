@@ -1224,6 +1224,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 亀井笹（竹の幹） (`kamei-zasa-take`) was measured from [frame 39](https://dl.ndl.go.jp/pid/780551/1/39), right page, second row, first column from the right (亀井さゝ). Read 2026-12-26. / 2026年12月26日に39コマ右頁、二段目、右から一列目「亀井さゝ」を確認しました。
 - 五つ橘 (`itsutsu-tachibana`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, second row, first column from the right (五ツたちばな). Read 2026-12-26. / 2026年12月26日に24コマ左頁、二段目、右から一列目「五ツたちばな」を確認しました。
 - 三つ葉橘 (`mitsuba-tachibana`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), right page, first row, second column from the right (三ツ葉立花). Read 2026-12-26. / 2026年12月26日に25コマ右頁、一段目、右から二列目「三ツ葉立花」を確認しました。
+- 太輪に陰矢筈 (`futowa-ni-kage-yahazu`) was measured from [frame 33](https://dl.ndl.go.jp/pid/780551/1/33), left page, first row, fourth column from the right (太わかげ矢はづ). Read 2026-12-26. / 2026年12月26日に33コマ左頁、一段目、右から四列目「太わかげ矢はづ」を確認しました。
 
 ## Names, readings and houses
 

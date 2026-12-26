@@ -94,6 +94,7 @@ All notable changes to this project are written here. The format follows
 - **亀井笹（竹の幹） (`kamei-zasa-take`).** Two sparrows face each other from short branches on a thick bamboo cane. A white shoot with five pairs of leaves runs down the front. Five leaves hang above it and four more spread from each side of the ring. Measured from frame 39 of the 1891 crest book. 太い竹の幹から出た短い枝に雀が一羽ずつ止まり、向かい合います。幹の正面に五対の葉を持つ白い小枝を入れます。上から葉を五枚垂らし、輪の左右から四枚ずつ広げます。1891年の紋帳の39コマの図から寸法を取りました。
 - **五つ橘 (`itsutsu-tachibana`).** Five tachibana fruits stand on short stems around a round centre. Three pointed leaves show behind each fruit and one long leaf fills each space between fruits. Measured from frame 24 of the 1891 crest book. 丸い中心から短い茎を五本伸ばし、橘の実を一つずつ置きます。実の後ろから先のとがった葉が三枚ずつのぞき、実と実の間に長い葉を一枚ずつ入れます。1891年の紋帳の24コマの図から寸法を取りました。
 - **三つ葉橘 (`mitsuba-tachibana`).** A tall pointed leaf stands between two round lobes, each with a curved white line. Two more leaves spread out from a short stem below. Measured from frame 25 of the 1891 crest book. 先のとがった長い葉を丸い二つのふくらみの間に立て、それぞれのふくらみに白い弧を一本入れます。下の短い茎から葉を二枚広げます。1891年の紋帳の25コマの図から寸法を取りました。
+- **太輪に陰矢筈 (`futowa-ni-kage-yahazu`).** One upright arrow nock in a thick ring. A smaller opening follows the notch at the top and the point at the foot. Measured from frame 33 of the 1891 crest book. 太い輪の中に矢筈を一つ立てます。上の切れ込みと下のとがった先に沿って、内側を一回り小さく白く抜きます。1891年の紋帳の33コマの図から寸法を取りました。
 
 ### Changed
 

@@ -1207,6 +1207,7 @@ export default {
     "chuwa-ni-mitsu-yahazu": "中圈內的三個箭尾槽",
     "mitsu-ya-chigai": "三支交叉的箭",
     "maru-ni-chigai-ya": "圓框內交叉的箭",
+    "futowa-ni-kage-yahazu": "粗圈內的空心箭尾",
     "maru-ni-yahazu": "圓框內的箭尾槽",
     "maru-ni-ippon-ya": "圓框內的一支箭",
     "maru-ni-chigai-yahazu": "圓框內交叉的箭尾槽",
