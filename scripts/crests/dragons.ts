@@ -6,6 +6,7 @@ import { ryuNoMaruBuild } from "./traced/ryu-no-maru.ts";
 import { ryuNoMaruFrame13Build } from "./traced/ryu-no-maru-frame-13.ts";
 import { irechigaiAmaryoBuild } from "./traced/irechigai-amaryo.ts";
 import type { CrestDef } from "./types.ts";
+import { defineCrest } from "./util.ts";
 
 export const amaryoNoMaru: CrestDef = {
   id: "amaryo-no-maru",
