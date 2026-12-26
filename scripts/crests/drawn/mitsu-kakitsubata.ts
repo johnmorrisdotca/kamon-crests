@@ -11,7 +11,7 @@ const crease = smoothRun([[0, 46, 1], [0, 51], [-4, 60], [-3, 64], [0, 65], [2, 
 const side = smoothRun([[15, 66], [29, 73], [44, 72], [54, 65], [61, 58, 1], [52, 51], [43, 45], [29, 43], [17, 46]]);
 const slit = smoothRun([[19, 54, 1], [27, 54], [35, 57], [40, 57], [41, 54], [36, 50], [27, 50]]);
 const wing = smoothRun([[58, 55, 1], [62, 59], [67, 60], [71, 59, 1], [65, 55]]);
-const tip = smoothRun([[0, 79, 1], [6, 85], [13, 89, 1], [9, 82]]);
+const tip = smoothRun([[-13, 71, 1], [-2, 82], [13, 89, 1], [4, 80]]);
 const fingers = [
   smoothRun([[4, 48], [6, 40], [6, 32], [5, 25, 1], [11, 31], [12, 39], [11, 48]]),
   smoothRun([[10, 48], [13, 39], [13, 31], [12, 26, 1], [19, 31], [20, 39], [18, 48]]),
@@ -23,13 +23,14 @@ export function mitsuKakitsubataBuild(c: Builder): void {
   c.guideCircle(C0, R);
   const row = fingers.map((finger) => solid(finger));
   const sides = [solid(side, [slit]), solid(wing)];
+  const scale = 1.04;
   const parts = stacked([
     ...row, ...mirroredParts(row), solid(both([[0, 49], [3, 41], [3, 32], [0, 24, 1]])),
-    ...sides, ...mirroredParts(sides), solid(heart, [crease]), { ink: [tip] },
-  ], 1.8);
+    ...sides, ...mirroredParts(sides), solid(heart, [crease]), solid(tip),
+  ], 1.8 / scale);
   for (const turn of [0, 120, 240]) {
     c.group(() => {
-      for (const loops of parts) c.fill("rock-iris", toPath(loops, { k: 1.04, turn: turn - 3 }), "evenodd");
+      for (const loops of parts) c.fill("rock-iris", toPath(loops, { k: scale, turn: turn - 3 }), "evenodd");
     });
   }
 }
