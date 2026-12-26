@@ -425,6 +425,7 @@ export default {
     "fusen-zakura": "Kirschblüte mit schwebendem Muster",
     "chu-kage-karahana": "Arabeskenblüte in mittlerer Umrissform",
     "chu-kage-sakura": "Kirschblüte in mittlerer Umrissform",
+    "ura-zakura": "Rückseite einer Kirschblüte",
     "chu-kage-ura-sakura": "Rückseite einer Kirschblüte in mittlerer Umrissform",
     "edo-sakura": "Edo-Kirschblüte",
     "hashiki-sakura": "Kirschblüte mit Blättern darunter",

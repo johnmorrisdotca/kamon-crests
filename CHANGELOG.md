@@ -90,6 +90,7 @@ All notable changes to this project are written here. The format follows
 - **丸に向かい沢瀉 (`maru-ni-mukai-omodaka`).** Two arrowhead leaves face each other in a circle. Each has a white round joint, a vein running from top to bottom, a second vein pointing inwards and a short curved stalk. Measured from frame 15 of the 1891 crest book. 輪の中で沢瀉の葉を二枚向かい合わせます。それぞれに白い丸を置き、上下に通る葉脈と内側へ伸びる葉脈を一本ずつ入れ、下に短い曲がった茎を添えます。1891年の紋帳の15コマの図から寸法を取りました。
 - **三つ立ち沢瀉（三枚葉） (`mitsu-tachi-omodaka-sanmai`).** One arrowhead leaf stands in front of two lower ones. Each has three points and three white veins meeting at a round joint. A straight stem runs down the middle and a short curved stalk hangs from each side leaf. Measured from frame 15 of the 1891 crest book. 沢瀉の葉を一枚立て、その後ろに二枚の葉を低く置きます。どの葉も先が三つに分かれ、三本の白い葉脈が丸い中心で合わさります。真ん中にまっすぐな茎を通し、左右の葉に短い曲がった茎を添えます。1891年の紋帳の15コマの図から寸法を取りました。
 - **三つ寄せ沢瀉 (`mitsu-yose-omodaka`).** Three broad leaves meet at the middle. Each has three white veins and a round joint. Two curved stalks show behind each leaf and a small flower lies in each gap. Measured from frame 15 of the 1891 crest book. 幅広い沢瀉の葉を三枚、中心に寄せます。葉には白い葉脈を三本と丸い節を一つずつ入れます。葉の後ろに曲がった茎が二本ずつのぞき、葉の間に小さな花が一つずつあります。1891年の紋帳の15コマの図から寸法を取りました。
+- **裏桜 (`ura-zakura`).** A cherry blossom seen from behind. Five petals with notched tips surround a five-pointed calyx. A short stalk bends down to the right. Measured from frame 38 of the 1891 crest book. 桜の花を裏から見た形です。先に切れ込みのある花びら五枚が、五つの先を持つがくを囲みます。短い茎が右下へ曲がります。1891年の紋帳の38コマの図から寸法を取りました。
 
 ### Changed
 

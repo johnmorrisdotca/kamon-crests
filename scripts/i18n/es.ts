@@ -425,6 +425,7 @@ export default {
     "fusen-zakura": "Flor de cerezo de línea flotante",
     "chu-kage-karahana": "Flor de arabesco en contorno medio",
     "chu-kage-sakura": "Flor de cerezo en contorno medio",
+    "ura-zakura": "Reverso de una flor de cerezo",
     "chu-kage-ura-sakura": "Reverso de una flor de cerezo en contorno medio",
     "edo-sakura": "Flor de cerezo de Edo",
     "hashiki-sakura": "Flor de cerezo sobre hojas",

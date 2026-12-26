@@ -425,6 +425,7 @@ export default {
     "fusen-zakura": "浮線櫻花",
     "chu-kage-karahana": "中陰線的唐花",
     "chu-kage-sakura": "中陰線的櫻花",
+    "ura-zakura": "櫻花背面",
     "chu-kage-ura-sakura": "中陰線的背面櫻花",
     "edo-sakura": "江戶櫻",
     "hashiki-sakura": "襯葉的櫻花",

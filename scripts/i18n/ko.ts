@@ -425,6 +425,7 @@ export default {
     "fusen-zakura": "부선(浮線) 벚꽃",
     "chu-kage-karahana": "중간 윤곽선의 당화",
     "chu-kage-sakura": "중간 윤곽선의 벚꽃",
+    "ura-zakura": "벚꽃 뒷면",
     "chu-kage-ura-sakura": "중간 윤곽선의 벚꽃 뒷면",
     "edo-sakura": "에도 벚꽃",
     "hashiki-sakura": "잎 위의 벚꽃",

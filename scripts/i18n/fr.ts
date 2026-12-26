@@ -425,6 +425,7 @@ export default {
     "fusen-zakura": "Fleur de cerisier à lignes flottantes",
     "chu-kage-karahana": "Fleur d’arabesque en contour moyen",
     "chu-kage-sakura": "Fleur de cerisier en contour moyen",
+    "ura-zakura": "Revers d’une fleur de cerisier",
     "chu-kage-ura-sakura": "Revers d’une fleur de cerisier en contour moyen",
     "edo-sakura": "Fleur de cerisier d’Edo",
     "hashiki-sakura": "Fleur de cerisier à feuilles dessous",
