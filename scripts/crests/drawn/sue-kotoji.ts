@@ -1,6 +1,6 @@
 // 据え琴柱: the curved foot and three tips of a koto bridge. Measured from frame 36 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, toPath } from "../../construct/compass.ts";
+import { carve, reversedRun, toPath } from "../../construct/compass.ts";
 import { C0,R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
 import { solid } from "./solid-parts.ts";
@@ -17,6 +17,7 @@ export function sueKotojiBuild(c: Builder): void {
   const back = carve([bar],[...front,...line([[-14,10,1],[-8,24],[3,29],[21,24],[34,11],[42,-2,1]],4.6),...line([[54,-3,1],[52,26],[36,46,1]],4.6)]);
   const pieces = stacked([{ink:back}, {ink:front},solid(left)],2.4);
   c.group(()=>{
-    for(const part of pieces) c.fill("koto-bridge",toPath(part,{k:1}),"evenodd");
+    for(const part of pieces.slice(0,-1)) c.fill("koto-bridge",toPath(part.map(reversedRun),{k:1}),"evenodd");
+    c.fill("koto-bridge",toPath([left],{k:1}),"evenodd");
   });
 }
