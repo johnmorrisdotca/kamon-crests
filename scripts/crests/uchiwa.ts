@@ -196,7 +196,7 @@ export const takanohaUchiwaMisuji = defineCrest({
   families: [],
   aliases: [],
   source: { ...MEIJI_MONCHO, frame: 30, place: { en: "left page, second row, fourth column from the right: 鷹羽うちは", ja: "左頁、二段目、右から四列目「鷹羽うちは」" }, read: "2026-12-26", measured: true },
-  measured: "The 1891 cell has three parallel lines at each bar on the middle feather, and two edges to the shaft. The 1892 fan (frame 26) has one line per bar. The handle follows that fan with a longer foot. One upright feather and five mirrored pairs have round tips of radii 13 to 18. The three groups on the middle feather are evenly spaced. The side groups are shortened by the feathers in front.",
+  measured: "The 1891 cell has three parallel lines at each bar on the middle feather, and two edges to the shaft. The 1892 fan (frame 26) has one line per bar. The handle follows that fan with a longer foot. One upright feather and five mirrored pairs have round tips of radii 13 to 18. The three groups on the middle feather are evenly spaced. Each feather leaves 1.8 units of white around its full outline. The lowest shafts run under the next pair, with three bars visible below each shaft.",
   construction: {
     en: "Eleven rounded feathers spread from a short handle with two scrolls. Each feather has a white shaft and sloping bars in groups of three. Three groups show on the upright feather.",
     ja: "二つの巻きのある短い柄から先の丸い羽を十一枚広げます。各羽に白い軸を入れ、斜めの筋を三本ずつ並べます。中央の羽には三組の筋が見えます。",
