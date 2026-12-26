@@ -18,6 +18,7 @@ All notable changes to this project are written here. The format follows
 - **六つ釜敷 (`mutsu-kamashiki`).** Six rings, each crossing its neighbours, woven with a seventh round the middle. Measured from frame 22 of the 1891 crest book. となりと交わる六つの輪に、真ん中の輪を通して組んだ紋です。1891年の紋帳の22コマの図から寸法を取りました。
 - **丸に割り金輪 (`maru-ni-wari-kanawa`).** Two half rings crossing back to back inside a ring. Measured from frame 18 of the 1891 crest book. 輪の中で、半分の輪を二つ、背中合わせに交わらせた紋です。1891年の紋帳の18コマの図から寸法を取りました。
 - **三つ追いかけ茄子 (`mitsu-oikake-nasu`).** Three plump eggplants chasing each other round a disc. Measured from frame 29 of the 1891 crest book. 太った茄子が三つ、丸い形の中で追いかけ合う紋です。1891年の紋帳の29コマの図から寸法を取りました。
+- **茄子唐桐 (`nasu-to-giri`).** Three veined leaves under a stem with a flower, two buds and tendrils. Measured from frame 29 of the 1891 crest book. 三枚の葉の上に、花とつぼみとつるのある茎を立てた紋です。1891年の紋帳の29コマの図から寸法を取りました。
 
 ### Changed
 

@@ -541,6 +541,7 @@ export default {
     "maru-ni-ha-tsuki-nasu": "원 안의 잎 달린 가지 열매",
     "mitsu-yose-tsuru-nasu": "모은 덩굴 가지 열매 셋",
     "mitsu-oikake-nasu": "서로 뒤쫓는 가지 열매 셋",
+    "nasu-to-giri": "당오동 모양의 가지",
     "nadeshiko": "술패랭이꽃",
     "edo-nadeshiko": "에도 술패랭이꽃",
     "nadeshiko-no-maru": "술패랭이꽃의 원형",

@@ -1,6 +1,7 @@
 // Eggplants (nasubi), measured from the labelled cells in the 1892 crest book.
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { mitsuOikakeNasuBuild } from "./drawn/mitsu-oikake-nasu.ts";
+import { nasuToGiriBuild } from "./drawn/nasu-to-giri.ts";
 import { maruNiHaTsukiNasubiBuild, mitsuYoseTsuruNasubiBuild } from "./drawn/nasubi.ts";
 import { defineCrest } from "./util.ts";
 
@@ -64,4 +65,22 @@ export const mitsuOikakeNasu = defineCrest({
     ja: "太った茄子を三つ、三分の一回転ずつ回して、丸い形の中で追いかけ合うように並べます。外側の辺は円に沿います。内側の辺は、実のところでふくらみ、へたと茎のところで外へ寄って、次の茄子の丸い端でとがります。へたの境は白いぎざぎざの線で表し、真ん中は空けておきます。",
   },
   build: mitsuOikakeNasuBuild,
+});
+
+export const nasuToGiri = defineCrest({
+  id: "nasu-to-giri",
+  name: { en: "Eggplant as a Chinese paulownia", ja: "茄子唐桐" },
+  reading: "なすとうぎり",
+  romaji: "nasu tōgiri",
+  frame: "none",
+  motifs: [{ motif: "eggplant", count: 3, arrangement: "upright" }],
+  families: [],
+  aliases: ["茄子とうきり"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "right page, second row, second column from the right: 茄子とうきり", ja: "右頁、二段目、右から二列目「茄子とうきり」" }, read: "2026-12-26", measured: true },
+  measured: "In units of 1.6 print pixels: the front leaf is 83 wide and 94 high, the side leaves reach 98 out and stand a little lower on the right in print (up to 9 at the corner). Each half of the leaves and their veins is the mean of the two printed sides, with every vein's count of branches kept. The stem, the flower, the two buds and the tendrils are not alike on the two sides and are drawn each from its own place; the flower stands 3 further from the stem, so that ground shows between them. The veins stop short of the front leaf's tip. Three small specks at the ends of the tendrils are left out.",
+  construction: {
+    en: "Three broad leaves with white veins stand like the leaves of a paulownia, the middle one in front. Over them rises one stem with a forked tip. A five-pointed flower and two buds grow from it, and a tendril curls up from each side leaf.",
+    ja: "葉脈を白く抜いた広い葉を三枚、桐の葉のように並べ、真ん中の葉を手前に置きます。その上に、先が二つに分かれた茎を一本立てます。茎には星の形の花を一つとつぼみを二つつけ、左右の葉からはつるを一本ずつ巻き上げます。",
+  },
+  build: nasuToGiriBuild,
 });

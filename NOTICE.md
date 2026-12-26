@@ -1149,6 +1149,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 六つ釜敷 (`mutsu-kamashiki`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), right page, first row, third column from the right (六ツかましき). Read 2026-12-26. / 2026年12月26日に22コマ右頁、一段目、右から三列目「六ツかましき」を確認しました。
 - 丸に割り金輪 (`maru-ni-wari-kanawa`) was measured from [frame 18](https://dl.ndl.go.jp/pid/780551/1/18), left page, first row, third column from the right (丸ニわり金わ). Read 2026-12-26. / 2026年12月26日に18コマ左頁、一段目、右から三列目「丸ニわり金わ」を確認しました。
 - 三つ追いかけ茄子 (`mitsu-oikake-nasu`) was measured from [frame 29](https://dl.ndl.go.jp/pid/780551/1/29), right page, first row, second column from the right (三ツおひかけなすび). Read 2026-12-26. / 2026年12月26日に29コマ右頁、一段目、右から二列目「三ツおひかけなすび」を確認しました。
+- 茄子唐桐 (`nasu-to-giri`) was measured from [frame 29](https://dl.ndl.go.jp/pid/780551/1/29), right page, second row, second column from the right (茄子とうきり). Read 2026-12-26. / 2026年12月26日に29コマ右頁、二段目、右から二列目「茄子とうきり」を確認しました。
 
 ## Names, readings and houses
 
