@@ -153,10 +153,10 @@ export const hitotsuHamaguri = defineCrest({
   families: [],
   aliases: ["一ツはまぐり"],
   source: { ...MEIJI_MONCHO, frame: 8, place: { en: "left page, second row, second column from the right: 一ツはまぐり", ja: "左頁、二段目、右から二列目「一ツはまぐり」" }, read: "2026-12-26", measured: true },
-  measured: "The shell is about 312 pixels wide and 221 high. Its curved seam rises from the left end to the top. Five rows of dashes descend across the larger valve, with roughly 13 to 18 marks in a row. The dashes are spaced evenly within each row and made wider towards the foot. The stippling on the left is set in two rows, and the short strokes on the seam and upper right are given equal spacing.",
+  measured: "The shell is about 312 pixels wide and 221 high. The seam, its short hatching, the dashes and the upper arcs all use a width of 1.8 units. The faint dots and joined marks in the print make the counts approximate. The stippling on the left is set in two rows of twelve, with ten short strokes along the seam. The five rows of dashes have 13, 17, 17, 16 and 14 marks. Their spacing is regular within each row and their length increases towards the foot.",
   construction: {
-    en: "A clam with a curved seam from its left edge to the top. Two rows of dots follow the smaller valve and short marks fringe the seam. Five rows of white dashes spread across the larger valve, with short curved lines at the top right.",
-    ja: "蛤を一つ描き、左端から上まで弧を引いて殻を分けます。小さい殻に点を二列並べ、殻の境に短い筋を添えます。大きい殻には白い短い筋を五列に広げ、右上に短い弧を入れます。",
+    en: "A curved seam runs from the left edge of the clam to the top. Two rows of dots follow the smaller valve, and short marks fringe the seam. Five rows of white dashes spread across the larger valve. The dashes grow longer towards the foot. Two groups of three short curves sit at the upper right.",
+    ja: "蛤の左端から上まで弧を引いて殻を分けます。小さい殻に点を二列並べ、殻の境に短い筋を添えます。大きい殻には白い短い筋を五列に広げ、下に行くほど長くします。右上には短い弧を三本ずつ二組入れます。",
   },
   build: hitotsuHamaguriBuild,
 });
