@@ -35,6 +35,7 @@ All notable changes to this project are written here. The format follows
 - **霞に帆 (`kasumi-ni-ho`).** A sail with a round mark above thirteen lines of mist. Measured from frame 11 of the 1891 crest book. 丸い印のある帆を十三本の霞の筋の上に立てた紋です。1891年の紋帳の11コマの図から寸法を取りました。
 - **浮線帆 (`fusen-ho`).** A sail with a pointed arch above it and curved bands to either side. Measured from frame 11 of the 1891 crest book. 帆の上に先のとがった弧を置き、左右に曲がった帯を添えた紋です。1891年の紋帳の11コマの図から寸法を取りました。
 - **二つ入れ違い亀 (`futatsu-irechigai-game`).** Two long-tailed turtles passing each other in a circle. Measured from frame 23 of the 1891 crest book. 蓑毛の長い亀が二匹、円の中ですれ違う紋です。1891年の紋帳の23コマの図から寸法を取りました。
+- **登り亀の丸（二本角） (`nobori-kame-no-maru-nihon-zuno`).** A climbing turtle with two horns, open jaws and five plates down the middle of its shell. Measured from frame 23 of the 1891 crest book. 角を二本持ち、口を開けた亀が登る紋です。甲の中央に甲板が五枚並びます。1891年の紋帳の23コマの図から寸法を取りました。
 - **据え琴柱 (`sue-kotoji`).** A broad koto bridge with three curved tips and two openings. Measured from frame 36 of the 1891 crest book. 曲がった先を三つ持ち、二つのすき間がある幅広い琴柱の紋です。1891年の紋帳の36コマの図から寸法を取りました。
 - **石持ち州浜 (`kokumochi-suhama`).** A white sandbar tray of three round lobes on a black disc. Measured from frame 45 of the 1891 crest book. 黒い円の中に三つの丸いふくらみのある州浜を白く抜いた紋です。1891年の紋帳の45コマの図から寸法を取りました。
 - **三つ割り鉄線 (`mitsuwari-tessen`).** Three pointed petals and nine curls in a disc. Measured from frame 36 of the 1891 crest book. 丸い形に先のとがった花びら三枚と九つの巻き目を入れた紋です。1891年の紋帳の36コマの図から寸法を取りました。

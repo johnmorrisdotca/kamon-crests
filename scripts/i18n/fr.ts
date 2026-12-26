@@ -1511,6 +1511,7 @@ export default {
     "kasumi-ni-ho": "Voile au-dessus de la brume",
     "fusen-ho": "Voile à lignes flottantes",
     "futatsu-irechigai-game": "Deux tortues qui se croisent",
+    "nobori-kame-no-maru-nihon-zuno": "Tortue montante à deux cornes en rond",
     "sue-kotoji": "Chevalet de koto posé",
     "kokumochi-suhama": "Plateau en banc de sable sur disque noir",
     "mitsuwari-tessen": "Clématite en trois parties",

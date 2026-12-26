@@ -1511,6 +1511,7 @@ export default {
     "kasumi-ni-ho": "안개 위의 돛",
     "fusen-ho": "부선(浮線) 돛",
     "futatsu-irechigai-game": "엇갈려 지나가는 거북 둘",
+    "nobori-kame-no-maru-nihon-zuno": "뿔 두 개가 달린 올라가는 거북 원",
     "sue-kotoji": "세운 고토 안족",
     "kokumochi-suhama": "검은 원 위의 스하마",
     "mitsuwari-tessen": "삼등분한 클레마티스",
