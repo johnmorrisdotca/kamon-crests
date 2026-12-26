@@ -6,7 +6,7 @@ export const dansenChobanSukashi = defineCrest({
   id: "dansen-choban-sukashi",
   name: { en: "Fan-shaped gong plate with a single opening", ja: "団扇打板の透かし" },
   reading: "だんせんちょうばんのすかし",
-  romaji: "dansen choban sukashi",
+  romaji: "dansen chōban no sukashi",
   frame: "none",
   motifs: [{ motif: "gong-plate", count: 1, arrangement: "single" }],
   families: [],
