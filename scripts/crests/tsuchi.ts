@@ -131,7 +131,7 @@ export const hitotsuTsuchi = defineCrest({
   families: [],
   aliases: ["一ツつち"],
   source: { ...MEIJI_MONCHO, frame: 27, place: { en: "left page, second row, fourth column from the right: 一ツつち", ja: "左頁、二段目、右から四列目「一ツつち」" }, read: "2026-12-26", measured: true },
-  measured: "The head is about 314 pixels across and 265 high. The face is 121 wide, with three rings nestling against its upper edge. At radius 96 the face extends about 74 from the left and the rings are struck at radii 12, 27 and 40 before scaling to the page. The rings are made round, and clipped by the face. The two projecting pieces are centred with their corners levelled. The side is plain.",
+  measured: "The head is about 314 pixels across and 265 high. The face is 121 wide, with three rings nestling against its upper edge. At radius 96 the face extends about 74 from the left. The small oval is about 22 wide and 27 high. Two arcs of radius 14, with centres 6 apart before scaling by 0.9, make its sides. The two lower rings use radii 28 and 42 at the same scale. All three have a white line 2.4 wide before scaling and stop at the face. The two projecting pieces are centred with their corners levelled. The side is plain.",
   construction: {
     en: "A single mallet head is seen from the side. Its left end is marked off by a curved line, with three rings of wood nested at the top. A short, flat piece projects above the head and another below it.",
     ja: "槌の頭を一つ、横から見た形です。左の木口を弧で分け、その上に年輪を三つ重ねます。頭の上下に短く平たい部分が一つずつ突き出ます。",
