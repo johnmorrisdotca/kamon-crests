@@ -1113,6 +1113,7 @@ export default {
     "kanawa-fundo": "Pesas de balanza de anillo metálico",
     "maru-ni-fundo": "Pesa de balanza en un círculo",
     "kokumochi-mitsu-fundo": "Tres pesas de balanza sobre disco negro",
+    "kokumochi-mitsu-fundo-ryokake": "Tres pesas de balanza con muescas sobre disco negro",
     "ippon-hei": "Una vara ritual gohei",
     "kawari-ippon-hei": "Vara gohei única, variante",
     "futatsu-heishi": "Dos botellas de sake",

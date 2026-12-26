@@ -25,6 +25,7 @@ All notable changes to this project are written here. The format follows
 - **太輪に瓶子 (`futowa-ni-heishi`).** A small gourd-shaped sake bottle with a paper cap, in a very broad ring. Measured from frame 11 of the 1891 crest book. とても太い輪の中に、紙をかぶせたくびれのある瓶子を置いた紋です。1891年の紋帳の11コマの図から寸法を取りました。
 - **一つ瓶子 (`hitotsu-heishi`).** One sake bottle under a cap of folded cloth, a tassel hanging on each side. Measured from frame 11 of the 1891 crest book. 布をかぶせて紐で結んだ瓶子を一つ立て、左右に房を下げた紋です。1891年の紋帳の11コマの図から寸法を取りました。
 - **月形分銅 (`tsukigata-fundo`).** A round scale weight with a white crescent on either side. Measured from frame 35 of the 1891 crest book. 丸い分銅の左右を三日月形に白く抜いた紋です。1891年の紋帳の35コマの図から寸法を取りました。
+- **石持ち三つ分銅（両欠け） (`kokumochi-mitsu-fundo-ryokake`).** Three white scale weights, each with two round notches, on a black disc. Measured from frame 35 of the 1891 crest book. 黒い円に、左右を丸く欠き取った白い分銅を三つ置いた紋です。1891年の紋帳の35コマの図から寸法を取りました。
 
 ### Changed
 

@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { kokumochiMitsuFundoRyokakeBuild } from "./drawn/kokumochi-mitsu-fundo-ryokake.ts";
 import { tsukigataFundoBuild } from "./drawn/tsukigata-fundo.ts";
 import { chukageFundoBuild, hanaFundoBuild, kokumochiMitsuFundoBuild, maruNiHanaFundoBuild } from "./drawn/fundo.ts";
 import { kasaneMitsuFundoBuild } from "./drawn/kasane-mitsu-fundo.ts";
@@ -110,4 +111,22 @@ export const tsukigataFundo = defineCrest({
     ja: "丸い分銅の左右に、三日月形の白い抜きを一つずつ入れます。二つの三日月は中心のほうへふくらみ、左右の縁には丸い黒い部分が残ります。",
   },
   build: tsukigataFundoBuild,
+});
+
+export const kokumochiMitsuFundoRyokake = defineCrest({
+  id: "kokumochi-mitsu-fundo-ryokake",
+  name: { en: "Three notched scale weights on a black disc", ja: "石持ち三つ分銅（両欠け）" },
+  reading: "こくもちみつふんどうりょうかけ",
+  romaji: "kokumochi mitsu fundo ryokake",
+  frame: "none",
+  motifs: [{ motif: "weight", count: 3, arrangement: "triangle" }],
+  families: [],
+  aliases: ["石持三ツふん銅"],
+  source: { ...MEIJI_MONCHO, frame: 35, place: { en: "left page, first row, fourth column from the right: 石持三ツふん銅", ja: "左頁、一段目、右から四列目「石持三ツふん銅」" }, read: "2026-12-26", measured: true },
+  measured: "With the disc at radius 96, the three weights measure 39 to 42 in radius and stand about 49 to 54 from the middle. Their six round notches measure about 12 to 16 in radius. The weights are equal at 41, set 51 out a third of a turn apart, one upright. Each pair of notches takes the plain scale weight's proportions (frame 32 of the 1892 book), radius 14 at 28 either side. The three openings are white and the notches are part of the black disc.",
+  construction: {
+    en: "Three white scale weights on a black disc, one above two. Each has a round notch on each side. The lower two turn so that a notch of each faces the other.",
+    ja: "黒い円の中に白い分銅を上に一つ、下に二つ置きます。どの分銅も左右を丸く欠き取ります。下の二つは、片方の欠けが互いに向き合うように回します。",
+  },
+  build: kokumochiMitsuFundoRyokakeBuild,
 });

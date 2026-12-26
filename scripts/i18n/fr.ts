@@ -1113,6 +1113,7 @@ export default {
     "kanawa-fundo": "Poids de balance à anneaux métalliques",
     "maru-ni-fundo": "Poids de balance dans un cercle",
     "kokumochi-mitsu-fundo": "Trois poids de balance sur disque noir",
+    "kokumochi-mitsu-fundo-ryokake": "Trois poids de balance échancrés sur disque noir",
     "ippon-hei": "Un bâton rituel gohei",
     "kawari-ippon-hei": "Un bâton rituel gohei, variante",
     "futatsu-heishi": "Deux flacons de saké",

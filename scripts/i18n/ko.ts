@@ -1113,6 +1113,7 @@ export default {
     "kanawa-fundo": "쇠고리 저울추",
     "maru-ni-fundo": "원 안의 저울추",
     "kokumochi-mitsu-fundo": "검은 원 위의 저울추 셋",
+    "kokumochi-mitsu-fundo-ryokake": "검은 원 위의 양쪽이 파인 저울추 셋",
     "ippon-hei": "고헤이 하나",
     "kawari-ippon-hei": "변형 외고헤이",
     "futatsu-heishi": "술병 둘",

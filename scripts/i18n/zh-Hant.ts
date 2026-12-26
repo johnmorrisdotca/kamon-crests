@@ -1113,6 +1113,7 @@ export default {
     "kanawa-fundo": "金環分銅",
     "maru-ni-fundo": "圓框內的砝碼",
     "kokumochi-mitsu-fundo": "黑圓底上的三個砝碼",
+    "kokumochi-mitsu-fundo-ryokake": "黑圓底上的三個雙缺口砝碼",
     "ippon-hei": "一根御幣",
     "kawari-ippon-hei": "變體單支御幣",
     "futatsu-heishi": "兩個酒瓶",

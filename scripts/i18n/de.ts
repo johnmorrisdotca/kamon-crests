@@ -1113,6 +1113,7 @@ export default {
     "kanawa-fundo": "Waagengewichte mit Metallringen",
     "maru-ni-fundo": "Waagengewicht im Kreis",
     "kokumochi-mitsu-fundo": "Drei Waagengewichte auf schwarzer Scheibe",
+    "kokumochi-mitsu-fundo-ryokake": "Drei eingekerbte Waagengewichte auf schwarzer Scheibe",
     "ippon-hei": "Ein Gohei-Ritualstab",
     "kawari-ippon-hei": "Einzelner Gohei-Stab als Variante",
     "futatsu-heishi": "Zwei Sakeflaschen",
