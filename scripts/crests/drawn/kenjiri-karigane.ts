@@ -2,6 +2,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { bowedArc, carve, disc, mirrored, reversedRun, seg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const breast: V = [0, 25];
 const tip: V = [95, 15];
@@ -21,6 +22,6 @@ export const kenjiriKariganeBuild = (c: Builder): void => {
   const inner = bowedArc([0, 23], [95, 13], 22);
   const half = [wing, seg(tip, [95, 13]), ...reversedRun([inner])];
   const collar = [...half, ...reversedRun(half.map(mirrored))];
-  const bird = carve([spread, head], [disc([-2, 51], 5.5), collar]);
+  const bird = carve([spread, head], [disc([-2, 51], 5.5), collar]).map(clockwiseOutline);
   c.fill("goose", toPath(bird, { k: 1 }), "evenodd");
 };
