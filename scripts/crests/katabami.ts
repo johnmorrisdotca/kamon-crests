@@ -169,8 +169,8 @@ export const mitsuKenKatabami = defineCrest({
   motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }, { motif: "sword", count: 3, arrangement: "radial" }],
   families: [],
   aliases: [],
-  source: { ...MEIJI_MONCHO, frame: 17, place: { en: "left page, first row, fourth column from the right: 三ツ剣かたばミ", ja: "左頁、一段目、右から四列目「三ツ剣かたばミ」" }, read: "2026-12-26", measured: true },
-  measured: "The outer circle is 96 in radius. Each leaf has two lobes of radius 28.5 and a round base of radius 20. The three bases and the three sword points meet the printed rim. The drawing gives them a narrow white separation and a fine enclosing line. The three leaves and the three blades turn in equal thirds. The small central opening is left white.",
+  source: { ...MEIJI_MONCHO, frame: 17, place: { en: "left page, first row, fourth column from the right: 三ツ剣〔?〕かたばミ", ja: "左頁、一段目、右から四列目「三ツ剣〔?〕かたばミ」" }, read: "2026-12-26", measured: true },
+  measured: "The outer circle is 96 in radius. Each leaf has two lobes of radius 28.5 and a round base of radius 20. The sword shoulders stop 2 units from the lobes. The three bases and the three sword points meet the printed rim. The drawing gives them a narrow white separation and a fine enclosing line. The three leaves and the three blades turn in equal thirds. The small central opening is left white. The mark below 剣 is unclear.",
   construction: {
     en: "Three heart-shaped leaves face inward from the rim. A half-circle and a white sepal sit at the base of each. Three swords point out between them.",
     ja: "輪の縁から三枚のハート形の葉を内側に向けます。各葉の根元に半円と白いがくを置き、葉の間から三本の剣先を外側に向けます。",

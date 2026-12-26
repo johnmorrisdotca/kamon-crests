@@ -1,6 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
-import { arcTo, bowedArc, carve, circleCircle, disc, mirrored, nearest, reversedRun, rotated, seg, shortArc, toPath, type Region, type V } from "../../construct/compass.ts";
-import { C0 } from "../../construct/geo.ts";
+import { arcTo, bowedArc, carve, circleCircle, disc, lineCircle, mirrored, nearest, reversedRun, seg, shortArc, toPath, type Region, type V } from "../../construct/compass.ts";
+import { C0, turn } from "../../construct/geo.ts";
 
 const origin: V = [0, 0];
 const turns = [0, 120, 240];
@@ -28,14 +28,18 @@ export const mitsuKenKatabamiBuild = (c: Builder): void => {
     shortArc({ c: origin, r: 91.5 }, [-heart[0], heart[1]], heart),
     arcTo({ c: [0, 96], r: 20 }, heart, [-heart[0], heart[1]], false),
   ];
+  // In the sword's frame the two neighbouring lobes sit 60° to either side.
+  const flank = turn([-lobe[0], lobe[1]], -60, origin);
+  const gap = 30.5;
+  const neck: V = [8, 62];
+  const end = nearest(lineCircle(neck, [lobe[0], neck[1]], flank, gap), neck);
+  const foot = nearest(circleCircle(flank, gap, [-flank[0], flank[1]], gap), neck);
   const right: Region = [
-    bowedArc([0, 91.5], [8, 65], 2), seg([8, 65], [24, 65]), seg([24, 65], [0, 38]),
+    bowedArc([0, 91.5], neck, 2), seg(neck, end), shortArc({ c: flank, r: gap }, end, foot),
   ];
-  const sword = [...right, ...reversedRun(right.map(mirrored))];
-  const clearance = [disc(lobe, 30.5), disc([-lobe[0], lobe[1]], 30.5)].flatMap((loop) => [-60, 60].map((angle) => loop.map((edge) => rotated(edge, angle * Math.PI / 180))));
-  const blade = carve([sword], clearance);
+  const blade = [...right, ...reversedRun(right.map(mirrored))];
   c.guideCircle(C0, 96);
   c.fill("wood-sorrel", toPath([rim, field], { k: 1 }), "evenodd");
   for (const turn of turns) c.fill("wood-sorrel", toPath([...head, cap], { k: 1, turn }), "evenodd");
-  for (const turn of turns) c.fill("sword", toPath(blade, { k: 1, turn: turn + 60 }));
+  for (const turn of turns) c.fill("sword", toPath([blade], { k: 1, turn: turn + 60 }));
 };
