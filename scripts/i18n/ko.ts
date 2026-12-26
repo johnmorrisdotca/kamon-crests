@@ -747,6 +747,7 @@ export default {
     "daizen-karigane": "다이젠 기러기",
     "kanawa-karigane": "고리를 엮은 기러기",
     "kumiawase-mitsu-karigane": "맞물린 기러기 셋",
+    "mitsu-karigane": "기러기 셋",
     "itsutsu-karigane": "기러기 다섯",
     "maru-ni-karigane": "원 안의 기러기",
     "maru-ni-musubi-karigane": "원 안의 매듭 기러기",

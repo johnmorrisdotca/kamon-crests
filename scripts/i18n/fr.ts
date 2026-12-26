@@ -747,6 +747,7 @@ export default {
     "daizen-karigane": "Oies sauvages des Daizen",
     "kanawa-karigane": "Oies sauvages entrelacées",
     "kumiawase-mitsu-karigane": "Trois oies sauvages assemblées",
+    "mitsu-karigane": "Trois oies sauvages",
     "itsutsu-karigane": "Cinq oies sauvages",
     "maru-ni-karigane": "Oie sauvage dans un cercle",
     "maru-ni-musubi-karigane": "Oie sauvage nouée dans un cercle",

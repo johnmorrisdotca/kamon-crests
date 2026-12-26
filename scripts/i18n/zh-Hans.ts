@@ -747,6 +747,7 @@ export default {
     "daizen-karigane": "大膳雁",
     "kanawa-karigane": "环扣的雁",
     "kumiawase-mitsu-karigane": "三只相扣的雁",
+    "mitsu-karigane": "三只雁",
     "itsutsu-karigane": "五只雁",
     "maru-ni-karigane": "圆框内的雁",
     "maru-ni-musubi-karigane": "圆框内打结的雁",

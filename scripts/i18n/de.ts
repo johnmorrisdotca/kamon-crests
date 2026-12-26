@@ -747,6 +747,7 @@ export default {
     "daizen-karigane": "Daizen-Wildgänse",
     "kanawa-karigane": "Verflochtene Wildgänse",
     "kumiawase-mitsu-karigane": "Drei verbundene Wildgänse",
+    "mitsu-karigane": "Drei Wildgänse",
     "itsutsu-karigane": "Fünf Wildgänse",
     "maru-ni-karigane": "Wildgans im Kreis",
     "maru-ni-musubi-karigane": "Geknotete Wildgans im Kreis",

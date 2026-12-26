@@ -71,6 +71,7 @@ All notable changes to this project are written here. The format follows
 - **丸に五つ鷹の羽 (`maru-ni-itsutsu-takanoha`).** Five short hawk feathers fan out from a dotted centre inside a ring. Measured from frame 25 of the 1891 crest book. 白い点のある丸い中心から鷹の羽を五枚広げ、輪で囲んだ紋です。1891年の紋帳の25コマの図から寸法を取りました。
 - **雁金菱 (`karigane-bishi`).** Two wild geese look in opposite directions, their wings forming a lozenge. Measured from frame 21 of the 1891 crest book. 反対を向いた二羽の雁金の翼で菱形を作る紋です。1891年の紋帳の21コマの図から寸法を取りました。
 - **剣尻雁金 (`kenjiri-karigane`).** A wild goose spreads its wings over a short tail shaped like a sword tip. Measured from frame 21 of the 1891 crest book. 翼を広げた雁金の尾を剣先の形にした紋です。1891年の紋帳の21コマの図から寸法を取りました。
+- **三つ雁金 (`mitsu-karigane`).** Three wild geese form a rounded triangle with their heads outside and their wings overlapping in the middle. Measured from frame 21 of the 1891 crest book. 三羽の雁金が頭を外側に出し、中央で翼を重ねて丸みのある三角形を作る紋です。1891年の紋帳の21コマの図から寸法を取りました。
 
 ### Changed
 

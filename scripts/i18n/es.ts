@@ -747,6 +747,7 @@ export default {
     "daizen-karigane": "Gansos salvajes de los Daizen",
     "kanawa-karigane": "Gansos salvajes entrelazados",
     "kumiawase-mitsu-karigane": "Tres gansos salvajes unidos",
+    "mitsu-karigane": "Tres gansos salvajes",
     "itsutsu-karigane": "Cinco gansos salvajes",
     "maru-ni-karigane": "Ganso salvaje en un círculo",
     "maru-ni-musubi-karigane": "Ganso salvaje anudado en un círculo",

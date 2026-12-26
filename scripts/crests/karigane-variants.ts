@@ -1,3 +1,4 @@
+import { mitsuKariganeBuild } from "./drawn/mitsu-karigane.ts";
 import { kenjiriKariganeBuild } from "./drawn/kenjiri-karigane.ts";
 import { kariganeBishiBuild } from "./drawn/karigane-bishi.ts";
 import { hosowaNiNiwaKariganeBuild } from "./drawn/hosowa-ni-niwa-karigane.ts";
@@ -157,4 +158,22 @@ export const kenjiriKarigane = defineCrest({
     ja: "雁金が左右に翼を広げます。丸い目が一つあり、短いくちばしは左を向きます。翼の下で胴が細くなり、左右に広がって剣先のような一つのとがった尾で終わります。",
   },
   build: kenjiriKariganeBuild,
+});
+
+export const mitsuKarigane = defineCrest({
+  id: "mitsu-karigane",
+  name: { en: "Three wild geese", ja: "三つ雁金" },
+  reading: "みつかりがね",
+  romaji: "mitsu karigane",
+  frame: "none",
+  motifs: [{ motif: "goose", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツ厂金"],
+  source: { ...MEIJI_MONCHO, frame: 21, place: { en: "left page, first row, second column from the right: 三ツ厂金", ja: "左頁、一段目、右から二列目「三ツ厂金」" }, read: "2026-12-26", measured: true },
+  measured: "The three heads stand about 145 to 165 pixels from the middle and the wing tips about 130 to 141. They are set at exact thirds, the heads reaching 96 and the wing tips 89. The upper edges bow 16 above their chords and the arcs of the three overlaps bow 13.5 either side. Each head has one ringed eye with a pupil and a short beak divided by a white line. The wings, including the three almond-shaped overlaps in the middle, are ink with the edges between them left white.",
+  construction: {
+    en: "Three wild geese spread their wings in a rounded triangle. The heads face out, each with one ringed eye and a short beak. Three almond-shaped overlaps between the wings meet at the centre.",
+    ja: "三羽の雁金が翼を広げ、丸みのある三角形を作ります。頭は外側に出て、どれも輪のある目が一つと短いくちばしがあります。翼の重なりは三つの葉の形になり、中央で合わさります。",
+  },
+  build: mitsuKariganeBuild,
 });
