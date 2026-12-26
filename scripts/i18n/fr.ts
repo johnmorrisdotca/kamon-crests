@@ -1433,6 +1433,7 @@ export default {
     "maru-ni-wari-bishi": "Losange divisé dans un cercle",
     "itsutsu-bishi": "Cinq losanges",
     "itsutsu-ishi": "Cinq pierres",
+    "maru-ni-itsutsu-kaku-ishi": "Cinq pierres d’angle dans un cercle",
     "yotsu-ishi": "Quatre pierres",
     "maru-ni-itsutsu-ishi": "Cinq pierres dans un cercle",
     "tsunagi-bishi": "Losanges reliés",

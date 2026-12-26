@@ -1433,6 +1433,7 @@ export default {
     "maru-ni-wari-bishi": "Rombo dividido en un círculo",
     "itsutsu-bishi": "Cinco rombos",
     "itsutsu-ishi": "Cinco piedras",
+    "maru-ni-itsutsu-kaku-ishi": "Cinco piedras angulares en un círculo",
     "yotsu-ishi": "Cuatro piedras",
     "maru-ni-itsutsu-ishi": "Cinco piedras en un círculo",
     "tsunagi-bishi": "Rombos enlazados",
