@@ -14,7 +14,7 @@ const ring = (count: number, tip: number, notch: number, bow: number): Region =>
   return points.map((point,i)=>bowedArc(point,points[(i+1)%points.length],bow));
 };
 const cuts = [
-  ...line([[1,80,1],[3,68],[1,53],[2,39,1]],2.4),
+  ...line([[1,80,1],[3,68],[1,53],[2,40,1]],2.4),
   ...line([[2,59,1],[-4,48],[-7,39,1]],2.4),
 ];
 const marks = pair(line([[10,14,1],[6,7],[6,-7],[10,-14,1]],2.5));
