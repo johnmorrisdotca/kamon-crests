@@ -25,7 +25,6 @@ export function mamukiKakitsubataBuild(c: Builder): void {
   });
   const cuts = [...pair(veins), ...line([[0, 77, 1], [0, 29, 1]], 1.8)];
   const around = (part: Region): Region[] => [120, -120].map((a) => part.map((piece) => rotated(piece, a * DEG)));
-  const parts = stacked([solid(tip), solid(fold), solid(fall, cuts)], 1.8);
   const paper = [fall, fold].flatMap((part) => [part, ...around(part)]);
   const rear = stacked([solid(tip), ...paper.map((part) => solid(part))], 1.8)[0];
   const side = stacked([solid(fold), ...[fall, ...around(fall)].map((part) => solid(part))], 1.8)[0];
