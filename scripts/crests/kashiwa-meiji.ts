@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { mitsuwariTsuruGashiwaBuild } from "./drawn/mitsuwari-tsuru-gashiwa.ts";
 import { maruNiKenMitsuGashiwaBuild } from "./drawn/maru-ni-ken-mitsu-gashiwa.ts";
 import { gotokuGashiwaBuild } from "./drawn/gotoku-gashiwa.ts";
 import { kashiwaBishiBuild } from "./drawn/kashiwa-bishi.ts";
@@ -56,4 +57,22 @@ export const maruNiKenMitsuGashiwa = defineCrest({
     ja: "中輪の中で、三枚の柏の葉を小さな円に寄せます。葉と葉の間に剣を一本ずつ置き、両肩を広げて先を輪のほうへ向けます。",
   },
   build: maruNiKenMitsuGashiwaBuild,
+});
+
+export const mitsuwariTsuruGashiwa = defineCrest({
+  id: "mitsuwari-tsuru-gashiwa",
+  name: { en: "Three-part vine oak", ja: "三つ割り蔓柏" },
+  reading: "みつわりつるがしわ",
+  romaji: "mitsuwari tsuru gashiwa",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツわりつる柏"],
+  source: { ...MEIJI_MONCHO, frame: 19, place: { en: "right page, second row, fifth column from the right: 三ツわりつる柏", ja: "右頁、二段目、右から五列目「三ツわりつる柏」" }, read: "2026-12-26", measured: true },
+  measured: "The disc is about 158 print pixels in radius. The three round bases span 60 to 72 pixels and the stems extend 108 to 119 pixels inwards from the rim. Their means set three equal groups, each mirrored on its stem. The adjacent tips meet with a shallow notch at the rim. The six leaf halves and the curled stems are ink. The small central speck is read as the compass mark and the middle is open.",
+  construction: {
+    en: "Three round bases on the rim carry an oak leaf on either side and a vine reaching inward. Each vine forks into two curls. The six leaves follow the circle, with four curved white veins apiece.",
+    ja: "円の縁に丸い根元を三つ置き、それぞれの左右に柏の葉を一枚ずつ、内側に蔓を一本伸ばします。蔓の先は二つに分かれて巻きます。六枚の葉は円に沿い、それぞれに弧を描く白い葉脈が四本あります。",
+  },
+  build: mitsuwariTsuruGashiwaBuild,
 });

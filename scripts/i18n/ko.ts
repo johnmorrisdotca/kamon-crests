@@ -273,6 +273,7 @@ export default {
     "maru-ni-demitsu-kashiwa": "원 안의 펼쳐진 떡갈나무 잎 셋",
     "musubi-gashiwa": "매듭 떡갈나무 잎",
     "tsuru-gashiwa": "덩굴 떡갈나무 잎",
+    "mitsuwari-tsuru-gashiwa": "세 갈래 덩굴 떡갈나무 잎",
     "gotoku-gashiwa": "삼발이 떡갈나무 잎",
     "tsuyo-itowa-tosa-gashiwa": "실 고리 안의 도사 떡갈나무 잎",
     "maru-ni-ichimai-gashiwa": "원 안의 떡갈나무 잎 하나",

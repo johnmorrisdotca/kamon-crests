@@ -273,6 +273,7 @@ export default {
     "maru-ni-demitsu-kashiwa": "圆框内外展的三片槲叶",
     "musubi-gashiwa": "打结的槲叶",
     "tsuru-gashiwa": "带蔓的槲叶",
+    "mitsuwari-tsuru-gashiwa": "三分带蔓槲叶",
     "gotoku-gashiwa": "三足架形槲叶",
     "tsuyo-itowa-tosa-gashiwa": "极细圈内的土佐槲叶",
     "maru-ni-ichimai-gashiwa": "圆框内的一片槲叶",
