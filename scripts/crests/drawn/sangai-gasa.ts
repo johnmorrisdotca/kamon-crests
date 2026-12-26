@@ -17,7 +17,7 @@ const across = line(crossing,5);
 const lowerEdge = pair(line([[66,0,1],[57,-6],[43,-11,1]],3.5));
 
 export function sangaiGasaBuild(c: Builder): void {
-  c.precision(3);
+  c.precision(4);
   c.guideCircle(C0,R);
   const cap = carve([brim,...carve([crown],[thickSeg([-40,8],[40,8],26)])],[]);
   const bottom = carve(
@@ -27,10 +27,10 @@ export function sangaiGasaBuild(c: Builder): void {
   const upper = carve([back,...cords],[brim]);
   c.group(() => {
     for (const y of [32,-18,-68]) {
-      const at: [number,number] = [0,y];
+      const at: [number,number] = [0,y*.9];
       const under = y === -68 ? bottom : upper;
-      c.fill("conical-hat",toPath(under,{k:1,at}),"evenodd");
-      c.fill("conical-hat",toPath(cap,{k:1,at}),"evenodd");
+      c.fill("conical-hat",toPath(under,{k:.9,at}),"evenodd");
+      c.fill("conical-hat",toPath(cap,{k:.9,at}),"evenodd");
     }
   });
 }
