@@ -666,6 +666,7 @@ const KIND_OF: Record<string, VariantKind> = {
 
 /** A frame variant's plain twin, where the parts name two crests: the left and the right manji, the 五三桐 and the 五七桐, the fan and the five-rib fan, and the plain and the Kaga plum bowl have the same parts. */
 const TWIN_OF: Record<string, string> = {
+  "maru-ni-itsutsu-ishi": "itsutsu-ishi",
   "hosowa-ni-hishi-yotsume": "hishi-yotsume",
   "mitsu-ogi": "mitsu-shiri-awase-ogi",
   "chuwa-ni-tama": "kokumochi-hoju",
