@@ -211,6 +211,7 @@ export default {
     "wari-omodaka": "Geteiltes Pfeilkraut",
     "komochiba-daki-omodaka": "Sich umarmendes Pfeilkraut mit jungem Blatt",
     "neji-omodaka": "Gedrehte Pfeilkräuter",
+    "mitsu-yose-omodaka": "Drei zusammengeführte Pfeilkrautblätter",
     "mitsuwari-omodaka": "Drei geteilte Pfeilkräuter",
     "mitsu-omodaka-no-maru": "Drei Pfeilkräuter im Kreis",
     "chuwa-ni-daki-omodaka": "Sich umarmendes Pfeilkraut im mittleren Ring",

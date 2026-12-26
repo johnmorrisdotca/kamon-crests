@@ -211,6 +211,7 @@ export default {
     "wari-omodaka": "갈라진 벗풀",
     "komochiba-daki-omodaka": "새끼 잎을 둔 감싸 안은 벗풀",
     "neji-omodaka": "비틀린 벗풀",
+    "mitsu-yose-omodaka": "모아 놓은 택사 잎 셋",
     "mitsuwari-omodaka": "삼등분한 벗풀",
     "mitsu-omodaka-no-maru": "벗풀 셋의 원형",
     "chuwa-ni-daki-omodaka": "중간 고리 안에 감싸 안은 벗풀",

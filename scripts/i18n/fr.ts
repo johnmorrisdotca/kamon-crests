@@ -211,6 +211,7 @@ export default {
     "wari-omodaka": "Sagittaire divisée",
     "komochiba-daki-omodaka": "Sagittaires enlacées avec une jeune feuille",
     "neji-omodaka": "Sagittaires torsadées",
+    "mitsu-yose-omodaka": "Trois feuilles de sagittaire réunies",
     "mitsuwari-omodaka": "Trois sagittaires divisées",
     "mitsu-omodaka-no-maru": "Trois sagittaires en rond",
     "chuwa-ni-daki-omodaka": "Sagittaires enlacées dans un anneau moyen",

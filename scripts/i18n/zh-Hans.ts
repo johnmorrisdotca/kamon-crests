@@ -211,6 +211,7 @@ export default {
     "wari-omodaka": "分割的泽泻",
     "komochiba-daki-omodaka": "带幼叶的相抱泽泻",
     "neji-omodaka": "扭转的泽泻",
+    "mitsu-yose-omodaka": "聚拢的三片泽泻叶",
     "mitsuwari-omodaka": "三等分的泽泻",
     "mitsu-omodaka-no-maru": "三片泽泻围成的圆",
     "chuwa-ni-daki-omodaka": "中圈内相抱的泽泻",
