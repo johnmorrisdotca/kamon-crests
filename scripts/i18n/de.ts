@@ -1503,6 +1503,7 @@ export default {
     "futamata-daikon": "Gegabelter Daikon",
     "ine-ho": "Reisähren",
     "sangai-gasa": "Drei übereinanderliegende Hüte",
+    "ran-bishi": "Orchideenraute",
   },
   families: {
     "hagoita": "Federballschläger",

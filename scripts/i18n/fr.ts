@@ -1503,6 +1503,7 @@ export default {
     "futamata-daikon": "Daikon fourchu",
     "ine-ho": "Épis de riz",
     "sangai-gasa": "Trois chapeaux superposés",
+    "ran-bishi": "Losange d’orchidées",
   },
   families: {
     "hagoita": "Raquette de volant",

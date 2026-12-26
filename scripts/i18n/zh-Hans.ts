@@ -1503,6 +1503,7 @@ export default {
     "futamata-daikon": "分叉的白萝卜",
     "ine-ho": "稻穗",
     "sangai-gasa": "三层斗笠",
+    "ran-bishi": "兰花菱形",
   },
   families: {
     "hagoita": "羽子板",

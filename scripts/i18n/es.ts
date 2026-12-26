@@ -1503,6 +1503,7 @@ export default {
     "futamata-daikon": "Daikon bifurcado",
     "ine-ho": "Espigas de arroz",
     "sangai-gasa": "Tres sombreros superpuestos",
+    "ran-bishi": "Rombo de orquídeas",
   },
   families: {
     "hagoita": "Pala de volante",

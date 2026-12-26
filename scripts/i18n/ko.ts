@@ -1503,6 +1503,7 @@ export default {
     "futamata-daikon": "두 갈래 무",
     "ine-ho": "벼 이삭",
     "sangai-gasa": "삼단 삿갓",
+    "ran-bishi": "난초 마름모",
   },
   families: {
     "hagoita": "하고이타",
