@@ -22,7 +22,7 @@ export const kikuUchiwaBuild = (c: Builder): void => {
   const handle = tab.map((p, i) => seg(p, tab[(i + 1) % tab.length]));
   const scroll = thickArc([13, -68], 5, 1.8, 160 * DEG, -112 * DEG);
   const hub = carve([disc([0, -57], 14), disc([14, -66], 11), disc([-14, -66], 11), handle], [scroll, scroll.map(mirrored)]);
-  const points: V[] = [[0, 94], [34, 85], [62, 59], [85, 21], [94, -18], [75, -66]];
+  const points: V[] = [[0, 94], [34, 85], [62, 59], [85, 21], [90, -17], [71, -60]];
   const radii = [17, 16, 15, 15, 14, 11];
   c.guideCircle(C0, 96);
   layerParts(c, () => {
