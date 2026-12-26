@@ -1501,7 +1501,7 @@ export default {
     "tachi-tachibana": "세운 다치바나",
     "midare-botan": "흐트러진 모란",
     "futamata-daikon": "두 갈래 무",
-    "ine-ho": "벼 이삭",
+    "ine-ho": "곡식 이삭 세 개",
     "sangai-gasa": "삼단 삿갓",
     "ran-bishi": "난초 마름모",
     "sugi-no-maru": "삼나무 원형",

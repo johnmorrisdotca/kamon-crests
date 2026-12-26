@@ -25,7 +25,7 @@ All notable changes to this project are written here. The format follows
 - **太輪に瓶子 (`futowa-ni-heishi`).** A small gourd-shaped sake bottle with a paper cap, in a very broad ring. Measured from frame 11 of the 1891 crest book. とても太い輪の中に、紙をかぶせたくびれのある瓶子を置いた紋です。1891年の紋帳の11コマの図から寸法を取りました。
 - **一つ瓶子 (`hitotsu-heishi`).** One sake bottle under a cap of folded cloth, a tassel hanging on each side. Measured from frame 11 of the 1891 crest book. 布をかぶせて紐で結んだ瓶子を一つ立て、左右に房を下げた紋です。1891年の紋帳の11コマの図から寸法を取りました。
 - **三つ割り玉 (`mitsuwari-tama`).** Three jewels with curved white lines sharing a disc, a three-sided space in the middle. Measured from frame 26 of the 1891 crest book. 弓形の白い線を入れた玉を三つ、丸い形の中に回して並べた紋です。1891年の紋帳の26コマの図から寸法を取りました。
-- **稲穂 (`ine-ho`).** Three ears of rice on a bent stalk with long sweeping leaves. Measured from frame 5 of the 1891 crest book. 曲がった茎に稲の穂を三本つけ、細長い葉を広げた紋です。1891年の紋帳の5コマの図から寸法を取りました。
+- **いあわ (`ine-ho`).** Three ears of grain on a bent stalk with six long leaves. Measured from frame 5 of the 1891 crest book. 曲がった茎に穂が三本つき、細長い葉が六枚広がる紋です。1891年の紋帳の5コマの図から寸法を取りました。
 - **三蓋笠 (`sangai-gasa`).** Three hats stacked one above another, with crossed cords below. Measured from frame 18 of the 1891 crest book. 笠を三つ重ね、下で紐を交差させた紋です。1891年の紋帳の18コマの図から寸法を取りました。
 - **蘭菱 (`ran-bishi`).** Two sprays of orchid leaves facing each other in a lozenge. Measured from frame 29 of the 1891 crest book. 菱の中で蘭の葉の房を二つ向かい合わせた紋です。1891年の紋帳の29コマの図から寸法を取りました。
 - **杉の丸 (`sugi-no-maru`).** A cedar with seven pointed tiers and a flaring trunk fills a circle. Measured from frame 44 of the 1891 crest book. 先のとがった七段の枝と広がる幹のある杉を円いっぱいに描いた紋です。1891年の紋帳の44コマの図から寸法を取りました。

@@ -1501,7 +1501,7 @@ export default {
     "tachi-tachibana": "Tachibana dressé",
     "midare-botan": "Pivoine échevelée",
     "futamata-daikon": "Daikon fourchu",
-    "ine-ho": "Épis de riz",
+    "ine-ho": "Épis de céréales",
     "sangai-gasa": "Trois chapeaux superposés",
     "ran-bishi": "Losange d’orchidées",
     "sugi-no-maru": "Cèdre du Japon en rond",

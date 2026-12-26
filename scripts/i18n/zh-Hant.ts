@@ -1501,7 +1501,7 @@ export default {
     "tachi-tachibana": "直立的橘",
     "midare-botan": "凌亂的牡丹",
     "futamata-daikon": "分叉的白蘿蔔",
-    "ine-ho": "稻穗",
+    "ine-ho": "三穗穀物",
     "sangai-gasa": "三層斗笠",
     "ran-bishi": "蘭花菱形",
     "sugi-no-maru": "圓形杉樹",
