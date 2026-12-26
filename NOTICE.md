@@ -1163,6 +1163,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 三つ板屋貝 (`mitsu-itayagai`) was measured from [frame 7](https://dl.ndl.go.jp/pid/780551/1/7), left page, first row, third column from the right (三ツいたら貝). Read 2026-12-26. / 2026年12月26日に7コマ左頁、一段目、右から三列目「三ツいたら貝」を確認しました。
 - 離れ三つ板屋貝 (`hanare-mitsu-itayagai`) was measured from [frame 7](https://dl.ndl.go.jp/pid/780551/1/7), left page, first row, fourth column from the right (はなれ三ツいたら貝). Read 2026-12-26. / 2026年12月26日に7コマ左頁、一段目、右から四列目「はなれ三ツいたら貝」を確認しました。
 - 一つ蛤 (`hitotsu-hamaguri`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), left page, second row, second column from the right (一ツはまぐり). Read 2026-12-26. / 2026年12月26日に8コマ左頁、二段目、右から二列目「一ツはまぐり」を確認しました。
+- 割り梶の葉 (`wari-kaji-no-ha`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), left page, first row, third column from the right (わりかぢのは). Read 2026-12-26. / 2026年12月26日に20コマ左頁、一段目、右から三列目「わりかぢのは」を確認しました。
 
 ## Names, readings and houses
 

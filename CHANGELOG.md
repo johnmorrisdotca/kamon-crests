@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **割り梶の葉 (`wari-kaji-no-ha`).** Two halves of a paper-mulberry leaf fill a circle. Measured from frame 20 of the 1891 crest book. 梶の葉を二つに分け、円の中に向かい合わせた紋です。1891年の紋帳の20コマの図から寸法を取りました。
 - **一つ蛤 (`hitotsu-hamaguri`).** One clam with five rows of white dashes. Measured from frame 8 of the 1891 crest book. 白い短い筋を五列に並べた蛤一つの紋です。1891年の紋帳の8コマの図から寸法を取りました。
 - **離れ三つ板屋貝 (`hanare-mitsu-itayagai`).** Three separate scallops open out from a small disc. Measured from frame 7 of the 1891 crest book. 小さな円のまわりに板屋貝を三つ離して並べた紋です。1891年の紋帳の7コマの図から寸法を取りました。
 - **三つ板屋貝 (`mitsu-itayagai`).** Three scallops with curved bands on their ribs form a roundel. Measured from frame 7 of the 1891 crest book. 筋に弧の帯を入れた板屋貝を三つ、丸く並べた紋です。1891年の紋帳の7コマの図から寸法を取りました。
