@@ -1101,6 +1101,8 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 (明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
 used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
+- 亀甲三つ銀杏 (`kikko-mitsu-icho`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780551/1/6), right page, first row, third column from the right (亀甲三ツいてふ). Read 2026-12-26. / 2026年12月26日に6コマ右頁、一段目、右から三列目「亀甲三ツいてふ」を確認しました。
+
 - 三つ廻り銀杏 (`mitsu-mawari-icho`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780551/1/6), right page, first row, second column from the right (三ツ廻りいてふ). Read 2026-12-26. / 2026年12月26日に6コマ右頁、一段目、右から二列目「三ツ廻りいてふ」を確認しました。
 
 - 四つ違い石 (`yotsu-chigai-ishi`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), right page, second row, third column from the right (四ツちがい石). Read 2026-12-24. / 2026年12月24日に8コマ右頁、二段目、右から三列目「四ツちがい石」を確認しました。

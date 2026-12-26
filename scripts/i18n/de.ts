@@ -144,6 +144,7 @@ export default {
     "mitsu-icho": "Drei Ginkgoblätter",
     "mitsu-mawari-icho": "Drei kreisende Ginkgoblätter",
     "rokkaku-icho": "Sechseckiges Ginkgoblatt",
+    "kikko-mitsu-icho": "Drei Ginkgoblätter in Schildpattform",
     "itsutsu-icho": "Fünf Ginkgoblätter",
     "itotsuki-itomaki": "Garnspule mit aufgewickeltem Faden",
     "rikyu-rindo": "Rikyū-Enzian",

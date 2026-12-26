@@ -144,6 +144,7 @@ export default {
     "mitsu-icho": "세 잎 은행",
     "mitsu-mawari-icho": "돌아가는 은행잎 셋",
     "rokkaku-icho": "육각 은행",
+    "kikko-mitsu-icho": "귀갑 모양의 은행잎 셋",
     "itsutsu-icho": "다섯 잎 은행",
     "itotsuki-itomaki": "실을 감은 실패",
     "rikyu-rindo": "리큐 용담",

@@ -144,6 +144,7 @@ export default {
     "mitsu-icho": "Trois feuilles de ginkgo",
     "mitsu-mawari-icho": "Trois feuilles de ginkgo tournantes",
     "rokkaku-icho": "Ginkgo hexagonal",
+    "kikko-mitsu-icho": "Trois feuilles de ginkgo en forme de carapace",
     "itsutsu-icho": "Cinq feuilles de ginkgo",
     "itotsuki-itomaki": "Bobine garnie de fil",
     "rikyu-rindo": "Gentiane de Rikyū",

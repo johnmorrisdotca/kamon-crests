@@ -144,6 +144,7 @@ export default {
     "mitsu-icho": "三片銀杏葉",
     "mitsu-mawari-icho": "三片環繞的銀杏葉",
     "rokkaku-icho": "六角形銀杏葉",
+    "kikko-mitsu-icho": "龜甲形的三片銀杏葉",
     "itsutsu-icho": "五片銀杏葉",
     "itotsuki-itomaki": "纏線的線軸",
     "rikyu-rindo": "利休龍膽",
