@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **丸に四つ星 (`maru-ni-yotsu-boshi`).** Four round stars stand around an open middle in a circle. Measured from frame 10 of the 1891 crest book. 輪の中に丸い星を四つ、中央を空けて上下左右に並べた紋です。1891年の紋帳の10コマの図から寸法を取りました。
+
 - **石持ち三つ星 (`kokumochi-mitsu-boshi`).** Three white stars stand apart on a black disc. Measured from frame 10 of the 1891 crest book. 黒い円の中に白い星を三つ、互いに離して置いた紋です。1891年の紋帳の10コマの図から寸法を取りました。
 
 - **丸に重ね二つ星 (`maru-ni-kasane-futatsu-boshi`).** Two round stars overlap in a circle, the right one in front. Measured from frame 10 of the 1891 crest book. 輪の中で丸い星を二つ重ね、右の星を手前に置いた紋です。1891年の紋帳の10コマの図から寸法を取りました。

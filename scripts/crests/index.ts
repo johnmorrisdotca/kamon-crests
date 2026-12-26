@@ -1068,4 +1068,7 @@ modules.push(maruNiKasaneFutatsuBoshi);
 import * as kokumochiMitsuBoshi from "./kokumochi-mitsu-boshi.ts";
 modules.push(kokumochiMitsuBoshi);
 
+import * as maruNiYotsuBoshi from "./maru-ni-yotsu-boshi.ts";
+modules.push(maruNiYotsuBoshi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

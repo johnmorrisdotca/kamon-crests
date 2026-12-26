@@ -879,6 +879,7 @@ export default {
     "fuji-no-yama": "Berg Fuji",
     "mitsu-boshi": "Drei Sterne",
     "maru-ni-mitsu-boshi": "Drei Sterne im Kreis",
+    "maru-ni-yotsu-boshi": "Vier Sterne im Kreis",
     "chuwa-ni-mitsu-boshi-ni-ichi-no-ji": "Drei Sterne und ein Pinselstrich im mittleren Ring",
     "kasane-mitsu-boshi": "Drei sich überlagernde Sterne",
     "maru-ni-kasane-futatsu-boshi": "Zwei sich überlagernde Sterne im Kreis",

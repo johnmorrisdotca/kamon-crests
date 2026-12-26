@@ -879,6 +879,7 @@ export default {
     "fuji-no-yama": "富士山",
     "mitsu-boshi": "三星",
     "maru-ni-mitsu-boshi": "圓框內的三星",
+    "maru-ni-yotsu-boshi": "圓框內的四星",
     "chuwa-ni-mitsu-boshi-ni-ichi-no-ji": "中圈內的三星與一字",
     "kasane-mitsu-boshi": "重疊的三星",
     "maru-ni-kasane-futatsu-boshi": "圓框內重疊的雙星",
