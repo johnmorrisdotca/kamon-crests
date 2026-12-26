@@ -117,10 +117,10 @@ export const mitsuItayagai = defineCrest({
   families: [],
   aliases: ["三ツいたら貝"],
   source: { ...MEIJI_MONCHO, frame: 7, place: { en: "left page, first row, third column from the right: 三ツいたら貝", ja: "左頁、一段目、右から三列目「三ツいたら貝」" }, read: "2026-12-26", measured: true },
-  measured: "The spread is about 319 pixels across, with hinges about 65 pixels wide and each fan divided into five ribs. The three fans are made equal at 120 degrees, each with two pairs of marks on its outer ribs, one pair on each of its three inner ribs and a rounded hinge. The white lines follow the arcs of the print. The slant and the unequal ends of the three pointed overlaps are balanced.",
+  measured: "The spread is about 319 pixels across, with hinges about 65 pixels wide. Each fan has five ribs, with two pairs of marks on each outer rib and one pair on each of the three inner ribs. The three fans are made equal at 120 degrees. The small opening follows the inward edges of the three hinges and the roots of the flaps. The slant and the unequal ends of the pointed flaps are balanced, with two short folds at each root.",
   construction: {
-    en: "Three scallops spread out from their hinges around a small three-sided space. Each shell has five broad ribs with pairs of white arcs across them. A pointed flap lies over each join between two shells.",
-    ja: "三つの板屋貝を、小さな三角のすき間のまわりに蝶番を内側にして広げます。貝ごとに太い筋を五本並べ、白い弧を二本ずつ横に入れます。貝と貝の境には先のとがったひれを一つずつ重ねます。",
+    en: "Three scallops spread out from their hinges around a small triangular opening. Each shell has five broad ribs. The middle three ribs each carry a pair of white arcs, and the two outer ribs each carry two pairs. A pointed flap covers each join between shells, with two short folds at its base.",
+    ja: "三つの板屋貝を、小さな三角のすき間のまわりに蝶番を内側にして広げます。貝ごとに太い筋を五本並べます。中央の三本には白い弧を二本ずつ、両端の二本には二本ずつ二組入れます。貝と貝の境には先のとがったひれを一つずつ重ね、根元に短い折り目を二本入れます。",
   },
   build: mitsuItayagaiBuild,
 });

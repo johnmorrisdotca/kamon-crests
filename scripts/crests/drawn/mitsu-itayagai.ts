@@ -19,7 +19,9 @@ export const mitsuItayagaiBuild = (c: Builder): void => {
   const side: Region = [
     bowedArc([24, 87], [52, 69], 6.4),
     bowedArc([52, 69], tip, 6),
-    seg(tip, [0, 0]),
+    seg(tip, [Math.sqrt(3) * 18.5, 18.5]),
+    seg([Math.sqrt(3) * 18.5, 18.5], [23, 19.5]),
+    seg([23, 19.5], [0, 18.5]),
   ];
   const fan: Region = [bowedArc([-24, 87], [24, 87], 9), ...side, ...reversedRun(side.map(mirrored))];
   const ribs = pair([
@@ -30,15 +32,16 @@ export const mitsuItayagaiBuild = (c: Builder): void => {
     arc([20.4, 40], [45, 32], 3), arc([17.8, 35], [39, 28], 2.6),
   ]);
   const bands = [arc([-19, 76], [19, 76], 5), arc([-16, 70], [16, 70], 4.5)];
-  const cup = both([[0, 28], [11, 26], [19, 18, 1], [11, 12], [0, 8, 1]]);
-  const flap = both([[0, 93, 1], [10, 80], [13, 62], [11, 38, 1], [0, 29, 1]]);
+  const cup = both([[0, 28], [11, 26], [19, 18.5, 1], [11, 12], [0, 8, 1]]);
+  const flap = both([[0, 93, 1], [10, 80], [13, 62], [11, 41], [8, 30, 1], [0, 30, 1]]);
+  const folds = pair(line([[0, 29, 1], [3, 36], [8, 42, 1]], W));
   const seams = pair(line([[29, 16.74, 1], [87, 50.23, 1]], W));
   const back = { ink: carve([fan], [...seams, ...ribs, ...bands]) };
   const sides = [-60, 60].map((a) => solid(flap.map((p) => rotated(p, a * DEG))));
-  const otherCups = [-120, 120].map((a) => solid(cup.map((p) => rotated(p, a * DEG))));
-  const [body] = stacked([back, solid(cup), ...otherCups, ...sides], W);
+  const [body] = stacked([back, solid(cup), ...sides], W);
+  const folded = carve([flap], folds);
   for (const turn of [0, 120, 240]) {
     c.fill("shell", toPath([...body, cup], { k: 1, turn }), "evenodd");
-    c.fill("shell", toPath([flap], { k: 1, turn: turn + 60 }));
+    c.fill("shell", toPath(folded, { k: 1, turn: turn + 60 }));
   }
 };
