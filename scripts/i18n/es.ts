@@ -1006,6 +1006,7 @@ export default {
     "maru-ni-kutsuwa": "Bocado de caballo en un círculo",
     "uchida-kutsuwa": "Bocado de caballo de los Uchida",
     "kage-no-kutsuwa": "Bocado de caballo en contorno",
+    "mitsu-bishi-kutsuwa": "Tres bocados de caballo en forma de rombo",
     "neji-kutsuwa": "Bocados de caballo retorcidos",
     "genji-guruma": "Rueda de carreta Genji",
     "kazaguruma": "Molinillo de viento",

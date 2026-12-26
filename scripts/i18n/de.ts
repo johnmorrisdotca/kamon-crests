@@ -1006,6 +1006,7 @@ export default {
     "maru-ni-kutsuwa": "Pferdetrense im Kreis",
     "uchida-kutsuwa": "Uchida-Pferdetrense",
     "kage-no-kutsuwa": "Pferdetrense in Umrissform",
+    "mitsu-bishi-kutsuwa": "Drei rautenförmige Pferdetrensen",
     "neji-kutsuwa": "Gedrehte Pferdetrensen",
     "genji-guruma": "Genji-Wagenrad",
     "kazaguruma": "Windrad",

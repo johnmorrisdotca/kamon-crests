@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { mitsuBishiKutsuwaBuild } from "./drawn/mitsu-bishi-kutsuwa.ts";
 import { futoKutsuwaBuild, hanaKutsuwaBuild, kakuKutsuwaBuild, maruNiKutsuwaBuild, uchidaKutsuwaBuild, kageNoKutsuwaBuild, nejiKutsuwaBuild } from "./drawn/kutsuwa.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -130,4 +131,22 @@ export const nejiKutsuwa = defineCrest({
   measured: "The overlapping bits leave four curved openings on the forward disc. The front edge obscures part of the upper and left discs. The crossing angles and narrow gaps follow the printed arrangement.",
   source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "left page, first row, second column from the right: 捻ぢくつワ", ja: "左頁、一段目、右から二列目「捻ぢくつワ」" }, read: "2026-11-26", measured: true },
   build: nejiKutsuwaBuild,
+});
+
+export const mitsuBishiKutsuwa = defineCrest({
+  id: "mitsu-bishi-kutsuwa",
+  name: { en: "Three lozenge horse bits", ja: "三つ菱轡" },
+  reading: "みつびしくつわ",
+  romaji: "mitsu bishi kutsuwa",
+  frame: "none",
+  motifs: [{ motif: "horse-bit", count: 3, arrangement: "triangle" }],
+  families: [],
+  aliases: ["三ツひしくつわ"],
+  source: { ...MEIJI_MONCHO, frame: 31, place: { en: "right page, second row, fifth column from the right: 三ツひしくつわ", ja: "右頁、二段目、右から五列目「三ツひしくつわ」" }, read: "2026-12-26", measured: true },
+  measured: "The three faces span about 260 pixels each along their long diagonal and 150 along their short one. The twelve triangular openings range from 42 to 55 pixels along the longer leg. Each face has the same four openings, 30 by 17.3 units, and the three are set a third of a turn apart with a single white line between them. The uneven lower edges are straightened.",
+  construction: {
+    en: "Three lozenges meet like the top and two sides of a cube. Each has four triangular openings, with a cross of ink between them. The long sides of the triangles run parallel to the edges of the lozenge.",
+    ja: "菱を三つ、立方体の上面と左右の面のように並べます。菱ごとに三角の穴を四つ開け、間に十字の黒い部分を残します。三角の長い辺は菱の辺と平行です。",
+  },
+  build: mitsuBishiKutsuwaBuild,
 });
