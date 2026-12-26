@@ -117,15 +117,15 @@ export const hosowaNiHanaWarabi = defineCrest({
 
 export const warabiMokko = defineCrest({
   id: "warabi-mokko",
-  name: { en: "Bracken quince", ja: "蕨木瓜" },
+  name: { en: "Bracken quince blossom", ja: "蕨木瓜" },
   reading: "わらびもっこう",
-  romaji: "warabi mokko",
+  romaji: "warabi mokkō",
   frame: "none",
   motifs: [{ motif: "bracken", count: 4, arrangement: "radial" }],
   families: [],
   aliases: ["わらび木瓜"],
   source: { ...MEIJI_MONCHO, frame: 16, place: { en: "left page, first row, third column from the right: わらび木瓜", ja: "左頁、一段目、右から三列目「わらび木瓜」" }, read: "2026-12-26", measured: true },
-  measured: "At 1.6 pixels a unit the four lobes reach 79 to 95 from the centre. The horizontal pair is wider than the upright pair. The eight curled tips are drawn alike, with the two halves of each lobe mirrored and the opposite lobes equal. The heart is about 13 in radius and the short bars reach 29. The centre dot is read as a compass mark.",
+  measured: "At 1.6 pixels a unit the four lobes reach 79 to 95 from the centre. The horizontal pair is wider than the upright pair. The upright lobes reach 79 and the horizontal lobes 94. The two halves of each lobe are mirrored and the opposite lobes are equal. Each pair of curls turns inward at the shoulder. The four white divisions end where the lobes meet. The heart is about 13 in radius and the short bars reach 29. The centre dot is read as a compass mark.",
   construction: {
     en: "Four pairs of curling bracken tips form a quince flower. Each pair bends out from the centre and turns inward at the end. A small round centre has a short bar pointing into each of the four openings.",
     ja: "巻いた蕨の先を二つずつ四組にして木瓜の花を作ります。どの組も中心から外へ曲がり、先を内側に巻きます。小さな丸い中心から短い棒を四本出し、それぞれのすき間に向けます。",
