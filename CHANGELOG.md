@@ -106,6 +106,7 @@ All notable changes to this project are written here. The format follows
 - **右一つ丁子巴 (`migi-hitotsu-choji-tomoe`).** One right-turning comma wraps around three rounded clove petals. Each petal has a short white cut. A white channel narrows to a point below them. Measured from frame 13 of the 1891 crest book. 右へ回る一つの巴が、丸い丁子の花びら三枚を巻きます。花びらには短い白い筋が一本ずつあり、白いすき間はその下で細くなって一点に集まります。1891年の紋帳の13コマの図から寸法を取りました。
 - **三つ花形丁子 (`mitsu-hanagata-choji`).** Three broad, rounded cloves surround a small disc. Three scalloped petals open from each bud, each petal bearing a short white line. Measured from frame 13 of the 1891 crest book. 丸みのある幅広い丁子を三つ、小さな円のまわりに並べます。それぞれのつぼみから波形の縁の花びらを三枚開き、一枚ずつ短い白い筋を入れます。1891年の紋帳の13コマの図から寸法を取りました。
 - **丁子菱（大小） (`choji-bishi-daisho`).** Four large cloves make the points of a lozenge, the side pair longer than the upright pair. Four smaller cloves fill the diagonal spaces. All eight meet at a small disc and have three petals each. Measured from frame 13 of the 1891 crest book. 大きな丁子を四つ、菱の四つの先に置き、左右の二つを上下の二つより長くします。斜めの間には小さな丁子を四つ入れます。八つとも小さな円に集まり、花びらを三枚ずつ付けます。1891年の紋帳の13コマの図から寸法を取りました。
+- **三つ割り丁子 (`mitsuwari-choji`).** Three cloves fill a circle. Each has a rounded bud pointing inward, a broad cap along the rim and two side petals with a short white line apiece. A small opening separates the buds. Measured from frame 13 of the 1891 crest book. 円の中に丁子を三つ並べます。丸いつぼみを内側に向け、円の縁に幅広い花びらを一枚、左右に短い白い筋のある花びらを一枚ずつ置きます。つぼみの間に小さな空きを残します。1891年の紋帳の13コマの図から寸法を取りました。
 
 ### Changed
 

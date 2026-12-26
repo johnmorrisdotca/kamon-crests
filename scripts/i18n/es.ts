@@ -526,6 +526,7 @@ export default {
     "hitotsu-choji": "Un clavo de olor",
     "futowa-ni-tsuru-choji": "Clavos de olor con zarcillos en un aro grueso",
     "mitsu-choji": "Tres clavos de olor",
+    "mitsuwari-choji": "Clavos de olor en tres partes",
     "mitsu-hanagata-choji": "Tres clavos de olor en forma de flor",
     "sumitate-yotsu-choji": "Cuatro clavos de olor con una esquina hacia arriba",
     "itsutsu-choji": "Cinco clavos de olor",

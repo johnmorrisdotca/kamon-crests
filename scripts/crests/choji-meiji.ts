@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { mitsuwariChojiBuild } from "./drawn/mitsuwari-choji.ts";
 import { chojiBishiDaishoBuild } from "./drawn/choji-bishi-daisho.ts";
 import { mitsuHanagataChojiBuild } from "./drawn/mitsu-hanagata-choji.ts";
 import { migiHitotsuChojiTomoeBuild } from "./drawn/migi-hitotsu-choji-tomoe.ts";
@@ -75,4 +76,22 @@ export const chojiBishiDaisho = defineCrest({
     ja: "大きな丁子を四つ、菱の四つの先に置き、左右の二つを上下の二つより長くします。斜めの間には小さな丁子を四つ入れます。八つとも小さな円に集まり、花びらを三枚ずつ付けます。",
   },
   build: chojiBishiDaishoBuild,
+});
+
+export const mitsuwariChoji = defineCrest({
+  id: "mitsuwari-choji",
+  name: { en: "Three-part split cloves", ja: "三つ割り丁子" },
+  reading: "みつわりちょうじ",
+  romaji: "mitsuwari chōji",
+  frame: "none",
+  motifs: [{ motif: "clove", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツわり丁字"],
+  source: { ...MEIJI_MONCHO, frame: 13, place: { en: "left page, second row, second column from the right: 三ツわり丁字", ja: "左頁、二段目、右から二列目「三ツわり丁字」" }, read: "2026-12-26", measured: true },
+  measured: "The rim has a radius of about 148 print pixels. The three round buds span 91 to 102 pixels and their inner edges stand about 8 to 14 from the middle. The caps along the rim are 105 to 112 across. The groups take the mean of the three, one third of a turn apart. The two side petals are mirrored, with a short white cut in each. The middle remains open.",
+  construction: {
+    en: "Three cloves fill a circle. Each has a rounded bud pointing inward, a broad cap along the rim and two side petals with a short white line apiece. A small opening separates the buds.",
+    ja: "円の中に丁子を三つ並べます。丸いつぼみを内側に向け、円の縁に幅広い花びらを一枚、左右に短い白い筋のある花びらを一枚ずつ置きます。つぼみの間に小さな空きを残します。",
+  },
+  build: mitsuwariChojiBuild,
 });
