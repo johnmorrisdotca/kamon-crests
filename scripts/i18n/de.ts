@@ -1453,6 +1453,7 @@ export default {
     "hosowa-ni-yama-no-ji": "Zeichen „Berg“ im dünnen Ring",
     "yama-moji": "Schriftzeichen für Berg",
     "yama-no-ji-bishi": "Raute mit dem Zeichen „Berg“",
+    "mitsuwari-yama-no-ji": "Dreigeteiltes Zeichen „Berg“",
     "atamaawase-korin-mitsu-yama-no-ji": "Drei Kōrin-Bergzeichen, Köpfe zusammen",
     "chuwa-ni-tsuchiya-ishi": "Tsuchiya-Steine im mittleren Ring",
     "kawari-hanabishi-kuzushi": "Frei gezeichnete Blütenraute, Variante",

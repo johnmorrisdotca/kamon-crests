@@ -1453,6 +1453,7 @@ export default {
     "hosowa-ni-yama-no-ji": "Caractère « montagne » dans un anneau fin",
     "yama-moji": "Caractère « montagne »",
     "yama-no-ji-bishi": "Losange avec le caractère « montagne »",
+    "mitsuwari-yama-no-ji": "Caractère « montagne » en trois parts",
     "atamaawase-korin-mitsu-yama-no-ji": "Trois caractères « montagne » de Kōrin, têtes jointes",
     "chuwa-ni-tsuchiya-ishi": "Pierres des Tsuchiya dans un anneau moyen",
     "kawari-hanabishi-kuzushi": "Losange fleuri dessiné librement, variante",

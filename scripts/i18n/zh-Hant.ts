@@ -1453,6 +1453,7 @@ export default {
     "hosowa-ni-yama-no-ji": "細圈內的「山」字",
     "yama-moji": "「山」字",
     "yama-no-ji-bishi": "菱形內的「山」字",
+    "mitsuwari-yama-no-ji": "三等分的「山」字",
     "atamaawase-korin-mitsu-yama-no-ji": "頭部相接的三個光琳「山」字",
     "chuwa-ni-tsuchiya-ishi": "中圈內的土屋石",
     "kawari-hanabishi-kuzushi": "自由變形的花菱，變體",

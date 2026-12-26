@@ -1453,6 +1453,7 @@ export default {
     "hosowa-ni-yama-no-ji": "가는 고리 안의 「山」 자",
     "yama-moji": "「山」 자",
     "yama-no-ji-bishi": "「山」 자 마름모",
+    "mitsuwari-yama-no-ji": "삼등분한 「山」 자",
     "atamaawase-korin-mitsu-yama-no-ji": "머리를 맞댄 고린 「山」 자 셋",
     "chuwa-ni-tsuchiya-ishi": "중간 고리 안의 쓰치야 돌",
     "kawari-hanabishi-kuzushi": "자유롭게 그린 꽃마름모, 변형",

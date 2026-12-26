@@ -1453,6 +1453,7 @@ export default {
     "hosowa-ni-yama-no-ji": "Carácter montaña en un aro fino",
     "yama-moji": "Carácter montaña",
     "yama-no-ji-bishi": "Rombo del carácter montaña",
+    "mitsuwari-yama-no-ji": "Carácter montaña en tres partes",
     "atamaawase-korin-mitsu-yama-no-ji": "Tres caracteres montaña de Kōrin, con las cabezas unidas",
     "chuwa-ni-tsuchiya-ishi": "Piedras de Tsuchiya en un aro medio",
     "kawari-hanabishi-kuzushi": "Rombo floral de trazo libre, variante",
