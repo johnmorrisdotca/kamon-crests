@@ -1017,4 +1017,7 @@ modules.push(chaNoMiBishi);
 import * as dansenChobanSukashi from "./dansen-choban-sukashi.ts";
 modules.push(dansenChobanSukashi);
 
+import * as fusenChoban from "./fusen-choban.ts";
+modules.push(fusenChoban);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

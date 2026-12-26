@@ -33,6 +33,7 @@ All notable changes to this project are written here. The format follows
 - **丸に三つ茶の実 (`maru-ni-mitsu-cha-no-mi`).** Three tea fruits point inwards inside a ring. Each has a short stalk facing the ring, a rounded cap towards the centre and a pair of white hooks on either side of a pointed fold. Measured from frame 14 of the 1891 crest book. 輪の中に三つの茶の実を中央へ向けて並べます。どの実も輪のほうに短い茎を、中央のほうに丸い先を付け、とがった折れ目の左右に白い鉤形を一つずつ入れます。1891年の紋帳の14コマの図から寸法を取りました。
 - **茶の実菱 (`cha-no-mi-bishi`).** Two tea fruits face each other across the middle of a lozenge. Each has a rounded cap between the fruits, two white hooks and a short stalk. Four veined leaves spread from the two stalks to the side corners. Measured from frame 14 of the 1891 crest book. 菱の中央で二つの茶の実が向かい合います。どの実も内側に丸い先を置き、白い鉤形を二つ入れ、外側に短い茎を付けます。二本の茎から葉脈のある葉が四枚、左右の角へ伸びます。1891年の紋帳の14コマの図から寸法を取りました。
 - **団扇打板の透かし (`dansen-choban-sukashi`).** A round temple gong plate has a three-lobed head and a single heart-shaped opening. A fine white line runs from the two curls across the rounded foot. Measured from frame 12 of the 1891 crest book. 丸い打板の頭に三つの山を作り、ハート形の穴を一つ空けます。二つの渦から細い白い線を伸ばし、丸い下の縁でつなぎます。1891年の紋帳の12コマの図から寸法を取りました。
+- **浮線打板 (`fusen-choban`).** A temple gong plate has seven round lobes. The large round opening above has a pointed rise at its foot. Two white curls turn inwards below it, their ends stopping short of the base. Measured from frame 12 of the 1891 crest book. 打板のふちに丸い山を七つ作ります。上の大きな丸い穴の下にはとがった山が一つあります。その下で白い渦が二つ内側へ巻き、線の先は下の縁の手前で止まります。1891年の紋帳の12コマの図から寸法を取りました。
 
 ### Changed
 

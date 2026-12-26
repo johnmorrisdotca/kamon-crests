@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "fusen-choban": "镂空云板",
     "dansen-choban-sukashi": "单孔团扇形云板",
     "cha-no-mi-bishi": "茶果菱形",
     "maru-ni-mitsu-cha-no-mi": "圆框内的三颗茶果",
