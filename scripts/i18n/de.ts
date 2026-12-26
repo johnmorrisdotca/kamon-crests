@@ -753,6 +753,7 @@ export default {
     "chuwa-ni-mitsu-karigane": "Drei Wildgänse im mittleren Ring",
     "hosowa-ni-niwa-karigane": "Zwei Wildgänse im dünnen Ring",
     "mukai-hashiai-karigane": "Einander zugewandte Gänse, Schnäbel verbunden",
+    "karigane-bishi": "Wildgansraute",
     "sanba-gan": "Drei fliegende Gänse",
     "sanba-karigane": "Drei Gänse im Flug",
     "fukura-suzume": "Aufgeplusterter Spatz",

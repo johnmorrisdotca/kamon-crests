@@ -753,6 +753,7 @@ export default {
     "chuwa-ni-mitsu-karigane": "중간 고리 안의 기러기 셋",
     "hosowa-ni-niwa-karigane": "가는 고리 안의 기러기 둘",
     "mukai-hashiai-karigane": "부리를 맞댄 기러기 한 쌍",
+    "karigane-bishi": "기러기 마름모",
     "sanba-gan": "기러기 세 마리",
     "sanba-karigane": "날아가는 기러기 세 마리",
     "fukura-suzume": "부푼 참새",

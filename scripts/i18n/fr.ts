@@ -753,6 +753,7 @@ export default {
     "chuwa-ni-mitsu-karigane": "Trois oies sauvages dans un anneau moyen",
     "hosowa-ni-niwa-karigane": "Deux oies sauvages dans un anneau fin",
     "mukai-hashiai-karigane": "Oies face à face, becs joints",
+    "karigane-bishi": "Losange aux oies sauvages",
     "sanba-gan": "Trois oies en vol",
     "sanba-karigane": "Trois oies en vol",
     "fukura-suzume": "Moineau en boule",
