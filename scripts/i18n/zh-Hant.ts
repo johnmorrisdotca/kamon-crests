@@ -1298,6 +1298,7 @@ export default {
     "sumitachi-kaku": "以角朝上的方框",
     "teppo-kaku": "帶圓孔的方框",
     "kaku-chigai": "交叉的方框",
+    "futatsu-kaku-chigai": "兩個交叉的方框",
     "kasane-kaku": "疊放的方框",
     "komochi-kaku": "子母方框",
     "musubi-kaku": "打結的方框",

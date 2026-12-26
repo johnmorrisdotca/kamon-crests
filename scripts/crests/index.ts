@@ -1067,4 +1067,7 @@ modules.push(itsutsuWachigai);
 import * as itowachigaiKanawa from "./itowachigai-kanawa.ts";
 modules.push(itowachigaiKanawa);
 
+import * as kakuFrames from "./kaku-frames.ts";
+modules.push(kakuFrames);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

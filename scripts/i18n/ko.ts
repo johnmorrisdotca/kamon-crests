@@ -1298,6 +1298,7 @@ export default {
     "sumitachi-kaku": "모서리를 세운 네모",
     "teppo-kaku": "둥근 구멍이 있는 네모",
     "kaku-chigai": "엇갈린 네모 테",
+    "futatsu-kaku-chigai": "엇갈린 테 둘",
     "kasane-kaku": "쌓은 네모",
     "komochi-kaku": "어미와 새끼 네모",
     "musubi-kaku": "매듭 네모",

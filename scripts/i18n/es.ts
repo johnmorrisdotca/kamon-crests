@@ -1298,6 +1298,7 @@ export default {
     "sumitachi-kaku": "Cuadrado sobre una esquina",
     "teppo-kaku": "Cuadrado con apertura redonda",
     "kaku-chigai": "Marcos cuadrados cruzados",
+    "futatsu-kaku-chigai": "Dos marcos cruzados",
     "kasane-kaku": "Cuadrados apilados",
     "komochi-kaku": "Cuadrado con cuadrado interior",
     "musubi-kaku": "Cuadrado anudado",

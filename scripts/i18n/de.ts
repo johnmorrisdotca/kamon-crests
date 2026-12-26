@@ -1298,6 +1298,7 @@ export default {
     "sumitachi-kaku": "Quadrat über Eck",
     "teppo-kaku": "Quadrat mit runder Öffnung",
     "kaku-chigai": "Gekreuzte Quadratrahmen",
+    "futatsu-kaku-chigai": "Zwei gekreuzte Rahmen",
     "kasane-kaku": "Gestapelte Quadrate",
     "komochi-kaku": "Elternquadrat mit Kindquadrat",
     "musubi-kaku": "Geknotetes Quadrat",

@@ -1298,6 +1298,7 @@ export default {
     "sumitachi-kaku": "Carré sur la pointe",
     "teppo-kaku": "Carré à ouverture ronde",
     "kaku-chigai": "Cadres carrés croisés",
+    "futatsu-kaku-chigai": "Deux cadres croisés",
     "kasane-kaku": "Carrés superposés",
     "komochi-kaku": "Carré parent et carré enfant",
     "musubi-kaku": "Carré noué",
