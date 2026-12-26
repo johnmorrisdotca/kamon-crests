@@ -1363,6 +1363,7 @@ export default {
     "migi-futatsu-tomoe": "右旋雙巴",
     "hanare-mitsu-domoe": "分離的圓形三巴",
     "hidari-mitsu-tomoe": "左旋三巴",
+    "kasane-mitsu-domoe": "三重疊巴",
     "komochi-mitsu-domoe": "子母三巴",
     "kumi-tomoe": "交織的巴",
     "mitsu-domoe-basho": "三巴芭蕉",

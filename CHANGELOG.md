@@ -102,6 +102,7 @@ All notable changes to this project are written here. The format follows
 - **これ角 (`kore-kaku`).** A rectangular frame three parts wide and two high. Measured from frame 22 of the 1891 crest book. 横と縦の長さが三対二の四角い枠の紋です。1891年の紋帳の22コマの図から寸法を取りました。
 - **子持ち隅切り角 (`komochi-sumikiri-kaku`).** Two eight-sided frames, the inner one much narrower than the outer one. Measured from frame 45 of the 1891 crest book. 八角形の枠を二重にし、内側の枠を細くした紋です。1891年の紋帳の45コマの図から寸法を取りました。
 - **弦巴 (`tsuru-tomoe`).** Three tomoe inside a ring with two curved openings divided at top and bottom. Measured from frame 12 of the 1891 crest book. 上下のつなぎで左右に二つの弧の形の穴を空けた輪に、巴を三つ入れた紋です。1891年の紋帳の12コマの図から寸法を取りました。
+- **重ね三つ巴 (`kasane-mitsu-domoe`).** Three broad tomoe fill a disc, with three bent lines meeting in the middle. Measured from frame 12 of the 1891 crest book. 三つの太い巴で円を埋め、折れ曲がった白線三本を中心で合わせた紋です。1891年の紋帳の12コマの図から寸法を取りました。
 
 ### Changed
 

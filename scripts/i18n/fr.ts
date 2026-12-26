@@ -1363,6 +1363,7 @@ export default {
     "migi-futatsu-tomoe": "Tomoe droit à deux virgules",
     "hanare-mitsu-domoe": "Trois tomoe ronds séparés",
     "hidari-mitsu-tomoe": "Tomoe gauche à trois virgules",
+    "kasane-mitsu-domoe": "Trois tomoe superposés",
     "komochi-mitsu-domoe": "Trois tomoe accompagnés de petits tomoe",
     "kumi-tomoe": "Tomoe entrelacés",
     "mitsu-domoe-basho": "Trois feuilles de bananier en tourbillon",

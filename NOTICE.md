@@ -1232,6 +1232,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - これ角 (`kore-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, second row, third column from the right (これ角). Read 2026-12-26. / 2026年12月26日に22コマ左頁、二段目、右から三列目「これ角」を確認しました。
 - 子持ち隅切り角 (`komochi-sumikiri-kaku`) was measured from [frame 45](https://dl.ndl.go.jp/pid/780551/1/45), right page, first row, fifth column from the right (子持角切). Read 2026-12-26. / 2026年12月26日に45コマ右頁、一段目、右から五列目「子持角切」を確認しました。
 - 弦巴 (`tsuru-tomoe`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), right page, first row, fifth column from the right (つるともへ). Read 2026-12-26. / 2026年12月26日に12コマ右頁、一段目、右から五列目「つるともへ」を確認しました。
+- 重ね三つ巴 (`kasane-mitsu-domoe`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), right page, second row, second column from the right (かさね三ツ巴). Read 2026-12-26. / 2026年12月26日に12コマ右頁、二段目、右から二列目「かさね三ツ巴」を確認しました。
 
 ## Names, readings and houses
 

@@ -1363,6 +1363,7 @@ export default {
     "migi-futatsu-tomoe": "오른쪽 도모에 둘",
     "hanare-mitsu-domoe": "서로 떨어진 둥근 도모에 셋",
     "hidari-mitsu-tomoe": "왼쪽 도모에 셋",
+    "kasane-mitsu-domoe": "겹친 도모에 셋",
     "komochi-mitsu-domoe": "새끼를 둔 도모에 셋",
     "kumi-tomoe": "맞물린 도모에",
     "mitsu-domoe-basho": "소용돌이 파초 셋",
