@@ -1409,6 +1409,7 @@ export default {
     "maru-ni-shiho-hanabishi": "圓框內的四方花菱",
     "maru-ni-oni-hanabishi": "圓框內粗壯的花菱",
     "wari-hanabishi": "分割的花菱",
+    "karahana-bishi-mukai-bana": "唐花菱（相對的花）",
     "itowa-ni-mitsumori-kikko-ni-hanabishi": "極細圈內三個龜甲中的花菱",
     "maru-ni-mitsumori-kikko-ni-hanabishi": "圓框內三個龜甲中的花菱",
     "mitsumori-kikko-ni-hanabishi": "三個龜甲中的花菱",

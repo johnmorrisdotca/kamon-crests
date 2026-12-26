@@ -1409,6 +1409,7 @@ export default {
     "maru-ni-shiho-hanabishi": "원 안의 사방 꽃마름모",
     "maru-ni-oni-hanabishi": "원 안의 거친 꽃마름모",
     "wari-hanabishi": "나눈 꽃마름모",
+    "karahana-bishi-mukai-bana": "당화 마름모 (마주 보는 꽃)",
     "itowa-ni-mitsumori-kikko-ni-hanabishi": "실 고리 안에 귀갑 셋을 모은 꽃마름모",
     "maru-ni-mitsumori-kikko-ni-hanabishi": "원 안에 귀갑 셋을 모은 꽃마름모",
     "mitsumori-kikko-ni-hanabishi": "귀갑 셋을 모은 꽃마름모",

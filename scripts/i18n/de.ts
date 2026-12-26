@@ -1409,6 +1409,7 @@ export default {
     "maru-ni-shiho-hanabishi": "Vierseitige Blütenraute im Kreis",
     "maru-ni-oni-hanabishi": "Grobe Blütenraute im Kreis",
     "wari-hanabishi": "Geteilte Blütenraute",
+    "karahana-bishi-mukai-bana": "Chinesische Blütenraute (gegenüberstehende Blüten)",
     "itowa-ni-mitsumori-kikko-ni-hanabishi": "Blütenraute in drei Sechsecken im Fadenring",
     "maru-ni-mitsumori-kikko-ni-hanabishi": "Blütenraute in drei Sechsecken im Kreis",
     "mitsumori-kikko-ni-hanabishi": "Blütenraute in drei Sechsecken",

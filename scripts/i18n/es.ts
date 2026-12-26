@@ -1409,6 +1409,7 @@ export default {
     "maru-ni-shiho-hanabishi": "Rombo floral de cuatro direcciones en un círculo",
     "maru-ni-oni-hanabishi": "Rombo floral de pétalos puntiagudos en un círculo",
     "wari-hanabishi": "Rombo floral dividido",
+    "karahana-bishi-mukai-bana": "Rombo floral chino (flores enfrentadas)",
     "itowa-ni-mitsumori-kikko-ni-hanabishi": "Rombo floral en tres hexágonos dentro de un aro de hilo",
     "maru-ni-mitsumori-kikko-ni-hanabishi": "Rombo floral en tres hexágonos en un círculo",
     "mitsumori-kikko-ni-hanabishi": "Rombo floral en tres hexágonos",

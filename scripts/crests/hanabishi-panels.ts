@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { karahanaBishiMukaiBanaBuild } from "./drawn/karahana-bishi-mukai-bana.ts";
 import { itowaNiMitsuWariHanabishiBuild } from "./drawn/itowa-ni-mitsu-wari-hanabishi.ts";
 import { rokkakuMitsuWariHanabishiBuild } from "./drawn/rokkaku-mitsu-wari-hanabishi.ts";
 import { mitsuKenHanabishiKuzushiBuild } from "./drawn/mitsu-ken-hanabishi-kuzushi.ts";
@@ -94,4 +95,22 @@ export const itowaNiMitsuWariHanabishi = defineCrest({
     ja: "糸輪の中に半分の花菱を三つ、内向きに置きます。それぞれに丸い花心、長い仕切り二本、短い白い筋三本があります。波打つ花びらの間に三方に広がる空きが残ります。",
   },
   build: itowaNiMitsuWariHanabishiBuild,
+});
+
+export const karahanaBishiMukaiBana = defineCrest({
+  id: "karahana-bishi-mukai-bana",
+  name: { en: "Chinese flower lozenge (facing flowers)", ja: "唐花菱（向かい花）" },
+  reading: "からはなびし（むかいばな）",
+  romaji: "karahana bishi mukai bana",
+  frame: "none",
+  motifs: [{ motif: "flower-lozenge", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["唐花ひし"],
+  source: { ...MEIJI_MONCHO, frame: 22, place: { en: "right page, first row, second column from the right: 唐花ひし", ja: "右頁、一段目、右から二列目「唐花ひし」" }, read: "2026-12-27", measured: true },
+  measured: "The cell spans about 323 by 280 pixels and tilts about 3 degrees. The lozenge is levelled to 192 by 168. The central opening is about 8 high, with two small scallops either side of each middle lobe. The two flowers are mirrored and turned half a turn. The short side veins visible on the right are repeated on the left.",
+  construction: {
+    en: "Two half flowers face each other in a tall lozenge. Each has a heart at the corner and three short white veins. A narrow opening with scalloped sides runs from tip to tip.",
+    ja: "縦に長い菱の中で半分の花を二つ向かい合わせます。それぞれ角に花心を置き、短い白い筋を三本入れます。左右の端まで、両側が波打つ細い空きが通ります。",
+  },
+  build: karahanaBishiMukaiBanaBuild,
 });

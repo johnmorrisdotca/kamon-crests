@@ -1101,6 +1101,7 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 (明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
 used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
+- 唐花菱（向かい花） (`karahana-bishi-mukai-bana`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), right page, first row, second column from the right (唐花ひし). Read 2026-12-27. / 2026年12月27日に22コマ右頁、一段目、右から二列目「唐花ひし」を確認しました。
 - 糸輪に三つ割り花菱 (`itowa-ni-mitsu-wari-hanabishi`) was measured from [frame 9](https://dl.ndl.go.jp/pid/780551/1/9), left page, second row, fourth column from the right (糸わに三ッわり花ひし). Read 2026-12-27. / 2026年12月27日に9コマ左頁、二段目、右から四列目「糸わに三ッわり花ひし」を確認しました。
 - 六角三つ割り花菱 (`rokkaku-mitsu-wari-hanabishi`) was measured from [frame 9](https://dl.ndl.go.jp/pid/780551/1/9), left page, first row, fifth column from the right (六角三ッ割花菱). Read 2026-12-27. / 2026年12月27日に9コマ左頁、一段目、右から五列目「六角三ッ割花菱」を確認しました。
 - 三つ剣花菱崩し (`mitsu-ken-hanabishi-kuzushi`) was measured from [frame 9](https://dl.ndl.go.jp/pid/780551/1/9), left page, first row, third column from the right (三ッけん花菱くづし). Read 2026-12-27. / 2026年12月27日に9コマ左頁、一段目、右から三列目「三ッけん花菱くづし」を確認しました。

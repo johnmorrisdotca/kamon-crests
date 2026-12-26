@@ -1409,6 +1409,7 @@ export default {
     "maru-ni-shiho-hanabishi": "Losange fleuri à quatre côtés dans un cercle",
     "maru-ni-oni-hanabishi": "Losange fleuri rude dans un cercle",
     "wari-hanabishi": "Losange fleuri divisé",
+    "karahana-bishi-mukai-bana": "Losange fleuri chinois (fleurs face à face)",
     "itowa-ni-mitsumori-kikko-ni-hanabishi": "Losange fleuri dans trois hexagones, dans un anneau filiforme",
     "maru-ni-mitsumori-kikko-ni-hanabishi": "Losange fleuri dans trois hexagones dans un cercle",
     "mitsumori-kikko-ni-hanabishi": "Losange fleuri dans trois hexagones",
