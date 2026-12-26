@@ -215,10 +215,10 @@ export const noshiBishi = defineCrest({
   families: [],
   aliases: ["のしびし"],
   source: { ...MEIJI_MONCHO, frame: 31, place: { en: "right page, second row, fourth column from the right: のしびし", ja: "右頁、二段目、右から四列目「のしびし」" }, read: "2026-12-26", measured: true },
-  measured: "The lozenge is about 319 pixels across and 265 high. A curved band of about 38 pixels in width runs down each side of the central opening. Each has two folded tips turned inwards. The slanted ties at the top and foot have three panels apiece. The two sides are made equal by a half turn. The longer side of each tie runs along the sloping edge of the lozenge.",
+  measured: "The lozenge is about 319 pixels across and 265 high. A curved band about 38 pixels wide runs down each side of the opening. The short folds at the upper right and lower left turn back along straight edges. Their inner corners reach the centre line. The slanted ties at the top and foot have three panels apiece. The sides are made equal by a half turn. The longer side of each tie follows the sloping edge of the lozenge.",
   construction: {
-    en: "Two folded noshi make a lozenge with an open middle. A curved strip on each side has two ends folded inwards. White lines divide the pointed side panels in two. Three short bands tie the strips at the top and three more at the bottom.",
-    ja: "折り返した熨斗を二つ合わせ、中央を空けた菱形にします。左右の曲がった帯は、二つの端を内側へ折り返します。横のとがった部分を白い線で二つに分け、上と下をそれぞれ三本の短い帯で結びます。",
+    en: "Two folded noshi make a lozenge with an open middle. Each curved strip has two ends folded inwards. The shorter folds reach towards the centre line. A white line divides each pointed side panel in two. Three short bands tie the strips at the top and three more at the bottom.",
+    ja: "折り返した熨斗を二つ合わせ、中央を空けた菱形にします。左右の曲がった帯は、二つの端を内側へ折り返します。短い折り返しは中央の線に向かって伸ばします。横のとがった部分を白い線で二つに分け、上と下をそれぞれ三本の短い帯で結びます。",
   },
   build: noshiBishiBuild,
 });
