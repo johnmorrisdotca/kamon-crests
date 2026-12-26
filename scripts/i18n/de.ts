@@ -1296,6 +1296,7 @@ export default {
     "oriiri-kaku": "Eingefaltetes Quadrat",
     "sumiiri-kaku": "Quadrat mit eingezogenen Ecken",
     "sumitachi-kaku": "Quadrat über Eck",
+    "sumitate-nade-kaku": "Abgerundetes Quadrat über Eck",
     "teppo-kaku": "Quadrat mit runder Öffnung",
     "kaku-chigai": "Gekreuzte Quadratrahmen",
     "futatsu-kaku-chigai": "Zwei gekreuzte Rahmen",

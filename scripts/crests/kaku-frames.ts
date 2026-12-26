@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { sumitateNadeKakuBuild } from "./drawn/sumitate-nade-kaku.ts";
 import { futatsuKakuChigaiBuild } from "./drawn/futatsu-kaku-chigai.ts";
 import { defineCrest } from "./util.ts";
 
@@ -18,4 +19,22 @@ export const futatsuKakuChigai = defineCrest({
     ja: "横長の四角い枠と菱形の枠を四か所で交差させます。左上と右下では菱形が上を通ります。菱形の左右の先は、横長の枠の縦の辺のすぐ内側で止まります。",
   },
   build: futatsuKakuChigaiBuild,
+});
+
+export const sumitateNadeKaku = defineCrest({
+  id: "sumitate-nade-kaku",
+  name: { en: "Rounded square on its corner", ja: "隅立て撫で角" },
+  reading: "すみたてなでかく",
+  romaji: "sumitate nade kaku",
+  frame: "none",
+  motifs: [{ motif: "square-frame", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["すミ立なで角"],
+  source: { ...MEIJI_MONCHO, frame: 22, place: { en: "left page, first row, first column from the right: すミ立なで角", ja: "左頁、一段目、右から一列目「すミ立なで角」" }, read: "2026-12-26", measured: true },
+  measured: "The four points span about 318 pixels across and 324 high, the opening 237 by 241. On a radius of 96 the outer corner arcs have radii of about 21 to 25 and the inner ones 11 to 16. The four corners are matched at 23 outside and 14 inside, with the opening reaching 71. The straight sides are tangent to the arcs. The band is solid.",
+  construction: {
+    en: "A square frame stands on one corner. All four corners are rounded, with a smaller curve at each corner of the opening. Four straight sides join the curves.",
+    ja: "正方形の枠を角が上になるように置きます。四つの角を丸くし、内側の角にはそれぞれ小さな弧を使います。四本の直線で弧をつなぎます。",
+  },
+  build: sumitateNadeKakuBuild,
 });

@@ -96,6 +96,7 @@ All notable changes to this project are written here. The format follows
 - **一つ槌 (`hitotsu-tsuchi`).** One mallet head with three rings on its left end. Measured from frame 27 of the 1891 crest book. 左の木口に年輪を三つ入れた槌の頭を一つ描いた紋です。1891年の紋帳の27コマの図から寸法を取りました。
 - **蕨木瓜 (`warabi-mokko`).** Four pairs of bracken curls form a quince flower. Measured from frame 16 of the 1891 crest book. 巻いた蕨の先を二つずつ四組にして木瓜の花を作った紋です。1891年の紋帳の16コマの図から寸法を取りました。
 - **二つ角違い (`futatsu-kaku-chigai`).** A low rectangle and a lozenge interlace at four crossings. Measured from frame 18 of the 1891 crest book. 横長の四角い枠と菱形の枠を四か所で組み合わせた紋です。1891年の紋帳の18コマの図から寸法を取りました。
+- **隅立て撫で角 (`sumitate-nade-kaku`).** A square frame on its corner with four rounded corners. Measured from frame 22 of the 1891 crest book. 角を上に向けた正方形の枠の四隅を丸くした紋です。1891年の紋帳の22コマの図から寸法を取りました。
 
 ### Changed
 
