@@ -1041,4 +1041,7 @@ modules.push(futatsuFujiKuzushi);
 import * as hatsukiMitsuFuji from "./hatsuki-mitsu-fuji.ts";
 modules.push(hatsukiMitsuFuji);
 
+import * as ozekiOmodaka from "./ozeki-omodaka.ts";
+modules.push(ozekiOmodaka);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

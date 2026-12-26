@@ -194,6 +194,7 @@ export default {
     "youken-umebachi": "帶短劍的梅缽",
     "kozutsumi-ume": "香包梅",
     "kaga-umebachi": "加賀梅缽",
+    "ozeki-omodaka": "大關澤瀉",
     "omodaka": "直立的澤瀉",
     "itowa-ni-omodaka": "極細圈內的澤瀉",
     "maru-ni-omodaka": "圓框內直立的澤瀉",

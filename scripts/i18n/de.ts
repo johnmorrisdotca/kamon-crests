@@ -194,6 +194,7 @@ export default {
     "youken-umebachi": "Pflaumenschale mit kurzen Schwertern",
     "kozutsumi-ume": "Pflaumenblüten im Räucherwerkumschlag",
     "kaga-umebachi": "Kaga-Pflaumenschale",
+    "ozeki-omodaka": "Ōzeki-Pfeilkraut",
     "omodaka": "Stehendes Pfeilkraut",
     "itowa-ni-omodaka": "Pfeilkraut im Fadenring",
     "maru-ni-omodaka": "Stehendes Pfeilkraut im Kreis",

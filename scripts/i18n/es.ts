@@ -194,6 +194,7 @@ export default {
     "youken-umebachi": "Cuenco de flor de ciruelo con espadas cortas",
     "kozutsumi-ume": "Flores de ciruelo en envoltorio de incienso",
     "kaga-umebachi": "Cuenco de flor de ciruelo de Kaga",
+    "ozeki-omodaka": "Sagitaria Ōzeki",
     "omodaka": "Sagitaria erguida",
     "itowa-ni-omodaka": "Sagitaria en un aro fino",
     "maru-ni-omodaka": "Sagitaria erguida en un círculo",

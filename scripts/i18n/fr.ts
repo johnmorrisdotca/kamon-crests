@@ -194,6 +194,7 @@ export default {
     "youken-umebachi": "Bol de prunier à épée courte",
     "kozutsumi-ume": "Fleurs de prunier en pochette à encens",
     "kaga-umebachi": "Bol de prunier de Kaga",
+    "ozeki-omodaka": "Sagittaire Ōzeki",
     "omodaka": "Sagittaire dressée",
     "itowa-ni-omodaka": "Sagittaire dans un anneau filiforme",
     "maru-ni-omodaka": "Sagittaire dressée dans un cercle",

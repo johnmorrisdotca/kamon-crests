@@ -86,6 +86,7 @@ All notable changes to this project are written here. The format follows
 - **蕨木瓜 (`warabi-mokko`).** Four pairs of bracken curls form a quince flower. Measured from frame 16 of the 1891 crest book. 巻いた蕨の先を二つずつ四組にして木瓜の花を作った紋です。1891年の紋帳の16コマの図から寸法を取りました。
 - **二つ藤崩し (`futatsu-fuji-kuzushi`).** Three wisteria flowers point inwards. Each has a round cap on the rim, two leaves along the edge and a short white slit down the middle. Measured from frame 35 of the 1891 crest book. 藤の花を三つ、中心に向けて並べます。それぞれの丸い付け根を円の縁に置き、左右に葉を一枚ずつ添え、花の中央に短い白い筋を入れます。1891年の紋帳の35コマの図から寸法を取りました。
 - **葉付き三つ藤 (`hatsuki-mitsu-fuji`).** Three broad wisteria flowers alternate with three leaves around a small disc. Each flower has three rounded lobes and a short white slit. A white dot marks the centre. Measured from frame 35 of the 1891 crest book. 小さな丸を囲んで、幅広い藤の花と葉を三つずつ交互に並べます。花の先は丸い山が三つあり、根元に短い白い筋を入れます。中心には白い点を一つ置きます。1891年の紋帳の35コマの図から寸法を取りました。
+- **大関沢瀉 (`ozeki-omodaka`).** A standing arrowhead with a spray of five flowers on each side and three stems below. A band of sixteen sharp peaks surrounds it. Measured from frame 15 of the 1891 crest book. 沢瀉を一株立て、左右に花を五つずつ、下に茎を三本置きます。とがった山が十六ある帯で囲みます。1891年の紋帳の15コマの図から寸法を取りました。
 
 ### Changed
 

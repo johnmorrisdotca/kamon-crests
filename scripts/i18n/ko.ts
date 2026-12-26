@@ -194,6 +194,7 @@ export default {
     "youken-umebachi": "짧은 검 우메바치",
     "kozutsumi-ume": "향 싸개 매화",
     "kaga-umebachi": "가가 우메바치",
+    "ozeki-omodaka": "오제키 택사",
     "omodaka": "세운 벗풀",
     "itowa-ni-omodaka": "실 고리 안의 벗풀",
     "maru-ni-omodaka": "원 안의 세운 벗풀",
