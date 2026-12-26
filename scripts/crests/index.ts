@@ -999,4 +999,7 @@ modules.push(mamukiKakitsubata);
 import * as mitsuKakitsubata from "./mitsu-kakitsubata.ts";
 modules.push(mitsuKakitsubata);
 
+import * as mukaiKakitsubata from "./mukai-kakitsubata.ts";
+modules.push(mukaiKakitsubata);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

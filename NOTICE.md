@@ -1158,6 +1158,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 三つ割り玉 (`mitsuwari-tama`) was measured from [frame 26](https://dl.ndl.go.jp/pid/780551/1/26), right page, first row, third column from the right (三ツわり玉). Read 2026-12-26. / 2026年12月26日に26コマ右頁、一段目、右から三列目「三ツわり玉」を確認しました。
 - 真向き杜若 (`mamuki-kakitsubata`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), right page, first row, fifth column from the right (真向かきつバた). Read 2026-12-26. / 2026年12月26日に20コマ右頁、一段目、右から五列目「真向かきつバた」を確認しました。
 - 三つ杜若 (`mitsu-kakitsubata`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), right page, second row, third column from the right (三ツかきつばた). Read 2026-12-26. / 2026年12月26日に20コマ右頁、二段目、右から三列目「三ツかきつばた」を確認しました。
+- 向かい杜若 (`mukai-kakitsubata`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), right page, second row, fifth column from the right (むかひかきつばた). Read 2026-12-26. / 2026年12月26日に20コマ右頁、二段目、右から五列目「むかひかきつばた」を確認しました。
 
 ## Names, readings and houses
 
