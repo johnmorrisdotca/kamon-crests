@@ -1,10 +1,12 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { kakuAmaryoBuild } from "./drawn/kaku-amaryo.ts";
 import { ryoMitsuKenNiIchiNoJiBuild } from "./drawn/ryo-mitsu-ken-ni-ichi-no-ji.ts";
 import { amaryoNoMaruBuild } from "./traced/amaryo-no-maru.ts";
 import { ryuNoMaruBuild } from "./traced/ryu-no-maru.ts";
 import { ryuNoMaruFrame13Build } from "./traced/ryu-no-maru-frame-13.ts";
 import { irechigaiAmaryoBuild } from "./traced/irechigai-amaryo.ts";
 import type { CrestDef } from "./types.ts";
+import { defineCrest } from "./util.ts";
 
 export const amaryoNoMaru: CrestDef = {
   id: "amaryo-no-maru",
@@ -133,3 +135,21 @@ export const ryoMitsuKenNiIchiNoJi: CrestDef = {
   },
   build: ryoMitsuKenNiIchiNoJiBuild,
 };
+
+export const kakuAmaryo = defineCrest({
+  id: "kaku-amaryo",
+  name: { en: "Square rain dragon", ja: "角雨竜" },
+  reading: "かくあまりょう",
+  romaji: "kaku amaryō",
+  frame: "none",
+  motifs: [{ motif: "dragon", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["角雨りう"],
+  source: { ...MEIJI_MONCHO, frame: 15, place: { en: "right page, first row, fourth column from the right: 角雨りう", ja: "右頁、一段目、右から四列目「角雨りう」" }, read: "2026-12-26", measured: true },
+  measured: "The outer coil is about 294 pixels wide and 281 high. Its rounded corners and shallow bends are kept separately. The head hangs from the upper left and turns right at the foot. The six long lines in the mane, the three short ones behind the eye and the lines in the coil are left white. The interior opens between the hooked ends. The lower right is broken in the print. The short strokes there are joined into the turn of the coil and the small claw above it. The isolated marks in the middle are left out.",
+  construction: {
+    en: "A rain dragon curls into a rounded square. Its striped mane fills the upper left corner and its head hangs down, with one round eye and a hooked snout. The body follows the four sides, with narrow white lines and little hooks reaching into the open middle.",
+    ja: "雨竜が角の丸い四角形に巻きます。左上の角に筋のあるたてがみが広がり、その下に顔が垂れます。顔には丸い目が一つあり、鼻先が鉤の形に曲がります。胴は四辺に沿って続き、細い白い筋が入り、小さな鉤が中央の空きへ伸びます。",
+  },
+  build: kakuAmaryoBuild,
+});

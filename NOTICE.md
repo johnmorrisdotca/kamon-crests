@@ -1185,6 +1185,18 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 糸輪に六つ積み石 (`itowa-ni-mutsu-tsumi-ishi`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), right page, first row, fourth column from the right (糸わに六ツつミ石). Read 2026-12-26. / 2026年12月26日に8コマ右頁、一段目、右から四列目「糸わに六ツつミ石」を確認しました。
 - 十三石 (`jusan-ishi`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), right page, second row, second column from the right (九ツ石). Read 2026-12-26. / 2026年12月26日に8コマ右頁、二段目、右から二列目「九ツ石」を確認しました。
 - 丸に枡 (`maru-ni-masu`) was measured from [frame 34](https://dl.ndl.go.jp/pid/780551/1/34), left page, second row, fourth column from the right (丸ニます). Read 2026-12-26. / 2026年12月26日に34コマ左頁、二段目、右から四列目「丸ニます」を確認しました。
+- 月形分銅 (`tsukigata-fundo`) was measured from [frame 35](https://dl.ndl.go.jp/pid/780551/1/35), left page, first row, third column from the right (月がたぶん銅). Read 2026-12-26. / 2026年12月26日に35コマ左頁、一段目、右から三列目「月がたぶん銅」を確認しました。
+- 石持ち三つ分銅（両欠け） (`kokumochi-mitsu-fundo-ryokake`) was measured from [frame 35](https://dl.ndl.go.jp/pid/780551/1/35), left page, first row, fourth column from the right (石持三ツふん銅). Read 2026-12-26. / 2026年12月26日に35コマ左頁、一段目、右から四列目「石持三ツふん銅」を確認しました。
+- 剣蛇の目（剣下がり） (`ken-janome-ken-sagari`) was measured from [frame 41](https://dl.ndl.go.jp/pid/780551/1/41), left page, second row, second column from the right (けんじやの目). Read 2026-12-26. / 2026年12月26日に41コマ左頁、二段目、右から二列目「けんじやの目」を確認しました。
+- 十文字鎌 (`jumonjigama`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), right page, second row, fourth column from the right (十文字かま). Read 2026-12-26. / 2026年12月26日に22コマ右頁、二段目、右から四列目「十文字かま」を確認しました。
+- 二つ追い掛け雲 (`futatsu-oikake-gumo`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780551/1/32), right page, second row, second column from the right (くも). Read 2026-12-26. / 2026年12月26日に32コマ右頁、二段目、右から二列目「くも」を確認しました。
+- 七つ割り源氏車 (`nanatsu-wari-genji-guruma`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780551/1/32), right page, first row, second column from the right (七ツ割源氏車). Read 2026-12-26. / 2026年12月26日に32コマ右頁、一段目、右から二列目「七ツ割源氏車」を確認しました。
+- 松田波 (`matsuda-nami`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), right page, second row, fifth column from the right (松田なみ). Read 2026-12-26. / 2026年12月26日に28コマ右頁、二段目、右から五列目「松田なみ」を確認しました。
+- 角雨竜 (`kaku-amaryo`) was measured from [frame 15](https://dl.ndl.go.jp/pid/780551/1/15), right page, first row, fourth column from the right (角雨りう). Read 2026-12-26. / 2026年12月26日に15コマ右頁、一段目、右から四列目「角雨りう」を確認しました。
+- 丸に三つ輪鼓 (`maru-ni-mitsu-ryugo`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780551/1/14), left page, second row, fifth column from the right (丸に三ツりうご). Read 2026-12-26. / 2026年12月26日に14コマ左頁、二段目、右から五列目「丸に三ツりうご」を確認しました。
+- 石持ち鱗 (`kokumochi-uroko`) was measured from [frame 30](https://dl.ndl.go.jp/pid/780551/1/30), right page, second row, fifth column from the right (石持うろこ). Read 2026-12-26. / 2026年12月26日に30コマ右頁、二段目、右から五列目「石持うろこ」を確認しました。
+- 表一文銭 (`omote-ichi-mon-sen`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, first row, first column from the right (おもて一文銭). Read 2026-12-26. / 2026年12月26日に44コマ左頁、一段目、右から一列目「おもて一文銭」を確認しました。
+- 裏一文銭 (`ura-ichi-mon-sen`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, second row, first column from the right (うら一文銭). Read 2026-12-26. / 2026年12月26日に44コマ左頁、二段目、右から一列目「うら一文銭」を確認しました。
 
 ## Names, readings and houses
 

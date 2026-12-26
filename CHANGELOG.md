@@ -55,6 +55,18 @@ All notable changes to this project are written here. The format follows
 - **糸輪に六つ積み石 (`itowa-ni-mutsu-tsumi-ishi`).** Six rectangular stones stand in three courses inside a thread ring. Three lie along the bottom, two cover the joints below and one sits on top. Measured from frame 8 of the 1891 crest book. 糸輪の中に長方形の石六つを三段に積みます。下に三つ並べ、その継ぎ目の上に二つ置き、いちばん上に一つ置きます。1891年の紋帳の8コマの図から寸法を取りました。
 - **十三石 (`jusan-ishi`).** Thirteen square stones form a stepped cross. The five rows contain one, three, five, three and one stone. Fine white seams separate neighbouring squares. Measured from frame 8 of the 1891 crest book. 正方形の石十三個を階段状の十字に並べます。上から一個、三個、五個、三個、一個の五段です。となり合う石の間に細い白い目地を残します。1891年の紋帳の8コマの図から寸法を取りました。
 - **丸に枡 (`maru-ni-masu`).** A measuring box stands upright inside a circle. A broad square rim surrounds a single square opening. Measured from frame 34 of the 1891 crest book. 輪の中に枡をまっすぐ置きます。太い四角の縁で、正方形の穴を一つ囲みます。1891年の紋帳の34コマの図から寸法を取りました。
+- **月形分銅 (`tsukigata-fundo`).** A round scale weight with a white crescent on either side. Measured from frame 35 of the 1891 crest book. 丸い分銅の左右を三日月形に白く抜いた紋です。1891年の紋帳の35コマの図から寸法を取りました。
+- **石持ち三つ分銅（両欠け） (`kokumochi-mitsu-fundo-ryokake`).** Three white scale weights, each with two round notches, on a black disc. Measured from frame 35 of the 1891 crest book. 黒い円に、左右を丸く欠き取った白い分銅を三つ置いた紋です。1891年の紋帳の35コマの図から寸法を取りました。
+- **剣蛇の目（剣下がり） (`ken-janome-ken-sagari`).** Three rings and three swords around a disc, with a sword pointing straight down. Measured from frame 41 of the 1891 crest book. 小さな丸のまわりに輪と剣を三つずつ並べ、一本の剣をまっすぐ下に向けた紋です。1891年の紋帳の41コマの図から寸法を取りました。
+- **十文字鎌 (`jumonjigama`).** Four sickles form a disc with a straight cross and four triangular openings. Measured from frame 22 of the 1891 crest book. 四本の鎌を円くつなぎ、まっすぐな十字の間を四か所、三角形に白く抜いた紋です。1891年の紋帳の22コマの図から寸法を取りました。
+- **二つ追い掛け雲 (`futatsu-oikake-gumo`).** Two clouds of unequal size curl around an open middle. Measured from frame 32 of the 1891 crest book. 大きさの違う二つの雲が、中央の空きのまわりを巻く紋です。1891年の紋帳の32コマの図から寸法を取りました。
+- **七つ割り源氏車 (`nanatsu-wari-genji-guruma`).** Seven widening spokes and seven curved blocks inside a rim divided into seven parts. Measured from frame 32 of the 1891 crest book. 七本の広がる輻と七つの輪木を、七つに分かれた外輪で囲んだ紋です。1891年の紋帳の32コマの図から寸法を取りました。
+- **松田波 (`matsuda-nami`).** Three leftward curling waves above three level bands of water in a medium ring. Measured from frame 28 of the 1891 crest book. 中輪の中に左へ巻く波を三つ立て、その下に水の帯を水平に三本並べた紋です。1891年の紋帳の28コマの図から寸法を取りました。
+- **角雨竜 (`kaku-amaryo`).** A rain dragon coiled into a rounded square with a striped mane in the upper left corner. Measured from frame 15 of the 1891 crest book. 雨竜が角の丸い四角形に巻き、左上の角に筋のあるたてがみを広げた紋です。1891年の紋帳の15コマの図から寸法を取りました。
+- **丸に三つ輪鼓 (`maru-ni-mitsu-ryugo`).** Three crossed spools form a six-pointed star in a ring. Measured from frame 14 of the 1891 crest book. 輪の中で輪鼓を三つ交差させ、六つの先のある星形にした紋です。1891年の紋帳の14コマの図から寸法を取りました。
+- **石持ち鱗 (`kokumochi-uroko`).** Three white triangular scales on a black disc, one above two. Measured from frame 30 of the 1891 crest book. 黒い円の中に白い三角形の鱗を上に一つ、下に二つ置いた紋です。1891年の紋帳の30コマの図から寸法を取りました。
+- **表一文銭 (`omote-ichi-mon-sen`).** A round coin with a double square frame and the four characters 寛永通寶. Measured from frame 44 of the 1891 crest book. 四角い穴を二重の枠で囲み、「寛永通寶」の四文字を入れた銭の表を描いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
+- **裏一文銭 (`ura-ichi-mon-sen`).** One coin with a broad rim and two square outlines round the hole. Measured from frame 44 of the 1891 crest book. 太い縁のある銭を一枚描き、穴のまわりに四角い枠を二重に置いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 
 ### Changed
 
