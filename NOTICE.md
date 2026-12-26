@@ -1234,6 +1234,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 弦巴 (`tsuru-tomoe`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), right page, first row, fifth column from the right (つるともへ). Read 2026-12-26. / 2026年12月26日に12コマ右頁、一段目、右から五列目「つるともへ」を確認しました。
 - 重ね三つ巴 (`kasane-mitsu-domoe`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), right page, second row, second column from the right (かさね三ツ巴). Read 2026-12-26. / 2026年12月26日に12コマ右頁、二段目、右から二列目「かさね三ツ巴」を確認しました。
 - 太田桔梗 (`ota-kikyo`) was measured from [frame 40](https://dl.ndl.go.jp/pid/780551/1/40), right page, first row, fourth column from the right (太田きゝやう). Read 2026-12-26. / 2026年12月26日に40コマ右頁、一段目、右から四列目「太田きゝやう」を確認しました。
+- 割り立ち葵 (`wari-tachi-aoi`) was measured from [frame 38](https://dl.ndl.go.jp/pid/780551/1/38), right page, second row, third column from the right (わりたちあふひ). Read 2026-12-26. / 2026年12月26日に38コマ右頁、二段目、右から三列目「わりたちあふひ」を確認しました。
 
 ## Names, readings and houses
 

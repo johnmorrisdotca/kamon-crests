@@ -122,6 +122,7 @@ export default {
     "mitsu-tsuru-aoi-maru": "Drei rankende Stockrosen im Kreis",
     "mitsu-wari-aoi": "Dreifach geteilte Stockrose",
     "mitsu-wari-tachi-aoi": "Dreifach geteilte stehende Stockrose",
+    "wari-tachi-aoi": "Geteilte stehende Stockrose",
     "futaba-oikake-aoi": "Zwei einander jagende Malvenblätter",
     "hanatsuki-itsutsu-aoi": "Fünf Stockrosenblätter mit Blüten",
     "aoi-guruma": "Stockrosenrad",

@@ -122,6 +122,7 @@ export default {
     "mitsu-tsuru-aoi-maru": "덩굴 접시꽃 셋의 원형",
     "mitsu-wari-aoi": "삼등분한 접시꽃",
     "mitsu-wari-tachi-aoi": "삼등분한 세운 접시꽃",
+    "wari-tachi-aoi": "둘로 나뉜 세운 접시꽃",
     "futaba-oikake-aoi": "뒤쫓는 접시꽃 잎 둘",
     "hanatsuki-itsutsu-aoi": "꽃이 달린 다섯 잎 접시꽃",
     "aoi-guruma": "접시꽃 수레바퀴",

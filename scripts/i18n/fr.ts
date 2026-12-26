@@ -122,6 +122,7 @@ export default {
     "mitsu-tsuru-aoi-maru": "Trois roses trémières à vrilles en rond",
     "mitsu-wari-aoi": "Rose trémière divisée en trois",
     "mitsu-wari-tachi-aoi": "Rose trémière dressée divisée en trois",
+    "wari-tachi-aoi": "Rose trémière dressée divisée",
     "futaba-oikake-aoi": "Deux feuilles de rose trémière qui se poursuivent",
     "hanatsuki-itsutsu-aoi": "Cinq feuilles de rose trémière avec fleurs",
     "aoi-guruma": "Roue de rose trémière",

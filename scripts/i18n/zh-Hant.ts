@@ -122,6 +122,7 @@ export default {
     "mitsu-tsuru-aoi-maru": "三片帶蔓葵葉圍成的圓",
     "mitsu-wari-aoi": "三等分的葵葉",
     "mitsu-wari-tachi-aoi": "三等分的直立葵葉",
+    "wari-tachi-aoi": "分開的直立葵葉",
     "futaba-oikake-aoi": "二葉追葵",
     "hanatsuki-itsutsu-aoi": "帶花的五片葵葉",
     "aoi-guruma": "葵葉車輪",

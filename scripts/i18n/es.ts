@@ -122,6 +122,7 @@ export default {
     "mitsu-tsuru-aoi-maru": "Círculo de tres malvarrosas con tallo",
     "mitsu-wari-aoi": "Malvarrosa dividida en tres partes",
     "mitsu-wari-tachi-aoi": "Malvarrosa erguida dividida en tres partes",
+    "wari-tachi-aoi": "Malvarrosa erguida dividida",
     "futaba-oikake-aoi": "Dos hojas de malvarrosa que se persiguen",
     "hanatsuki-itsutsu-aoi": "Cinco hojas de malvarrosa con flores",
     "aoi-guruma": "Rueda de malvarrosa",

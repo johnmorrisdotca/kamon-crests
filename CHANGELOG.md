@@ -104,6 +104,7 @@ All notable changes to this project are written here. The format follows
 - **弦巴 (`tsuru-tomoe`).** Three tomoe inside a ring with two curved openings divided at top and bottom. Measured from frame 12 of the 1891 crest book. 上下のつなぎで左右に二つの弧の形の穴を空けた輪に、巴を三つ入れた紋です。1891年の紋帳の12コマの図から寸法を取りました。
 - **重ね三つ巴 (`kasane-mitsu-domoe`).** Three broad tomoe fill a disc, with three bent lines meeting in the middle. Measured from frame 12 of the 1891 crest book. 三つの太い巴で円を埋め、折れ曲がった白線三本を中心で合わせた紋です。1891年の紋帳の12コマの図から寸法を取りました。
 - **太田桔梗 (`ota-kikyo`).** Five separate pointed petals with short white stamens inside a ring. Measured from frame 40 of the 1891 crest book. 輪の中に先のとがった花びらを五枚離して置き、それぞれに短い白いしべを入れた紋です。1891年の紋帳の40コマの図から寸法を取りました。
+- **割り立ち葵 (`wari-tachi-aoi`).** Two halves of a standing hollyhock leaf flank a long bud above a four-petalled flower. Measured from frame 38 of the 1891 crest book. 立てた葵の葉を左右に分け、間に細長いつぼみ、その下に花びらが四枚の花を置いた紋です。1891年の紋帳の38コマの図から寸法を取りました。
 
 ### Changed
 
