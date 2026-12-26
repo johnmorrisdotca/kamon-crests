@@ -922,6 +922,7 @@ export default {
     "hitotsu-kara-uchiwa": "一把唐團扇",
     "kuwana-uchiwa": "桑名團扇",
     "takanoha-uchiwa": "鷹羽團扇",
+    "takanoha-uchiwa-misuji": "鷹羽團扇（三道紋）",
     "teasobi-uchiwa": "手玩團扇",
     "tsuru-uchiwa": "帶葉蔓的團扇",
     "hosowa-ni-nihon-uchiwa": "細圈內的兩把團扇",

@@ -922,6 +922,7 @@ export default {
     "hitotsu-kara-uchiwa": "Un abanico redondo chino",
     "kuwana-uchiwa": "Abanico redondo de Kuwana",
     "takanoha-uchiwa": "Abanico de plumas de halcón",
+    "takanoha-uchiwa-misuji": "Abanico de plumas de halcón (tres franjas)",
     "teasobi-uchiwa": "Abanico redondo de juego",
     "tsuru-uchiwa": "Abanico redondo con una enredadera de hojas",
     "hosowa-ni-nihon-uchiwa": "Dos abanicos redondos en un aro fino",

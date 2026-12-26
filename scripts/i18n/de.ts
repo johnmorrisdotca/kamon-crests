@@ -922,6 +922,7 @@ export default {
     "hitotsu-kara-uchiwa": "Ein chinesischer Rundfächer",
     "kuwana-uchiwa": "Kuwana-Rundfächer",
     "takanoha-uchiwa": "Fächer aus Habichtsfedern",
+    "takanoha-uchiwa-misuji": "Fächer aus Habichtsfedern (drei Streifen)",
     "teasobi-uchiwa": "Spiel-Rundfächer",
     "tsuru-uchiwa": "Rundfächer mit Blattranke",
     "hosowa-ni-nihon-uchiwa": "Zwei Rundfächer im dünnen Ring",

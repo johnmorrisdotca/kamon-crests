@@ -922,6 +922,7 @@ export default {
     "hitotsu-kara-uchiwa": "Un éventail rond chinois",
     "kuwana-uchiwa": "Éventail rond de Kuwana",
     "takanoha-uchiwa": "Éventail en plumes de faucon",
+    "takanoha-uchiwa-misuji": "Éventail en plumes de faucon (trois bandes)",
     "teasobi-uchiwa": "Éventail rond de jeu",
     "tsuru-uchiwa": "Éventail rond à vrilles",
     "hosowa-ni-nihon-uchiwa": "Deux éventails ronds dans un anneau fin",

@@ -922,6 +922,7 @@ export default {
     "hitotsu-kara-uchiwa": "당풍 둥근 부채 하나",
     "kuwana-uchiwa": "구와나 둥근 부채",
     "takanoha-uchiwa": "매 깃 부채",
+    "takanoha-uchiwa-misuji": "매 깃 부채 (세 줄)",
     "teasobi-uchiwa": "손놀이 둥근 부채",
     "tsuru-uchiwa": "잎 달린 덩굴을 그린 둥근 부채",
     "hosowa-ni-nihon-uchiwa": "가는 고리 안의 둥근 부채 둘",
