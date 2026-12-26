@@ -179,6 +179,7 @@ export default {
     "kokumochi-umebachi": "Pflaumenschale auf schwarzer Scheibe",
     "goyo-ume": "Pflaumenblüte mit fünf Feldern",
     "kage-neji-ume": "Gedrehte Pflaumenblüte in Umrissform",
+    "wamashiki-ume": "Pflaumenblüte aus überlappenden Ringen",
     "kasane-ume": "Überlagerte Pflaumenblüte",
     "nioi-muko-ume": "Duftende Pflaumenblüte von vorn",
     "maru-ni-ume-bachi": "Pflaumenschale im Kreis",

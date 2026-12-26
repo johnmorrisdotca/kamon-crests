@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **輪ましき梅 (`wamashiki-ume`).** Five rings turn around an open centre. Each ring passes over the one before it and disappears behind the next. Measured from frame 30 of the 1891 crest book. 五つの輪を中央を空けて回しながら並べます。どの輪も一つ前の輪の上を通り、次の輪の後ろに隠れます。1891年の紋帳の30コマの図から寸法を取りました。
 - **光琳裏梅 (`korin-ura-ume`).** A broad plum blossom has five soft lobes in one outline. In the middle a five-pointed calyx has two curved white lines and a short stalk ending to the right. Measured from frame 30 of the 1891 crest book. 横に広い梅の花に、五つの丸いふくらみを一つの輪郭で作ります。中央には先のとがった五つのがくを置き、白い曲線を二本入れ、短い柄を右へ伸ばします。1891年の紋帳の30コマの図から寸法を取りました。
 - **重ね梅 (`kasane-ume`).** Five round petals turn around a single point. Each overlaps the one before it, leaving a curved white line from the middle to the edge. Measured from frame 30 of the 1891 crest book. 丸い花びら五枚を一点のまわりに回して並べます。それぞれ一つ前の花びらに重なり、中央から縁まで白い曲線が一本ずつ通ります。1891年の紋帳の30コマの図から寸法を取りました。
 - **陰陽裏梅 (`inyo-ura-ume`).** Five rounded petals form a single face with five more peeking out behind them. A five-pointed calyx lies over the middle, with two white curves and a short stalk bending to the right. Measured from frame 30 of the 1891 crest book. 丸い花びら五枚が一つにつながり、奥からさらに五枚の花びらがのぞきます。中央に先のとがった五つのがくを重ね、白い曲線を二本入れ、短い柄を右に曲げます。1891年の紋帳の30コマの図から寸法を取りました。

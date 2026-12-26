@@ -3,6 +3,7 @@ import { R } from "../construct/geo.ts";
 import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { wamashikiUmeBuild } from "./drawn/wamashiki-ume.ts";
 import { korinUraUmeBuild } from "./drawn/korin-ura-ume.ts";
 import { kasaneUmeBuild } from "./drawn/kasane-ume.ts";
 import { inyoUraUmeBuild } from "./drawn/inyo-ura-ume.ts";
@@ -808,4 +809,22 @@ export const korinUraUme = defineCrest({
     ja: "横に広い梅の花に、五つの丸いふくらみを一つの輪郭で作ります。中央には先のとがった五つのがくを置き、白い曲線を二本入れ、短い柄を右へ伸ばします。",
   },
   build: korinUraUmeBuild,
+});
+
+export const wamashikiUme = defineCrest({
+  id: "wamashiki-ume",
+  name: { en: "Plum of overlapping rings", ja: "輪ましき梅" },
+  reading: "わましきうめ",
+  romaji: "wamashiki ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["わましき梅"],
+  source: { ...MEIJI_MONCHO, frame: 30, place: { en: "right page, second row, second column from the right: わましき梅", ja: "右頁、二段目、右から二列目「わましき梅」" }, read: "2026-12-27", measured: true },
+  measured: "At a reach of 96 the outer and inner radii are about 41 to 43 and 35 to 37. All five rings use radii 42 and 36 on a circle of radius 54. The turns are 72 degrees apart, with the upper ring about 3 degrees left of upright. Each overlap is cut at the outer edge of the next ring with a narrow white gap.",
+  construction: {
+    en: "Five rings turn around an open centre. Each ring passes over the one before it and disappears behind the next.",
+    ja: "五つの輪を中央を空けて回しながら並べます。どの輪も一つ前の輪の上を通り、次の輪の後ろに隠れます。",
+  },
+  build: wamashikiUmeBuild,
 });
