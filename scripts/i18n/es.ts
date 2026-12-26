@@ -1008,6 +1008,7 @@ export default {
     "kage-no-kutsuwa": "Bocado de caballo en contorno",
     "mitsu-bishi-kutsuwa": "Tres bocados de caballo en forma de rombo",
     "manji-kutsuwa": "Bocado de caballo en forma de manji",
+    "rokkaku-kutsuwa": "Bocado de caballo hexagonal",
     "neji-kutsuwa": "Bocados de caballo retorcidos",
     "genji-guruma": "Rueda de carreta Genji",
     "kazaguruma": "Molinillo de viento",

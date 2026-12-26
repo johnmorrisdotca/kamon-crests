@@ -1008,6 +1008,7 @@ export default {
     "kage-no-kutsuwa": "Mors de cheval en contour",
     "mitsu-bishi-kutsuwa": "Trois mors de cheval en losange",
     "manji-kutsuwa": "Mors de cheval en forme de manji",
+    "rokkaku-kutsuwa": "Mors de cheval hexagonal",
     "neji-kutsuwa": "Mors de cheval torsadés",
     "genji-guruma": "Roue de char genji",
     "kazaguruma": "Moulinet",

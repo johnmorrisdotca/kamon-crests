@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **六角轡 (`rokkaku-kutsuwa`).** A horse bit with eight sides and four triangular openings. Measured from frame 31 of the 1891 crest book. 八つの辺を持つ轡に三角の穴を四つ開けた紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **万字轡 (`manji-kutsuwa`).** Four cuts in a round horse bit leave a manji. Measured from frame 31 of the 1891 crest book. 丸い轡に四つの切れ込みを入れ、万字の形を残した紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **三つ菱轡 (`mitsu-bishi-kutsuwa`).** Three lozenge horse bits form the faces of a cube. Measured from frame 31 of the 1891 crest book. 菱形の轡を三つ、立方体の面のように並べた紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **菫 (`sumire`).** One violet of five round petals, with a small toothed leaf on each side, a tall leaf under it and two broad leaves. Measured from frame 44 of the 1891 crest book. 五つの丸い花びらの菫を一輪描き、両脇に先の分かれた小さな葉、下にまっすぐな葉と幅の広い二枚の葉を添えた紋です。1891年の紋帳の44コマの図から寸法を取りました。- **三本傘 (`sanbon-gasa`).** One open umbrella stands over two closed ones, whose sticks cross behind its handle. Measured from frame 18 of the 1891 crest book. 開いた傘を一本立て、その下に閉じた傘を二本、柄を交差させて置いた紋です。1891年の紋帳の18コマの図から寸法を取りました。

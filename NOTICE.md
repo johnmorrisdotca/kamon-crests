@@ -1158,6 +1158,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 三つ割り玉 (`mitsuwari-tama`) was measured from [frame 26](https://dl.ndl.go.jp/pid/780551/1/26), right page, first row, third column from the right (三ツわり玉). Read 2026-12-26. / 2026年12月26日に26コマ右頁、一段目、右から三列目「三ツわり玉」を確認しました。
 - 三つ菱轡 (`mitsu-bishi-kutsuwa`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, second row, fifth column from the right (三ツひしくつわ). Read 2026-12-26. / 2026年12月26日に31コマ右頁、二段目、右から五列目「三ツひしくつわ」を確認しました。
 - 万字轡 (`manji-kutsuwa`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), left page, first row, second column from the right (万字くつわ). Read 2026-12-26. / 2026年12月26日に31コマ左頁、一段目、右から二列目「万字くつわ」を確認しました。
+- 六角轡 (`rokkaku-kutsuwa`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), left page, second row, third column from the right (六角くつわ). Read 2026-12-26. / 2026年12月26日に31コマ左頁、二段目、右から三列目「六角くつわ」を確認しました。
 
 ## Names, readings and houses
 
