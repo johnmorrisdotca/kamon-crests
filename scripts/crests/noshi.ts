@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { noshiBishiBuild } from "./drawn/noshi-bishi.ts";
 import { futatsuMukaiNoshiBuild } from "./drawn/futatsu-mukai-noshi.ts";
 import { chigaiNoshiBuild } from "./drawn/chigai-noshi.ts";
 import { noshiChoBuild } from "./drawn/noshi-cho.ts";
@@ -202,4 +203,22 @@ export const futatsuMukaiNoshi = defineCrest({
     ja: "熨斗を二つ向かい合わせ、中央に梨の形のすき間を残して円を作ります。三重の帯は上でとがります。左右に二本ずつ紐を渡し、下では短い縦の紐で帯をまとめます。",
   },
   build: futatsuMukaiNoshiBuild,
+});
+
+export const noshiBishi = defineCrest({
+  id: "noshi-bishi",
+  name: { en: "Noshi lozenge", ja: "熨斗菱" },
+  reading: "のしびし",
+  romaji: "noshi bishi",
+  frame: "none",
+  motifs: [{ motif: "noshi", count: 2, arrangement: "radial" }],
+  families: [],
+  aliases: ["のしびし"],
+  source: { ...MEIJI_MONCHO, frame: 31, place: { en: "right page, second row, fourth column from the right: のしびし", ja: "右頁、二段目、右から四列目「のしびし」" }, read: "2026-12-26", measured: true },
+  measured: "The lozenge is about 319 pixels across and 265 high. A curved band of about 38 pixels in width runs down each side of the central opening. Each has two folded tips turned inwards. The slanted ties at the top and foot have three panels apiece. The two sides are made equal by a half turn. The longer side of each tie runs along the sloping edge of the lozenge.",
+  construction: {
+    en: "Two folded noshi make a lozenge with an open middle. A curved strip on each side has two ends folded inwards. White lines divide the pointed side panels in two. Three short bands tie the strips at the top and three more at the bottom.",
+    ja: "折り返した熨斗を二つ合わせ、中央を空けた菱形にします。左右の曲がった帯は、二つの端を内側へ折り返します。横のとがった部分を白い線で二つに分け、上と下をそれぞれ三本の短い帯で結びます。",
+  },
+  build: noshiBishiBuild,
 });

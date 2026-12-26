@@ -1105,6 +1105,7 @@ export default {
     "tabane-noshi": "Gebündelte Noshi",
     "katabami-noshi": "Noshi in Sauerkleeform",
     "yukiwa-ni-chigai-ori-noshi": "Gekreuzte gefaltete Noshi im Schneering",
+    "noshi-bishi": "Noshi-Raute",
     "noshi-no-maru": "Noshi-Streifen im Kreis",
     "mitsuwari-hane": "Drei geteilte Federballfedern",
     "hitotsu-hane": "Ein Federball",

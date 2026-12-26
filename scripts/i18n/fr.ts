@@ -1105,6 +1105,7 @@ export default {
     "tabane-noshi": "Noshi en gerbe",
     "katabami-noshi": "Oxalide en noshi",
     "yukiwa-ni-chigai-ori-noshi": "Noshi pliés croisés dans un anneau de neige",
+    "noshi-bishi": "Losange de noshi",
     "noshi-no-maru": "Bandes noshi dans un anneau",
     "mitsuwari-hane": "Trois plumes de volant divisées",
     "hitotsu-hane": "Un volant",

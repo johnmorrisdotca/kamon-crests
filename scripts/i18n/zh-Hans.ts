@@ -1105,6 +1105,7 @@ export default {
     "tabane-noshi": "一束礼签",
     "katabami-noshi": "酢浆草熨斗",
     "yukiwa-ni-chigai-ori-noshi": "雪轮内交叉的折叠礼签",
+    "noshi-bishi": "礼签菱形",
     "noshi-no-maru": "圆环中的礼签",
     "mitsuwari-hane": "三等分的毽羽",
     "hitotsu-hane": "一个毽子",

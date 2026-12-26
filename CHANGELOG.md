@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **熨斗菱 (`noshi-bishi`).** Two folded noshi tied at the top and bottom form a lozenge. Measured from frame 31 of the 1891 crest book. 折り返した熨斗を二つ、上下で結んで菱形にした紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **二つ向かい熨斗 (`futatsu-mukai-noshi`).** Two facing noshi with three nested bands and a tie on each side. Measured from frame 31 of the 1891 crest book. 熨斗を二つ向かい合わせ、三重の帯を左右で結んだ紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **違い熨斗 (`chigai-noshi`).** Two folded noshi cross near the foot. Measured from frame 31 of the 1891 crest book. 折り返した熨斗を二つ、下のほうで交差させた紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **二枚梶の葉 (`nimai-kaji-no-ha`).** Two paper-mulberry leaves point in opposite directions. Measured from frame 20 of the 1891 crest book. 梶の葉を二枚、互いに反対の向きに並べた紋です。1891年の紋帳の20コマの図から寸法を取りました。

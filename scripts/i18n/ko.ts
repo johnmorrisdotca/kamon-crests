@@ -1105,6 +1105,7 @@ export default {
     "tabane-noshi": "묶은 노시",
     "katabami-noshi": "괭이밥 모양 노시",
     "yukiwa-ni-chigai-ori-noshi": "눈 고리 안에서 엇갈린 접은 노시",
+    "noshi-bishi": "노시 마름모",
     "noshi-no-maru": "노시의 원형",
     "mitsuwari-hane": "삼등분한 깃털공 날개",
     "hitotsu-hane": "깃털공 하나",
