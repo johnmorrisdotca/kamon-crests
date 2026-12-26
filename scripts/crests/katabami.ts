@@ -3,6 +3,7 @@ import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 import { inomeKatabamiBuild } from "./drawn/inome-katabami.ts";
 import { chukageKatabamiBuild } from "./drawn/chukage-katabami.ts";
+import { yotsuKatabamiBuild } from "./drawn/yotsu-katabami.ts";
 
 export const maruNiJakushuKatabami = defineCrest({
   id: "maru-ni-jakushu-katabami",
@@ -133,4 +134,22 @@ export const chukageKatabami = defineCrest({
     ja: "太い黒い縁が三枚の白いハート形の葉を囲みます。小さな白い円から各葉に先のとがった黒いがくを伸ばします。",
   },
   build: chukageKatabamiBuild,
+});
+
+export const yotsuKatabami = defineCrest({
+  id: "yotsu-katabami",
+  name: { en: "Four-leaf wood sorrel", ja: "四つ片喰" },
+  reading: "よつかたばみ",
+  romaji: "yotsu katabami",
+  frame: "none",
+  motifs: [{ motif: "wood-sorrel", count: 4, arrangement: "radial" }],
+  families: [],
+  aliases: [],
+  source: { ...MEIJI_MONCHO, frame: 17, place: { en: "left page, first row, third column from the right: 四ツかたばミ", ja: "左頁、一段目、右から三列目「四ツかたばミ」" }, read: "2026-12-26", measured: true },
+  measured: "The four leaves are set at quarter turns, with the two lobes of each equal. On the leaf grid the lobes average 32 in radius at (±25, 62), and the centre is 14 in radius. The four slit-shaped openings run to 40 from the centre. The cuts straighten the uneven printed sides.",
+  construction: {
+    en: "Four heart-shaped leaves surround a round centre. Each has a pointed white sepal. A narrow opening lies between each pair of leaves.",
+    ja: "丸い芯を四枚のハート形の葉が囲みます。各葉には先のとがった白いがくが一つあり、隣り合う葉の間には細い空きがあります。",
+  },
+  build: yotsuKatabamiBuild,
 });
