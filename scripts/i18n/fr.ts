@@ -142,6 +142,7 @@ export default {
     "daki-awa": "Tiges de millet enlacées",
     "yotsu-ami": "Quatre mailles de filet",
     "mitsu-icho": "Trois feuilles de ginkgo",
+    "janome-icho": "Ginkgo à œil de serpent",
     "mitsu-mawari-icho": "Trois feuilles de ginkgo tournantes",
     "rokkaku-icho": "Ginkgo hexagonal",
     "kikko-mitsu-icho": "Trois feuilles de ginkgo en forme de carapace",
