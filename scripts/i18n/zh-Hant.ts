@@ -1109,6 +1109,7 @@ export default {
     "hana-fundo": "花形砝碼",
     "maru-ni-hana-fundo": "圓框內的花形砝碼",
     "chukage-fundo": "中陰線的砝碼",
+    "tsukigata-fundo": "帶月牙的砝碼",
     "kanawa-fundo": "金環分銅",
     "maru-ni-fundo": "圓框內的砝碼",
     "kokumochi-mitsu-fundo": "黑圓底上的三個砝碼",

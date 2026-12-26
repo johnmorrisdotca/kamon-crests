@@ -1109,6 +1109,7 @@ export default {
     "hana-fundo": "Pesa de balanza floral",
     "maru-ni-hana-fundo": "Pesa de balanza floral en un círculo",
     "chukage-fundo": "Pesa de balanza en contorno medio",
+    "tsukigata-fundo": "Pesa de balanza con medias lunas",
     "kanawa-fundo": "Pesas de balanza de anillo metálico",
     "maru-ni-fundo": "Pesa de balanza en un círculo",
     "kokumochi-mitsu-fundo": "Tres pesas de balanza sobre disco negro",

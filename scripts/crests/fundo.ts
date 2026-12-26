@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { tsukigataFundoBuild } from "./drawn/tsukigata-fundo.ts";
 import { chukageFundoBuild, hanaFundoBuild, kokumochiMitsuFundoBuild, maruNiHanaFundoBuild } from "./drawn/fundo.ts";
 import { kasaneMitsuFundoBuild } from "./drawn/kasane-mitsu-fundo.ts";
 import { defineCrest } from "./util.ts";
@@ -91,4 +92,22 @@ export const kanawaFundo = defineCrest({
   measured: "In a crop whose corner is at (290, 890) of the full-size frame, the three round bodies are about 88 pixels in radius, with their centres about 73 pixels from the middle of the figure at (168, 174); the notches are about 26 pixels in radius, the inner one on the middle and the outer one as far beyond the body's centre. At 0.57 units to the pixel these are set to 50, 42 and 15 units, so the outer notch circles stay on the page. The print's three weights differ by several pixels and lean about 6 degrees; here they are exact copies with one upright. The upper weight lies over the lower left, the lower left over the lower right, and the lower right over the upper. The white line is 1.65 units.",
   source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, third row, fourth column from the right: かなワふんどう", ja: "左頁、三段目、右から四列目「かなワふんどう」" }, read: "2026-12-21", measured: true },
   build: kasaneMitsuFundoBuild,
+});
+
+export const tsukigataFundo = defineCrest({
+  id: "tsukigata-fundo",
+  name: { en: "Crescent scale weight", ja: "月形分銅" },
+  reading: "つきがたふんどう",
+  romaji: "tsukigata fundo",
+  frame: "none",
+  motifs: [{ motif: "weight", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["月がたぶん銅"],
+  source: { ...MEIJI_MONCHO, frame: 35, place: { en: "left page, first row, third column from the right: 月がたぶん銅", ja: "左頁、一段目、右から三列目「月がたぶん銅」" }, read: "2026-12-26", measured: true },
+  measured: "The disc measures about 164 pixels in radius. On a radius of 96 the larger side arcs have radii of 34 and 35, the smaller ones 24 and 20. Each side takes the same radii, 34 and 22, on centres 65 and 75 from the middle. The two pairs are levelled and mirrored. The enclosed crescents are white and the small round areas at the rim are ink like the body.",
+  construction: {
+    en: "A round scale weight with a white crescent cut into each side. The two crescents curve towards the middle, leaving a round lobe of ink at each edge.",
+    ja: "丸い分銅の左右に、三日月形の白い抜きを一つずつ入れます。二つの三日月は中心のほうへふくらみ、左右の縁には丸い黒い部分が残ります。",
+  },
+  build: tsukigataFundoBuild,
 });
