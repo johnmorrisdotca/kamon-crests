@@ -249,7 +249,7 @@ export const irichigaiWariTsuta = defineCrest({
   families: [],
   aliases: ["入ちがひわりつた"],
   source: { ...MEIJI_MONCHO, frame: 27, place: { en: "right page, second row, fifth column from the right: 入ちがひわりつた", ja: "右頁、二段目、右から五列目「入ちがひわりつた」" }, read: "2026-12-26", measured: true },
-  measured: "The disc is about 320 print pixels across. In a radius of 96 the two joints stand 86 to either side and 30 above or below the middle. Each is cut off by the circle. The two leaves are brought to the same size and turned half a turn apart. The scalloped inner edges and veins are read from the clearer left half and the upper right lobe. The open spaces between the leaves are white, the edges of their lobes and the veins are white lines of width 1.8.",
+  measured: "The disc is about 320 print pixels across. In a radius of 96 the two joints stand 86 to either side and 30 above or below the middle. Each is cut off by the circle. The two leaves are brought to the same size and turned half a turn apart. The scalloped inner edges and veins are read from the clearer left half and the upper right lobe. The white spaces between the leaves narrow to 2 at the top and bottom of the circle. The edges of the lobes and the veins are white lines of width 1.8.",
   construction: {
     en: "Two split ivy leaves fill a circle. The round joints sit at the lower left and upper right, cut off by the rim. The broad outer lobes follow the circle and the smaller lobes reach towards each other in the middle. Curved white veins spread from the joints.",
     ja: "割り蔦を二枚、丸い形に収めます。丸い節は左下と右上にあり、外周で切れています。広い裂片は円周に沿い、小さい裂片は中央で互いに向かって伸びます。節から白い葉脈が弧を描いて広がります。",
