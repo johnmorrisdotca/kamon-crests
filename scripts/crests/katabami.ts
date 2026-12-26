@@ -1,6 +1,7 @@
 import { futowaNiTsuruKatabamiBuild, hanareKenKatabamiBuild, sakaiKatabamiBuild, mitsuWariKatabamiBuild, tsuruKatabamiBuild } from "./drawn/katabami.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
+import { inomeKatabamiBuild } from "./drawn/inome-katabami.ts";
 
 export const maruNiJakushuKatabami = defineCrest({
   id: "maru-ni-jakushu-katabami",
@@ -95,4 +96,22 @@ export const mitsuWariKatabami = defineCrest({
   build(c) {
     mitsuWariKatabamiBuild(c);
   },
+});
+
+export const inomeKatabami = defineCrest({
+  id: "inome-katabami",
+  name: { en: "Heart-eye wood sorrel", ja: "猪の目片喰" },
+  reading: "いのめかたばみ",
+  romaji: "inome katabami",
+  frame: "ring-medium",
+  motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: [],
+  source: { ...MEIJI_MONCHO, frame: 17, place: { en: "right page, second row, fifth column from the right: いの目片ばミ", ja: "右頁、二段目、右から五列目「いの目片ばミ」" }, read: "2026-12-26", measured: true },
+  measured: "The printed ring has radii about 152 and 133 pixels. The leaves touch its inner line in places. The standard ring and gap give a reach of 75.7 units. The lobes and tangents are those of 片ばミ (1892, frame 15). The three cuts reach about 74 pixels from the heart and are 16 to 20 wide. They share a round end 12 units across at a reach of 49 on the leaf grid. The higher centre is centred and the leaves turn by 120 degrees.",
+  construction: {
+    en: "Three heart-shaped leaves almost meet along their sides inside a ring. A white drop runs from the round centre into each leaf, widening to a rounded end.",
+    ja: "輪の中で三枚のハート形の葉が脇を寄せ合います。丸い芯から各葉に白いしずくを伸ばし、先を幅広く丸めます。",
+  },
+  build: inomeKatabamiBuild,
 });

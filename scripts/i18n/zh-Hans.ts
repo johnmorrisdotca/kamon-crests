@@ -268,6 +268,7 @@ export default {
     "maru-ni-ken-katabami": "圆框内带剑的酢浆草",
     "kokumochi-katabami": "黑圆底上的酢浆草",
     "sakai-katabami": "酒井酢浆草",
+    "inome-katabami": "猪目酢浆草",
     "karahana": "唐花",
     "ken-karahana-kuzushi": "带剑的变形唐花",
     "mutsu-karahana": "六瓣唐花",
