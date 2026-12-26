@@ -6,6 +6,9 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **菫 (`sumire`).** One violet of five round petals, with a small toothed leaf on each side, a tall leaf under it and two broad leaves. Measured from frame 44 of the 1891 crest book. 五つの丸い花びらの菫を一輪描き、両脇に先の分かれた小さな葉、下にまっすぐな葉と幅の広い二枚の葉を添えた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 ### Changed
 
 - **鬼 (oni) is "demon" in every English name.** Eight crests change their English name only: demon ivy (`oni-tsuta`), the demon flower lozenges (`oni-hanabishi`, `maru-ni-oni-hanabishi`) and the demon paulownias (`goshichi-oni-kiri`, `gosan-oni-kiri`, `maru-ni-gosan-oni-kiri`, `chukage-oni-kiri`, `mitsu-oni-kiri`). The old words, ogre, rough and serrated, still find them. No id and no drawing changes. 英語名の「鬼」を、すべて「demon」にそろえました。変わるのは八つの紋の英語名だけです。前の英語でも検索できます。idと紋の形は変わりません。

@@ -446,6 +446,7 @@ export default {
     "sanbon-sugi": "삼나무 세 그루",
     "maru-ni-sanbon-sugi": "원 안의 삼나무 세 그루",
     "daki-sumire": "감싸 안은 제비꽃",
+    "sumire": "제비꽃",
     "sekichiku": "패랭이꽃",
     "fusen-sekichiku": "부선(浮線) 패랭이꽃",
     "mitsu-wari-sekichiku": "삼등분한 패랭이꽃",

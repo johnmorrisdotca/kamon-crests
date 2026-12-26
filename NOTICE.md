@@ -1138,6 +1138,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - かし立兜 (`kashidate-kabuto`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), right page, second row, fourth column from the right (かし立兜). Read 2026-12-24. / 2026年12月24日に23コマ右頁、二段目、右から四列目「かし立兜」を確認しました。
 - 御幣立兜 (`goheidate-kabuto`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), left page, first row, first column from the right (ごへい立かぶと). Read 2026-12-24. / 2026年12月24日に23コマ左頁、一段目、右から一列目「ごへい立かぶと」を確認しました。
 - 飛龍立兜 (`hiryudate-kabuto`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), left page, second row, first column from the right (ひりう立かぶと). Read 2026-12-24. / 2026年12月24日に23コマ左頁、二段目、右から一列目「ひりう立かぶと」を確認しました。
+- 菫 (`sumire`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, second row, fifth column from the right (すみれ). Read 2026-12-26. / 2026年12月26日に44コマ左頁、二段目、右から五列目「すみれ」を確認しました。
 
 ## Names, readings and houses
 

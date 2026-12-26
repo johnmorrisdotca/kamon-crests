@@ -446,6 +446,7 @@ export default {
     "sanbon-sugi": "Drei Zedern",
     "maru-ni-sanbon-sugi": "Drei Zedern im Kreis",
     "daki-sumire": "Sich umarmende Veilchen",
+    "sumire": "Veilchen",
     "sekichiku": "Chinesische Nelke",
     "fusen-sekichiku": "Chinesische Nelke mit Schwebelinien",
     "mitsu-wari-sekichiku": "Dreifach geteilte Chinesische Nelke",

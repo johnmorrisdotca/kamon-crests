@@ -446,6 +446,7 @@ export default {
     "sanbon-sugi": "Trois cèdres du Japon",
     "maru-ni-sanbon-sugi": "Trois cèdres du Japon dans un cercle",
     "daki-sumire": "Violettes enlacées",
+    "sumire": "Violette",
     "sekichiku": "Œillet de Chine",
     "fusen-sekichiku": "Œillet de Chine à lignes flottantes",
     "mitsu-wari-sekichiku": "Œillet de Chine divisé en trois",

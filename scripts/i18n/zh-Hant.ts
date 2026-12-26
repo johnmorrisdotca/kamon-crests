@@ -446,6 +446,7 @@ export default {
     "sanbon-sugi": "三株杉",
     "maru-ni-sanbon-sugi": "圓框內的三株杉",
     "daki-sumire": "相抱的堇菜",
+    "sumire": "堇菜",
     "sekichiku": "石竹",
     "fusen-sekichiku": "浮線石竹",
     "mitsu-wari-sekichiku": "三等分的石竹",

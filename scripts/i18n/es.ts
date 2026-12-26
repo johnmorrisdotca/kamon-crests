@@ -446,6 +446,7 @@ export default {
     "sanbon-sugi": "Tres cedros japoneses",
     "maru-ni-sanbon-sugi": "Tres cedros japoneses en un círculo",
     "daki-sumire": "Violetas abrazadas",
+    "sumire": "Violeta",
     "sekichiku": "Clavel chino",
     "fusen-sekichiku": "Clavel chino de línea flotante",
     "mitsu-wari-sekichiku": "Clavel chino dividido en tres partes",
