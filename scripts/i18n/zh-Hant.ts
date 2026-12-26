@@ -228,6 +228,7 @@ export default {
     "chuwa-ni-nanbu-zuru": "中圈內的南部鶴",
     "tsuru-bishi": "雙鶴菱形",
     "oikake-bishi-kakitsubata": "首尾相隨的燕子花圍成菱形",
+    "futokage-kaji-no-ha": "粗陰線的構樹葉",
     "kaji-no-ha": "構樹葉",
     "mitsuba-kaji-no-ha": "三片構樹葉",
     "maru-ni-kaji-no-ha": "圓框內的構樹葉",

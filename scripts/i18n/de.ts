@@ -228,6 +228,7 @@ export default {
     "chuwa-ni-nanbu-zuru": "Nanbu-Kraniche im mittleren Ring",
     "tsuru-bishi": "Kraniche in der Raute",
     "oikake-bishi-kakitsubata": "Einander folgende Iris in der Raute",
+    "futokage-kaji-no-ha": "Papiermaulbeerblatt in breiter Umrissform",
     "kaji-no-ha": "Papiermaulbeerblatt",
     "mitsuba-kaji-no-ha": "Drei Papiermaulbeerblätter",
     "maru-ni-kaji-no-ha": "Papiermaulbeerblatt im Kreis",

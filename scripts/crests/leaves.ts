@@ -2,6 +2,7 @@ import { dakiKajiNoHaBuild } from "./drawn/daki-kaji-no-ha.ts";
 // Crests of leaves and sprays: oak, hollyhock, sword-leaf, ginkgo, maple, bamboo grass, ivy, ginger, the nine bamboo-grass leaves, the pine, the clove, the paper-mulberry leaf.
 import { R } from "../construct/geo.ts";
 import { READ, MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { futokageKajiNoHaBuild } from "./drawn/futokage-kaji-no-ha.ts";
 import { mitsuOiKajiNoHaBuild } from "./drawn/mitsu-oi-kaji-no-ha.ts";
 import { wariKajiNoHaBuild } from "./drawn/wari-kaji-no-ha.ts";
 import { aoiBuild } from "./drawn/aoi.ts";
@@ -858,4 +859,22 @@ export const mitsuOiKajiNoHa = defineCrest({
   },
   placementBuild: { module: new URL("./drawn/mitsu-oi-kaji-no-ha.ts", import.meta.url), export: "mitsuOiKajiNoHaBuild" },
   build: mitsuOiKajiNoHaBuild,
+});
+
+export const futokageKajiNoHa = defineCrest({
+  id: "futokage-kaji-no-ha",
+  name: { en: "Broad-outline paper-mulberry leaf", ja: "太陰梶の葉" },
+  reading: "ふとかげかじのは",
+  romaji: "futokage kaji no ha",
+  frame: "none",
+  motifs: [{ motif: "paper-mulberry", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["太かげかぢのは"],
+  source: { ...MEIJI_MONCHO, frame: 20, place: { en: "left page, first row, fifth column from the right: 太かげかぢのは", ja: "左頁、一段目、右から五列目「太かげかぢのは」" }, read: "2026-12-26", measured: true },
+  measured: "The leaf is roughly 302 pixels across. The rounded rim is about 19 to 27 pixels wide and the bare space inside it follows the same five lobes. The print gives the central vein two edges and the small branches one. The rim is solid, the inside white, and the veins black. The two halves are averaged, including the three main forks on the upper lobe and the curved vein across the foot.",
+  construction: {
+    en: "A paper-mulberry leaf with a broad black rim around five scalloped lobes. A black vein rises through the middle and forks into the two side lobes. Another curves across the foot and ends in the two lower lobes.",
+    ja: "五つの裂片の縁が波打つ梶の葉を、太い黒の輪郭で描きます。黒い葉脈を中央に立てて左右の裂片に分けます。下ではもう一本の葉脈を弧にして、左右の下の裂片まで伸ばします。",
+  },
+  build: futokageKajiNoHaBuild,
 });

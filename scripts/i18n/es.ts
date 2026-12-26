@@ -228,6 +228,7 @@ export default {
     "chuwa-ni-nanbu-zuru": "Grullas de Nanbu en un aro medio",
     "tsuru-bishi": "Rombo de grullas",
     "oikake-bishi-kakitsubata": "Rombo de iris que se persiguen",
+    "futokage-kaji-no-ha": "Hoja de morera de papel en contorno ancho",
     "kaji-no-ha": "Hoja de morera de papel",
     "mitsuba-kaji-no-ha": "Tres hojas de morera de papel",
     "maru-ni-kaji-no-ha": "Hoja de morera de papel en un círculo",

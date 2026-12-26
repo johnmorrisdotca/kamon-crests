@@ -228,6 +228,7 @@ export default {
     "chuwa-ni-nanbu-zuru": "중간 고리 안의 난부 학",
     "tsuru-bishi": "학 마름모",
     "oikake-bishi-kakitsubata": "서로 뒤쫓는 제비붓꽃 마름모",
+    "futokage-kaji-no-ha": "굵은 윤곽선 닥나무 잎",
     "kaji-no-ha": "닥나무 잎",
     "mitsuba-kaji-no-ha": "닥나무 잎 셋",
     "maru-ni-kaji-no-ha": "원 안의 닥나무 잎",

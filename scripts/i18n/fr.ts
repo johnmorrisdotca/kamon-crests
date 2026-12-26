@@ -228,6 +228,7 @@ export default {
     "chuwa-ni-nanbu-zuru": "Grues des Nanbu dans un anneau moyen",
     "tsuru-bishi": "Losange de grues",
     "oikake-bishi-kakitsubata": "Iris se poursuivant dans un losange",
+    "futokage-kaji-no-ha": "Feuille de mûrier à papier en contour épais",
     "kaji-no-ha": "Feuille de mûrier à papier",
     "mitsuba-kaji-no-ha": "Trois feuilles de mûrier à papier",
     "maru-ni-kaji-no-ha": "Feuille de mûrier à papier dans un cercle",
