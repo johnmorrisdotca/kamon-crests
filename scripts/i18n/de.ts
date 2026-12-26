@@ -1506,6 +1506,7 @@ export default {
     "ran-bishi": "Orchideenraute",
     "sugi-no-maru": "Zeder im Rund",
     "mitsu-narabi-kodo": "Drei Trommelkörper nebeneinander",
+    "hitotsu-ho-no-maru": "Ein Segel im Rund",
   },
   families: {
     "hagoita": "Federballschläger",

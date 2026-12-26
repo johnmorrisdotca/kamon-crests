@@ -1506,6 +1506,7 @@ export default {
     "ran-bishi": "兰花菱形",
     "sugi-no-maru": "圆形杉树",
     "mitsu-narabi-kodo": "并排的三个鼓身",
+    "hitotsu-ho-no-maru": "单帆圆形",
   },
   families: {
     "hagoita": "羽子板",

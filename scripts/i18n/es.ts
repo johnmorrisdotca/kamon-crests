@@ -1506,6 +1506,7 @@ export default {
     "ran-bishi": "Rombo de orquídeas",
     "sugi-no-maru": "Cedro en círculo",
     "mitsu-narabi-kodo": "Tres cuerpos de tambor lado a lado",
+    "hitotsu-ho-no-maru": "Una vela en círculo",
   },
   families: {
     "hagoita": "Pala de volante",

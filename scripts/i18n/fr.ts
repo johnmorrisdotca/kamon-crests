@@ -1506,6 +1506,7 @@ export default {
     "ran-bishi": "Losange d’orchidées",
     "sugi-no-maru": "Cèdre du Japon en rond",
     "mitsu-narabi-kodo": "Trois corps de tambour côte à côte",
+    "hitotsu-ho-no-maru": "Une voile en rond",
   },
   families: {
     "hagoita": "Raquette de volant",

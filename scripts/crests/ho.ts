@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { hitotsuHoNoMaruBuild } from "./drawn/hitotsu-ho-no-maru.ts";
 import { dakiHoNoMaruBuild, futatsuHoTomoeBuild, itsutsuYoseHoBuild, maruNiHoBuild } from "./drawn/ho.ts";
 import { maruNiMitsuHoBuild } from "./drawn/maru-ni-mitsu-ho.ts";
 import { cell } from "./kaku-meyui.ts";
@@ -111,4 +112,22 @@ export const itowaNiHobishi = defineCrest({
   measured: "The book's cell, in its pixels from the round's centre: the thread ring about 152.5 out and the round to 139; the left yard from 3.4 to 12 up and out to 10 left, the right one from 7.7 to 16.3 up and out to 8.6 right; the upper sail's seams over the top at 113.5, 90.6 and 70.6 and its inner edge at 57; the lower sail's seams under the bottom at 98, 72.3 and 49.4 and its inner edge at 31. The book's thread ring stands about 10 off the round's centre and is drawn round it here; the book's line just inside the round under the lower sail is left out.",
   source: { ...SHINSEN_MONCHO, frame: 10, place: { en: "left page, third row, first column from the right: 糸ワニ帆ひし", ja: "左頁、三段目、右から一列目「糸ワニ帆ひし」" }, read: "2026-11-28", measured: true },
   build: itowaNiHobishiBuild,
+});
+
+export const hitotsuHoNoMaru = defineCrest({
+  id: "hitotsu-ho-no-maru",
+  name: { en: "Single sail circle", ja: "一つ帆の丸" },
+  reading: "ひとつほのまる",
+  romaji: "hitotsu ho no maru",
+  frame: "none",
+  motifs: [{ motif: "sail", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["一ツ帆丸"],
+  source: { ...MEIJI_MONCHO, frame: 11, place: { en: "right page, first row, third column from the right: 一ツ帆丸", ja: "右頁、一段目、右から三列目「一ツ帆丸」" }, read: "2026-12-26", measured: true },
+  measured: "With the circle 96 in radius, the yard is 136 long and 8 thick, 24 above the middle. The upper bar is 50 long and the post about 10 wide. The two seams lie about 8 apart above the bar and 28 apart below the yard. The inner curl and its three slanting cuts follow the print. The outline is made round and the bars are level.",
+  construction: {
+    en: "One sail curls round to make a circle. A long yard stretches from the left edge to the curl on the right. A short bar above it rests on a post with two sloping stays. Two seams sweep round the sail, and short diagonal lines mark the curled tip.",
+    ja: "一枚の帆を巻いて円にします。長い帆桁は左の縁から右の巻き目まで伸びます。上の短い横木を柱と斜めの綱二本で支えます。帆には縫い目を二本通し、巻いた先に短い斜めの筋を入れます。",
+  },
+  build: hitotsuHoNoMaruBuild,
 });
