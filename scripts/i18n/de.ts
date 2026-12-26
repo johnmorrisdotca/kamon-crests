@@ -1098,6 +1098,7 @@ export default {
     "mitsu-tabane-noshi": "Drei gebündelte Noshi",
     "hitotsu-noshi": "Ein Noshi",
     "kazari-noshi": "Zier-Noshi",
+    "chigai-noshi": "Gekreuzte Noshi",
     "mukai-noshi": "Einander zugewandte Noshi",
     "noshi-cho": "Schmetterling aus gefaltetem Papier",
     "tabane-noshi": "Gebündelte Noshi",

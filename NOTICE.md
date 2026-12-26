@@ -1167,6 +1167,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 三つ追い梶の葉 (`mitsu-oi-kaji-no-ha`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), left page, first row, fourth column from the right (三ツおひかぢのは). Read 2026-12-26. / 2026年12月26日に20コマ左頁、一段目、右から四列目「三ツおひかぢのは」を確認しました。
 - 太陰梶の葉 (`futokage-kaji-no-ha`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), left page, first row, fifth column from the right (太かげかぢのは). Read 2026-12-26. / 2026年12月26日に20コマ左頁、一段目、右から五列目「太かげかぢのは」を確認しました。
 - 二枚梶の葉 (`nimai-kaji-no-ha`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), left page, second row, fifth column from the right (二枚かぢのは). Read 2026-12-26. / 2026年12月26日に20コマ左頁、二段目、右から五列目「二枚かぢのは」を確認しました。
+- 違い熨斗 (`chigai-noshi`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, first row, second column from the right (違ひのし). Read 2026-12-26. / 2026年12月26日に31コマ右頁、一段目、右から二列目「違ひのし」を確認しました。
 
 ## Names, readings and houses
 

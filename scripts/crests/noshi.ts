@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { chigaiNoshiBuild } from "./drawn/chigai-noshi.ts";
 import { noshiChoBuild } from "./drawn/noshi-cho.ts";
 import { mitsuTabaneNoshiBuild } from "./drawn/noshi.ts";
 import { noshiNoMaruBuild } from "./drawn/noshi-no-maru.ts";
@@ -164,4 +165,22 @@ export const katabamiNoshi = defineCrest({
     "Read from its own cell in units of 1.7 pixels of the full-size scan, from the middle of the printed circle at the centre, and drawn 1.06 times that size so that the farthest points stand near the layout circle. What was read as the intent: three equal bundles and three equal loops on exact thirds, each with its left half the mirror of its right. The print's loops point to 35, 153 and 271 degrees and its bundles lie up to 5 degrees off thirds; ours are at 30, 150 and 270, with the bundles at 90, 210 and 330. The six half loops differ: their lobes reach 85 to 95 from the centre, 91 at the mean, and ours reach 90; the hanging loop's halves are 29 and 45 wide in the print, and ours are 38.5. The loop's lines: the outer line's lobe is a circle of 22 centred 16.5 off the axis and 66 out, its side an arc of a circle of 60 that leaves the knot 27 degrees off the axis; the inner line's lobe is a circle of 13.5 centred 12.5 off the axis and 58 out, its side an arc of a circle of 60 from the tongue's root; these lie within about 2 of the mean of the print's half loops. The tongue's shoulders are 8 off the axis and 35 out and its point is 43 out; the print's three tongues reach 42 at the mean. The tie is from 38.5 to 49.5 out with its middle line 44 out, as the upright bundle prints it; the two lower ties' lines bend a little in the print and are ruled straight here. The upright bundle prints three strips below its tie and the lower two print four; ours have four. The middle panel's shoulders are 15 off the axis and 80.5 out and its point 90 out (the print's three are 88 to 94); a side panel's outer corner is 29 off the axis and 84.5 out, and its slanted end runs down under the loop beside it. The printed circle at the centre is 12 to the middle of its line; ours is a black disc inside a white line on that circle. The print's lines are about 2.6 wide; ours are white lines 1.9 wide down their middles. No other drawing was looked at for this crest.",
   source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "left page, first row, first column from the right: かたばミのし", ja: "左頁、一段目、右から一列目「かたばミのし」" }, read: "2026-12-22", measured: true },
   build: kasaneNoshiBuild,
+});
+
+export const chigaiNoshi = defineCrest({
+  id: "chigai-noshi",
+  name: { en: "Crossed noshi", ja: "違い熨斗" },
+  reading: "ちがいのし",
+  romaji: "chigai noshi",
+  frame: "none",
+  motifs: [{ motif: "noshi", count: 2, arrangement: "crossed" }],
+  families: [],
+  aliases: ["違ひのし"],
+  source: { ...MEIJI_MONCHO, frame: 31, place: { en: "right page, first row, second column from the right: 違ひのし", ja: "右頁、一段目、右から二列目「違ひのし」" }, read: "2026-12-26", measured: true },
+  measured: "The two bundles span about 321 pixels from the left to the right folds. The three lower strips fan out at each foot. The top flaps are about 42 to 46 pixels wide. The angles and lengths on the two sides are averaged. The strip from the left passes over the one from the right at the crossing. The paper is solid with one white line at each fold.",
+  construction: {
+    en: "Two bundles of noshi cross near the foot. On each side a broad strip curves down in front of a folded end, and another folded strip reaches out to the side. Each foot spreads into three strips. The bundle from the left lies over the other.",
+    ja: "熨斗を二つ、下のほうで交差させます。左右とも太い帯を折り返した端の手前に曲げ、もう一つの折り端を横に出します。下では帯を三本に広げ、左からの熨斗を手前に重ねます。",
+  },
+  build: chigaiNoshiBuild,
 });

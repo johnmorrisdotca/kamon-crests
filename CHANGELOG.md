@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **違い熨斗 (`chigai-noshi`).** Two folded noshi cross near the foot. Measured from frame 31 of the 1891 crest book. 折り返した熨斗を二つ、下のほうで交差させた紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **二枚梶の葉 (`nimai-kaji-no-ha`).** Two paper-mulberry leaves point in opposite directions. Measured from frame 20 of the 1891 crest book. 梶の葉を二枚、互いに反対の向きに並べた紋です。1891年の紋帳の20コマの図から寸法を取りました。
 - **太陰梶の葉 (`futokage-kaji-no-ha`).** Five lobes of a paper-mulberry leaf with a broad outline and black veins. Measured from frame 20 of the 1891 crest book. 五つの裂片を持つ梶の葉に太い輪郭と黒い葉脈を入れた紋です。1891年の紋帳の20コマの図から寸法を取りました。
 - **三つ追い梶の葉 (`mitsu-oi-kaji-no-ha`).** Three paper-mulberry leaves chase one another in a circle. Measured from frame 20 of the 1891 crest book. 梶の葉を三枚、円に沿って追いかけるように並べた紋です。1891年の紋帳の20コマの図から寸法を取りました。
