@@ -1,5 +1,5 @@
 import { chuwaNiItsutsuBoshiBuild, chuwaNiMitsuBoshiIchiBuild, inyoNanatsuBoshiBuild, maruNiIchiNoJiBuild, mitsuBoshiKuzushiBuild, nagatoMitsuBoshiIchiBuild } from "./drawn/hoshi.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { cell } from "./kaku-meyui.ts";
 import { R } from "../construct/geo.ts";
 import { discsBuild } from "./drawn/families.ts";
@@ -65,6 +65,26 @@ export const itsutsuBoshi = defineCrest({
   },
   build(c) {
     discsBuild(c, "star", R, { n: 5, ring: 66, r: 34, centre: 32 });
+  },
+});
+
+export const yatsuBoshi = defineCrest({
+  id: "yatsu-boshi",
+  name: { en: "Eight stars", ja: "八つ星" },
+  reading: "やつぼし",
+  romaji: "yatsuboshi",
+  frame: "none",
+  motifs: [{ motif: "star", count: 8, arrangement: "radial" }],
+  families: [],
+  aliases: ["八ツぼし"],
+  source: { ...MEIJI_MONCHO, frame: 10, place: { en: "left page, first row, fourth column from the right: 八ツぼし", ja: "左頁、一段目、右から四列目「八ツぼし」" }, read: "2026-12-26", measured: true },
+  measured: "In print pixels, at the middle of the lines: the middle circle is 47.1 across the radius and the seven round it 32.0 to 34.9 (mean 33.8), with their centres 89.7 to 104.8 (mean 99.8) from the middle, the top one straight up. The white between neighbours and to the middle circle comes to the same width, about 19. Drawn with the seven equal and stepped round at equal sevenths, set to the layout circle: 74.7 out, 25.3 across the radius, the middle one 35.3.",
+  construction: {
+    en: "Seven equal discs stand round a larger one, the first straight up and the rest at equal sevenths. The white between two neighbours is as wide as the white between them and the middle disc. With the middle disc there are eight.",
+    ja: "大きめの円を中央に置き、そのまわりに同じ大きさの円を七つ、一つ目を真上にして円周を七等分した位置に置きます。となりの円との間の白と、中央の円との間の白は、ほぼ同じ幅です。中央の円と合わせて八つになります。",
+  },
+  build(c) {
+    discsBuild(c, "star", R, { n: 7, ring: 74.7, r: 25.3, centre: 35.3 });
   },
 });
 

@@ -849,6 +849,7 @@ export default {
     "mitsu-boshi-kuzushi": "변형한 별 셋",
     "chuwa-ni-itsutsu-boshi": "중간 고리 안의 별 다섯",
     "itsutsu-boshi": "별 다섯",
+    "yatsu-boshi": "별 여덟",
     "inyo-nanatsu-boshi": "윤곽선으로 겹친 일곱 별",
     "musubi-kuyo": "매듭 구요",
     "hosokawa-kuyo": "호소카와 구요",

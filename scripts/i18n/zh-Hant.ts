@@ -849,6 +849,7 @@ export default {
     "mitsu-boshi-kuzushi": "變形的三星",
     "chuwa-ni-itsutsu-boshi": "中圈內的五星",
     "itsutsu-boshi": "五顆星",
+    "yatsu-boshi": "八顆星",
     "inyo-nanatsu-boshi": "陰線重疊的七星",
     "musubi-kuyo": "打結的九曜圓",
     "hosokawa-kuyo": "細川九曜",

@@ -1141,6 +1141,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 菫 (`sumire`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, second row, fifth column from the right (すみれ). Read 2026-12-26. / 2026年12月26日に44コマ左頁、二段目、右から五列目「すみれ」を確認しました。
 - 三本傘 (`sanbon-gasa`) was measured from [frame 18](https://dl.ndl.go.jp/pid/780551/1/18), left page, first row, first column from the right (三本傘). Read 2026-12-26. / 2026年12月26日に18コマ左頁、一段目、右から一列目「三本傘」を確認しました。
 - 糸輪に向こう梔子 (`itowa-ni-muko-kuchinashi`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780551/1/32), left page, first row, second column from the right (糸わむかふくちなし). Read 2026-12-26. / 2026年12月26日に32コマ左頁、一段目、右から二列目「糸わむかふくちなし」を確認しました。
+- 八つ星 (`yatsu-boshi`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), left page, first row, fourth column from the right (八ツぼし). Read 2026-12-26. / 2026年12月26日に10コマ左頁、一段目、右から四列目「八ツぼし」を確認しました。
 
 ## Names, readings and houses
 

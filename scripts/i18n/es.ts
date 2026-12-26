@@ -849,6 +849,7 @@ export default {
     "mitsu-boshi-kuzushi": "Tres estrellas estilizadas",
     "chuwa-ni-itsutsu-boshi": "Cinco estrellas en un aro medio",
     "itsutsu-boshi": "Cinco estrellas",
+    "yatsu-boshi": "Ocho estrellas",
     "inyo-nanatsu-boshi": "Siete estrellas superpuestas, en contorno",
     "musubi-kuyo": "Círculos de kuyo anudados",
     "hosokawa-kuyo": "Nueve luminares de los Hosokawa",
