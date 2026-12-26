@@ -281,6 +281,7 @@ export default {
     "hosowa-ni-imo-kashiwa": "Drei kleinschuppige Eichenblätter im dünnen Ring",
     "maru-ni-tsuru-gashiwa": "Eichenblätter mit rankenden Stielen im Kreis",
     "chigai-gashiwa": "Gekreuzte Eichenblätter",
+    "kashiwa-bishi": "Eichenblattraute",
     "maru-ni-chigai-gashiwa": "Gekreuzte Eichenblätter im Kreis",
     "chudaki-gashiwa": "Zwei stark gebogene Eichenblätter",
     "daki-gashiwa": "Sich umarmende Eichenblätter",

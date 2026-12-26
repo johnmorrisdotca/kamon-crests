@@ -95,6 +95,7 @@ All notable changes to this project are written here. The format follows
 - **五葉鉄線（中花） (`goyo-tessen-nakabana`).** Five pointed petals surround a smaller flower with six points. Measured from frame 36 of the 1891 crest book. 先のとがった五枚の花びらで、六つの先を持つ小さな花を囲んだ紋です。1891年の紋帳の36コマの図から寸法を取りました。
 - **一つ槌 (`hitotsu-tsuchi`).** One mallet head with three rings on its left end. Measured from frame 27 of the 1891 crest book. 左の木口に年輪を三つ入れた槌の頭を一つ描いた紋です。1891年の紋帳の27コマの図から寸法を取りました。
 - **蕨木瓜 (`warabi-mokko`).** Four pairs of bracken curls form a quince flower. Measured from frame 16 of the 1891 crest book. 巻いた蕨の先を二つずつ四組にして木瓜の花を作った紋です。1891年の紋帳の16コマの図から寸法を取りました。
+- **柏菱 (`kashiwa-bishi`).** Two folded oak leaves form a lozenge with an open middle. Each leaf points towards the other leaf’s short stalk. The turned edge crosses the veins on the back of the leaf. Measured from frame 18 of the 1891 crest book. 柏の葉を二枚折り返し、中央の空いた菱形に並べます。葉先はそれぞれ相手の短い柄に向きます。折り返した縁が葉の裏の葉脈を横切ります。1891年の紋帳の18コマの図から寸法を取りました。
 
 ### Changed
 

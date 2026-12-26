@@ -281,6 +281,7 @@ export default {
     "hosowa-ni-imo-kashiwa": "细圈内三片圆润的槲叶",
     "maru-ni-tsuru-gashiwa": "圆框内带蔓的槲叶",
     "chigai-gashiwa": "交叉的槲叶",
+    "kashiwa-bishi": "槲叶菱形",
     "maru-ni-chigai-gashiwa": "圆框内交叉的槲叶",
     "chudaki-gashiwa": "中段相抱的槲叶",
     "daki-gashiwa": "相抱的槲叶",

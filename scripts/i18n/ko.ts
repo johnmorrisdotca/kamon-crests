@@ -281,6 +281,7 @@ export default {
     "hosowa-ni-imo-kashiwa": "가는 고리 안의 작은 비늘 떡갈나무 잎 셋",
     "maru-ni-tsuru-gashiwa": "원 안의 덩굴 떡갈나무 잎",
     "chigai-gashiwa": "엇갈린 떡갈나무 잎",
+    "kashiwa-bishi": "떡갈나무 잎 마름모",
     "maru-ni-chigai-gashiwa": "원 안의 엇갈린 떡갈나무 잎",
     "chudaki-gashiwa": "깊게 감싸 안은 떡갈나무 잎 둘",
     "daki-gashiwa": "감싸 안은 떡갈나무 잎",

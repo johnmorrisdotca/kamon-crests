@@ -281,6 +281,7 @@ export default {
     "hosowa-ni-imo-kashiwa": "Trois feuilles de chêne à petites écailles dans un anneau fin",
     "maru-ni-tsuru-gashiwa": "Feuilles de chêne à vrilles dans un cercle",
     "chigai-gashiwa": "Feuilles de chêne croisées",
+    "kashiwa-bishi": "Losange de feuilles de chêne",
     "maru-ni-chigai-gashiwa": "Feuilles de chêne croisées dans un cercle",
     "chudaki-gashiwa": "Deux feuilles de chêne fortement courbées",
     "daki-gashiwa": "Feuilles de chêne enlacées",

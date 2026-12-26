@@ -281,6 +281,7 @@ export default {
     "hosowa-ni-imo-kashiwa": "Tres hojas de roble de escamas pequeñas en un aro fino",
     "maru-ni-tsuru-gashiwa": "Hojas de roble trepadoras en un círculo",
     "chigai-gashiwa": "Hojas de roble cruzadas",
+    "kashiwa-bishi": "Rombo de hojas de roble",
     "maru-ni-chigai-gashiwa": "Hojas de roble cruzadas en un círculo",
     "chudaki-gashiwa": "Dos hojas de roble muy curvadas",
     "daki-gashiwa": "Hojas de roble abrazadas",
