@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "cha-no-mi-bishi": "茶果菱形",
     "maru-ni-mitsu-cha-no-mi": "圓框內的三顆茶果",
     "kikko-cha-no-mi": "龜甲形茶果",
     "nebiki-nirin-kakitsubata": "連根拔起的雙花燕子花",

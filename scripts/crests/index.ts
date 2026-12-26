@@ -1011,4 +1011,7 @@ modules.push(kikkoChaNoMi);
 import * as maruNiMitsuChaNoMi from "./maru-ni-mitsu-cha-no-mi.ts";
 modules.push(maruNiMitsuChaNoMi);
 
+import * as chaNoMiBishi from "./cha-no-mi-bishi.ts";
+modules.push(chaNoMiBishi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
