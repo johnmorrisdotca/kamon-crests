@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { carve, disc, rotated, toPath } from "../../construct/compass.ts";
+import { carve, disc, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stripRun } from "../../construct/smooth-run.ts";
