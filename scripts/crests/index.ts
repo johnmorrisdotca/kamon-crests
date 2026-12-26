@@ -1005,4 +1005,7 @@ modules.push(maruNiDeFutatsuHiki);
 import * as sumikiriKakuNiFutatsuHiki from "./sumikiri-kaku-ni-futatsu-hiki.ts";
 modules.push(sumikiriKakuNiFutatsuHiki);
 
+import * as kasaneIzutsu from "./kasane-izutsu.ts";
+modules.push(kasaneIzutsu);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

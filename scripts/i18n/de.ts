@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "kasane-izutsu": "Überlappende Brunneneinfassung",
     "sumikiri-kaku-ni-futatsu-hiki": "Zwei waagerechte Balken im Quadrat mit abgeschnittenen Ecken",
     "maru-ni-de-futatsu-hiki": "Zwei über einen Ring hinausragende Balken",
     "hosowa-ni-mitsu-hiki": "Drei Balken in einem dünnen Ring",
