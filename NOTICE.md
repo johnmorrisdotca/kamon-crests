@@ -1221,6 +1221,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 三つ立ち沢瀉（三枚葉） (`mitsu-tachi-omodaka-sanmai`) was measured from [frame 15](https://dl.ndl.go.jp/pid/780551/1/15), left page, second row, third column from the right (三ツたちおもだか). Read 2026-12-26. / 2026年12月26日に15コマ左頁、二段目、右から三列目「三ツたちおもだか」を確認しました。
 - 三つ寄せ沢瀉 (`mitsu-yose-omodaka`) was measured from [frame 15](https://dl.ndl.go.jp/pid/780551/1/15), left page, second row, fourth column from the right (三ツよせ沢瀉). Read 2026-12-26. / 2026年12月26日に15コマ左頁、二段目、右から四列目「三ツよせ沢瀉」を確認しました。
 - 裏桜 (`ura-zakura`) was measured from [frame 38](https://dl.ndl.go.jp/pid/780551/1/38), left page, second row, second column from the right (うらさくら). Read 2026-12-26. / 2026年12月26日に38コマ左頁、二段目、右から二列目「うらさくら」を確認しました。
+- 亀井笹（竹の幹） (`kamei-zasa-take`) was measured from [frame 39](https://dl.ndl.go.jp/pid/780551/1/39), right page, second row, first column from the right (亀井さゝ). Read 2026-12-26. / 2026年12月26日に39コマ右頁、二段目、右から一列目「亀井さゝ」を確認しました。
 
 ## Names, readings and houses
 

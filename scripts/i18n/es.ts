@@ -456,6 +456,7 @@ export default {
     "sasa-bishi": "Rombo de bambú enano",
     "maru-ni-kumai-zasa-kuzushi": "Nueve hojas de bambú enano estilizadas en un círculo",
     "rokkaku-kumai-zasa": "Nueve hojas de bambú enano en un hexágono",
+    "kamei-zasa-take": "Bambú enano de los Kamei (caña)",
     "kamei-zasa": "Bambú enano de los Kamei",
     "maru-ni-kiri-take-zasa": "Bambú cortado y bambú enano en un círculo",
     "uesugi-zasa": "Bambú enano de los Uesugi",

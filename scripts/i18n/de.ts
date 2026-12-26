@@ -456,6 +456,7 @@ export default {
     "sasa-bishi": "Zwergbambusraute",
     "maru-ni-kumai-zasa-kuzushi": "Neun stilisierte Zwergbambusblätter im Kreis",
     "rokkaku-kumai-zasa": "Neun Zwergbambusblätter im Sechseck",
+    "kamei-zasa-take": "Kamei-Zwergbambus (Bambushalm)",
     "kamei-zasa": "Kamei-Zwergbambus",
     "maru-ni-kiri-take-zasa": "Geschnittener Bambus und Zwergbambus im Kreis",
     "uesugi-zasa": "Uesugi-Zwergbambus",

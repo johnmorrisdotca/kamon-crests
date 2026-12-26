@@ -1056,4 +1056,7 @@ modules.push(mitsuYoseOmodaka);
 import * as uraZakura from "./ura-zakura.ts";
 modules.push(uraZakura);
 
+import * as kameiZasaTake from "./kamei-zasa-take.ts";
+modules.push(kameiZasaTake);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

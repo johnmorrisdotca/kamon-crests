@@ -456,6 +456,7 @@ export default {
     "sasa-bishi": "Losange de bambou nain",
     "maru-ni-kumai-zasa-kuzushi": "Neuf feuilles de bambou nain stylisées dans un anneau",
     "rokkaku-kumai-zasa": "Neuf feuilles de bambou nain dans un hexagone",
+    "kamei-zasa-take": "Bambou nain des Kamei (tige de bambou)",
     "kamei-zasa": "Bambou nain des Kamei",
     "maru-ni-kiri-take-zasa": "Bambou coupé et bambou nain dans un cercle",
     "uesugi-zasa": "Bambou nain des Uesugi",

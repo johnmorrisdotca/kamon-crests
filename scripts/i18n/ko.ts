@@ -456,6 +456,7 @@ export default {
     "sasa-bishi": "조릿대 마름모",
     "maru-ni-kumai-zasa-kuzushi": "고리 안에 변형한 조릿대 잎 아홉",
     "rokkaku-kumai-zasa": "육각 안의 조릿대 잎 아홉",
+    "kamei-zasa-take": "가메이 조릿대 (대나무 줄기)",
     "kamei-zasa": "가메이 조릿대",
     "maru-ni-kiri-take-zasa": "원 안의 자른 대나무와 조릿대",
     "uesugi-zasa": "우에스기 조릿대",

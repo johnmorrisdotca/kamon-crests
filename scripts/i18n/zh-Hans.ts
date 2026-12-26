@@ -456,6 +456,7 @@ export default {
     "sasa-bishi": "竹叶菱形",
     "maru-ni-kumai-zasa-kuzushi": "圆框内变形的九片竹叶",
     "rokkaku-kumai-zasa": "六角形内的九片竹叶",
+    "kamei-zasa-take": "龟井竹叶（竹竿）",
     "kamei-zasa": "龟井竹叶",
     "maru-ni-kiri-take-zasa": "圆框内的截竹与竹叶",
     "uesugi-zasa": "上杉竹叶",
