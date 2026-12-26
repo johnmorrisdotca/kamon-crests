@@ -24,7 +24,7 @@ export function kasumiNiHoBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0,R);
   const k = .83;
-  const at = [0, 2] as const;
+  const at: [number, number] = [0, 2];
   c.group(()=>{
     c.fill("sail",toPath(carve([cloth],[...seams,mark]),{k,at}),"evenodd");
     c.fill("sail",toPath(carve(spar,[]),{k,at}),"evenodd");
