@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "nebiki-nirin-kakitsubata": "뿌리째 뽑은 두 송이 제비붓꽃",
     "mukai-kakitsubata": "마주 보는 제비붓꽃",
     "mitsu-kakitsubata": "제비붓꽃 셋",
     "mamuki-kakitsubata": "정면에서 본 제비붓꽃",
