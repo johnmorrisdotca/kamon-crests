@@ -7,6 +7,7 @@ import { yotsuKatabamiBuild } from "./drawn/yotsu-katabami.ts";
 import { mitsuKenKatabamiBuild } from "./drawn/mitsu-ken-katabami.ts";
 import { kenTsuruKatabamiBuild } from "./drawn/ken-tsuru-katabami.ts";
 import { kasaneKenKatabamiBuild } from "./drawn/kasane-ken-katabami.ts";
+import { futokageKatabamiBuild } from "./drawn/futokage-katabami.ts";
 
 export const maruNiJakushuKatabami = defineCrest({
   id: "maru-ni-jakushu-katabami",
@@ -209,4 +210,22 @@ export const kasaneKenKatabami = defineCrest({
     ja: "太い縁が三枚のハート形の葉と三本の剣を囲みます。各葉に黒いがくを一つ置き、丸い芯、葉、剣を白く抜きます。",
   },
   build: kasaneKenKatabamiBuild,
+});
+
+export const futokageKatabami = defineCrest({
+  id: "futokage-katabami",
+  name: { en: "Broad-shade wood sorrel", ja: "太陰片喰" },
+  reading: "ふとかげかたばみ",
+  romaji: "futo kage katabami",
+  frame: "none",
+  motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: [],
+  source: { ...MEIJI_MONCHO, frame: 17, place: { en: "left page, second row, third column from the right: ふとかげかたばミ", ja: "左頁、二段目、右から三列目「ふとかげかたばミ」" }, read: "2026-12-26", measured: true },
+  measured: "The outer six lobes are equal circles of radius 38 set 60 degrees apart. The inner sorrel spans less than half the diameter and has a white heart of radius 14. Its six smaller lobes, radius 14, and three short sepals are made equal at thirds. The dark marks in the little leaves are read as the three sepals.",
+  construction: {
+    en: "A small white sorrel sits inside a much larger one. Three pointed black sepals rise from a white circle into the three white leaves.",
+    ja: "大きな片喰の中に小さな白い片喰を置きます。白い円から三枚の白い葉に先のとがった黒いがくを一つずつ伸ばします。",
+  },
+  build: futokageKatabamiBuild,
 });

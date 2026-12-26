@@ -268,6 +268,7 @@ export default {
     "maru-ni-ken-katabami": "원 안의 검 괭이밥",
     "kokumochi-katabami": "검은 원 위의 괭이밥",
     "sakai-katabami": "사카이 괭이밥",
+    "futokage-katabami": "굵은 음영 괭이밥",
     "kasane-ken-katabami": "이중 테두리 검 괭이밥",
     "ken-tsuru-katabami": "검이 있는 덩굴괭이밥",
     "mitsu-ken-katabami": "세 갈래 검 괭이밥",
