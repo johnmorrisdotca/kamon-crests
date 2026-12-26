@@ -853,10 +853,10 @@ export const mitsuOiKajiNoHa = defineCrest({
   families: [],
   aliases: ["三ツおひかぢのは"],
   source: { ...MEIJI_MONCHO, frame: 20, place: { en: "left page, first row, fourth column from the right: 三ツおひかぢのは", ja: "左頁、一段目、右から四列目「三ツおひかぢのは」" }, read: "2026-12-26", measured: true },
-  measured: "The three bent leaves follow a circle about 318 pixels wide. Each has a long main rib, smaller veins spreading into four side lobes, and a short rounded stalk at the end. The three leaves differ by a few pixels at the tips. The drawing uses one leaf turned by 120 degrees, with matching veins and equal spaces between the leaves.",
+  measured: "The three bent leaves follow a circle about 318 pixels wide. Each has five lobes, a long midrib, four main side branches and a short rounded stalk. The drawing keeps the main veins and omits some small forks in the print. The tips differ by a few pixels in the cell. One leaf turned by 120 degrees gives matching veins, rounded notches and equal gaps around a slightly wider middle.",
   construction: {
-    en: "Three paper-mulberry leaves chase one another round an open middle. Each has a rounded stalk and a long white vein that curves towards the next stalk. Smaller white veins branch into the lobes on either side.",
-    ja: "梶の葉を三枚、中央を空けて追いかけるように並べます。丸い柄から長い白い葉脈を曲げて、次の葉の柄のほうへ伸ばします。左右の裂片には細い白い葉脈を枝分かれさせます。",
+    en: "Three paper-mulberry leaves chase one another around an open middle. Each has five lobes and a short rounded stalk. A long white vein curves towards the next stalk, with four main branches spreading into the side lobes.",
+    ja: "梶の葉を三枚、中央を空けて追いかけるように並べます。葉はそれぞれ五つの裂片に分かれ、短い丸い柄が付いています。長い白い葉脈を次の葉の柄のほうへ曲げ、左右の裂片に四本の太い枝を伸ばします。",
   },
   placementBuild: { module: new URL("./drawn/mitsu-oi-kaji-no-ha.ts", import.meta.url), export: "mitsuOiKajiNoHaBuild" },
   build: mitsuOiKajiNoHaBuild,
