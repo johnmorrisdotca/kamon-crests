@@ -293,6 +293,7 @@ export default {
     "maru-ni-daki-gashiwa": "Feuilles de chêne enlacées dans un cercle",
     "mitsuba-gashiwa": "Trois feuilles de chêne dentelées",
     "sanmai-gashiwa": "Trois feuilles de chêne, dont une dressée",
+    "sanmai-gashiwa-narabi": "Trois feuilles de chêne (en ligne)",
     "katabami": "Oxalide",
     "mitsu-wari-katabami": "Trois feuilles d’oxalide divisées",
     "tsuru-katabami": "Oxalide à vrilles",

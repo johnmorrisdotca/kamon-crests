@@ -293,6 +293,7 @@ export default {
     "maru-ni-daki-gashiwa": "Hojas de roble abrazadas en un círculo",
     "mitsuba-gashiwa": "Tres hojas de roble dentadas",
     "sanmai-gashiwa": "Tres hojas de roble, una erguida",
+    "sanmai-gashiwa-narabi": "Tres hojas de roble (en fila)",
     "katabami": "Oxalis",
     "mitsu-wari-katabami": "Tres hojas de oxalis divididas",
     "tsuru-katabami": "Oxalis con zarcillos",

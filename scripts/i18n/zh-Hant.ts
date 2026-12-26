@@ -293,6 +293,7 @@ export default {
     "maru-ni-daki-gashiwa": "圓框內相抱的槲葉",
     "mitsuba-gashiwa": "三片缺刻的槲葉",
     "sanmai-gashiwa": "三片槲葉，一片直立",
+    "sanmai-gashiwa-narabi": "三片槲葉（並排）",
     "katabami": "酢漿草",
     "mitsu-wari-katabami": "三等分的酢漿草",
     "tsuru-katabami": "帶蔓的酢漿草",

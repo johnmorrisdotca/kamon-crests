@@ -293,6 +293,7 @@ export default {
     "maru-ni-daki-gashiwa": "원 안에 감싸 안은 떡갈나무 잎",
     "mitsuba-gashiwa": "톱니 있는 떡갈나무 잎 셋",
     "sanmai-gashiwa": "한 장이 곧게 선 떡갈나무 잎 셋",
+    "sanmai-gashiwa-narabi": "떡갈나무 잎 셋(나란히)",
     "katabami": "괭이밥",
     "mitsu-wari-katabami": "삼등분한 괭이밥",
     "tsuru-katabami": "덩굴괭이밥",

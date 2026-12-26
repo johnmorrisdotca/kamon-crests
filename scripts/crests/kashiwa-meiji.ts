@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { sanmaiGashiwaNarabiBuild } from "./drawn/sanmai-gashiwa-narabi.ts";
 import { oreGashiwaBuild } from "./drawn/ore-gashiwa.ts";
 import { hitotsuTsuruGashiwaBuild } from "./drawn/hitotsu-tsuru-gashiwa.ts";
 import { mitsuwariTsuruGashiwaBuild } from "./drawn/mitsuwari-tsuru-gashiwa.ts";
@@ -113,4 +114,22 @@ export const oreGashiwa = defineCrest({
     ja: "一枚の柏の葉を折り返します。先のとがった半分が左の手前に重なり、裏の部分は右下で細くなって、斜めに出た短い柄につながります。",
   },
   build: oreGashiwaBuild,
+});
+
+export const sanmaiGashiwaNarabi = defineCrest({
+  id: "sanmai-gashiwa-narabi",
+  name: { en: "Three oak leaves (in a row)", ja: "三枚柏（並び）" },
+  reading: "さんまいがしわ",
+  romaji: "sanmai gashiwa (narabi)",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 3, arrangement: "rows" }],
+  families: [],
+  aliases: ["三まいかしは"],
+  source: { ...MEIJI_MONCHO, frame: 20, place: { en: "right page, first row, first column from the right: 三まいかしは", ja: "右頁、一段目、右から一列目「三まいかしは」" }, read: "2026-12-26", measured: true },
+  measured: "The three leaves including stalks are about 279, 299 and 293 print pixels tall and 95 to 102 wide. The axes are 104 and 98 apart. The leaves take the mean height, width and spacing. The central tip is sharper than the other two in print. All three tips are rounded, with four pairs of white veins and a straight midrib. A narrow space parts the edges.",
+  construction: {
+    en: "Three upright oak leaves stand in a row. Each has a short square-cut stalk and four pairs of white veins curving up from a straight midrib.",
+    ja: "柏の葉を三枚、横一列に立てます。どの葉にも短く四角い柄があり、まっすぐな主脈から白い葉脈が左右四組、上へ曲がって伸びます。",
+  },
+  build: sanmaiGashiwaNarabiBuild,
 });

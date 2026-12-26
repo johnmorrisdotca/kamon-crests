@@ -1231,6 +1231,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 三つ割り蔓柏 (`mitsuwari-tsuru-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), right page, second row, fifth column from the right (三ツわりつる柏). Read 2026-12-26. / 2026年12月26日に19コマ右頁、二段目、右から五列目「三ツわりつる柏」を確認しました。
 - 一つ蔓柏 (`hitotsu-tsuru-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), left page, first row, fifth column from the right (一ツつるかしは). Read 2026-12-26. / 2026年12月26日に19コマ左頁、一段目、右から五列目「一ツつるかしは」を確認しました。
 - 折れ柏 (`ore-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), left page, second row, fifth column from the right (折かしは). Read 2026-12-26. / 2026年12月26日に19コマ左頁、二段目、右から五列目「折かしは」を確認しました。
+- 三枚柏（並び） (`sanmai-gashiwa-narabi`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), right page, first row, first column from the right (三まいかしは). Read 2026-12-26. / 2026年12月26日に20コマ右頁、一段目、右から一列目「三まいかしは」を確認しました。
 
 ## Names, readings and houses
 

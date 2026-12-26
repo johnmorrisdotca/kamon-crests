@@ -293,6 +293,7 @@ export default {
     "maru-ni-daki-gashiwa": "Sich umarmende Eichenblätter im Kreis",
     "mitsuba-gashiwa": "Drei gekerbte Eichenblätter",
     "sanmai-gashiwa": "Drei Eichenblätter, eines aufrecht",
+    "sanmai-gashiwa-narabi": "Drei Eichenblätter (in einer Reihe)",
     "katabami": "Sauerklee",
     "mitsu-wari-katabami": "Drei geteilte Sauerkleeblätter",
     "tsuru-katabami": "Rankender Sauerklee",
