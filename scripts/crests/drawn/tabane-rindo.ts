@@ -8,15 +8,15 @@ import { both, line } from "./heart-tachibana.ts";
 
 export const tabaneRindoBuild = (c: Builder): void => {
   c.precision(3);
-  const bundle = both([[0, -93, 1], [30, -93, 1], [31, -45], [40, 1], [0, 4, 1]]);
+  const bundle = both([[0, -89, 1], [30, -89, 1], [31, -45], [40, 1], [0, 4, 1]]);
   const seams = Array.from({ length: 9 }, (_, i) => {
     const x = (i - 4) * 6;
-    return thickSeg([x, -94], [x * 1.25, 7], 1.7);
+    return thickSeg([x, -91], [x * 1.25, 7], 1.7);
   });
   const top = both([[0, 96, 1], [18, 75, 1], [40, 70, 1], [23, 54, 1], [25, 34, 1], [0, 43, 1]]);
   const veins = line([[-17, 48], [0, 53], [17, 48]], 1.7);
   const side = line([[0, 53, 1], [12, 68, 1]], 1.7);
-  const flower = carve([top], [...veins, ...side, ...side.map((loop) => loop.map(mirrored)), ...line([[0, 53, 1], [0, 78, 1]], 1.7)]);
+  const flower = carve([top], [...veins, ...side, ...side.map((loop) => loop.map(mirrored)), ...line([[0, 53, 1], [0, 78, 1]], 1.5)]);
   const leaf = { motif: "bamboo-grass", keyline: 2, paper: 1.8 };
   c.guideCircle(C0, 96);
   layerParts(c, () => {
