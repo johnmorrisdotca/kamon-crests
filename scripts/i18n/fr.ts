@@ -483,6 +483,7 @@ export default {
     "nihon-take": "Deux tiges de bambou",
     "daki-take-no-maru": "Tiges de bambou enlacées en rond",
     "wakatake-no-maru": "Jeune bambou en rond",
+    "mitsuba-tachibana": "Tachibana à trois feuilles",
     "tachibana": "Agrume tachibana",
     "eda-tachibana": "Rameau de tachibana",
     "hana-tachibana": "Tachibana en fleurs",

@@ -1062,4 +1062,7 @@ modules.push(kameiZasaTake);
 import * as itsutsuTachibana from "./itsutsu-tachibana.ts";
 modules.push(itsutsuTachibana);
 
+import * as mitsubaTachibana from "./mitsuba-tachibana.ts";
+modules.push(mitsubaTachibana);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

@@ -483,6 +483,7 @@ export default {
     "nihon-take": "대나무 두 줄기",
     "daki-take-no-maru": "감싸 안은 대나무의 원형",
     "wakatake-no-maru": "어린 대나무의 원형",
+    "mitsuba-tachibana": "잎이 세 장인 귤나무",
     "tachibana": "다치바나 귤",
     "eda-tachibana": "다치바나 가지",
     "hana-tachibana": "꽃 핀 다치바나",

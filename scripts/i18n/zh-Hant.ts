@@ -483,6 +483,7 @@ export default {
     "nihon-take": "兩根竹竿",
     "daki-take-no-maru": "相抱的竹子圍成的圓",
     "wakatake-no-maru": "嫩竹圍成的圓",
+    "mitsuba-tachibana": "三葉橘",
     "tachibana": "橘",
     "eda-tachibana": "橘枝",
     "hana-tachibana": "花橘",

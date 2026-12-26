@@ -483,6 +483,7 @@ export default {
     "nihon-take": "Zwei Bambushalme",
     "daki-take-no-maru": "Sich umarmende Bambushalme im Rund",
     "wakatake-no-maru": "Junger Bambus im Rund",
+    "mitsuba-tachibana": "Tachibana mit drei Blättern",
     "tachibana": "Tachibana-Zitrus",
     "eda-tachibana": "Tachibana-Zweig",
     "hana-tachibana": "Blühende Tachibana",
