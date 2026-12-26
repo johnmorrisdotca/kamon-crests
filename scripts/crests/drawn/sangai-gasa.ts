@@ -14,7 +14,6 @@ const ends = pair([smoothRun([[26,15,1],[35,4],[59,-19,1],[48,-19,1],[29,1],[20,
 const tie = line([[-63,1,1],[-33,-3],[-12,-3],[6,4],[18,15,1]],5);
 const crossing = [[-30,15,1],[-14,2],[11,-4],[35,-4],[63,4,1]] as const;
 const across = line(crossing,5);
-const lowerEdge = pair(line([[66,0,1],[57,-6],[43,-11,1]],3.5));
 
 export function sangaiGasaBuild(c: Builder): void {
   c.precision(4);
