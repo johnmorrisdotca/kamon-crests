@@ -5,7 +5,7 @@ import { C0, R } from "../../construct/geo.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 import { smoothRun, stripRun } from "../../construct/smooth-run.ts";
 
-const cloth = both([[0,-17,1],[43,-17,1],[42,-44],[35,-70],[26,-94,1],[0,-99,1]]);
+const cloth = both([[0,-17,1],[43,-17,1],[42,-45],[35,-70],[26,-94,1],[0,-99,1]]);
 const seams = pair(line([[15,-16,1],[15,-53],[8,-96,1]],2.4));
 const arch = both([[0,91,1],[27,66],[43,35],[44,4],[40,-16,1],[38,-16,1],[36,18],[23,51],[0,81,1]]);
 const bands = pair([
