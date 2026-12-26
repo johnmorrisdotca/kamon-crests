@@ -4,7 +4,7 @@ export default {
     "itowachigai-kanawa": "Tres aros finos enlazados",
     "itsutsu-wachigai": "Cinco arcos entrelazados",
     "wachigai-kuzushi": "Anillos enlazados estilizados",
-    "korin-daki-myoga": "Myogas enlazadas al estilo de Korin",
+    "korin-daki-myoga": "Myogas enlazados al estilo de Korin",
     "daki-myoga-kuzushi": "Myogas estilizados entrelazados",
     "chuwa-ni-yase-manji": "Manji estrecho en un aro mediano",
     "kasane-izutsu": "Brocal de pozo superpuesto",
