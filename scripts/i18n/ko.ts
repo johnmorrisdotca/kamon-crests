@@ -531,6 +531,7 @@ export default {
     "itsutsu-choji": "정향 다섯",
     "mutsu-choji": "정향 여섯",
     "choji-bishi": "정향 마름모",
+    "choji-bishi-daisho": "정향 마름모(큰 것과 작은 것)",
     "yatsu-choji": "정향 여덟",
     "kokonotsu-choji": "정향 아홉",
     "maru-ni-hitotsu-choji": "원 안의 정향 하나",
