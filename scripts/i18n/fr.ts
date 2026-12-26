@@ -771,6 +771,7 @@ export default {
     "maru-ni-narabi-takanoha": "Deux plumes de faucon côte à côte dans un cercle",
     "fusen-takanoha": "Plumes de faucon à lignes flottantes",
     "maru-ni-sanmai-takanoha": "Trois plumes de faucon dans un cercle",
+    "maru-ni-itsutsu-takanoha": "Cinq plumes de faucon dans un cercle",
     "sanbon-narabi-takanoha": "Trois plumes de faucon côte à côte",
     "yatsu-takanoha": "Huit plumes de faucon",
     "mutsu-takanoha": "Six plumes de faucon",

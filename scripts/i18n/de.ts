@@ -771,6 +771,7 @@ export default {
     "maru-ni-narabi-takanoha": "Zwei Habichtsfedern nebeneinander im Kreis",
     "fusen-takanoha": "Habichtsfedern mit Schwebelinien",
     "maru-ni-sanmai-takanoha": "Drei Habichtsfedern im Kreis",
+    "maru-ni-itsutsu-takanoha": "Fünf Habichtsfedern im Kreis",
     "sanbon-narabi-takanoha": "Drei Habichtsfedern nebeneinander",
     "yatsu-takanoha": "Acht Habichtsfedern",
     "mutsu-takanoha": "Sechs Habichtsfedern",

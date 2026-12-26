@@ -771,6 +771,7 @@ export default {
     "maru-ni-narabi-takanoha": "원 안에 나란한 매의 깃 둘",
     "fusen-takanoha": "부선(浮線) 매의 깃",
     "maru-ni-sanmai-takanoha": "원 안의 매의 깃 셋",
+    "maru-ni-itsutsu-takanoha": "원 안의 매의 깃 다섯",
     "sanbon-narabi-takanoha": "나란한 매의 깃 셋",
     "yatsu-takanoha": "매의 깃 여덟",
     "mutsu-takanoha": "매의 깃 여섯",

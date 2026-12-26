@@ -68,6 +68,7 @@ All notable changes to this project are written here. The format follows
 - **表一文銭 (`omote-ichi-mon-sen`).** A round coin with a double square frame and the four characters 寛永通寶. Measured from frame 44 of the 1891 crest book. 四角い穴を二重の枠で囲み、「寛永通寶」の四文字を入れた銭の表を描いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 - **裏一文銭 (`ura-ichi-mon-sen`).** One coin with a broad rim and two square outlines round the hole. Measured from frame 44 of the 1891 crest book. 太い縁のある銭を一枚描き、穴のまわりに四角い枠を二重に置いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 - **六つ鷹の羽 (`mutsu-takanoha`).** Six rounded hawk feathers spread out from a dotted centre. Measured from frame 25 of the 1891 crest book. 白い点のある丸い中心から、先の丸い鷹の羽を六枚広げた紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **丸に五つ鷹の羽 (`maru-ni-itsutsu-takanoha`).** Five short hawk feathers fan out from a dotted centre inside a ring. Measured from frame 25 of the 1891 crest book. 白い点のある丸い中心から鷹の羽を五枚広げ、輪で囲んだ紋です。1891年の紋帳の25コマの図から寸法を取りました。
 
 ### Changed
 

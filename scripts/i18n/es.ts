@@ -771,6 +771,7 @@ export default {
     "maru-ni-narabi-takanoha": "Dos plumas de halcón, lado a lado, en un círculo",
     "fusen-takanoha": "Plumas de halcón de línea flotante",
     "maru-ni-sanmai-takanoha": "Tres plumas de halcón en un círculo",
+    "maru-ni-itsutsu-takanoha": "Cinco plumas de halcón en un círculo",
     "sanbon-narabi-takanoha": "Tres plumas de halcón, lado a lado",
     "yatsu-takanoha": "Ocho plumas de halcón",
     "mutsu-takanoha": "Seis plumas de halcón",

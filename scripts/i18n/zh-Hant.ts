@@ -771,6 +771,7 @@ export default {
     "maru-ni-narabi-takanoha": "圓框內並排的兩枚鷹羽",
     "fusen-takanoha": "浮線鷹羽",
     "maru-ni-sanmai-takanoha": "圓框內的三枚鷹羽",
+    "maru-ni-itsutsu-takanoha": "圓框內的五枚鷹羽",
     "sanbon-narabi-takanoha": "並排的三枚鷹羽",
     "yatsu-takanoha": "八枚鷹羽",
     "mutsu-takanoha": "六枚鷹羽",

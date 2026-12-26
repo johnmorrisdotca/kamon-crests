@@ -1,6 +1,7 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { maruNiItsutsuTakanohaBuild } from "./drawn/maru-ni-itsutsu-takanoha.ts";
 import { mutsuTakanohaBuild } from "./drawn/mutsu-takanoha.ts";
 import { bookUprightTakanohaBuild, radialHawkFeathersBuild, threeCrossedHawkFeathersBuild } from "./drawn/takanoha.ts";
 import { defineCrest } from "./util.ts";
@@ -101,4 +102,22 @@ export const mutsuTakanoha = defineCrest({
     ja: "白い点のある小さな丸い中心から、先の丸い鷹の羽を六枚、放射状に広げます。羽は中心に向かって細くなります。羽軸を二本の白線で表し、中心に向かってとがる白い山形を三本ずつ三か所に入れます。",
   },
   build: mutsuTakanohaBuild,
+});
+
+export const maruNiItsutsuTakanoha = defineCrest({
+  id: "maru-ni-itsutsu-takanoha",
+  name: { en: "Five hawk feathers in a circle", ja: "丸に五つ鷹の羽" },
+  reading: "まるにいつつたかのは",
+  romaji: "maru ni itsutsu takanoha",
+  frame: "ring-medium",
+  motifs: [{ motif: "hawk-feather", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["丸に五ツ鷹"],
+  source: { ...MEIJI_MONCHO, frame: 25, place: { en: "left page, second row, fifth column from the right: 丸に五ツ鷹", ja: "左頁、二段目、右から五列目「丸に五ツ鷹」" }, read: "2026-12-26", measured: true },
+  measured: "The ring has radii of about 153 and 130 print pixels. The five feather tips touch the inner line in print. The medium ring leaves 3.5 units of white inside it and the tips reach 75.7 on the page. At 100 to the tips, the feathers are 55 to 61 wide, made alike at 58, broadest from 57 to 72 along the shaft, narrowing to 20 wide at 20. They are turned by equal fifths with one upright. The two shaft lines are 6 apart. The three groups of three lines run from 22, 47 and 73, spaced 7 apart, rising 0.52 for each unit out. The small disc is 17 in radius with a white dot of radius 3.5. The printed outlines are read as solid feathers with white lines.",
+  construction: {
+    en: "Five short hawk feathers spread from a round centre with a white dot. Each has a pair of white lines along its shaft and three groups of three angled lines across it. A medium ring surrounds them.",
+    ja: "白い点のある丸い中心から、短い鷹の羽を五枚広げます。羽軸には白い線を二本通し、斜めの白い筋を三本ずつ三か所に入れます。まわりを中輪で囲みます。",
+  },
+  build: maruNiItsutsuTakanohaBuild,
 });
