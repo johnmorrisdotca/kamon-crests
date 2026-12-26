@@ -27,7 +27,7 @@ export const hitotsuHeishiBuild = (c: Builder): void => {
   const right = [solid(cord), solid(tassel), solid(knot), solid(strands, line([[16, 36.6, 1], [25, 33.4], [36, 26, 1]], W)), solid(loop)];
   const k = 1.09;
 
-  c.precision(3);
+  c.precision(4);
   c.guideCircle(C0, R);
   c.group(() => {
     const parts = [...right, ...mirroredParts(right), solid(body, folds), solid(cap, ribs), solid(tie, line([[-20, 35.6, 1], [20, 35.6, 1]], W))];
