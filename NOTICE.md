@@ -1105,7 +1105,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 
 - 石持ち三つ星 (`kokumochi-mitsu-boshi`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), left page, second row, first column from the right (石持三ツぼし). Read 2026-12-26. / 2026年12月26日に10コマ左頁、二段目、右から一列目「石持三ツぼし」を確認しました。
 
-- 丸に重ね二つ星 (`maru-ni-kasane-futatsu-boshi`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), right page, second row, fourth column from the right (丸ニかさね二ツほし). Read 2026-12-26. / 2026年12月26日に10コマ右頁、二段目、右から四列目「丸ニかさね二ツほし」を確認しました。
+- 丸に重ね二つ星 (`maru-ni-kasane-futatsu-boshi`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), right page, second row, fourth column from the right (丸ニかさね二ツぼし). Read 2026-12-26. / 2026年12月26日に10コマ右頁、二段目、右から四列目「丸ニかさね二ツぼし」を確認しました。
 
 - 八重唐花 (`yae-karahana`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), right page, first row, first column from the right (八重から花). Read 2026-12-26. / 2026年12月26日に22コマ右頁、一段目、右から一列目「八重から花」を確認しました。
 
