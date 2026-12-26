@@ -1044,6 +1044,7 @@ export default {
     "maru-ni-shogi-koma": "圓框內的將棋棋子",
     "futowa-ni-hitotsu-koma": "粗圈內的一枚棋子",
     "itsutsu-koma": "五枚將棋棋子",
+    "mitsu-tachi-koma": "三枚並立的將棋棋子",
     "mitsu-zukin": "三個頭巾",
     "itowa-ni-mutsu-zukin": "極細圈內的六個頭巾",
     "chuwa-ni-hitotsu-zukin": "中圈內的一頂頭巾",

@@ -20,6 +20,7 @@ All notable changes to this project are written here. The format follows
 - **三つ追いかけ茄子 (`mitsu-oikake-nasu`).** Three plump eggplants chasing each other round a disc. Measured from frame 29 of the 1891 crest book. 太った茄子が三つ、丸い形の中で追いかけ合う紋です。1891年の紋帳の29コマの図から寸法を取りました。
 - **茄子唐桐 (`nasu-to-giri`).** Three veined leaves under a stem with a flower, two buds and tendrils. Measured from frame 29 of the 1891 crest book. 三枚の葉の上に、花とつぼみとつるのある茎を立てた紋です。1891年の紋帳の29コマの図から寸法を取りました。
 - **五つ駒 (`itsutsu-koma`).** Five blank shogi pieces in a ring, their points to the middle. Measured from frame 36 of the 1891 crest book. 字のない将棋の駒を五枚、先を中心に向けて並べた紋です。1891年の紋帳の36コマの図から寸法を取りました。
+- **三つ立ち駒 (`mitsu-tachi-koma`).** Three blank shogi pieces standing side by side. Measured from frame 36 of the 1891 crest book. 字のない将棋の駒を三枚、横に並べて立てた紋です。1891年の紋帳の36コマの図から寸法を取りました。
 
 ### Changed
 

@@ -1151,6 +1151,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 三つ追いかけ茄子 (`mitsu-oikake-nasu`) was measured from [frame 29](https://dl.ndl.go.jp/pid/780551/1/29), right page, first row, second column from the right (三ツおひかけなすび). Read 2026-12-26. / 2026年12月26日に29コマ右頁、一段目、右から二列目「三ツおひかけなすび」を確認しました。
 - 茄子唐桐 (`nasu-to-giri`) was measured from [frame 29](https://dl.ndl.go.jp/pid/780551/1/29), right page, second row, second column from the right (茄子とうきり). Read 2026-12-26. / 2026年12月26日に29コマ右頁、二段目、右から二列目「茄子とうきり」を確認しました。
 - 五つ駒 (`itsutsu-koma`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780551/1/36), right page, second row, second column from the right (五ツこま). Read 2026-12-26. / 2026年12月26日に36コマ右頁、二段目、右から二列目「五ツこま」を確認しました。
+- 三つ立ち駒 (`mitsu-tachi-koma`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780551/1/36), right page, second row, third column from the right (三ツ立こま). Read 2026-12-26. / 2026年12月26日に36コマ右頁、二段目、右から三列目「三ツ立こま」を確認しました。
 
 ## Names, readings and houses
 
