@@ -1,7 +1,7 @@
 // 亀井笹（竹の幹）: the bamboo between the two sparrows is a single cane. Frame 39 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
 import { carve, carveWhere, disc, inside, mirrored, toPath } from "../../construct/compass.ts";
-import type { Region, V } from "../../construct/compass.ts";
+import type { V } from "../../construct/compass.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import { leafLens } from "../library/leaf-lens.ts";
 import { sparrowPerched } from "../library/sparrow-perched.ts";
