@@ -21,7 +21,7 @@ const rigging = [
   thickSeg([-27,23],[-27,47],10),
   thickSeg([-62,25],[-33,47],6),
   thickSeg([-17,47],[10,25],6),
-  thickSeg([-92,24],[41,24],8),
+  thickSeg([-91,24],[41,24],8),
 ];
 
 export function hitotsuHoNoMaruBuild(c: Builder): void {
