@@ -5,6 +5,7 @@ import { inomeKatabamiBuild } from "./drawn/inome-katabami.ts";
 import { chukageKatabamiBuild } from "./drawn/chukage-katabami.ts";
 import { yotsuKatabamiBuild } from "./drawn/yotsu-katabami.ts";
 import { mitsuKenKatabamiBuild } from "./drawn/mitsu-ken-katabami.ts";
+import { kenTsuruKatabamiBuild } from "./drawn/ken-tsuru-katabami.ts";
 
 export const maruNiJakushuKatabami = defineCrest({
   id: "maru-ni-jakushu-katabami",
@@ -171,4 +172,22 @@ export const mitsuKenKatabami = defineCrest({
     ja: "輪の縁から三枚のハート形の葉を内側に向けます。各葉の根元に半円と白いがくを置き、葉の間から三本の剣先を外側に向けます。",
   },
   build: mitsuKenKatabamiBuild,
+});
+
+export const kenTsuruKatabami = defineCrest({
+  id: "ken-tsuru-katabami",
+  name: { en: "Vine wood sorrel with swords", ja: "剣蔓片喰" },
+  reading: "けんつるかたばみ",
+  romaji: "ken tsuru katabami",
+  frame: "none",
+  motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }, { motif: "sword", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: [],
+  source: { ...MEIJI_MONCHO, frame: 17, place: { en: "left page, second row, first column from the right: けんツてふ", ja: "左頁、二段目、右から一列目「けんツてふ」" }, read: "2026-12-26", measured: true },
+  measured: "The six inward rolls read as three matched pairs with a 15-unit disc on the drawing grid. The printed curls reach 80 to 86 from the centre and the swords about 84. The two sides share the same arcs and the three places are 120 degrees apart. The name follows the visible curled leaves and swords. The printed kana after けん are uncertain.",
+  construction: {
+    en: "Three leaves alternate with three broad swords around a disc. A pair of white curls runs up the sides of each leaf and a pointed sepal lies between them.",
+    ja: "丸い芯のまわりに三枚の葉と幅広い剣を三本交互に置きます。各葉の両脇に白い巻きを一つずつ伸ばし、間に先のとがったがくを置きます。",
+  },
+  build: kenTsuruKatabamiBuild,
 });

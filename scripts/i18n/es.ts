@@ -268,6 +268,7 @@ export default {
     "maru-ni-ken-katabami": "Oxalis con espada en un círculo",
     "kokumochi-katabami": "Oxalis sobre disco negro",
     "sakai-katabami": "Oxalis de Sakai",
+    "ken-tsuru-katabami": "Oxalis con zarcillos y espadas",
     "mitsu-ken-katabami": "Oxalis de tres partes con espadas",
     "yotsu-katabami": "Oxalis de cuatro hojas",
     "chukage-katabami": "Oxalis en sombra media",
