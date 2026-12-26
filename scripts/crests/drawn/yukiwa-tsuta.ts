@@ -2,6 +2,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { carve, mirrored, moved, rotated, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { both } from "./heart-tachibana.ts";
 
 const leaf = both([
@@ -18,5 +19,6 @@ export const yukiwaTsutaBuild = (c: Builder): void => {
   c.guideCircle(C0, R);
   const right = [loop([72, 33], -Math.PI * 0.35), loop([42, -56], -Math.PI * 0.79)];
   const holes = [loop([0, 70], 0), ...right, ...right.map((run) => run.map(mirrored))];
-  c.fill("ivy", toPath(carve([leaf], holes), { k: 1 }), "evenodd");
+  const outline = carve([leaf], holes).map(clockwiseOutline);
+  c.fill("ivy", toPath(outline, { k: 1 }), "evenodd");
 };
