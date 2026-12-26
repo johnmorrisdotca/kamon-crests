@@ -14,6 +14,7 @@ export default {
     "uchiwa-giri": "Éventails ronds en forme de paulownia",
     "kagi-giri": "Clés en forme de paulownia",
     "ken-janome": "Yeux de serpent à épées",
+    "ken-janome-ken-sagari": "Yeux de serpent avec une épée pointée vers le bas",
     "yabure-asa-no-ha": "Feuille de chanvre brisée",
     "kuzushi-kikko-hanabishi": "Carapace de tortue stylisée et losange fleuri",
     "shimabara-ogi": "Éventail de Shimabara",

@@ -14,6 +14,7 @@ export default {
     "uchiwa-giri": "Abanicos redondos en forma de paulownia",
     "kagi-giri": "Llaves en forma de paulownia",
     "ken-janome": "Ojo de serpiente con puntas de espada",
+    "ken-janome-ken-sagari": "Ojos de serpiente con una espada hacia abajo",
     "yabure-asa-no-ha": "Hoja de cáñamo rota",
     "kuzushi-kikko-hanabishi": "Rombo floral en un caparazón de tortuga modificado",
     "shimabara-ogi": "Abanico de Shimabara",

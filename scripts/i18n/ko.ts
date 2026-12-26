@@ -14,6 +14,7 @@ export default {
     "uchiwa-giri": "오동 모양 둥근 부채",
     "kagi-giri": "오동 모양 열쇠",
     "ken-janome": "칼끝을 곁들인 뱀눈",
+    "ken-janome-ken-sagari": "칼 하나가 아래를 향한 뱀눈",
     "yabure-asa-no-ha": "부서진 삼잎",
     "kuzushi-kikko-hanabishi": "변형한 귀갑 안의 꽃마름모",
     "shimabara-ogi": "시마바라 부채",

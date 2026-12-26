@@ -14,6 +14,7 @@ export default {
     "uchiwa-giri": "Runde Fächer in Paulownienform",
     "kagi-giri": "Schlüssel in Paulownienform",
     "ken-janome": "Schlangenauge mit Schwertspitzen",
+    "ken-janome-ken-sagari": "Schlangenaugen mit einer Schwertspitze nach unten",
     "yabure-asa-no-ha": "Zerbrochenes Hanfblatt",
     "kuzushi-kikko-hanabishi": "Blütenraute im abgewandelten Schildkrötenpanzer",
     "shimabara-ogi": "Shimabara-Fächer",

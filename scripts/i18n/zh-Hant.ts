@@ -14,6 +14,7 @@ export default {
     "uchiwa-giri": "團扇桐",
     "kagi-giri": "鑰匙桐",
     "ken-janome": "帶劍的蛇目",
+    "ken-janome-ken-sagari": "一劍朝下的蛇目",
     "yabure-asa-no-ha": "破麻葉",
     "kuzushi-kikko-hanabishi": "變形龜甲花菱",
     "shimabara-ogi": "島原扇",
