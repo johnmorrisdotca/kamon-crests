@@ -1202,6 +1202,7 @@ export default {
     "hiraki-bumi": "Lettre ouverte",
     "maru-ni-fumi": "Lettre pliée dans un cercle",
     "chigai-ya": "Flèches croisées",
+    "futatsu-yahazu": "Deux encoches de flèche",
     "yahazu": "Encoche de flèche",
     "chigai-yahazu": "Encoches de flèche croisées",
     "chuwa-ni-mitsu-yahazu": "Trois encoches de flèche dans un anneau moyen",

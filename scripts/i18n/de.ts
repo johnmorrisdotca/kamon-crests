@@ -1202,6 +1202,7 @@ export default {
     "hiraki-bumi": "Geöffneter Brief",
     "maru-ni-fumi": "Gefalteter Brief im Kreis",
     "chigai-ya": "Gekreuzte Pfeile",
+    "futatsu-yahazu": "Zwei Pfeilnocken",
     "yahazu": "Pfeilnocke",
     "chigai-yahazu": "Gekreuzte Pfeilnocken",
     "chuwa-ni-mitsu-yahazu": "Drei Pfeilnocken im mittleren Ring",

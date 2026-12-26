@@ -1202,6 +1202,7 @@ export default {
     "hiraki-bumi": "展开的书信",
     "maru-ni-fumi": "圆框内折叠的书信",
     "chigai-ya": "交叉的箭",
+    "futatsu-yahazu": "两个箭尾",
     "yahazu": "箭尾槽",
     "chigai-yahazu": "交叉的箭尾槽",
     "chuwa-ni-mitsu-yahazu": "中圈内的三个箭尾槽",

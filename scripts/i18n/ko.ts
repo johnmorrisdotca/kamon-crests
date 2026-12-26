@@ -1202,6 +1202,7 @@ export default {
     "hiraki-bumi": "펼친 편지",
     "maru-ni-fumi": "원 안의 접은 편지",
     "chigai-ya": "엇갈린 화살",
+    "futatsu-yahazu": "화살오늬 둘",
     "yahazu": "화살 오늬",
     "chigai-yahazu": "엇갈린 화살 오늬",
     "chuwa-ni-mitsu-yahazu": "중간 고리 안의 화살 오늬 셋",

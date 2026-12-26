@@ -1202,6 +1202,7 @@ export default {
     "hiraki-bumi": "Carta abierta",
     "maru-ni-fumi": "Carta doblada en un círculo",
     "chigai-ya": "Flechas cruzadas",
+    "futatsu-yahazu": "Dos culatines de flecha",
     "yahazu": "Muesca de flecha",
     "chigai-yahazu": "Muescas de flecha cruzadas",
     "chuwa-ni-mitsu-yahazu": "Tres muescas de flecha en un aro medio",

@@ -1068,4 +1068,7 @@ modules.push(mitsubaTachibana);
 import * as futowaNiKageYahazu from "./futowa-ni-kage-yahazu.ts";
 modules.push(futowaNiKageYahazu);
 
+import * as futatsuYahazu from "./futatsu-yahazu.ts";
+modules.push(futatsuYahazu);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
