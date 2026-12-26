@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "mitsu-kakitsubata": "Trois iris",
     "mamuki-kakitsubata": "Iris de face",
     "hiryudate-kabuto": "Casque à dragon volant",
     "goheidate-kabuto": "Casque à bâton rituel gohei",
