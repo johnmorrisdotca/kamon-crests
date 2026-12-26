@@ -273,6 +273,7 @@ export default {
     "maru-ni-demitsu-kashiwa": "Trois feuilles de chêne déployées dans un cercle",
     "musubi-gashiwa": "Feuilles de chêne nouées",
     "tsuru-gashiwa": "Feuilles de chêne à vrilles",
+    "hitotsu-tsuru-gashiwa": "Une feuille de chêne à vrille",
     "mitsuwari-tsuru-gashiwa": "Feuilles de chêne à vrilles en trois parties",
     "gotoku-gashiwa": "Feuilles de chêne en trépied",
     "tsuyo-itowa-tosa-gashiwa": "Feuilles de chêne de Tosa dans un anneau filiforme",

@@ -1229,6 +1229,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 五徳柏 (`gotoku-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), right page, second row, first column from the right (五とくかしは). Read 2026-12-26. / 2026年12月26日に19コマ右頁、二段目、右から一列目「五とくかしは」を確認しました。
 - 丸に剣三つ柏 (`maru-ni-ken-mitsu-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), right page, second row, fourth column from the right (丸ニけん三ツ柏). Read 2026-12-26. / 2026年12月26日に19コマ右頁、二段目、右から四列目「丸ニけん三ツ柏」を確認しました。
 - 三つ割り蔓柏 (`mitsuwari-tsuru-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), right page, second row, fifth column from the right (三ツわりつる柏). Read 2026-12-26. / 2026年12月26日に19コマ右頁、二段目、右から五列目「三ツわりつる柏」を確認しました。
+- 一つ蔓柏 (`hitotsu-tsuru-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), left page, first row, fifth column from the right (一ツつるかしは). Read 2026-12-26. / 2026年12月26日に19コマ左頁、一段目、右から五列目「一ツつるかしは」を確認しました。
 
 ## Names, readings and houses
 

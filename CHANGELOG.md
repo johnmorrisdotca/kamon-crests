@@ -99,6 +99,7 @@ All notable changes to this project are written here. The format follows
 - **五徳柏 (`gotoku-gashiwa`).** Three broad oak leaves meet at a round centre. A band curves behind the leaves. Between each pair it carries one thick curl, making three feet like those of a trivet. Measured from frame 19 of the 1891 crest book. 幅広い柏の葉を三枚、中央の丸い形に寄せます。葉の後ろに弧を描く帯を通し、葉と葉の間に太い巻きを一つずつ出して、五徳のような三本の足を作ります。1891年の紋帳の19コマの図から寸法を取りました。
 - **丸に剣三つ柏 (`maru-ni-ken-mitsu-gashiwa`).** Three oak leaves meet at a small disc inside a medium ring. A sword between each pair opens out to two shoulders and a point at the rim. Measured from frame 19 of the 1891 crest book. 中輪の中で、三枚の柏の葉を小さな円に寄せます。葉と葉の間に剣を一本ずつ置き、両肩を広げて先を輪のほうへ向けます。1891年の紋帳の19コマの図から寸法を取りました。
 - **三つ割り蔓柏 (`mitsuwari-tsuru-gashiwa`).** Three round bases on the rim carry an oak leaf on either side and a vine reaching inward. Each vine forks into two curls. The six leaves follow the circle, with four curved white veins apiece. Measured from frame 19 of the 1891 crest book. 円の縁に丸い根元を三つ置き、それぞれの左右に柏の葉を一枚ずつ、内側に蔓を一本伸ばします。蔓の先は二つに分かれて巻きます。六枚の葉は円に沿い、それぞれに弧を描く白い葉脈が四本あります。1891年の紋帳の19コマの図から寸法を取りました。
+- **一つ蔓柏 (`hitotsu-tsuru-gashiwa`).** A single folded oak leaf hangs inside its own vine. The vine runs round the leaf from the foot and ends in two rounded curls at the top. The point of the leaf turns down to the left across the veined back. Measured from frame 19 of the 1891 crest book. 折り返した柏の葉を一枚、自分の蔓の中に下げます。蔓は根元から葉のまわりをめぐり、上で二つの丸い巻きになります。葉先は葉脈のある裏に重なって左下に向きます。1891年の紋帳の19コマの図から寸法を取りました。
 
 ### Changed
 

@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { hitotsuTsuruGashiwaBuild } from "./drawn/hitotsu-tsuru-gashiwa.ts";
 import { mitsuwariTsuruGashiwaBuild } from "./drawn/mitsuwari-tsuru-gashiwa.ts";
 import { maruNiKenMitsuGashiwaBuild } from "./drawn/maru-ni-ken-mitsu-gashiwa.ts";
 import { gotokuGashiwaBuild } from "./drawn/gotoku-gashiwa.ts";
@@ -75,4 +76,22 @@ export const mitsuwariTsuruGashiwa = defineCrest({
     ja: "円の縁に丸い根元を三つ置き、それぞれの左右に柏の葉を一枚ずつ、内側に蔓を一本伸ばします。蔓の先は二つに分かれて巻きます。六枚の葉は円に沿い、それぞれに弧を描く白い葉脈が四本あります。",
   },
   build: mitsuwariTsuruGashiwaBuild,
+});
+
+export const hitotsuTsuruGashiwa = defineCrest({
+  id: "hitotsu-tsuru-gashiwa",
+  name: { en: "One vine oak", ja: "一つ蔓柏" },
+  reading: "ひとつつるがしわ",
+  romaji: "hitotsu tsuru gashiwa",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["一ツつるかしは"],
+  source: { ...MEIJI_MONCHO, frame: 19, place: { en: "left page, first row, fifth column from the right: 一ツつるかしは", ja: "左頁、一段目、右から五列目「一ツつるかしは」" }, read: "2026-12-26", measured: true },
+  measured: "The vine measures 291 print pixels across, 27 to 31 thick at the sides. Its two rounded ends are 48 and 51 across. The ends are equal, and the sides follow a common outer circle. The inner edge opens into the leaf's foot at the bottom. The fold runs from 72 pixels left of centre to 43 right, and the lower point is about 61 left and 57 below. The vine and both faces of the leaf are solid, with white veins.",
+  construction: {
+    en: "A single folded oak leaf hangs inside its own vine. The vine runs round the leaf from the foot and ends in two rounded curls at the top. The point of the leaf turns down to the left across the veined back.",
+    ja: "折り返した柏の葉を一枚、自分の蔓の中に下げます。蔓は根元から葉のまわりをめぐり、上で二つの丸い巻きになります。葉先は葉脈のある裏に重なって左下に向きます。",
+  },
+  build: hitotsuTsuruGashiwaBuild,
 });
