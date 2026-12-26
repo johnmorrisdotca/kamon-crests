@@ -1059,4 +1059,7 @@ modules.push(itowaNiKenMitsuKarahana);
 import * as kenYotsuKarahana from "./ken-yotsu-karahana.ts";
 modules.push(kenYotsuKarahana);
 
+import * as yaeKarahana from "./yae-karahana.ts";
+modules.push(yaeKarahana);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

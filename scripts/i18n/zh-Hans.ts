@@ -295,6 +295,7 @@ export default {
     "karahana": "唐花",
     "ken-karahana-kuzushi": "带剑的变形唐花",
     "mutsu-karahana": "六瓣唐花",
+    "yae-karahana": "重瓣唐花",
     "tsuru-karahana": "带蔓的唐花",
     "yokomi-karahana": "侧面唐花",
     "maru-ni-karahana-fusen-ryo": "圆框内镶浮线绫边的唐花",

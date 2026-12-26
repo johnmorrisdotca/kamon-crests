@@ -295,6 +295,7 @@ export default {
     "karahana": "Fleur d’arabesque",
     "ken-karahana-kuzushi": "Fleur d’arabesque stylisée à épée",
     "mutsu-karahana": "Fleur d’arabesque à six pétales",
+    "yae-karahana": "Fleur d’arabesque double",
     "tsuru-karahana": "Fleur d’arabesque à vrilles",
     "yokomi-karahana": "Fleur d’arabesque vue de côté",
     "maru-ni-karahana-fusen-ryo": "Fleur d’arabesque à bordure flottante dans un cercle",

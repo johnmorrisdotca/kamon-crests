@@ -295,6 +295,7 @@ export default {
     "karahana": "Arabeskenblüte",
     "ken-karahana-kuzushi": "Stilisierte Arabeskenblüte mit Schwert",
     "mutsu-karahana": "Sechsblättrige Arabeskenblüte",
+    "yae-karahana": "Gefüllte Arabeskenblüte",
     "tsuru-karahana": "Rankende Arabeskenblüte",
     "yokomi-karahana": "Arabeskenblüte in Seitenansicht",
     "maru-ni-karahana-fusen-ryo": "Arabeskenblüte mit schwebender Bordüre im Kreis",

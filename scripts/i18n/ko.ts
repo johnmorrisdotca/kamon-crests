@@ -295,6 +295,7 @@ export default {
     "karahana": "당화",
     "ken-karahana-kuzushi": "변형한 검 당화",
     "mutsu-karahana": "여섯 꽃잎 당화",
+    "yae-karahana": "겹 당화",
     "tsuru-karahana": "덩굴 당화",
     "yokomi-karahana": "옆에서 본 당화",
     "maru-ni-karahana-fusen-ryo": "원 안의 부선능(浮線綾) 당화",

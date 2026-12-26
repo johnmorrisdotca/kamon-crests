@@ -295,6 +295,7 @@ export default {
     "karahana": "Flor de arabesco",
     "ken-karahana-kuzushi": "Flor de arabesco con espada, estilizada",
     "mutsu-karahana": "Flor de arabesco de seis pétalos",
+    "yae-karahana": "Flor de arabesco doble",
     "tsuru-karahana": "Flor de arabesco con zarcillos",
     "yokomi-karahana": "Flor de arabesco de perfil",
     "maru-ni-karahana-fusen-ryo": "Flor de arabesco con borde de línea flotante en un círculo",

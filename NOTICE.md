@@ -1101,6 +1101,8 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 (明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
 used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
+- 八重唐花 (`yae-karahana`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), right page, first row, first column from the right (八重から花). Read 2026-12-26. / 2026年12月26日に22コマ右頁、一段目、右から一列目「八重から花」を確認しました。
+
 - 剣四つ唐花 (`ken-yotsu-karahana`) was measured from [frame 21](https://dl.ndl.go.jp/pid/780551/1/21), left page, second row, fifth column from the right (けん四ツから花). Read 2026-12-26. / 2026年12月26日に21コマ左頁、二段目、右から五列目「けん四ツから花」を確認しました。
 
 - 糸輪に剣三つ唐花 (`itowa-ni-ken-mitsu-karahana`) was measured from [frame 21](https://dl.ndl.go.jp/pid/780551/1/21), left page, second row, fourth column from the right (糸わけん三ツから花). Read 2026-12-26. / 2026年12月26日に21コマ左頁、二段目、右から四列目「糸わけん三ツから花」を確認しました。
