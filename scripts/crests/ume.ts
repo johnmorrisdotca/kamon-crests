@@ -3,6 +3,7 @@ import { R } from "../construct/geo.ts";
 import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { uraUmebachiBuild } from "./drawn/ura-umebachi.ts";
 import { kokumochiUmebachiBuild } from "./drawn/kokumochi-umebachi.ts";
 import { yaeUmeBuild, utenaPlumBuild, nozokiPlumBuild, nejiPlumBuild, yaeMukoUmeBuild, mitsumoriUmeBuild, mitsuYoseUraUmeBuild, kageNejiUmeBuild, chuKageEbiraUmeBuild } from "./drawn/ume.ts";
 import { tsutsumiUmeBuild } from "./traced/tsutsumi-ume.ts";
@@ -675,4 +676,22 @@ export const kokumochiUmebachi = defineCrest({
     ja: "黒い円から梅鉢を白く抜きます。丸い花びら五枚を細い筋五本で小さな丸い中心につなぎます。筋の間に短いとがった形を五つ置き、中央に黒い点を一つ入れます。",
   },
   build: kokumochiUmebachiBuild,
+});
+
+export const uraUmebachi = defineCrest({
+  id: "ura-umebachi",
+  name: { en: "Reverse plum bowl", ja: "裏梅鉢" },
+  reading: "うらうめばち",
+  romaji: "ura umebachi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["うらむめばち"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, first row, second column from the right: うらむめばち", ja: "左頁、一段目、右から二列目「うらむめばち」" }, read: "2026-12-27", measured: true },
+  measured: "With the outer reach set to 96, each disc has a radius of about 33 to 35 and a centre 60 to 64 out. The five centres are set 72 degrees apart on radius 62 and the discs to radius 34. The adjacent discs that touch in print now have the same gap as the others.",
+  construction: {
+    en: "Five round petals stand in a circle around an open centre. A narrow gap separates each petal from the next.",
+    ja: "丸い花びら五枚を、中央を空けて円形に並べます。隣り合う花びらの間に細いすき間を残します。",
+  },
+  build: uraUmebachiBuild,
 });

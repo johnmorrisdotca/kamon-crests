@@ -1101,6 +1101,7 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 (明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
 used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
+- 裏梅鉢 (`ura-umebachi`) was measured from [frame 29](https://dl.ndl.go.jp/pid/780551/1/29), left page, first row, second column from the right (うらむめばち). Read 2026-12-27. / 2026年12月27日に29コマ左頁、一段目、右から二列目「うらむめばち」を確認しました。
 - 石持ち梅鉢 (`kokumochi-umebachi`) was measured from [frame 29](https://dl.ndl.go.jp/pid/780551/1/29), right page, second row, fourth column from the right (石持むめばち). Read 2026-12-27. / 2026年12月27日に29コマ右頁、二段目、右から四列目「石持むめばち」を確認しました。
 - 唐花菱（向かい花） (`karahana-bishi-mukai-bana`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), right page, first row, second column from the right (唐花ひし). Read 2026-12-27. / 2026年12月27日に22コマ右頁、一段目、右から二列目「唐花ひし」を確認しました。
 - 糸輪に三つ割り花菱 (`itowa-ni-mitsu-wari-hanabishi`) was measured from [frame 9](https://dl.ndl.go.jp/pid/780551/1/9), left page, second row, fourth column from the right (糸わに三ッわり花ひし). Read 2026-12-27. / 2026年12月27日に9コマ左頁、二段目、右から四列目「糸わに三ッわり花ひし」を確認しました。
