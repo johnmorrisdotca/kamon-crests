@@ -1115,6 +1115,7 @@ export default {
     "ippon-hei": "고헤이 하나",
     "kawari-ippon-hei": "변형 외고헤이",
     "futatsu-heishi": "술병 둘",
+    "hitotsu-heishi": "술병 하나",
     "maru-ni-heishi": "원 안의 술병",
     "futowa-ni-heishi": "굵은 고리 안의 술병",
     "mitsu-heishi": "술병 셋",

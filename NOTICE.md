@@ -1154,6 +1154,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 三つ立ち駒 (`mitsu-tachi-koma`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780551/1/36), right page, second row, third column from the right (三ツ立こま). Read 2026-12-26. / 2026年12月26日に36コマ右頁、二段目、右から三列目「三ツ立こま」を確認しました。
 - 三つ割り山の字 (`mitsuwari-yama-no-ji`) was measured from [frame 33](https://dl.ndl.go.jp/pid/780551/1/33), right page, second row, second column from the right (三ツわり山の字). Read 2026-12-26. / 2026年12月26日に33コマ右頁、二段目、右から二列目「三ツわり山の字」を確認しました。
 - 太輪に瓶子 (`futowa-ni-heishi`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), left page, first row, third column from the right (大わニへいし). Read 2026-12-26. / 2026年12月26日に11コマ左頁、一段目、右から三列目「大わニへいし」を確認しました。
+- 一つ瓶子 (`hitotsu-heishi`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), left page, second row, second column from the right (一ツへいし). Read 2026-12-26. / 2026年12月26日に11コマ左頁、二段目、右から二列目「一ツへいし」を確認しました。
 
 ## Names, readings and houses
 

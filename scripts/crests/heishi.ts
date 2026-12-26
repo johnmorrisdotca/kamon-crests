@@ -1,5 +1,6 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { futowaNiHeishiBuild } from "./drawn/futowa-ni-heishi.ts";
+import { hitotsuHeishiBuild } from "./drawn/hitotsu-heishi.ts";
 import { futatsuHeishiBuild, maruNiHeishiBuild, mitsuHeishiBuild, sumikiriKakuNiFutatsuHeishiBuild } from "./drawn/heishi.ts";
 import { defineCrest } from "./util.ts";
 
@@ -90,4 +91,22 @@ export const futowaNiHeishi = defineCrest({
     ja: "とても太い輪の中に、くびれのある小さな瓶子を立てます。口には折った紙をかぶせます。上は丸く、左右に一枚ずつ広がり、真ん中には白い点のある舌の形が垂れます。紙は帯で結び、左右に紐の輪を一つずつ作って、短い端を太い輪のほうへ伸ばします。",
   },
   build: futowaNiHeishiBuild,
+});
+
+export const hitotsuHeishi = defineCrest({
+  id: "hitotsu-heishi",
+  name: { en: "One sake flask", ja: "一つ瓶子" },
+  reading: "ひとつへいし",
+  romaji: "hitotsu heishi",
+  frame: "none",
+  motifs: [{ motif: "sake-flask", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["一ツへいし"],
+  source: { ...MEIJI_MONCHO, frame: 11, place: { en: "left page, second row, second column from the right: 一ツへいし", ja: "左頁、二段目、右から二列目「一ツへいし」" }, read: "2026-12-26", measured: true },
+  measured: "In units of 2 print pixels: the bottle is 75 across, the cap 124, and the whole 165 high. Each half is the mean of the two printed ones. In print the left tassel is turned and touches the bottle and the right one hangs clear; ours both hang clear, like the right one. The line down the middle and the two beside it stop short of the tie. The cap, cords and bottle are ink and the printed lines are white.",
+  construction: {
+    en: "One tall sake bottle with a round shoulder and a narrower foot, three white lines down its side. A cap of folded cloth spreads over the mouth in three lobes, each with a white line. A double band ties it, and on each side the cord loops up behind the cap and hangs down to a tassel.",
+    ja: "肩が丸く、足もとの細い瓶子を一つ立てます。胴には白い筋を三本入れます。口には布をかぶせ、上と左右の三つに広げて、それぞれに白い筋を入れます。布は二重の帯で結び、左右の紐は布の後ろで輪になって、その先に房を下げます。",
+  },
+  build: hitotsuHeishiBuild,
 });

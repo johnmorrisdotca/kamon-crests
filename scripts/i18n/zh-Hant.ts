@@ -1115,6 +1115,7 @@ export default {
     "ippon-hei": "一根御幣",
     "kawari-ippon-hei": "變體單支御幣",
     "futatsu-heishi": "兩個酒瓶",
+    "hitotsu-heishi": "一個酒瓶",
     "maru-ni-heishi": "圓框內的酒瓶",
     "futowa-ni-heishi": "粗圈內的酒瓶",
     "mitsu-heishi": "三個酒瓶",

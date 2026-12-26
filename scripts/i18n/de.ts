@@ -1115,6 +1115,7 @@ export default {
     "ippon-hei": "Ein Gohei-Ritualstab",
     "kawari-ippon-hei": "Einzelner Gohei-Stab als Variante",
     "futatsu-heishi": "Zwei Sakeflaschen",
+    "hitotsu-heishi": "Eine Sakeflasche",
     "maru-ni-heishi": "Sakeflasche im Kreis",
     "futowa-ni-heishi": "Sakeflasche im dicken Ring",
     "mitsu-heishi": "Drei Sakeflaschen",

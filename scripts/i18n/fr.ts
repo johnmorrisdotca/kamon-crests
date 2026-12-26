@@ -1115,6 +1115,7 @@ export default {
     "ippon-hei": "Un bâton rituel gohei",
     "kawari-ippon-hei": "Un bâton rituel gohei, variante",
     "futatsu-heishi": "Deux flacons de saké",
+    "hitotsu-heishi": "Un flacon de saké",
     "maru-ni-heishi": "Flacon de saké dans un cercle",
     "futowa-ni-heishi": "Flacon de saké dans un anneau épais",
     "mitsu-heishi": "Trois flacons de saké",
