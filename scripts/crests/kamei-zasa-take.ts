@@ -5,8 +5,8 @@ import { defineCrest } from "./util.ts";
 export const kameiZasaTake = defineCrest({
   id: "kamei-zasa-take",
   name: { en: "Kamei bamboo grass (bamboo cane)", ja: "亀井笹（竹の幹）" },
-  reading: "かめいざさ（たけのみき）",
-  romaji: "kamei zasa (take no miki)",
+  reading: "かめいざさ",
+  romaji: "kamei zasa",
   frame: "ring-medium",
   motifs: [{ motif: "bamboo-grass", count: 4, arrangement: "rows" }, { motif: "sparrow", count: 2, arrangement: "facing" }],
   families: [],
