@@ -1,6 +1,6 @@
 // 石持ち州浜: a sandbar tray left white in a disc. Measured from frame 45 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { arcTo, circleCircle, disc, lineCircle, nearest, seg, toPath } from "../../construct/compass.ts";
+import { arcTo, carveWhere, circleCircle, disc, inside, lineCircle, nearest, seg, toPath } from "../../construct/compass.ts";
 import type { Circle, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
@@ -20,5 +20,10 @@ export function kokumochiSuhamaBuild(c: Builder): void {
   ];
   c.precision(4);
   c.guideCircle(C0,R);
-  c.fill("sandbar",toPath([disc([0,0],R),tray],{k:1}),"evenodd");
+  const rim = disc([0,0],R);
+  const inner = disc([0,0],R-2);
+  const ink = (p: V) => inside(rim,p) && !inside(tray,p);
+  const edges = [...rim,...inner,...tray];
+  c.fill("black-disc",toPath(carveWhere(edges,p=>ink(p)&&!inside(inner,p)),{k:1}),"evenodd");
+  c.fill("sandbar",toPath(carveWhere(edges,p=>ink(p)&&inside(inner,p)),{k:1}),"evenodd");
 }
