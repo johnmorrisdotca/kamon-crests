@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { futatsuMukaiNoshiBuild } from "./drawn/futatsu-mukai-noshi.ts";
 import { chigaiNoshiBuild } from "./drawn/chigai-noshi.ts";
 import { noshiChoBuild } from "./drawn/noshi-cho.ts";
 import { mitsuTabaneNoshiBuild } from "./drawn/noshi.ts";
@@ -183,4 +184,22 @@ export const chigaiNoshi = defineCrest({
     ja: "熨斗を二つ、下のほうで交差させます。左右とも太い帯を折り返した端の手前に曲げ、もう一つの折り端を横に出します。下では帯を三本に広げ、左からの熨斗を手前に重ねます。",
   },
   build: chigaiNoshiBuild,
+});
+
+export const futatsuMukaiNoshi = defineCrest({
+  id: "futatsu-mukai-noshi",
+  name: { en: "Two facing noshi", ja: "二つ向かい熨斗" },
+  reading: "ふたつむかいのし",
+  romaji: "futatsu mukai noshi",
+  frame: "none",
+  motifs: [{ motif: "noshi", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["二ツむかいのし"],
+  source: { ...MEIJI_MONCHO, frame: 31, place: { en: "right page, second row, second column from the right: 二ツむかいのし", ja: "右頁、二段目、右から二列目「二ツむかいのし」" }, read: "2026-12-26", measured: true },
+  measured: "The outer circle is about 315 pixels across. The two pointed folds inside it rise about 109 and 53 pixels above the middle. The open centre reaches 103 pixels below it. The long sides and the two double ties are made equal by taking the mean of the left and right curves. The small central foot tie is set upright.",
+  construction: {
+    en: "Two facing bundles of noshi make a circle around a pear-shaped opening. Three nested bands rise to points at the top. A double tie crosses the bands on each side, and a short upright tie joins them at the foot.",
+    ja: "熨斗を二つ向かい合わせ、中央に梨の形のすき間を残して円を作ります。三重の帯は上でとがります。左右に二本ずつ紐を渡し、下では短い縦の紐で帯をまとめます。",
+  },
+  build: futatsuMukaiNoshiBuild,
 });

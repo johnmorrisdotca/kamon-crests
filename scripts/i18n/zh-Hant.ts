@@ -1099,6 +1099,7 @@ export default {
     "hitotsu-noshi": "一枚禮籤",
     "kazari-noshi": "裝飾禮籤",
     "chigai-noshi": "交叉禮籤",
+    "futatsu-mukai-noshi": "兩束相對的熨斗",
     "mukai-noshi": "相對熨斗",
     "noshi-cho": "紙摺的蝴蝶",
     "tabane-noshi": "一束禮籤",

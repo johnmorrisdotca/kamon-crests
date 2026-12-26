@@ -1099,6 +1099,7 @@ export default {
     "hitotsu-noshi": "Un solo noshi",
     "kazari-noshi": "Noshi ornamental",
     "chigai-noshi": "Noshi cruzados",
+    "futatsu-mukai-noshi": "Dos noshi enfrentados",
     "mukai-noshi": "Noshi enfrentados",
     "noshi-cho": "Mariposa de papel plegado",
     "tabane-noshi": "Noshi atados",

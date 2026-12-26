@@ -1099,6 +1099,7 @@ export default {
     "hitotsu-noshi": "노시 하나",
     "kazari-noshi": "장식 노시",
     "chigai-noshi": "엇갈린 노시",
+    "futatsu-mukai-noshi": "마주 보는 노시 둘",
     "mukai-noshi": "마주 보는 노시",
     "noshi-cho": "접은 종이 나비",
     "tabane-noshi": "묶은 노시",
