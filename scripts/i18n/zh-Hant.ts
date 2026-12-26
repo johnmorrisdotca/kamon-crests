@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "mamuki-kakitsubata": "正面的燕子花",
     "hiryudate-kabuto": "立飛龍頭盔",
     "goheidate-kabuto": "立御幣頭盔",
     "kashidate-kabuto": "立槲葉頭盔",
