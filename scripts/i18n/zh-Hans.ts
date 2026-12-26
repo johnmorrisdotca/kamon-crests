@@ -1511,6 +1511,7 @@ export default {
     "kasumi-ni-ho": "霞上的帆",
     "fusen-ho": "浮线帆",
     "futatsu-irechigai-game": "交错而过的两只龟",
+    "sue-kotoji": "安置的琴柱",
   },
   families: {
     "hagoita": "羽子板",

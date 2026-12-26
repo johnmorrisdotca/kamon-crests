@@ -1511,6 +1511,7 @@ export default {
     "kasumi-ni-ho": "Vela sobre la bruma",
     "fusen-ho": "Vela con líneas flotantes",
     "futatsu-irechigai-game": "Dos tortugas que se cruzan",
+    "sue-kotoji": "Puente de koto asentado",
   },
   families: {
     "hagoita": "Pala de volante",

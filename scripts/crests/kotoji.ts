@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { sueKotojiBuild } from "./drawn/sue-kotoji.ts";
 import { maruNiMitsuKotojiBuild, oshiKotojiBuild } from "./drawn/kotoji.ts";
 import { mitsuKumiKotojiBuild, mitsuTateKotojiBuild } from "./drawn/kotoji-scroll.ts";
 import { R } from "../construct/geo.ts";
@@ -99,4 +100,22 @@ export const kotojiNiTsume = defineCrest({
   build(c) {
     kotojiNiTsumeBuild(c, R);
   },
+});
+
+export const sueKotoji = defineCrest({
+  id: "sue-kotoji",
+  name: { en: "Set koto bridge", ja: "据え琴柱" },
+  reading: "すえことじ",
+  romaji: "sue kotoji",
+  frame: "none",
+  motifs: [{ motif: "koto-bridge", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["すへことじ"],
+  source: { ...MEIJI_MONCHO, frame: 36, place: { en: "right page, first row, second column from the right: すへことじ", ja: "右頁、一段目、右から二列目「すへことじ」" }, read: "2026-12-26", measured: true },
+  measured: "The print is about 275 pixels across and 235 high. The two outer tips stand about 71 and 59 units above the middle and the third 1 below it. Each is different and follows the print. The lower band is 25 to 31 wide. The bar passes behind the left arm and the middle one. The printed label appears to read すへことじ.",
+  construction: {
+    en: "A broad curved band makes the foot of a koto bridge. Two pointed ends curl inward above it, and a third rises from the foot and turns to the right. A curved bar behind the three ends leaves two openings below.",
+    ja: "幅の広い曲がった帯で琴柱の足もとを作ります。上の両端はとがって内側に曲がり、足もとから伸びた三つ目の先は右を向きます。三つの先の後ろに弧を描く横木を置き、下に二つのすき間を残します。",
+  },
+  build: sueKotojiBuild,
 });

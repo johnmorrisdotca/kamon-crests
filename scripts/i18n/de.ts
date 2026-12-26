@@ -1511,6 +1511,7 @@ export default {
     "kasumi-ni-ho": "Segel über dem Dunst",
     "fusen-ho": "Segel mit Schwebelinien",
     "futatsu-irechigai-game": "Zwei aneinander vorbeischwimmende Schildkröten",
+    "sue-kotoji": "Aufgestellter Koto-Steg",
   },
   families: {
     "hagoita": "Federballschläger",

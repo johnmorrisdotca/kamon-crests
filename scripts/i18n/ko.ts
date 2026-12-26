@@ -1511,6 +1511,7 @@ export default {
     "kasumi-ni-ho": "안개 위의 돛",
     "fusen-ho": "뜬무늬 돛",
     "futatsu-irechigai-game": "엇갈려 지나가는 거북 둘",
+    "sue-kotoji": "세운 고토 안족",
   },
   families: {
     "hagoita": "하고이타",
