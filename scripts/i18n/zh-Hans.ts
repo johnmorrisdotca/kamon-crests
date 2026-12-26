@@ -179,6 +179,7 @@ export default {
     "kokumochi-umebachi": "黑圆底上的梅钵",
     "goyo-ume": "五瓣分区梅花",
     "kage-neji-ume": "阴线扭转的梅花",
+    "kasane-ume": "重叠梅花",
     "nioi-muko-ume": "正面香梅",
     "maru-ni-ume-bachi": "圆框内的梅钵",
     "muko-neji-ume": "正面扭转的梅花",

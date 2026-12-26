@@ -3,6 +3,7 @@ import { R } from "../construct/geo.ts";
 import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { kasaneUmeBuild } from "./drawn/kasane-ume.ts";
 import { inyoUraUmeBuild } from "./drawn/inyo-ura-ume.ts";
 import { chuKageHoshiUmebachiBuild } from "./drawn/chu-kage-hoshi-umebachi.ts";
 import { umeNoHanaBuild } from "./drawn/ume-no-hana.ts";
@@ -770,4 +771,22 @@ export const inyoUraUme = defineCrest({
     ja: "丸い花びら五枚が一つにつながり、奥からさらに五枚の花びらがのぞきます。中央に先のとがった五つのがくを重ね、白い曲線を二本入れ、短い柄を右に曲げます。",
   },
   build: inyoUraUmeBuild,
+});
+
+export const kasaneUme = defineCrest({
+  id: "kasane-ume",
+  name: { en: "Layered plum", ja: "重ね梅" },
+  reading: "かさねうめ",
+  romaji: "kasane ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["かさねむめ"],
+  source: { ...MEIJI_MONCHO, frame: 30, place: { en: "right page, first row, third column from the right: かさねむめ", ja: "右頁、一段目、右から三列目「かさねむめ」" }, read: "2026-12-27", measured: true },
+  measured: "The five discs are about 150 to 158 pixels in diameter. Their centres lie about one radius from the meeting point, with the upper centre about 8 degrees right of upright. The discs are set to radius 48 on 48 and turned by equal steps of 72 degrees. Each overlap leaves one line of white.",
+  construction: {
+    en: "Five round petals turn around a single point. Each overlaps the one before it, leaving a curved white line from the middle to the edge.",
+    ja: "丸い花びら五枚を一点のまわりに回して並べます。それぞれ一つ前の花びらに重なり、中央から縁まで白い曲線が一本ずつ通ります。",
+  },
+  build: kasaneUmeBuild,
 });

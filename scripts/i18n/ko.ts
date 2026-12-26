@@ -179,6 +179,7 @@ export default {
     "kokumochi-umebachi": "검은 원 위의 우메바치",
     "goyo-ume": "다섯 구획의 매화",
     "kage-neji-ume": "윤곽선만 그린 비틀린 매화",
+    "kasane-ume": "포개진 매화",
     "nioi-muko-ume": "정면의 향기 매화",
     "maru-ni-ume-bachi": "원 안의 우메바치",
     "muko-neji-ume": "정면에서 본 비틀린 매화",
