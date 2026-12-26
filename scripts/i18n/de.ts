@@ -535,6 +535,7 @@ export default {
     "kuzushi-tsuta": "Stilisierter Efeu",
     "oni-tsuta": "Dämonen-Efeu",
     "chukage-oni-tsuta": "Dämonen-Efeu in mittlerem Umriss",
+    "shakujo-tsuta": "Efeu mit Mönchsstab",
     "owari-tsuta": "Großer geteilter Efeu",
     "tsuta-bishi": "Efeuraute",
     "mitsu-tsuru-tsuta": "Drei Efeublätter mit umschließenden Ranken",

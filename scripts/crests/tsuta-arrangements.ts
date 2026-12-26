@@ -1,3 +1,4 @@
+import { shakujoTsutaBuild } from "./drawn/shakujo-tsuta.ts";
 import { chukageOniTsutaBuild } from "./drawn/chukage-oni-tsuta.ts";
 import { chuwaNiOniTsutaBuild } from "./drawn/tsuta-arrangements.ts";
 import { oniTsutaBuild } from "./drawn/oni-tsuta.ts";
@@ -214,4 +215,22 @@ export const chukageOniTsuta = defineCrest({
     ja: "丸い節を囲むように、とがった白抜きを五つ置きます。上の二つには三つずつ、左右の二つには四つずつ、下の一つには五つの歯があります。葉の外側には、ぎざぎざのある太い縁を残します。",
   },
   build: chukageOniTsutaBuild,
+});
+
+export const shakujoTsuta = defineCrest({
+  id: "shakujo-tsuta",
+  name: { en: "Monk’s staff ivy", ja: "錫杖蔦" },
+  reading: "しゃくじょうつた",
+  romaji: "shakujō tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["しやくじゆうつた"],
+  source: { ...MEIJI_MONCHO, frame: 27, place: { en: "right page, first row, fifth column from the right: しやくじゆうつた", ja: "右頁、一段目、右から五列目「しやくじゆうつた」" }, read: "2026-12-26", measured: true },
+  measured: "The scalloped leaf spans about 320 pixels and is about 277 high. The width is set to 194, the height to 163. The print has a narrow pointed opening at the top of the central panel and two hooked slots either side of it, 25 across at their widest. The slots, the two upper openings and the two side openings are made alike in pairs. The gaps in the printed outlines are closed where the arcs continue on the other side. The scalloped border is ink and all seven openings are white.",
+  construction: {
+    en: "A scalloped ivy leaf has seven white openings. Two lie above and two at the sides. Between them are two narrow curved slots and a long opening with a pointed top and a flared foot. There is no round joint.",
+    ja: "丸い刻みのある蔦の葉に、七つの白抜きを入れます。上に二つ、左右に一つずつ置き、その間に細く曲がる白抜きを二つと、上がとがって下が広がる長い白抜きを一つ置きます。丸い節はありません。",
+  },
+  build: shakujoTsutaBuild,
 });
