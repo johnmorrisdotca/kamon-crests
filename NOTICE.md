@@ -1101,6 +1101,7 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 (明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
 used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
+- 花菱巴 (`hanabishi-tomoe`) was measured from [frame 9](https://dl.ndl.go.jp/pid/780551/1/9), left page, first row, second column from the right (花菱ともへ). Read 2026-12-27. / 2026年12月27日に9コマ左頁、一段目、右から二列目「花菱ともへ」を確認しました。
 - 糸輪違い金輪 (`itowachigai-kanawa`) was measured from [frame 18](https://dl.ndl.go.jp/pid/780551/1/18), left page, first row, second column from the right (糸わ違金ハ). Read 2026-12-26. / 2026年12月26日に18コマ左頁、一段目、右から二列目「糸わ違金ハ」を確認しました。
 - 五つ輪違い (`itsutsu-wachigai`) was measured from [frame 16](https://dl.ndl.go.jp/pid/780551/1/16), left page, second row, first column from the right (五ツ輪ちがひ). Read 2026-12-26. / 2026年12月26日に16コマ左頁、二段目、右から一列目「五ツ輪ちがひ」を確認しました。
 - 輪違い崩し (`wachigai-kuzushi`) was measured from [frame 16](https://dl.ndl.go.jp/pid/780551/1/16), right page, second row, fourth column from the right (わちがひくづし). Read 2026-12-26. / 2026年12月26日に16コマ右頁、二段目、右から四列目「わちがひくづし」を確認しました。

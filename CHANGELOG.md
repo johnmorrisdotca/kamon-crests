@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **花菱巴 (`hanabishi-tomoe`).** Three flower halves curl around an open centre. Each has a round heart on the rim, a curved white mark and three rounded lobes. Measured from frame 9 of the 1891 crest book. 半分の花菱を三つ、中央の空きを囲んで渦を巻くように並べます。それぞれ縁に丸い花心を置き、白い曲線を一本入れ、内側に丸い山を三つ作ります。1891年の紋帳の9コマの図から寸法を取りました。
 - **菫 (`sumire`).** One violet of five round petals, with a small toothed leaf on each side, a tall leaf under it and two broad leaves. Measured from frame 44 of the 1891 crest book. 五つの丸い花びらの菫を一輪描き、両脇に先の分かれた小さな葉、下にまっすぐな葉と幅の広い二枚の葉を添えた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 - **三本傘 (`sanbon-gasa`).** One open umbrella stands over two closed ones, whose sticks cross behind its handle. Measured from frame 18 of the 1891 crest book. 開いた傘を一本立て、その下に閉じた傘を二本、柄を交差させて置いた紋です。1891年の紋帳の18コマの図から寸法を取りました。
 - **南天菱（離れ房） (`nanten-bishi-hanare-fusa`).** Four leaves form a lozenge around two separate bunches of seven berries. Measured from frame 28 of the 1891 crest book. 葉を四枚並べた菱形の中に、実を七つずつ付けた房を二つ離して置く紋です。1891年の紋帳の28コマの図から寸法を取りました。

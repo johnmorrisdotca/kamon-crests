@@ -1395,6 +1395,7 @@ export default {
     "futokage-hanabishi": "Blütenraute in breiter Umrissform",
     "mitsu-hanabishi": "Drei Blütenrauten",
     "mitsu-wari-hanabishi": "Dreifach geteilte Blütenraute",
+    "hanabishi-tomoe": "Wirbel aus Blütenrauten",
     "mitsu-wari-warabi-hanabishi": "Dreigeteilte Blütenraute mit Adlerfarn",
     "mitsu-yose-hanabishi": "Drei zusammengestellte Blütenrauten",
     "sumi-tate-wari-yotsu-hanabishi": "Vier geteilte Blütenrauten, über Eck gestellt",

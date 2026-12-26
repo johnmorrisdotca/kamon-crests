@@ -1395,6 +1395,7 @@ export default {
     "futokage-hanabishi": "굵은 윤곽선 꽃마름모",
     "mitsu-hanabishi": "꽃마름모 셋",
     "mitsu-wari-hanabishi": "삼등분한 꽃마름모",
+    "hanabishi-tomoe": "소용돌이치는 꽃마름모",
     "mitsu-wari-warabi-hanabishi": "삼분할 고사리 꽃마름모",
     "mitsu-yose-hanabishi": "모은 꽃마름모 셋",
     "sumi-tate-wari-yotsu-hanabishi": "모서리를 세워 나눈 꽃마름모 넷",

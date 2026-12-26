@@ -1395,6 +1395,7 @@ export default {
     "futokage-hanabishi": "Rombo floral en contorno ancho",
     "mitsu-hanabishi": "Tres rombos florales",
     "mitsu-wari-hanabishi": "Rombo floral dividido en tres partes",
+    "hanabishi-tomoe": "Remolino de rombos florales",
     "mitsu-wari-warabi-hanabishi": "Rombo floral de helecho dividido en tres",
     "mitsu-yose-hanabishi": "Tres rombos florales juntos",
     "sumi-tate-wari-yotsu-hanabishi": "Cuatro rombos florales divididos con una esquina hacia arriba",
