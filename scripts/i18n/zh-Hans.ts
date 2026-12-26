@@ -979,6 +979,7 @@ export default {
     "maru-ni-hitotsu-kama": "圆框内带绳的一把镰刀",
     "hitotsu-kama": "带绳的一把镰刀",
     "manjigama": "卍字镰刀",
+    "jumonjigama": "十字镰刀",
     "mutsu-kama": "围绕中心旋转的六把镰刀",
     "chigai-kama": "交叉的镰刀",
     "maru-ni-chigai-kama": "圆框内交叉的镰刀",

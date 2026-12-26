@@ -979,6 +979,7 @@ export default {
     "maru-ni-hitotsu-kama": "원 안의 끈 달린 낫 하나",
     "hitotsu-kama": "끈 달린 낫 하나",
     "manjigama": "만자 낫",
+    "jumonjigama": "십자 모양 낫",
     "mutsu-kama": "중심을 따라 도는 낫 여섯",
     "chigai-kama": "엇갈린 낫",
     "maru-ni-chigai-kama": "원 안의 엇갈린 낫",

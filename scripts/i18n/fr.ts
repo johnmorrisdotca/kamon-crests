@@ -979,6 +979,7 @@ export default {
     "maru-ni-hitotsu-kama": "Une faucille à cordon dans un cercle",
     "hitotsu-kama": "Une faucille à cordon",
     "manjigama": "Faucille manji",
+    "jumonjigama": "Croix de faucilles",
     "mutsu-kama": "Six faucilles tournant autour d’un moyeu",
     "chigai-kama": "Faucilles croisées",
     "maru-ni-chigai-kama": "Faucilles croisées dans un cercle",

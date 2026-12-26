@@ -979,6 +979,7 @@ export default {
     "maru-ni-hitotsu-kama": "Eine Sichel mit Schnur im Kreis",
     "hitotsu-kama": "Eine Sichel mit Schnur",
     "manjigama": "Manji-Sichel",
+    "jumonjigama": "Sichelkreuz",
     "mutsu-kama": "Sechs um eine Nabe kreisende Sicheln",
     "chigai-kama": "Gekreuzte Sicheln",
     "maru-ni-chigai-kama": "Gekreuzte Sicheln im Kreis",

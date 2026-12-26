@@ -979,6 +979,7 @@ export default {
     "maru-ni-hitotsu-kama": "Una hoz con cordón en un círculo",
     "hitotsu-kama": "Una hoz con cordón",
     "manjigama": "Hoz manji",
+    "jumonjigama": "Cruz de hoces",
     "mutsu-kama": "Seis hoces girando en torno a un eje",
     "chigai-kama": "Hoces cruzadas",
     "maru-ni-chigai-kama": "Hoces cruzadas en un círculo",
