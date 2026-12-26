@@ -918,6 +918,7 @@ export default {
     "mutsu-itomaki": "실패 판 여섯",
     "uchiwa": "둥근 부채",
     "ha-uchiwa": "깃털 부채",
+    "kiku-uchiwa": "국화 부채",
     "hitotsu-kara-uchiwa": "당풍 둥근 부채 하나",
     "kuwana-uchiwa": "구와나 둥근 부채",
     "takanoha-uchiwa": "매 깃 부채",

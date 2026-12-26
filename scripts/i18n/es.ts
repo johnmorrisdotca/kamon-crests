@@ -918,6 +918,7 @@ export default {
     "mutsu-itomaki": "Seis placas de carrete de hilo",
     "uchiwa": "Abanico redondo",
     "ha-uchiwa": "Abanico de plumas",
+    "kiku-uchiwa": "Abanico de crisantemo",
     "hitotsu-kara-uchiwa": "Un abanico redondo chino",
     "kuwana-uchiwa": "Abanico redondo de Kuwana",
     "takanoha-uchiwa": "Abanico de plumas de halcón",

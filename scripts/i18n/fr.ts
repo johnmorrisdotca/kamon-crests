@@ -918,6 +918,7 @@ export default {
     "mutsu-itomaki": "Six plaques de bobine de fil",
     "uchiwa": "Éventail rond",
     "ha-uchiwa": "Éventail de plumes",
+    "kiku-uchiwa": "Éventail de chrysanthème",
     "hitotsu-kara-uchiwa": "Un éventail rond chinois",
     "kuwana-uchiwa": "Éventail rond de Kuwana",
     "takanoha-uchiwa": "Éventail en plumes de faucon",

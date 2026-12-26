@@ -918,6 +918,7 @@ export default {
     "mutsu-itomaki": "Sechs Garnspulenplatten",
     "uchiwa": "Rundfächer",
     "ha-uchiwa": "Federfächer",
+    "kiku-uchiwa": "Chrysanthemenfächer",
     "hitotsu-kara-uchiwa": "Ein chinesischer Rundfächer",
     "kuwana-uchiwa": "Kuwana-Rundfächer",
     "takanoha-uchiwa": "Fächer aus Habichtsfedern",

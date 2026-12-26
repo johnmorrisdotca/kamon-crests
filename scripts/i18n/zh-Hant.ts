@@ -918,6 +918,7 @@ export default {
     "mutsu-itomaki": "六個線軸",
     "uchiwa": "團扇",
     "ha-uchiwa": "羽毛團扇",
+    "kiku-uchiwa": "菊花團扇",
     "hitotsu-kara-uchiwa": "一把唐團扇",
     "kuwana-uchiwa": "桑名團扇",
     "takanoha-uchiwa": "鷹羽團扇",
