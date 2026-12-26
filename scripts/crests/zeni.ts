@@ -86,7 +86,7 @@ export const uraIchiMonSen = defineCrest({
   families: [],
   aliases: ["うら一文銭"],
   source: { ...MEIJI_MONCHO, frame: 44, place: { en: "left page, second row, first column from the right: うら一文銭", ja: "左頁、二段目、右から一列目「うら一文銭」" }, read: "2026-12-26", measured: true },
-  measured: "The coin measures about 148 pixels in radius, with a rim about 21 wide. The square rules are about 65 and 43 pixels across. The two squares are centred and levelled. The rim and both rules match the face of the coin from the same frame, with a rim 13.5 wide and the rules at half-widths 21 and 14 on the 96 layout. The centre dot and stray marks are left out.",
+  measured: "The coin measures about 148 pixels in radius, with a rim about 21 wide. The square rules are about 65 and 43 pixels across. The two squares are centred and levelled. The rim and both rules match the face of the coin from the same frame, with a rim 13.5 wide and the rules at half-widths 21 and 14 on the 96 layout. The two diagonals meet four concentric circles at the corners of the rules, 22, 20, 15 and 13 units from each axis. The centre dot and stray marks are left out.",
   construction: {
     en: "One round coin with a broad rim and two fine square outlines round its central hole. The back of the coin is blank between the squares and the rim.",
     ja: "丸い銭を一枚描きます。縁は太く、中央の穴には細い四角の枠を二重に置きます。銭の裏には、四角い枠と縁の間に文字がありません。",
