@@ -1297,6 +1297,7 @@ export default {
     "oriiri-kaku": "Cuadrado plegado hacia dentro",
     "sumiiri-kaku": "Cuadrado con esquinas entrantes",
     "sumitachi-kaku": "Cuadrado sobre una esquina",
+    "kakudate-kaku": "Cuadrado macizo sobre una esquina",
     "sumitate-nade-kaku": "Cuadrado sobre una esquina con vértices redondeados",
     "teppo-kaku": "Cuadrado con apertura redonda",
     "kaku-chigai": "Marcos cuadrados cruzados",

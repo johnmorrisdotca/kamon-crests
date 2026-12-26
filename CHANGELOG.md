@@ -98,6 +98,7 @@ All notable changes to this project are written here. The format follows
 - **二つ角違い (`futatsu-kaku-chigai`).** A low rectangle and a lozenge interlace at four crossings. Measured from frame 18 of the 1891 crest book. 横長の四角い枠と菱形の枠を四か所で組み合わせた紋です。1891年の紋帳の18コマの図から寸法を取りました。
 - **隅立て撫で角 (`sumitate-nade-kaku`).** A square frame on its corner with four rounded corners. Measured from frame 22 of the 1891 crest book. 角を上に向けた正方形の枠の四隅を丸くした紋です。1891年の紋帳の22コマの図から寸法を取りました。
 - **太夫角 (`tayu-kaku`).** An oblong frame with two short curves at each corner of its opening. Measured from frame 22 of the 1891 crest book. 横長の枠の内側の四隅を二本ずつの短い弧で作った紋です。1891年の紋帳の22コマの図から寸法を取りました。
+- **角立て角 (`kakudate-kaku`).** One solid square standing on a corner. Measured from frame 22 of the 1891 crest book. 角を上に向けた正方形を一つ黒く塗った紋です。1891年の紋帳の22コマの図から寸法を取りました。
 
 ### Changed
 

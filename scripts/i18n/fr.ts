@@ -1297,6 +1297,7 @@ export default {
     "oriiri-kaku": "Carré plié vers l’intérieur",
     "sumiiri-kaku": "Carré à angles rentrants",
     "sumitachi-kaku": "Carré sur la pointe",
+    "kakudate-kaku": "Carré plein sur la pointe",
     "sumitate-nade-kaku": "Carré sur la pointe aux angles arrondis",
     "teppo-kaku": "Carré à ouverture ronde",
     "kaku-chigai": "Cadres carrés croisés",

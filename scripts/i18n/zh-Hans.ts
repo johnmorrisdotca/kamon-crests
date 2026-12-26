@@ -1297,6 +1297,7 @@ export default {
     "oriiri-kaku": "折入的方框",
     "sumiiri-kaku": "角内凹的方框",
     "sumitachi-kaku": "以角朝上的方框",
+    "kakudate-kaku": "以角朝上的实心方形",
     "sumitate-nade-kaku": "以角朝上的圆角方框",
     "teppo-kaku": "带圆孔的方框",
     "kaku-chigai": "交叉的方框",

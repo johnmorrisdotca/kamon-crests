@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { kakudateKakuBuild } from "./drawn/kakudate-kaku.ts";
 import { tayuKakuBuild } from "./drawn/tayu-kaku.ts";
 import { sumitateNadeKakuBuild } from "./drawn/sumitate-nade-kaku.ts";
 import { futatsuKakuChigaiBuild } from "./drawn/futatsu-kaku-chigai.ts";
@@ -55,4 +56,22 @@ export const tayuKaku = defineCrest({
     ja: "横長の太い四角い枠の中に、横長の白い穴を空けます。穴の四隅では短い弧を二本ずつ合わせて丸い段を作ります。外側の四隅は直角です。",
   },
   build: tayuKakuBuild,
+});
+
+export const kakudateKaku = defineCrest({
+  id: "kakudate-kaku",
+  name: { en: "Solid square on its corner", ja: "角立て角" },
+  reading: "かくだてかく",
+  romaji: "kakudate kaku",
+  frame: "none",
+  motifs: [{ motif: "square-frame", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["角立角"],
+  source: { ...MEIJI_MONCHO, frame: 22, place: { en: "left page, second row, second column from the right: 角立角", ja: "左頁、二段目、右から二列目「角立角」" }, read: "2026-12-26", measured: true },
+  measured: "The one outline spans about 298 pixels across and 308 high. Its four sides are made equal and the two diagonals are matched at 192, upright and level. The cell shows no inner line, so the square is solid.",
+  construction: {
+    en: "A single solid square stands on one corner. The four points lie on the outer circle where the upright and level lines through the middle meet it.",
+    ja: "正方形を一つ、角が上になるように置き、中を黒く塗ります。中心を通る縦横の線が外円と交わる四つの点を角にします。",
+  },
+  build: kakudateKakuBuild,
 });

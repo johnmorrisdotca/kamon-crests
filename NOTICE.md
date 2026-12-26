@@ -1228,6 +1228,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 二つ角違い (`futatsu-kaku-chigai`) was measured from [frame 18](https://dl.ndl.go.jp/pid/780551/1/18), right page, first row, third column from the right (二ツ角ちがひ). Read 2026-12-26. / 2026年12月26日に18コマ右頁、一段目、右から三列目「二ツ角ちがひ」を確認しました。
 - 隅立て撫で角 (`sumitate-nade-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, first row, first column from the right (すミ立なで角). Read 2026-12-26. / 2026年12月26日に22コマ左頁、一段目、右から一列目「すミ立なで角」を確認しました。
 - 太夫角 (`tayu-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, first row, fourth column from the right (太夫角). Read 2026-12-26. / 2026年12月26日に22コマ左頁、一段目、右から四列目「太夫角」を確認しました。
+- 角立て角 (`kakudate-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, second row, second column from the right (角立角). Read 2026-12-26. / 2026年12月26日に22コマ左頁、二段目、右から二列目「角立角」を確認しました。
 
 ## Names, readings and houses
 

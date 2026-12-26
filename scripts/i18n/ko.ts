@@ -1297,6 +1297,7 @@ export default {
     "oriiri-kaku": "안으로 접은 네모",
     "sumiiri-kaku": "모서리가 들어간 네모",
     "sumitachi-kaku": "모서리를 세운 네모",
+    "kakudate-kaku": "모서리를 세운 검은 네모",
     "sumitate-nade-kaku": "모서리를 둥글게 다듬어 세운 네모",
     "teppo-kaku": "둥근 구멍이 있는 네모",
     "kaku-chigai": "엇갈린 네모 테",
