@@ -1,6 +1,20 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "maru-ni-masu": "Boîte de mesure dans un cercle",
+    "jusan-ishi": "Treize pierres",
+    "itowa-ni-mutsu-tsumi-ishi": "Six pierres empilées dans un anneau fin",
+    "yosuji-icho-kuzushi-gion-mamori": "Amulette de Gion aux feuilles de ginkgo (quatre nervures supérieures)",
+    "futasuji-tsutsu-mamori": "Deux tubes à amulette croisés (deux cordons)",
+    "fusen-choban": "Gong plat de temple ajouré",
+    "dansen-choban-sukashi": "Gong plat en éventail à une ouverture",
+    "cha-no-mi-bishi": "Losange de fruits du théier",
+    "maru-ni-mitsu-cha-no-mi": "Trois fruits du théier dans un cercle",
+    "kikko-cha-no-mi": "Fruits du théier en écaille de tortue",
+    "nebiki-nirin-kakitsubata": "Iris déraciné (sans éventail de pétales)",
+    "mukai-kakitsubata": "Iris face à face",
+    "mitsu-kakitsubata": "Trois iris",
+    "mamuki-kakitsubata": "Iris de face",
     "hiryudate-kabuto": "Casque à dragon volant",
     "goheidate-kabuto": "Casque à bâton rituel gohei",
     "kashidate-kabuto": "Casque à feuilles de chêne",

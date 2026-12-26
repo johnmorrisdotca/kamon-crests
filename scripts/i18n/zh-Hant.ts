@@ -1,6 +1,20 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "maru-ni-masu": "圓框內的方升",
+    "jusan-ishi": "十三塊石",
+    "itowa-ni-mutsu-tsumi-ishi": "細圈內堆疊的六塊石",
+    "yosuji-icho-kuzushi-gion-mamori": "變形為銀杏葉的祇園守（上方四條葉脈）",
+    "futasuji-tsutsu-mamori": "交叉的兩個護符筒（兩條繩）",
+    "fusen-choban": "鏤空雲板",
+    "dansen-choban-sukashi": "單孔團扇形雲板",
+    "cha-no-mi-bishi": "茶果菱形",
+    "maru-ni-mitsu-cha-no-mi": "圓框內的三顆茶果",
+    "kikko-cha-no-mi": "龜甲形茶果",
+    "nebiki-nirin-kakitsubata": "連根燕子花（無扇形花瓣）",
+    "mukai-kakitsubata": "兩朵相對的燕子花",
+    "mitsu-kakitsubata": "三朵燕子花",
+    "mamuki-kakitsubata": "正面的燕子花",
     "hiryudate-kabuto": "立飛龍頭盔",
     "goheidate-kabuto": "立御幣頭盔",
     "kashidate-kabuto": "立槲葉頭盔",

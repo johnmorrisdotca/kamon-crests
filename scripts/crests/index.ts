@@ -993,4 +993,46 @@ modules.push(goheidateKabuto);
 import * as hiryudateKabuto from "./hiryudate-kabuto.ts";
 modules.push(hiryudateKabuto);
 
+import * as mamukiKakitsubata from "./mamuki-kakitsubata.ts";
+modules.push(mamukiKakitsubata);
+
+import * as mitsuKakitsubata from "./mitsu-kakitsubata.ts";
+modules.push(mitsuKakitsubata);
+
+import * as mukaiKakitsubata from "./mukai-kakitsubata.ts";
+modules.push(mukaiKakitsubata);
+
+import * as nebikiNirinKakitsubata from "./nebiki-nirin-kakitsubata.ts";
+modules.push(nebikiNirinKakitsubata);
+
+import * as kikkoChaNoMi from "./kikko-cha-no-mi.ts";
+modules.push(kikkoChaNoMi);
+
+import * as maruNiMitsuChaNoMi from "./maru-ni-mitsu-cha-no-mi.ts";
+modules.push(maruNiMitsuChaNoMi);
+
+import * as chaNoMiBishi from "./cha-no-mi-bishi.ts";
+modules.push(chaNoMiBishi);
+
+import * as dansenChobanSukashi from "./dansen-choban-sukashi.ts";
+modules.push(dansenChobanSukashi);
+
+import * as fusenChoban from "./fusen-choban.ts";
+modules.push(fusenChoban);
+
+import * as futasujiTsutsuMamori from "./futasuji-tsutsu-mamori.ts";
+modules.push(futasujiTsutsuMamori);
+
+import * as yosujiIchoKuzushiGionMamori from "./yosuji-icho-kuzushi-gion-mamori.ts";
+modules.push(yosujiIchoKuzushiGionMamori);
+
+import * as itowaNiMutsuTsumiIshi from "./itowa-ni-mutsu-tsumi-ishi.ts";
+modules.push(itowaNiMutsuTsumiIshi);
+
+import * as jusanIshi from "./jusan-ishi.ts";
+modules.push(jusanIshi);
+
+import * as maruNiMasu from "./maru-ni-masu.ts";
+modules.push(maruNiMasu);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

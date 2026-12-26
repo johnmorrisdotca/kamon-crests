@@ -1,6 +1,20 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "maru-ni-masu": "원 안의 되",
+    "jusan-ishi": "돌 열셋",
+    "itowa-ni-mutsu-tsumi-ishi": "실 고리 안에 쌓은 돌 여섯",
+    "yosuji-icho-kuzushi-gion-mamori": "은행잎으로 변형한 기온 부적 (위쪽 잎맥 네 줄)",
+    "futasuji-tsutsu-mamori": "엇갈린 부적 통 둘 (끈 두 줄)",
+    "fusen-choban": "투각 운판",
+    "dansen-choban-sukashi": "구멍이 하나인 부채 모양 운판",
+    "cha-no-mi-bishi": "찻열매 마름모",
+    "maru-ni-mitsu-cha-no-mi": "원 안의 찻열매 셋",
+    "kikko-cha-no-mi": "귀갑 모양 찻열매",
+    "nebiki-nirin-kakitsubata": "뿌리째 뽑은 제비붓꽃 (부채꼴 꽃잎 없음)",
+    "mukai-kakitsubata": "마주 보는 제비붓꽃",
+    "mitsu-kakitsubata": "제비붓꽃 셋",
+    "mamuki-kakitsubata": "정면에서 본 제비붓꽃",
     "hiryudate-kabuto": "비룡을 세운 투구",
     "goheidate-kabuto": "고헤이를 세운 투구",
     "kashidate-kabuto": "떡갈나무 잎을 세운 투구",

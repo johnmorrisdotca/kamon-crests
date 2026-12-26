@@ -1171,6 +1171,20 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 二つ向かい熨斗 (`futatsu-mukai-noshi`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, second row, second column from the right (二ツむかいのし). Read 2026-12-26. / 2026年12月26日に31コマ右頁、二段目、右から二列目「二ツむかいのし」を確認しました。
 - 熨斗菱 (`noshi-bishi`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, second row, fourth column from the right (のしびし). Read 2026-12-26. / 2026年12月26日に31コマ右頁、二段目、右から四列目「のしびし」を確認しました。
 - 南天菱（離れ房） (`nanten-bishi-hanare-fusa`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), left page, second row, first column from the right (南天びし). Read 2026-12-26. / 2026年12月26日に28コマ左頁、二段目、右から一列目「南天びし」を確認しました。
+- 真向き杜若 (`mamuki-kakitsubata`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), right page, first row, fifth column from the right (真向かきつバた). Read 2026-12-26. / 2026年12月26日に20コマ右頁、一段目、右から五列目「真向かきつバた」を確認しました。
+- 三つ杜若 (`mitsu-kakitsubata`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), right page, second row, third column from the right (三ツかきつばた). Read 2026-12-26. / 2026年12月26日に20コマ右頁、二段目、右から三列目「三ツかきつばた」を確認しました。
+- 向かい杜若 (`mukai-kakitsubata`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), right page, second row, fifth column from the right (むかひかきつばた). Read 2026-12-26. / 2026年12月26日に20コマ右頁、二段目、右から五列目「むかひかきつばた」を確認しました。
+- 根引き杜若（扇なし） (`nebiki-nirin-kakitsubata`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), left page, first row, first column from the right (根引杜若). Read 2026-12-26. / 2026年12月26日に20コマ左頁、一段目、右から一列目「根引杜若」を確認しました。
+- 亀甲茶の実 (`kikko-cha-no-mi`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780551/1/14), right page, second row, third column from the right (亀甲茶のみ). Read 2026-12-26. / 2026年12月26日に14コマ右頁、二段目、右から三列目「亀甲茶のみ」を確認しました。
+- 丸に三つ茶の実 (`maru-ni-mitsu-cha-no-mi`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780551/1/14), right page, first row, fourth column from the right (りんとうくるま). Read 2026-12-26. / 2026年12月26日に14コマ右頁、一段目、右から四列目「りんとうくるま」を確認しました。
+- 茶の実菱 (`cha-no-mi-bishi`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780551/1/14), right page, second row, second column from the right (茶のみひし). Read 2026-12-26. / 2026年12月26日に14コマ右頁、二段目、右から二列目「茶のみひし」を確認しました。
+- 団扇打板の透かし (`dansen-choban-sukashi`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), left page, first row, fourth column from the right (さんせんちやうちん). Read 2026-12-26. / 2026年12月26日に12コマ左頁、一段目、右から四列目「さんせんちやうちん」を確認しました。
+- 浮線打板 (`fusen-choban`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), left page, first row, fifth column from the right (ふせんちやうちん). Read 2026-12-26. / 2026年12月26日に12コマ左頁、一段目、右から五列目「ふせんちやうちん」を確認しました。
+- 筒守（二筋） (`futasuji-tsutsu-mamori`) was measured from [frame 35](https://dl.ndl.go.jp/pid/780551/1/35), right page, first row, first column from the right (つゝまもり). Read 2026-12-26. / 2026年12月26日に35コマ右頁、一段目、右から一列目「つゝまもり」を確認しました。
+- 銀杏崩し祇園守（四筋） (`yosuji-icho-kuzushi-gion-mamori`) was measured from [frame 35](https://dl.ndl.go.jp/pid/780551/1/35), right page, second row, first column from the right (いてうくづしぎをんまもり). Read 2026-12-26. / 2026年12月26日に35コマ右頁、二段目、右から一列目「いてうくづしぎをんまもり」を確認しました。
+- 糸輪に六つ積み石 (`itowa-ni-mutsu-tsumi-ishi`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), right page, first row, fourth column from the right (糸わに六ツつミ石). Read 2026-12-26. / 2026年12月26日に8コマ右頁、一段目、右から四列目「糸わに六ツつミ石」を確認しました。
+- 十三石 (`jusan-ishi`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), right page, second row, second column from the right (九ツ石). Read 2026-12-26. / 2026年12月26日に8コマ右頁、二段目、右から二列目「九ツ石」を確認しました。
+- 丸に枡 (`maru-ni-masu`) was measured from [frame 34](https://dl.ndl.go.jp/pid/780551/1/34), left page, second row, fourth column from the right (丸ニます). Read 2026-12-26. / 2026年12月26日に34コマ左頁、二段目、右から四列目「丸ニます」を確認しました。
 
 ## Names, readings and houses
 
