@@ -68,7 +68,7 @@ export const omoteIchiMonSen = defineCrest({
   families: [],
   aliases: ["おもて一文銭","寛永通宝","寛永通寶"],
   source: { ...MEIJI_MONCHO, frame: 44, place: { en: "left page, first row, first column from the right: おもて一文銭", ja: "左頁、一段目、右から一列目「おもて一文銭」" }, read: "2026-12-26", measured: true },
-  measured: "The coin measures about 160 pixels in radius, with a rim about 21 wide. The square rules are about 70 and 46 pixels across. On the radius of 96 the rim is 13.5 wide and the squares are centred at half-widths 21 and 14. The four brush characters are drawn from their own outlines in this cell, with the smallest breaks closed. The lower character is raised by one unit and the right one is slightly reduced and shifted right to clear the rim and the square. The stray dots in the hole and between the letters are omitted.",
+  measured: "The coin measures about 160 pixels in radius, with a rim about 21 wide. The square rules are about 70 and 46 pixels across. On the radius of 96 the rim is 13.5 wide and the squares are centred at half-widths 21 and 14. Four circles through the corners of the two 2-unit rules meet the diagonals at half-widths 22, 20, 15 and 13. The four brush characters are drawn from their own outlines in this cell, with the smallest breaks closed. The lower character is raised by one unit and the right one is slightly reduced and shifted right to clear the rim and the square. The stray dots in the hole and between the letters are omitted.",
   construction: {
     en: "The face of a round coin has a square hole surrounded by two fine square outlines. Four brush characters read 寛永通寶, with 寛 at the top, 永 below, 通 on the right and 寶 on the left.",
     ja: "丸い銭の表に四角い穴があり、そのまわりに細い四角の枠を二重に置きます。筆で書いた「寛永通寶」の四文字を、上に寛、下に永、右に通、左に寶と並べます。",

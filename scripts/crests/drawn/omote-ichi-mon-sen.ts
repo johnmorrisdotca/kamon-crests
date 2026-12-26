@@ -73,7 +73,13 @@ export const oneMonCoin = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
   c.fill("coin", toPath([disc([0, 0], R), disc([0, 0], R - 13.5)], { k: 1 }), "evenodd");
-  for (const half of [21, 14]) c.fill("coin", toPath([square(half + 1), square(half - 1)], { k: 1 }), "evenodd");
+  const rules = [21, 14];
+  for (const half of rules) {
+    c.guideCircle(C0, (half + 1) * Math.SQRT2);
+    c.guideCircle(C0, (half - 1) * Math.SQRT2);
+  }
+  c.guideSpokes(4, 45);
+  for (const half of rules) c.fill("coin", toPath([square(half + 1), square(half - 1)], { k: 1 }), "evenodd");
 };
 
 export const omoteIchiMonSenBuild = (c: Builder): void => {
