@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { migiHitotsuChojiTomoeBuild } from "./drawn/migi-hitotsu-choji-tomoe.ts";
 import { migiFutatsuChojiTomoeBuild } from "./drawn/migi-futatsu-choji-tomoe.ts";
 import { defineCrest } from "./util.ts";
 
@@ -18,4 +19,22 @@ export const migiFutatsuChojiTomoe = defineCrest({
     ja: "右へ回る二つの巴で円を埋めます。巴の間の白いすき間に、それぞれの頭から丸い丁子の花びらを三枚開きます。花びらには短い白い筋が一本ずつあります。",
   },
   build: migiFutatsuChojiTomoeBuild,
+});
+
+export const migiHitotsuChojiTomoe = defineCrest({
+  id: "migi-hitotsu-choji-tomoe",
+  name: { en: "Right single clove comma", ja: "右一つ丁子巴" },
+  reading: "みぎひとつちょうじともえ",
+  romaji: "migi hitotsu chōji tomoe",
+  frame: "none",
+  motifs: [{ motif: "clove", count: 1, arrangement: "single" }, { motif: "tomoe", count: 1, arrangement: "single", turn: "right" }],
+  families: [],
+  aliases: ["右一ツ丁子巴"],
+  source: { ...MEIJI_MONCHO, frame: 13, place: { en: "right page, second row, second column from the right: 右一ツ丁子巴", ja: "右頁、二段目、右から二列目「右一ツ丁子巴」" }, read: "2026-12-26", measured: true },
+  measured: "The outer circle is about 154 print pixels in radius. The white horn reaches 67 above the middle and narrows to a point at the foot. The middle petal spans 49 pixels, the side petals 42 and 44, made equal at their mean. The rounded white cuts follow the three small loops in the print. The tip is brought to the circle at the bottom.",
+  construction: {
+    en: "One right-turning comma wraps around three rounded clove petals. Each petal has a short white cut. A white channel narrows to a point below them.",
+    ja: "右へ回る一つの巴が、丸い丁子の花びら三枚を巻きます。花びらには短い白い筋が一本ずつあり、白いすき間はその下で細くなって一点に集まります。",
+  },
+  build: migiHitotsuChojiTomoeBuild,
 });

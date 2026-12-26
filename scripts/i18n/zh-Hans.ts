@@ -542,6 +542,7 @@ export default {
     "maru-ni-mitsumori-choji": "圆框内簇拥的三枚丁香",
     "itowa-ni-choji-giri": "极细圈内的丁子桐",
     "hidari-hitotsu-choji-tomoe": "左旋的单枚丁香巴",
+    "migi-hitotsu-choji-tomoe": "右旋的单枚丁香巴",
     "hidari-futatsu-choji-tomoe": "左旋的两枚丁香巴",
     "migi-futatsu-choji-tomoe": "右旋的两枚丁香巴",
     "kumiawase-futatsu-choji": "两枚相扣的丁香",

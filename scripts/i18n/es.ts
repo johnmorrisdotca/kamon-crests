@@ -542,6 +542,7 @@ export default {
     "maru-ni-mitsumori-choji": "Tres clavos de olor agrupados en un círculo",
     "itowa-ni-choji-giri": "Paulownia de clavo en un aro de hilo",
     "hidari-hitotsu-choji-tomoe": "Tomoe de un clavo de olor a la izquierda",
+    "migi-hitotsu-choji-tomoe": "Tomoe de un clavo de olor a la derecha",
     "hidari-futatsu-choji-tomoe": "Tomoe de dos clavos de olor a la izquierda",
     "migi-futatsu-choji-tomoe": "Tomoe de dos clavos de olor a la derecha",
     "kumiawase-futatsu-choji": "Dos clavos de olor unidos",

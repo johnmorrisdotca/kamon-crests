@@ -542,6 +542,7 @@ export default {
     "maru-ni-mitsumori-choji": "Trois clous de girofle groupés dans un anneau",
     "itowa-ni-choji-giri": "Paulownia en clous de girofle dans un anneau filiforme",
     "hidari-hitotsu-choji-tomoe": "Virgule de clou de girofle à gauche",
+    "migi-hitotsu-choji-tomoe": "Virgule de clou de girofle à droite",
     "hidari-futatsu-choji-tomoe": "Deux virgules de clou de girofle à gauche",
     "migi-futatsu-choji-tomoe": "Deux virgules de clou de girofle à droite",
     "kumiawase-futatsu-choji": "Deux clous de girofle assemblés",

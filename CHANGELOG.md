@@ -103,6 +103,7 @@ All notable changes to this project are written here. The format follows
 - **折れ柏 (`ore-gashiwa`).** One oak leaf folds across itself. The pointed half lies in front at the left, and the back narrows to a short slanting stalk at the lower right. Measured from frame 19 of the 1891 crest book. 一枚の柏の葉を折り返します。先のとがった半分が左の手前に重なり、裏の部分は右下で細くなって、斜めに出た短い柄につながります。1891年の紋帳の19コマの図から寸法を取りました。
 - **三枚柏（並び） (`sanmai-gashiwa-narabi`).** Three upright oak leaves stand in a row. Each has a short square-cut stalk and four pairs of white veins curving up from a straight midrib. Measured from frame 20 of the 1891 crest book. 柏の葉を三枚、横一列に立てます。どの葉にも短く四角い柄があり、まっすぐな主脈から白い葉脈が左右四組、上へ曲がって伸びます。1891年の紋帳の20コマの図から寸法を取りました。
 - **右二つ丁子巴 (`migi-futatsu-choji-tomoe`).** Two right-turning commas fill the circle. Three rounded clove petals open from each head into the white channel between them. Each petal has a short white cut. Measured from frame 13 of the 1891 crest book. 右へ回る二つの巴で円を埋めます。巴の間の白いすき間に、それぞれの頭から丸い丁子の花びらを三枚開きます。花びらには短い白い筋が一本ずつあります。1891年の紋帳の13コマの図から寸法を取りました。
+- **右一つ丁子巴 (`migi-hitotsu-choji-tomoe`).** One right-turning comma wraps around three rounded clove petals. Each petal has a short white cut. A white channel narrows to a point below them. Measured from frame 13 of the 1891 crest book. 右へ回る一つの巴が、丸い丁子の花びら三枚を巻きます。花びらには短い白い筋が一本ずつあり、白いすき間はその下で細くなって一点に集まります。1891年の紋帳の13コマの図から寸法を取りました。
 
 ### Changed
 

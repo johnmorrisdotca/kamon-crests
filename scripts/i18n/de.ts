@@ -542,6 +542,7 @@ export default {
     "maru-ni-mitsumori-choji": "Drei gehäufte Gewürznelken im Kreis",
     "itowa-ni-choji-giri": "Gewürznelken-Paulownia im Fadenring",
     "hidari-hitotsu-choji-tomoe": "Linkes Gewürznelken-Tomoe",
+    "migi-hitotsu-choji-tomoe": "Rechtes Gewürznelken-Tomoe",
     "hidari-futatsu-choji-tomoe": "Linkes Gewürznelken-Zwei-Tomoe",
     "migi-futatsu-choji-tomoe": "Rechtes Gewürznelken-Zwei-Tomoe",
     "kumiawase-futatsu-choji": "Zwei verbundene Gewürznelken",

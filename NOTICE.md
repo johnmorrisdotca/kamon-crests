@@ -1233,6 +1233,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 折れ柏 (`ore-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), left page, second row, fifth column from the right (折かしは). Read 2026-12-26. / 2026年12月26日に19コマ左頁、二段目、右から五列目「折かしは」を確認しました。
 - 三枚柏（並び） (`sanmai-gashiwa-narabi`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), right page, first row, first column from the right (三まいかしは). Read 2026-12-26. / 2026年12月26日に20コマ右頁、一段目、右から一列目「三まいかしは」を確認しました。
 - 右二つ丁子巴 (`migi-futatsu-choji-tomoe`) was measured from [frame 13](https://dl.ndl.go.jp/pid/780551/1/13), right page, first row, fifth column from the right (右二ツ丁子巴). Read 2026-12-26. / 2026年12月26日に13コマ右頁、一段目、右から五列目「右二ツ丁子巴」を確認しました。
+- 右一つ丁子巴 (`migi-hitotsu-choji-tomoe`) was measured from [frame 13](https://dl.ndl.go.jp/pid/780551/1/13), right page, second row, second column from the right (右一ツ丁子巴). Read 2026-12-26. / 2026年12月26日に13コマ右頁、二段目、右から二列目「右一ツ丁子巴」を確認しました。
 
 ## Names, readings and houses
 

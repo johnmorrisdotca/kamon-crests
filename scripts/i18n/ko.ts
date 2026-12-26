@@ -542,6 +542,7 @@ export default {
     "maru-ni-mitsumori-choji": "원 안에 모은 정향 셋",
     "itowa-ni-choji-giri": "실 고리 안의 정향 오동나무",
     "hidari-hitotsu-choji-tomoe": "왼쪽 정향 도모에 하나",
+    "migi-hitotsu-choji-tomoe": "오른쪽 정향 도모에 하나",
     "hidari-futatsu-choji-tomoe": "왼쪽 정향 도모에 둘",
     "migi-futatsu-choji-tomoe": "오른쪽 정향 도모에 둘",
     "kumiawase-futatsu-choji": "맞물린 정향 둘",
