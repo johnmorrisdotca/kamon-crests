@@ -1,6 +1,6 @@
 // 霞に帆: a sail rising above mist. Measured from frame 11 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, disc, thickSeg, toPath } from "../../construct/compass.ts";
+import { carve, reversedRun, disc, thickSeg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import { line, pair } from "./heart-tachibana.ts";
@@ -27,8 +27,8 @@ export function kasumiNiHoBuild(c: Builder): void {
   const k = .83;
   const at: [number,number] = [0, 2];
   c.group(()=>{
-    c.fill("sail",toPath(carve([cloth],[...seams,mark]),{k,at}),"evenodd");
-    c.fill("sail",toPath(carve(spar,[]),{k,at}),"evenodd");
+    c.fill("sail",toPath(carve([cloth],[...seams,mark]).map(reversedRun),{k,at}),"evenodd");
+    c.fill("sail",toPath(carve(spar,[]).map(reversedRun),{k,at}),"evenodd");
     const bands = mist.map(([a,b],i)=>thickSeg([a,-11-i*5.6],[b,-11-i*5.6],2.5));
     c.fill("cloud",toPath(bands,{k,at}),"evenodd");
   });
