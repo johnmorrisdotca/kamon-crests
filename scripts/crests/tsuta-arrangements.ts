@@ -1,3 +1,4 @@
+import { yukiwaTsutaBuild } from "./drawn/yukiwa-tsuta.ts";
 import { futatsuKumiawaseTsutaBuild } from "./drawn/futatsu-kumiawase-tsuta.ts";
 import { irichigaiWariTsutaBuild } from "./drawn/irichigai-wari-tsuta.ts";
 import { shakujoTsutaBuild } from "./drawn/shakujo-tsuta.ts";
@@ -271,4 +272,22 @@ export const futatsuKumiawaseTsuta = defineCrest({
     ja: "二枚の蔦の葉を向かい合わせ、左右に丸い節を一つずつ置きます。中央には丸い刻みのある帯を縦に通します。節から帯まで四本の弧で裂片を分け、左右の外側の裂片をそれぞれ二本の線で区切ります。",
   },
   build: futatsuKumiawaseTsutaBuild,
+});
+
+export const yukiwaTsuta = defineCrest({
+  id: "yukiwa-tsuta",
+  name: { en: "Snow-ring ivy", ja: "雪輪蔦" },
+  reading: "ゆきわつた",
+  romaji: "yukiwa tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["雪わつた"],
+  source: { ...MEIJI_MONCHO, frame: 27, place: { en: "left page, first row, third column from the right: 雪わつた", ja: "左頁、一段目、右から三列目「雪わつた」" }, read: "2026-12-26", measured: true },
+  measured: "The leaf spans about 318 print pixels and is 275 high. The top notch is 70 above the middle, the side notches are 72 out and 33 up, and the lower ones 42 out and 56 down. The five small loops vary from 15 to 18 wide and 20 to 25 deep at a width of 192. They are all drawn 16 wide and 21 deep, the paired ones mirrored. Each loop is a white opening at the edge of the solid leaf. The middle has no line or joint.",
+  construction: {
+    en: "A single ivy leaf has a scalloped edge like a snow ring. Five white drops point outwards from the leaf, one at the top, one on each side and two below. Their tips meet the notches in the edge.",
+    ja: "一枚の蔦の葉の縁を雪輪のように丸く刻みます。白いしずくの形を上に一つ、左右に一つずつ、下に二つ置きます。しずくのとがった先は外を向き、縁のくぼみに接します。",
+  },
+  build: yukiwaTsutaBuild,
 });

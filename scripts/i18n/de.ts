@@ -536,6 +536,7 @@ export default {
     "oni-tsuta": "Dämonen-Efeu",
     "chukage-oni-tsuta": "Dämonen-Efeu in mittlerem Umriss",
     "shakujo-tsuta": "Efeu mit Mönchsstab",
+    "yukiwa-tsuta": "Schneering-Efeu",
     "owari-tsuta": "Großer geteilter Efeu",
     "irichigai-wari-tsuta": "Ineinandergreifender geteilter Efeu",
     "tsuta-bishi": "Efeuraute",

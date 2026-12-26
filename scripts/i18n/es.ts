@@ -536,6 +536,7 @@ export default {
     "oni-tsuta": "Hiedra dentada",
     "chukage-oni-tsuta": "Hiedra dentada en contorno medio",
     "shakujo-tsuta": "Hiedra con báculo de monje",
+    "yukiwa-tsuta": "Hiedra de anillo de nieve",
     "owari-tsuta": "Hiedra dividida grande",
     "irichigai-wari-tsuta": "Hiedra dividida entrelazada",
     "tsuta-bishi": "Rombo de hiedra",

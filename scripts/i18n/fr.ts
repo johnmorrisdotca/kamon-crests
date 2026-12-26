@@ -536,6 +536,7 @@ export default {
     "oni-tsuta": "Lierre denté",
     "chukage-oni-tsuta": "Lierre denté en contour moyen",
     "shakujo-tsuta": "Lierre au bâton de moine",
+    "yukiwa-tsuta": "Lierre à anneau de neige",
     "owari-tsuta": "Grand lierre divisé",
     "irichigai-wari-tsuta": "Lierre divisé entrelacé",
     "tsuta-bishi": "Losange de lierre",
