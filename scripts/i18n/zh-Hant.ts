@@ -268,6 +268,7 @@ export default {
     "maru-ni-ken-katabami": "圓框內帶劍的酢漿草",
     "kokumochi-katabami": "黑圓底上的酢漿草",
     "sakai-katabami": "酒井酢漿草",
+    "rokkaku-kumichigai-katabami": "六角交錯酢漿草",
     "futokage-katabami": "粗陰酢漿草",
     "kasane-ken-katabami": "雙線劍酢漿草",
     "ken-tsuru-katabami": "帶劍的蔓生酢漿草",

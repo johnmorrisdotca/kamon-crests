@@ -8,6 +8,7 @@ import { mitsuKenKatabamiBuild } from "./drawn/mitsu-ken-katabami.ts";
 import { kenTsuruKatabamiBuild } from "./drawn/ken-tsuru-katabami.ts";
 import { kasaneKenKatabamiBuild } from "./drawn/kasane-ken-katabami.ts";
 import { futokageKatabamiBuild } from "./drawn/futokage-katabami.ts";
+import { rokkakuKumichigaiKatabamiBuild } from "./drawn/rokkaku-kumichigai-katabami.ts";
 
 export const maruNiJakushuKatabami = defineCrest({
   id: "maru-ni-jakushu-katabami",
@@ -228,4 +229,22 @@ export const futokageKatabami = defineCrest({
     ja: "大きな片喰の中に小さな白い片喰を置きます。白い円から三枚の白い葉に先のとがった黒いがくを一つずつ伸ばします。",
   },
   build: futokageKatabamiBuild,
+});
+
+export const rokkakuKumichigaiKatabami = defineCrest({
+  id: "rokkaku-kumichigai-katabami",
+  name: { en: "Hexagonal interlocked wood sorrel", ja: "六角組み違い片喰" },
+  reading: "ろっかくくみちがいかたばみ",
+  romaji: "rokkaku kumichigai katabami",
+  frame: "none",
+  motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: [],
+  source: { ...MEIJI_MONCHO, frame: 18, place: { en: "right page, first row, first column from the right: 六角組違片喰", ja: "右頁、一段目、右から一列目「六角組違片喰」" }, read: "2026-12-26", measured: true },
+  measured: "The three unequal heads are read as the same asymmetric leaf, turned in thirds. Each has one small opening beside the slanted sepal. The outer hexagon has a radius of 96 and the bases are cut from circles of radius 23. The print meets the hexagon. A fine rim and a narrow white gap keep the edges distinct.",
+  construction: {
+    en: "A round base sits in every other corner of the hexagon. Three leaves turn inwards from those bases, each with a white sepal on one side and a narrow opening on the other.",
+    ja: "六角形の角に一つおきに丸い根元を置きます。そこから三枚の葉を内側に向け、各葉の片側に白いがく、反対側に細い空きを入れます。",
+  },
+  build: rokkakuKumichigaiKatabamiBuild,
 });
