@@ -1030,6 +1030,7 @@ export default {
     "sangai-jigami": "三层扇面纸",
     "maru-ni-jigami": "圆框内的扇面纸",
     "mitsu-jigami": "三张扇面纸",
+    "kasane-suehiro": "重叠末广扇",
     "mitsu-shamigoma": "三个三味线琴马",
     "hitotsu-shamigoma": "一个三味线琴马",
     "shogi-koma": "将棋棋子",

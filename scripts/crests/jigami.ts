@@ -1,5 +1,6 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { maruNiJigamiBuild, mitsuJigamiBuild, sangaiJigamiBuild } from "./drawn/jigami.ts";
+import { kasaneSuehiroBuild } from "./drawn/kasane-suehiro.ts";
 import { defineCrest } from "./util.ts";
 
 export const sangaiJigami = defineCrest({
@@ -54,4 +55,22 @@ export const mitsuJigami = defineCrest({
   measured: "The book's papers, in its pixels from the middle: each broad edge 232 across at 93.6 out, bowing in to 24.6; each narrow end 90 across at 135 out, bowing in to 110 (the lower two a little narrower, 76). The book's three are turned 0, 118.5 and 241.5 degrees; here a third of a turn apart.",
   source: { ...SHINSEN_MONCHO, frame: 36, place: { en: "right page, third row, third column from the right: 三ッ地がミ", ja: "右頁、三段目、右から三列目「三ッ地がミ」" }, read: "2026-11-28", measured: true },
   build: mitsuJigamiBuild,
+});
+
+export const kasaneSuehiro = defineCrest({
+  id: "kasane-suehiro",
+  name: { en: "Overlapping suehiro fans", ja: "重ね末広" },
+  reading: "かさねすえひろ",
+  romaji: "kasane suehiro",
+  frame: "none",
+  motifs: [{ motif: "fan-paper", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["かさねすへひろ"],
+  source: { ...MEIJI_MONCHO, frame: 37, place: { en: "right page, second row, fifth column from the right: かさねすへひろ", ja: "右頁、二段目、右から五列目「かさねすへひろ」" }, read: "2026-12-26", measured: true },
+  measured: "Turned back onto one another, the five printed fans agree within about 8 print pixels of their mean, on a crest 166 pixels from the middle to a tip. Drawn from that mean: a rim of 54.7 (in the measuring unit of 1.6 pixels) from the tip at 103.6 to the inner corner at 39 left and 22 up, and two sides that bow inwards. The print stands 3 degrees off the upright and its lines run together at the lower left of the middle; ours is upright, exact and open in the middle.",
+  construction: {
+    en: "Five open fans turn about the middle at equal fifths, the first pointing straight up. Each fan has a rounded rim and two sides that bow inwards, and each covers the far end of the fan before it, with a white line between them. The middle stays open.",
+    ja: "開いた扇を五枚、中心のまわりに五等分して回し、一枚目を真上に向けます。扇の先は丸くふくらみ、左右の辺は内側へ少しへこみます。どの扇も隣の扇の端に重なり、重なるところに白い線を一本入れます。真ん中は空けておきます。",
+  },
+  build: kasaneSuehiroBuild,
 });

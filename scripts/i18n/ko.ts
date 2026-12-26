@@ -1030,6 +1030,7 @@ export default {
     "sangai-jigami": "삼층 부채 종이",
     "maru-ni-jigami": "원 안의 부채 종이",
     "mitsu-jigami": "부채 종이 셋",
+    "kasane-suehiro": "겹친 스에히로 부채",
     "mitsu-shamigoma": "샤미센 줄받침 셋",
     "hitotsu-shamigoma": "샤미센 줄받침 하나",
     "shogi-koma": "쇼기 말",
