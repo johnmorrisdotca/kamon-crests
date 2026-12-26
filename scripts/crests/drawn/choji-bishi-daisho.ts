@@ -1,17 +1,19 @@
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carveWhere, disc, inside, thickSeg, toPath } from "../../construct/compass.ts";
+import { DEG, bowedArc, carveWhere, disc, inside, mirrored, reversedRun, thickSeg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { stacked } from "../../construct/smooth-run.ts";
-import { both, line } from "./heart-tachibana.ts";
+import { line } from "./heart-tachibana.ts";
 import { mirroredParts, solid } from "./solid-parts.ts";
 
 function clove(reach: number, width: number) {
   const w = 1.6;
   const head = reach - width * 2.8;
-  const bud = both([
-    [0, head + width], [width * 0.7, head + width * 0.8], [width, head],
-    [width * 0.85, (head + 14) / 2], [width * 0.44, 15], [0, 7, 1],
-  ]);
+  const half = [
+    bowedArc([0, head + width], [width, head], width * 0.41),
+    bowedArc([width, head], [width * 0.85, (head + 14) / 2], width * 0.045),
+    bowedArc([width * 0.85, (head + 14) / 2], [0, 7], width * 0.095),
+  ];
+  const bud = [...half, ...reversedRun(half.map(mirrored))];
   const centre = solid(disc([0, reach - width], width), line([[0, head + width], [0, reach - width]], 2.2));
   const side = solid(disc([width * 1.24, head + width * 1.04], width * 0.82),
     line([[width * 0.6, head + width * 0.45], [width * 1.44, head + width * 1.2]], 2.2));
