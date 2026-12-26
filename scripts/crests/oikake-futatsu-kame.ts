@@ -1,4 +1,6 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { futatsuIrechigaiGameBuild } from "./drawn/futatsu-irechigai-game.ts";
+import { noboriKameNoMaruNihonZunoBuild } from "./drawn/nobori-kame-no-maru-nihon-zuno.ts";
 import { oikakeFutatsuKameBuild } from "./drawn/oikake-futatsu-kame.ts";
 import { defineCrest } from "./util.ts";
 
@@ -18,4 +20,40 @@ export const oikakeFutatsuKame = defineCrest({
     ja: "蓑毛を円で描き、大きな円三つが重なるところを白く抜きます。上に先のとがったアーチ形の開きができます。毛の筋は、それぞれの円が輪と交わる二点を通る円で引きます。左に、尾を上げた小さな亀を置きます。右に大きな亀を置き、甲の先を輪の下に合わせ、頭と、両肩につめのある足を描きます。",
   },
   build: oikakeFutatsuKameBuild,
+});
+
+export const futatsuIrechigaiGame = defineCrest({
+  id: "futatsu-irechigai-game",
+  name: { en: "Two turtles passing each other", ja: "二つ入れ違い亀" },
+  reading: "ふたついれちがいがめ",
+  romaji: "futatsu irechigai game",
+  frame: "none",
+  motifs: [{ motif: "turtle", count: 2, arrangement: "radial" }],
+  families: [],
+  aliases: ["二ツ入ちがひ亀"],
+  source: { ...MEIJI_MONCHO, frame: 23, place: { en: "right page, first row, third column from the right: 二ツ入ちがひ亀", ja: "右頁、一段目、右から三列目「二ツ入ちがひ亀」" }, read: "2026-12-26", measured: true },
+  measured: "The disc is about 320 pixels across. The two heads are about 54 to 70 pixels across and the shells run out to the rim. The upper turtle is the model for both, turned half a turn for the second. The lower head in print has a longer muzzle. The upper shell has about 20 to 25 plates including the partial ones. The six-sided plates are drawn from the shell hexagon, stretched along the slant of the printed rows and set at 30 degrees to the horizontal. Their inner lines follow three sides. The hair has two fans of seven and eight fine cuts, spaced out from the print’s dense hatching. A white strip separates each shell from the other turtle’s hair.",
+  construction: {
+    en: "Two turtles pass each other inside a circle. The upper one faces left and the lower one faces right. Each shows a claw and a shell of hexagonal plates, with long hair sweeping past the other’s shell. A curved white space runs between them.",
+    ja: "円の中で亀が二匹、すれ違います。上の亀は左を、下の亀は右を向きます。どちらにも爪のある足が一つと六角形の甲板を並べた甲が見え、長い蓑毛がもう一匹の甲のそばを通ります。二匹の間には曲がった白いすき間を残します。",
+  },
+  build: futatsuIrechigaiGameBuild,
+});
+
+export const noboriKameNoMaruNihonZuno = defineCrest({
+  id: "nobori-kame-no-maru-nihon-zuno",
+  name: { en: "Climbing turtle circle with two horns", ja: "登り亀の丸（二本角）" },
+  reading: "のぼりがめのまる",
+  romaji: "nobori kame no maru",
+  frame: "none",
+  motifs: [{ motif: "turtle", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["登り龜の丸"],
+  source: { ...MEIJI_MONCHO, frame: 23, place: { en: "right page, second row, second column from the right: 登り龜の丸", ja: "右頁、二段目、右から二列目「登り龜の丸」" }, read: "2026-12-26", measured: true },
+  measured: "The circle is about 310 pixels across. At radius 96 the shell is about 100 wide and 99 high, with five plates down the middle. The central plates are about 34 wide and 16 high. The staggered side plates are made equal and the shell is centred. The angular head, open jaws, stepped throat and two points above the eye follow the print. The fine lines in the hair are spaced out to leave ink between them.",
+  construction: {
+    en: "A turtle climbs up inside a circle of long hair. Its head faces left with two pointed horns above the eye and a gap between the jaws. Two feet show beside the shell. Five plates run down the middle, the last one small and pointed. A second point follows the lower edge of the shell.",
+    ja: "長い蓑毛が作る円の中を、亀が上へ登ります。頭は左を向き、目の上にとがった角が二本あり、上下の顎の間にすき間があります。甲の左右から足が一つずつ出ます。甲の中央には甲板が五枚並び、いちばん下の一枚は小さくとがります。甲の下の縁にもとがった形を重ねます。",
+  },
+  build: noboriKameNoMaruNihonZunoBuild,
 });

@@ -1,4 +1,8 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { fusenHoBuild } from "./drawn/fusen-ho.ts";
+import { kasumiNiHoBuild } from "./drawn/kasumi-ni-ho.ts";
+import { mitsuHoNoMaruBuild } from "./drawn/mitsu-ho-no-maru.ts";
+import { hitotsuHoNoMaruBuild } from "./drawn/hitotsu-ho-no-maru.ts";
 import { dakiHoNoMaruBuild, futatsuHoTomoeBuild, itsutsuYoseHoBuild, maruNiHoBuild } from "./drawn/ho.ts";
 import { maruNiMitsuHoBuild } from "./drawn/maru-ni-mitsu-ho.ts";
 import { cell } from "./kaku-meyui.ts";
@@ -111,4 +115,76 @@ export const itowaNiHobishi = defineCrest({
   measured: "The book's cell, in its pixels from the round's centre: the thread ring about 152.5 out and the round to 139; the left yard from 3.4 to 12 up and out to 10 left, the right one from 7.7 to 16.3 up and out to 8.6 right; the upper sail's seams over the top at 113.5, 90.6 and 70.6 and its inner edge at 57; the lower sail's seams under the bottom at 98, 72.3 and 49.4 and its inner edge at 31. The book's thread ring stands about 10 off the round's centre and is drawn round it here; the book's line just inside the round under the lower sail is left out.",
   source: { ...SHINSEN_MONCHO, frame: 10, place: { en: "left page, third row, first column from the right: 糸ワニ帆ひし", ja: "左頁、三段目、右から一列目「糸ワニ帆ひし」" }, read: "2026-11-28", measured: true },
   build: itowaNiHobishiBuild,
+});
+
+export const hitotsuHoNoMaru = defineCrest({
+  id: "hitotsu-ho-no-maru",
+  name: { en: "Single sail circle", ja: "一つ帆の丸" },
+  reading: "ひとつほのまる",
+  romaji: "hitotsu ho no maru",
+  frame: "none",
+  motifs: [{ motif: "sail", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["一ツ帆丸"],
+  source: { ...MEIJI_MONCHO, frame: 11, place: { en: "right page, first row, third column from the right: 一ツ帆丸", ja: "右頁、一段目、右から三列目「一ツ帆丸」" }, read: "2026-12-26", measured: true },
+  measured: "With the circle 96 in radius, the yard is 136 long and 8 thick, 24 above the middle. The upper bar is 50 long and the post about 10 wide. The two seams lie about 8 apart above the bar and 28 apart below the yard. The inner curl and its three slanting cuts follow the print. The outline is made round and the bars are level.",
+  construction: {
+    en: "One sail curls round to make a circle. A long yard stretches from the left edge to the curl on the right. A short bar above it rests on a post with two sloping stays. Two seams sweep round the sail, and short diagonal lines mark the curled tip.",
+    ja: "一枚の帆を巻いて円にします。長い帆桁は左の縁から右の巻き目まで伸びます。上の短い横木を柱と斜めの綱二本で支えます。帆には縫い目を二本通し、巻いた先に短い斜めの筋を入れます。",
+  },
+  build: hitotsuHoNoMaruBuild,
+});
+
+export const mitsuHoNoMaru = defineCrest({
+  id: "mitsu-ho-no-maru",
+  name: { en: "Three-sail circle", ja: "三つ帆の丸" },
+  reading: "みつほのまる",
+  romaji: "mitsu ho no maru",
+  frame: "none",
+  motifs: [{ motif: "sail", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツ帆丸"],
+  source: { ...MEIJI_MONCHO, frame: 11, place: { en: "right page, first row, fifth column from the right: 三ツ帆丸", ja: "右頁、一段目、右から五列目「三ツ帆丸」" }, read: "2026-12-26", measured: true },
+  measured: "The circle is about 306 pixels across. The three yards are about 119 to 122 degrees apart, each 6 to 8 units wide at radius 96. The crossbars are 25 to 29 long. The sails are turned by exact thirds with equal yards and stays. Each inner edge turns in to the next yard, with two seams rising almost to the rim. The broken lines on the left are completed from the right-hand sail.",
+  construction: {
+    en: "Three sails turn round the centre of a circle. Their yards meet at the centre and run out to the rim. Each yard has a short crossbar, a post and two stays on one side. Two curved seams on each sail sweep towards the next yard.",
+    ja: "三枚の帆を円の中心のまわりに並べます。三本の帆桁は中心で合わさり、縁まで伸びます。どの帆桁にも片側に短い横木と柱、二本の綱がつきます。帆には弧を描く縫い目を二本ずつ入れ、次の帆桁まで伸ばします。",
+  },
+  build: mitsuHoNoMaruBuild,
+});
+
+export const kasumiNiHo = defineCrest({
+  id: "kasumi-ni-ho",
+  name: { en: "Sail above mist", ja: "霞に帆" },
+  reading: "かすみにほ",
+  romaji: "kasumi ni ho",
+  frame: "none",
+  motifs: [{ motif: "sail", count: 1, arrangement: "single" }, { motif: "cloud", count: 1, arrangement: "stacked" }],
+  families: [],
+  aliases: ["かすみに帆"],
+  source: { ...MEIJI_MONCHO, frame: 11, place: { en: "right page, second row, second column from the right: かすみに帆", ja: "右頁、二段目、右から二列目「かすみに帆」" }, read: "2026-12-26", measured: true },
+  measured: "The yard is about 225 pixels wide and the cloth about 176 wide by 100 high. The mark is about 55 across and the two pairs of seams are mirrored about it. The mist has thirteen lines about 9 pixels apart, with different ends. The slight upward slope of the yard is removed. The central dot is read as the compass point of the round mark.",
+  construction: {
+    en: "A sail with a round white mark rises above thirteen lines of mist. Two curved seams run down each side of the mark. The yard extends past the sail at both ends. A short post carries a second bar above it.",
+    ja: "白い丸のある帆を、十三本の霞の筋の上に立てます。丸の左右に弧を描く縫い目を二本ずつ通します。帆桁は帆の両側に突き出ます。短い柱で上の横木を支えます。",
+  },
+  build: kasumiNiHoBuild,
+});
+
+export const fusenHo = defineCrest({
+  id: "fusen-ho",
+  name: { en: "Floating-line sail", ja: "浮線帆" },
+  reading: "ふせんほ",
+  romaji: "fusen ho",
+  frame: "none",
+  motifs: [{ motif: "sail", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["ふせん帆"],
+  source: { ...MEIJI_MONCHO, frame: 11, place: { en: "right page, second row, third column from the right: ふせん帆", ja: "右頁、二段目、右から三列目「ふせん帆」" }, read: "2026-12-26", measured: true },
+  measured: "At radius 96 the yard is 106 long and 7 thick, about 17 below the middle. The two seams at its foot, the two side bands and the tips of the arch are mirrored, averaging the two printed sides. The arch is 10 wide, its tip 5 below the rim. The bars above the crossbar are 8 wide and 22 high. The outer line is a rim 2 wide, and the gaps between the side bands and the sail are left open. The side bands meet the arch at one white line on each side. Both arch tips reach the yard, with a narrow gap beside each curved upright.",
+  construction: {
+    en: "A sail hangs from a yard across the lower half of a circle. Two seams run down to the foot of the sail. A short post and two stays support the crossbar above the yard. Two upright bars stand under a pointed arch. One curved band sweeps down on each side.",
+    ja: "円の下半分に帆桁を横に渡して帆を下げます。縫い目を二本、帆の下端まで通します。短い柱と二本の綱で帆桁の上の横木を支えます。先のとがった弧の下に縦の棒を二本置きます。左右に曲がった帯を一本ずつ垂らします。",
+  },
+  build: fusenHoBuild,
 });

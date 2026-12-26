@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { sangaiGasaBuild } from "./drawn/sangai-gasa.ts";
 import { hanagasaYonezawaBuild } from "./drawn/kasa.ts";
 import { kasaBuild, maruNiKasaBuild } from "./drawn/maru-ni-kasa.ts";
 import { mitsuKasaNoMaruBuild } from "./drawn/mitsu-kasa-no-maru.ts";
@@ -99,4 +100,22 @@ export const yagyuGasa = defineCrest({
   measured: "The book's hats, in its pixels from the foot of the front hat's crown: the brim's tips 99 to either side and 73 down, its top through 57.5 out and 21.5 down; the crown's foot 24 out, its rim's corners 25 out and 22 up, its top face bowing to 31 and the rim's front edge to 13.7, with pleats 15 left, 2 left and 11 right; the brim's front edge through 45 down; the hollow from 76 to either side at 60 down, its lower edge bowing to 86; two cords looped in it, down to 82; the ties 7 wide, to about 117 down. The back hat stands 106.5 to the left and 7 up, its brim reaching 116 to its left, one cord in its hollow and its one tie hanging down to the left. The book's many cord lines are drawn as two loops in the front hat and one in the back.",
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "right page, second row, fourth column from the right: 柳生笠", ja: "右頁、二段目、右から四列目「柳生笠」" }, read: "2026-11-28", measured: true },
   build: yagyuGasaBuild,
+});
+
+export const sangaiGasa = defineCrest({
+  id: "sangai-gasa",
+  name: { en: "Three-tier hat", ja: "三蓋笠" },
+  reading: "さんがいがさ",
+  romaji: "sangai gasa",
+  frame: "none",
+  motifs: [{ motif: "conical-hat", count: 3, arrangement: "stacked" }],
+  families: [],
+  aliases: ["三かいがさ"],
+  source: { ...MEIJI_MONCHO, frame: 18, place: { en: "right page, first row, fifth column from the right: 三かいがさ", ja: "右頁、一段目、右から五列目「三かいがさ」" }, read: "2026-12-26", measured: true },
+  measured: "At 1.9 pixels a unit, the brims are 133 to 137 across and the crowns 39 to 44 across. The three hats are equal, 50 apart, with the two sides averaged. The back edge and cords are narrow bands of ink like those of 三つ笠の丸. The lower cords are kept in front of the two loose ends.",
+  construction: {
+    en: "Three hats stand one above another. Each has a rounded crown over a broad curved brim. Two hanging cords show inside each hat. The lower hat has two more cords crossing under the brim, with a loose end on each side.",
+    ja: "笠を三つ、上下に重ねます。どの笠も、広く曲がったつばの上に丸い頭があります。笠の内側には紐が二本ずつ下がります。下の笠にはつばの下に交わる紐がさらに二本あり、左右に端が出ています。",
+  },
+  build: sangaiGasaBuild,
 });

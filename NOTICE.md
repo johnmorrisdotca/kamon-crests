@@ -1197,6 +1197,23 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 石持ち鱗 (`kokumochi-uroko`) was measured from [frame 30](https://dl.ndl.go.jp/pid/780551/1/30), right page, second row, fifth column from the right (石持うろこ). Read 2026-12-26. / 2026年12月26日に30コマ右頁、二段目、右から五列目「石持うろこ」を確認しました。
 - 表一文銭 (`omote-ichi-mon-sen`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, first row, first column from the right (おもて一文銭). Read 2026-12-26. / 2026年12月26日に44コマ左頁、一段目、右から一列目「おもて一文銭」を確認しました。
 - 裏一文銭 (`ura-ichi-mon-sen`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, second row, first column from the right (うら一文銭). Read 2026-12-26. / 2026年12月26日に44コマ左頁、二段目、右から一列目「うら一文銭」を確認しました。
+- いあわ (`ine-ho`) was measured from [frame 5](https://dl.ndl.go.jp/pid/780551/1/5), left page, second row, first column from the right (いあわ). Read 2026-12-26. / 2026年12月26日に5コマ左頁、二段目、右から一列目「いあわ」を確認しました。
+- 三蓋笠 (`sangai-gasa`) was measured from [frame 18](https://dl.ndl.go.jp/pid/780551/1/18), right page, first row, fifth column from the right (三かいがさ). Read 2026-12-26. / 2026年12月26日に18コマ右頁、一段目、右から五列目「三かいがさ」を確認しました。
+- 蘭菱 (`ran-bishi`) was measured from [frame 29](https://dl.ndl.go.jp/pid/780551/1/29), right page, first row, third column from the right (蘭ひし). Read 2026-12-26. / 2026年12月26日に29コマ右頁、一段目、右から三列目「蘭ひし」を確認しました。
+- 杉の丸 (`sugi-no-maru`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, second row, fourth column from the right (すぎのまる). Read 2026-12-26. / 2026年12月26日に44コマ左頁、二段目、右から四列目「すぎのまる」を確認しました。
+- 三つ並び鼓胴 (`mitsu-narabi-kodo`) was measured from [frame 26](https://dl.ndl.go.jp/pid/780551/1/26), left page, second row, fifth column from the right (三ツならびつゞみどう). Read 2026-12-26. / 2026年12月26日に26コマ左頁、二段目、右から五列目「三ツならびつゞみどう」を確認しました。
+- 一つ帆の丸 (`hitotsu-ho-no-maru`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), right page, first row, third column from the right (一ツ帆丸). Read 2026-12-26. / 2026年12月26日に11コマ右頁、一段目、右から三列目「一ツ帆丸」を確認しました。
+- 三つ帆の丸 (`mitsu-ho-no-maru`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), right page, first row, fifth column from the right (三ツ帆丸). Read 2026-12-26. / 2026年12月26日に11コマ右頁、一段目、右から五列目「三ツ帆丸」を確認しました。
+- 霞に帆 (`kasumi-ni-ho`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), right page, second row, second column from the right (かすみに帆). Read 2026-12-26. / 2026年12月26日に11コマ右頁、二段目、右から二列目「かすみに帆」を確認しました。
+- 浮線帆 (`fusen-ho`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), right page, second row, third column from the right (ふせん帆). Read 2026-12-26. / 2026年12月26日に11コマ右頁、二段目、右から三列目「ふせん帆」を確認しました。
+- 二つ入れ違い亀 (`futatsu-irechigai-game`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), right page, first row, third column from the right (二ツ入ちがひ亀). Read 2026-12-26. / 2026年12月26日に23コマ右頁、一段目、右から三列目「二ツ入ちがひ亀」を確認しました。
+- 登り亀の丸（二本角） (`nobori-kame-no-maru-nihon-zuno`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), right page, second row, second column from the right (登り龜の丸). Read 2026-12-26. / 2026年12月26日に23コマ右頁、二段目、右から二列目「登り龜の丸」を確認しました。
+- 据え琴柱 (`sue-kotoji`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780551/1/36), right page, first row, second column from the right (すへことじ). Read 2026-12-26. / 2026年12月26日に36コマ右頁、一段目、右から二列目「すへことじ」を確認しました。
+- 石持ち州浜 (`kokumochi-suhama`) was measured from [frame 45](https://dl.ndl.go.jp/pid/780551/1/45), right page, second row, second column from the right (石持すはま). Read 2026-12-26. / 2026年12月26日に45コマ右頁、二段目、右から二列目「石持すはま」を確認しました。
+- 三つ割り鉄線 (`mitsuwari-tessen`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780551/1/36), left page, first row, fourth column from the right (三ツ割てつせん). Read 2026-12-26. / 2026年12月26日に36コマ左頁、一段目、右から四列目「三ツ割てつせん」を確認しました。
+- 五葉鉄線（中花） (`goyo-tessen-nakabana`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780551/1/36), left page, second row, fifth column from the right (五ようてつせん). Read 2026-12-26. / 2026年12月26日に36コマ左頁、二段目、右から五列目「五ようてつせん」を確認しました。
+- 一つ槌 (`hitotsu-tsuchi`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, second row, fourth column from the right (一ツつち). Read 2026-12-26. / 2026年12月26日に27コマ左頁、二段目、右から四列目「一ツつち」を確認しました。
+- 蕨木瓜 (`warabi-mokko`) was measured from [frame 16](https://dl.ndl.go.jp/pid/780551/1/16), left page, first row, third column from the right (わらび木瓜). Read 2026-12-26. / 2026年12月26日に16コマ左頁、一段目、右から三列目「わらび木瓜」を確認しました。
 
 ## Names, readings and houses
 

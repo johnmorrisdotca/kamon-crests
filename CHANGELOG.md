@@ -67,6 +67,23 @@ All notable changes to this project are written here. The format follows
 - **石持ち鱗 (`kokumochi-uroko`).** Three white triangular scales on a black disc, one above two. Measured from frame 30 of the 1891 crest book. 黒い円の中に白い三角形の鱗を上に一つ、下に二つ置いた紋です。1891年の紋帳の30コマの図から寸法を取りました。
 - **表一文銭 (`omote-ichi-mon-sen`).** A round coin with a double square frame and the four characters 寛永通寶. Measured from frame 44 of the 1891 crest book. 四角い穴を二重の枠で囲み、「寛永通寶」の四文字を入れた銭の表を描いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 - **裏一文銭 (`ura-ichi-mon-sen`).** One coin with a broad rim and two square outlines round the hole. Measured from frame 44 of the 1891 crest book. 太い縁のある銭を一枚描き、穴のまわりに四角い枠を二重に置いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
+- **いあわ (`ine-ho`).** Three ears of grain on a bent stalk with six long leaves. Measured from frame 5 of the 1891 crest book. 曲がった茎に穂が三本つき、細長い葉が六枚広がる紋です。1891年の紋帳の5コマの図から寸法を取りました。
+- **三蓋笠 (`sangai-gasa`).** Three hats stacked one above another, with crossed cords below. Measured from frame 18 of the 1891 crest book. 笠を三つ重ね、下で紐を交差させた紋です。1891年の紋帳の18コマの図から寸法を取りました。
+- **蘭菱 (`ran-bishi`).** Two sprays of orchid leaves facing each other in a lozenge. Measured from frame 29 of the 1891 crest book. 菱の中で蘭の葉の房を二つ向かい合わせた紋です。1891年の紋帳の29コマの図から寸法を取りました。
+- **杉の丸 (`sugi-no-maru`).** A cedar with seven pointed tiers and a flaring trunk fills a circle. Measured from frame 44 of the 1891 crest book. 先のとがった七段の枝と広がる幹のある杉を円いっぱいに描いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
+- **三つ並び鼓胴 (`mitsu-narabi-kodo`).** Three drum bodies with flared ends standing side by side. Measured from frame 26 of the 1891 crest book. 両端の広がった鼓の胴を三つ並べて立てた紋です。1891年の紋帳の26コマの図から寸法を取りました。
+- **一つ帆の丸 (`hitotsu-ho-no-maru`).** One sail curled round a long horizontal yard. Measured from frame 11 of the 1891 crest book. 横に長い帆桁のまわりに一枚の帆を巻いた紋です。1891年の紋帳の11コマの図から寸法を取りました。
+- **三つ帆の丸 (`mitsu-ho-no-maru`).** Three sails with their yards meeting at the centre. Measured from frame 11 of the 1891 crest book. 三枚の帆の帆桁を中心で合わせた紋です。1891年の紋帳の11コマの図から寸法を取りました。
+- **霞に帆 (`kasumi-ni-ho`).** A sail with a round mark above thirteen lines of mist. Measured from frame 11 of the 1891 crest book. 丸い印のある帆を十三本の霞の筋の上に立てた紋です。1891年の紋帳の11コマの図から寸法を取りました。
+- **浮線帆 (`fusen-ho`).** A sail with a pointed arch above it and curved bands to either side. Measured from frame 11 of the 1891 crest book. 帆の上に先のとがった弧を置き、左右に曲がった帯を添えた紋です。1891年の紋帳の11コマの図から寸法を取りました。
+- **二つ入れ違い亀 (`futatsu-irechigai-game`).** Two long-tailed turtles passing each other in a circle. Measured from frame 23 of the 1891 crest book. 蓑毛の長い亀が二匹、円の中ですれ違う紋です。1891年の紋帳の23コマの図から寸法を取りました。
+- **登り亀の丸（二本角） (`nobori-kame-no-maru-nihon-zuno`).** A climbing turtle with two horns, open jaws and five plates down the middle of its shell. Measured from frame 23 of the 1891 crest book. 角を二本持ち、口を開けた亀が登る紋です。甲の中央に甲板が五枚並びます。1891年の紋帳の23コマの図から寸法を取りました。
+- **据え琴柱 (`sue-kotoji`).** A broad koto bridge with three curved tips and two openings. Measured from frame 36 of the 1891 crest book. 曲がった先を三つ持ち、二つのすき間がある幅広い琴柱の紋です。1891年の紋帳の36コマの図から寸法を取りました。
+- **石持ち州浜 (`kokumochi-suhama`).** A white sandbar tray of three round lobes on a black disc. Measured from frame 45 of the 1891 crest book. 黒い円の中に三つの丸いふくらみのある州浜を白く抜いた紋です。1891年の紋帳の45コマの図から寸法を取りました。
+- **三つ割り鉄線 (`mitsuwari-tessen`).** Three pointed petals and nine curls in a disc. Measured from frame 36 of the 1891 crest book. 丸い形に先のとがった花びら三枚と九つの巻き目を入れた紋です。1891年の紋帳の36コマの図から寸法を取りました。
+- **五葉鉄線（中花） (`goyo-tessen-nakabana`).** Five pointed petals surround a smaller flower with six points. Measured from frame 36 of the 1891 crest book. 先のとがった五枚の花びらで、六つの先を持つ小さな花を囲んだ紋です。1891年の紋帳の36コマの図から寸法を取りました。
+- **一つ槌 (`hitotsu-tsuchi`).** One mallet head with three rings on its left end. Measured from frame 27 of the 1891 crest book. 左の木口に年輪を三つ入れた槌の頭を一つ描いた紋です。1891年の紋帳の27コマの図から寸法を取りました。
+- **蕨木瓜 (`warabi-mokko`).** Four pairs of bracken curls form a quince flower. Measured from frame 16 of the 1891 crest book. 巻いた蕨の先を二つずつ四組にして木瓜の花を作った紋です。1891年の紋帳の16コマの図から寸法を取りました。
 
 ### Changed
 

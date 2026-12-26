@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { ranBishiBuild } from "./drawn/ran-bishi.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { mitsuRanBuild } from "./traced/mitsu-ran.ts";
 import { defineCrest } from "./util.ts";
 
@@ -24,4 +25,22 @@ export const mitsuRan = defineCrest({
     vectorised: true,
   },
   build: mitsuRanBuild,
+});
+
+export const ranBishi = defineCrest({
+  id: "ran-bishi",
+  name: { en: "Orchid lozenge", ja: "蘭菱" },
+  reading: "らんびし",
+  romaji: "ran bishi",
+  frame: "none",
+  motifs: [{ motif: "orchid", count: 2, arrangement: "facing" }, { motif: "diamond", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["蘭ひし"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "right page, first row, third column from the right: 蘭ひし", ja: "右頁、一段目、右から三列目「蘭ひし」" }, read: "2026-12-26", measured: true },
+  measured: "At 1.7 pixels a unit the lozenge is 192 wide and 151 high. The side pieces have the same sweep in all four corners, averaged from the printed four. The two sprays have different curves and lengths. The longest leaf above reaches 8 below the middle, the shortest above stops 20 above it. The lower spray has a small loop at its foot. The narrow spaces between leaves are left white.",
+  construction: {
+    en: "Two sprays of orchid leaves face each other in a lozenge. Five leaves hang from the top and five rise from the foot, with a small curled leaf inside the lower spray. At each side two curved points meet a short horizontal bar.",
+    ja: "菱の中で蘭の葉の房を二つ向かい合わせます。上から五枚が垂れ、下から五枚が立ち上がります。下の房の内側には小さく巻いた葉があります。左右では、二つの曲がった先が短い横棒に合わさります。",
+  },
+  build: ranBishiBuild,
 });
