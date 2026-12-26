@@ -1013,6 +1013,7 @@ export default {
     "genji-guruma": "Roue de char genji",
     "kazaguruma": "Moulinet",
     "mutsu-wari-genji-guruma": "Roue genji divisée en six",
+    "nanatsu-wari-genji-guruma": "Roue de Genji en sept parties",
     "mitsu-wari-genji-guruma": "Roue genji divisée en trois",
     "maru-ni-genji-guruma": "Roue de char genji dans un cercle",
     "hana-guruma": "Roues à jante fleurie superposées",

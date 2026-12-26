@@ -1013,6 +1013,7 @@ export default {
     "genji-guruma": "겐지 수레바퀴",
     "kazaguruma": "바람개비",
     "mutsu-wari-genji-guruma": "육등분한 겐지 수레바퀴",
+    "nanatsu-wari-genji-guruma": "일곱 부분으로 나뉜 겐지 수레바퀴",
     "mitsu-wari-genji-guruma": "삼등분한 겐지 수레바퀴",
     "maru-ni-genji-guruma": "원 안의 겐지 수레바퀴",
     "hana-guruma": "꽃 테두리 수레바퀴",

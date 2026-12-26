@@ -1160,6 +1160,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 剣蛇の目（剣下がり） (`ken-janome-ken-sagari`) was measured from [frame 41](https://dl.ndl.go.jp/pid/780551/1/41), left page, second row, second column from the right (けんじやの目). Read 2026-12-26. / 2026年12月26日に41コマ左頁、二段目、右から二列目「けんじやの目」を確認しました。
 - 十文字鎌 (`jumonjigama`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), right page, second row, fourth column from the right (十文字かま). Read 2026-12-26. / 2026年12月26日に22コマ右頁、二段目、右から四列目「十文字かま」を確認しました。
 - 二つ追い掛け雲 (`futatsu-oikake-gumo`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780551/1/32), right page, second row, second column from the right (くも). Read 2026-12-26. / 2026年12月26日に32コマ右頁、二段目、右から二列目「くも」を確認しました。
+- 七つ割り源氏車 (`nanatsu-wari-genji-guruma`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780551/1/32), right page, first row, second column from the right (七ツ割源氏車). Read 2026-12-26. / 2026年12月26日に32コマ右頁、一段目、右から二列目「七ツ割源氏車」を確認しました。
 
 ## Names, readings and houses
 

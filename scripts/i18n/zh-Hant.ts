@@ -1013,6 +1013,7 @@ export default {
     "genji-guruma": "源氏牛車輪",
     "kazaguruma": "風車",
     "mutsu-wari-genji-guruma": "六等分的源氏車輪",
+    "nanatsu-wari-genji-guruma": "七分源氏車輪",
     "mitsu-wari-genji-guruma": "三等分的源氏車輪",
     "maru-ni-genji-guruma": "圓框內的源氏牛車輪",
     "hana-guruma": "輪緣如花瓣相疊的車輪",

@@ -1013,6 +1013,7 @@ export default {
     "genji-guruma": "Genji-Wagenrad",
     "kazaguruma": "Windrad",
     "mutsu-wari-genji-guruma": "Sechsfach geteiltes Genji-Rad",
+    "nanatsu-wari-genji-guruma": "Siebenfach geteiltes Genji-Rad",
     "mitsu-wari-genji-guruma": "Dreifach geteiltes Genji-Rad",
     "maru-ni-genji-guruma": "Genji-Wagenrad im Kreis",
     "hana-guruma": "Sich überlagernde Blütenräder",

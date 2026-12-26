@@ -1013,6 +1013,7 @@ export default {
     "genji-guruma": "Rueda de carreta Genji",
     "kazaguruma": "Molinillo de viento",
     "mutsu-wari-genji-guruma": "Rueda Genji dividida en seis",
+    "nanatsu-wari-genji-guruma": "Rueda de Genji en siete partes",
     "mitsu-wari-genji-guruma": "Rueda Genji dividida en tres",
     "maru-ni-genji-guruma": "Rueda de carreta Genji en un círculo",
     "hana-guruma": "Ruedas con borde de flores superpuestas",
