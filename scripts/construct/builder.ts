@@ -85,8 +85,8 @@ const lineSquare = (a: Pt, b: Pt): [Pt, Pt] => {
 
 /** The places a unit is turned to: every turn of a regular layout, nearest first, then the same mirrored. */
 const PLACES: { turn: number; flip: boolean }[] = [false, true].flatMap((flip) =>
-  [...new Set([2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20, 24, 32].flatMap((n) => Array.from({ length: n }, (_, i) => Math.round(((360 * i) / n) * 1e4) / 1e4)))]
-    .map((a) => (a > 180 ? a - 360 : a))
+  [...new Set([2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20, 24, 32].flatMap((n) => Array.from({ length: n }, (_, i) => Math.round(((360 * i) / n) * 1e3) / 1e3)))]
+    .map((a) => (a > 180 ? Math.round((a - 360) * 1e3) / 1e3 : a))
     .sort((a, b) => Math.abs(a) - Math.abs(b) || b - a)
     .map((a) => ({ turn: a, flip })),
 );
