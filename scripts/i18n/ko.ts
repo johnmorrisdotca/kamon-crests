@@ -142,6 +142,7 @@ export default {
     "daki-awa": "감싸 안은 조",
     "yotsu-ami": "그물눈 넷",
     "mitsu-icho": "세 잎 은행",
+    "ken-icho": "검이 붙은 은행잎",
     "janome-icho": "뱀눈 은행잎",
     "mitsu-mawari-icho": "돌아가는 은행잎 셋",
     "rokkaku-icho": "육각 은행",

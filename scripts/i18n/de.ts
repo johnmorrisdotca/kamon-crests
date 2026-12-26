@@ -142,6 +142,7 @@ export default {
     "daki-awa": "Sich umarmende Hirse",
     "yotsu-ami": "Vier Netzmaschen",
     "mitsu-icho": "Drei Ginkgoblätter",
+    "ken-icho": "Ginkgoblätter mit Schwertern",
     "janome-icho": "Ginkgo mit Schlangenauge",
     "mitsu-mawari-icho": "Drei kreisende Ginkgoblätter",
     "rokkaku-icho": "Sechseckiges Ginkgoblatt",
