@@ -1011,4 +1011,7 @@ modules.push(kasaneIzutsu);
 import * as chuwaNiYaseManji from "./chuwa-ni-yase-manji.ts";
 modules.push(chuwaNiYaseManji);
 
+import * as dakiMyogaKuzushi from "./daki-myoga-kuzushi.ts";
+modules.push(dakiMyogaKuzushi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

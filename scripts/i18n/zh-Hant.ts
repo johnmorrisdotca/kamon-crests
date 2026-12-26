@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "daki-myoga-kuzushi": "變體相抱蘘荷",
     "chuwa-ni-yase-manji": "中等粗細圓框內的細卍字",
     "kasane-izutsu": "疊合井欄",
     "sumikiri-kaku-ni-futatsu-hiki": "切角方框內的兩道水平橫條",

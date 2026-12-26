@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "daki-myoga-kuzushi": "Stilisierte, sich umarmende Myoga",
     "chuwa-ni-yase-manji": "Schlankes Manji im mittleren Ring",
     "kasane-izutsu": "Überlappende Brunneneinfassung",
     "sumikiri-kaku-ni-futatsu-hiki": "Zwei waagerechte Balken im Quadrat mit abgeschnittenen Ecken",
