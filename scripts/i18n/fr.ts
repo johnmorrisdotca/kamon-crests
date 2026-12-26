@@ -1502,6 +1502,7 @@ export default {
     "midare-botan": "Pivoine échevelée",
     "futamata-daikon": "Daikon fourchu",
     "ine-ho": "Épis de riz",
+    "sangai-gasa": "Trois chapeaux superposés",
   },
   families: {
     "hagoita": "Raquette de volant",

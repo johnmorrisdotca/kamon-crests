@@ -1502,6 +1502,7 @@ export default {
     "midare-botan": "Zerzauste Pfingstrose",
     "futamata-daikon": "Gegabelter Daikon",
     "ine-ho": "Reisähren",
+    "sangai-gasa": "Drei übereinanderliegende Hüte",
   },
   families: {
     "hagoita": "Federballschläger",

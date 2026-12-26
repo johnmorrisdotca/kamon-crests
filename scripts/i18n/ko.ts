@@ -1502,6 +1502,7 @@ export default {
     "midare-botan": "흐트러진 모란",
     "futamata-daikon": "두 갈래 무",
     "ine-ho": "벼 이삭",
+    "sangai-gasa": "삼단 삿갓",
   },
   families: {
     "hagoita": "하고이타",

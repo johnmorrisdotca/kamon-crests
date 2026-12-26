@@ -1502,6 +1502,7 @@ export default {
     "midare-botan": "凌乱的牡丹",
     "futamata-daikon": "分叉的白萝卜",
     "ine-ho": "稻穗",
+    "sangai-gasa": "三层斗笠",
   },
   families: {
     "hagoita": "羽子板",

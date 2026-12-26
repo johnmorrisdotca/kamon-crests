@@ -1502,6 +1502,7 @@ export default {
     "midare-botan": "Peonía desordenada",
     "futamata-daikon": "Daikon bifurcado",
     "ine-ho": "Espigas de arroz",
+    "sangai-gasa": "Tres sombreros superpuestos",
   },
   families: {
     "hagoita": "Pala de volante",
