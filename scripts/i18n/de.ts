@@ -268,6 +268,7 @@ export default {
     "maru-ni-ken-katabami": "Sauerklee mit Schwert im Kreis",
     "kokumochi-katabami": "Sauerklee auf schwarzer Scheibe",
     "sakai-katabami": "Sakai-Sauerklee",
+    "kasane-ken-katabami": "Sauerklee mit Schwertern und doppelter Kontur",
     "ken-tsuru-katabami": "Rankender Sauerklee mit Schwertern",
     "mitsu-ken-katabami": "Dreiteiliger Sauerklee mit Schwertern",
     "yotsu-katabami": "Vierblättriger Sauerklee",
