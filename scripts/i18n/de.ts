@@ -1238,6 +1238,7 @@ export default {
     "ichimonji": "Einfacher Balken",
     "maru-ni-ichi-no-ji": "Schriftzeichen für Eins im Kreis",
     "mitsu-uroko": "Drei Schuppen",
+    "kokumochi-uroko": "Schuppen auf schwarzer Scheibe",
     "maru-ni-mitsu-uroko": "Drei Schuppen im Kreis",
     "maru-ni-hitotsu-uroko": "Eine Schuppe im Kreis",
     "chuwa-ni-futatsu-uroko": "Zwei einander zugewandte Schuppen im mittleren Ring",

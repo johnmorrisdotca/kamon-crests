@@ -1238,6 +1238,7 @@ export default {
     "ichimonji": "Barra simple",
     "maru-ni-ichi-no-ji": "Carácter uno en un círculo",
     "mitsu-uroko": "Tres escamas",
+    "kokumochi-uroko": "Escamas sobre disco negro",
     "maru-ni-mitsu-uroko": "Tres escamas en un círculo",
     "maru-ni-hitotsu-uroko": "Una escama en un círculo",
     "chuwa-ni-futatsu-uroko": "Dos escamas enfrentadas en un aro medio",

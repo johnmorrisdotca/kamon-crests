@@ -1238,6 +1238,7 @@ export default {
     "ichimonji": "Barre simple",
     "maru-ni-ichi-no-ji": "Caractère « un » dans un cercle",
     "mitsu-uroko": "Trois écailles",
+    "kokumochi-uroko": "Écailles sur disque noir",
     "maru-ni-mitsu-uroko": "Trois écailles dans un cercle",
     "maru-ni-hitotsu-uroko": "Une écaille dans un cercle",
     "chuwa-ni-futatsu-uroko": "Deux écailles face à face dans un anneau moyen",

@@ -1238,6 +1238,7 @@ export default {
     "ichimonji": "한 일 자",
     "maru-ni-ichi-no-ji": "원 안의 한 일 자",
     "mitsu-uroko": "비늘 셋",
+    "kokumochi-uroko": "검은 원 위의 비늘",
     "maru-ni-mitsu-uroko": "원 안의 비늘 셋",
     "maru-ni-hitotsu-uroko": "원 안의 비늘 하나",
     "chuwa-ni-futatsu-uroko": "중간 고리 안에 마주 보는 비늘 둘",

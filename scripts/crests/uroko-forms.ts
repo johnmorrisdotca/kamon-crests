@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { kokumochiUrokoBuild } from "./drawn/kokumochi-uroko.ts";
 import { maruNiHitotsuUrokoBuild } from "./drawn/maru-ni-hitotsu-uroko.ts";
 import * as drawn from "./drawn/uroko-forms.ts";
 import { defineCrest } from "./util.ts";
@@ -94,4 +95,22 @@ export const maruNiHitotsuUroko = defineCrest({
     ja: "輪を描き、その内側に、輪から白い線の幅だけ離して、鱗がとどく円を描きます。半径54の円を描き、コンパスを同じ幅のまま、円の上をいちばん上から進めて、六つの印をつけます。中心を通る縦の線を引き、半径48の円を描いて、線の上に頂点の印をつけます。左右の下の二つの印は中心から27下にあります。この二つの印を通る横の線を引きます。その線が、鱗がとどく円と交わる二つの点が底の角です。頂点から二つの底の角へ線を引きます。",
   },
   build: maruNiHitotsuUrokoBuild,
+});
+
+export const kokumochiUroko = defineCrest({
+  id: "kokumochi-uroko",
+  name: { en: "Scales on a black disc", ja: "石持ち鱗" },
+  reading: "こくもちうろこ",
+  romaji: "kokumochi uroko",
+  frame: "none",
+  motifs: [{ motif: "scale", count: 3, arrangement: "triangle" }],
+  families: [],
+  aliases: ["石持うろこ"],
+  source: { ...MEIJI_MONCHO, frame: 30, place: { en: "right page, second row, fifth column from the right: 石持うろこ", ja: "右頁、二段目、右から五列目「石持うろこ」" }, read: "2026-12-26", measured: true },
+  measured: "The disc is about 161 pixels in radius. The three outer corners are about 151 to 161 pixels from the middle. The scales use the three equal triangles of mitsu-uroko, with a small gap between them. The corners are set 94 out on the 96 layout, leaving ink around the tips. The scales are white and the inverted triangle between them is black.",
+  construction: {
+    en: "Three white triangular scales on a black disc, one above two. Their sides leave an upside-down black triangle in the middle. A narrow black gap separates the scales at their corners.",
+    ja: "黒い円の中に白い三角形の鱗を上に一つ、下に二つ置きます。三つの鱗の間に、逆さの黒い三角形が残ります。鱗の角と角の間には細い黒いすき間を残します。",
+  },
+  build: kokumochiUrokoBuild,
 });

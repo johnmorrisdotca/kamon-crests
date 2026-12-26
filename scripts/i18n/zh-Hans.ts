@@ -1238,6 +1238,7 @@ export default {
     "ichimonji": "一字横线",
     "maru-ni-ichi-no-ji": "圆框内的“一”字",
     "mitsu-uroko": "三片鳞",
+    "kokumochi-uroko": "黑圆底上的鳞片",
     "maru-ni-mitsu-uroko": "圆框内的三片鳞",
     "maru-ni-hitotsu-uroko": "圆框内的一片鳞",
     "chuwa-ni-futatsu-uroko": "中圈内相对的两片鳞",

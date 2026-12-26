@@ -1164,6 +1164,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 松田波 (`matsuda-nami`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), right page, second row, fifth column from the right (松田なみ). Read 2026-12-26. / 2026年12月26日に28コマ右頁、二段目、右から五列目「松田なみ」を確認しました。
 - 角雨竜 (`kaku-amaryo`) was measured from [frame 15](https://dl.ndl.go.jp/pid/780551/1/15), right page, first row, fourth column from the right (角雨りう). Read 2026-12-26. / 2026年12月26日に15コマ右頁、一段目、右から四列目「角雨りう」を確認しました。
 - 丸に三つ輪鼓 (`maru-ni-mitsu-ryugo`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780551/1/14), left page, second row, fifth column from the right (丸に三ツりうご). Read 2026-12-26. / 2026年12月26日に14コマ左頁、二段目、右から五列目「丸に三ツりうご」を確認しました。
+- 石持ち鱗 (`kokumochi-uroko`) was measured from [frame 30](https://dl.ndl.go.jp/pid/780551/1/30), right page, second row, fifth column from the right (石持うろこ). Read 2026-12-26. / 2026年12月26日に30コマ右頁、二段目、右から五列目「石持うろこ」を確認しました。
 
 ## Names, readings and houses
 
