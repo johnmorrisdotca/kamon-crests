@@ -1,3 +1,5 @@
+import { MEIJI_MONCHO } from "./books.ts";
+import { sugiNoMaruBuild } from "./drawn/sugi-no-maru.ts";
 import { itowaNiSugiBuild, maruNiIpponSugiBuild, maruNiNihonSugiBuild, maruNiSanbonSugiBuild, sanbonSugiBuild } from "./drawn/sugi.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
@@ -93,4 +95,22 @@ export const sanbonSugi = defineCrest({
     ja: "中心線に高い杉を一本立て、左右に低い杉を一本ずつ、同じ形を裏返して立てます。中央の樹冠は左右の樹冠の上に重なり、まわりに白い線を残します。斜め下へ伸びる枝の切れ込みを白く残します。",
   },
   build: sanbonSugiBuild,
+});
+
+export const sugiNoMaru = defineCrest({
+  id: "sugi-no-maru",
+  name: { en: "Cedar circle", ja: "杉の丸" },
+  reading: "すぎのまる",
+  romaji: "sugi no maru",
+  frame: "none",
+  motifs: [{ motif: "cedar", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["すぎのまる"],
+  source: { ...MEIJI_MONCHO, frame: 44, place: { en: "left page, second row, fourth column from the right: すぎのまる", ja: "左頁、二段目、右から四列目「すぎのまる」" }, read: "2026-12-26", measured: true },
+  measured: "Measured in the fourth column of frame 44. The outer circle is about 318 pixels across, the crown 290, with its centre about 14 pixels higher. The trunk and seven tiers were about 8 pixels left of centre and are centred here. The branch cuts are the mean of the two sides, with the short broken ticks joined. The seven tiers widen downwards and the lower four are spaced about 19 units apart. The bottom crescent is ink.",
+  construction: {
+    en: "A cedar fills a circle. Seven small pointed tiers run down the middle to a flaring trunk. On both sides the branches curve in from the edge. A crescent of ink follows the round foot of the tree.",
+    ja: "杉を円いっぱいに広げます。真ん中には先のとがった小さな形を七段並べ、下に広がる幹につなげます。左右の枝は縁から内側へ曲がります。木の丸い足もとには三日月形を添えます。",
+  },
+  build: sugiNoMaruBuild,
 });

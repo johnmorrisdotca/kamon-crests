@@ -1504,6 +1504,7 @@ export default {
     "ine-ho": "벼 이삭",
     "sangai-gasa": "삼단 삿갓",
     "ran-bishi": "난초 마름모",
+    "sugi-no-maru": "삼나무 원형",
   },
   families: {
     "hagoita": "하고이타",

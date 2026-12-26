@@ -1504,6 +1504,7 @@ export default {
     "ine-ho": "Reisähren",
     "sangai-gasa": "Drei übereinanderliegende Hüte",
     "ran-bishi": "Orchideenraute",
+    "sugi-no-maru": "Zeder im Rund",
   },
   families: {
     "hagoita": "Federballschläger",

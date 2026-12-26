@@ -1504,6 +1504,7 @@ export default {
     "ine-ho": "稻穗",
     "sangai-gasa": "三层斗笠",
     "ran-bishi": "兰花菱形",
+    "sugi-no-maru": "圆形杉树",
   },
   families: {
     "hagoita": "羽子板",

@@ -1504,6 +1504,7 @@ export default {
     "ine-ho": "Épis de riz",
     "sangai-gasa": "Trois chapeaux superposés",
     "ran-bishi": "Losange d’orchidées",
+    "sugi-no-maru": "Cèdre du Japon en rond",
   },
   families: {
     "hagoita": "Raquette de volant",

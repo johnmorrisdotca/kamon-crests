@@ -1504,6 +1504,7 @@ export default {
     "ine-ho": "Espigas de arroz",
     "sangai-gasa": "Tres sombreros superpuestos",
     "ran-bishi": "Rombo de orquídeas",
+    "sugi-no-maru": "Cedro en círculo",
   },
   families: {
     "hagoita": "Pala de volante",
