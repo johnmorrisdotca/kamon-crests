@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "dansen-choban-sukashi": "Gong plat en éventail à une ouverture",
     "cha-no-mi-bishi": "Losange de fruits du théier",
     "maru-ni-mitsu-cha-no-mi": "Trois fruits du théier dans un cercle",
     "kikko-cha-no-mi": "Fruits du théier en écaille de tortue",
