@@ -1,8 +1,8 @@
 // 表一文銭: the four brush characters of frame 44 of the 1891 crest book, in the enlarged cell's pixels.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, seg, toPath } from "../../construct/compass.ts";
+import { carve, disc, seg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
-import { R } from "../../construct/geo.ts";
+import { C0, R } from "../../construct/geo.ts";
 import { brushOutline } from "./brush-outline.ts";
 import type { BrushCorner } from "./brush-outline.ts";
 
@@ -71,7 +71,8 @@ const square = (half: number): Region => {
 
 export const oneMonCoin = (c: Builder): void => {
   c.precision(3);
-  c.ring("ring-thick", R, 13.5);
+  c.guideCircle(C0, R);
+  c.fill("coin", toPath([disc([0, 0], R), disc([0, 0], R - 13.5)], { k: 1 }), "evenodd");
   for (const half of [21, 14]) c.fill("coin", toPath([square(half + 1), square(half - 1)], { k: 1 }), "evenodd");
 };
 
