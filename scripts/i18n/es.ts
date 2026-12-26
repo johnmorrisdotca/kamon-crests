@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "jusan-ishi": "Trece piedras",
     "itowa-ni-mutsu-tsumi-ishi": "Seis piedras apiladas en un aro de hilo",
     "yosuji-icho-kuzushi-gion-mamori": "Amuleto de Gion con hojas de ginkgo y cuatro nervios superiores",
     "futasuji-tsutsu-mamori": "Tubos de amuleto cruzados con dos cordones",

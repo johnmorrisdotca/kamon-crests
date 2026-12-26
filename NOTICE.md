@@ -1168,6 +1168,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 二筋筒守 (`futasuji-tsutsu-mamori`) was measured from [frame 35](https://dl.ndl.go.jp/pid/780551/1/35), right page, first row, first column from the right (つゝまもり). Read 2026-12-26. / 2026年12月26日に35コマ右頁、一段目、右から一列目「つゝまもり」を確認しました。
 - 四筋銀杏崩し祇園守 (`yosuji-icho-kuzushi-gion-mamori`) was measured from [frame 35](https://dl.ndl.go.jp/pid/780551/1/35), right page, second row, first column from the right (いてうくづしぎをんまもり). Read 2026-12-26. / 2026年12月26日に35コマ右頁、二段目、右から一列目「いてうくづしぎをんまもり」を確認しました。
 - 糸輪に六つ積み石 (`itowa-ni-mutsu-tsumi-ishi`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), right page, first row, fourth column from the right (糸わに六ツつミ石). Read 2026-12-26. / 2026年12月26日に8コマ右頁、一段目、右から四列目「糸わに六ツつミ石」を確認しました。
+- 十三石 (`jusan-ishi`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), right page, second row, second column from the right (九ツ石). Read 2026-12-26. / 2026年12月26日に8コマ右頁、二段目、右から二列目「九ツ石」を確認しました。
 
 ## Names, readings and houses
 

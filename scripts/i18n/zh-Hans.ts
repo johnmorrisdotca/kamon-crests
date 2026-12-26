@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "jusan-ishi": "十三块石",
     "itowa-ni-mutsu-tsumi-ishi": "细圈内堆叠的六块石",
     "yosuji-icho-kuzushi-gion-mamori": "上方四条叶脉的银杏叶祇园守",
     "futasuji-tsutsu-mamori": "带两条绳的交叉护符筒",
