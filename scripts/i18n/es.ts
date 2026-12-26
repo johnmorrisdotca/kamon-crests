@@ -1450,6 +1450,7 @@ export default {
     "yotsu-kumiai-manji": "Cuatro manji unidos",
     "yotsume-yui": "Cuatro ojos",
     "mitsume": "Tres ojos",
+    "mitsumori-mitsume": "Tres ojos apilados",
     "hishi-yotsume": "Cuatro ojos en rombo",
     "hosowa-ni-hishi-yotsume": "Cuatro ojos en rombo en un aro fino",
     "kake-yotsume": "Cuatro ojos encajados",

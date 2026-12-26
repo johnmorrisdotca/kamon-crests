@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ盛り三つ目 (`mitsumori-mitsume`).** Three upright squares with small square eyes stand one above two. Measured from frame 24 of the 1891 crest book. 小さな四角い目のある正方形を上に一つ、下に二つ並べた紋です。1891年の紋帳の24コマの図から寸法を取りました。
+
 - **車四つ目崩し (`kuruma-yotsume-kuzushi`).** Four upright squares alternate with four tilted squares, each showing part of a white eye. Measured from frame 24 of the 1891 crest book. 縦横の正方形と斜めの正方形を四つずつ交互に重ね、白い目の一部を見せた紋です。1891年の紋帳の24コマの図から寸法を取りました。
 
 - **細輪に菱四つ目 (`hosowa-ni-hishi-yotsume`).** Four wide lozenges with small white eyes sit inside a thin ring. Measured from frame 23 of the 1891 crest book. 細輪の中に小さな白い目を持つ横長の菱を四つ置いた紋です。1891年の紋帳の23コマの図から寸法を取りました。

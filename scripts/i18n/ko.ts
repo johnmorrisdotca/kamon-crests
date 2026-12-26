@@ -1450,6 +1450,7 @@ export default {
     "yotsu-kumiai-manji": "맞물린 만자 넷",
     "yotsume-yui": "네 눈 매듭",
     "mitsume": "세 눈",
+    "mitsumori-mitsume": "쌓은 세 눈",
     "hishi-yotsume": "마름모 네 눈",
     "hosowa-ni-hishi-yotsume": "가는 고리 안의 마름모 네 눈",
     "kake-yotsume": "겹쳐 건 네 눈",

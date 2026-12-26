@@ -1450,6 +1450,7 @@ export default {
     "yotsu-kumiai-manji": "Vier verbundene Manji",
     "yotsume-yui": "Vier Knotenaugen",
     "mitsume": "Drei Knotenaugen",
+    "mitsumori-mitsume": "Drei aufgetürmte Knotenaugen",
     "hishi-yotsume": "Vier Knotenaugen in Rautenform",
     "hosowa-ni-hishi-yotsume": "Vier Knotenaugen in Rautenform im dünnen Ring",
     "kake-yotsume": "Vier ineinandergeschachtelte Knotenaugen",

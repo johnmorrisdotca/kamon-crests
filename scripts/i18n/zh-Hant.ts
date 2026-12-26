@@ -1450,6 +1450,7 @@ export default {
     "yotsu-kumiai-manji": "四個相扣的卍字",
     "yotsume-yui": "四眼",
     "mitsume": "三眼",
+    "mitsumori-mitsume": "堆疊的三眼",
     "hishi-yotsume": "菱形四眼",
     "hosowa-ni-hishi-yotsume": "細圈內的菱形四眼",
     "kake-yotsume": "套疊的四眼",
