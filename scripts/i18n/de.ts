@@ -278,6 +278,7 @@ export default {
     "maru-ni-ichimai-gashiwa": "Ein Eichenblatt im Kreis",
     "yotsu-tsuru-gashiwa": "Vier Eichenblätter mit rankenden Stielen",
     "maru-ni-mitsu-gashiwa": "Drei Eichenblätter im Kreis",
+    "maru-ni-ken-mitsu-gashiwa": "Drei Eichenblätter mit Schwertern im Kreis",
     "kikko-ni-mitsu-gashiwa": "Drei Eichenblätter im Sechseck",
     "hosowa-ni-imo-kashiwa": "Drei kleinschuppige Eichenblätter im dünnen Ring",
     "maru-ni-tsuru-gashiwa": "Eichenblätter mit rankenden Stielen im Kreis",

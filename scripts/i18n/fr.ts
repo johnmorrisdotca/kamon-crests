@@ -278,6 +278,7 @@ export default {
     "maru-ni-ichimai-gashiwa": "Une feuille de chêne dans un cercle",
     "yotsu-tsuru-gashiwa": "Quatre feuilles de chêne à vrilles",
     "maru-ni-mitsu-gashiwa": "Trois feuilles de chêne dans un cercle",
+    "maru-ni-ken-mitsu-gashiwa": "Trois feuilles de chêne avec des épées dans un cercle",
     "kikko-ni-mitsu-gashiwa": "Trois feuilles de chêne dans un hexagone",
     "hosowa-ni-imo-kashiwa": "Trois feuilles de chêne à petites écailles dans un anneau fin",
     "maru-ni-tsuru-gashiwa": "Feuilles de chêne à vrilles dans un cercle",

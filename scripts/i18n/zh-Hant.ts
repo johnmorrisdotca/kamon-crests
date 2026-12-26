@@ -278,6 +278,7 @@ export default {
     "maru-ni-ichimai-gashiwa": "圓框內的一片槲葉",
     "yotsu-tsuru-gashiwa": "四片帶蔓的槲葉",
     "maru-ni-mitsu-gashiwa": "圓框內的三片槲葉",
+    "maru-ni-ken-mitsu-gashiwa": "圓框內的三片槲葉和劍",
     "kikko-ni-mitsu-gashiwa": "六邊形內的三片槲葉",
     "hosowa-ni-imo-kashiwa": "細圈內三片圓潤的槲葉",
     "maru-ni-tsuru-gashiwa": "圓框內帶蔓的槲葉",

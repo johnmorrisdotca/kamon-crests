@@ -278,6 +278,7 @@ export default {
     "maru-ni-ichimai-gashiwa": "Una hoja de roble en un círculo",
     "yotsu-tsuru-gashiwa": "Cuatro hojas de roble trepadoras",
     "maru-ni-mitsu-gashiwa": "Tres hojas de roble en un círculo",
+    "maru-ni-ken-mitsu-gashiwa": "Tres hojas de roble con espadas en un círculo",
     "kikko-ni-mitsu-gashiwa": "Tres hojas de roble en un hexágono",
     "hosowa-ni-imo-kashiwa": "Tres hojas de roble de escamas pequeñas en un aro fino",
     "maru-ni-tsuru-gashiwa": "Hojas de roble trepadoras en un círculo",

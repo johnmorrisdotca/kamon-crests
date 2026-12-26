@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { maruNiKenMitsuGashiwaBuild } from "./drawn/maru-ni-ken-mitsu-gashiwa.ts";
 import { gotokuGashiwaBuild } from "./drawn/gotoku-gashiwa.ts";
 import { kashiwaBishiBuild } from "./drawn/kashiwa-bishi.ts";
 import { defineCrest } from "./util.ts";
@@ -37,4 +38,22 @@ export const gotokuGashiwa = defineCrest({
     ja: "幅広い柏の葉を三枚、中央の丸い形に寄せます。葉の後ろに弧を描く帯を通し、葉と葉の間に太い巻きを一つずつ出して、五徳のような三本の足を作ります。",
   },
   build: gotokuGashiwaBuild,
+});
+
+export const maruNiKenMitsuGashiwa = defineCrest({
+  id: "maru-ni-ken-mitsu-gashiwa",
+  name: { en: "Three oak leaves with swords in a ring", ja: "丸に剣三つ柏" },
+  reading: "まるにけんみつがしわ",
+  romaji: "maru ni ken mitsu gashiwa",
+  frame: "ring-medium",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }, { motif: "sword", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["丸ニけん三ツ柏"],
+  source: { ...MEIJI_MONCHO, frame: 19, place: { en: "right page, second row, fourth column from the right: 丸ニけん三ツ柏", ja: "右頁、二段目、右から四列目「丸ニけん三ツ柏」" }, read: "2026-12-26", measured: true },
+  measured: "The outer and inner radii measure about 147 and 130 print pixels. The tips of the three leaves reach 123 to 130 pixels and the sword shoulders span 65 to 72. The three leaves and swords take the mean spread at equal thirds, with four pairs of white veins on each leaf. The narrow ring in the cell touches the points. The medium ring is wider and leaves 3.5 units of paper at the tips.",
+  construction: {
+    en: "Three oak leaves meet at a small disc inside a medium ring. A sword between each pair opens out to two shoulders and a point at the rim.",
+    ja: "中輪の中で、三枚の柏の葉を小さな円に寄せます。葉と葉の間に剣を一本ずつ置き、両肩を広げて先を輪のほうへ向けます。",
+  },
+  build: maruNiKenMitsuGashiwaBuild,
 });

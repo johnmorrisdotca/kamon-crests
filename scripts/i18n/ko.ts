@@ -278,6 +278,7 @@ export default {
     "maru-ni-ichimai-gashiwa": "원 안의 떡갈나무 잎 하나",
     "yotsu-tsuru-gashiwa": "덩굴 떡갈나무 잎 넷",
     "maru-ni-mitsu-gashiwa": "원 안의 떡갈나무 잎 셋",
+    "maru-ni-ken-mitsu-gashiwa": "원 안의 칼과 떡갈나무 잎 셋",
     "kikko-ni-mitsu-gashiwa": "귀갑 안의 떡갈나무 잎 셋",
     "hosowa-ni-imo-kashiwa": "가는 고리 안의 작은 비늘 떡갈나무 잎 셋",
     "maru-ni-tsuru-gashiwa": "원 안의 덩굴 떡갈나무 잎",
