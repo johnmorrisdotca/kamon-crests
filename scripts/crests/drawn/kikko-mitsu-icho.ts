@@ -23,7 +23,8 @@ export const kikkoMitsuIchoBuild = (c: Builder): void => {
     seg([-13, 95], [13, 95]), seg([13, 95], [14.8, 80]), seg([14.8, 80], [-14.8, 80]), seg([-14.8, 80], [-13, 95]),
   ];
   c.precision(3);
-  c.stepRound(R, C0);
+  c.guideCircle(C0, R);
+  c.guideSpokes(6);
   for (const turn of [0, 120, 240]) c.group(() => {
     c.fill("ginkgo", toPath(leaf, { k: 1, turn }), "evenodd");
     c.fill("ginkgo", toPath([collar], { k: 1, turn }));
