@@ -1395,6 +1395,7 @@ export default {
     "futokage-hanabishi": "粗陰線的花菱",
     "mitsu-hanabishi": "三個花菱",
     "mitsu-wari-hanabishi": "三等分的花菱",
+    "rokkaku-mitsu-wari-hanabishi": "六角三等分花菱",
     "mitsu-ken-hanabishi-kuzushi": "三劍變形花菱",
     "hanabishi-tomoe": "旋轉的花菱",
     "mitsu-wari-warabi-hanabishi": "三分蕨花菱",

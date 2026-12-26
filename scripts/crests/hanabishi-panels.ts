@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { rokkakuMitsuWariHanabishiBuild } from "./drawn/rokkaku-mitsu-wari-hanabishi.ts";
 import { mitsuKenHanabishiKuzushiBuild } from "./drawn/mitsu-ken-hanabishi-kuzushi.ts";
 import { hanabishiTomoeBuild } from "./drawn/hanabishi-tomoe.ts";
 import { mitsuWariHanabishiBuild } from "./drawn/hanabishi-panels.ts";
@@ -56,4 +57,22 @@ export const mitsuKenHanabishiKuzushi = defineCrest({
     ja: "丸い縁に半分の花菱を三つ、内向きに並べます。それぞれに丸い花心と短い白線一本、丸い山三つがあります。花の間から剣の先が三つ、縁まで伸びます。",
   },
   build: mitsuKenHanabishiKuzushiBuild,
+});
+
+export const rokkakuMitsuWariHanabishi = defineCrest({
+  id: "rokkaku-mitsu-wari-hanabishi",
+  name: { en: "Hexagonal three-part flower lozenge", ja: "六角三つ割り花菱" },
+  reading: "ろっかくみつわりはなびし",
+  romaji: "rokkaku mitsu wari hanabishi",
+  frame: "none",
+  motifs: [{ motif: "flower-lozenge", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["六角三ッ割花菱"],
+  source: { ...MEIJI_MONCHO, frame: 9, place: { en: "left page, first row, fifth column from the right: 六角三ッ割花菱", ja: "左頁、一段目、右から五列目「六角三ッ割花菱」" }, read: "2026-12-27", measured: true },
+  measured: "The hexagon is about 310 pixels high. With the radius set to 96, the hearts reach 18 to 23 inwards and the three tips stop 12 to 19 from the middle. The three flowers are alike, each made from two mirrored sides, with their tips at 15 and the hearts at 19. The outer sides are the six ruled edges of the hexagon.",
+  construction: {
+    en: "Three flower halves fill alternate corners of a hexagon, each with a round heart, three short white veins and two long divisions. Their scalloped edges surround a three-way opening.",
+    ja: "六角形の角に一つおきに半分の花菱を三つ置きます。それぞれに丸い花心、短い白い筋三本、長い仕切り二本があります。波打つ縁が三方に広がる空きを囲みます。",
+  },
+  build: rokkakuMitsuWariHanabishiBuild,
 });

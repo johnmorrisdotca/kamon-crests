@@ -1101,6 +1101,7 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 (明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
 used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
+- 六角三つ割り花菱 (`rokkaku-mitsu-wari-hanabishi`) was measured from [frame 9](https://dl.ndl.go.jp/pid/780551/1/9), left page, first row, fifth column from the right (六角三ッ割花菱). Read 2026-12-27. / 2026年12月27日に9コマ左頁、一段目、右から五列目「六角三ッ割花菱」を確認しました。
 - 三つ剣花菱崩し (`mitsu-ken-hanabishi-kuzushi`) was measured from [frame 9](https://dl.ndl.go.jp/pid/780551/1/9), left page, first row, third column from the right (三ッけん花菱くづし). Read 2026-12-27. / 2026年12月27日に9コマ左頁、一段目、右から三列目「三ッけん花菱くづし」を確認しました。
 - 花菱巴 (`hanabishi-tomoe`) was measured from [frame 9](https://dl.ndl.go.jp/pid/780551/1/9), left page, first row, second column from the right (花菱ともへ). Read 2026-12-27. / 2026年12月27日に9コマ左頁、一段目、右から二列目「花菱ともへ」を確認しました。
 - 糸輪違い金輪 (`itowachigai-kanawa`) was measured from [frame 18](https://dl.ndl.go.jp/pid/780551/1/18), left page, first row, second column from the right (糸わ違金ハ). Read 2026-12-26. / 2026年12月26日に18コマ左頁、一段目、右から二列目「糸わ違金ハ」を確認しました。
