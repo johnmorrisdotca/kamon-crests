@@ -608,6 +608,7 @@ export default {
     "maru-ni-agari-fuji": "Glicina ascendente en un círculo",
     "fuji-hanabishi": "Rombo de flor de glicina",
     "fuji-no-maru": "Círculo de glicina",
+    "futatsu-fuji-kuzushi": "Dos glicinas estilizadas",
     "futatsu-fuji": "Dos racimos de glicina",
     "futatsu-fuji-domoe": "Dos tomoe de glicina",
     "mukai-fuji": "Glicinas enfrentadas",
