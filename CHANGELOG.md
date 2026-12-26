@@ -133,6 +133,17 @@ All notable changes to this project are written here. The format follows
 - **四つ片喰 (`yotsu-katabami`).** Four heart-shaped leaves with narrow openings between them. Measured from frame 17 of the 1891 crest book. 四枚のハート形の葉の間を細く抜いた紋です。1891年の紋帳の17コマの図から寸法を取りました。
 - **中陰片喰 (`chukage-katabami`).** Three white leaves within a broad scalloped border. Measured from frame 17 of the 1891 crest book. 太い波形の縁の中に白い葉を三枚置いた紋です。1891年の紋帳の17コマの図から寸法を取りました。
 - **猪の目片喰 (`inome-katabami`).** Three leaves in a ring, each with a rounded white drop. Measured from frame 17 of the 1891 crest book. 輪の中に三枚の葉を並べ、各葉に先の丸い白いしずくを入れた紋。1891年の紋帳の17コマの図から寸法を取りました。
+- **六つ鷹の羽 (`mutsu-takanoha`).** Six rounded hawk feathers spread out from a dotted centre. Measured from frame 25 of the 1891 crest book. 白い点のある丸い中心から、先の丸い鷹の羽を六枚広げた紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **丸に五つ鷹の羽 (`maru-ni-itsutsu-takanoha`).** Five short hawk feathers fan out from a dotted centre inside a ring. Measured from frame 25 of the 1891 crest book. 白い点のある丸い中心から鷹の羽を五枚広げ、輪で囲んだ紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **雁金菱 (`karigane-bishi`).** Two wild geese look in opposite directions, their wings forming a lozenge. Measured from frame 21 of the 1891 crest book. 反対を向いた二羽の雁金の翼で菱形を作る紋です。1891年の紋帳の21コマの図から寸法を取りました。
+- **剣尻雁金 (`kenjiri-karigane`).** A wild goose spreads its wings over a short tail shaped like a sword tip. Measured from frame 21 of the 1891 crest book. 翼を広げた雁金の尾を剣先の形にした紋です。1891年の紋帳の21コマの図から寸法を取りました。
+- **三つ雁金 (`mitsu-karigane`).** Three wild geese form a rounded triangle with their heads outside and their wings overlapping in the middle. Measured from frame 21 of the 1891 crest book. 三羽の雁金が頭を外側に出し、中央で翼を重ねて丸みのある三角形を作る紋です。1891年の紋帳の21コマの図から寸法を取りました。
+- **中陰鬼蔦 (`chukage-oni-tsuta`).** Five toothed openings surround the round joint of a jagged ivy leaf. Measured from frame 27 of the 1891 crest book. ぎざぎざのある蔦の葉に、丸い節を囲む五つの白抜きを入れた紋です。1891年の紋帳の27コマの図から寸法を取りました。
+- **錫杖蔦 (`shakujo-tsuta`).** A scalloped ivy leaf has a long central opening flanked by two curved slots. Measured from frame 27 of the 1891 crest book. 丸い刻みのある蔦の葉に、長い中央の白抜きと左右の曲がった白抜きを入れた紋です。1891年の紋帳の27コマの図から寸法を取りました。
+- **入り違い割り蔦 (`irichigai-wari-tsuta`).** Two split ivy leaves meet inside a circle, their joints cut off at opposite edges. Measured from frame 27 of the 1891 crest book. 割り蔦を二枚、丸い形に収め、左右の節を外周で切った紋です。1891年の紋帳の27コマの図から寸法を取りました。
+- **二つ組み合わせ蔦 (`futatsu-kumiawase-tsuta`).** Two ivy leaves face each other across a scalloped upright strip. Measured from frame 27 of the 1891 crest book. 丸い刻みのある縦の帯を挟んで、二枚の蔦の葉を向かい合わせた紋です。1891年の紋帳の27コマの図から寸法を取りました。
+- **雪輪蔦 (`yukiwa-tsuta`).** Five white drops meet the notches in a scalloped ivy leaf. Measured from frame 27 of the 1891 crest book. 蔦の葉の丸い刻みに白いしずくを五つ添えた紋です。1891年の紋帳の27コマの図から寸法を取りました。
+- **三つ割り蔦 (`mitsuwari-tsuta`).** Three veined ivy leaves fill a circle around a three-armed white opening. Measured from frame 27 of the 1891 crest book. 葉脈のある蔦を三枚、丸い形に収め、中心に三方へ伸びる白いすき間を残した紋です。1891年の紋帳の27コマの図から寸法を取りました。
 
 ### Changed
 

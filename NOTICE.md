@@ -1263,6 +1263,17 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 四つ片喰 (`yotsu-katabami`) was measured from [frame 17](https://dl.ndl.go.jp/pid/780551/1/17), left page, first row, third column from the right (四ツかたばミ). Read 2026-12-26. / 2026年12月26日に17コマ左頁、一段目、右から三列目「四ツかたばミ」を確認しました。
 - 中陰片喰 (`chukage-katabami`) was measured from [frame 17](https://dl.ndl.go.jp/pid/780551/1/17), left page, first row, second column from the right (中かげのかたばミ). Read 2026-12-26. / 2026年12月26日に17コマ左頁、一段目、右から二列目「中かげのかたばミ」を確認しました。
 - 猪の目片喰 (`inome-katabami`) was measured from [frame 17](https://dl.ndl.go.jp/pid/780551/1/17), right page, second row, fifth column from the right (いの目片ばミ). Read 2026-12-26. / 2026年12月26日に17コマ右頁、二段目、右から五列目「いの目片ばミ」を確認しました。
+- 六つ鷹の羽 (`mutsu-takanoha`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), left page, first row, fourth column from the right (六ツたかの羽). Read 2026-12-26. / 2026年12月26日に25コマ左頁、一段目、右から四列目「六ツたかの羽」を確認しました。
+- 丸に五つ鷹の羽 (`maru-ni-itsutsu-takanoha`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), left page, second row, fifth column from the right (丸に五ツ鷹). Read 2026-12-26. / 2026年12月26日に25コマ左頁、二段目、右から五列目「丸に五ツ鷹」を確認しました。
+- 雁金菱 (`karigane-bishi`) was measured from [frame 21](https://dl.ndl.go.jp/pid/780551/1/21), right page, second row, third column from the right (厂金びし). Read 2026-12-26. / 2026年12月26日に21コマ右頁、二段目、右から三列目「厂金びし」を確認しました。
+- 剣尻雁金 (`kenjiri-karigane`) was measured from [frame 21](https://dl.ndl.go.jp/pid/780551/1/21), left page, first row, first column from the right (けん尻厂金). Read 2026-12-26. / 2026年12月26日に21コマ左頁、一段目、右から一列目「けん尻厂金」を確認しました。
+- 三つ雁金 (`mitsu-karigane`) was measured from [frame 21](https://dl.ndl.go.jp/pid/780551/1/21), left page, first row, second column from the right (三ツ厂金). Read 2026-12-26. / 2026年12月26日に21コマ左頁、一段目、右から二列目「三ツ厂金」を確認しました。
+- 中陰鬼蔦 (`chukage-oni-tsuta`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), right page, first row, fourth column from the right (中陰おにつた). Read 2026-12-26. / 2026年12月26日に27コマ右頁、一段目、右から四列目「中陰おにつた」を確認しました。
+- 錫杖蔦 (`shakujo-tsuta`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), right page, first row, fifth column from the right (しやくじゆうつた). Read 2026-12-26. / 2026年12月26日に27コマ右頁、一段目、右から五列目「しやくじゆうつた」を確認しました。
+- 入り違い割り蔦 (`irichigai-wari-tsuta`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), right page, second row, fifth column from the right (入ちがひわりつた). Read 2026-12-26. / 2026年12月26日に27コマ右頁、二段目、右から五列目「入ちがひわりつた」を確認しました。
+- 二つ組み合わせ蔦 (`futatsu-kumiawase-tsuta`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, first row, first column from the right (二ツ組合つた). Read 2026-12-26. / 2026年12月26日に27コマ左頁、一段目、右から一列目「二ツ組合つた」を確認しました。
+- 雪輪蔦 (`yukiwa-tsuta`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, first row, third column from the right (雪わつた). Read 2026-12-26. / 2026年12月26日に27コマ左頁、一段目、右から三列目「雪わつた」を確認しました。
+- 三つ割り蔦 (`mitsuwari-tsuta`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, first row, fourth column from the right (三ツわりつた). Read 2026-12-26. / 2026年12月26日に27コマ左頁、一段目、右から四列目「三ツわりつた」を確認しました。
 
 ## Names, readings and houses
 
