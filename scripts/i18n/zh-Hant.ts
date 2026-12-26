@@ -556,6 +556,7 @@ export default {
     "kikko-nanten": "龜甲南天竹",
     "muko-nanten": "正面南天",
     "daki-nanten": "相抱的南天竹",
+    "fusen-nanten": "浮線南天竹",
     "nanten-bishi": "南天竹菱形",
     "daki-basho": "相抱的芭蕉葉",
     "hitotsu-ore-basho-no-maru": "一片摺成圓形的芭蕉葉",

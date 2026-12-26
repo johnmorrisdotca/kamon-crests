@@ -556,6 +556,7 @@ export default {
     "kikko-nanten": "Nandina en un caparazón de tortuga",
     "muko-nanten": "Nandina vista de frente",
     "daki-nanten": "Nandinas abrazadas",
+    "fusen-nanten": "Nandina de línea flotante",
     "nanten-bishi": "Rombo de nandina",
     "daki-basho": "Hojas de banano abrazadas",
     "hitotsu-ore-basho-no-maru": "Una hoja de banano doblada en círculo",

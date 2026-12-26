@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { fusenNantenBuild } from "./drawn/fusen-nanten.ts";
 import { edaNantenBuild } from "./drawn/eda-nanten.ts";
 import { mitsuNantenBuild } from "./drawn/nanten.ts";
 import { cell } from "./kaku-meyui.ts";
@@ -208,4 +209,22 @@ export const nantenBishi = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, third row, third column from the right: 南天びし", ja: "左頁、三段目、右から三列目「南天びし」" }, read: "2026-12-22", measured: true },
   placementBuild: { module: new URL("./drawn/nanten-bishi.ts", import.meta.url), export: "nantenBishiBuild" },
   build: nantenBishiBuild,
+});
+
+export const fusenNanten = defineCrest({
+  id: "fusen-nanten",
+  name: { en: "Floating-line nandina", ja: "浮線南天" },
+  reading: "ふせんなんてん",
+  romaji: "fusen nanten",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["布仙南天"],
+  source: { ...MEIJI_MONCHO, frame: 28, place: { en: "left page, second row, second column from the right: 布仙南天", ja: "左頁、二段目、右から二列目「布仙南天」" }, read: "2026-12-26", measured: true },
+  measured: "The circle is about 328 pixels across. The two upper berries are about 28 pixels across, the three behind the middle one about 40 and the middle one 49. The side leaves are about 132 and 142 pixels long, made equal here at 81 units. The upright leaf is 78 long. The two sides of the rim and the stalks use the mean of the printed curves. The three lower leaves use the lens outline of the 1892 book, frame 23. The small dark marks in the berries are shown as the white highlights of the family berry from frame 23 of the 1892 book.",
+  construction: {
+    en: "Two long leaves arch round a circle, with a small berry at each of their inner tips. Below them four berries sit together, one in front of the other three. Three leaves with white veins spread down from the bunch, the middle one in front.",
+    ja: "二枚の長い葉を円に沿って曲げ、内側の先に小さな実を一つずつ付けます。その下に実を四つ集め、一つを手前に置きます。房から下へ白い葉脈のある葉を三枚広げ、真ん中の葉を手前にします。",
+  },
+  build: fusenNantenBuild,
 });

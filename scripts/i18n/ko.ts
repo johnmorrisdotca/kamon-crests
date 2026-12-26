@@ -556,6 +556,7 @@ export default {
     "kikko-nanten": "귀갑 남천",
     "muko-nanten": "정면에서 본 남천",
     "daki-nanten": "감싸 안은 남천",
+    "fusen-nanten": "부선(浮線) 남천",
     "nanten-bishi": "남천 마름모",
     "daki-basho": "감싸 안은 파초 잎",
     "hitotsu-ore-basho-no-maru": "접힌 파초 잎 하나의 원형",

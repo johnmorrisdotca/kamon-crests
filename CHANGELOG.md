@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **浮線南天 (`fusen-nanten`).** Two arching leaves frame six nandina berries and three pointed leaves. Measured from frame 28 of the 1891 crest book. 弓なりの葉二枚の中に南天の実六つと先のとがった葉三枚を置いた紋です。1891年の紋帳の28コマの図から寸法を取りました。
 - **六角轡 (`rokkaku-kutsuwa`).** A horse bit with eight sides and four triangular openings. Measured from frame 31 of the 1891 crest book. 八つの辺を持つ轡に三角の穴を四つ開けた紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **万字轡 (`manji-kutsuwa`).** Four cuts in a round horse bit leave a manji. Measured from frame 31 of the 1891 crest book. 丸い轡に四つの切れ込みを入れ、万字の形を残した紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **三つ菱轡 (`mitsu-bishi-kutsuwa`).** Three lozenge horse bits form the faces of a cube. Measured from frame 31 of the 1891 crest book. 菱形の轡を三つ、立方体の面のように並べた紋です。1891年の紋帳の31コマの図から寸法を取りました。

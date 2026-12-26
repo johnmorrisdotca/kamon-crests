@@ -556,6 +556,7 @@ export default {
     "kikko-nanten": "Nandine im Schildkrötenpanzer",
     "muko-nanten": "Nandine von vorn",
     "daki-nanten": "Sich umarmende Nandinen",
+    "fusen-nanten": "Nandine mit Schwebelinien",
     "nanten-bishi": "Nandinenraute",
     "daki-basho": "Sich umarmende Bananenblätter",
     "hitotsu-ore-basho-no-maru": "Ein gefaltetes Bananenblatt im Rund",
