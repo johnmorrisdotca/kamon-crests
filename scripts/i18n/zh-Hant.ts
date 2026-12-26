@@ -526,6 +526,7 @@ export default {
     "hitotsu-choji": "單枚丁香",
     "futowa-ni-tsuru-choji": "粗圈內帶蔓的丁香",
     "mitsu-choji": "三枚丁香",
+    "mitsu-hanagata-choji": "三枚花形丁香",
     "sumitate-yotsu-choji": "以角朝上排列的四枚丁香",
     "itsutsu-choji": "五枚丁香",
     "mutsu-choji": "六枚丁香",

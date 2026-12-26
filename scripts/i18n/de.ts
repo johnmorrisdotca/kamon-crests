@@ -526,6 +526,7 @@ export default {
     "hitotsu-choji": "Eine Gewürznelke",
     "futowa-ni-tsuru-choji": "Rankende Gewürznelken im dicken Ring",
     "mitsu-choji": "Drei Gewürznelken",
+    "mitsu-hanagata-choji": "Drei blütenförmige Gewürznelken",
     "sumitate-yotsu-choji": "Vier Gewürznelken, über Eck gestellt",
     "itsutsu-choji": "Fünf Gewürznelken",
     "mutsu-choji": "Sechs Gewürznelken",

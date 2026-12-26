@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { mitsuHanagataChojiBuild } from "./drawn/mitsu-hanagata-choji.ts";
 import { migiHitotsuChojiTomoeBuild } from "./drawn/migi-hitotsu-choji-tomoe.ts";
 import { migiFutatsuChojiTomoeBuild } from "./drawn/migi-futatsu-choji-tomoe.ts";
 import { defineCrest } from "./util.ts";
@@ -37,4 +38,22 @@ export const migiHitotsuChojiTomoe = defineCrest({
     ja: "右へ回る一つの巴が、丸い丁子の花びら三枚を巻きます。花びらには短い白い筋が一本ずつあり、白いすき間はその下で細くなって一点に集まります。",
   },
   build: migiHitotsuChojiTomoeBuild,
+});
+
+export const mitsuHanagataChoji = defineCrest({
+  id: "mitsu-hanagata-choji",
+  name: { en: "Three flower-shaped cloves", ja: "三つ花形丁子" },
+  reading: "みつはながたちょうじ",
+  romaji: "mitsu hanagata chōji",
+  frame: "none",
+  motifs: [{ motif: "clove", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツ花かたちやうじ"],
+  source: { ...MEIJI_MONCHO, frame: 13, place: { en: "left page, first row, first column from the right: 三ツ花かたちやうじ", ja: "左頁、一段目、右から一列目「三ツ花かたちやうじ」" }, read: "2026-12-26", measured: true },
+  measured: "The three buds are about 88 to 98 print pixels across and the round centre 43 across. The crown reaches 151 to 161 pixels from the middle. The three groups use the mean, in thirds. Each has one broad middle petal and two matching side petals. The scallops are made even, the marks in the centre and on the buds read as stray dots, and the lines in the petals are white.",
+  construction: {
+    en: "Three broad, rounded cloves surround a small disc. Three scalloped petals open from each bud, each petal bearing a short white line.",
+    ja: "丸みのある幅広い丁子を三つ、小さな円のまわりに並べます。それぞれのつぼみから波形の縁の花びらを三枚開き、一枚ずつ短い白い筋を入れます。",
+  },
+  build: mitsuHanagataChojiBuild,
 });
