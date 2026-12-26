@@ -200,6 +200,7 @@ export default {
     "maru-ni-omodaka": "Stehendes Pfeilkraut im Kreis",
     "muko-omodaka": "Pfeilkraut, frontal",
     "daki-omodaka": "Sich umarmendes Pfeilkraut",
+    "maru-ni-mukai-omodaka": "Gegenüberstehende Pfeilkrautblätter im Kreis",
     "maru-ni-daki-omodaka": "Sich umarmendes Pfeilkraut im Kreis",
     "dakiawase-omodaka": "Zwei sich umarmende Pfeilkrautblätter",
     "nagato-omodaka": "Nagato-Pfeilkraut",

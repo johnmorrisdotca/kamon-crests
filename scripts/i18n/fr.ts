@@ -200,6 +200,7 @@ export default {
     "maru-ni-omodaka": "Sagittaire dressée dans un cercle",
     "muko-omodaka": "Sagittaire vue de face",
     "daki-omodaka": "Sagittaires enlacées",
+    "maru-ni-mukai-omodaka": "Feuilles de sagittaire face à face dans un cercle",
     "maru-ni-daki-omodaka": "Sagittaires enlacées dans un cercle",
     "dakiawase-omodaka": "Deux feuilles de sagittaire enlacées",
     "nagato-omodaka": "Sagittaire de Nagato",

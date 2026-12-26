@@ -200,6 +200,7 @@ export default {
     "maru-ni-omodaka": "Sagitaria erguida en un círculo",
     "muko-omodaka": "Sagitaria de frente",
     "daki-omodaka": "Sagitarias abrazadas",
+    "maru-ni-mukai-omodaka": "Hojas de sagitaria enfrentadas en un círculo",
     "maru-ni-daki-omodaka": "Sagitarias abrazadas en un círculo",
     "dakiawase-omodaka": "Par de sagitarias abrazadas",
     "nagato-omodaka": "Sagitaria de Nagato",

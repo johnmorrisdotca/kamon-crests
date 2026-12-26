@@ -1217,6 +1217,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 二つ藤崩し (`futatsu-fuji-kuzushi`) was measured from [frame 35](https://dl.ndl.go.jp/pid/780551/1/35), right page, first row, third column from the right (二ツふぢくづし). Read 2026-12-26. / 2026年12月26日に35コマ右頁、一段目、右から三列目「二ツふぢくづし」を確認しました。
 - 葉付き三つ藤 (`hatsuki-mitsu-fuji`) was measured from [frame 35](https://dl.ndl.go.jp/pid/780551/1/35), right page, first row, fifth column from the right (葉つき三ツふぢ). Read 2026-12-26. / 2026年12月26日に35コマ右頁、一段目、右から五列目「葉つき三ツふぢ」を確認しました。
 - 大関沢瀉 (`ozeki-omodaka`) was measured from [frame 15](https://dl.ndl.go.jp/pid/780551/1/15), right page, first row, fifth column from the right (大関沢瀉). Read 2026-12-26. / 2026年12月26日に15コマ右頁、一段目、右から五列目「大関沢瀉」を確認しました。
+- 丸に向かい沢瀉 (`maru-ni-mukai-omodaka`) was measured from [frame 15](https://dl.ndl.go.jp/pid/780551/1/15), left page, first row, third column from the right (丸ニ向ひ沢だか). Read 2026-12-26. / 2026年12月26日に15コマ左頁、一段目、右から三列目「丸ニ向ひ沢だか」を確認しました。
 
 ## Names, readings and houses
 

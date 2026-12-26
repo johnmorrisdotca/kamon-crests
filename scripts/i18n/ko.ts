@@ -200,6 +200,7 @@ export default {
     "maru-ni-omodaka": "원 안의 세운 벗풀",
     "muko-omodaka": "정면에서 본 벗풀",
     "daki-omodaka": "감싸 안은 벗풀",
+    "maru-ni-mukai-omodaka": "원 안에서 마주 보는 택사 잎 둘",
     "maru-ni-daki-omodaka": "원 안에 감싸 안은 벗풀",
     "dakiawase-omodaka": "서로 감싸 안은 벗풀 한 쌍",
     "nagato-omodaka": "나가토 벗풀",

@@ -200,6 +200,7 @@ export default {
     "maru-ni-omodaka": "圆框内直立的泽泻",
     "muko-omodaka": "正面泽泻",
     "daki-omodaka": "相抱的泽泻",
+    "maru-ni-mukai-omodaka": "圆圈内相对的两片泽泻叶",
     "maru-ni-daki-omodaka": "圆框内相抱的泽泻",
     "dakiawase-omodaka": "相抱的一对泽泻",
     "nagato-omodaka": "长门泽泻",

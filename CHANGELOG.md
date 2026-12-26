@@ -87,6 +87,7 @@ All notable changes to this project are written here. The format follows
 - **二つ藤崩し (`futatsu-fuji-kuzushi`).** Three wisteria flowers point inwards. Each has a round cap on the rim, two leaves along the edge and a short white slit down the middle. Measured from frame 35 of the 1891 crest book. 藤の花を三つ、中心に向けて並べます。それぞれの丸い付け根を円の縁に置き、左右に葉を一枚ずつ添え、花の中央に短い白い筋を入れます。1891年の紋帳の35コマの図から寸法を取りました。
 - **葉付き三つ藤 (`hatsuki-mitsu-fuji`).** Three broad wisteria flowers alternate with three leaves around a small disc. Each flower has three rounded lobes and a short white slit. A white dot marks the centre. Measured from frame 35 of the 1891 crest book. 小さな丸を囲んで、幅広い藤の花と葉を三つずつ交互に並べます。花の先は丸い山が三つあり、根元に短い白い筋を入れます。中心には白い点を一つ置きます。1891年の紋帳の35コマの図から寸法を取りました。
 - **大関沢瀉 (`ozeki-omodaka`).** A standing arrowhead with a spray of five flowers on each side and three stems below. A band of sixteen sharp peaks surrounds it. Measured from frame 15 of the 1891 crest book. 沢瀉を一株立て、左右に花を五つずつ、下に茎を三本置きます。とがった山が十六ある帯で囲みます。1891年の紋帳の15コマの図から寸法を取りました。
+- **丸に向かい沢瀉 (`maru-ni-mukai-omodaka`).** Two arrowhead leaves face each other in a circle. Each has a white round joint, a vein running from top to bottom, a second vein pointing inwards and a short curved stalk. Measured from frame 15 of the 1891 crest book. 輪の中で沢瀉の葉を二枚向かい合わせます。それぞれに白い丸を置き、上下に通る葉脈と内側へ伸びる葉脈を一本ずつ入れ、下に短い曲がった茎を添えます。1891年の紋帳の15コマの図から寸法を取りました。
 
 ### Changed
 

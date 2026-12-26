@@ -200,6 +200,7 @@ export default {
     "maru-ni-omodaka": "圓框內直立的澤瀉",
     "muko-omodaka": "正面澤瀉",
     "daki-omodaka": "相抱的澤瀉",
+    "maru-ni-mukai-omodaka": "圓圈內相對的兩片澤瀉葉",
     "maru-ni-daki-omodaka": "圓框內相抱的澤瀉",
     "dakiawase-omodaka": "相抱的一對澤瀉",
     "nagato-omodaka": "長門澤瀉",
