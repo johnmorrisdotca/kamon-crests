@@ -1,5 +1,6 @@
 import { mitsuHamaguriBuild, maruNiFutatsuHamaguriBuild, maruNiMitsuHamaguriBuild, mitsuKumiawaseItayagaiBuild, yotsuItayagaiBuild, mukaiItayagaiBuild } from "./drawn/kai.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { mitsuItayagaiBuild } from "./drawn/mitsu-itayagai.ts";
 import { defineCrest } from "./util.ts";
 
 export const mitsuHamaguri = defineCrest({
@@ -102,4 +103,22 @@ export const mukaiItayagai = defineCrest({
   build(c) {
     mukaiItayagaiBuild(c);
   },
+});
+
+export const mitsuItayagai = defineCrest({
+  id: "mitsu-itayagai",
+  name: { en: "Three scallop shells", ja: "三つ板屋貝" },
+  reading: "みついたやがい",
+  romaji: "mitsu itayagai",
+  frame: "none",
+  motifs: [{ motif: "shell", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツいたら貝"],
+  source: { ...MEIJI_MONCHO, frame: 7, place: { en: "left page, first row, third column from the right: 三ツいたら貝", ja: "左頁、一段目、右から三列目「三ツいたら貝」" }, read: "2026-12-26", measured: true },
+  measured: "The spread is about 319 pixels across, with hinges about 65 pixels wide and each fan divided into five ribs. The three fans are made equal at 120 degrees, each with two pairs of marks on its outer ribs, one pair on each of its three inner ribs and a rounded hinge. The white lines follow the arcs of the print. The slant and the unequal ends of the three pointed overlaps are balanced.",
+  construction: {
+    en: "Three scallops spread out from their hinges around a small three-sided space. Each shell has five broad ribs with pairs of white arcs across them. A pointed flap lies over each join between two shells.",
+    ja: "三つの板屋貝を、小さな三角のすき間のまわりに蝶番を内側にして広げます。貝ごとに太い筋を五本並べ、白い弧を二本ずつ横に入れます。貝と貝の境には先のとがったひれを一つずつ重ねます。",
+  },
+  build: mitsuItayagaiBuild,
 });

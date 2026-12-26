@@ -696,6 +696,7 @@ export default {
     "mitsu-hamaguri": "Drei Venusmuscheln",
     "maru-ni-futatsu-hamaguri": "Zwei Venusmuscheln im Kreis",
     "maru-ni-mitsu-hamaguri": "Drei Venusmuscheln im Kreis",
+    "mitsu-itayagai": "Drei Kammmuscheln",
     "mitsu-kashira-awase-itayagai": "Drei Kammmuscheln mit den Köpfen zusammen",
     "kabuto-gai": "Helmschnecke",
     "itayagai": "Kammmuschelschale",

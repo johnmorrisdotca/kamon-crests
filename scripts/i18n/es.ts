@@ -696,6 +696,7 @@ export default {
     "mitsu-hamaguri": "Tres almejas",
     "maru-ni-futatsu-hamaguri": "Dos almejas en un círculo",
     "maru-ni-mitsu-hamaguri": "Tres almejas en un círculo",
+    "mitsu-itayagai": "Tres vieiras",
     "mitsu-kashira-awase-itayagai": "Tres vieiras con las cabezas juntas",
     "kabuto-gai": "Concha en forma de casco",
     "itayagai": "Concha de vieira",

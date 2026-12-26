@@ -696,6 +696,7 @@ export default {
     "mitsu-hamaguri": "대합 셋",
     "maru-ni-futatsu-hamaguri": "원 안의 대합 둘",
     "maru-ni-mitsu-hamaguri": "원 안의 대합 셋",
+    "mitsu-itayagai": "가리비 셋",
     "mitsu-kashira-awase-itayagai": "머리를 맞댄 가리비 셋",
     "kabuto-gai": "투구 조개",
     "itayagai": "가리비",
