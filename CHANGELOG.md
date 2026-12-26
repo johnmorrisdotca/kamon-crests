@@ -38,6 +38,7 @@ All notable changes to this project are written here. The format follows
 - **四筋銀杏崩し祇園守 (`yosuji-icho-kuzushi-gion-mamori`).** Two strips cross over a ring, the one rising to the right on top. Each has a rounded upper end. Four ginkgo leaves surround them. Four white curves run across the top leaf. The side leaves have curled edges and the lower one has a long narrow middle. Measured from frame 35 of the 1891 crest book. 輪の上で二本の帯が交差し、右上がりの帯が上に重なります。帯の上の端は丸く、まわりに銀杏の葉が四枚あります。上の葉には白い弧が四本走り、左右の葉の縁は巻き、下の葉の中央は細長く伸びます。1891年の紋帳の35コマの図から寸法を取りました。
 - **糸輪に六つ積み石 (`itowa-ni-mutsu-tsumi-ishi`).** Six rectangular stones stand in three courses inside a thread ring. Three lie along the bottom, two cover the joints below and one sits on top. Measured from frame 8 of the 1891 crest book. 糸輪の中に長方形の石六つを三段に積みます。下に三つ並べ、その継ぎ目の上に二つ置き、いちばん上に一つ置きます。1891年の紋帳の8コマの図から寸法を取りました。
 - **十三石 (`jusan-ishi`).** Thirteen square stones form a stepped cross. The five rows contain one, three, five, three and one stone. Fine white seams separate neighbouring squares. Measured from frame 8 of the 1891 crest book. 正方形の石十三個を階段状の十字に並べます。上から一個、三個、五個、三個、一個の五段です。となり合う石の間に細い白い目地を残します。1891年の紋帳の8コマの図から寸法を取りました。
+- **丸に枡 (`maru-ni-masu`).** A measuring box stands upright inside a circle. A broad square rim surrounds a single square opening. Measured from frame 34 of the 1891 crest book. 輪の中に枡をまっすぐ置きます。太い四角の縁で、正方形の穴を一つ囲みます。1891年の紋帳の34コマの図から寸法を取りました。
 
 ### Changed
 
