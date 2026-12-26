@@ -1033,6 +1033,7 @@ export default {
     "kasane-suehiro": "Éventails suehiro superposés",
     "jigami": "Papier d’éventail",
     "jigami-ni-kikyo": "Platycodon sur papier d’éventail",
+    "kasane-jigami": "Deux papiers d’éventail superposés",
     "mitsu-shamigoma": "Trois chevalets de shamisen",
     "hitotsu-shamigoma": "Un chevalet de shamisen",
     "shogi-koma": "Pièce de shogi",

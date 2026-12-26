@@ -1,6 +1,6 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { maruNiJigamiBuild, mitsuJigamiBuild, sangaiJigamiBuild } from "./drawn/jigami.ts";
-import { jigamiBuild, jigamiNiKikyoBuild } from "./drawn/jigami-1891.ts";
+import { jigamiBuild, jigamiNiKikyoBuild, kasaneJigamiBuild } from "./drawn/jigami-1891.ts";
 import { kasaneSuehiroBuild } from "./drawn/kasane-suehiro.ts";
 import { defineCrest } from "./util.ts";
 
@@ -109,4 +109,22 @@ export const jigamiNiKikyo = defineCrest({
     ja: "扇の地紙を一枚置き、その上に桔梗の花を白い線で描きます。花は、円のまわりに先のとがった花びらが五枚で、円からどの花びらへも短い線を一本入れます。",
   },
   build: jigamiNiKikyoBuild,
+});
+
+export const kasaneJigami = defineCrest({
+  id: "kasane-jigami",
+  name: { en: "Two overlapping fan papers", ja: "重ね地紙" },
+  reading: "かさねじがみ",
+  romaji: "kasane jigami",
+  frame: "none",
+  motifs: [{ motif: "fan-paper", count: 2, arrangement: "stacked" }],
+  families: [],
+  aliases: ["かさね地"],
+  source: { ...MEIJI_MONCHO, frame: 37, place: { en: "left page, second row, third column from the right: かさね地", ja: "左頁、二段目、右から三列目「かさね地」" }, read: "2026-12-26", measured: true },
+  measured: "In units of 1.6 print pixels: the front paper's upper corners 99.8 and the back one's 105.2 to either side, the back one 43 to 46 higher. Drawn as the same paper twice, 102.5 to either side and 44 apart, with an upper edge rising 39, lower corners 49.6 to either side and 53 below, and a lower edge rising 20. The print leans about 2 degrees; ours is level.",
+  construction: {
+    en: "Two fan papers of one shape, one above the other. The lower one lies in front and is whole; the upper one shows above its arch, with a white line between them.",
+    ja: "同じ形の地紙を二枚、上下にずらして重ねます。下の一枚が手前で、全体が見えます。上の一枚は、手前の地紙の弧より上だけが見え、間に白い線を一本入れます。",
+  },
+  build: kasaneJigamiBuild,
 });

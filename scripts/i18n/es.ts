@@ -1033,6 +1033,7 @@ export default {
     "kasane-suehiro": "Abanicos suehiro superpuestos",
     "jigami": "Papel de abanico",
     "jigami-ni-kikyo": "Campanilla china sobre papel de abanico",
+    "kasane-jigami": "Dos papeles de abanico superpuestos",
     "mitsu-shamigoma": "Tres puentes de shamisen",
     "hitotsu-shamigoma": "Un puente de shamisen",
     "shogi-koma": "Pieza de shōgi",

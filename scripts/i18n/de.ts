@@ -1033,6 +1033,7 @@ export default {
     "kasane-suehiro": "Überlappende Suehiro-Fächer",
     "jigami": "Fächerpapier",
     "jigami-ni-kikyo": "Ballonblume auf Fächerpapier",
+    "kasane-jigami": "Zwei überlappende Fächerpapiere",
     "mitsu-shamigoma": "Drei Shamisen-Stege",
     "hitotsu-shamigoma": "Ein Shamisen-Steg",
     "shogi-koma": "Shōgi-Stein",
