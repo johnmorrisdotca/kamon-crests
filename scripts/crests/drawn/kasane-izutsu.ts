@@ -2,6 +2,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { seg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const rail = (start: number, end: number, inner: number, outer: number, turn: number): Region => {
   const corners: V[] = [[start, inner], [end, inner], [end, outer], [start, outer]];
@@ -22,6 +23,6 @@ export const kasaneIzutsuBuild = (c: Builder): void => {
   for (const turn of [0, 1, 2, 3]) {
     const plank = rail(-19, 73, 21, 57, turn);
     const returnStrip = rail(20, 63, 59, 69, turn);
-    c.fill("well-frame", toPath([plank, returnStrip], { k }));
+    c.fill("well-frame", toPath([plank, returnStrip].map(clockwiseOutline), { k }));
   }
 };

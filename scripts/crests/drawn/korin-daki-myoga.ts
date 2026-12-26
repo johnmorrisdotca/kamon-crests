@@ -3,6 +3,7 @@ import { mirrored, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
 import type { Mark } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { solid } from "./solid-parts.ts";
 
 const scale = (outline: Mark[], opening: Mark[]) => solid(smoothRun(outline), [smoothRun(opening)]);
@@ -49,7 +50,7 @@ export const korinDakiMyogaBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
   for (const pieces of bud) {
-    c.fill("ginger", toPath(pieces, { k: 1 }), "evenodd");
-    c.fill("ginger", toPath(pieces.map((loop) => loop.map(mirrored)), { k: 1 }), "evenodd");
+    c.fill("ginger", toPath(pieces.map(clockwiseOutline), { k: 1 }), "evenodd");
+    c.fill("ginger", toPath(pieces.map((loop) => loop.map(mirrored)).map(clockwiseOutline), { k: 1 }), "evenodd");
   }
 };

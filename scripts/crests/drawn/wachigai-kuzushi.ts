@@ -2,6 +2,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { carve, carveWhere, circleThrough, DEG, disc, inside, mirrored, rotated, shortArc, thickArc, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 export const wachigaiKuzushiBuild = (c: Builder): void => {
   const centre: V = [0, 0];
@@ -28,6 +29,6 @@ export const wachigaiKuzushiBuild = (c: Builder): void => {
   c.guideCircle(C0, inner);
   c.fill("linked-rings", toPath(carve([disc(centre, R)], [disc(centre, inner + 1), ...all]), { k: 1 }), "evenodd");
   for (const turn of [0, 90, 180, 270]) {
-    c.fill("linked-rings", toPath(lens, { k: 1, turn }));
+    c.fill("linked-rings", toPath(lens.map(clockwiseOutline), { k: 1, turn }));
   }
 };
