@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { carve, carveWhere, DEG, disc, inside, rotated, seg, toPath, type Region, type V } from "../../construct/compass.ts";
+import { carve, carveWhere, DEG, disc, inside, seg, toPath, type Region, type V } from "../../construct/compass.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 
 const hexagon = (radius: number): Region => {
