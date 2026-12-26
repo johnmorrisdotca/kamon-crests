@@ -3,6 +3,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { carve, DEG, disc, rotated, thickArc, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { both } from "./heart-tachibana.ts";
 import { bookFeather } from "./takanoha.ts";
 import type { BookFeather } from "./takanoha.ts";
@@ -25,9 +26,10 @@ export const mutsuTakanohaBuild = (c: Builder): void => {
   const root = [19, 25, 31].flatMap((at) =>
     [-1, 1].map((side) => thickArc([-side * 22, at + 55], 60.2, line, (-90 + side * 23.6) * DEG, (-90 + side * 62) * DEG)),
   );
-  const ink = carve([vane], [...cut, ...root, disc([0, 0], hub + line)]);
+  const ink = carve([vane], [...cut, ...root, disc([0, 0], hub + line)]).map(clockwiseOutline);
   for (let i = 0; i < 6; i += 1) {
     c.fill("hawk-feather", toPath(ink.map((loop) => turn(loop, -60 * i)), placing), "evenodd");
   }
-  c.fill("hawk-feather", toPath(carve([disc([0, 0], hub)], [disc([0, 0], 2.5)]), placing), "evenodd");
+  const centre = carve([disc([0, 0], hub)], [disc([0, 0], 2.5)]).map(clockwiseOutline);
+  c.fill("hawk-feather", toPath(centre, placing), "evenodd");
 };
