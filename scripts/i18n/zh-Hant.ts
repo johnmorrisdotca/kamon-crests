@@ -1512,6 +1512,7 @@ export default {
     "fusen-ho": "浮線帆",
     "futatsu-irechigai-game": "交錯而過的兩隻龜",
     "sue-kotoji": "安置的琴柱",
+    "kokumochi-suhama": "黑圓底上的洲濱",
   },
   families: {
     "hagoita": "羽子板",

@@ -36,6 +36,7 @@ All notable changes to this project are written here. The format follows
 - **浮線帆 (`fusen-ho`).** A sail with a pointed arch above it and curved bands to either side. Measured from frame 11 of the 1891 crest book. 帆の上に先のとがった弧を置き、左右に曲がった帯を添えた紋です。1891年の紋帳の11コマの図から寸法を取りました。
 - **二つ入れ違い亀 (`futatsu-irechigai-game`).** Two long-tailed turtles passing each other in a circle. Measured from frame 23 of the 1891 crest book. 蓑毛の長い亀が二匹、円の中ですれ違う紋です。1891年の紋帳の23コマの図から寸法を取りました。
 - **据え琴柱 (`sue-kotoji`).** A broad koto bridge with three curved tips and two openings. Measured from frame 36 of the 1891 crest book. 曲がった先を三つ持ち、二つのすき間がある幅広い琴柱の紋です。1891年の紋帳の36コマの図から寸法を取りました。
+- **石持ち州浜 (`kokumochi-suhama`).** A white sandbar tray of three round lobes on a black disc. Measured from frame 45 of the 1891 crest book. 黒い円の中に三つの丸いふくらみのある州浜を白く抜いた紋です。1891年の紋帳の45コマの図から寸法を取りました。
 
 ### Changed
 

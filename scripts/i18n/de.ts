@@ -1512,6 +1512,7 @@ export default {
     "fusen-ho": "Segel mit Schwebelinien",
     "futatsu-irechigai-game": "Zwei aneinander vorbeischwimmende Schildkröten",
     "sue-kotoji": "Aufgestellter Koto-Steg",
+    "kokumochi-suhama": "Sandbank-Tablett auf schwarzer Scheibe",
   },
   families: {
     "hagoita": "Federballschläger",

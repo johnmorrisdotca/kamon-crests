@@ -1512,6 +1512,7 @@ export default {
     "fusen-ho": "Voile à lignes flottantes",
     "futatsu-irechigai-game": "Deux tortues qui se croisent",
     "sue-kotoji": "Chevalet de koto posé",
+    "kokumochi-suhama": "Plateau en banc de sable sur disque noir",
   },
   families: {
     "hagoita": "Raquette de volant",
