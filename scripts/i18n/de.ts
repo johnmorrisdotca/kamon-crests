@@ -1031,6 +1031,7 @@ export default {
     "maru-ni-jigami": "Fächerpapier im Kreis",
     "mitsu-jigami": "Drei Fächerpapiere",
     "kasane-suehiro": "Überlappende Suehiro-Fächer",
+    "jigami": "Fächerpapier",
     "mitsu-shamigoma": "Drei Shamisen-Stege",
     "hitotsu-shamigoma": "Ein Shamisen-Steg",
     "shogi-koma": "Shōgi-Stein",

@@ -1,5 +1,6 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { maruNiJigamiBuild, mitsuJigamiBuild, sangaiJigamiBuild } from "./drawn/jigami.ts";
+import { jigamiBuild } from "./drawn/jigami-1891.ts";
 import { kasaneSuehiroBuild } from "./drawn/kasane-suehiro.ts";
 import { defineCrest } from "./util.ts";
 
@@ -73,4 +74,21 @@ export const kasaneSuehiro = defineCrest({
     ja: "開いた扇を五枚、中心のまわりに五等分して回し、一枚目を真上に向けます。扇の先は丸くふくらみ、左右の辺は内側へ少しへこみます。どの扇も隣の扇の端に重なり、重なるところに白い線を一本入れます。真ん中は空けておきます。",
   },
   build: kasaneSuehiroBuild,
+});
+
+export const jigami = defineCrest({
+  id: "jigami",
+  name: { en: "Fan paper", ja: "地紙" },
+  reading: "じがみ",
+  romaji: "jigami",
+  frame: "none",
+  motifs: [{ motif: "fan-paper", count: 1, arrangement: "single" }],
+  families: [],
+  source: { ...MEIJI_MONCHO, frame: 37, place: { en: "left page, first row, third column from the right: 地紙", ja: "左頁、一段目、右から三列目「地紙」" }, read: "2026-12-26", measured: true },
+  measured: "In units of 1.6 print pixels: the upper corners 105.3 to either side, its upper edge rising 49.4 above them; the lower corners 48 to either side and 50.3 below the upper ones, its lower edge rising 37.7, so nearly a half circle. The print's right side sits about 1.5 degrees higher; ours is level and even.",
+  construction: {
+    en: "The paper of one folding fan, its broad edge up. The upper edge is a shallow arc, the lower edge nearly a half circle, and the two sides are ruled.",
+    ja: "扇の地紙を一枚、広い辺を上にして置きます。上の辺は浅い弧、下の辺は半円に近い弧で、左右の辺は定規で引きます。",
+  },
+  build: jigamiBuild,
 });

@@ -1031,6 +1031,7 @@ export default {
     "maru-ni-jigami": "Papier d’éventail dans un cercle",
     "mitsu-jigami": "Trois papiers d’éventail",
     "kasane-suehiro": "Éventails suehiro superposés",
+    "jigami": "Papier d’éventail",
     "mitsu-shamigoma": "Trois chevalets de shamisen",
     "hitotsu-shamigoma": "Un chevalet de shamisen",
     "shogi-koma": "Pièce de shogi",

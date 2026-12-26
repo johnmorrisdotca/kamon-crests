@@ -12,6 +12,7 @@ All notable changes to this project are written here. The format follows
 - **糸輪に向こう梔子 (`itowa-ni-muko-kuchinashi`).** One gardenia of six pointed petals, seen from the front, in a thread ring. Measured from frame 32 of the 1891 crest book. 先のとがった六枚の花びらの梔子を正面から描き、糸輪に入れた紋です。1891年の紋帳の32コマの図から寸法を取りました。
 - **八つ星 (`yatsu-boshi`).** Seven equal discs round a larger one. Measured from frame 10 of the 1891 crest book. 大きめの円のまわりに、同じ大きさの円を七つ置いた紋です。1891年の紋帳の10コマの図から寸法を取りました。
 - **重ね末広 (`kasane-suehiro`).** Five open fans turning about the middle, each laid over the one before it. Measured from frame 37 of the 1891 crest book. 開いた扇を五枚、中心のまわりに回して、順に重ねた紋です。1891年の紋帳の37コマの図から寸法を取りました。
+- **地紙 (`jigami`).** The paper of one folding fan, alone. Measured from frame 37 of the 1891 crest book. 扇の地紙を一枚だけ置いた紋です。1891年の紋帳の37コマの図から寸法を取りました。
 
 ### Changed
 

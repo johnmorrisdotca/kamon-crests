@@ -1031,6 +1031,7 @@ export default {
     "maru-ni-jigami": "Papel de abanico en un círculo",
     "mitsu-jigami": "Tres papeles de abanico",
     "kasane-suehiro": "Abanicos suehiro superpuestos",
+    "jigami": "Papel de abanico",
     "mitsu-shamigoma": "Tres puentes de shamisen",
     "hitotsu-shamigoma": "Un puente de shamisen",
     "shogi-koma": "Pieza de shōgi",

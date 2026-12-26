@@ -1031,6 +1031,7 @@ export default {
     "maru-ni-jigami": "圓框內的扇面紙",
     "mitsu-jigami": "三張扇面紙",
     "kasane-suehiro": "重疊末廣扇",
+    "jigami": "扇面紙",
     "mitsu-shamigoma": "三個三味線琴馬",
     "hitotsu-shamigoma": "一個三味線琴馬",
     "shogi-koma": "將棋棋子",
