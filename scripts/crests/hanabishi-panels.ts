@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { itowaNiMitsuWariHanabishiBuild } from "./drawn/itowa-ni-mitsu-wari-hanabishi.ts";
 import { rokkakuMitsuWariHanabishiBuild } from "./drawn/rokkaku-mitsu-wari-hanabishi.ts";
 import { mitsuKenHanabishiKuzushiBuild } from "./drawn/mitsu-ken-hanabishi-kuzushi.ts";
 import { hanabishiTomoeBuild } from "./drawn/hanabishi-tomoe.ts";
@@ -75,4 +76,22 @@ export const rokkakuMitsuWariHanabishi = defineCrest({
     ja: "六角形の角に一つおきに半分の花菱を三つ置きます。それぞれに丸い花心、短い白い筋三本、長い仕切り二本があります。波打つ縁が三方に広がる空きを囲みます。",
   },
   build: rokkakuMitsuWariHanabishiBuild,
+});
+
+export const itowaNiMitsuWariHanabishi = defineCrest({
+  id: "itowa-ni-mitsu-wari-hanabishi",
+  name: { en: "Three-part flower lozenge in a thread ring", ja: "糸輪に三つ割り花菱" },
+  reading: "いとわにみつわりはなびし",
+  romaji: "itowa ni mitsu wari hanabishi",
+  frame: "ring-thread",
+  motifs: [{ motif: "flower-lozenge", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["糸わに三ッわり花ひし"],
+  source: { ...MEIJI_MONCHO, frame: 9, place: { en: "left page, second row, fourth column from the right: 糸わに三ッわり花ひし", ja: "左頁、二段目、右から四列目「糸わに三ッわり花ひし」" }, read: "2026-12-27", measured: true },
+  measured: "With the outer radius set to 96, the printed band is about 7 wide and the three flowers touch it. The package thread ring is 2.4 wide with 3.5 of white inside it. The three tips are 10 to 14 from the middle, set to 12 on the 90-unit flower radius. The shoulders and veins are mirrored and repeated at 120 degrees.",
+  construction: {
+    en: "A thread ring surrounds three inward-facing flower halves. Each has a round heart, two long divisions and three short white veins. The scalloped petals leave a three-way opening.",
+    ja: "糸輪の中に半分の花菱を三つ、内向きに置きます。それぞれに丸い花心、長い仕切り二本、短い白い筋三本があります。波打つ花びらの間に三方に広がる空きが残ります。",
+  },
+  build: itowaNiMitsuWariHanabishiBuild,
 });

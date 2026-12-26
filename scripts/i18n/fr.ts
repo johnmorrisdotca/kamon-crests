@@ -1395,6 +1395,7 @@ export default {
     "futokage-hanabishi": "Losange fleuri en contour épais",
     "mitsu-hanabishi": "Trois losanges fleuris",
     "mitsu-wari-hanabishi": "Losange fleuri divisé en trois",
+    "itowa-ni-mitsu-wari-hanabishi": "Losange fleuri divisé en trois dans un anneau filiforme",
     "rokkaku-mitsu-wari-hanabishi": "Losange fleuri hexagonal divisé en trois",
     "mitsu-ken-hanabishi-kuzushi": "Losanges fleuris stylisés avec trois sabres",
     "hanabishi-tomoe": "Tourbillon de losanges fleuris",

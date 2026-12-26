@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **糸輪に三つ割り花菱 (`itowa-ni-mitsu-wari-hanabishi`).** A thread ring surrounds three inward-facing flower halves. Each has a round heart, two long divisions and three short white veins. The scalloped petals leave a three-way opening. Measured from frame 9 of the 1891 crest book. 糸輪の中に半分の花菱を三つ、内向きに置きます。それぞれに丸い花心、長い仕切り二本、短い白い筋三本があります。波打つ花びらの間に三方に広がる空きが残ります。1891年の紋帳の9コマの図から寸法を取りました。
 - **六角三つ割り花菱 (`rokkaku-mitsu-wari-hanabishi`).** Three flower halves fill alternate corners of a hexagon, each with a round heart, three short white veins and two long divisions. Their scalloped edges surround a three-way opening. Measured from frame 9 of the 1891 crest book. 六角形の角に一つおきに半分の花菱を三つ置きます。それぞれに丸い花心、短い白い筋三本、長い仕切り二本があります。波打つ縁が三方に広がる空きを囲みます。1891年の紋帳の9コマの図から寸法を取りました。
 - **三つ剣花菱崩し (`mitsu-ken-hanabishi-kuzushi`).** Three flower halves face inwards from a round rim. Each has a round heart, a short white line and three lobes. Three sword points reach out to the rim between the flowers. Measured from frame 9 of the 1891 crest book. 丸い縁に半分の花菱を三つ、内向きに並べます。それぞれに丸い花心と短い白線一本、丸い山三つがあります。花の間から剣の先が三つ、縁まで伸びます。1891年の紋帳の9コマの図から寸法を取りました。
 - **花菱巴 (`hanabishi-tomoe`).** Three flower halves curl around an open centre. Each has a round heart on the rim, a curved white mark and three rounded lobes. Measured from frame 9 of the 1891 crest book. 半分の花菱を三つ、中央の空きを囲んで渦を巻くように並べます。それぞれ縁に丸い花心を置き、白い曲線を一本入れ、内側に丸い山を三つ作ります。1891年の紋帳の9コマの図から寸法を取りました。
