@@ -16,19 +16,19 @@ const spar = [
   thickSeg([-25,74],[25,74],7),
 ];
 const mist = [
-  [-84,63],[-90,52],[-90,53],[-80,80],[-75,96],[-72,87],[-75,78],
-  [-79,65],[-75,72],[-79,75],[-77,79],[-84,69],[-72,89],
+  [-84,63],[-90,52],[-90,53],[-80,80],[-75,95],[-72,87],[-75,78],
+  [-79,65],[-75,72],[-79,75],[-77,79],[-84,69],[-72,86],
 ];
 
 export function kasumiNiHoBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0,R);
-  const k = .85;
+  const k = .83;
   const at = [0, 2] as const;
   c.group(()=>{
     c.fill("sail",toPath(carve([cloth],[...seams,mark]),{k,at}),"evenodd");
     c.fill("sail",toPath(carve(spar,[]),{k,at}),"evenodd");
-    const bands = mist.map(([a,b],i)=>thickSeg([a,-11-i*5.6],[b,-9-i*5.6],2.5));
+    const bands = mist.map(([a,b],i)=>thickSeg([a,-11-i*5.6],[b,-11-i*5.6],2.5));
     c.fill("cloud",toPath(bands,{k,at}),"evenodd");
   });
 }

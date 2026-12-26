@@ -1513,6 +1513,7 @@ export default {
     "futatsu-irechigai-game": "Zwei aneinander vorbeischwimmende Schildkröten",
     "sue-kotoji": "Aufgestellter Koto-Steg",
     "kokumochi-suhama": "Sandbank-Tablett auf schwarzer Scheibe",
+    "mitsuwari-tessen": "Dreigeteilte Clematis",
   },
   families: {
     "hagoita": "Federballschläger",

@@ -1513,6 +1513,7 @@ export default {
     "futatsu-irechigai-game": "엇갈려 지나가는 거북 둘",
     "sue-kotoji": "세운 고토 안족",
     "kokumochi-suhama": "검은 원 위의 스하마",
+    "mitsuwari-tessen": "삼등분한 클레마티스",
   },
   families: {
     "hagoita": "하고이타",

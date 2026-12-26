@@ -1513,6 +1513,7 @@ export default {
     "futatsu-irechigai-game": "交错而过的两只龟",
     "sue-kotoji": "安置的琴柱",
     "kokumochi-suhama": "黑圆底上的洲滨",
+    "mitsuwari-tessen": "三分铁线莲",
   },
   families: {
     "hagoita": "羽子板",

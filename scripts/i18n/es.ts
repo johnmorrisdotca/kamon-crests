@@ -1513,6 +1513,7 @@ export default {
     "futatsu-irechigai-game": "Dos tortugas que se cruzan",
     "sue-kotoji": "Puente de koto asentado",
     "kokumochi-suhama": "Bandeja en forma de banco de arena sobre disco negro",
+    "mitsuwari-tessen": "Clemátide dividida en tres",
   },
   families: {
     "hagoita": "Pala de volante",

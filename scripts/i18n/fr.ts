@@ -1513,6 +1513,7 @@ export default {
     "futatsu-irechigai-game": "Deux tortues qui se croisent",
     "sue-kotoji": "Chevalet de koto posé",
     "kokumochi-suhama": "Plateau en banc de sable sur disque noir",
+    "mitsuwari-tessen": "Clématite en trois parties",
   },
   families: {
     "hagoita": "Raquette de volant",
