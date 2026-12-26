@@ -1451,6 +1451,7 @@ export default {
     "yotsume-yui": "Quatre yeux",
     "mitsume": "Trois yeux",
     "hishi-yotsume": "Quatre yeux en losange",
+    "hosowa-ni-hishi-yotsume": "Quatre yeux en losange dans un anneau fin",
     "kake-yotsume": "Quatre yeux emboîtés",
     "kase-yotsume-bishi": "Quatre yeux en losange à cadre croisé",
     "ken-yotsume": "Quatre yeux à épées",

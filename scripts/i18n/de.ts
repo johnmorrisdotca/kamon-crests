@@ -1451,6 +1451,7 @@ export default {
     "yotsume-yui": "Vier Knotenaugen",
     "mitsume": "Drei Knotenaugen",
     "hishi-yotsume": "Vier Knotenaugen in Rautenform",
+    "hosowa-ni-hishi-yotsume": "Vier Knotenaugen in Rautenform im dünnen Ring",
     "kake-yotsume": "Vier ineinandergeschachtelte Knotenaugen",
     "kase-yotsume-bishi": "Vier Rautenaugen mit gekreuztem Rahmen",
     "ken-yotsume": "Vier Knotenaugen mit Schwertern",

@@ -1451,6 +1451,7 @@ export default {
     "yotsume-yui": "四眼",
     "mitsume": "三眼",
     "hishi-yotsume": "菱形四眼",
+    "hosowa-ni-hishi-yotsume": "細圈內的菱形四眼",
     "kake-yotsume": "套疊的四眼",
     "kase-yotsume-bishi": "帶交叉框的四眼菱形",
     "ken-yotsume": "帶劍的四眼",
