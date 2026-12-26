@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **重ね銀杏 (`kasane-icho`).** Three overlapping ginkgo leaves form a circle. Measured from frame 6 of the 1891 crest book. 三枚の銀杏の葉を重ねて円を作る紋です。1891年の紋帳の6コマの図から寸法を取りました。
+
 - **剣銀杏 (`ken-icho`).** Three ginkgo leaves alternate with three swords around a round disc. Measured from frame 6 of the 1891 crest book. 中央の丸のまわりに銀杏の葉と剣を三つずつ交互に並べた紋です。1891年の紋帳の6コマの図から寸法を取りました。
 
 - **蛇の目銀杏 (`janome-icho`).** Three ginkgo leaves turn around a central disc, with a curved gap between each pair. Measured from frame 6 of the 1891 crest book. 中央の丸のまわりに銀杏の葉を三枚巡らせ、葉の間に弧のすき間を残した紋です。1891年の紋帳の6コマの図から寸法を取りました。

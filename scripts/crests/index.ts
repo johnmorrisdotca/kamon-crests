@@ -1047,4 +1047,7 @@ modules.push(janomeIcho);
 import * as kenIcho from "./ken-icho.ts";
 modules.push(kenIcho);
 
+import * as kasaneIcho from "./kasane-icho.ts";
+modules.push(kasaneIcho);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
