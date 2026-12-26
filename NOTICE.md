@@ -1144,6 +1144,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 八つ星 (`yatsu-boshi`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), left page, first row, fourth column from the right (八ツぼし). Read 2026-12-26. / 2026年12月26日に10コマ左頁、一段目、右から四列目「八ツぼし」を確認しました。
 - 重ね末広 (`kasane-suehiro`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), right page, second row, fifth column from the right (かさねすへひろ). Read 2026-12-26. / 2026年12月26日に37コマ右頁、二段目、右から五列目「かさねすへひろ」を確認しました。
 - 地紙 (`jigami`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), left page, first row, third column from the right (地紙). Read 2026-12-26. / 2026年12月26日に37コマ左頁、一段目、右から三列目「地紙」を確認しました。
+- 地紙に桔梗 (`jigami-ni-kikyo`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), left page, first row, fifth column from the right (地紙ニききやう). Read 2026-12-26. / 2026年12月26日に37コマ左頁、一段目、右から五列目「地紙ニききやう」を確認しました。
 
 ## Names, readings and houses
 

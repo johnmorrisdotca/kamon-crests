@@ -1,6 +1,6 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { maruNiJigamiBuild, mitsuJigamiBuild, sangaiJigamiBuild } from "./drawn/jigami.ts";
-import { jigamiBuild } from "./drawn/jigami-1891.ts";
+import { jigamiBuild, jigamiNiKikyoBuild } from "./drawn/jigami-1891.ts";
 import { kasaneSuehiroBuild } from "./drawn/kasane-suehiro.ts";
 import { defineCrest } from "./util.ts";
 
@@ -91,4 +91,22 @@ export const jigami = defineCrest({
     ja: "扇の地紙を一枚、広い辺を上にして置きます。上の辺は浅い弧、下の辺は半円に近い弧で、左右の辺は定規で引きます。",
   },
   build: jigamiBuild,
+});
+
+export const jigamiNiKikyo = defineCrest({
+  id: "jigami-ni-kikyo",
+  name: { en: "Bellflower on fan paper", ja: "地紙に桔梗" },
+  reading: "じがみにききょう",
+  romaji: "jigami ni kikyō",
+  frame: "none",
+  motifs: [{ motif: "fan-paper", count: 1, arrangement: "single" }, { motif: "bellflower", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["地紙ニききやう"],
+  source: { ...MEIJI_MONCHO, frame: 37, place: { en: "left page, first row, fifth column from the right: 地紙ニききやう", ja: "左頁、一段目、右から五列目「地紙ニききやう」" }, read: "2026-12-26", measured: true },
+  measured: "In units of 1.6 print pixels: the paper's upper corners 103.4 to either side, the upper edge rising 51.3 above them, the lower corners 44.8 to either side and 69.5 below, the lower edge rising 29.3. The flower is 34 to 41 from its middle to a petal's tip, 17 to 26 to the notches, and the circle in it 12. Ours has five equal petals, 36.7 and 20.5, stands on the paper's centre line (6 to the left in print) and is level. The dot in the flower is a compass mark and is left out.",
+  construction: {
+    en: "The paper of one folding fan with a bellflower on it in white line. The flower has five pointed petals round a circle, and a short line runs from the circle into each petal.",
+    ja: "扇の地紙を一枚置き、その上に桔梗の花を白い線で描きます。花は、円のまわりに先のとがった花びらが五枚で、円からどの花びらへも短い線を一本入れます。",
+  },
+  build: jigamiNiKikyoBuild,
 });
