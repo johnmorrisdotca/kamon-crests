@@ -1501,6 +1501,7 @@ export default {
     "tachi-tachibana": "Tachibana erguida",
     "midare-botan": "Peonía desordenada",
     "futamata-daikon": "Daikon bifurcado",
+    "ine-ho": "Espigas de arroz",
   },
   families: {
     "hagoita": "Pala de volante",

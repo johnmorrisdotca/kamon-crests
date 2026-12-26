@@ -1501,6 +1501,7 @@ export default {
     "tachi-tachibana": "直立的橘",
     "midare-botan": "凌乱的牡丹",
     "futamata-daikon": "分叉的白萝卜",
+    "ine-ho": "稻穗",
   },
   families: {
     "hagoita": "羽子板",

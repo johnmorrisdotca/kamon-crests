@@ -1,6 +1,7 @@
+import { ineHoBuild } from "./drawn/ine-ho.ts";
 import { chigaiIneBuild } from "./drawn/chigai-ine.ts";
 import { ineNoMaruBuild } from "./traced/ine-no-maru.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
 export const chigaiIne = defineCrest({
@@ -46,4 +47,22 @@ export const ineNoMaru = defineCrest({
     },
   },
   build: ineNoMaruBuild,
+});
+
+export const ineHo = defineCrest({
+  id: "ine-ho",
+  name: { en: "Ears of rice", ja: "稲穂" },
+  reading: "いなほ",
+  romaji: "ine ho",
+  frame: "none",
+  motifs: [{ motif: "rice", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["いあわ"],
+  source: { ...MEIJI_MONCHO, frame: 5, place: { en: "left page, second row, first column from the right: いあわ", ja: "左頁、二段目、右から一列目「いあわ」" }, read: "2026-12-26", measured: true },
+  measured: "At 1.7 pixels a unit, the three ears are about 51, 55 and 59 long. The upright ear has five or six pairs of grains, the side ears about five. The pointed grains and leaves suggest rice. I used the grain of 違い稲, five pairs and a tip on each ear, bending the rows to the three stalks. The lines of the blades are ink, with the blots at their joints left out.",
+  construction: {
+    en: "Three ears of rice grow from a bent stalk. One stands up and two hang out to the sides. Long narrow leaves sweep to the left and arch over the right ear. The stalk ends in a short upturned tip at the lower right.",
+    ja: "曲がった茎に稲の穂を三本つけます。一本は上に立ち、二本は左右に垂れます。細長い葉は左へ広がり、右の穂の上にも弧を描いて伸びます。茎の先は右下で短く上を向きます。",
+  },
+  build: ineHoBuild,
 });

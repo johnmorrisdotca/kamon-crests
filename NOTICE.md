@@ -1156,6 +1156,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 太輪に瓶子 (`futowa-ni-heishi`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), left page, first row, third column from the right (大わニへいし). Read 2026-12-26. / 2026年12月26日に11コマ左頁、一段目、右から三列目「大わニへいし」を確認しました。
 - 一つ瓶子 (`hitotsu-heishi`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), left page, second row, second column from the right (一ツへいし). Read 2026-12-26. / 2026年12月26日に11コマ左頁、二段目、右から二列目「一ツへいし」を確認しました。
 - 三つ割り玉 (`mitsuwari-tama`) was measured from [frame 26](https://dl.ndl.go.jp/pid/780551/1/26), right page, first row, third column from the right (三ツわり玉). Read 2026-12-26. / 2026年12月26日に26コマ右頁、一段目、右から三列目「三ツわり玉」を確認しました。
+- 稲穂 (`ine-ho`) was measured from [frame 5](https://dl.ndl.go.jp/pid/780551/1/5), left page, second row, first column from the right (いあわ). Read 2026-12-26. / 2026年12月26日に5コマ左頁、二段目、右から一列目「いあわ」を確認しました。
 
 ## Names, readings and houses
 

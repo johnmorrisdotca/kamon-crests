@@ -1501,6 +1501,7 @@ export default {
     "tachi-tachibana": "Tachibana dressé",
     "midare-botan": "Pivoine échevelée",
     "futamata-daikon": "Daikon fourchu",
+    "ine-ho": "Épis de riz",
   },
   families: {
     "hagoita": "Raquette de volant",
