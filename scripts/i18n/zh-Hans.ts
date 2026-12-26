@@ -173,6 +173,7 @@ export default {
     "ine-bishi": "稻穗菱形",
     "daki-ine-no-maru": "相抱的稻束围成的圆",
     "ume-bachi": "梅钵",
+    "kokumochi-umebachi": "黑圆底上的梅钵",
     "goyo-ume": "五瓣分区梅花",
     "kage-neji-ume": "阴线扭转的梅花",
     "nioi-muko-ume": "正面香梅",

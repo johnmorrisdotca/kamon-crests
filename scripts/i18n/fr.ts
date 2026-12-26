@@ -173,6 +173,7 @@ export default {
     "ine-bishi": "Losange de riz",
     "daki-ine-no-maru": "Gerbes de riz enlacées en rond",
     "ume-bachi": "Bol de prunier",
+    "kokumochi-umebachi": "Bol de prunier sur disque noir",
     "goyo-ume": "Fleur de prunier à cinq panneaux",
     "kage-neji-ume": "Fleur de prunier torsadée en contour",
     "nioi-muko-ume": "Fleur de prunier parfumée vue de face",

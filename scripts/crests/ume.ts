@@ -2,7 +2,8 @@ import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
 import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { kokumochiUmebachiBuild } from "./drawn/kokumochi-umebachi.ts";
 import { yaeUmeBuild, utenaPlumBuild, nozokiPlumBuild, nejiPlumBuild, yaeMukoUmeBuild, mitsumoriUmeBuild, mitsuYoseUraUmeBuild, kageNejiUmeBuild, chuKageEbiraUmeBuild } from "./drawn/ume.ts";
 import { tsutsumiUmeBuild } from "./traced/tsutsumi-ume.ts";
 import { defineCrest, fam } from "./util.ts";
@@ -656,4 +657,22 @@ export const kozutsumiUme = defineCrest({
   measured: "Frame 25 R2 C3 supplies the four wrapping corners, the directions and stops of the folds, the six unequal flower silhouettes, two buds, and the branch crossings. The crop runs about 316 pixels high from the upper flower to the lower corner. The drawing takes 0.56 crest units per crop pixel, with about four crop pixels left white along the measured folds. The margins beside the organic shapes follow their measured crossings.",
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, second row, third column from the right: かうつゝみむめ", ja: "右頁、二段目、右から三列目「かうつゝみむめ」" }, read: "2026-12-09", vectorised: true },
   build: tsutsumiUmeBuild,
+});
+
+export const kokumochiUmebachi = defineCrest({
+  id: "kokumochi-umebachi",
+  name: { en: "Plum bowl on a black disc", ja: "石持ち梅鉢" },
+  reading: "こくもちうめばち",
+  romaji: "kokumochi umebachi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }, { motif: "black-disc", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["石持むめばち"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "right page, second row, fourth column from the right: 石持むめばち", ja: "右頁、二段目、右から四列目「石持むめばち」" }, read: "2026-12-27", measured: true },
+  measured: "The disc is about 316 pixels across. At radius 96 the five circles have radii of about 25 to 29 and centres 60 to 65 out. They are set to 27 on 63, with the five stems and points evenly spaced. The little dark marks in the petals are compass marks. The larger mark in the middle is kept as a dot.",
+  construction: {
+    en: "A white plum bowl is cut out of a black disc. Five round petals join a small round centre by five narrow spokes. Five short points stand between the spokes, and a black dot marks the centre.",
+    ja: "黒い円から梅鉢を白く抜きます。丸い花びら五枚を細い筋五本で小さな丸い中心につなぎます。筋の間に短いとがった形を五つ置き、中央に黒い点を一つ入れます。",
+  },
+  build: kokumochiUmebachiBuild,
 });

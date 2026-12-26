@@ -173,6 +173,7 @@ export default {
     "ine-bishi": "벼 마름모",
     "daki-ine-no-maru": "감싸 안은 볏단의 원형",
     "ume-bachi": "매화 사발 (우메바치)",
+    "kokumochi-umebachi": "검은 원 위의 우메바치",
     "goyo-ume": "다섯 구획의 매화",
     "kage-neji-ume": "윤곽선만 그린 비틀린 매화",
     "nioi-muko-ume": "정면의 향기 매화",
