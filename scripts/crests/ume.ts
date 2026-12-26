@@ -3,6 +3,7 @@ import { R } from "../construct/geo.ts";
 import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { chuKageHoshiUmebachiBuild } from "./drawn/chu-kage-hoshi-umebachi.ts";
 import { umeNoHanaBuild } from "./drawn/ume-no-hana.ts";
 import { kusariUmebachiBuild } from "./drawn/kusari-umebachi.ts";
 import { uraUmebachiBuild } from "./drawn/ura-umebachi.ts";
@@ -732,4 +733,22 @@ export const umeNoHana = defineCrest({
     ja: "小さな丸い中心のまわりに丸い花びらを五枚並べます。それぞれに先の丸い短い白いしべを一本入れ、花びらを細い白線五本で分けます。",
   },
   build: umeNoHanaBuild,
+});
+
+export const chuKageHoshiUmebachi = defineCrest({
+  id: "chu-kage-hoshi-umebachi",
+  name: { en: "Medium-shadow star plum bowl", ja: "中陰星梅鉢" },
+  reading: "ちゅうかげほしうめばち",
+  romaji: "chū kage hoshi umebachi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["中陰ほしむめばち"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, second row, fourth column from the right: 中陰ほしむめばち", ja: "左頁、二段目、右から四列目「中陰ほしむめばち」" }, read: "2026-12-27", measured: true },
+  measured: "At a reach of 96 the five outer circles have radii of about 32 to 34, their openings 18 to 20, and the middle pair 20 and 10. The five rings are set to 33 and 19 with centres 63 out and 72 degrees apart. The spots in the open centres are read as compass marks.",
+  construction: {
+    en: "Five equal rings surround a smaller ring. The middle of each ring is open, and a narrow white gap separates each from its neighbours.",
+    ja: "同じ大きさの輪五つで、小さな輪を一つ囲みます。どの輪も中を白く抜き、隣り合う輪の間に細い白いすき間を残します。",
+  },
+  build: chuKageHoshiUmebachiBuild,
 });
