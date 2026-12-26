@@ -1,6 +1,6 @@
 // 一つ帆の丸: a single sail curled into a disc. Measured from frame 11 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, disc, thickSeg, toPath } from "../../construct/compass.ts";
+import { carve, reversedRun, disc, thickSeg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import { line } from "./heart-tachibana.ts";
@@ -29,7 +29,7 @@ export function hitotsuHoNoMaruBuild(c: Builder): void {
   c.guideCircle(C0,R);
   c.group(()=>{
     const sail = carve([field],[opening,...seams,thickSeg([-96,24],[41,24],12)]);
-    c.fill("sail",toPath(sail,{k:1}),"evenodd");
-    c.fill("sail",toPath(carve([...rigging,...hatching],[]),{k:1}),"evenodd");
+    c.fill("sail",toPath(sail.map(reversedRun),{k:1}),"evenodd");
+    c.fill("sail",toPath(carve([...rigging,...hatching],[]).map(reversedRun),{k:1}),"evenodd");
   });
 }
