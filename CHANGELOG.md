@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **梅の花 (`ume-no-hana`).** Five rounded petals meet around a small round centre. Each has one short white stamen with a rounded end. Five fine white lines divide the petals. Measured from frame 29 of the 1891 crest book. 小さな丸い中心のまわりに丸い花びらを五枚並べます。それぞれに先の丸い短い白いしべを一本入れ、花びらを細い白線五本で分けます。1891年の紋帳の29コマの図から寸法を取りました。
 - **鎖梅鉢 (`kusari-umebachi`).** Five round rings link in a circle. Each passes over one neighbour and under the other, and all five are threaded through a sixth ring in the middle. Measured from frame 29 of the 1891 crest book. 五つの輪を円形につなぎます。それぞれ片方の隣の輪の上を通り、もう片方の下を通ります。中央の六つ目の輪に五つとも通します。1891年の紋帳の29コマの図から寸法を取りました。
 - **裏梅鉢 (`ura-umebachi`).** Five round petals stand in a circle around an open centre. A narrow gap separates each petal from the next. Measured from frame 29 of the 1891 crest book. 丸い花びら五枚を、中央を空けて円形に並べます。隣り合う花びらの間に細いすき間を残します。1891年の紋帳の29コマの図から寸法を取りました。
 - **石持ち梅鉢 (`kokumochi-umebachi`).** A white plum bowl is cut out of a black disc. Five round petals join a small round centre by five narrow spokes. Five short points stand between the spokes, and a black dot marks the centre. Measured from frame 29 of the 1891 crest book. 黒い円から梅鉢を白く抜きます。丸い花びら五枚を細い筋五本で小さな丸い中心につなぎます。筋の間に短いとがった形を五つ置き、中央に黒い点を一つ入れます。1891年の紋帳の29コマの図から寸法を取りました。

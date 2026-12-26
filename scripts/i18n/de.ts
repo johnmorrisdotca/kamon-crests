@@ -194,6 +194,7 @@ export default {
     "ume-eda-maru": "Pflaumenzweig im Rund",
     "yae-muko-ume": "Gefüllte Pflaumenblüte, frontal",
     "yae-ume": "Gefüllte Pflaumenblüte",
+    "ume-no-hana": "Pflaumenblüte",
     "maru-ni-yae-ume": "Gefüllte Pflaumenblüte im Kreis",
     "chu-kage-ebira-ume": "Köcher-Pflaumenblüte in mittlerer Umrissform",
     "nozoki-umebachi": "Hervorlugende Pflaumenschale",

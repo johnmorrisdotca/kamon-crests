@@ -3,6 +3,7 @@ import { R } from "../construct/geo.ts";
 import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { umeNoHanaBuild } from "./drawn/ume-no-hana.ts";
 import { kusariUmebachiBuild } from "./drawn/kusari-umebachi.ts";
 import { uraUmebachiBuild } from "./drawn/ura-umebachi.ts";
 import { kokumochiUmebachiBuild } from "./drawn/kokumochi-umebachi.ts";
@@ -713,4 +714,22 @@ export const kusariUmebachi = defineCrest({
     ja: "五つの輪を円形につなぎます。それぞれ片方の隣の輪の上を通り、もう片方の下を通ります。中央の六つ目の輪に五つとも通します。",
   },
   build: kusariUmebachiBuild,
+});
+
+export const umeNoHana = defineCrest({
+  id: "ume-no-hana",
+  name: { en: "Plum blossom", ja: "梅の花" },
+  reading: "うめのはな",
+  romaji: "ume no hana",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["むめのはな"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, first row, fifth column from the right: むめのはな", ja: "左頁、一段目、右から五列目「むめのはな」" }, read: "2026-12-27", measured: true },
+  measured: "At a reach of 96, the crowns have radii of about 36 to 40 and the middle disc is about 15 across the radius. The five front petals use the ruled divisions of the 1892 double plum blossom, frame 24. Their crowns are set to radius 41 on 55 to bring the petals up to the heart, with equal 72-degree spacing. The five heavy printed strokes are white and reach 47.",
+  construction: {
+    en: "Five rounded petals meet around a small round centre. Each has one short white stamen with a rounded end. Five fine white lines divide the petals.",
+    ja: "小さな丸い中心のまわりに丸い花びらを五枚並べます。それぞれに先の丸い短い白いしべを一本入れ、花びらを細い白線五本で分けます。",
+  },
+  build: umeNoHanaBuild,
 });

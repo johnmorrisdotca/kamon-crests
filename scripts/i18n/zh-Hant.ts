@@ -194,6 +194,7 @@ export default {
     "ume-eda-maru": "梅枝圍成的圓",
     "yae-muko-ume": "正面重瓣梅花",
     "yae-ume": "重瓣梅花",
+    "ume-no-hana": "梅花",
     "maru-ni-yae-ume": "圓框內的重瓣梅花",
     "chu-kage-ebira-ume": "中陰線的箭囊梅花",
     "nozoki-umebachi": "探頭的梅缽",

@@ -194,6 +194,7 @@ export default {
     "ume-eda-maru": "Rama de ciruelo en círculo",
     "yae-muko-ume": "Flor de ciruelo doble, de frente",
     "yae-ume": "Flor de ciruelo doble",
+    "ume-no-hana": "Flor de ciruelo",
     "maru-ni-yae-ume": "Flor de ciruelo doble en un círculo",
     "chu-kage-ebira-ume": "Flor de ciruelo con aljaba, en contorno medio",
     "nozoki-umebachi": "Cuenco de flor de ciruelo asomado",

@@ -194,6 +194,7 @@ export default {
     "ume-eda-maru": "매화 가지의 원형",
     "yae-muko-ume": "정면에서 본 겹매화",
     "yae-ume": "겹매화",
+    "ume-no-hana": "매화",
     "maru-ni-yae-ume": "원 안의 겹매화",
     "chu-kage-ebira-ume": "중간 윤곽선의 화살통 매화",
     "nozoki-umebachi": "들여다보는 우메바치",

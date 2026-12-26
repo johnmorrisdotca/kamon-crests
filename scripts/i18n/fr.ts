@@ -194,6 +194,7 @@ export default {
     "ume-eda-maru": "Rameau de prunier en rond",
     "yae-muko-ume": "Fleur de prunier double, de face",
     "yae-ume": "Fleur de prunier double",
+    "ume-no-hana": "Fleur de prunier",
     "maru-ni-yae-ume": "Fleur de prunier double dans un cercle",
     "chu-kage-ebira-ume": "Fleur de prunier en carquois, en contour moyen",
     "nozoki-umebachi": "Bol de prunier entrevu",
