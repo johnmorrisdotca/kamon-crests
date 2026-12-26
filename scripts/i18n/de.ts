@@ -5,7 +5,7 @@ export default {
     "jusan-ishi": "Dreizehn Steine",
     "itowa-ni-mutsu-tsumi-ishi": "Sechs gestapelte Steine im Fadenring",
     "yosuji-icho-kuzushi-gion-mamori": "Gion-Amulett mit Ginkgoblättern und vier oberen Adern",
-    "futasuji-tsutsu-mamori": "Gekreuzte Amulettröhren mit zwei Schnüren",
+    "futasuji-tsutsu-mamori": "Zwei gekreuzte Amulettröhren (zwei Schnüre)",
     "fusen-choban": "Durchbrochene Tempelgongplatte",
     "dansen-choban-sukashi": "Fächerförmige Gongplatte mit einer Öffnung",
     "cha-no-mi-bishi": "Raute aus Teefrüchten",

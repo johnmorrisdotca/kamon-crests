@@ -5,7 +5,7 @@ export default {
     "jusan-ishi": "Treize pierres",
     "itowa-ni-mutsu-tsumi-ishi": "Six pierres empilées dans un anneau fin",
     "yosuji-icho-kuzushi-gion-mamori": "Amulette de Gion aux feuilles de ginkgo et quatre nervures supérieures",
-    "futasuji-tsutsu-mamori": "Tubes à amulette croisés avec deux cordons",
+    "futasuji-tsutsu-mamori": "Deux tubes à amulette croisés (deux cordons)",
     "fusen-choban": "Gong plat de temple ajouré",
     "dansen-choban-sukashi": "Gong plat en éventail à une ouverture",
     "cha-no-mi-bishi": "Losange de fruits du théier",

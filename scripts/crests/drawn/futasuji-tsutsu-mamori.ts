@@ -1,4 +1,4 @@
-// 二筋筒守, frame 35 of the 1891 book. The two cords lie along the level cut in the outer ring.
+// 筒守（二筋）, frame 35 of the 1891 book. The two cords lie along the level cut in the outer ring.
 import type { Builder } from "../../construct/builder.ts";
 import { arcTo, carve, DEG, disc, rotated, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
@@ -22,9 +22,11 @@ const end = bead(15, 29, [15, 86], [26, 81.2]);
 export function futasujiTsutsuMamoriBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0, R);
-  const cord = carve([disc([0, 0], R)], [disc([0, 0], 85), thickSeg([-98, 0], [98, 0], 5), thickSeg([-31, 90], [31, 90], 30), thickSeg([-31, -90], [31, -90], 30)]);
+  const cordWidth = 5;
+  const cordOffset = 6;
+  const cord = carve([disc([0, 0], R)], [disc([0, 0], 85), thickSeg([-98, 0], [98, 0], 2 * cordOffset - cordWidth), thickSeg([-31, 90], [31, 90], 30), thickSeg([-31, -90], [31, -90], 30)]);
   const inner = carve([disc([0, 0], 60)], [disc([0, 0], 52), thickSeg([-70, 0], [70, 0], 21)]);
-  const bars = [-6, 6].map((y) => thickSeg([-88, y], [88, y], 5));
+  const bars = [-cordOffset, cordOffset].map((y) => thickSeg([-88, y], [88, y], cordWidth));
   const crosses = [
     solid(scroll, [...lip, ...slip]),
     solid(scroll, [...lip, ...slip, ...tie]),

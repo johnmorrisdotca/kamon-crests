@@ -5,7 +5,7 @@ export default {
     "jusan-ishi": "돌 열셋",
     "itowa-ni-mutsu-tsumi-ishi": "실 고리 안에 쌓은 돌 여섯",
     "yosuji-icho-kuzushi-gion-mamori": "위쪽 잎맥이 네 줄인 은행잎 기온 부적",
-    "futasuji-tsutsu-mamori": "끈 두 줄이 있는 엇갈린 부적 통",
+    "futasuji-tsutsu-mamori": "엇갈린 부적 통 둘 (끈 두 줄)",
     "fusen-choban": "투각 운판",
     "dansen-choban-sukashi": "구멍이 하나인 부채 모양 운판",
     "cha-no-mi-bishi": "찻열매 마름모",

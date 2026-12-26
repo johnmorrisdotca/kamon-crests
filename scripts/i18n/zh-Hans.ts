@@ -5,7 +5,7 @@ export default {
     "jusan-ishi": "十三块石",
     "itowa-ni-mutsu-tsumi-ishi": "细圈内堆叠的六块石",
     "yosuji-icho-kuzushi-gion-mamori": "上方四条叶脉的银杏叶祇园守",
-    "futasuji-tsutsu-mamori": "带两条绳的交叉护符筒",
+    "futasuji-tsutsu-mamori": "交叉的两个护符筒（两条绳）",
     "fusen-choban": "镂空云板",
     "dansen-choban-sukashi": "单孔团扇形云板",
     "cha-no-mi-bishi": "茶果菱形",
