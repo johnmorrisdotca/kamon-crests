@@ -697,6 +697,7 @@ export default {
     "tsuru-mokko": "덩굴 모과",
     "uri-ni-chigai-takanoha": "참외 안의 엇갈린 매의 깃",
     "ken-uri": "검 참외",
+    "ken-uri-nuki": "검 참외(바깥 갈래 없음)",
     "hotta-mokko": "홋타 모과",
     "ura-yamabuki": "뒷면에서 본 황매화",
     "daki-yamabuki": "감싸 안은 황매화",

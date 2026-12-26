@@ -697,6 +697,7 @@ export default {
     "tsuru-mokko": "Fleur de cognassier à vrilles",
     "uri-ni-chigai-takanoha": "Plumes de faucon croisées dans un melon",
     "ken-uri": "Melon à épée",
+    "ken-uri-nuki": "Melon à épées (sans lobes extérieurs)",
     "hotta-mokko": "Fleur de cognassier des Hotta",
     "ura-yamabuki": "Kerria vue de dos",
     "daki-yamabuki": "Kerria enlacée",

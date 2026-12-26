@@ -697,6 +697,7 @@ export default {
     "tsuru-mokko": "帶蔓的木瓜",
     "uri-ni-chigai-takanoha": "瓜中交叉的鷹羽",
     "ken-uri": "帶劍的瓜",
+    "ken-uri-nuki": "帶劍的瓜（無外瓣）",
     "hotta-mokko": "堀田木瓜",
     "ura-yamabuki": "背面棣棠",
     "daki-yamabuki": "抱棣棠",

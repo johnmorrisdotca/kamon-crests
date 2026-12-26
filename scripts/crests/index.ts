@@ -1067,6 +1067,9 @@ modules.push(itsutsuWachigai);
 import * as itowachigaiKanawa from "./itowachigai-kanawa.ts";
 modules.push(itowachigaiKanawa);
 
+import * as kenUriNuki from "./ken-uri-nuki.ts";
+modules.push(kenUriNuki);
+
 import * as wariTachiAoi from "./wari-tachi-aoi.ts";
 modules.push(wariTachiAoi);
 

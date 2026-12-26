@@ -697,6 +697,7 @@ export default {
     "tsuru-mokko": "Flor de membrillo con zarcillos",
     "uri-ni-chigai-takanoha": "Plumas de halcón cruzadas en un melón",
     "ken-uri": "Melón con espada",
+    "ken-uri-nuki": "Melón con espadas (sin lóbulos exteriores)",
     "hotta-mokko": "Flor de membrillo de los Hotta",
     "ura-yamabuki": "Kerria vista por detrás",
     "daki-yamabuki": "Kerria abrazada",

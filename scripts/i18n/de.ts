@@ -697,6 +697,7 @@ export default {
     "tsuru-mokko": "Quittenblüte mit Ranken",
     "uri-ni-chigai-takanoha": "Gekreuzte Habichtsfedern in der Melone",
     "ken-uri": "Melone mit Schwert",
+    "ken-uri-nuki": "Melone mit Schwertern (ohne äußere Lappen)",
     "hotta-mokko": "Hotta-Quittenblüte",
     "ura-yamabuki": "Kerrie von hinten",
     "daki-yamabuki": "Umschlingende Kerria",
