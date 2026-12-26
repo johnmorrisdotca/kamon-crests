@@ -1236,6 +1236,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 太田桔梗 (`ota-kikyo`) was measured from [frame 40](https://dl.ndl.go.jp/pid/780551/1/40), right page, first row, fourth column from the right (太田きゝやう). Read 2026-12-26. / 2026年12月26日に40コマ右頁、一段目、右から四列目「太田きゝやう」を確認しました。
 - 割り立ち葵 (`wari-tachi-aoi`) was measured from [frame 38](https://dl.ndl.go.jp/pid/780551/1/38), right page, second row, third column from the right (わりたちあふひ). Read 2026-12-26. / 2026年12月26日に38コマ右頁、二段目、右から三列目「わりたちあふひ」を確認しました。
 - 剣瓜（外枠なし） (`ken-uri-nuki`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780551/1/32), left page, first row, third column from the right (けん瓜). Read 2026-12-26. / 2026年12月26日に32コマ左頁、一段目、右から三列目「けん瓜」を確認しました。
+- 窠菱 (`ka-bishi`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780551/1/32), left page, first row, fourth column from the right (くわひし). Read 2026-12-26. / 2026年12月26日に32コマ左頁、一段目、右から四列目「くわひし」を確認しました。
 
 ## Names, readings and houses
 

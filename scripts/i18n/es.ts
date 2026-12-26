@@ -683,6 +683,7 @@ export default {
     "mokko-ni-ume-bachi": "Cuenco de flor de ciruelo en un marco lobulado",
     "oda-mokko": "Flor de membrillo de los Oda",
     "ka": "Flor en marco de melón (ka)",
+    "ka-bishi": "Rombo con dos mitades de flor de melón",
     "mitsu-uri": "Tres melones",
     "ryu-no-tsume": "Garras de dragón",
     "maru-ni-neji-mokko": "Flor de membrillo retorcida en un círculo",

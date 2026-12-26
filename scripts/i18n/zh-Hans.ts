@@ -683,6 +683,7 @@ export default {
     "mokko-ni-ume-bachi": "木瓜框内的梅钵",
     "oda-mokko": "织田木瓜",
     "ka": "窠纹",
+    "ka-bishi": "窠菱",
     "mitsu-uri": "三个瓜",
     "ryu-no-tsume": "龙爪",
     "maru-ni-neji-mokko": "圆框内扭转的木瓜",

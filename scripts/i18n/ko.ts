@@ -683,6 +683,7 @@ export default {
     "mokko-ni-ume-bachi": "모과 테두리 안의 우메바치",
     "oda-mokko": "오다 모과",
     "ka": "과(窠)",
+    "ka-bishi": "반쪽 참외꽃 둘로 이룬 마름모",
     "mitsu-uri": "참외 셋",
     "ryu-no-tsume": "용의 발톱",
     "maru-ni-neji-mokko": "원 안의 비틀린 모과",

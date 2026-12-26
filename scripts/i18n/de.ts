@@ -683,6 +683,7 @@ export default {
     "mokko-ni-ume-bachi": "Pflaumenschale im gelappten Rahmen",
     "oda-mokko": "Oda-Quittenblüte",
     "ka": "Blüte im Melonenrahmen (Ka)",
+    "ka-bishi": "Raute mit zwei halben Melonenblüten",
     "mitsu-uri": "Drei Melonen",
     "ryu-no-tsume": "Drachenklauen",
     "maru-ni-neji-mokko": "Gedrehte Quittenblüte im Kreis",

@@ -683,6 +683,7 @@ export default {
     "mokko-ni-ume-bachi": "Bol de prunier dans un cadre lobé",
     "oda-mokko": "Fleur de cognassier des Oda",
     "ka": "Fleur dans un cadre lobé (ka)",
+    "ka-bishi": "Losange à deux demi-fleurs de melon",
     "mitsu-uri": "Trois melons",
     "ryu-no-tsume": "Griffes de dragon",
     "maru-ni-neji-mokko": "Fleur de cognassier en tourbillon dans un cercle",
