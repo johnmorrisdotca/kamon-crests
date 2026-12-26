@@ -95,6 +95,20 @@ All notable changes to this project are written here. The format follows
 - **五葉鉄線（中花） (`goyo-tessen-nakabana`).** Five pointed petals surround a smaller flower with six points. Measured from frame 36 of the 1891 crest book. 先のとがった五枚の花びらで、六つの先を持つ小さな花を囲んだ紋です。1891年の紋帳の36コマの図から寸法を取りました。
 - **一つ槌 (`hitotsu-tsuchi`).** One mallet head with three rings on its left end. Measured from frame 27 of the 1891 crest book. 左の木口に年輪を三つ入れた槌の頭を一つ描いた紋です。1891年の紋帳の27コマの図から寸法を取りました。
 - **蕨木瓜 (`warabi-mokko`).** Four pairs of bracken curls form a quince flower. Measured from frame 16 of the 1891 crest book. 巻いた蕨の先を二つずつ四組にして木瓜の花を作った紋です。1891年の紋帳の16コマの図から寸法を取りました。
+- **鷹の羽団扇（三筋） (`takanoha-uchiwa-misuji`).** A hawk-feather fan with groups of three sloping bars. Measured from frame 30 of the 1891 crest book. 斜めの筋を三本ずつ並べた鷹の羽の団扇です。1891年の紋帳の30コマの図から寸法を取りました。
+- **菊団扇 (`kiku-uchiwa`).** Eleven rounded chrysanthemum petals on a short handle. Measured from frame 30 of the 1891 crest book. 短い柄に丸い菊の花びらを十一枚広げた紋です。1891年の紋帳の30コマの図から寸法を取りました。
+- **束ね竜胆 (`tabane-rindo`).** Three gentians above a bundle of stalks with a flat bottom. Measured from frame 14 of the 1891 crest book. 下端をそろえて束ねた茎の上に竜胆の花を三輪置いた紋です。1891年の紋帳の14コマの図から寸法を取りました。
+- **竜胆車 (`rindo-guruma`).** Five gentian flowers and five pointed leaves around a disc. Measured from frame 14 of the 1891 crest book. 丸い芯を囲んで竜胆の花と葉を五つずつ並べた紋です。1891年の紋帳の14コマの図から寸法を取りました。
+- **稲妻 (`hira-inazuma`).** A square spiral resting on its side. Measured from frame 7 of the 1891 crest book. 一辺を下にして角ばった渦を描いた紋です。1891年の紋帳の7コマの図から寸法を取りました。
+- **剣変り片喰 (`ken-kawari-katabami`).** Three fan-shaped blades alternating with three leaves inside a fine circle. Measured from frame 18 of the 1891 crest book. 細い円の中に扇形の剣と葉を三つずつ交互に並べた紋です。1891年の紋帳の18コマの図から寸法を取りました。
+- **六角組み違い片喰 (`rokkaku-kumichigai-katabami`).** Three interlocking leaves in a hexagon. Measured from frame 18 of the 1891 crest book. 三枚の葉を組み違いに六角形に収めた紋です。1891年の紋帳の18コマの図から寸法を取りました。
+- **太陰片喰 (`futokage-katabami`).** A small white sorrel inside a broad six-lobed outline. Measured from frame 17 of the 1891 crest book. 六つの丸いふくらみを持つ太い縁の中に小さな片喰を置いた紋です。1891年の紋帳の17コマの図から寸法を取りました。
+- **重ね剣片喰 (`kasane-ken-katabami`).** A broad outline around three leaves and three swords. Measured from frame 17 of the 1891 crest book. 三枚の葉と三本の剣を太い縁で囲んだ紋です。1891年の紋帳の17コマの図から寸法を取りました。
+- **剣蔓片喰 (`ken-tsuru-katabami`).** Three curled leaves alternating with broad swords. Measured from frame 17 of the 1891 crest book. 巻いた葉と幅広い剣を三つずつ交互に置いた紋です。1891年の紋帳の17コマの図から寸法を取りました。
+- **三つ剣片喰 (`mitsu-ken-katabami`).** Three inward-facing leaves alternating with three swords. Measured from frame 17 of the 1891 crest book. 内向きの葉と剣を三つずつ交互に置いた紋です。1891年の紋帳の17コマの図から寸法を取りました。
+- **四つ片喰 (`yotsu-katabami`).** Four heart-shaped leaves with narrow openings between them. Measured from frame 17 of the 1891 crest book. 四枚のハート形の葉の間を細く抜いた紋です。1891年の紋帳の17コマの図から寸法を取りました。
+- **中陰片喰 (`chukage-katabami`).** Three white leaves within a broad scalloped border. Measured from frame 17 of the 1891 crest book. 太い波形の縁の中に白い葉を三枚置いた紋です。1891年の紋帳の17コマの図から寸法を取りました。
+- **猪の目片喰 (`inome-katabami`).** Three leaves in a ring, each with a rounded white drop. Measured from frame 17 of the 1891 crest book. 輪の中に三枚の葉を並べ、各葉に先の丸い白いしずくを入れた紋。1891年の紋帳の17コマの図から寸法を取りました。
 
 ### Changed
 

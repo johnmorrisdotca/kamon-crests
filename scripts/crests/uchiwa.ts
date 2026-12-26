@@ -1,7 +1,9 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { kuwanaUchiwaBuild } from "./drawn/kuwana-uchiwa.ts";
 import { teasobiUchiwaBuild, hitotsuKaraUchiwaBuild, hosowaNiNihonUchiwaBuild, mitsuUchiwaBuild, haUchiwaBuild, mitsuKenKaraUchiwaBuild, shuroUchiwaBuild, mitsuKaraUchiwaBuild } from "./drawn/uchiwa.ts";
 import { defineCrest } from "./util.ts";
+import { kikuUchiwaBuild } from "./drawn/kiku-uchiwa.ts";
+import { takanohaUchiwaMisujiBuild } from "./drawn/takanoha-uchiwa-misuji.ts";
 
 export const mitsuUchiwa = defineCrest({
   id: "mitsu-uchiwa",
@@ -164,4 +166,40 @@ export const kuwanaUchiwa = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "left page, second row, fourth column from the right: 桑名うちは", ja: "左頁、二段目、右から四列目「桑名うちは」" }, read: "2026-11-27", measured: true },
   build: kuwanaUchiwaBuild,
   placementBuild: { module: new URL("./drawn/kuwana-uchiwa.ts", import.meta.url), export: "kuwanaUchiwaBuild" },
+});
+
+export const kikuUchiwa = defineCrest({
+  id: "kiku-uchiwa",
+  name: { en: "Chrysanthemum fan", ja: "菊団扇" },
+  reading: "きくうちわ",
+  romaji: "kiku uchiwa",
+  frame: "none",
+  motifs: [{ motif: "round-fan", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: [],
+  source: { ...MEIJI_MONCHO, frame: 30, place: { en: "left page, first row, fifth column from the right: きくうちは", ja: "左頁、一段目、右から五列目「きくうちは」" }, read: "2026-12-26", measured: true },
+  measured: "The print shows a central petal and five pairs of rounded ends. The longest reaches 94 above the centre, the lowest pair ends level with the handle. The petals taper along straight sides and have round ends with radii of 11 to 17. The pairs are mirrored, the two scrolls set alike and the short handle centred.",
+  construction: {
+    en: "Eleven rounded petals spread from a short handle. The middle petal stands upright and five pairs open to either side. Two small scrolls curl into the handle.",
+    ja: "短い柄から先の丸い花びらを十一枚広げます。中央の一枚をまっすぐ立て、両脇に五対を並べます。柄に小さな巻きを二つ入れます。",
+  },
+  build: kikuUchiwaBuild,
+});
+
+export const takanohaUchiwaMisuji = defineCrest({
+  id: "takanoha-uchiwa-misuji",
+  name: { en: "Hawk-feather fan (triple bars)", ja: "鷹の羽団扇（三筋）" },
+  reading: "たかのはうちわ",
+  romaji: "takanoha uchiwa (misuji)",
+  frame: "none",
+  motifs: [{ motif: "round-fan", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: [],
+  source: { ...MEIJI_MONCHO, frame: 30, place: { en: "left page, second row, fourth column from the right: 鷹羽うちは", ja: "左頁、二段目、右から四列目「鷹羽うちは」" }, read: "2026-12-26", measured: true },
+  measured: "The 1891 cell has three parallel lines at each bar on the middle feather, and two edges to the shaft. The 1892 fan (frame 26) has one line per bar. The handle follows that fan with a longer foot. One upright feather and five mirrored pairs have round tips of radii 13 to 18. The three groups on the middle feather are evenly spaced. Each feather leaves 1.8 units of white around its full outline. The lowest shafts run under the next pair, with three bars visible below each shaft.",
+  construction: {
+    en: "Eleven rounded feathers spread from a short handle with two scrolls. Each feather has a white shaft and sloping bars in groups of three. Three groups show on the upright feather.",
+    ja: "二つの巻きのある短い柄から先の丸い羽を十一枚広げます。各羽に白い軸を入れ、斜めの筋を三本ずつ並べます。中央の羽には三組の筋が見えます。",
+  },
+  build: takanohaUchiwaMisujiBuild,
 });

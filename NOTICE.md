@@ -1225,6 +1225,20 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 五葉鉄線（中花） (`goyo-tessen-nakabana`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780551/1/36), left page, second row, fifth column from the right (五ようてつせん). Read 2026-12-26. / 2026年12月26日に36コマ左頁、二段目、右から五列目「五ようてつせん」を確認しました。
 - 一つ槌 (`hitotsu-tsuchi`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, second row, fourth column from the right (一ツつち). Read 2026-12-26. / 2026年12月26日に27コマ左頁、二段目、右から四列目「一ツつち」を確認しました。
 - 蕨木瓜 (`warabi-mokko`) was measured from [frame 16](https://dl.ndl.go.jp/pid/780551/1/16), left page, first row, third column from the right (わらび木瓜). Read 2026-12-26. / 2026年12月26日に16コマ左頁、一段目、右から三列目「わらび木瓜」を確認しました。
+- 鷹の羽団扇（三筋） (`takanoha-uchiwa-misuji`) was measured from [frame 30](https://dl.ndl.go.jp/pid/780551/1/30), left page, second row, fourth column from the right (鷹羽うちは). Read 2026-12-26. / 2026年12月26日に30コマ左頁、二段目、右から四列目「鷹羽うちは」を確認しました。
+- 菊団扇 (`kiku-uchiwa`) was measured from [frame 30](https://dl.ndl.go.jp/pid/780551/1/30), left page, first row, fifth column from the right (きくうちは). Read 2026-12-26. / 2026年12月26日に30コマ左頁、一段目、右から五列目「きくうちは」を確認しました。
+- 束ね竜胆 (`tabane-rindo`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780551/1/14), left page, second row, first column from the right (うづりんどう). Read 2026-12-26. / 2026年12月26日に14コマ左頁、二段目、右から一列目「うづりんどう」を確認しました。
+- 竜胆車 (`rindo-guruma`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780551/1/14), right page, first row, fifth column from the right (りんとうくるま). Read 2026-12-26. / 2026年12月26日に14コマ右頁、一段目、右から五列目「りんとうくるま」を確認しました。
+- 稲妻 (`hira-inazuma`) was measured from [frame 7](https://dl.ndl.go.jp/pid/780551/1/7), right page, first row, fifth column from the right (いなづま). Read 2026-12-26. / 2026年12月26日に7コマ右頁、一段目、右から五列目「いなづま」を確認しました。
+- 剣変り片喰 (`ken-kawari-katabami`) was measured from [frame 18](https://dl.ndl.go.jp/pid/780551/1/18), right page, second row, first column from the right (けんかハりかたばミ). Read 2026-12-26. / 2026年12月26日に18コマ右頁、二段目、右から一列目「けんかハりかたばミ」を確認しました。
+- 六角組み違い片喰 (`rokkaku-kumichigai-katabami`) was measured from [frame 18](https://dl.ndl.go.jp/pid/780551/1/18), right page, first row, first column from the right (六角組違片喰). Read 2026-12-26. / 2026年12月26日に18コマ右頁、一段目、右から一列目「六角組違片喰」を確認しました。
+- 太陰片喰 (`futokage-katabami`) was measured from [frame 17](https://dl.ndl.go.jp/pid/780551/1/17), left page, second row, third column from the right (ふとかげかたばミ). Read 2026-12-26. / 2026年12月26日に17コマ左頁、二段目、右から三列目「ふとかげかたばミ」を確認しました。
+- 重ね剣片喰 (`kasane-ken-katabami`) was measured from [frame 17](https://dl.ndl.go.jp/pid/780551/1/17), left page, second row, second column from the right (かさねツてふ). Read 2026-12-26. / 2026年12月26日に17コマ左頁、二段目、右から二列目「かさねツてふ」を確認しました。
+- 剣蔓片喰 (`ken-tsuru-katabami`) was measured from [frame 17](https://dl.ndl.go.jp/pid/780551/1/17), left page, second row, first column from the right (けんツてふ). Read 2026-12-26. / 2026年12月26日に17コマ左頁、二段目、右から一列目「けんツてふ」を確認しました。
+- 三つ剣片喰 (`mitsu-ken-katabami`) was measured from [frame 17](https://dl.ndl.go.jp/pid/780551/1/17), left page, first row, fourth column from the right (三ツ剣〔?〕かたばミ). Read 2026-12-26. / 2026年12月26日に17コマ左頁、一段目、右から四列目「三ツ剣〔?〕かたばミ」を確認しました。
+- 四つ片喰 (`yotsu-katabami`) was measured from [frame 17](https://dl.ndl.go.jp/pid/780551/1/17), left page, first row, third column from the right (四ツかたばミ). Read 2026-12-26. / 2026年12月26日に17コマ左頁、一段目、右から三列目「四ツかたばミ」を確認しました。
+- 中陰片喰 (`chukage-katabami`) was measured from [frame 17](https://dl.ndl.go.jp/pid/780551/1/17), left page, first row, second column from the right (中かげのかたばミ). Read 2026-12-26. / 2026年12月26日に17コマ左頁、一段目、右から二列目「中かげのかたばミ」を確認しました。
+- 猪の目片喰 (`inome-katabami`) was measured from [frame 17](https://dl.ndl.go.jp/pid/780551/1/17), right page, second row, fifth column from the right (いの目片ばミ). Read 2026-12-26. / 2026年12月26日に17コマ右頁、二段目、右から五列目「いの目片ばミ」を確認しました。
 
 ## Names, readings and houses
 

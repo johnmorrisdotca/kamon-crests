@@ -1,8 +1,10 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { itowaNiYotsuRindoBuild, mitsubaRindoBuild, shippoRindoBuild } from "./drawn/gentian-leaves.ts";
 import { mitsuRindoBuild, mitsuSasaRindoBuild, rikyuRindoBuild } from "./drawn/gentian-sprays.ts";
 import { shochikubaiRindoBuild } from "./drawn/shochikubai-rindo.ts";
 import { defineCrest } from "./util.ts";
+import { rindoGurumaBuild } from "./drawn/rindo-guruma.ts";
+import { tabaneRindoBuild } from "./drawn/tabane-rindo.ts";
 
 export const mitsubaRindo = defineCrest({
   id: "mitsuba-rindo",
@@ -128,4 +130,40 @@ export const rikyuRindo = defineCrest({
   measured: "In the printed cell the design is about 174 pixels in radius and the circle about 115. The large flowers have their hearts about 143 from the middle, and the small ones about 139, some 38 degrees to either side. The three sprays differ in the print and are made equal, and each spray is made the same on both sides. The leaves move by a few pixels for this, and the small flowers, which the print spaces unevenly, by up to about 14. Two things are regularised. The big middle leaves have closed round feet here, while in the print they run into the circle, the lower two narrowing to about 11 pixels there. All three large flowers have a cap, while the print shows one clearly only under the top flower. The side leaves end a little short of the point where they gather, and their veins stop inside the leaf.",
   source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, second row, first column from the right: 利休りんだう", ja: "右頁、二段目、右から一列目「利休りんだう」" }, read: "2026-12-23", measured: true },
   build: rikyuRindoBuild,
+});
+
+export const rindoGuruma = defineCrest({
+  id: "rindo-guruma",
+  name: { en: "Gentian wheel", ja: "竜胆車" },
+  reading: "りんどうぐるま",
+  romaji: "rindō guruma",
+  frame: "none",
+  motifs: [{ motif: "gentian", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: [],
+  source: { ...MEIJI_MONCHO, frame: 14, place: { en: "right page, first row, fifth column from the right: りんとうくるま", ja: "右頁、一段目、右から五列目「りんとうくるま」" }, read: "2026-12-26", measured: true },
+  measured: "The cell shows five flowers and five leaves with a flower at the top and a leaf at the foot. The five pairs repeat every 72 degrees, leaves halfway between flowers. The leaf uses the two circles of the lens leaf (1892, frames 23 and 38), 76 long and 0.34 as wide. The printed midribs are shortened at each end. The hub is 13 in radius and the outer tips reach 96.",
+  construction: {
+    en: "Five flowers on straight stalks alternate with five pointed leaves around a small disc. A white line runs down each leaf. A curved white line and three short veins mark each flower.",
+    ja: "小さな円のまわりに、まっすぐな茎のついた花五輪と先のとがった葉五枚を交互に並べます。各葉に白い筋を一本、各花に白い弧を一本と短い筋を三本入れます。",
+  },
+  build: rindoGurumaBuild,
+});
+
+export const tabaneRindo = defineCrest({
+  id: "tabane-rindo",
+  name: { en: "Gentian with bundled stalks", ja: "束ね竜胆" },
+  reading: "たばねりんどう",
+  romaji: "tabane rindō",
+  frame: "none",
+  motifs: [{ motif: "gentian", count: 3, arrangement: "upright" }, { motif: "bamboo-grass", count: 5, arrangement: "upright" }],
+  families: [],
+  aliases: [],
+  source: { ...MEIJI_MONCHO, frame: 14, place: { en: "left page, second row, first column from the right: うづりんどう", ja: "左頁、二段目、右から一列目「うづりんどう」" }, read: "2026-12-26", measured: true },
+  measured: "The print has a broad central flower, two smaller flowers and a flat-ended bundle with slightly bowed sides. Nine visible divisions give ten stalks. The left outer leaf is clear and the right one is mostly hidden. The two sides are mirrored around the central flower and leaf. The pointed leaves use the lens leaf of frames 23 and 38 of the 1892 book and the side flowers its frame 13 gentian. The smaller flowers sit 53 units to either side of the axis so all five points show. The first kana is uncertain.",
+  construction: {
+    en: "A large gentian sits between two smaller flowers. Five pointed leaves hang below the flowers, with the middle leaf in front. Ten stalks form a bundle with a flat bottom.",
+    ja: "大きな竜胆の花を二輪の小さな花の間に置きます。花の下に先のとがった葉を五枚垂らし、中央の葉を手前に置きます。茎を十本束ね、下端をそろえます。",
+  },
+  build: tabaneRindoBuild,
 });
