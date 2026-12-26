@@ -1,6 +1,7 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { hitotsuTsuchiBuild } from "./drawn/hitotsu-tsuchi.ts";
 import { itowaNiTsuchiBuild } from "./drawn/tsuchi.ts";
 import { tsuchiGurumaBuild } from "./drawn/tsuchi-guruma.ts";
 import { defineCrest } from "./util.ts";
@@ -118,4 +119,22 @@ export const tsuchi = defineCrest({
     ja: "木の槌の頭を、片方の端から見た形です。輪郭は四つの円で、左右に一つずつ、上と下に大きな円を一つずつ使います。五つ目の円で、左の丸い木口と右の胴を分け、間に白い線を入れます。木口には、上に寄せた三つの円で年輪を表します。小さい円が、次に大きい円の上に重なります。胴には、木目を白い山形の線で三段に引きます。上と下の段は左に開き、中の段は右に開き、線の傾きはすべて同じです。頭の上と下には、丸いふくらみを三つ並べ、両端に直線でとがった耳を付けた飾りを置きます。頭との間には白い線を残します。",
   },
   build: tsuchiBuild,
+});
+
+export const hitotsuTsuchi = defineCrest({
+  id: "hitotsu-tsuchi",
+  name: { en: "One mallet", ja: "一つ槌" },
+  reading: "ひとつつち",
+  romaji: "hitotsu tsuchi",
+  frame: "none",
+  motifs: [{ motif: "mallet", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["一ツつち"],
+  source: { ...MEIJI_MONCHO, frame: 27, place: { en: "left page, second row, fourth column from the right: 一ツつち", ja: "左頁、二段目、右から四列目「一ツつち」" }, read: "2026-12-26", measured: true },
+  measured: "The head is about 314 pixels across and 265 high. The face is 121 wide, with three rings nestling against its upper edge. At radius 96 the face extends about 74 from the left and the rings are struck at radii 12, 27 and 40 before scaling to the page. The rings are made round, and clipped by the face. The two projecting pieces are centred with their corners levelled. The side is plain.",
+  construction: {
+    en: "A single mallet head is seen from the side. Its left end is marked off by a curved line, with three rings of wood nested at the top. A short, flat piece projects above the head and another below it.",
+    ja: "槌の頭を一つ、横から見た形です。左の木口を弧で分け、その上に年輪を三つ重ねます。頭の上下に短く平たい部分が一つずつ突き出ます。",
+  },
+  build: hitotsuTsuchiBuild,
 });

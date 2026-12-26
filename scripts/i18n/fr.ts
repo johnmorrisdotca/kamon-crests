@@ -1515,6 +1515,7 @@ export default {
     "kokumochi-suhama": "Plateau en banc de sable sur disque noir",
     "mitsuwari-tessen": "Clématite en trois parties",
     "goyo-tessen-nakabana": "Clématite à cinq pétales avec fleur centrale",
+    "hitotsu-tsuchi": "Un maillet",
   },
   families: {
     "hagoita": "Raquette de volant",

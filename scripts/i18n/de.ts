@@ -1515,6 +1515,7 @@ export default {
     "kokumochi-suhama": "Sandbank-Tablett auf schwarzer Scheibe",
     "mitsuwari-tessen": "Dreigeteilte Clematis",
     "goyo-tessen-nakabana": "Fünfblättrige Clematis mit Blüte in der Mitte",
+    "hitotsu-tsuchi": "Ein Holzhammer",
   },
   families: {
     "hagoita": "Federballschläger",

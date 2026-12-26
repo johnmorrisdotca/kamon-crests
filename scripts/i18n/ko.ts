@@ -1515,6 +1515,7 @@ export default {
     "kokumochi-suhama": "검은 원 위의 스하마",
     "mitsuwari-tessen": "삼등분한 클레마티스",
     "goyo-tessen-nakabana": "가운데 꽃이 있는 다섯 꽃잎의 클레마티스",
+    "hitotsu-tsuchi": "방망이 하나",
   },
   families: {
     "hagoita": "하고이타",

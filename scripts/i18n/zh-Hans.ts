@@ -1515,6 +1515,7 @@ export default {
     "kokumochi-suhama": "黑圆底上的洲滨",
     "mitsuwari-tessen": "三分铁线莲",
     "goyo-tessen-nakabana": "花心有花的五瓣铁线莲",
+    "hitotsu-tsuchi": "一把木槌",
   },
   families: {
     "hagoita": "羽子板",

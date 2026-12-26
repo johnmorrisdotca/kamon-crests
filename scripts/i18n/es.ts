@@ -1515,6 +1515,7 @@ export default {
     "kokumochi-suhama": "Bandeja en forma de banco de arena sobre disco negro",
     "mitsuwari-tessen": "Clemátide dividida en tres",
     "goyo-tessen-nakabana": "Clemátide de cinco pétalos con flor central",
+    "hitotsu-tsuchi": "Un mazo",
   },
   families: {
     "hagoita": "Pala de volante",
