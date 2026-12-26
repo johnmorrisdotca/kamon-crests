@@ -205,6 +205,7 @@ export default {
     "dakiawase-omodaka": "Deux feuilles de sagittaire enlacées",
     "nagato-omodaka": "Sagittaire de Nagato",
     "mitsu-omodaka": "Trois sagittaires",
+    "mitsu-tachi-omodaka-sanmai": "Trois sagittaires dressées (trois feuilles)",
     "mitsu-tachi-omodaka": "Trois sagittaires dressées",
     "ume-nari-omodaka": "Sagittaires en forme de fleur de prunier",
     "wari-omodaka": "Sagittaire divisée",

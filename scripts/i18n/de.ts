@@ -205,6 +205,7 @@ export default {
     "dakiawase-omodaka": "Zwei sich umarmende Pfeilkrautblätter",
     "nagato-omodaka": "Nagato-Pfeilkraut",
     "mitsu-omodaka": "Drei Pfeilkräuter",
+    "mitsu-tachi-omodaka-sanmai": "Drei stehende Pfeilkräuter (drei Blätter)",
     "mitsu-tachi-omodaka": "Drei stehende Pfeilkräuter",
     "ume-nari-omodaka": "Pfeilkraut in Pflaumenblütenform",
     "wari-omodaka": "Geteiltes Pfeilkraut",

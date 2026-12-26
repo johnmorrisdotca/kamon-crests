@@ -205,6 +205,7 @@ export default {
     "dakiawase-omodaka": "서로 감싸 안은 벗풀 한 쌍",
     "nagato-omodaka": "나가토 벗풀",
     "mitsu-omodaka": "벗풀 셋",
+    "mitsu-tachi-omodaka-sanmai": "선 택사 셋 (잎 세 장)",
     "mitsu-tachi-omodaka": "세운 벗풀 셋",
     "ume-nari-omodaka": "매화 모양의 벗풀",
     "wari-omodaka": "갈라진 벗풀",

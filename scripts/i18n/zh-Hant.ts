@@ -205,6 +205,7 @@ export default {
     "dakiawase-omodaka": "相抱的一對澤瀉",
     "nagato-omodaka": "長門澤瀉",
     "mitsu-omodaka": "三片澤瀉",
+    "mitsu-tachi-omodaka-sanmai": "三株直立澤瀉（三片葉）",
     "mitsu-tachi-omodaka": "三片直立的澤瀉",
     "ume-nari-omodaka": "梅花形的澤瀉",
     "wari-omodaka": "分割的澤瀉",
