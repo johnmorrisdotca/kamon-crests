@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **隅切り角に二つ引 (`sumikiri-kaku-ni-futatsu-hiki`).** Two level bars meet the inner edges of a broad square frame with its four corners cut away. The middle gap is wider than either bar. Measured from frame 43 of the 1891 crest book. 四隅を切った太い四角の枠に、横棒を二本渡して両端を枠につなげます。中央の白いすき間は棒の幅より広くなっています。1891年の紋帳の43コマの図から寸法を取りました。
 - **丸に出二つ引 (`maru-ni-de-futatsu-hiki`).** Two equal bars run through a ring. Their four square ends project beyond the curved sides, with a white band between the bars. Measured from frame 43 of the 1891 crest book. 同じ幅の横棒を二本、輪を通して渡します。四つの端は角を立てて輪の左右に突き出し、棒の間に白い帯を残します。1891年の紋帳の43コマの図から寸法を取りました。
 - **細輪に三つ引 (`hosowa-ni-mitsu-hiki`).** Three broad horizontal bars meet a thin ring at both ends. Two narrow white bands separate the bars. Measured from frame 43 of the 1891 crest book. 細い輪に太い横棒を三本渡し、両端を輪につなげます。棒の間には細い白い帯を二本残します。1891年の紋帳の43コマの図から寸法を取りました。
 - **新田中黒 (`nitta-nakaguro`).** One broad black bar crosses the middle of a thin ring. Its curved ends stop just short of the ring. Measured from frame 43 of the 1891 crest book. 細い輪の中央に太い黒の横棒を一本置きます。棒の両端は弧を描き、輪の手前で止まります。1891年の紋帳の43コマの図から寸法を取りました。

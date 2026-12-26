@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "sumikiri-kaku-ni-futatsu-hiki": "切角方框内的两道水平横条",
     "maru-ni-de-futatsu-hiki": "伸出圆环的两道横条",
     "hosowa-ni-mitsu-hiki": "细圆框内的三道横条",
     "nitta-nakaguro": "新田中央黑带",

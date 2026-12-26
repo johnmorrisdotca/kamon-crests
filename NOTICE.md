@@ -1101,6 +1101,7 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 (明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
 used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
+- 隅切り角に二つ引 (`sumikiri-kaku-ni-futatsu-hiki`) was measured from [frame 43](https://dl.ndl.go.jp/pid/780551/1/43), right page, second row, fourth column from the right (角切二ツ引). Read 2026-12-26. / 2026年12月26日に43コマ右頁、二段目、右から四列目「角切二ツ引」を確認しました。
 - 丸に出二つ引 (`maru-ni-de-futatsu-hiki`) was measured from [frame 43](https://dl.ndl.go.jp/pid/780551/1/43), right page, second row, third column from the right (丸ニ出二ツ引). Read 2026-12-26. / 2026年12月26日に43コマ右頁、二段目、右から三列目「丸ニ出二ツ引」を確認しました。
 - 細輪に三つ引 (`hosowa-ni-mitsu-hiki`) was measured from [frame 43](https://dl.ndl.go.jp/pid/780551/1/43), right page, first row, fourth column from the right (細わ三ツ引). Read 2026-12-26. / 2026年12月26日に43コマ右頁、一段目、右から四列目「細わ三ツ引」を確認しました。
 - 新田中黒 (`nitta-nakaguro`) was measured from [frame 43](https://dl.ndl.go.jp/pid/780551/1/43), right page, first row, third column from the right (新田中黒). Read 2026-12-26. / 2026年12月26日に43コマ右頁、一段目、右から三列目「新田中黒」を確認しました。
