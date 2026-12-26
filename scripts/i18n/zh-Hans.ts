@@ -1460,6 +1460,7 @@ export default {
     "tsunagi-yotsume": "相连的四眼",
     "yoko-yotsume": "横置的四眼",
     "yotsume-kuzushi": "变形的四眼",
+    "kuruma-yotsume-kuzushi": "变形四眼轮",
     "itsutsume": "五眼",
     "maru-ni-mutsume": "圆框内的六眼",
     "kokonotsume": "九眼",

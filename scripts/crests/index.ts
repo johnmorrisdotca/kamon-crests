@@ -1070,4 +1070,7 @@ modules.push(itowachigaiKanawa);
 import * as hosowaNiHishiYotsume from "./hosowa-ni-hishi-yotsume.ts";
 modules.push(hosowaNiHishiYotsume);
 
+import * as kurumaYotsumeKuzushi from "./kuruma-yotsume-kuzushi.ts";
+modules.push(kurumaYotsumeKuzushi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

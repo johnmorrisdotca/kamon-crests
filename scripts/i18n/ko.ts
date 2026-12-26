@@ -1460,6 +1460,7 @@ export default {
     "tsunagi-yotsume": "이어진 네 눈",
     "yoko-yotsume": "가로 네 눈",
     "yotsume-kuzushi": "흐트러진 네 눈",
+    "kuruma-yotsume-kuzushi": "흐트러진 네 눈의 바퀴",
     "itsutsume": "다섯 눈",
     "maru-ni-mutsume": "원 안의 여섯 눈",
     "kokonotsume": "아홉 눈",

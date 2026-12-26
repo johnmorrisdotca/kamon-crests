@@ -1460,6 +1460,7 @@ export default {
     "tsunagi-yotsume": "Vier verbundene Knotenaugen",
     "yoko-yotsume": "Vier liegende Knotenaugen",
     "yotsume-kuzushi": "Vier aufgelöste Knotenaugen",
+    "kuruma-yotsume-kuzushi": "Rad aus vier aufgelösten Knotenaugen",
     "itsutsume": "Fünf Knotenaugen",
     "maru-ni-mutsume": "Sechs Knotenaugen im Kreis",
     "kokonotsume": "Neun Knotenaugen",

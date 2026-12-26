@@ -1460,6 +1460,7 @@ export default {
     "tsunagi-yotsume": "Quatre yeux reliés",
     "yoko-yotsume": "Quatre yeux couchés",
     "yotsume-kuzushi": "Quatre yeux défaits",
+    "kuruma-yotsume-kuzushi": "Roue de quatre yeux défaits",
     "itsutsume": "Cinq yeux",
     "maru-ni-mutsume": "Six yeux dans un cercle",
     "kokonotsume": "Neuf yeux",

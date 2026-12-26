@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **車四つ目崩し (`kuruma-yotsume-kuzushi`).** Four upright squares alternate with four tilted squares, each showing part of a white eye. Measured from frame 24 of the 1891 crest book. 縦横の正方形と斜めの正方形を四つずつ交互に重ね、白い目の一部を見せた紋です。1891年の紋帳の24コマの図から寸法を取りました。
+
 - **細輪に菱四つ目 (`hosowa-ni-hishi-yotsume`).** Four wide lozenges with small white eyes sit inside a thin ring. Measured from frame 23 of the 1891 crest book. 細輪の中に小さな白い目を持つ横長の菱を四つ置いた紋です。1891年の紋帳の23コマの図から寸法を取りました。
 
 - **菫 (`sumire`).** One violet of five round petals, with a small toothed leaf on each side, a tall leaf under it and two broad leaves. Measured from frame 44 of the 1891 crest book. 五つの丸い花びらの菫を一輪描き、両脇に先の分かれた小さな葉、下にまっすぐな葉と幅の広い二枚の葉を添えた紋です。1891年の紋帳の44コマの図から寸法を取りました。
