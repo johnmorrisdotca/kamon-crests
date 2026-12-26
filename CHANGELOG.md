@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **新田中黒 (`nitta-nakaguro`).** One broad black bar crosses the middle of a thin ring. Its curved ends stop just short of the ring. Measured from frame 43 of the 1891 crest book. 細い輪の中央に太い黒の横棒を一本置きます。棒の両端は弧を描き、輪の手前で止まります。1891年の紋帳の43コマの図から寸法を取りました。
 - **菫 (`sumire`).** One violet of five round petals, with a small toothed leaf on each side, a tall leaf under it and two broad leaves. Measured from frame 44 of the 1891 crest book. 五つの丸い花びらの菫を一輪描き、両脇に先の分かれた小さな葉、下にまっすぐな葉と幅の広い二枚の葉を添えた紋です。1891年の紋帳の44コマの図から寸法を取りました。- **三本傘 (`sanbon-gasa`).** One open umbrella stands over two closed ones, whose sticks cross behind its handle. Measured from frame 18 of the 1891 crest book. 開いた傘を一本立て、その下に閉じた傘を二本、柄を交差させて置いた紋です。1891年の紋帳の18コマの図から寸法を取りました。
 - **糸輪に向こう梔子 (`itowa-ni-muko-kuchinashi`).** One gardenia of six pointed petals, seen from the front, in a thread ring. Measured from frame 32 of the 1891 crest book. 先のとがった六枚の花びらの梔子を正面から描き、糸輪に入れた紋です。1891年の紋帳の32コマの図から寸法を取りました。
 - **八つ星 (`yatsu-boshi`).** Seven equal discs round a larger one. Measured from frame 10 of the 1891 crest book. 大きめの円のまわりに、同じ大きさの円を七つ置いた紋です。1891年の紋帳の10コマの図から寸法を取りました。

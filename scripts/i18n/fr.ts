@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "nitta-nakaguro": "Barre noire centrale des Nitta",
     "hiryudate-kabuto": "Casque à dragon volant",
     "goheidate-kabuto": "Casque à bâton rituel gohei",
     "kashidate-kabuto": "Casque à feuilles de chêne",
