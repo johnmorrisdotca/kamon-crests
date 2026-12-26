@@ -1510,6 +1510,7 @@ export default {
     "mitsu-ho-no-maru": "三帆圆形",
     "kasumi-ni-ho": "霞上的帆",
     "fusen-ho": "浮线帆",
+    "futatsu-irechigai-game": "交错而过的两只龟",
   },
   families: {
     "hagoita": "羽子板",

@@ -1510,6 +1510,7 @@ export default {
     "mitsu-ho-no-maru": "Drei Segel im Rund",
     "kasumi-ni-ho": "Segel über dem Dunst",
     "fusen-ho": "Segel mit Schwebelinien",
+    "futatsu-irechigai-game": "Zwei aneinander vorbeischwimmende Schildkröten",
   },
   families: {
     "hagoita": "Federballschläger",

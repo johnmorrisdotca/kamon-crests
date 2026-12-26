@@ -1510,6 +1510,7 @@ export default {
     "mitsu-ho-no-maru": "Trois voiles en rond",
     "kasumi-ni-ho": "Voile au-dessus de la brume",
     "fusen-ho": "Voile à lignes flottantes",
+    "futatsu-irechigai-game": "Deux tortues qui se croisent",
   },
   families: {
     "hagoita": "Raquette de volant",

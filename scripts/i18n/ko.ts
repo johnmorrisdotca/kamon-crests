@@ -1510,6 +1510,7 @@ export default {
     "mitsu-ho-no-maru": "돛 셋의 원형",
     "kasumi-ni-ho": "안개 위의 돛",
     "fusen-ho": "뜬무늬 돛",
+    "futatsu-irechigai-game": "엇갈려 지나가는 거북 둘",
   },
   families: {
     "hagoita": "하고이타",

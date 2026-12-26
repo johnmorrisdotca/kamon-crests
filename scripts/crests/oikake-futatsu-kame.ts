@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { futatsuIrechigaiGameBuild } from "./drawn/futatsu-irechigai-game.ts";
 import { oikakeFutatsuKameBuild } from "./drawn/oikake-futatsu-kame.ts";
 import { defineCrest } from "./util.ts";
 
@@ -18,4 +19,22 @@ export const oikakeFutatsuKame = defineCrest({
     ja: "蓑毛を円で描き、大きな円三つが重なるところを白く抜きます。上に先のとがったアーチ形の開きができます。毛の筋は、それぞれの円が輪と交わる二点を通る円で引きます。左に、尾を上げた小さな亀を置きます。右に大きな亀を置き、甲の先を輪の下に合わせ、頭と、両肩につめのある足を描きます。",
   },
   build: oikakeFutatsuKameBuild,
+});
+
+export const futatsuIrechigaiGame = defineCrest({
+  id: "futatsu-irechigai-game",
+  name: { en: "Two turtles passing each other", ja: "二つ入れ違い亀" },
+  reading: "ふたついれちがいがめ",
+  romaji: "futatsu irechigai game",
+  frame: "none",
+  motifs: [{ motif: "turtle", count: 2, arrangement: "radial" }],
+  families: [],
+  aliases: ["二ツ入ちがひ亀"],
+  source: { ...MEIJI_MONCHO, frame: 23, place: { en: "right page, first row, third column from the right: 二ツ入ちがひ亀", ja: "右頁、一段目、右から三列目「二ツ入ちがひ亀」" }, read: "2026-12-26", measured: true },
+  measured: "The disc is about 320 pixels across. The two heads are about 54 to 70 pixels across and the shells run out to the rim. The upper turtle is the model for both, turned half a turn for the second. The lower head in print has a longer muzzle. The plates use the hexagon of the round turtle shell, with the irregular partial plates at the rim cut off by the circle. The dense hatching of the hair is made into six clear sweeps on each side.",
+  construction: {
+    en: "Two turtles pass each other inside a circle. The upper one faces left and the lower one faces right. Each shows a claw and a shell of hexagonal plates, with long hair sweeping past the other’s shell. A curved white space runs between them.",
+    ja: "円の中で亀が二匹、すれ違います。上の亀は左を、下の亀は右を向きます。どちらにも爪のある足が一つと六角形の甲板を並べた甲が見え、長い蓑毛がもう一匹の甲のそばを通ります。二匹の間には曲がった白いすき間を残します。",
+  },
+  build: futatsuIrechigaiGameBuild,
 });

@@ -1510,6 +1510,7 @@ export default {
     "mitsu-ho-no-maru": "Tres velas en círculo",
     "kasumi-ni-ho": "Vela sobre la bruma",
     "fusen-ho": "Vela con líneas flotantes",
+    "futatsu-irechigai-game": "Dos tortugas que se cruzan",
   },
   families: {
     "hagoita": "Pala de volante",

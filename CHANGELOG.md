@@ -34,6 +34,7 @@ All notable changes to this project are written here. The format follows
 - **三つ帆の丸 (`mitsu-ho-no-maru`).** Three sails with their yards meeting at the centre. Measured from frame 11 of the 1891 crest book. 三枚の帆の帆桁を中心で合わせた紋です。1891年の紋帳の11コマの図から寸法を取りました。
 - **霞に帆 (`kasumi-ni-ho`).** A sail with a round mark above thirteen lines of mist. Measured from frame 11 of the 1891 crest book. 丸い印のある帆を十三本の霞の筋の上に立てた紋です。1891年の紋帳の11コマの図から寸法を取りました。
 - **浮線帆 (`fusen-ho`).** A sail with a pointed arch above it and curved bands to either side. Measured from frame 11 of the 1891 crest book. 帆の上に先のとがった弧を置き、左右に曲がった帯を添えた紋です。1891年の紋帳の11コマの図から寸法を取りました。
+- **二つ入れ違い亀 (`futatsu-irechigai-game`).** Two long-tailed turtles passing each other in a circle. Measured from frame 23 of the 1891 crest book. 蓑毛の長い亀が二匹、円の中ですれ違う紋です。1891年の紋帳の23コマの図から寸法を取りました。
 
 ### Changed
 
