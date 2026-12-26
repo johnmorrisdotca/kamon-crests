@@ -92,6 +92,7 @@ All notable changes to this project are written here. The format follows
 - **三つ寄せ沢瀉 (`mitsu-yose-omodaka`).** Three broad leaves meet at the middle. Each has three white veins and a round joint. Two curved stalks show behind each leaf and a small flower lies in each gap. Measured from frame 15 of the 1891 crest book. 幅広い沢瀉の葉を三枚、中心に寄せます。葉には白い葉脈を三本と丸い節を一つずつ入れます。葉の後ろに曲がった茎が二本ずつのぞき、葉の間に小さな花が一つずつあります。1891年の紋帳の15コマの図から寸法を取りました。
 - **裏桜 (`ura-zakura`).** A cherry blossom seen from behind. Five petals with notched tips surround a five-pointed calyx. A short stalk bends down to the right. Measured from frame 38 of the 1891 crest book. 桜の花を裏から見た形です。先に切れ込みのある花びら五枚が、五つの先を持つがくを囲みます。短い茎が右下へ曲がります。1891年の紋帳の38コマの図から寸法を取りました。
 - **亀井笹（竹の幹） (`kamei-zasa-take`).** Two sparrows face each other from short branches on a thick bamboo cane. A white shoot with five pairs of leaves runs down the front. Five leaves hang above it and four more spread from each side of the ring. Measured from frame 39 of the 1891 crest book. 太い竹の幹から出た短い枝に雀が一羽ずつ止まり、向かい合います。幹の正面に五対の葉を持つ白い小枝を入れます。上から葉を五枚垂らし、輪の左右から四枚ずつ広げます。1891年の紋帳の39コマの図から寸法を取りました。
+- **五つ橘 (`itsutsu-tachibana`).** Five tachibana fruits stand on short stems around a round centre. Three pointed leaves show behind each fruit and one long leaf fills each space between fruits. Measured from frame 24 of the 1891 crest book. 丸い中心から短い茎を五本伸ばし、橘の実を一つずつ置きます。実の後ろから先のとがった葉が三枚ずつのぞき、実と実の間に長い葉を一枚ずつ入れます。1891年の紋帳の24コマの図から寸法を取りました。
 
 ### Changed
 

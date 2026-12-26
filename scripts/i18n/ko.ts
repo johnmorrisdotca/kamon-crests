@@ -492,6 +492,7 @@ export default {
     "tachibana-kuzushi": "변형한 다치바나",
     "ura-tachibana": "뒷면에서 본 다치바나",
     "yae-muko-tachibana": "정면에서 본 겹다치바나",
+    "itsutsu-tachibana": "귤나무 열매 다섯",
     "mitsu-tachibana-kuzushi": "변형한 다치바나 셋",
     "rokkaku-tachibana": "육각 다치바나",
     "maru-ni-tachibana": "원 안의 다치바나 귤",

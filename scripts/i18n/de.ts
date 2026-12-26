@@ -492,6 +492,7 @@ export default {
     "tachibana-kuzushi": "Stilisierter Tachibana-Zitrus",
     "ura-tachibana": "Tachibana von hinten",
     "yae-muko-tachibana": "Gefüllte Tachibana, frontal",
+    "itsutsu-tachibana": "Fünf Tachibanas",
     "mitsu-tachibana-kuzushi": "Drei stilisierte Tachibanas",
     "rokkaku-tachibana": "Sechseckige Tachibana",
     "maru-ni-tachibana": "Tachibana-Zitrus im Kreis",
