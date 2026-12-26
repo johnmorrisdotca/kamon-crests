@@ -999,4 +999,7 @@ modules.push(nittaNakaguro);
 import * as hosowaNiMitsuHiki from "./hosowa-ni-mitsu-hiki.ts";
 modules.push(hosowaNiMitsuHiki);
 
+import * as maruNiDeFutatsuHiki from "./maru-ni-de-futatsu-hiki.ts";
+modules.push(maruNiDeFutatsuHiki);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

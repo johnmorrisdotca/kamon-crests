@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "maru-ni-de-futatsu-hiki": "Dos barras que sobresalen de un anillo",
     "hosowa-ni-mitsu-hiki": "Tres barras en un aro fino",
     "nitta-nakaguro": "Barra negra central de los Nitta",
     "hiryudate-kabuto": "Casco con dragón volador",

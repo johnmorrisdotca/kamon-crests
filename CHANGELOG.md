@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **丸に出二つ引 (`maru-ni-de-futatsu-hiki`).** Two equal bars run through a ring. Their four square ends project beyond the curved sides, with a white band between the bars. Measured from frame 43 of the 1891 crest book. 同じ幅の横棒を二本、輪を通して渡します。四つの端は角を立てて輪の左右に突き出し、棒の間に白い帯を残します。1891年の紋帳の43コマの図から寸法を取りました。
 - **細輪に三つ引 (`hosowa-ni-mitsu-hiki`).** Three broad horizontal bars meet a thin ring at both ends. Two narrow white bands separate the bars. Measured from frame 43 of the 1891 crest book. 細い輪に太い横棒を三本渡し、両端を輪につなげます。棒の間には細い白い帯を二本残します。1891年の紋帳の43コマの図から寸法を取りました。
 - **新田中黒 (`nitta-nakaguro`).** One broad black bar crosses the middle of a thin ring. Its curved ends stop just short of the ring. Measured from frame 43 of the 1891 crest book. 細い輪の中央に太い黒の横棒を一本置きます。棒の両端は弧を描き、輪の手前で止まります。1891年の紋帳の43コマの図から寸法を取りました。
 - **菫 (`sumire`).** One violet of five round petals, with a small toothed leaf on each side, a tall leaf under it and two broad leaves. Measured from frame 44 of the 1891 crest book. 五つの丸い花びらの菫を一輪描き、両脇に先の分かれた小さな葉、下にまっすぐな葉と幅の広い二枚の葉を添えた紋です。1891年の紋帳の44コマの図から寸法を取りました。- **三本傘 (`sanbon-gasa`).** One open umbrella stands over two closed ones, whose sticks cross behind its handle. Measured from frame 18 of the 1891 crest book. 開いた傘を一本立て、その下に閉じた傘を二本、柄を交差させて置いた紋です。1891年の紋帳の18コマの図から寸法を取りました。
