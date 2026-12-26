@@ -967,6 +967,7 @@ export default {
     "mitsu-narabi-kanawa": "나란한 쇠고리 셋",
     "chigai-kanawa": "엇갈린 쇠고리",
     "itowa-ni-chigai-kanawa": "실 고리 안의 엇갈린 쇠고리",
+    "maru-ni-wari-kanawa": "원 안의 갈라진 쇠고리",
     "hansho": "화재 경보용 종",
     "hoshi-kabuto": "별 모양 징이 박힌 투구",
     "torikabuto": "새 투구 (궁중 춤 모자)",

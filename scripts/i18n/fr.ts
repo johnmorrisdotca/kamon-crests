@@ -967,6 +967,7 @@ export default {
     "mitsu-narabi-kanawa": "Trois anneaux métalliques alignés",
     "chigai-kanawa": "Anneaux métalliques croisés",
     "itowa-ni-chigai-kanawa": "Anneaux métalliques croisés dans un anneau fin",
+    "maru-ni-wari-kanawa": "Anneaux métalliques coupés dans un cercle",
     "hansho": "Cloche d’alarme",
     "hoshi-kabuto": "Casque à rivets étoilés",
     "torikabuto": "Casque d’oiseau (danse de cour)",

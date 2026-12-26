@@ -967,6 +967,7 @@ export default {
     "mitsu-narabi-kanawa": "Drei Metallringe in einer Reihe",
     "chigai-kanawa": "Gekreuzte Metallringe",
     "itowa-ni-chigai-kanawa": "Gekreuzte Metallringe im Fadenring",
+    "maru-ni-wari-kanawa": "Geteilte Metallringe im Kreis",
     "hansho": "Feuerglocke",
     "hoshi-kabuto": "Helm mit Sternnieten",
     "torikabuto": "Vogelhelm (Hoftanz)",

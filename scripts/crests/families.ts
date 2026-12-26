@@ -235,6 +235,7 @@ const FAMILY_OF: Record<string, string> = {
   "mitsu-narabi-kanawa": "kanawa",
   "chigai-kanawa": "kanawa",
   "itowa-ni-chigai-kanawa": "kanawa",
+  "maru-ni-wari-kanawa": "kanawa",
   "yotsume-i": "izutsu",
   "kara-izutsu": "izutsu",
   "wachigai-i": "izutsu",

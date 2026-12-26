@@ -967,6 +967,7 @@ export default {
     "mitsu-narabi-kanawa": "並排的三個金屬環",
     "chigai-kanawa": "交叉的金屬環",
     "itowa-ni-chigai-kanawa": "極細圈內交叉的金屬環",
+    "maru-ni-wari-kanawa": "圓框內的半剖金屬環",
     "hansho": "火警鐘",
     "hoshi-kabuto": "星釘頭盔",
     "torikabuto": "鳥兜（舞樂冠）",
