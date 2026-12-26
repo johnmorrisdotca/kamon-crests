@@ -534,6 +534,7 @@ export default {
     "korin-tsuta": "Hiedra de Kōrin",
     "kuzushi-tsuta": "Hiedra estilizada",
     "oni-tsuta": "Hiedra dentada",
+    "chukage-oni-tsuta": "Hiedra dentada en contorno medio",
     "owari-tsuta": "Hiedra dividida grande",
     "tsuta-bishi": "Rombo de hiedra",
     "mitsu-tsuru-tsuta": "Tres hojas de hiedra rodeadas de zarcillos",

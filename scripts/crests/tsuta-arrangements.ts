@@ -1,3 +1,4 @@
+import { chukageOniTsutaBuild } from "./drawn/chukage-oni-tsuta.ts";
 import { chuwaNiOniTsutaBuild } from "./drawn/tsuta-arrangements.ts";
 import { oniTsutaBuild } from "./drawn/oni-tsuta.ts";
 import { chukageTsutaBuild } from "./drawn/chukage-tsuta.ts";
@@ -7,7 +8,7 @@ import { mitsuTsuruTsutaBuild } from "./drawn/mitsu-tsuru-tsuta.ts";
 import { chuMitsuTsuruTsutaBuild } from "./drawn/chu-mitsu-tsuru-tsuta.ts";
 import { DEG } from "../construct/compass.ts";
 import type { V } from "../construct/compass.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
 export const oniTsuta = defineCrest({
@@ -195,4 +196,22 @@ export const chuwaNiOniTsuta = defineCrest({
   build(c) {
     chuwaNiOniTsutaBuild(c, c.ring("ring-medium"));
   },
+});
+
+export const chukageOniTsuta = defineCrest({
+  id: "chukage-oni-tsuta",
+  name: { en: "Mid-shadow demon ivy", ja: "中陰鬼蔦" },
+  reading: "ちゅうかげおにつた",
+  romaji: "chūkage oni tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["中陰おにつた"],
+  source: { ...MEIJI_MONCHO, frame: 27, place: { en: "right page, first row, fourth column from the right: 中陰おにつた", ja: "右頁、一段目、右から四列目「中陰おにつた」" }, read: "2026-12-26", measured: true },
+  measured: "The leaf spans about 326 print pixels. At 184 across the joint is about 17 above the middle, drawn round with a radius of 13.8 and 2.2 of white around it. The printed upper lobes have three teeth apiece, the side lobes four and the lower opening five. The outer edge has three upper and three side points on each side, then four smaller teeth and the bottom point. The leaf is made symmetrical, taking the mean of the two sides where the points differ, and the five openings and the line around the joint are white.",
+  construction: {
+    en: "Five pointed openings surround a round joint. The two upper openings have three teeth each, the two at the sides have four each and the one below has five. A broad, jagged edge follows the outside of the leaf.",
+    ja: "丸い節を囲むように、とがった白抜きを五つ置きます。上の二つには三つずつ、左右の二つには四つずつ、下の一つには五つの歯があります。葉の外側には、ぎざぎざのある太い縁を残します。",
+  },
+  build: chukageOniTsutaBuild,
 });

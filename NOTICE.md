@@ -1202,6 +1202,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 雁金菱 (`karigane-bishi`) was measured from [frame 21](https://dl.ndl.go.jp/pid/780551/1/21), right page, second row, third column from the right (厂金びし). Read 2026-12-26. / 2026年12月26日に21コマ右頁、二段目、右から三列目「厂金びし」を確認しました。
 - 剣尻雁金 (`kenjiri-karigane`) was measured from [frame 21](https://dl.ndl.go.jp/pid/780551/1/21), left page, first row, first column from the right (けん尻厂金). Read 2026-12-26. / 2026年12月26日に21コマ左頁、一段目、右から一列目「けん尻厂金」を確認しました。
 - 三つ雁金 (`mitsu-karigane`) was measured from [frame 21](https://dl.ndl.go.jp/pid/780551/1/21), left page, first row, second column from the right (三ツ厂金). Read 2026-12-26. / 2026年12月26日に21コマ左頁、一段目、右から二列目「三ツ厂金」を確認しました。
+- 中陰鬼蔦 (`chukage-oni-tsuta`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), right page, first row, fourth column from the right (中陰おにつた). Read 2026-12-26. / 2026年12月26日に27コマ右頁、一段目、右から四列目「中陰おにつた」を確認しました。
 
 ## Names, readings and houses
 

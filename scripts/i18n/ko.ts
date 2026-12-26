@@ -534,6 +534,7 @@ export default {
     "korin-tsuta": "고린 담쟁이",
     "kuzushi-tsuta": "변형한 담쟁이",
     "oni-tsuta": "오니 담쟁이",
+    "chukage-oni-tsuta": "중간 윤곽선의 오니 담쟁이",
     "owari-tsuta": "크게 갈라진 담쟁이",
     "tsuta-bishi": "담쟁이 마름모",
     "mitsu-tsuru-tsuta": "덩굴에 둘러싸인 담쟁이 셋",

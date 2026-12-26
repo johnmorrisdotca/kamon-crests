@@ -72,6 +72,7 @@ All notable changes to this project are written here. The format follows
 - **雁金菱 (`karigane-bishi`).** Two wild geese look in opposite directions, their wings forming a lozenge. Measured from frame 21 of the 1891 crest book. 反対を向いた二羽の雁金の翼で菱形を作る紋です。1891年の紋帳の21コマの図から寸法を取りました。
 - **剣尻雁金 (`kenjiri-karigane`).** A wild goose spreads its wings over a short tail shaped like a sword tip. Measured from frame 21 of the 1891 crest book. 翼を広げた雁金の尾を剣先の形にした紋です。1891年の紋帳の21コマの図から寸法を取りました。
 - **三つ雁金 (`mitsu-karigane`).** Three wild geese form a rounded triangle with their heads outside and their wings overlapping in the middle. Measured from frame 21 of the 1891 crest book. 三羽の雁金が頭を外側に出し、中央で翼を重ねて丸みのある三角形を作る紋です。1891年の紋帳の21コマの図から寸法を取りました。
+- **中陰鬼蔦 (`chukage-oni-tsuta`).** Five toothed openings surround the round joint of a jagged ivy leaf. Measured from frame 27 of the 1891 crest book. ぎざぎざのある蔦の葉に、丸い節を囲む五つの白抜きを入れた紋です。1891年の紋帳の27コマの図から寸法を取りました。
 
 ### Changed
 

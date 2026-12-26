@@ -534,6 +534,7 @@ export default {
     "korin-tsuta": "Kōrin-Efeu",
     "kuzushi-tsuta": "Stilisierter Efeu",
     "oni-tsuta": "Dämonen-Efeu",
+    "chukage-oni-tsuta": "Dämonen-Efeu in mittlerem Umriss",
     "owari-tsuta": "Großer geteilter Efeu",
     "tsuta-bishi": "Efeuraute",
     "mitsu-tsuru-tsuta": "Drei Efeublätter mit umschließenden Ranken",

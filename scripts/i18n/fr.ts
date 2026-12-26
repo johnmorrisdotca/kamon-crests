@@ -534,6 +534,7 @@ export default {
     "korin-tsuta": "Lierre de Kōrin",
     "kuzushi-tsuta": "Lierre stylisé",
     "oni-tsuta": "Lierre denté",
+    "chukage-oni-tsuta": "Lierre denté en contour moyen",
     "owari-tsuta": "Grand lierre divisé",
     "tsuta-bishi": "Losange de lierre",
     "mitsu-tsuru-tsuta": "Trois feuilles de lierre entourées de vrilles",
