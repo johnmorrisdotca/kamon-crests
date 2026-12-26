@@ -1291,6 +1291,7 @@ export default {
     "sumikiri-kaku": "모서리를 깎은 네모",
     "hakkaku-mochi": "둥근 구멍이 있는 팔각",
     "hira-kaku": "납작한 네모",
+    "kore-kaku": "가로로 긴 네모 테",
     "tayu-kaku": "다유 네모 테",
     "hizumi-kaku-ni-san": "일그러진 네모 안의 세 줄",
     "kakuiri-kaku": "계단 모서리 네모",

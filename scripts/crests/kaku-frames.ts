@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { koreKakuBuild } from "./drawn/kore-kaku.ts";
 import { kakudateKakuBuild } from "./drawn/kakudate-kaku.ts";
 import { tayuKakuBuild } from "./drawn/tayu-kaku.ts";
 import { sumitateNadeKakuBuild } from "./drawn/sumitate-nade-kaku.ts";
@@ -74,4 +75,21 @@ export const kakudateKaku = defineCrest({
     ja: "正方形を一つ、角が上になるように置き、中を黒く塗ります。中心を通る縦横の線が外円と交わる四つの点を角にします。",
   },
   build: kakudateKakuBuild,
+});
+
+export const koreKaku = defineCrest({
+  id: "kore-kaku",
+  name: { en: "Oblong frame", ja: "これ角" },
+  reading: "これかく",
+  romaji: "kore kaku",
+  frame: "none",
+  motifs: [{ motif: "square-frame", count: 1, arrangement: "single" }],
+  families: [],
+  source: { ...MEIJI_MONCHO, frame: 22, place: { en: "left page, second row, third column from the right: これ角", ja: "左頁、二段目、右から三列目「これ角」" }, read: "2026-12-26", measured: true },
+  measured: "The outside is about 280 by 185 pixels and the opening 204 by 110. The drawing takes a width of three parts to a height of two, with the corners on the circle of radius 96. The four bands are made equal at 21 units and filled solid.",
+  construction: {
+    en: "A rectangular frame lies with its long sides level. The width is one and a half times the height. A rectangular opening leaves a band of the same width on all four sides.",
+    ja: "長い辺が水平になるように四角い枠を置きます。横の長さは縦の一倍半です。中に四角い穴を空け、四辺の幅をそろえます。",
+  },
+  build: koreKakuBuild,
 });
