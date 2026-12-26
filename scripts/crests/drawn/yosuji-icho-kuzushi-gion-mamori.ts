@@ -1,6 +1,6 @@
 // 四筋銀杏崩し祇園守, frame 35 of the 1891 crest book. Four ginkgo leaves around the crossed strips.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, DEG, disc, rotated, toPath } from "../../construct/compass.ts";
+import { arcTo, carve, DEG, disc, rotated, seg, thickArc, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
@@ -8,10 +8,7 @@ import { both, line, pair } from "./heart-tachibana.ts";
 import { mirroredParts, solid } from "./solid-parts.ts";
 
 const crown = smoothRun([[-61, 62], [-48, 78], [-21, 89], [4, 93], [31, 89], [52, 77], [61, 62], [53, 48], [32, 38], [0, 32], [-26, 36], [-52, 44]]);
-const crownVeins = [0, 1, 2, 3].flatMap((i) => {
-  const y = 80 - 11 * i;
-  return line([[-44, y - 10], [-21, y - 2], [0, y], [25, y - 3], [48, y - 15]], 1.9);
-});
+const crownVeins = [80, 69, 58, 47].map((y) => thickArc([0, y - 92], 92, 1.9, 58 * DEG, 120 * DEG));
 const foot = both([[0, -18, 1], [16, -32], [20, -48], [29, -61], [51, -73, 1], [39, -80], [32, -82, 1], [26, -87], [17, -87, 1], [10, -92], [0, -96]]);
 const footVeins = [
   ...pair(line([[0, -19, 1], [4, -48], [4, -74], [0, -92, 1]], 1.8)),
@@ -40,7 +37,10 @@ const left = [
   ...line([[45, 10, 1], [61, 17], [72, 30]], 1.9),
   ...line([[45, -4, 1], [61, -12], [72, -30]], 1.9),
 ];
-const baton = smoothRun([[-14, 55, 1], [-10, 66], [0, 76], [10, 66], [14, 55, 1], [13, -52, 1], [-13, -52, 1]]);
+const baton: Region = [
+  arcTo({ c: [0, 55], r: 14 }, [-14, 55], [14, 55], false), seg([14, 55], [13, -52]),
+  seg([13, -52], [-13, -52]), seg([-13, -52], [-14, 55]),
+];
 const cap = line([[-16, 54, 1], [16, 54, 1]], 1.8);
 
 export function yosujiIchoKuzushiGionMamoriBuild(c: Builder): void {
@@ -51,10 +51,10 @@ export function yosujiIchoKuzushiGionMamoriBuild(c: Builder): void {
   const turn = (loop: Region, angle: number): Region => loop.map((piece) => rotated(piece, angle * DEG));
   const front = solid(turn(baton, -45), cap.map((loop) => turn(loop, -45)));
   const behind = solid(turn(baton, 45), cap.map((loop) => turn(loop, 45)));
-  const parts = stacked([...leaves, { ink: ring, edge: disc([0, 0], 51) }, behind, front], 1.8);
-  const lower = stacked([solid(foot, footVeins), behind, front], 1.8)[0];
-  const sideLeaves = parts.slice(0, 3);
-  for (const loops of [...sideLeaves, lower]) c.fill("ginkgo", toPath(loops, { k: 1 }), "evenodd");
-  const bareRing = carve(parts[4], [foot]);
-  for (const loops of [bareRing, ...parts.slice(5)]) c.fill("gion-amulet", toPath(loops, { k: 1 }), "evenodd");
+  const band = { ink: ring, edge: disc([0, 0], 51) };
+  const upper = stacked([...leaves.slice(0, 3), band, behind, front], 2.2);
+  const lower = stacked([leaves[3], behind, front], 2.2)[0];
+  const amulet = stacked([band, leaves[3], behind, front], 1.8);
+  for (const loops of [amulet[0], ...amulet.slice(2)]) c.fill("gion-amulet", toPath(loops, { k: 1 }), "evenodd");
+  for (const loops of [...upper.slice(0, 3), lower]) c.fill("ginkgo", toPath(loops, { k: 1 }), "evenodd");
 }
