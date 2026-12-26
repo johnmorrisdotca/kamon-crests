@@ -3,6 +3,7 @@ import { disc, mirrored, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { stacked, stripRun } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { solid } from "./solid-parts.ts";
 import { both } from "./heart-tachibana.ts";
 
@@ -32,6 +33,6 @@ export const futatsuKumiawaseTsutaBuild = (c: Builder): void => {
   c.guideCircle(C0, R);
   const bothSides = (loops: Region[]): Region[] => [...loops, ...loops.map((loop) => loop.map(mirrored))];
   const parts = stacked([solid(leaf, bothSides(seams)), solid(middle)], w);
-  for (const loops of parts) c.fill("ivy", toPath(loops, { k: 1 }), "evenodd");
-  for (const mirror of [false, true]) c.fill("ivy", toPath([disc(hub, 9)], { k: 1, mirror }));
+  for (const loops of parts) c.fill("ivy", toPath(loops.map(clockwiseOutline), { k: 1 }), "evenodd");
+  for (const joint of bothSides([disc(hub, 9)])) c.fill("ivy", toPath([clockwiseOutline(joint)], { k: 1 }));
 };
