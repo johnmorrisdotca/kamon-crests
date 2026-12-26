@@ -3,6 +3,7 @@ import { R } from "../construct/geo.ts";
 import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { korinUraUmeBuild } from "./drawn/korin-ura-ume.ts";
 import { kasaneUmeBuild } from "./drawn/kasane-ume.ts";
 import { inyoUraUmeBuild } from "./drawn/inyo-ura-ume.ts";
 import { chuKageHoshiUmebachiBuild } from "./drawn/chu-kage-hoshi-umebachi.ts";
@@ -789,4 +790,22 @@ export const kasaneUme = defineCrest({
     ja: "丸い花びら五枚を一点のまわりに回して並べます。それぞれ一つ前の花びらに重なり、中央から縁まで白い曲線が一本ずつ通ります。",
   },
   build: kasaneUmeBuild,
+});
+
+export const korinUraUme = defineCrest({
+  id: "korin-ura-ume",
+  name: { en: "Kōrin reverse plum", ja: "光琳裏梅" },
+  reading: "こうりんうらうめ",
+  romaji: "kōrin ura ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["光林うらむめ"],
+  source: { ...MEIJI_MONCHO, frame: 30, place: { en: "right page, second row, first column from the right: 光林うらむめ", ja: "右頁、二段目、右から一列目「光林うらむめ」" }, read: "2026-12-27", measured: true },
+  measured: "The single wavy outline measures about 306 by 244 pixels. It is read as one broad silhouette with a higher left shoulder and a low right lobe. The five rises are rounded, with the left and right widths brought to 94 and 95. The calyx and the bent stalk follow their own outline in the cell.",
+  construction: {
+    en: "A broad plum blossom has five soft lobes in one outline. In the middle a five-pointed calyx has two curved white lines and a short stalk ending to the right.",
+    ja: "横に広い梅の花に、五つの丸いふくらみを一つの輪郭で作ります。中央には先のとがった五つのがくを置き、白い曲線を二本入れ、短い柄を右へ伸ばします。",
+  },
+  build: korinUraUmeBuild,
 });

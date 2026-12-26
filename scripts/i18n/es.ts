@@ -186,6 +186,7 @@ export default {
     "muko-ume-kuzushi": "Flor de ciruelo de frente estilizada",
     "ura-neji-ume": "Flor de ciruelo retorcida vista por detrás",
     "utena-umebachi": "Cuenco de flor de ciruelo con cáliz",
+    "korin-ura-ume": "Flor de ciruelo de Kōrin vista por detrás",
     "inyo-ura-ume": "Flor de ciruelo yin y yang vista por detrás",
     "wari-umebachi": "Cuenco de flor de ciruelo dividido",
     "kimura-hana-ume": "Ciruelo en flor de los Kimura",
