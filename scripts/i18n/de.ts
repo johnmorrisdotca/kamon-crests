@@ -820,6 +820,7 @@ export default {
     "maru-ni-inazumabishi": "Blitzraute im Kreis",
     "rokkaku-inazuma": "Sechseckiger Blitz",
     "sumitate-inazuma": "Blitzquadrat über Eck",
+    "hira-inazuma": "Blitzspirale",
     "maru-ni-sumitate-inazuma": "Blitzquadrat über Eck im Kreis",
     "sumitate-jumonji-inazuma": "Blitzkreuz im Quadrat über Eck",
     "yotsu-inazuma": "Vier Blitzspiralen",

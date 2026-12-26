@@ -820,6 +820,7 @@ export default {
     "maru-ni-inazumabishi": "Losange d’éclair dans un cercle",
     "rokkaku-inazuma": "Éclair hexagonal",
     "sumitate-inazuma": "Carré d’éclair sur la pointe",
+    "hira-inazuma": "Spirale d’éclair",
     "maru-ni-sumitate-inazuma": "Carré d’éclair sur la pointe dans un cercle",
     "sumitate-jumonji-inazuma": "Croix d’éclair dans un carré sur la pointe",
     "yotsu-inazuma": "Quatre spirales d’éclair",

@@ -820,6 +820,7 @@ export default {
     "maru-ni-inazumabishi": "Rombo de rayo en un círculo",
     "rokkaku-inazuma": "Rayo hexagonal",
     "sumitate-inazuma": "Cuadrado de rayo sobre una esquina",
+    "hira-inazuma": "Espiral de relámpago",
     "maru-ni-sumitate-inazuma": "Cuadrado de rayo sobre una esquina en un círculo",
     "sumitate-jumonji-inazuma": "Cruz de rayo en un cuadrado sobre una esquina",
     "yotsu-inazuma": "Cuatro espirales de rayo",

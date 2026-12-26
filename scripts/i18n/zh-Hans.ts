@@ -820,6 +820,7 @@ export default {
     "maru-ni-inazumabishi": "圆框内的闪电菱形",
     "rokkaku-inazuma": "六角形闪电",
     "sumitate-inazuma": "以角朝上的闪电方框",
+    "hira-inazuma": "闪电螺旋",
     "maru-ni-sumitate-inazuma": "圆框内以角朝上的闪电方框",
     "sumitate-jumonji-inazuma": "斜置方框内的十字闪电",
     "yotsu-inazuma": "四道螺旋闪电",

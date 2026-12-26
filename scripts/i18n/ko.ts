@@ -820,6 +820,7 @@ export default {
     "maru-ni-inazumabishi": "원 안의 번개 마름모",
     "rokkaku-inazuma": "육각 번개",
     "sumitate-inazuma": "모서리를 세운 번개 네모",
+    "hira-inazuma": "번개 소용돌이",
     "maru-ni-sumitate-inazuma": "원 안에 모서리를 세운 번개 네모",
     "sumitate-jumonji-inazuma": "모서리를 세운 네모 안의 번개 십자",
     "yotsu-inazuma": "번개 소용돌이 넷",
