@@ -773,6 +773,7 @@ export default {
     "maru-ni-sanmai-takanoha": "Tres plumas de halcón en un círculo",
     "sanbon-narabi-takanoha": "Tres plumas de halcón, lado a lado",
     "yatsu-takanoha": "Ocho plumas de halcón",
+    "mutsu-takanoha": "Seis plumas de halcón",
     "chidori": "Chorlito",
     "nami-ni-chidori": "Chorlitos entre olas",
     "agehacho": "Mariposa macaón",

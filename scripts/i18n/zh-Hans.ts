@@ -773,6 +773,7 @@ export default {
     "maru-ni-sanmai-takanoha": "圆框内的三枚鹰羽",
     "sanbon-narabi-takanoha": "并排的三枚鹰羽",
     "yatsu-takanoha": "八枚鹰羽",
+    "mutsu-takanoha": "六枚鹰羽",
     "chidori": "千鸟（鸻）",
     "nami-ni-chidori": "浪间千鸟",
     "agehacho": "凤蝶",

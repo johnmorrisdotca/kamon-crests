@@ -773,6 +773,7 @@ export default {
     "maru-ni-sanmai-takanoha": "Trois plumes de faucon dans un cercle",
     "sanbon-narabi-takanoha": "Trois plumes de faucon côte à côte",
     "yatsu-takanoha": "Huit plumes de faucon",
+    "mutsu-takanoha": "Six plumes de faucon",
     "chidori": "Pluvier",
     "nami-ni-chidori": "Pluviers dans les vagues",
     "agehacho": "Machaon",

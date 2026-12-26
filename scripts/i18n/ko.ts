@@ -773,6 +773,7 @@ export default {
     "maru-ni-sanmai-takanoha": "원 안의 매의 깃 셋",
     "sanbon-narabi-takanoha": "나란한 매의 깃 셋",
     "yatsu-takanoha": "매의 깃 여덟",
+    "mutsu-takanoha": "매의 깃 여섯",
     "chidori": "물떼새",
     "nami-ni-chidori": "물결 속 물떼새",
     "agehacho": "호랑나비",

@@ -773,6 +773,7 @@ export default {
     "maru-ni-sanmai-takanoha": "Drei Habichtsfedern im Kreis",
     "sanbon-narabi-takanoha": "Drei Habichtsfedern nebeneinander",
     "yatsu-takanoha": "Acht Habichtsfedern",
+    "mutsu-takanoha": "Sechs Habichtsfedern",
     "chidori": "Regenpfeifer",
     "nami-ni-chidori": "Regenpfeifer in den Wellen",
     "agehacho": "Schwalbenschwanz",

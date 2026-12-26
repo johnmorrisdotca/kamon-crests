@@ -1197,6 +1197,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 石持ち鱗 (`kokumochi-uroko`) was measured from [frame 30](https://dl.ndl.go.jp/pid/780551/1/30), right page, second row, fifth column from the right (石持うろこ). Read 2026-12-26. / 2026年12月26日に30コマ右頁、二段目、右から五列目「石持うろこ」を確認しました。
 - 表一文銭 (`omote-ichi-mon-sen`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, first row, first column from the right (おもて一文銭). Read 2026-12-26. / 2026年12月26日に44コマ左頁、一段目、右から一列目「おもて一文銭」を確認しました。
 - 裏一文銭 (`ura-ichi-mon-sen`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, second row, first column from the right (うら一文銭). Read 2026-12-26. / 2026年12月26日に44コマ左頁、二段目、右から一列目「うら一文銭」を確認しました。
+- 六つ鷹の羽 (`mutsu-takanoha`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), left page, first row, fourth column from the right (六ツたかの羽). Read 2026-12-26. / 2026年12月26日に25コマ左頁、一段目、右から四列目「六ツたかの羽」を確認しました。
 
 ## Names, readings and houses
 
