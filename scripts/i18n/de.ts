@@ -291,6 +291,7 @@ export default {
     "maru-ni-jakushu-katabami": "Wakasa-Sauerklee im Kreis",
     "maru-ni-ken-katabami": "Sauerklee mit Schwert im Kreis",
     "kokumochi-katabami": "Sauerklee auf schwarzer Scheibe",
+    "kokumochi-mitsu-boshi": "Drei Sterne auf schwarzer Scheibe",
     "sakai-katabami": "Sakai-Sauerklee",
     "karahana": "Arabeskenblüte",
     "ken-karahana-kuzushi": "Stilisierte Arabeskenblüte mit Schwert",

@@ -291,6 +291,7 @@ export default {
     "maru-ni-jakushu-katabami": "圓框內的若州酢漿草",
     "maru-ni-ken-katabami": "圓框內帶劍的酢漿草",
     "kokumochi-katabami": "黑圓底上的酢漿草",
+    "kokumochi-mitsu-boshi": "黑圓底上的三星",
     "sakai-katabami": "酒井酢漿草",
     "karahana": "唐花",
     "ken-karahana-kuzushi": "帶劍的變形唐花",

@@ -291,6 +291,7 @@ export default {
     "maru-ni-jakushu-katabami": "Oxalide de Wakasa dans un cercle",
     "maru-ni-ken-katabami": "Oxalide à épée dans un cercle",
     "kokumochi-katabami": "Oxalide sur disque noir",
+    "kokumochi-mitsu-boshi": "Trois étoiles sur disque noir",
     "sakai-katabami": "Oxalide de Sakai",
     "karahana": "Fleur d’arabesque",
     "ken-karahana-kuzushi": "Fleur d’arabesque stylisée à épée",

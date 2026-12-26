@@ -291,6 +291,7 @@ export default {
     "maru-ni-jakushu-katabami": "Oxalis de Wakasa en un círculo",
     "maru-ni-ken-katabami": "Oxalis con espada en un círculo",
     "kokumochi-katabami": "Oxalis sobre disco negro",
+    "kokumochi-mitsu-boshi": "Tres estrellas sobre disco negro",
     "sakai-katabami": "Oxalis de Sakai",
     "karahana": "Flor de arabesco",
     "ken-karahana-kuzushi": "Flor de arabesco con espada, estilizada",

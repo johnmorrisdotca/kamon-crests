@@ -291,6 +291,7 @@ export default {
     "maru-ni-jakushu-katabami": "원 안의 와카사 괭이밥",
     "maru-ni-ken-katabami": "원 안의 검 괭이밥",
     "kokumochi-katabami": "검은 원 위의 괭이밥",
+    "kokumochi-mitsu-boshi": "검은 원 위의 별 셋",
     "sakai-katabami": "사카이 괭이밥",
     "karahana": "당화",
     "ken-karahana-kuzushi": "변형한 검 당화",
