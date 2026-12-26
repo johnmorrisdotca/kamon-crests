@@ -880,6 +880,7 @@ export default {
     "maru-ni-mitsu-boshi": "Trois étoiles dans un cercle",
     "chuwa-ni-mitsu-boshi-ni-ichi-no-ji": "Trois étoiles et un trait de pinceau dans un anneau moyen",
     "kasane-mitsu-boshi": "Trois étoiles superposées",
+    "maru-ni-kasane-futatsu-boshi": "Deux étoiles superposées dans un cercle",
     "mitsu-boshi-kuzushi": "Trois étoiles stylisées",
     "chuwa-ni-itsutsu-boshi": "Cinq étoiles dans un anneau moyen",
     "itsutsu-boshi": "Cinq étoiles",

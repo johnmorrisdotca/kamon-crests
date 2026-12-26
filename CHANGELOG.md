@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **丸に重ね二つ星 (`maru-ni-kasane-futatsu-boshi`).** Two round stars overlap in a circle, the right one in front. Measured from frame 10 of the 1891 crest book. 輪の中で丸い星を二つ重ね、右の星を手前に置いた紋です。1891年の紋帳の10コマの図から寸法を取りました。
+
 - **八重唐花 (`yae-karahana`).** Five broad petals surround a disc, with five more petals behind them. Measured from frame 22 of the 1891 crest book. 丸い中心のまわりに幅の広い花びらを五枚並べ、その後ろにもう五枚を重ねた紋です。1891年の紋帳の22コマの図から寸法を取りました。
 
 - **剣四つ唐花 (`ken-yotsu-karahana`).** Four petals alternate with four sword points around one disc. Measured from frame 21 of the 1891 crest book. 丸い中心のまわりに花びらと剣先を四つずつ交互に並べた紋です。1891年の紋帳の21コマの図から寸法を取りました。

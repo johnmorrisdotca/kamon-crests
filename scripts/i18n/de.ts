@@ -880,6 +880,7 @@ export default {
     "maru-ni-mitsu-boshi": "Drei Sterne im Kreis",
     "chuwa-ni-mitsu-boshi-ni-ichi-no-ji": "Drei Sterne und ein Pinselstrich im mittleren Ring",
     "kasane-mitsu-boshi": "Drei sich überlagernde Sterne",
+    "maru-ni-kasane-futatsu-boshi": "Zwei sich überlagernde Sterne im Kreis",
     "mitsu-boshi-kuzushi": "Drei stilisierte Sterne",
     "chuwa-ni-itsutsu-boshi": "Fünf Sterne im mittleren Ring",
     "itsutsu-boshi": "Fünf Sterne",

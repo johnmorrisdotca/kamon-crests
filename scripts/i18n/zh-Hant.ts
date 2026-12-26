@@ -880,6 +880,7 @@ export default {
     "maru-ni-mitsu-boshi": "圓框內的三星",
     "chuwa-ni-mitsu-boshi-ni-ichi-no-ji": "中圈內的三星與一字",
     "kasane-mitsu-boshi": "重疊的三星",
+    "maru-ni-kasane-futatsu-boshi": "圓框內重疊的雙星",
     "mitsu-boshi-kuzushi": "變形的三星",
     "chuwa-ni-itsutsu-boshi": "中圈內的五星",
     "itsutsu-boshi": "五顆星",

@@ -880,6 +880,7 @@ export default {
     "maru-ni-mitsu-boshi": "원 안의 별 셋",
     "chuwa-ni-mitsu-boshi-ni-ichi-no-ji": "중간 고리 안의 별 셋과 붓으로 쓴 한 일 자",
     "kasane-mitsu-boshi": "겹친 별 셋",
+    "maru-ni-kasane-futatsu-boshi": "원 안의 겹친 별 둘",
     "mitsu-boshi-kuzushi": "변형한 별 셋",
     "chuwa-ni-itsutsu-boshi": "중간 고리 안의 별 다섯",
     "itsutsu-boshi": "별 다섯",
