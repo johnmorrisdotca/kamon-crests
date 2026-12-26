@@ -13,8 +13,8 @@ const rigging = [
   thickSeg([15,2],[37,22],3.4),
   thickSeg([69,2],[44,22],3.4),
 ];
-const start = [6.2,0] as const;
-const end = [6.2-100/Math.sqrt(3),100] as const;
+const start: [number, number] = [6.2,0];
+const end: [number, number] = [6.2-100/Math.sqrt(3),100];
 const side = seg(start,end);
 const cloth = carveWhere([...rim, side, seg([0,5.5],[98,5.5])],
   ([x,y]) => inside(rim,[x,y]) && y>5.5 && x>6.2-y/Math.sqrt(3));
