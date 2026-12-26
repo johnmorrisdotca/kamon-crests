@@ -278,6 +278,7 @@ export default {
     "gotoku-gashiwa": "Hojas de roble en trípode",
     "tsuyo-itowa-tosa-gashiwa": "Hojas de roble de Tosa en un aro de hilo",
     "maru-ni-ichimai-gashiwa": "Una hoja de roble en un círculo",
+    "ore-gashiwa": "Hoja de roble doblada",
     "yotsu-tsuru-gashiwa": "Cuatro hojas de roble trepadoras",
     "maru-ni-mitsu-gashiwa": "Tres hojas de roble en un círculo",
     "maru-ni-ken-mitsu-gashiwa": "Tres hojas de roble con espadas en un círculo",

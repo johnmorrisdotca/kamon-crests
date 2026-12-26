@@ -278,6 +278,7 @@ export default {
     "gotoku-gashiwa": "Feuilles de chêne en trépied",
     "tsuyo-itowa-tosa-gashiwa": "Feuilles de chêne de Tosa dans un anneau filiforme",
     "maru-ni-ichimai-gashiwa": "Une feuille de chêne dans un cercle",
+    "ore-gashiwa": "Feuille de chêne repliée",
     "yotsu-tsuru-gashiwa": "Quatre feuilles de chêne à vrilles",
     "maru-ni-mitsu-gashiwa": "Trois feuilles de chêne dans un cercle",
     "maru-ni-ken-mitsu-gashiwa": "Trois feuilles de chêne avec des épées dans un cercle",

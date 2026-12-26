@@ -278,6 +278,7 @@ export default {
     "gotoku-gashiwa": "Eichenblätter als Dreifuß",
     "tsuyo-itowa-tosa-gashiwa": "Tosa-Eichenblätter im Fadenring",
     "maru-ni-ichimai-gashiwa": "Ein Eichenblatt im Kreis",
+    "ore-gashiwa": "Gefaltetes Eichenblatt",
     "yotsu-tsuru-gashiwa": "Vier Eichenblätter mit rankenden Stielen",
     "maru-ni-mitsu-gashiwa": "Drei Eichenblätter im Kreis",
     "maru-ni-ken-mitsu-gashiwa": "Drei Eichenblätter mit Schwertern im Kreis",

@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { oreGashiwaBuild } from "./drawn/ore-gashiwa.ts";
 import { hitotsuTsuruGashiwaBuild } from "./drawn/hitotsu-tsuru-gashiwa.ts";
 import { mitsuwariTsuruGashiwaBuild } from "./drawn/mitsuwari-tsuru-gashiwa.ts";
 import { maruNiKenMitsuGashiwaBuild } from "./drawn/maru-ni-ken-mitsu-gashiwa.ts";
@@ -94,4 +95,22 @@ export const hitotsuTsuruGashiwa = defineCrest({
     ja: "折り返した柏の葉を一枚、自分の蔓の中に下げます。蔓は根元から葉のまわりをめぐり、上で二つの丸い巻きになります。葉先は葉脈のある裏に重なって左下に向きます。",
   },
   build: hitotsuTsuruGashiwaBuild,
+});
+
+export const oreGashiwa = defineCrest({
+  id: "ore-gashiwa",
+  name: { en: "Folded oak leaf", ja: "折れ柏" },
+  reading: "おれがしわ",
+  romaji: "ore gashiwa",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["折かしは"],
+  source: { ...MEIJI_MONCHO, frame: 19, place: { en: "left page, second row, fifth column from the right: 折かしは", ja: "左頁、二段目、右から五列目「折かしは」" }, read: "2026-12-26", measured: true },
+  measured: "The cell is about 244 print pixels wide and 203 high. The fold runs 100 pixels across the top and the stalk is 22 wide and 43 long. The pointed end reaches down to the left, and the stalk slopes to the right. The two faces are solid, their branch lines and the join at the stalk white. The interrupted veins are joined at the midrib.",
+  construction: {
+    en: "One oak leaf folds across itself. The pointed half lies in front at the left, and the back narrows to a short slanting stalk at the lower right.",
+    ja: "一枚の柏の葉を折り返します。先のとがった半分が左の手前に重なり、裏の部分は右下で細くなって、斜めに出た短い柄につながります。",
+  },
+  build: oreGashiwaBuild,
 });

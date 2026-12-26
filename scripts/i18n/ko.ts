@@ -278,6 +278,7 @@ export default {
     "gotoku-gashiwa": "삼발이 떡갈나무 잎",
     "tsuyo-itowa-tosa-gashiwa": "실 고리 안의 도사 떡갈나무 잎",
     "maru-ni-ichimai-gashiwa": "원 안의 떡갈나무 잎 하나",
+    "ore-gashiwa": "접힌 떡갈나무 잎",
     "yotsu-tsuru-gashiwa": "덩굴 떡갈나무 잎 넷",
     "maru-ni-mitsu-gashiwa": "원 안의 떡갈나무 잎 셋",
     "maru-ni-ken-mitsu-gashiwa": "원 안의 칼과 떡갈나무 잎 셋",

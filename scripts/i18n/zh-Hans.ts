@@ -278,6 +278,7 @@ export default {
     "gotoku-gashiwa": "三足架形槲叶",
     "tsuyo-itowa-tosa-gashiwa": "极细圈内的土佐槲叶",
     "maru-ni-ichimai-gashiwa": "圆框内的一片槲叶",
+    "ore-gashiwa": "折叠的槲叶",
     "yotsu-tsuru-gashiwa": "四片带蔓的槲叶",
     "maru-ni-mitsu-gashiwa": "圆框内的三片槲叶",
     "maru-ni-ken-mitsu-gashiwa": "圆框内的三片槲叶和剑",
