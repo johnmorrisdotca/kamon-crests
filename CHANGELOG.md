@@ -8,7 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **丸に五つ角石 (`maru-ni-itsutsu-kaku-ishi`).** Five stones meet at their corners around a white five-pointed star inside a circle. Measured from frame 8 of the 1891 crest book. 輪の中に菱形の石を五つ角でつなぎ、中央に白い五つ星を残した紋です。1891年の紋帳の8コマの図から寸法を取りました。
+- **丸に五つ角石 (`maru-ni-itsutsu-kaku-ishi`).** Five lozenge-shaped stones meet at their corners inside a ring. They leave one white five-pointed star in the centre. Measured from frame 8 of the 1891 crest book. 輪の中に菱形の石を五つ並べ、隣り合う石の角を合わせます。中央に五つの先を持つ白い星が一つ残ります。1891年の紋帳の8コマの図から寸法を取りました。
 
 - **四つ石 (`yotsu-ishi`).** Four squares meet at the corners of an open square to form a cross. Measured from frame 8 of the 1891 crest book. 中央に四角い空きを残し、その四隅で接する正方形を四つ十字に並べた紋です。1891年の紋帳の8コマの図から寸法を取りました。
 
