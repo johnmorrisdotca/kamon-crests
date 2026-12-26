@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { mitsuKenHanabishiKuzushiBuild } from "./drawn/mitsu-ken-hanabishi-kuzushi.ts";
 import { hanabishiTomoeBuild } from "./drawn/hanabishi-tomoe.ts";
 import { mitsuWariHanabishiBuild } from "./drawn/hanabishi-panels.ts";
 import { defineCrest } from "./util.ts";
@@ -37,4 +38,22 @@ export const hanabishiTomoe = defineCrest({
     ja: "半分の花菱を三つ、中央の空きを囲んで渦を巻くように並べます。それぞれ縁に丸い花心を置き、白い曲線を一本入れ、内側に丸い山を三つ作ります。",
   },
   build: hanabishiTomoeBuild,
+});
+
+export const mitsuKenHanabishiKuzushi = defineCrest({
+  id: "mitsu-ken-hanabishi-kuzushi",
+  name: { en: "Freely drawn flower lozenges with three swords", ja: "三つ剣花菱崩し" },
+  reading: "みつけんはなびしくずし",
+  romaji: "mitsu ken hanabishi kuzushi",
+  frame: "none",
+  motifs: [{ motif: "flower-lozenge", count: 3, arrangement: "radial" }, { motif: "sword", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッけん花菱くづし"],
+  source: { ...MEIJI_MONCHO, frame: 9, place: { en: "left page, first row, third column from the right: 三ッけん花菱くづし", ja: "左頁、一段目、右から三列目「三ッけん花菱くづし」" }, read: "2026-12-27", measured: true },
+  measured: "At 1.6 print pixels to the unit, the petals reach 32 to 37 from the middle, the sword bases 64 to 69. The flower halves are mirrored and set 120 degrees apart, with the three swords midway between them. The two lower flowers show a short vein, repeated on the upper one. The rim joins the hearts and sword tips. The short curves between the flowers continue the base of each sword.",
+  construction: {
+    en: "Three flower halves face inwards from a round rim. Each has a round heart, a short white line and three lobes. Three sword points reach out to the rim between the flowers.",
+    ja: "丸い縁に半分の花菱を三つ、内向きに並べます。それぞれに丸い花心と短い白線一本、丸い山三つがあります。花の間から剣の先が三つ、縁まで伸びます。",
+  },
+  build: mitsuKenHanabishiKuzushiBuild,
 });
