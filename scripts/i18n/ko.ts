@@ -536,6 +536,7 @@ export default {
     "yatsu-choji": "정향 여덟",
     "kokonotsu-choji": "정향 아홉",
     "maru-ni-hitotsu-choji": "원 안의 정향 하나",
+    "maru-ni-ore-choji": "원 안의 꺾인 정향",
     "maru-ni-itsutsu-choji": "원 안의 정향 다섯",
     "chuwa-ni-mutsu-choji": "중간 고리 안의 정향 여섯",
     "chigai-choji": "엇갈린 정향",

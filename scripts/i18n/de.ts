@@ -536,6 +536,7 @@ export default {
     "yatsu-choji": "Acht Gewürznelken",
     "kokonotsu-choji": "Neun Gewürznelken",
     "maru-ni-hitotsu-choji": "Eine Gewürznelke im Kreis",
+    "maru-ni-ore-choji": "Gebogene Gewürznelke im Kreis",
     "maru-ni-itsutsu-choji": "Fünf Gewürznelken im Kreis",
     "chuwa-ni-mutsu-choji": "Sechs Gewürznelken im mittleren Ring",
     "chigai-choji": "Gekreuzte Gewürznelken",

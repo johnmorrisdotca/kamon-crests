@@ -536,6 +536,7 @@ export default {
     "yatsu-choji": "Huit clous de girofle",
     "kokonotsu-choji": "Neuf clous de girofle",
     "maru-ni-hitotsu-choji": "Un clou de girofle dans un anneau",
+    "maru-ni-ore-choji": "Clou de girofle courbé dans un anneau",
     "maru-ni-itsutsu-choji": "Cinq clous de girofle dans un cercle",
     "chuwa-ni-mutsu-choji": "Six clous de girofle dans un anneau moyen",
     "chigai-choji": "Clous de girofle croisés",

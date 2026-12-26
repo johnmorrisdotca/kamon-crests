@@ -536,6 +536,7 @@ export default {
     "yatsu-choji": "八枚丁香",
     "kokonotsu-choji": "九枚丁香",
     "maru-ni-hitotsu-choji": "圆框内的一枚丁香",
+    "maru-ni-ore-choji": "圆框内的弯折丁香",
     "maru-ni-itsutsu-choji": "圆框内的五枚丁香",
     "chuwa-ni-mutsu-choji": "中圈内的六枚丁香",
     "chigai-choji": "交叉的丁香",

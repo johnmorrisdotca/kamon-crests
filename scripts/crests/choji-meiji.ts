@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { maruNiOreChojiBuild } from "./drawn/maru-ni-ore-choji.ts";
 import { mitsuwariChojiBuild } from "./drawn/mitsuwari-choji.ts";
 import { chojiBishiDaishoBuild } from "./drawn/choji-bishi-daisho.ts";
 import { mitsuHanagataChojiBuild } from "./drawn/mitsu-hanagata-choji.ts";
@@ -94,4 +95,22 @@ export const mitsuwariChoji = defineCrest({
     ja: "円の中に丁子を三つ並べます。丸いつぼみを内側に向け、円の縁に幅広い花びらを一枚、左右に短い白い筋のある花びらを一枚ずつ置きます。つぼみの間に小さな空きを残します。",
   },
   build: mitsuwariChojiBuild,
+});
+
+export const maruNiOreChoji = defineCrest({
+  id: "maru-ni-ore-choji",
+  name: { en: "Bent clove in a ring", ja: "丸に折れ丁子" },
+  reading: "まるにおれちょうじ",
+  romaji: "maru ni ore chōji",
+  frame: "ring-medium",
+  motifs: [{ motif: "clove", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["丸ニ折丁字"],
+  source: { ...MEIJI_MONCHO, frame: 13, place: { en: "left page, second row, fourth column from the right: 丸ニ折丁字", ja: "左頁、二段目、右から四列目「丸ニ折丁字」" }, read: "2026-12-26", measured: true },
+  measured: "The ring measures about 139 print pixels in radius, with a band 24 wide. The bud lies about 119 pixels across, the point of the stalk 90 below the middle. The three petals span 43 to 54 pixels and are made equally round, retaining their positions. The ring uses the medium weight. The petals touch the ring in print and stand 3.5 units clear here. The short line at the bend is white.",
+  construction: {
+    en: "One clove lies across a medium ring. Three petals open to the left and below the bud. The stalk bends down on the right and narrows to a point.",
+    ja: "中輪の中に丁子を一つ横に置きます。つぼみの左と下に花びらを三枚開きます。柄は右で下に折れ、先に向かって細くとがります。",
+  },
+  build: maruNiOreChojiBuild,
 });

@@ -536,6 +536,7 @@ export default {
     "yatsu-choji": "Ocho clavos de olor",
     "kokonotsu-choji": "Nueve clavos de olor",
     "maru-ni-hitotsu-choji": "Un clavo de olor en un círculo",
+    "maru-ni-ore-choji": "Clavo de olor doblado en un círculo",
     "maru-ni-itsutsu-choji": "Cinco clavos de olor en un círculo",
     "chuwa-ni-mutsu-choji": "Seis clavos de olor en un aro medio",
     "chigai-choji": "Clavos de olor cruzados",
