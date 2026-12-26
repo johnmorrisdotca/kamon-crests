@@ -11,11 +11,10 @@ export const maruNiMukaiOmodakaBuild = (c: Builder): void => {
     [34, -39, 1], [20, -44], [3, -46, 1], [10, -21], [22, -3], [36, 6, 1], [24, 28], [17, 52],
   ]);
   const stalk = smoothRun([[33, -37, 1], [24, -50], [16, -72, 1], [9, -72, 1], [16, -51], [27, -37, 1]]);
-  const join = [49, -6] as const;
   const ribs = [
     ...line([[10, 70, 1], [30, 54], [45, 27], [49, -6], [44, -34], [33, -57, 1]], 2),
     ...line([[49, -6, 1], [25, -22], [8, -40, 1]], 2),
-    disc(join, 5.2),
+    disc([49, -6], 5.2),
   ];
   const half = [...carve([leaf], ribs), ...carve([stalk], [leaf, ...line([[3, -46, 1], [20, -44], [34, -39, 1]], 4)])];
   c.precision(3);
