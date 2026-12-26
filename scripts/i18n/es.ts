@@ -1516,6 +1516,7 @@ export default {
     "mitsuwari-tessen": "Clemátide dividida en tres",
     "goyo-tessen-nakabana": "Clemátide de cinco pétalos con flor central",
     "hitotsu-tsuchi": "Un mazo",
+    "warabi-mokko": "Flor de membrillo de helecho",
   },
   families: {
     "hagoita": "Pala de volante",

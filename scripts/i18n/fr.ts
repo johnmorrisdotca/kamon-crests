@@ -1516,6 +1516,7 @@ export default {
     "mitsuwari-tessen": "Clématite en trois parties",
     "goyo-tessen-nakabana": "Clématite à cinq pétales avec fleur centrale",
     "hitotsu-tsuchi": "Un maillet",
+    "warabi-mokko": "Fleur de coing en fougère",
   },
   families: {
     "hagoita": "Raquette de volant",

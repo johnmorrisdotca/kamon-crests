@@ -1516,6 +1516,7 @@ export default {
     "mitsuwari-tessen": "三分铁线莲",
     "goyo-tessen-nakabana": "花心有花的五瓣铁线莲",
     "hitotsu-tsuchi": "一把木槌",
+    "warabi-mokko": "蕨叶木瓜花",
   },
   families: {
     "hagoita": "羽子板",

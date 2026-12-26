@@ -1516,6 +1516,7 @@ export default {
     "mitsuwari-tessen": "Dreigeteilte Clematis",
     "goyo-tessen-nakabana": "Fünfblättrige Clematis mit Blüte in der Mitte",
     "hitotsu-tsuchi": "Ein Holzhammer",
+    "warabi-mokko": "Quittenblüte aus Adlerfarn",
   },
   families: {
     "hagoita": "Federballschläger",
