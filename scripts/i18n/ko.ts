@@ -1505,6 +1505,7 @@ export default {
     "sangai-gasa": "삼단 삿갓",
     "ran-bishi": "난초 마름모",
     "sugi-no-maru": "삼나무 원형",
+    "mitsu-narabi-kodo": "나란한 북통 셋",
   },
   families: {
     "hagoita": "하고이타",

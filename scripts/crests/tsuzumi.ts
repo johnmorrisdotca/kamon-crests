@@ -1,6 +1,7 @@
+import { mitsuNarabiKodoBuild } from "./drawn/mitsu-narabi-kodo.ts";
 import { himotsukiTsuzumiBuild, tsuzumiFrontBuild } from "./drawn/tsuzumi.ts";
 import { chigaiKodoBuild, narabiKodoBuild, chigaiTsuzumiBuild } from "./drawn/kodo.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
 export const himotsukiTsuzumi = defineCrest({
@@ -90,4 +91,22 @@ export const chigaiTsuzumi = defineCrest({
   measured: "The book's crest, in its pixels from the middle, mirrored about the upright (its two halves agree to about 6). Each upper bell is three arcs through its corners 140 up and 63 out, 55 up and 138 out, and 21.5 up and 53 out, and through 105 up and 128 out, 25 up and 98 out, and 77.5 up and 33 out between them; the rim of its head is an arc from the outer corner through 87.5 up and 83 out to the top. Each lower bell is three arcs through its corners 60 down and 138 out, 52.5 down and 25.5 out, and 140 down and 58 out. The barrel is a band 57.6 wide with round ends, 74.4 between their centres, about a point 5 to the side and 12 below the middle, 39.8 degrees from level. The book's lower bells come to a sharper point at the foot than these arcs give.",
   source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "right page, third row, fourth column from the right: 違ひつゞみ", ja: "右頁、三段目、右から四列目「違ひつゞみ」" }, read: "2026-11-28", measured: true },
   build: chigaiTsuzumiBuild,
+});
+
+export const mitsuNarabiKodo = defineCrest({
+  id: "mitsu-narabi-kodo",
+  name: { en: "Three drum bodies side by side", ja: "三つ並び鼓胴" },
+  reading: "みつならびつづみどう",
+  romaji: "mitsu narabi kodo",
+  frame: "none",
+  motifs: [{ motif: "hand-drum", count: 3, arrangement: "rows" }],
+  families: [],
+  aliases: ["三ツならびつゞみどう"],
+  source: { ...MEIJI_MONCHO, frame: 26, place: { en: "left page, second row, fifth column from the right: 三ツならびつゞみどう", ja: "左頁、二段目、右から五列目「三ツならびつゞみどう」" }, read: "2026-12-26", measured: true },
+  measured: "The three bodies together are about 297 pixels across and 249 high. The cups are 62 to 69 deep. The necks are about 34 across and the middle 55 to 63 across. All three use the cup and barrel of 並び鼓胴, with equal widths of 99 pixels and equal height. The two tilted ends and the outermost flares are squared up.",
+  construction: {
+    en: "Three drum bodies stand upright side by side. Each has a cup at either end and a barrel that swells in the middle. Their flat ends meet at the corners, leaving two long spaces between the bodies.",
+    ja: "鼓の胴を三つ、横に並べて立てます。どの胴も上下に杯の形を付け、真ん中をふくらませます。平らな端の角を合わせ、胴の間に細長いすき間を二つ残します。",
+  },
+  build: mitsuNarabiKodoBuild,
 });

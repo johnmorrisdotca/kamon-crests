@@ -1505,6 +1505,7 @@ export default {
     "sangai-gasa": "三层斗笠",
     "ran-bishi": "兰花菱形",
     "sugi-no-maru": "圆形杉树",
+    "mitsu-narabi-kodo": "并排的三个鼓身",
   },
   families: {
     "hagoita": "羽子板",

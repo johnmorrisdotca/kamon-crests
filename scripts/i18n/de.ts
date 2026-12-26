@@ -1505,6 +1505,7 @@ export default {
     "sangai-gasa": "Drei übereinanderliegende Hüte",
     "ran-bishi": "Orchideenraute",
     "sugi-no-maru": "Zeder im Rund",
+    "mitsu-narabi-kodo": "Drei Trommelkörper nebeneinander",
   },
   families: {
     "hagoita": "Federballschläger",

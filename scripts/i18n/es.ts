@@ -1505,6 +1505,7 @@ export default {
     "sangai-gasa": "Tres sombreros superpuestos",
     "ran-bishi": "Rombo de orquídeas",
     "sugi-no-maru": "Cedro en círculo",
+    "mitsu-narabi-kodo": "Tres cuerpos de tambor lado a lado",
   },
   families: {
     "hagoita": "Pala de volante",

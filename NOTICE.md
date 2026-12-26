@@ -1160,6 +1160,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 三蓋笠 (`sangai-gasa`) was measured from [frame 18](https://dl.ndl.go.jp/pid/780551/1/18), right page, first row, fifth column from the right (三かいがさ). Read 2026-12-26. / 2026年12月26日に18コマ右頁、一段目、右から五列目「三かいがさ」を確認しました。
 - 蘭菱 (`ran-bishi`) was measured from [frame 29](https://dl.ndl.go.jp/pid/780551/1/29), right page, first row, third column from the right (蘭ひし). Read 2026-12-26. / 2026年12月26日に29コマ右頁、一段目、右から三列目「蘭ひし」を確認しました。
 - 杉の丸 (`sugi-no-maru`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, second row, fourth column from the right (すぎのまる). Read 2026-12-26. / 2026年12月26日に44コマ左頁、二段目、右から四列目「すぎのまる」を確認しました。
+- 三つ並び鼓胴 (`mitsu-narabi-kodo`) was measured from [frame 26](https://dl.ndl.go.jp/pid/780551/1/26), left page, second row, fifth column from the right (三ツならびつゞみどう). Read 2026-12-26. / 2026年12月26日に26コマ左頁、二段目、右から五列目「三ツならびつゞみどう」を確認しました。
 
 ## Names, readings and houses
 
