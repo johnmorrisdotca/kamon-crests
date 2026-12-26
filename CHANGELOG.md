@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **中輪に痩せ万字 (`chuwa-ni-yase-manji`).** Four slender arms bend to the left around a small centre. The figure stands on a corner in a medium ring, with its left and right tips farther out than the other two. Measured from frame 34 of the 1891 crest book. 細い腕が四本、中央から伸びて左に曲がります。中輪の中で隅を立て、左右の先を上下の先より外まで伸ばします。1891年の紋帳の34コマの図から寸法を取りました。
 - **重ね井筒 (`kasane-izutsu`).** Four broad planks overlap in turn around a diamond-shaped opening. Each plank shows one end and a short narrow strip along its outer edge. Measured from frame 6 of the 1891 crest book. 菱形の穴を囲んで、太い板を四枚、順に重ねます。板は一端だけが見え、外側に細く短い帯が一本ずつ添います。1891年の紋帳の6コマの図から寸法を取りました。
 - **隅切り角に二つ引 (`sumikiri-kaku-ni-futatsu-hiki`).** Two level bars meet the inner edges of a broad square frame with its four corners cut away. The middle gap is wider than either bar. Measured from frame 43 of the 1891 crest book. 四隅を切った太い四角の枠に、横棒を二本渡して両端を枠につなげます。中央の白いすき間は棒の幅より広くなっています。1891年の紋帳の43コマの図から寸法を取りました。
 - **丸に出二つ引 (`maru-ni-de-futatsu-hiki`).** Two equal bars run through a ring. Their four square ends project beyond the curved sides, with a white band between the bars. Measured from frame 43 of the 1891 crest book. 同じ幅の横棒を二本、輪を通して渡します。四つの端は角を立てて輪の左右に突き出し、棒の間に白い帯を残します。1891年の紋帳の43コマの図から寸法を取りました。

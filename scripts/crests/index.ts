@@ -1008,4 +1008,7 @@ modules.push(sumikiriKakuNiFutatsuHiki);
 import * as kasaneIzutsu from "./kasane-izutsu.ts";
 modules.push(kasaneIzutsu);
 
+import * as chuwaNiYaseManji from "./chuwa-ni-yase-manji.ts";
+modules.push(chuwaNiYaseManji);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
