@@ -221,10 +221,10 @@ export const fusenNanten = defineCrest({
   families: [],
   aliases: ["布仙南天"],
   source: { ...MEIJI_MONCHO, frame: 28, place: { en: "left page, second row, second column from the right: 布仙南天", ja: "左頁、二段目、右から二列目「布仙南天」" }, read: "2026-12-26", measured: true },
-  measured: "The circle is about 328 pixels across. The two upper berries are about 28 pixels across, the three behind the middle one about 40 and the middle one 49. The side leaves are about 132 and 142 pixels long, made equal here at 81 units. The upright leaf is 78 long. The two sides of the rim and the stalks use the mean of the printed curves. The three lower leaves use the lens outline of the 1892 book, frame 23. The small dark marks in the berries are shown as the white highlights of the family berry from frame 23 of the 1892 book.",
+  measured: "The circle is about 328 pixels across. The two upper berries are about 28 pixels across, the three behind the front one about 40 and the front one 49. The side berries sit 22 units either side of the centre so the right highlight clears the front berry. The side leaves are about 132 and 142 pixels long, made equal here at 81 units. The upright leaf is 78 long. The rim and stalks use the mean of the two sides. The three lower leaves and five highlights use the family parts from frame 23 of the 1892 book. The mark touching the front berry’s outline is read as a blemish. All white lines are 1.15 units wide.",
   construction: {
-    en: "Two long leaves arch round a circle, with a small berry at each of their inner tips. Below them four berries sit together, one in front of the other three. Three leaves with white veins spread down from the bunch, the middle one in front.",
-    ja: "二枚の長い葉を円に沿って曲げ、内側の先に小さな実を一つずつ付けます。その下に実を四つ集め、一つを手前に置きます。房から下へ白い葉脈のある葉を三枚広げ、真ん中の葉を手前にします。",
+    en: "Two long leaves arch around a circle, with a small berry at each inner tip. Four berries sit below them, one in front of the other three. Three leaves spread down from the bunch, each with a white vein. The middle leaf lies in front.",
+    ja: "二枚の長い葉を円に沿って曲げ、内側の先に小さな実を一つずつ付けます。その下に実を四つ集め、一つを手前に置きます。房から下へ葉を三枚広げ、それぞれに白い葉脈を一本入れます。真ん中の葉を手前にします。",
   },
   build: fusenNantenBuild,
 });

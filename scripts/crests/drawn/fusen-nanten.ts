@@ -8,7 +8,9 @@ import { fillPart, layerParts } from "../library/layers.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
 import { mirroredParts, solid } from "./solid-parts.ts";
 
-const W = 2;
+import { PAPER } from "../library/part.ts";
+
+const W = PAPER;
 const lens = (width: number, length: number, x: number, y: number, turn: number) => {
   const blade = leafLensOutline(width / length).map((p) => {
     if (p.t !== "A") throw new Error("Expected an arc");
@@ -43,7 +45,7 @@ export const fusenNantenBuild = (c: Builder): void => {
     const options = { motif, paper: W, keyline: W };
     for (const x of [-1, 1]) berry.build(c, [x * 12, 69], 0, 8.6, options);
     berry.build(c, [0, 28], 0, 12, options);
-    for (const x of [-1, 1]) berry.build(c, [x * 20, 14], 0, 12, options);
+    for (const x of [-1, 1]) berry.build(c, [x * 22, 14], 0, 12, options);
     berry.build(c, [0, 6], 0, 14, { ...options, highlight: false });
   }));
 };
