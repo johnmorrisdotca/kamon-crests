@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "itowa-ni-mutsu-tsumi-ishi": "실 고리 안에 쌓은 돌 여섯",
     "yosuji-icho-kuzushi-gion-mamori": "위쪽 잎맥이 네 줄인 은행잎 기온 부적",
     "futasuji-tsutsu-mamori": "끈 두 줄이 있는 엇갈린 부적 통",
     "fusen-choban": "투각 운판",

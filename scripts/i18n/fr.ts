@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "itowa-ni-mutsu-tsumi-ishi": "Six pierres empilées dans un anneau fin",
     "yosuji-icho-kuzushi-gion-mamori": "Amulette de Gion aux feuilles de ginkgo et quatre nervures supérieures",
     "futasuji-tsutsu-mamori": "Tubes à amulette croisés avec deux cordons",
     "fusen-choban": "Gong plat de temple ajouré",
