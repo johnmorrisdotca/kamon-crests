@@ -107,7 +107,7 @@ export const sugiNoMaru = defineCrest({
   families: [],
   aliases: ["すぎのまる"],
   source: { ...MEIJI_MONCHO, frame: 44, place: { en: "left page, second row, fourth column from the right: すぎのまる", ja: "左頁、二段目、右から四列目「すぎのまる」" }, read: "2026-12-26", measured: true },
-  measured: "Measured in the fourth column of frame 44. The outer circle is about 318 pixels across, the crown 290, with its centre about 14 pixels higher. The trunk and seven tiers were about 8 pixels left of centre and are centred here. The branch cuts are the mean of the two sides, with the short broken ticks joined. The seven tiers widen downwards and the lower four are spaced about 19 units apart. The bottom crescent is ink.",
+  measured: "Measured in the fourth column of frame 44. The outer circle is about 318 pixels across, the crown 290, with its centre about 14 pixels higher. The trunk and seven tiers were about 8 pixels left of centre and are centred here. The branch cuts are the mean of the two sides, with the short broken ticks joined. The seven tiers widen downwards and the lower four are spaced about 19 units apart. The lower crescent is ink. Its inner edge is a white arc 2.4 wide at the foot, tapering into the crown on either side.",
   construction: {
     en: "A cedar fills a circle. Seven small pointed tiers run down the middle to a flaring trunk. On both sides the branches curve in from the edge. A crescent of ink follows the round foot of the tree.",
     ja: "杉を円いっぱいに広げます。真ん中には先のとがった小さな形を七段並べ、下に広がる幹につなげます。左右の枝は縁から内側へ曲がります。木の丸い足もとには三日月形を添えます。",
