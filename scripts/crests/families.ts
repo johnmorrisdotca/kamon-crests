@@ -502,6 +502,7 @@ export function tagsForCrest(def: CrestDef, family: string): TagId[] {
  * that the plain 梅鉢's has not. 三つ割り菊 is drawn in its cell's thin ring, so 丸に三つ割り菊 has no plain twin without a frame.
  */
 const KIND_OF: Record<string, VariantKind> = {
+  "mamuki-kakitsubata": "form",
   "mitsu-hi-ogi": "form",
   "maru-ni-tsue-bato": "arrangement",
   "nozoki-umebachi": "arrangement",
