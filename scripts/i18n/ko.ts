@@ -1509,7 +1509,7 @@ export default {
     "hitotsu-ho-no-maru": "돛 하나의 원형",
     "mitsu-ho-no-maru": "돛 셋의 원형",
     "kasumi-ni-ho": "안개 위의 돛",
-    "fusen-ho": "뜬무늬 돛",
+    "fusen-ho": "부선(浮線) 돛",
     "futatsu-irechigai-game": "엇갈려 지나가는 거북 둘",
     "sue-kotoji": "세운 고토 안족",
     "kokumochi-suhama": "검은 원 위의 스하마",

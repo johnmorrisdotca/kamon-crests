@@ -173,7 +173,7 @@ export const kasumiNiHo = defineCrest({
 
 export const fusenHo = defineCrest({
   id: "fusen-ho",
-  name: { en: "Open-pattern sail", ja: "浮線帆" },
+  name: { en: "Floating-line sail", ja: "浮線帆" },
   reading: "ふせんほ",
   romaji: "fusen ho",
   frame: "none",
@@ -181,10 +181,10 @@ export const fusenHo = defineCrest({
   families: [],
   aliases: ["ふせん帆"],
   source: { ...MEIJI_MONCHO, frame: 11, place: { en: "right page, second row, third column from the right: ふせん帆", ja: "右頁、二段目、右から三列目「ふせん帆」" }, read: "2026-12-26", measured: true },
-  measured: "At radius 96 the yard is 106 long and 7 thick, about 17 below the middle. The two seams at its foot, the two side bands and the tips of the arch are mirrored, averaging the two printed sides. The arch is 10 wide, its tip 5 below the rim. The bars above the crossbar are 8 wide and 22 high. The outer line is a rim 2 wide, and the gaps between the side bands and the sail are left open. The side bands meet the arch at one white line on each side.",
+  measured: "At radius 96 the yard is 106 long and 7 thick, about 17 below the middle. The two seams at its foot, the two side bands and the tips of the arch are mirrored, averaging the two printed sides. The arch is 10 wide, its tip 5 below the rim. The bars above the crossbar are 8 wide and 22 high. The outer line is a rim 2 wide, and the gaps between the side bands and the sail are left open. The side bands meet the arch at one white line on each side. Both arch tips reach the yard, with a narrow gap beside each curved upright.",
   construction: {
-    en: "A sail hangs from a yard across the lower half of a circle. Two seams run to the foot. A short post and two stays carry the crossbar above it. Two upright bars stand behind the crossbar, under a pointed arch. Two curved bands sweep down on either side.",
-    ja: "円の下半分に帆桁を横に渡して帆を下げます。縫い目を二本、足もとまで通します。短い柱と綱二本で上の横木を支えます。横木の後ろには縦の棒を二本置き、先のとがった弧で囲みます。左右には曲がった帯を二本ずつ垂らします。",
+    en: "A sail hangs from a yard across the lower half of a circle. Two seams run down to the foot of the sail. A short post and two stays support the crossbar above the yard. Two upright bars stand under a pointed arch. One curved band sweeps down on each side.",
+    ja: "円の下半分に帆桁を横に渡して帆を下げます。縫い目を二本、帆の下端まで通します。短い柱と二本の綱で帆桁の上の横木を支えます。先のとがった弧の下に縦の棒を二本置きます。左右に曲がった帯を一本ずつ垂らします。",
   },
   build: fusenHoBuild,
 });
