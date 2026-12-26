@@ -5,8 +5,8 @@ import { defineCrest } from "./util.ts";
 export const mitsuTachiOmodakaSanmai = defineCrest({
   id: "mitsu-tachi-omodaka-sanmai",
   name: { en: "Three standing arrowheads (three leaves)", ja: "三つ立ち沢瀉（三枚葉）" },
-  reading: "みつたちおもだか（さんまいば）",
-  romaji: "mitsu tachi omodaka (sanmai ba)",
+  reading: "みつたちおもだか",
+  romaji: "mitsu tachi omodaka",
   frame: "none",
   motifs: [{ motif: "sword-leaf", count: 3, arrangement: "triangle" }],
   families: [],
