@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "korin-daki-myoga": "Myogas enlacés de style Korin",
     "daki-myoga-kuzushi": "Myogas enlacés stylisés",
     "chuwa-ni-yase-manji": "Manji élancé dans un anneau moyen",
     "kasane-izutsu": "Margelle de puits à planches superposées",

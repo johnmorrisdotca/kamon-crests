@@ -1101,6 +1101,7 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 (明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
 used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
+- 光琳抱き茗荷 (`korin-daki-myoga`) was measured from [frame 41](https://dl.ndl.go.jp/pid/780551/1/41), left page, first row, first column from the right (光林だきめうが). Read 2026-12-26. / 2026年12月26日に41コマ左頁、一段目、右から一列目「光林だきめうが」を確認しました。
 - 抱き茗荷崩し (`daki-myoga-kuzushi`) was measured from [frame 41](https://dl.ndl.go.jp/pid/780551/1/41), right page, first row, fifth column from the right (だきめうがくづし). Read 2026-12-26. / 2026年12月26日に41コマ右頁、一段目、右から五列目「だきめうがくづし」を確認しました。
 - 中輪に痩せ万字 (`chuwa-ni-yase-manji`) was measured from [frame 34](https://dl.ndl.go.jp/pid/780551/1/34), right page, second row, third column from the right (中わやせまんじ). Read 2026-12-26. / 2026年12月26日に34コマ右頁、二段目、右から三列目「中わやせまんじ」を確認しました。
 - 重ね井筒 (`kasane-izutsu`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780551/1/6), left page, first row, second column from the right (かさねいづつ). Read 2026-12-26. / 2026年12月26日に6コマ左頁、一段目、右から二列目「かさねいづつ」を確認しました。

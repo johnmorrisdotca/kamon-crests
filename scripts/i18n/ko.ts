@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "korin-daki-myoga": "고린 양식으로 감싸 안은 양하",
     "daki-myoga-kuzushi": "양하를 변형한 포옹 무늬",
     "chuwa-ni-yase-manji": "중간 굵기 원 안의 가는 만자",
     "kasane-izutsu": "겹친 우물 테두리",
