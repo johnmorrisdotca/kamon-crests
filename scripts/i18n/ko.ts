@@ -268,6 +268,7 @@ export default {
     "maru-ni-ken-katabami": "원 안의 검 괭이밥",
     "kokumochi-katabami": "검은 원 위의 괭이밥",
     "sakai-katabami": "사카이 괭이밥",
+    "chukage-katabami": "중간 음영 괭이밥",
     "inome-katabami": "하트 눈 괭이밥",
     "karahana": "당화",
     "ken-karahana-kuzushi": "변형한 검 당화",

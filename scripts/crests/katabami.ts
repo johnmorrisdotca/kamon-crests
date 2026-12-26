@@ -2,6 +2,7 @@ import { futowaNiTsuruKatabamiBuild, hanareKenKatabamiBuild, sakaiKatabamiBuild,
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 import { inomeKatabamiBuild } from "./drawn/inome-katabami.ts";
+import { chukageKatabamiBuild } from "./drawn/chukage-katabami.ts";
 
 export const maruNiJakushuKatabami = defineCrest({
   id: "maru-ni-jakushu-katabami",
@@ -114,4 +115,22 @@ export const inomeKatabami = defineCrest({
     ja: "輪の中で三枚のハート形の葉が脇を寄せ合います。丸い芯から各葉に白いしずくを伸ばし、先を幅広く丸めます。",
   },
   build: inomeKatabamiBuild,
+});
+
+export const chukageKatabami = defineCrest({
+  id: "chukage-katabami",
+  name: { en: "Medium-shade wood sorrel", ja: "中陰片喰" },
+  reading: "ちゅうかげかたばみ",
+  romaji: "chū kage katabami",
+  frame: "none",
+  motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: [],
+  source: { ...MEIJI_MONCHO, frame: 17, place: { en: "left page, first row, second column from the right: 中かげのかたばミ", ja: "左頁、一段目、右から二列目「中かげのかたばミ」" }, read: "2026-12-26", measured: true },
+  measured: "The six outer curves and the six inner ones read as two sets of equal lobes. On a 96-unit radius the band measures about 16, the inner lobes about 25 in radius and the white centre 12. The three pairs turn by 120 degrees. The inner sides curve into the centre and the three pointed sepals share one length of 37 from the centre.",
+  construction: {
+    en: "A broad black band surrounds three white heart-shaped leaves. A pointed black sepal rises into each leaf from a small white circle.",
+    ja: "太い黒い縁が三枚の白いハート形の葉を囲みます。小さな白い円から各葉に先のとがった黒いがくを伸ばします。",
+  },
+  build: chukageKatabamiBuild,
 });

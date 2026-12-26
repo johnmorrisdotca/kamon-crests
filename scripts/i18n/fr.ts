@@ -268,6 +268,7 @@ export default {
     "maru-ni-ken-katabami": "Oxalide à épée dans un cercle",
     "kokumochi-katabami": "Oxalide sur disque noir",
     "sakai-katabami": "Oxalide de Sakai",
+    "chukage-katabami": "Oxalide en demi-ombre",
     "inome-katabami": "Oxalide à yeux en cœur",
     "karahana": "Fleur d’arabesque",
     "ken-karahana-kuzushi": "Fleur d’arabesque stylisée à épée",
