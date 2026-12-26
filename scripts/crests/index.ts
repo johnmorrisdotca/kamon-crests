@@ -1103,4 +1103,43 @@ modules.push(kokumochiMitsuBoshi);
 import * as maruNiYotsuBoshi from "./maru-ni-yotsu-boshi.ts";
 modules.push(maruNiYotsuBoshi);
 
+import * as futatsuFujiKuzushi from "./futatsu-fuji-kuzushi.ts";
+modules.push(futatsuFujiKuzushi);
+
+import * as hatsukiMitsuFuji from "./hatsuki-mitsu-fuji.ts";
+modules.push(hatsukiMitsuFuji);
+
+import * as ozekiOmodaka from "./ozeki-omodaka.ts";
+modules.push(ozekiOmodaka);
+
+import * as maruNiMukaiOmodaka from "./maru-ni-mukai-omodaka.ts";
+modules.push(maruNiMukaiOmodaka);
+
+import * as mitsuTachiOmodakaSanmai from "./mitsu-tachi-omodaka-sanmai.ts";
+modules.push(mitsuTachiOmodakaSanmai);
+
+import * as mitsuYoseOmodaka from "./mitsu-yose-omodaka.ts";
+modules.push(mitsuYoseOmodaka);
+
+import * as uraZakura from "./ura-zakura.ts";
+modules.push(uraZakura);
+
+import * as kameiZasaTake from "./kamei-zasa-take.ts";
+modules.push(kameiZasaTake);
+
+import * as itsutsuTachibana from "./itsutsu-tachibana.ts";
+modules.push(itsutsuTachibana);
+
+import * as mitsubaTachibana from "./mitsuba-tachibana.ts";
+modules.push(mitsubaTachibana);
+
+import * as futowaNiKageYahazu from "./futowa-ni-kage-yahazu.ts";
+modules.push(futowaNiKageYahazu);
+
+import * as futatsuYahazu from "./futatsu-yahazu.ts";
+modules.push(futatsuYahazu);
+
+import * as yaguruma from "./yaguruma.ts";
+modules.push(yaguruma);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

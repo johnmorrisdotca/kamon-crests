@@ -502,6 +502,7 @@ export function tagsForCrest(def: CrestDef, family: string): TagId[] {
  * that the plain 梅鉢's has not. 三つ割り菊 is drawn in its cell's thin ring, so 丸に三つ割り菊 has no plain twin without a frame.
  */
 const KIND_OF: Record<string, VariantKind> = {
+  "maru-ni-mukai-omodaka": "arrangement",
   "maru-ni-masu": "form",
   "maru-ni-mitsu-cha-no-mi": "form",
   "mamuki-kakitsubata": "form",
@@ -711,7 +712,7 @@ const TWIN_OF: Record<string, string> = {
 const ORDER_HINT: Record<string, number> = { "hyojun-hosowa": 0.9, hosowa: 1, chuwa: 2, "hyojun-futowa": 2.4, futowa: 2.5, kokumochi: 3, "sangai-bishi": 1, "kasane-sangai-bishi": 2, "inari-bato": 1, "horai-kame": 1, "eda-maru-no-hisago": 1 };
 
 /** The order of the frames among those of one crest: the thin ring, the medium ring, then the shaped frames. */
-const FRAME_ORDER = ["none", "ring-thread", "ring-thin", "ring-medium", "ring-thick", "hexagon", "mokko"];
+const FRAME_ORDER = ["none", "ring-thread", "ring-thin", "ring-medium", "ring-thick", "zigzag", "hexagon", "mokko"];
 
 /** An arrangement that is only the count's way of being set out: one alone, or turned about the centre. */
 const NEUTRAL = new Set(["single", "radial"]);
