@@ -1,6 +1,6 @@
 // 蘭菱: facing sprays inside a lozenge. Measured from frame 29 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, mirrored, rotated, toPath } from "../../construct/compass.ts";
+import { carve, mirrored, reversedRun, rotated, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
 import { solid } from "./solid-parts.ts";
@@ -16,8 +16,8 @@ const upper = [
 const lower = [
   smoothRun([[-7,-62,1],[-25,-46],[-41,-18],[-49,-3],[-46,1],[-38,-2],[-25,-17],[-16,-40],[-7,-59,1]]),
   smoothRun([[-2,-68,1],[-8,-54],[-9,-35],[-17,-7],[-14,-2],[-4,-7],[5,-23],[7,-42],[2,-62,1]]),
-  smoothRun([[8,-60,1],[21,-50],[30,-34],[29,-18],[21,-5],[23,-1],[32,-4],[42,-22],[37,-39],[21,-54],[8,-62,1]]),
-  smoothRun([[10,-57,1],[13,-47],[16,-37],[21,-39],[20,-49],[13,-56,1]]),
+  smoothRun([[1,-70,1],[15,-51],[22,-43],[27,-34],[27,-18],[21,-5],[23,-1],[31,-4],[39,-21],[34,-35],[22,-51],[3,-70,1]]),
+  smoothRun([[9,-52],[11,-47],[13,-40],[16,-37],[19,-40],[17,-46],[13,-51],[10,-53]]),
   smoothRun([[-2,-71,1],[0,-47],[9,-28],[19,-19],[25,-18],[27,-21],[24,-25],[13,-35],[6,-49],[3,-71,1]]),
 ];
 
@@ -27,10 +27,13 @@ export function ranBishiBuild(c: Builder): void {
   const sides = [side,side.map(mirrored)];
   c.group(() => {
     for (const half of [sides,sides.map(run=>run.map(p=>rotated(p,Math.PI)))]) {
-      c.fill("diamond",toPath(carve(half,[]),{k:1}),"evenodd");
+      c.fill("diamond",toPath(carve(half,[]).map(reversedRun),{k:1}),"evenodd");
     }
     for (const spray of [upper,lower]) {
-      for (const ink of stacked(spray.map(part=>solid(part)),2)) c.fill("orchid",toPath(ink,{k:1}),"evenodd");
+      const leaves = stacked(spray.map(part=>solid(part)),2);
+      if (spray === lower) leaves.pop();
+      for (const ink of leaves) c.fill("orchid",toPath(ink.map(reversedRun),{k:1}),"evenodd");
     }
+    c.fill("orchid",toPath([lower[4]],{k:1}),"evenodd");
   });
 }
