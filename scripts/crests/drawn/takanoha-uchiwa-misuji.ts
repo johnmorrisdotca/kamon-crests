@@ -32,7 +32,7 @@ export const takanohaUchiwaMisujiBuild = (c: Builder): void => {
   const handle = tab.map((p, i) => seg(p, tab[(i + 1) % tab.length]));
   const scroll = thickArc([16, -69], 6, 1.8, 160 * DEG, -115 * DEG);
   const hub = carve([disc([0, -57], 17), disc([20, -65], 12), disc([-20, -65], 12), handle], [scroll, scroll.map(mirrored)]);
-  const tips: V[] = [[0, 95], [37, 84], [64, 58], [86, 19], [90, -18], [79, -55]];
+  const tips: V[] = [[0, 95], [37, 84], [64, 58], [86, 19], [90, -18], [73, -51]];
   const radii = [18, 17, 17, 16, 15, 13];
   const rows = [3, 3, 2, 2, 1, 1];
   c.guideCircle(C0, 96);
