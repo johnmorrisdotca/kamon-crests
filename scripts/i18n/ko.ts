@@ -981,6 +981,7 @@ export default {
     "tatami-kamashiki": "접은 솥받침",
     "mutsu-musubi-kamashiki": "매듭 여섯의 솥받침",
     "yatsu-kamashiki": "고리 여덟의 솥받침",
+    "mutsu-kamashiki": "고리 여섯의 솥받침",
     "gion-mamori": "기온 부적",
     "gion-mamori-bishi": "마름모 안의 기온 부적",
     "tachibana-mamori": "다치바나 부적",

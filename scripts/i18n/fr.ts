@@ -981,6 +981,7 @@ export default {
     "tatami-kamashiki": "Dessous de marmite plié",
     "mutsu-musubi-kamashiki": "Dessous de marmite à six nœuds",
     "yatsu-kamashiki": "Dessous de marmite à huit boucles",
+    "mutsu-kamashiki": "Dessous de marmite à six boucles",
     "gion-mamori": "Amulette de Gion",
     "gion-mamori-bishi": "Amulette de Gion dans un losange",
     "tachibana-mamori": "Amulette des Tachibana",

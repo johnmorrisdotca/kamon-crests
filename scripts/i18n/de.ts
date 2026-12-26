@@ -981,6 +981,7 @@ export default {
     "tatami-kamashiki": "Gefalteter Topfuntersetzer",
     "mutsu-musubi-kamashiki": "Topfuntersetzer mit sechs Knoten",
     "yatsu-kamashiki": "Topfuntersetzer mit acht Schlaufen",
+    "mutsu-kamashiki": "Topfuntersetzer mit sechs Schlaufen",
     "gion-mamori": "Gion-Amulett",
     "gion-mamori-bishi": "Gion-Amulett in der Raute",
     "tachibana-mamori": "Tachibana-Amulett",

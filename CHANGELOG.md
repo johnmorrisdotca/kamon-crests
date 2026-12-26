@@ -15,6 +15,7 @@ All notable changes to this project are written here. The format follows
 - **地紙 (`jigami`).** The paper of one folding fan, alone. Measured from frame 37 of the 1891 crest book. 扇の地紙を一枚だけ置いた紋です。1891年の紋帳の37コマの図から寸法を取りました。
 - **地紙に桔梗 (`jigami-ni-kikyo`).** A bellflower in white line on the paper of a folding fan. Measured from frame 37 of the 1891 crest book. 扇の地紙の上に、桔梗の花を白い線で描いた紋です。1891年の紋帳の37コマの図から寸法を取りました。
 - **重ね地紙 (`kasane-jigami`).** Two fan papers of one shape, one above the other. Measured from frame 37 of the 1891 crest book. 同じ形の地紙を二枚、上下にずらして重ねた紋です。1891年の紋帳の37コマの図から寸法を取りました。
+- **六つ釜敷 (`mutsu-kamashiki`).** Six rings, each crossing its neighbours, woven with a seventh round the middle. Measured from frame 22 of the 1891 crest book. となりと交わる六つの輪に、真ん中の輪を通して組んだ紋です。1891年の紋帳の22コマの図から寸法を取りました。
 
 ### Changed
 

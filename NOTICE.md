@@ -1146,6 +1146,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 地紙 (`jigami`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), left page, first row, third column from the right (地紙). Read 2026-12-26. / 2026年12月26日に37コマ左頁、一段目、右から三列目「地紙」を確認しました。
 - 地紙に桔梗 (`jigami-ni-kikyo`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), left page, first row, fifth column from the right (地紙ニききやう). Read 2026-12-26. / 2026年12月26日に37コマ左頁、一段目、右から五列目「地紙ニききやう」を確認しました。
 - 重ね地紙 (`kasane-jigami`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), left page, second row, third column from the right (かさね地). Read 2026-12-26. / 2026年12月26日に37コマ左頁、二段目、右から三列目「かさね地」を確認しました。
+- 六つ釜敷 (`mutsu-kamashiki`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), right page, first row, third column from the right (六ツかましき). Read 2026-12-26. / 2026年12月26日に22コマ右頁、一段目、右から三列目「六ツかましき」を確認しました。
 
 ## Names, readings and houses
 

@@ -981,6 +981,7 @@ export default {
     "tatami-kamashiki": "折叠的锅垫",
     "mutsu-musubi-kamashiki": "六结锅垫",
     "yatsu-kamashiki": "八环锅垫",
+    "mutsu-kamashiki": "六环锅垫",
     "gion-mamori": "祇园守",
     "gion-mamori-bishi": "菱形内的祇园守",
     "tachibana-mamori": "立花护符",

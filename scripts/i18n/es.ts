@@ -981,6 +981,7 @@ export default {
     "tatami-kamashiki": "Base plegada para olla",
     "mutsu-musubi-kamashiki": "Base para olla de seis nudos",
     "yatsu-kamashiki": "Base para olla de ocho lazos",
+    "mutsu-kamashiki": "Base para olla de seis lazos",
     "gion-mamori": "Amuleto de Gion",
     "gion-mamori-bishi": "Amuleto de Gion en un rombo",
     "tachibana-mamori": "Amuleto de los Tachibana",
