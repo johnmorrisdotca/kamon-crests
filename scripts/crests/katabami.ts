@@ -202,7 +202,7 @@ export const kasaneKenKatabami = defineCrest({
   reading: "かさねけんかたばみ",
   romaji: "kasane ken katabami",
   frame: "none",
-  motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }, { motif: "sword", count: 3, arrangement: "radial" }],
+  motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }],
   families: [],
   aliases: [],
   source: { ...MEIJI_MONCHO, frame: 17, place: { en: "left page, second row, second column from the right: かさねツてふ", ja: "左頁、二段目、右から二列目「かさねツてふ」" }, read: "2026-12-26", measured: true },
