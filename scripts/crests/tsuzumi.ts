@@ -97,7 +97,7 @@ export const mitsuNarabiKodo = defineCrest({
   id: "mitsu-narabi-kodo",
   name: { en: "Three drum bodies side by side", ja: "三つ並び鼓胴" },
   reading: "みつならびつづみどう",
-  romaji: "mitsu narabi kodo",
+  romaji: "mitsu narabi tsuzumidō",
   frame: "none",
   motifs: [{ motif: "hand-drum", count: 3, arrangement: "rows" }],
   families: [],
