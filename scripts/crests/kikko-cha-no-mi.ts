@@ -6,7 +6,7 @@ export const kikkoChaNoMi = defineCrest({
   id: "kikko-cha-no-mi",
   name: { en: "Tortoiseshell tea fruits", ja: "亀甲茶の実" },
   reading: "きっこうちゃのみ",
-  romaji: "kikko cha no mi",
+  romaji: "kikkō cha no mi",
   frame: "none",
   motifs: [{ motif: "tea-fruit", count: 3, arrangement: "radial" }],
   families: [],
