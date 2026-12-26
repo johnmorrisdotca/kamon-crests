@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "itowachigai-kanawa": "Trois anneaux fins entrelacés",
     "itsutsu-wachigai": "Cinq arcs entrelacés",
     "wachigai-kuzushi": "Anneaux entrelacés stylisés",
     "korin-daki-myoga": "Myogas enlacés de style Korin",

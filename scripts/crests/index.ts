@@ -1023,4 +1023,7 @@ modules.push(wachigaiKuzushi);
 import * as itsutsuWachigai from "./itsutsu-wachigai.ts";
 modules.push(itsutsuWachigai);
 
+import * as itowachigaiKanawa from "./itowachigai-kanawa.ts";
+modules.push(itowachigaiKanawa);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

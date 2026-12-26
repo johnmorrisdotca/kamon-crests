@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **糸輪違い金輪 (`itowachigai-kanawa`).** Three thin rings form a triangle. The upper ring passes over the left ring at the outer crossing and under it near the middle. On the right it passes under and then over. The left ring covers the right where the two lower rings meet. Measured from frame 18 of the 1891 crest book. 細い輪を三つ、三角形に組みます。上の輪は、左の輪の外側の交わりで上を、中央寄りで下を通ります。右の輪とは逆に交わります。下の二つの輪が重なる所では、左の輪が上にあります。1891年の紋帳の18コマの図から寸法を取りました。
 - **五つ輪違い (`itsutsu-wachigai`).** Five equal curved bands cross in turn around a pentagonal opening. Each runs over one neighbour and under the next. Their ends meet a circular rim. Measured from frame 16 of the 1891 crest book. 同じ幅の弧を五本、五角形の空きを囲むように組みます。各弧は一方の隣の弧の上を通り、もう一方の下を通ります。両端は円の縁につながります。1891年の紋帳の16コマの図から寸法を取りました。
 - **輪違い崩し (`wachigai-kuzushi`).** Four curved lenses surround a white four-pointed star. Eight smaller curved panels spread out to the edge of the circle, two beside each lens. Measured from frame 16 of the 1891 crest book. 四つのレンズ形で、先が四つある白い星を囲みます。それぞれの外側から小さな弧の形を二つずつ、合わせて八つ、円の縁まで広げます。1891年の紋帳の16コマの図から寸法を取りました。
 - **光琳抱き茗荷 (`korin-daki-myoga`).** Two myoga buds meet at the foot. Each has a small lobed tip, overlapping scales with broad openings and a long outer scale that curls inward at the bottom. Measured from frame 41 of the 1891 crest book. 茗荷のつぼみを二つ、根元で寄せます。それぞれの先には小さな丸い山があり、幅広く白く抜いた葉が重なります。外側の長い葉は下で内側へ巻きます。1891年の紋帳の41コマの図から寸法を取りました。
