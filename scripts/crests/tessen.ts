@@ -1,3 +1,4 @@
+import { goyoTessenNakabanaBuild } from "./drawn/goyo-tessen-nakabana.ts";
 import { mitsuwariTessenBuild } from "./drawn/mitsuwari-tessen.ts";
 import { mitsuTachiTessenBuild, yaeTessenBuild } from "./drawn/tessen.ts";
 import { tessenBuild } from "./drawn/tessen-plain.ts";
@@ -145,4 +146,22 @@ export const mitsuwariTessen = defineCrest({
     ja: "丸い形の中心で、先のとがった花びら三枚を合わせます。どの花びらも左右に角があり、先は縁に届きます。花びらの間に小さな杯の形を三つ、縁に沿って置きます。一つの杯から三本のしべが伸び、同じ向きに巻きます。",
   },
   build: mitsuwariTessenBuild,
+});
+
+export const goyoTessenNakabana = defineCrest({
+  id: "goyo-tessen-nakabana",
+  name: { en: "Five-petalled clematis with a flower at the centre", ja: "五葉鉄線の中花" },
+  reading: "ごようてっせんのなかばな",
+  romaji: "goyō tessen no nakabana",
+  frame: "none",
+  motifs: [{ motif: "clematis", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["五ようてつせん"],
+  source: { ...MEIJI_MONCHO, frame: 36, place: { en: "left page, second row, fifth column from the right: 五ようてつせん", ja: "左頁、二段目、右から五列目「五ようてつせん」" }, read: "2026-12-26", measured: true },
+  measured: "The five tips lie 158 to 171 pixels from the middle. The shoulders reach about 65 units at radius 96 and the notches about 62. The five petals are made equal at fifths. The smaller flower is about 68 across, and its six points are made equal at sixths. The print has two curved marks inside it. This cell shares its label with the five whirling petals in frame 34 of the 1892 book.",
+  construction: {
+    en: "Five broad petals with pointed tips surround a smaller flower of six points. A forked white line runs along each of the five petals. Two short curved marks face each other in the middle.",
+    ja: "先のとがった幅広い花びら五枚で、六つの先を持つ小さな花を囲みます。五枚の花びらには、先が二つに分かれる白い筋を一本ずつ入れます。真ん中には短い弧を二本、向かい合わせに置きます。",
+  },
+  build: goyoTessenNakabanaBuild,
 });

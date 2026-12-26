@@ -1514,6 +1514,7 @@ export default {
     "sue-kotoji": "Puente de koto asentado",
     "kokumochi-suhama": "Bandeja en forma de banco de arena sobre disco negro",
     "mitsuwari-tessen": "Clemátide dividida en tres",
+    "goyo-tessen-nakabana": "Clemátide de cinco pétalos con flor central",
   },
   families: {
     "hagoita": "Pala de volante",

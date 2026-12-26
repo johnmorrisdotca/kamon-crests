@@ -1514,6 +1514,7 @@ export default {
     "sue-kotoji": "Aufgestellter Koto-Steg",
     "kokumochi-suhama": "Sandbank-Tablett auf schwarzer Scheibe",
     "mitsuwari-tessen": "Dreigeteilte Clematis",
+    "goyo-tessen-nakabana": "Fünfblättrige Clematis mit Blüte in der Mitte",
   },
   families: {
     "hagoita": "Federballschläger",
