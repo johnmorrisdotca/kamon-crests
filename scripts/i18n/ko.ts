@@ -1289,6 +1289,7 @@ export default {
     "seimei-uroko": "세이메이 여섯 꼭지 비늘",
     "hojo-uroko": "호조 비늘",
     "sumikiri-kaku": "모서리를 깎은 네모",
+    "komochi-sumikiri-kaku": "모서리를 깎은 겹네모",
     "hakkaku-mochi": "둥근 구멍이 있는 팔각",
     "hira-kaku": "납작한 네모",
     "kore-kaku": "가로로 긴 네모 테",

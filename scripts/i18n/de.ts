@@ -1289,6 +1289,7 @@ export default {
     "seimei-uroko": "Seimei-Schuppen mit sechs Spitzen",
     "hojo-uroko": "Hōjō-Schuppen",
     "sumikiri-kaku": "Quadrat mit abgeschnittenen Ecken",
+    "komochi-sumikiri-kaku": "Doppeltes Quadrat mit abgeschnittenen Ecken",
     "hakkaku-mochi": "Achteck mit runder Öffnung",
     "hira-kaku": "Gerade stehendes Quadrat",
     "kore-kaku": "Rechteckiger Rahmen",

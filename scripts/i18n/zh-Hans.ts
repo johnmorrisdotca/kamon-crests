@@ -1289,6 +1289,7 @@ export default {
     "seimei-uroko": "清明六角鳞",
     "hojo-uroko": "北条鳞",
     "sumikiri-kaku": "切角方框",
+    "komochi-sumikiri-kaku": "子母切角方框",
     "hakkaku-mochi": "带圆孔的八角形",
     "hira-kaku": "平置的方框",
     "kore-kaku": "长方框",

@@ -1289,6 +1289,7 @@ export default {
     "seimei-uroko": "Écailles de Seimei à six pointes",
     "hojo-uroko": "Écailles des Hōjō",
     "sumikiri-kaku": "Carré aux angles coupés",
+    "komochi-sumikiri-kaku": "Double carré aux angles coupés",
     "hakkaku-mochi": "Octogone à ouverture ronde",
     "hira-kaku": "Carré à plat",
     "kore-kaku": "Cadre rectangulaire",

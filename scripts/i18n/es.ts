@@ -1289,6 +1289,7 @@ export default {
     "seimei-uroko": "Escamas de seis puntas de Seimei",
     "hojo-uroko": "Escamas de los Hojo",
     "sumikiri-kaku": "Cuadrado de esquinas cortadas",
+    "komochi-sumikiri-kaku": "Doble cuadrado de esquinas cortadas",
     "hakkaku-mochi": "Octágono con apertura redonda",
     "hira-kaku": "Cuadrado de base horizontal",
     "kore-kaku": "Marco rectangular",

@@ -1230,6 +1230,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 太夫角 (`tayu-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, first row, fourth column from the right (太夫角). Read 2026-12-26. / 2026年12月26日に22コマ左頁、一段目、右から四列目「太夫角」を確認しました。
 - 角立て角 (`kakudate-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, second row, second column from the right (角立角). Read 2026-12-26. / 2026年12月26日に22コマ左頁、二段目、右から二列目「角立角」を確認しました。
 - これ角 (`kore-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, second row, third column from the right (これ角). Read 2026-12-26. / 2026年12月26日に22コマ左頁、二段目、右から三列目「これ角」を確認しました。
+- 子持ち隅切り角 (`komochi-sumikiri-kaku`) was measured from [frame 45](https://dl.ndl.go.jp/pid/780551/1/45), right page, first row, fifth column from the right (子持角切). Read 2026-12-26. / 2026年12月26日に45コマ右頁、一段目、右から五列目「子持角切」を確認しました。
 
 ## Names, readings and houses
 

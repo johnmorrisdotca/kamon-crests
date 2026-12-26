@@ -1,4 +1,5 @@
 import { MEIJI_MONCHO } from "./books.ts";
+import { komochiSumikiriKakuBuild } from "./drawn/komochi-sumikiri-kaku.ts";
 import { koreKakuBuild } from "./drawn/kore-kaku.ts";
 import { kakudateKakuBuild } from "./drawn/kakudate-kaku.ts";
 import { tayuKakuBuild } from "./drawn/tayu-kaku.ts";
@@ -92,4 +93,22 @@ export const koreKaku = defineCrest({
     ja: "長い辺が水平になるように四角い枠を置きます。横の長さは縦の一倍半です。中に四角い穴を空け、四辺の幅をそろえます。",
   },
   build: koreKakuBuild,
+});
+
+export const komochiSumikiriKaku = defineCrest({
+  id: "komochi-sumikiri-kaku",
+  name: { en: "Doubled cut-corner square", ja: "子持ち隅切り角" },
+  reading: "こもちすみきりかく",
+  romaji: "komochi sumikiri kaku",
+  frame: "none",
+  motifs: [{ motif: "cut-corner-square", count: 2, arrangement: "stacked" }],
+  families: [],
+  aliases: ["子持角切"],
+  source: { ...MEIJI_MONCHO, frame: 45, place: { en: "right page, first row, fifth column from the right: 子持角切", ja: "右頁、一段目、右から五列目「子持角切」" }, read: "2026-12-26", measured: true },
+  measured: "The three eight-sided outlines span about 303, 218 and 187 pixels between opposite straight sides. With the outer corners on the circle of radius 96 the half-widths are 89, 64 and 55. The four cuts at each size are matched at 45 degrees. The close pair of lines gives the narrow inner band, with a white gap of 2 units taken from the inside of the broad band.",
+  construction: {
+    en: "A broad square frame has all four corners cut away. A second, narrower frame follows its inner edge, with one white line between them. Each frame has eight sides.",
+    ja: "太い四角い枠の四隅を切り落とします。その内側に、白い筋を一本はさんで細い枠を重ねます。どちらの枠も辺は八つです。",
+  },
+  build: komochiSumikiriKakuBuild,
 });
