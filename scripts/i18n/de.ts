@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "futasuji-tsutsu-mamori": "Gekreuzte Amulettröhren mit zwei Schnüren",
     "fusen-choban": "Durchbrochene Tempelgongplatte",
     "dansen-choban-sukashi": "Fächerförmige Gongplatte mit einer Öffnung",
     "cha-no-mi-bishi": "Raute aus Teefrüchten",

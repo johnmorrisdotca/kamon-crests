@@ -1165,6 +1165,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 茶の実菱 (`cha-no-mi-bishi`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780551/1/14), right page, second row, second column from the right (茶のみひし). Read 2026-12-26. / 2026年12月26日に14コマ右頁、二段目、右から二列目「茶のみひし」を確認しました。
 - 団扇打板の透かし (`dansen-choban-sukashi`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), left page, first row, fourth column from the right (さんせんちやうちん). Read 2026-12-26. / 2026年12月26日に12コマ左頁、一段目、右から四列目「さんせんちやうちん」を確認しました。
 - 浮線打板 (`fusen-choban`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), left page, first row, fifth column from the right (ふせんちやうちん). Read 2026-12-26. / 2026年12月26日に12コマ左頁、一段目、右から五列目「ふせんちやうちん」を確認しました。
+- 二筋筒守 (`futasuji-tsutsu-mamori`) was measured from [frame 35](https://dl.ndl.go.jp/pid/780551/1/35), right page, first row, first column from the right (つゝまもり). Read 2026-12-26. / 2026年12月26日に35コマ右頁、一段目、右から一列目「つゝまもり」を確認しました。
 
 ## Names, readings and houses
 
