@@ -1112,6 +1112,30 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 丸に出二つ引 (`maru-ni-de-futatsu-hiki`) was measured from [frame 43](https://dl.ndl.go.jp/pid/780551/1/43), right page, second row, third column from the right (丸ニ出二ツ引). Read 2026-12-26. / 2026年12月26日に43コマ右頁、二段目、右から三列目「丸ニ出二ツ引」を確認しました。
 - 細輪に三つ引 (`hosowa-ni-mitsu-hiki`) was measured from [frame 43](https://dl.ndl.go.jp/pid/780551/1/43), right page, first row, fourth column from the right (細わ三ツ引). Read 2026-12-26. / 2026年12月26日に43コマ右頁、一段目、右から四列目「細わ三ツ引」を確認しました。
 - 新田中黒 (`nitta-nakaguro`) was measured from [frame 43](https://dl.ndl.go.jp/pid/780551/1/43), right page, first row, third column from the right (新田中黒). Read 2026-12-26. / 2026年12月26日に43コマ右頁、一段目、右から三列目「新田中黒」を確認しました。
+- 丸に四つ星 (`maru-ni-yotsu-boshi`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), left page, second row, second column from the right (丸ニ四ツ星). Read 2026-12-26. / 2026年12月26日に10コマ左頁、二段目、右から二列目「丸ニ四ツ星」を確認しました。
+
+- 石持ち三つ星 (`kokumochi-mitsu-boshi`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), left page, second row, first column from the right (石持三ツぼし). Read 2026-12-26. / 2026年12月26日に10コマ左頁、二段目、右から一列目「石持三ツぼし」を確認しました。
+
+- 丸に重ね二つ星 (`maru-ni-kasane-futatsu-boshi`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), right page, second row, fourth column from the right (丸ニかさね二ツぼし). Read 2026-12-26. / 2026年12月26日に10コマ右頁、二段目、右から四列目「丸ニかさね二ツぼし」を確認しました。
+
+- 八重唐花 (`yae-karahana`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), right page, first row, first column from the right (八重から花). Read 2026-12-26. / 2026年12月26日に22コマ右頁、一段目、右から一列目「八重から花」を確認しました。
+
+- 剣四つ唐花 (`ken-yotsu-karahana`) was measured from [frame 21](https://dl.ndl.go.jp/pid/780551/1/21), left page, second row, fifth column from the right (けん四ツから花). Read 2026-12-26. / 2026年12月26日に21コマ左頁、二段目、右から五列目「けん四ツから花」を確認しました。
+
+- 糸輪に剣三つ唐花 (`itowa-ni-ken-mitsu-karahana`) was measured from [frame 21](https://dl.ndl.go.jp/pid/780551/1/21), left page, second row, fourth column from the right (糸わけん三ツから花). Read 2026-12-26. / 2026年12月26日に21コマ左頁、二段目、右から四列目「糸わけん三ツから花」を確認しました。
+
+- 中輪に作り鶴 (`chuwa-ni-tsukuri-zuru`) was measured from [frame 26](https://dl.ndl.go.jp/pid/780551/1/26), left page, second row, second column from the right (中わつくりつる). Read 2026-12-26. / 2026年12月26日に26コマ左頁、二段目、右から二列目「中わつくりつる」を確認しました。
+
+- 重ね銀杏 (`kasane-icho`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780551/1/6), right page, second row, second column from the right (かさねいてふ). Read 2026-12-26. / 2026年12月26日に6コマ右頁、二段目、右から二列目「かさねいてふ」を確認しました。
+
+- 剣銀杏 (`ken-icho`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780551/1/6), right page, second row, first column from the right (けんいてふ). Read 2026-12-26. / 2026年12月26日に6コマ右頁、二段目、右から一列目「けんいてふ」を確認しました。
+
+- 蛇の目銀杏 (`janome-icho`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780551/1/6), right page, first row, fifth column from the right (蛇目いてふ). Read 2026-12-26. / 2026年12月26日に6コマ右頁、一段目、右から五列目「蛇目いてふ」を確認しました。
+
+- 亀甲三つ銀杏 (`kikko-mitsu-icho`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780551/1/6), right page, first row, third column from the right (亀甲三ツいてふ). Read 2026-12-26. / 2026年12月26日に6コマ右頁、一段目、右から三列目「亀甲三ツいてふ」を確認しました。
+
+- 三つ割り銀杏 (`mitsuwari-icho`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780551/1/6), right page, first row, second column from the right (三ツわりいてふ). Read 2026-12-26. / 2026年12月26日に6コマ右頁、一段目、右から二列目「三ツわりいてふ」を確認しました。
+
 - 四つ違い石 (`yotsu-chigai-ishi`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), right page, second row, third column from the right (四ツちがい石). Read 2026-12-24. / 2026年12月24日に8コマ右頁、二段目、右から三列目「四ツちがい石」を確認しました。
 - 子持ち菱 (`komochi-bishi`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), right page, first row, first column from the right (子持いし). Read 2026-12-24. / 2026年12月24日に42コマ右頁、一段目、右から一列目「子持いし」を確認しました。
 - 寄せ角 (`yose-kaku`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), right page, first row, second column from the right (よせ角). Read 2026-12-24. / 2026年12月24日に23コマ右頁、一段目、右から二列目「よせ角」を確認しました。

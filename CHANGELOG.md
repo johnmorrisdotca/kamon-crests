@@ -8,6 +8,30 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **丸に四つ星 (`maru-ni-yotsu-boshi`).** Four round stars stand around an open middle in a circle. Measured from frame 10 of the 1891 crest book. 輪の中に丸い星を四つ、中央を空けて上下左右に並べた紋です。1891年の紋帳の10コマの図から寸法を取りました。
+
+- **石持ち三つ星 (`kokumochi-mitsu-boshi`).** Three white stars stand apart on a black disc. Measured from frame 10 of the 1891 crest book. 黒い円の中に白い星を三つ、互いに離して置いた紋です。1891年の紋帳の10コマの図から寸法を取りました。
+
+- **丸に重ね二つ星 (`maru-ni-kasane-futatsu-boshi`).** Two round stars overlap in a circle, the right one in front. Measured from frame 10 of the 1891 crest book. 輪の中で丸い星を二つ重ね、右の星を手前に置いた紋です。1891年の紋帳の10コマの図から寸法を取りました。
+
+- **八重唐花 (`yae-karahana`).** Five broad petals surround a disc, with five more petals behind them. Measured from frame 22 of the 1891 crest book. 丸い中心のまわりに幅の広い花びらを五枚並べ、その後ろにもう五枚を重ねた紋です。1891年の紋帳の22コマの図から寸法を取りました。
+
+- **剣四つ唐花 (`ken-yotsu-karahana`).** Four petals alternate with four sword points around one disc. Measured from frame 21 of the 1891 crest book. 丸い中心のまわりに花びらと剣先を四つずつ交互に並べた紋です。1891年の紋帳の21コマの図から寸法を取りました。
+
+- **糸輪に剣三つ唐花 (`itowa-ni-ken-mitsu-karahana`).** Three petals alternate with three swords in a thread ring. Measured from frame 21 of the 1891 crest book. 糸輪の中に花びらと剣を三つずつ交互に並べた紋です。1891年の紋帳の21コマの図から寸法を取りました。
+
+- **中輪に作り鶴 (`chuwa-ni-tsukuri-zuru`).** A crane faces left inside a rounded arch in a medium ring. Measured from frame 26 of the 1891 crest book. 中輪の中で、上の丸い枠の中に左向きの鶴を描いた紋です。1891年の紋帳の26コマの図から寸法を取りました。
+
+- **重ね銀杏 (`kasane-icho`).** Three overlapping ginkgo leaves form a circle. Measured from frame 6 of the 1891 crest book. 三枚の銀杏の葉を重ねて円を作る紋です。1891年の紋帳の6コマの図から寸法を取りました。
+
+- **剣銀杏 (`ken-icho`).** Three ginkgo leaves alternate with three swords around a round disc. Measured from frame 6 of the 1891 crest book. 中央の丸のまわりに銀杏の葉と剣を三つずつ交互に並べた紋です。1891年の紋帳の6コマの図から寸法を取りました。
+
+- **蛇の目銀杏 (`janome-icho`).** Three ginkgo leaves turn around a central disc, with a curved gap between each pair. Measured from frame 6 of the 1891 crest book. 中央の丸のまわりに銀杏の葉を三枚巡らせ、葉の間に弧のすき間を残した紋です。1891年の紋帳の6コマの図から寸法を取りました。
+
+- **亀甲三つ銀杏 (`kikko-mitsu-icho`).** Three ginkgo leaves form a hexagon with hollow sides and a collar at every other corner. Measured from frame 6 of the 1891 crest book. 三枚の銀杏の葉で辺のくぼんだ六角形を作り、一つおきの角に短い節を付けた紋です。1891年の紋帳の6コマの図から寸法を取りました。
+
+- **三つ割り銀杏 (`mitsuwari-icho`).** Three ginkgo leaves circle an open middle, their stalks following the rim. Measured from frame 6 of the 1891 crest book. 三枚の銀杏の葉が中央を空けて巡り、柄が円の縁に沿う紋です。1891年の紋帳の6コマの図から寸法を取りました。
+
 - **菫 (`sumire`).** One violet of five round petals, with a small toothed leaf on each side, a tall leaf under it and two broad leaves. Measured from frame 44 of the 1891 crest book. 五つの丸い花びらの菫を一輪描き、両脇に先の分かれた小さな葉、下にまっすぐな葉と幅の広い二枚の葉を添えた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 - **三本傘 (`sanbon-gasa`).** One open umbrella stands over two closed ones, whose sticks cross behind its handle. Measured from frame 18 of the 1891 crest book. 開いた傘を一本立て、その下に閉じた傘を二本、柄を交差させて置いた紋です。1891年の紋帳の18コマの図から寸法を取りました。
 - **南天菱（離れ房） (`nanten-bishi-hanare-fusa`).** Four leaves form a lozenge around two separate bunches of seven berries. Measured from frame 28 of the 1891 crest book. 葉を四枚並べた菱形の中に、実を七つずつ付けた房を二つ離して置く紋です。1891年の紋帳の28コマの図から寸法を取りました。

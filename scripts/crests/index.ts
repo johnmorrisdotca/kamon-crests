@@ -1067,4 +1067,40 @@ modules.push(itsutsuWachigai);
 import * as itowachigaiKanawa from "./itowachigai-kanawa.ts";
 modules.push(itowachigaiKanawa);
 
+import * as mitsuwariIcho from "./mitsuwari-icho.ts";
+modules.push(mitsuwariIcho);
+
+import * as kikkoMitsuIcho from "./kikko-mitsu-icho.ts";
+modules.push(kikkoMitsuIcho);
+
+import * as janomeIcho from "./janome-icho.ts";
+modules.push(janomeIcho);
+
+import * as kenIcho from "./ken-icho.ts";
+modules.push(kenIcho);
+
+import * as kasaneIcho from "./kasane-icho.ts";
+modules.push(kasaneIcho);
+
+import * as chuwaNiTsukuriZuru from "./chuwa-ni-tsukuri-zuru.ts";
+modules.push(chuwaNiTsukuriZuru);
+
+import * as itowaNiKenMitsuKarahana from "./itowa-ni-ken-mitsu-karahana.ts";
+modules.push(itowaNiKenMitsuKarahana);
+
+import * as kenYotsuKarahana from "./ken-yotsu-karahana.ts";
+modules.push(kenYotsuKarahana);
+
+import * as yaeKarahana from "./yae-karahana.ts";
+modules.push(yaeKarahana);
+
+import * as maruNiKasaneFutatsuBoshi from "./maru-ni-kasane-futatsu-boshi.ts";
+modules.push(maruNiKasaneFutatsuBoshi);
+
+import * as kokumochiMitsuBoshi from "./kokumochi-mitsu-boshi.ts";
+modules.push(kokumochiMitsuBoshi);
+
+import * as maruNiYotsuBoshi from "./maru-ni-yotsu-boshi.ts";
+modules.push(maruNiYotsuBoshi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
