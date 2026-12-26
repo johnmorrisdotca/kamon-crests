@@ -4,7 +4,7 @@ import { defineCrest } from "./util.ts";
 
 export const futatsuFujiKuzushi = defineCrest({
   id: "futatsu-fuji-kuzushi",
-  name: { en: "Stylized two wisterias", ja: "二つ藤崩し" },
+  name: { en: "Stylized wisteria", ja: "二つ藤崩し" },
   reading: "ふたつふじくずし",
   romaji: "futatsu fuji kuzushi",
   frame: "none",

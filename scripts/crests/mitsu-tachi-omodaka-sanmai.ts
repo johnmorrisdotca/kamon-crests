@@ -10,8 +10,8 @@ export const mitsuTachiOmodakaSanmai = defineCrest({
   frame: "none",
   motifs: [{ motif: "sword-leaf", count: 3, arrangement: "triangle" }],
   families: [],
-  aliases: ["三ツたちおもだか"],
-  source: { ...MEIJI_MONCHO, frame: 15, place: { en: "left page, second row, third column from the right: 三ツたちおもだか", ja: "左頁、二段目、右から三列目「三ツたちおもだか」" }, read: "2026-12-26", measured: true },
+  aliases: ["三ツたちおもたか"],
+  source: { ...MEIJI_MONCHO, frame: 15, place: { en: "left page, second row, third column from the right: 三ツたちおもたか", ja: "左頁、二段目、右から三列目「三ツたちおもたか」" }, read: "2026-12-26", measured: true },
   measured: "Frame 15, about 1.6 print pixels to the unit. The full height is 192. The upper leaf is 84 wide and the side leaves are about 70 wide. Their joints are 47 and 51 from the axis, both set at 49 here. The left leaf has a short bent stalk, the right one a single curved line. Both have the left stalk here. The leaf tips and veins are reflected across the upright stem.",
   construction: {
     en: "One arrowhead leaf stands in front of two lower ones. Each has three points and three white veins meeting at a round joint. A straight stem runs down the middle and a short curved stalk hangs from each side leaf.",

@@ -1,5 +1,6 @@
 // 二つ藤崩し: three flowers turned inwards, each with a pair of leaves along the rim. Frame 35 of the 1891 book.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { DEG, bowedArc, carve, disc, mirrored, onCircle, shortArc, thickArc, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -24,5 +25,5 @@ export const futatsuFujiKuzushiBuild = (c: Builder): void => {
   const unit = [...bloom, ...leaf, ...leaf.map((loop) => loop.map(mirrored)), head];
   c.precision(3);
   c.guideCircle(C0, R);
-  for (const turn of [0, 120, 240]) c.fill("wisteria", toPath(unit, { k: 1, turn }), "evenodd");
+  for (const turn of [0, 120, 240]) c.fill("wisteria", toPath(unit.map(clockwiseOutline), { k: 1, turn }), "evenodd");
 };

@@ -1,5 +1,6 @@
 // 五つ橘: five fruits, each backed by three leaves, with a long leaf between neighbours. Frame 24 of the 1891 book.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { DEG, bowedArc, disc, mirrored, rotated, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -31,6 +32,6 @@ export const itsutsuTachibanaBuild = (c: Builder): void => {
   const unit = parts.slice(0, -2).flat();
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("tachibana", toPath([hub], { k: 1 }));
-  for (const turn of [0, 72, 144, 216, 288]) c.fill("tachibana", toPath(unit, { k: 1, turn: turn + 3 }), "evenodd");
+  c.fill("tachibana", toPath([hub].map(clockwiseOutline), { k: 1 }));
+  for (const turn of [0, 72, 144, 216, 288]) c.fill("tachibana", toPath(unit.map(clockwiseOutline), { k: 1, turn: turn + 3 }), "evenodd");
 };

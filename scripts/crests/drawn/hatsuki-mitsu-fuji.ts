@@ -1,5 +1,6 @@
 // 葉付き三つ藤: three flowers and three leaves, alternately, from frame 35 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { DEG, carve, disc, mirrored, rotated, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -16,9 +17,9 @@ export const hatsukiMitsuFujiBuild = (c: Builder): void => {
   const bloom = carve([petal], [space, side, side.map(mirrored), ...line([[0, 10, 1], [0, 38, 1]], 5.4)]);
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("wisteria", toPath([heart, disc([0, 0], 2.3)], { k: 1 }), "evenodd");
+  c.fill("wisteria", toPath([heart, disc([0, 0], 2.3)].map(clockwiseOutline), { k: 1 }), "evenodd");
   for (const turn of [0, 120, 240]) {
-    c.fill("wisteria", toPath(blade, { k: 1, turn }), "evenodd");
-    c.fill("wisteria", toPath(bloom, { k: 1, turn: turn + 60 }), "evenodd");
+    c.fill("wisteria", toPath(blade.map(clockwiseOutline), { k: 1, turn }), "evenodd");
+    c.fill("wisteria", toPath(bloom.map(clockwiseOutline), { k: 1, turn: turn + 60 }), "evenodd");
   }
 };

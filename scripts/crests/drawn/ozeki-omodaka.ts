@@ -1,5 +1,6 @@
 // 大関沢瀉: a standing arrowhead in a band of sixteen peaks. Frame 15 of the 1891 book.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { DEG, onCircle, seg, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -16,7 +17,7 @@ export const ozekiOmodakaBuild = (c: Builder): void => {
   c.guideCircle(C0, 84);
   c.guideCircle(C0, 82);
   c.guideCircle(C0, 70);
-  c.fill("frame", toPath([edge(R, 84), edge(82, 70)], { k: 1 }), "evenodd");
+  c.fill("frame", toPath([edge(R, 84), edge(82, 70)].map(clockwiseOutline), { k: 1 }), "evenodd");
   standingOmodakaBuild(c, "sword-leaf", {
     hub: [0, 4],
     top: 61,
@@ -39,5 +40,6 @@ export const ozekiOmodakaBuild = (c: Builder): void => {
     stemFoot: [10, -70],
     stemRadius: 104,
     stemWidths: [6, 5],
+    clockwise: true,
   });
 };

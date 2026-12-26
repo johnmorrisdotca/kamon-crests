@@ -652,7 +652,7 @@ export default {
     "maru-ni-agari-fuji": "Aufsteigende Glyzine im Kreis",
     "fuji-hanabishi": "Glyzinenblütenraute",
     "fuji-no-maru": "Glyzinenkranz",
-    "futatsu-fuji-kuzushi": "Abgewandelte zwei Glyzinien",
+    "futatsu-fuji-kuzushi": "Stilisierte Glyzine",
     "hatsuki-mitsu-fuji": "Drei Glyzinienblüten mit Blättern",
     "futatsu-fuji": "Zwei Glyzinenzweige",
     "futatsu-fuji-domoe": "Zwei Glyzinen-Tomoe",

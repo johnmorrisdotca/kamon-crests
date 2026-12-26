@@ -1,5 +1,6 @@
 // 丸に向かい沢瀉: the two leaves alone from frame 15 of the 1891 book.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { carve, disc, mirrored, toPath } from "../../construct/compass.ts";
 import { RING_GAP } from "../../construct/builder.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
@@ -19,6 +20,6 @@ export const maruNiMukaiOmodakaBuild = (c: Builder): void => {
   const half = [...carve([leaf], ribs), ...carve([stalk], [leaf, ...line([[3, -46, 1], [20, -44], [34, -39, 1]], 4)])];
   c.precision(3);
   const k = (c.ring("ring-medium") - RING_GAP) / 75;
-  c.fill("sword-leaf", toPath(half, { k }), "evenodd");
-  c.fill("sword-leaf", toPath(half.map((loop) => loop.map(mirrored)), { k }), "evenodd");
+  c.fill("sword-leaf", toPath(half.map(clockwiseOutline), { k }), "evenodd");
+  c.fill("sword-leaf", toPath(half.map((loop) => loop.map(mirrored)).map(clockwiseOutline), { k }), "evenodd");
 };

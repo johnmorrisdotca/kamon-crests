@@ -10,8 +10,8 @@ export const maruNiMukaiOmodaka = defineCrest({
   frame: "ring-medium",
   motifs: [{ motif: "sword-leaf", count: 2, arrangement: "facing" }],
   families: [],
-  aliases: ["丸ニ向ひ沢だか"],
-  source: { ...MEIJI_MONCHO, frame: 15, place: { en: "left page, first row, third column from the right: 丸ニ向ひ沢だか", ja: "左頁、一段目、右から三列目「丸ニ向ひ沢だか」" }, read: "2026-12-26", measured: true },
+  aliases: ["丸に向ひ沢だか"],
+  source: { ...MEIJI_MONCHO, frame: 15, place: { en: "left page, first row, third column from the right: 丸に向ひ沢だか", ja: "左頁、一段目、右から三列目「丸に向ひ沢だか」" }, read: "2026-12-26", measured: true },
   measured: "Frame 15. The printed ring has a radius of about 155 pixels and a band 29 wide. The two leaves have a common tip and a short stalk each. Their joints stand 74 and 80 pixels from the axis. The halves are averaged and reflected with a narrow gap at the tips. The package's medium ring and white gap (rule 6) leave a little more room above the tips and below the stalks.",
   construction: {
     en: "Two arrowhead leaves face each other in a circle. Each has a white round joint, a vein running from top to bottom, a second vein pointing inwards and a short curved stalk.",

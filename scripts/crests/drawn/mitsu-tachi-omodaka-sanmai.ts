@@ -1,5 +1,6 @@
 // 三つ立ち沢瀉（三枚葉）: the upper leaf stands before a lower pair. Frame 15 of the 1891 book.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { carve, disc, mirrored, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -22,7 +23,7 @@ export const mitsuTachiOmodakaSanmaiBuild = (c: Builder): void => {
   const trunk = carve([stem], [leaf, ...pair(line([[42, -11, 1], [19, -3], [0, 13, 1]], 4))]);
   c.precision(3);
   c.guideCircle(C0, R);
-  const ink = (parts: Region[]): void => c.fill("sword-leaf", toPath(parts, { k: 1 }), "evenodd");
+  const ink = (parts: Region[]): void => c.fill("sword-leaf", toPath(parts.map(clockwiseOutline), { k: 1 }), "evenodd");
   ink(front);
   ink(lower);
   ink(lower.map((loop) => loop.map(mirrored)));

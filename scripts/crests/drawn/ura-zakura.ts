@@ -1,5 +1,6 @@
 // 裏桜: the back of the five-petalled blossom, with the calyx and a curved stalk. Frame 38 of the 1891 book.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { DEG, carve, circleThrough, shortArc, mirrored, onCircle, reversedRun, rotated, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -21,5 +22,5 @@ export const uraZakuraBuild = (c: Builder): void => {
   ];
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("cherry", toPath(carve([flower], [...calyx, ...stalk]), { k: 1 }), "evenodd");
+  c.fill("cherry", toPath(carve([flower], [...calyx, ...stalk]).map(clockwiseOutline), { k: 1 }), "evenodd");
 };
