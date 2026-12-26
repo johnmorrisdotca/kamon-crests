@@ -1,7 +1,7 @@
 // 銀杏崩し祇園守（四筋）, frame 35 of the 1891 crest book. Four ginkgo leaves around the crossed strips.
 import type { Builder } from "../../construct/builder.ts";
 import { arcTo, carve, DEG, disc, onCircle, rotated, seg, thickArc, toPath } from "../../construct/compass.ts";
-import type { Region } from "../../construct/compass.ts";
+import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
@@ -9,7 +9,7 @@ import { mirroredParts, solid } from "./solid-parts.ts";
 
 const crown = smoothRun([[-61, 62], [-48, 78], [-21, 89], [4, 93], [31, 89], [52, 77], [61, 62], [53, 48], [32, 38], [0, 32], [-26, 36], [-52, 44]]);
 const secondVeinEnd = 114 * DEG;
-const secondVeinCentre = [0, -23] as const;
+const secondVeinCentre: V = [0, -23];
 const curlRadius = 5;
 const curlCentre = onCircle(secondVeinCentre, 92 - curlRadius, secondVeinEnd);
 const crownVeins = [
