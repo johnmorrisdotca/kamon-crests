@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { futowaNiHeishiBuild } from "./drawn/futowa-ni-heishi.ts";
 import { futatsuHeishiBuild, maruNiHeishiBuild, mitsuHeishiBuild, sumikiriKakuNiFutatsuHeishiBuild } from "./drawn/heishi.ts";
 import { defineCrest } from "./util.ts";
 
@@ -71,4 +72,22 @@ export const mitsuHeishi = defineCrest({
   measured: "The book's flasks, in its pixels from the middle: each 162.5 high and 132.5 across the cap, the ringed flask at 0.678; the upper one's origin 66 up, the lower ones' 92.5 to either side and 66.5 down (the book's upper flask stands 9.5 left of the middle; here it is centred).",
   source: { ...SHINSEN_MONCHO, frame: 10, place: { en: "left page, first row, fourth column from the right: 三ッ瓶子", ja: "左頁、一段目、右から四列目「三ッ瓶子」" }, read: "2026-11-28", measured: true },
   build: mitsuHeishiBuild,
+});
+
+export const futowaNiHeishi = defineCrest({
+  id: "futowa-ni-heishi",
+  name: { en: "Sake flask in a thick ring", ja: "太輪に瓶子" },
+  reading: "ふとわにへいし",
+  romaji: "futowa ni heishi",
+  frame: "ring-thick",
+  motifs: [{ motif: "sake-flask", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["大わニへいし"],
+  source: { ...MEIJI_MONCHO, frame: 11, place: { en: "left page, first row, third column from the right: 大わニへいし", ja: "左頁、一段目、右から三列目「大わニへいし」" }, read: "2026-12-26", measured: true },
+  measured: "In print pixels: the ring is 147 across the radius to its outer line and 92 to its inner one, drawn at that width; the bottle is 45 across at the waist, 78 at the foot and 160 high with its cap. The two sides differ, most in the cord ends: the left one meets the ring 23 degrees above the level line and the right one 55. Both are equal here, each the mean of the two. The printed cord ends touch the ring, ours stop a white line short of it. The two black marks on the middle line, a dot on the paper and a short drop under it, are white. A hooked stroke beside the left flap and the specks round it are left out.",
+  construction: {
+    en: "A very broad ring with a small gourd-shaped sake bottle inside. Folded paper covers the mouth of the bottle: a round top above, a flap spread to each side and a tongue with a white dot hanging in the middle. A band ties the paper, and its cord makes a loop on each side with a short end that runs out to the ring.",
+    ja: "とても太い輪の中に、くびれのある小さな瓶子を立てます。口には折った紙をかぶせます。上は丸く、左右に一枚ずつ広がり、真ん中には白い点のある舌の形が垂れます。紙は帯で結び、左右に紐の輪を一つずつ作って、短い端を太い輪のほうへ伸ばします。",
+  },
+  build: futowaNiHeishiBuild,
 });

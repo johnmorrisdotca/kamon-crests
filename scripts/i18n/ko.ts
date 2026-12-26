@@ -1116,6 +1116,7 @@ export default {
     "kawari-ippon-hei": "변형 외고헤이",
     "futatsu-heishi": "술병 둘",
     "maru-ni-heishi": "원 안의 술병",
+    "futowa-ni-heishi": "굵은 고리 안의 술병",
     "mitsu-heishi": "술병 셋",
     "sumikiri-kaku-ni-futatsu-heishi": "모서리를 깎은 네모 안의 술병 둘",
     "maru-ni-ho": "원 안의 돛",

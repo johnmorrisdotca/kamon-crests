@@ -1116,6 +1116,7 @@ export default {
     "kawari-ippon-hei": "Einzelner Gohei-Stab als Variante",
     "futatsu-heishi": "Zwei Sakeflaschen",
     "maru-ni-heishi": "Sakeflasche im Kreis",
+    "futowa-ni-heishi": "Sakeflasche im dicken Ring",
     "mitsu-heishi": "Drei Sakeflaschen",
     "sumikiri-kaku-ni-futatsu-heishi": "Zwei Sakeflaschen im Quadrat mit abgeschnittenen Ecken",
     "maru-ni-ho": "Segel im Kreis",

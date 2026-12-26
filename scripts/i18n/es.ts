@@ -1116,6 +1116,7 @@ export default {
     "kawari-ippon-hei": "Vara gohei única, variante",
     "futatsu-heishi": "Dos botellas de sake",
     "maru-ni-heishi": "Botella de sake en un círculo",
+    "futowa-ni-heishi": "Botella de sake en un aro grueso",
     "mitsu-heishi": "Tres botellas de sake",
     "sumikiri-kaku-ni-futatsu-heishi": "Dos botellas de sake en un cuadrado de esquinas cortadas",
     "maru-ni-ho": "Vela en un círculo",
