@@ -1507,6 +1507,7 @@ export default {
     "sugi-no-maru": "Zeder im Rund",
     "mitsu-narabi-kodo": "Drei Trommelkörper nebeneinander",
     "hitotsu-ho-no-maru": "Ein Segel im Rund",
+    "mitsu-ho-no-maru": "Drei Segel im Rund",
   },
   families: {
     "hagoita": "Federballschläger",

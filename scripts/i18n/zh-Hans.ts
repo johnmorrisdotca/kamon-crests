@@ -1507,6 +1507,7 @@ export default {
     "sugi-no-maru": "圆形杉树",
     "mitsu-narabi-kodo": "并排的三个鼓身",
     "hitotsu-ho-no-maru": "单帆圆形",
+    "mitsu-ho-no-maru": "三帆圆形",
   },
   families: {
     "hagoita": "羽子板",

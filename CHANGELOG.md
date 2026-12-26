@@ -31,6 +31,7 @@ All notable changes to this project are written here. The format follows
 - **杉の丸 (`sugi-no-maru`).** A cedar with seven pointed tiers and a flaring trunk fills a circle. Measured from frame 44 of the 1891 crest book. 先のとがった七段の枝と広がる幹のある杉を円いっぱいに描いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 - **三つ並び鼓胴 (`mitsu-narabi-kodo`).** Three drum bodies with flared ends standing side by side. Measured from frame 26 of the 1891 crest book. 両端の広がった鼓の胴を三つ並べて立てた紋です。1891年の紋帳の26コマの図から寸法を取りました。
 - **一つ帆の丸 (`hitotsu-ho-no-maru`).** One sail curled round a long horizontal yard. Measured from frame 11 of the 1891 crest book. 横に長い帆桁のまわりに一枚の帆を巻いた紋です。1891年の紋帳の11コマの図から寸法を取りました。
+- **三つ帆の丸 (`mitsu-ho-no-maru`).** Three sails with their yards meeting at the centre. Measured from frame 11 of the 1891 crest book. 三枚の帆の帆桁を中心で合わせた紋です。1891年の紋帳の11コマの図から寸法を取りました。
 
 ### Changed
 

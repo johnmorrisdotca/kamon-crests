@@ -1507,6 +1507,7 @@ export default {
     "sugi-no-maru": "Cedro en círculo",
     "mitsu-narabi-kodo": "Tres cuerpos de tambor lado a lado",
     "hitotsu-ho-no-maru": "Una vela en círculo",
+    "mitsu-ho-no-maru": "Tres velas en círculo",
   },
   families: {
     "hagoita": "Pala de volante",

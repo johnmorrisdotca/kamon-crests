@@ -1507,6 +1507,7 @@ export default {
     "sugi-no-maru": "Cèdre du Japon en rond",
     "mitsu-narabi-kodo": "Trois corps de tambour côte à côte",
     "hitotsu-ho-no-maru": "Une voile en rond",
+    "mitsu-ho-no-maru": "Trois voiles en rond",
   },
   families: {
     "hagoita": "Raquette de volant",
