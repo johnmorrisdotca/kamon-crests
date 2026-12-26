@@ -1218,6 +1218,7 @@ export default {
     "maru-ni-mitsu-chigai-ya": "圓框內交叉的三支箭",
     "maru-ni-mitsu-ya": "圓框內的三支箭",
     "sanbon-narabi-ya": "並排的三支箭",
+    "yaguruma": "箭輪",
     "yatsu-yaguruma": "八支箭組成的車輪",
     "maru-ni-yatsu-yaguruma": "圓框內八支箭組成的車輪",
     "mitsu-ken-ya": "三支帶劍的箭",

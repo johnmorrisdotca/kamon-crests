@@ -1218,6 +1218,7 @@ export default {
     "maru-ni-mitsu-chigai-ya": "Drei gekreuzte Pfeile im Kreis",
     "maru-ni-mitsu-ya": "Drei Pfeile im Kreis",
     "sanbon-narabi-ya": "Drei Pfeile nebeneinander",
+    "yaguruma": "Pfeilrad",
     "yatsu-yaguruma": "Pfeilrad aus acht Pfeilen",
     "maru-ni-yatsu-yaguruma": "Rad aus acht Pfeilen im Kreis",
     "mitsu-ken-ya": "Drei Schwertpfeile",

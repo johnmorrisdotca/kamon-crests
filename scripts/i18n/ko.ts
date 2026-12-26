@@ -1218,6 +1218,7 @@ export default {
     "maru-ni-mitsu-chigai-ya": "원 안의 엇갈린 화살 셋",
     "maru-ni-mitsu-ya": "원 안의 화살 셋",
     "sanbon-narabi-ya": "나란한 화살 셋",
+    "yaguruma": "화살 수레바퀴",
     "yatsu-yaguruma": "화살 여덟의 수레바퀴",
     "maru-ni-yatsu-yaguruma": "원 안의 화살 여덟의 수레바퀴",
     "mitsu-ken-ya": "검이 붙은 화살 셋",

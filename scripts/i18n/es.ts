@@ -1218,6 +1218,7 @@ export default {
     "maru-ni-mitsu-chigai-ya": "Tres flechas cruzadas en un círculo",
     "maru-ni-mitsu-ya": "Tres flechas en un círculo",
     "sanbon-narabi-ya": "Tres flechas lado a lado",
+    "yaguruma": "Rueda de flechas",
     "yatsu-yaguruma": "Rueda de ocho flechas",
     "maru-ni-yatsu-yaguruma": "Rueda de ocho flechas en un círculo",
     "mitsu-ken-ya": "Tres flechas con espadas",
