@@ -1,6 +1,6 @@
 // 二つ藤崩し: three flowers turned inwards, each with a pair of leaves along the rim. Frame 35 of the 1891 book.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, bowedArc, carve, disc, mirrored, onCircle, shortArc, toPath } from "../../construct/compass.ts";
+import { DEG, bowedArc, carve, disc, mirrored, onCircle, shortArc, thickArc, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { both, line } from "./heart-tachibana.ts";
@@ -13,8 +13,9 @@ export const futatsuFujiKuzushiBuild = (c: Builder): void => {
   const base = at(11);
   const tip = at(59);
   const edge: Region = [shortArc(rim, base, tip), bowedArc(tip, base, 17)];
-  const vein = line([[24, 85, 1], [40, 73], [59, 60], [74, 52, 1]], 2);
-  const leaf = carve([edge], [...vein, cap]);
+  const vein = bowedArc([24, 85], [74, 52], 2);
+  if (vein.t !== "A") throw new Error("The leaf vein needs an arc");
+  const leaf = carve([edge], [thickArc(vein.c, vein.r, 2, vein.a0, vein.a1), cap]);
   const flower = both([[0, 82, 1], [11, 82, 1], [17, 70], [31, 57], [43, 45], [46, 36], [42, 27], [34, 22], [24, 23, 1], [13, 13], [0, 9]]);
   const bloom = carve([flower], [disc([0, 96], 18), ...line([[0, 84, 1], [0, 60, 1]], 4)]);
   const end = at(2 * Math.asin(8 / R) / DEG);
