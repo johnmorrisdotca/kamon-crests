@@ -6,7 +6,7 @@ import { both, line } from "./heart-tachibana.ts";
 export const chuwaNiTsukuriZuruBuild = (c: Builder): void => {
   c.precision(3);
   const reach = c.ring("ring-medium") - RING_GAP;
-  const arch = both([[0, 79], [18, 76], [33, 67], [44, 49], [50, 20], [52, -15], [52, -63, 1], [0, -63, 1]]);
+  const arch = both([[0, 79], [18, 76], [33, 67], [44, 49], [49, 20], [52, -15], [52, -63, 1], [0, -63, 1]]);
   const opening = smoothRun([
     [-32, 31], [-28, 49], [-14, 61], [5, 64], [21, 59], [30, 46], [31, 31], [26, 19], [14, 10], [5, 6], [-13, 10], [-27, 18],
   ]);
