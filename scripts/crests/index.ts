@@ -1023,4 +1023,7 @@ modules.push(fusenChoban);
 import * as futasujiTsutsuMamori from "./futasuji-tsutsu-mamori.ts";
 modules.push(futasujiTsutsuMamori);
 
+import * as yosujiIchoKuzushiGionMamori from "./yosuji-icho-kuzushi-gion-mamori.ts";
+modules.push(yosujiIchoKuzushiGionMamori);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

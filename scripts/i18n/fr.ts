@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "yosuji-icho-kuzushi-gion-mamori": "Amulette de Gion aux feuilles de ginkgo et quatre nervures supérieures",
     "futasuji-tsutsu-mamori": "Tubes à amulette croisés avec deux cordons",
     "fusen-choban": "Gong plat de temple ajouré",
     "dansen-choban-sukashi": "Gong plat en éventail à une ouverture",
