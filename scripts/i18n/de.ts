@@ -182,6 +182,7 @@ export default {
     "wamashiki-ume": "Pflaumenblüte aus überlappenden Ringen",
     "kasane-ume": "Überlagerte Pflaumenblüte",
     "nioi-muko-ume": "Duftende Pflaumenblüte von vorn",
+    "nioi-ume": "Duftende Pflaumenblüte",
     "maru-ni-ume-bachi": "Pflaumenschale im Kreis",
     "muko-neji-ume": "Gedrehte Pflaumenblüte, frontal",
     "muko-ume-kuzushi": "Stilisierte Pflaumenblüte, frontal",

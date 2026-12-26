@@ -182,6 +182,7 @@ export default {
     "wamashiki-ume": "Flor de ciruelo de anillos superpuestos",
     "kasane-ume": "Flor de ciruelo de pétalos superpuestos",
     "nioi-muko-ume": "Flor de ciruelo fragante de frente",
+    "nioi-ume": "Flor de ciruelo fragante",
     "maru-ni-ume-bachi": "Cuenco de flor de ciruelo en un círculo",
     "muko-neji-ume": "Flor de ciruelo retorcida, de frente",
     "muko-ume-kuzushi": "Flor de ciruelo de frente estilizada",

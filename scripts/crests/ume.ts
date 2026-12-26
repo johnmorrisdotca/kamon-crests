@@ -3,6 +3,7 @@ import { R } from "../construct/geo.ts";
 import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { nioiUmeBuild } from "./drawn/nioi-ume.ts";
 import { wamashikiUmeBuild } from "./drawn/wamashiki-ume.ts";
 import { korinUraUmeBuild } from "./drawn/korin-ura-ume.ts";
 import { kasaneUmeBuild } from "./drawn/kasane-ume.ts";
@@ -827,4 +828,22 @@ export const wamashikiUme = defineCrest({
     ja: "五つの輪を中央を空けて回しながら並べます。どの輪も一つ前の輪の上を通り、次の輪の後ろに隠れます。",
   },
   build: wamashikiUmeBuild,
+});
+
+export const nioiUme = defineCrest({
+  id: "nioi-ume",
+  name: { en: "Fragrant plum", ja: "匂い梅" },
+  reading: "においうめ",
+  romaji: "nioi ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "single" }],
+  families: [],
+  aliases: ["匂ひむめ"],
+  source: { ...MEIJI_MONCHO, frame: 30, place: { en: "right page, second row, third column from the right: 匂ひむめ", ja: "右頁、二段目、右から三列目「匂ひむめ」" }, read: "2026-12-27", measured: true },
+  measured: "The flower spans about 320 by 265 pixels. The two upper shoulders and the two lower petals are mirrored from the unequal pairs. The fan has seven stamens on either side of a central one, spread at intervals of 8 degrees, with their tips 66 units from the foot and the dots 6.8 across. The heavy printed marks are white.",
+  construction: {
+    en: "A plum blossom seen from the side has three rounded lobes above and two below. Fifteen white stamens with round tips fan out from the point where the lower pair meet.",
+    ja: "横から見た梅の花に、上に丸いふくらみを三つ、下に二つ作ります。下の二つが合うところから、先の丸い白いしべを十五本、扇形に広げます。",
+  },
+  build: nioiUmeBuild,
 });

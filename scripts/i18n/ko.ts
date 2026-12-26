@@ -182,6 +182,7 @@ export default {
     "wamashiki-ume": "포개진 고리로 된 매화",
     "kasane-ume": "포개진 매화",
     "nioi-muko-ume": "정면의 향기 매화",
+    "nioi-ume": "향기 매화",
     "maru-ni-ume-bachi": "원 안의 우메바치",
     "muko-neji-ume": "정면에서 본 비틀린 매화",
     "muko-ume-kuzushi": "변형한 정면 매화",

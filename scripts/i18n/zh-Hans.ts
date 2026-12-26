@@ -182,6 +182,7 @@ export default {
     "wamashiki-ume": "重叠圆环梅花",
     "kasane-ume": "重叠梅花",
     "nioi-muko-ume": "正面香梅",
+    "nioi-ume": "香梅",
     "maru-ni-ume-bachi": "圆框内的梅钵",
     "muko-neji-ume": "正面扭转的梅花",
     "muko-ume-kuzushi": "变形的正面梅花",

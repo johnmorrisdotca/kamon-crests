@@ -182,6 +182,7 @@ export default {
     "wamashiki-ume": "Fleur de prunier en anneaux superposés",
     "kasane-ume": "Fleur de prunier aux pétales superposés",
     "nioi-muko-ume": "Fleur de prunier parfumée vue de face",
+    "nioi-ume": "Fleur de prunier parfumée",
     "maru-ni-ume-bachi": "Bol de prunier dans un cercle",
     "muko-neji-ume": "Fleur de prunier torsadée, de face",
     "muko-ume-kuzushi": "Fleur de prunier stylisée, de face",
