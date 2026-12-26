@@ -1,6 +1,7 @@
 import type { Builder } from "../../construct/builder.ts";
 import { arcTo, carve, DEG, disc, mirrored, reversedRun, rotated, seg, toPath, type Region, type V } from "../../construct/compass.ts";
 import { C0 } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 export const futokageKatabamiBuild = (c: Builder): void => {
   c.precision(3);
@@ -24,5 +25,5 @@ export const futokageKatabamiBuild = (c: Builder): void => {
   const cut = carve([opening], [disc([0, 0], 16), sepal]);
   const holes = turns.flatMap((turn) => cut.map((loop) => loop.map((edge) => rotated(edge, -turn * DEG))));
   c.guideCircle(C0, 96);
-  c.fill("wood-sorrel", toPath([outer, ...holes, disc([0, 0], 14)], { k: 1 }), "evenodd");
+  c.fill("wood-sorrel", toPath([outer, ...holes, disc([0, 0], 14)].map(clockwiseOutline), { k: 1 }), "evenodd");
 };

@@ -1,6 +1,7 @@
 import type { Builder } from "../../construct/builder.ts";
 import { arcTo, bowedArc, carve, circleCircle, disc, lineCircle, mirrored, nearest, reversedRun, seg, shortArc, toPath, type Region, type V } from "../../construct/compass.ts";
 import { C0, turn } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const origin: V = [0, 0];
 const turns = [0, 120, 240];
@@ -39,7 +40,7 @@ export const mitsuKenKatabamiBuild = (c: Builder): void => {
   ];
   const blade = [...right, ...reversedRun(right.map(mirrored))];
   c.guideCircle(C0, 96);
-  c.fill("wood-sorrel", toPath([rim, field], { k: 1 }), "evenodd");
-  for (const turn of turns) c.fill("wood-sorrel", toPath([...head, cap], { k: 1, turn }), "evenodd");
+  c.fill("wood-sorrel", toPath([rim, field].map(clockwiseOutline), { k: 1 }), "evenodd");
+  for (const turn of turns) c.fill("wood-sorrel", toPath([...head, cap].map(clockwiseOutline), { k: 1, turn }), "evenodd");
   for (const turn of turns) c.fill("sword", toPath([blade], { k: 1, turn: turn + 60 }));
 };

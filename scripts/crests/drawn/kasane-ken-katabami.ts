@@ -2,6 +2,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { carve, DEG, disc, rotated, toPath, type Region } from "../../construct/compass.ts";
 import { C0 } from "../../construct/geo.ts";
 import { both } from "./heart-tachibana.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 export const kasaneKenKatabamiBuild = (c: Builder): void => {
   c.precision(3);
@@ -18,5 +19,5 @@ export const kasaneKenKatabamiBuild = (c: Builder): void => {
   const cuts = [...repeat(innerBlade), ...repeat(innerLeaf, 60)];
   const holes = carve(cuts, [centre, ...repeat(sepal, 60)]);
   c.guideCircle(C0, 96);
-  c.fill("wood-sorrel", toPath([...outline, ...holes, disc([0, 0], 14)], { k: 1 }), "evenodd");
+  c.fill("wood-sorrel", toPath([...outline, ...holes, disc([0, 0], 14)].map(clockwiseOutline), { k: 1 }), "evenodd");
 };

@@ -3,6 +3,7 @@ import { carve, disc, mirrored, rotated, toPath, type Region } from "../../const
 import { C0 } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import { both } from "./heart-tachibana.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 export const kenTsuruKatabamiBuild = (c: Builder): void => {
   c.precision(3);
@@ -21,7 +22,7 @@ export const kenTsuruKatabamiBuild = (c: Builder): void => {
   const flanks: Region[] = [-60, 60].map((angle) => clearance.map((edge) => rotated(edge, angle * Math.PI / 180)));
   const sword = carve([blade], [centre, ...flanks]);
   c.guideCircle(C0, 96);
-  for (const turn of turns) c.fill("wood-sorrel", toPath(leaves, { k: 0.99, turn: turn - 60 }), "evenodd");
-  for (const turn of turns) c.fill("sword", toPath(sword, { k: 0.99, turn }));
-  c.fill("wood-sorrel", toPath([disc([0, 0], 15)], { k: 0.99 }));
+  for (const turn of turns) c.fill("wood-sorrel", toPath(leaves.map(clockwiseOutline), { k: 0.99, turn: turn - 60 }), "evenodd");
+  for (const turn of turns) c.fill("sword", toPath(sword.map(clockwiseOutline), { k: 0.99, turn }));
+  c.fill("wood-sorrel", toPath([clockwiseOutline(disc([0, 0], 15))], { k: 0.99 }));
 };

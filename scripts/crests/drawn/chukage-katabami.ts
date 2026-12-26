@@ -1,6 +1,7 @@
 import type { Builder } from "../../construct/builder.ts";
 import { arcTo, carve, circleCircle, disc, mirrored, reversedRun, rotated, seg, shortArc, tangentCircle, touch, toPath, type Region, type V } from "../../construct/compass.ts";
 import { C0 } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const centre: V = [0, 0];
 const turns = [0, 120, 240];
@@ -33,5 +34,5 @@ export const chukageKatabamiBuild = (c: Builder): void => {
   const cut = carve([opening], [disc(centre, 15), sepal]);
   const holes = turns.flatMap((turn) => cut.map((loop) => loop.map((edge) => rotated(edge, -turn * Math.PI / 180))));
   c.guideCircle(C0, 96);
-  c.fill("wood-sorrel", toPath([outer, ...holes, disc(centre, 12)], { k: 1 }), "evenodd");
+  c.fill("wood-sorrel", toPath([outer, ...holes, disc(centre, 12)].map(clockwiseOutline), { k: 1 }), "evenodd");
 };

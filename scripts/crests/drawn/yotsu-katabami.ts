@@ -1,6 +1,7 @@
 import type { Builder } from "../../construct/builder.ts";
 import { arcTo, bowedArc, carve, disc, lineCircle, mirrored, nearest, reversedRun, rotated, seg, toPath, type Region, type V } from "../../construct/compass.ts";
 import { C0 } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 export const yotsuKatabamiBuild = (c: Builder): void => {
   c.precision(3);
@@ -23,6 +24,6 @@ export const yotsuKatabamiBuild = (c: Builder): void => {
   const cut = carve([leaf], [disc([0, 0], 16), sepal, ...slots]);
   const k = 96 / (Math.hypot(...lobe) + radius);
   c.guideCircle(C0, 96);
-  for (const turn of [0, 90, 180, 270]) c.fill("wood-sorrel", toPath(cut, { k, turn }));
-  c.fill("wood-sorrel", toPath([disc([0, 0], 14)], { k }));
+  for (const turn of [0, 90, 180, 270]) c.fill("wood-sorrel", toPath(cut.map(clockwiseOutline), { k, turn }));
+  c.fill("wood-sorrel", toPath([clockwiseOutline(disc([0, 0], 14))], { k }));
 };

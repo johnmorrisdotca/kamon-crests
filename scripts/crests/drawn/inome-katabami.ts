@@ -1,6 +1,7 @@
 import { RING_GAP, type Builder } from "../../construct/builder.ts";
 import { arcTo, carve, disc, mirrored, reversedRun, seg, toPath, type Region, type V } from "../../construct/compass.ts";
 import { C0 } from "../../construct/geo.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 // The round lobes and their tangents follow the plain sorrel of frame 15 (1892).
 export const inomeKatabamiBuild = (c: Builder): void => {
@@ -24,6 +25,6 @@ export const inomeKatabamiBuild = (c: Builder): void => {
   ];
   const cut = carve([leaf], [disc([0, 0], 16), sepal]);
   c.guideCircle(C0, reach);
-  for (const turn of [0, 120, 240]) c.fill("wood-sorrel", toPath(cut, { k, turn }));
-  c.fill("wood-sorrel", toPath([disc([0, 0], 14)], { k }));
+  for (const turn of [0, 120, 240]) c.fill("wood-sorrel", toPath(cut.map(clockwiseOutline), { k, turn }));
+  c.fill("wood-sorrel", toPath([clockwiseOutline(disc([0, 0], 14))], { k }));
 };

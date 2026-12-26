@@ -1,6 +1,7 @@
 import type { Builder } from "../../construct/builder.ts";
 import { carve, carveWhere, DEG, disc, inside, seg, toPath, type Region, type V } from "../../construct/compass.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 
 const hexagon = (radius: number): Region => {
   const points: V[] = [0, 60, 120, 180, 240, 300].map((a) => [radius * Math.sin(a * DEG), radius * Math.cos(a * DEG)]);
@@ -25,5 +26,5 @@ export const rokkakuKumichigaiKatabamiBuild = (c: Builder): void => {
   const head = [...trim(fill), ...trim([cap])];
   c.stepRound(96);
   c.fill("wood-sorrel", toPath([outer, inner], { k: 1 }), "evenodd");
-  for (const turn of [0, 120, 240]) c.fill("wood-sorrel", toPath(head, { k: 1, turn }), "evenodd");
+  for (const turn of [0, 120, 240]) c.fill("wood-sorrel", toPath(head.map(clockwiseOutline), { k: 1, turn }), "evenodd");
 };
