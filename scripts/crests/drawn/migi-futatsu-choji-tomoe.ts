@@ -8,7 +8,7 @@ export function migiFutatsuChojiTomoeBuild(c: Builder): void {
   const tip = onCircle([0, 0], R, 103 * DEG);
   const half = smoothRun([
     [...tip, 1], [-46, 69], [-58, 30], [-53, -6], [-37, -34, 1],
-    [-20, -21], [0, -21], [16, -24], [27, -34], [31, -52], [29, -72], [25, -86],
+    [-20, -22], [0, -20], [16, -25], [27, -34], [31, -52], [29, -72], [25, -86],
     [-tip[0], -tip[1], 1],
   ], false);
   const channel = [...half, ...half.map((p) => rotated(p, Math.PI))];
