@@ -1460,6 +1460,7 @@ export default {
     "maru-ni-sori-bishi": "Rombo curvo en un círculo",
     "chigai-bishi": "Dos aros romboidales enlazados",
     "futatsu-bishi": "Dos rombos",
+    "futatsu-kasane-bishi": "Dos rombos superpuestos",
     "mitsu-matsukawa-bishi": "Tres rombos de corteza de pino juntos",
     "mitsumori-sangai-bishi": "Tres rombos de tres niveles agrupados",
     "sangai-bishi": "Rombo de tres niveles",

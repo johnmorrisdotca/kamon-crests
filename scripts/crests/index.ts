@@ -1104,5 +1104,7 @@ import * as maruNiYotsuBoshi from "./maru-ni-yotsu-boshi.ts";
 modules.push(maruNiYotsuBoshi);
 import * as itowaNiSangaiBishi from "./itowa-ni-sangai-bishi.ts";
 modules.push(itowaNiSangaiBishi);
+import * as futatsuKasaneBishi from "./futatsu-kasane-bishi.ts";
+modules.push(futatsuKasaneBishi);
 
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

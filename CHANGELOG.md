@@ -145,6 +145,7 @@ All notable changes to this project are written here. The format follows
 - **雪輪蔦 (`yukiwa-tsuta`).** Five white drops meet the notches in a scalloped ivy leaf. Measured from frame 27 of the 1891 crest book. 蔦の葉の丸い刻みに白いしずくを五つ添えた紋です。1891年の紋帳の27コマの図から寸法を取りました。
 - **三つ割り蔦 (`mitsuwari-tsuta`).** Three veined ivy leaves fill a circle around a three-armed white opening. Measured from frame 27 of the 1891 crest book. 葉脈のある蔦を三枚、丸い形に収め、中心に三方へ伸びる白いすき間を残した紋です。1891年の紋帳の27コマの図から寸法を取りました。
 - **糸輪に三階菱 (`itowa-ni-sangai-bishi`).** Three overlapping lozenges make one stepped shape inside a thread ring. Measured from frame 42 of the 1891 crest book. 糸輪の中で菱を三つ重ね、段のある一つの形にした紋です。1891年の紋帳の42コマの図から寸法を取りました。
+- **二つ重ね菱 (`futatsu-kasane-bishi`).** Two equal lozenges overlap, the upper one in front. Measured from frame 42 of the 1891 crest book. 同じ大きさの菱を二つ重ね、上の菱を手前に置いた紋です。1891年の紋帳の42コマの図から寸法を取りました。
 
 ### Changed
 

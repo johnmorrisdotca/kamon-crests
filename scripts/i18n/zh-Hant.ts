@@ -1460,6 +1460,7 @@ export default {
     "maru-ni-sori-bishi": "圓框內的弧邊菱形",
     "chigai-bishi": "相連的兩個菱形環",
     "futatsu-bishi": "兩個菱形",
+    "futatsu-kasane-bishi": "兩個重疊的菱形",
     "mitsu-matsukawa-bishi": "三個聚攏的松皮菱",
     "mitsumori-sangai-bishi": "三個聚攏的三層菱形",
     "sangai-bishi": "三層菱形",

@@ -1460,6 +1460,7 @@ export default {
     "maru-ni-sori-bishi": "Geschwungene Raute im Kreis",
     "chigai-bishi": "Zwei verbundene Rautenringe",
     "futatsu-bishi": "Zwei Rauten",
+    "futatsu-kasane-bishi": "Zwei überlappende Rauten",
     "mitsu-matsukawa-bishi": "Drei zusammengestellte Kiefernrindenrauten",
     "mitsumori-sangai-bishi": "Drei zusammengestellte dreistufige Rauten",
     "sangai-bishi": "Dreistöckige Raute",

@@ -1460,6 +1460,7 @@ export default {
     "maru-ni-sori-bishi": "원 안의 휜 마름모",
     "chigai-bishi": "엇걸린 마름모 고리 둘",
     "futatsu-bishi": "마름모 둘",
+    "futatsu-kasane-bishi": "겹친 마름모 둘",
     "mitsu-matsukawa-bishi": "모은 소나무껍질 마름모 셋",
     "mitsumori-sangai-bishi": "모은 삼층 마름모 셋",
     "sangai-bishi": "삼층 마름모",

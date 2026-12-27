@@ -1460,6 +1460,7 @@ export default {
     "maru-ni-sori-bishi": "Losange courbe dans un cercle",
     "chigai-bishi": "Deux anneaux de losanges liés",
     "futatsu-bishi": "Deux losanges",
+    "futatsu-kasane-bishi": "Deux losanges superposés",
     "mitsu-matsukawa-bishi": "Trois losanges en écorce de pin réunis",
     "mitsumori-sangai-bishi": "Trois losanges à trois étages réunis",
     "sangai-bishi": "Losange à trois étages",
