@@ -806,8 +806,8 @@ export const korinUraUme = defineCrest({
   source: { ...MEIJI_MONCHO, frame: 30, place: { en: "right page, second row, first column from the right: 光林うらむめ", ja: "右頁、二段目、右から一列目「光林うらむめ」" }, read: "2026-12-27", measured: true },
   measured: "The single wavy outline measures about 306 by 244 pixels. It is read as one broad silhouette with a higher left shoulder and a low right lobe. The five rises are rounded, with the left and right widths brought to 94 and 95. The calyx and the bent stalk follow their own outline in the cell.",
   construction: {
-    en: "A broad plum blossom has five soft lobes in one outline. In the middle a five-pointed calyx has two curved white lines and a short stalk ending to the right.",
-    ja: "横に広い梅の花に、五つの丸いふくらみを一つの輪郭で作ります。中央には先のとがった五つのがくを置き、白い曲線を二本入れ、短い柄を右へ伸ばします。",
+    en: "One outline forms five soft lobes on a broad plum blossom. A single five-pointed calyx sits in the middle. It has two curved white lines and a short stalk that ends to the right.",
+    ja: "横に広い梅の花の輪郭に、丸いふくらみが五つあります。中央に先が五つに分かれたがくが一つあります。がくには白い曲線が二本あり、短い柄の先は右を向いています。",
   },
   build: korinUraUmeBuild,
 });

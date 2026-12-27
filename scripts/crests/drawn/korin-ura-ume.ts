@@ -21,8 +21,8 @@ export function korinUraUmeBuild(c: Builder): void {
     [-29, 2], [-35, 14, 1], [-12, 16, 1],
   ]);
   const cuts = [
-    ...line([[-14, 3, 1], [-7, -5], [1, -18, 1]], 2.4),
-    ...line([[14, 2, 1], [7, -5], [6, -15], [8, -25, 1]], 2.4),
+    ...line([[-14, 3, 1], [-5, -7], [0, -18, 1]], 2),
+    ...line([[14, 2, 1], [7, -5], [6, -15], [9, -25, 1]], 2),
   ];
   const [face, centre] = stacked([solid(flower), solid(calyx, cuts)], 2);
   c.fill("plum", toPath(face, { k: 1 }), "evenodd");
