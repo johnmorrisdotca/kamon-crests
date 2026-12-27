@@ -10,8 +10,8 @@ export const nihonOgi = defineCrest({
   frame: "none",
   motifs: [{ motif: "fan", count: 2, arrangement: "rows" }],
   families: [],
-  aliases: ["二本あふぎ"],
-  source: { ...MEIJI_MONCHO, frame: 37, place: { en: "left page, second row, fifth column from the right: 二本あふぎ", ja: "左頁、二段目、右から五列目「二本あふぎ」" }, read: "2026-12-27", measured: true },
+  aliases: ["二本あふき"],
+  source: { ...MEIJI_MONCHO, frame: 37, place: { en: "left page, second row, fifth column from the right: 二本あふき", ja: "左頁、二段目、右から五列目「二本あふき」" }, read: "2026-12-27", measured: true },
   measured: "The two fans are about 107 and 111 pixels across at the top, 58 and 63 at the shoulder. Their axes stand 135 pixels apart. The paper is about 182 pixels long, the whole fans 301 and 310. Their means give two equal fans, set upright and level. The two dots near the rounded ends are white rivet holes, as in 丸に二本扇.",
   construction: {
     en: "Two closed folding fans stand upright side by side. The paper narrows towards the handle on each side of a straight central rib. A white rivet hole shows near each rounded end.",

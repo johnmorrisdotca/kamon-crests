@@ -1,4 +1,4 @@
-// 二本あふぎ, frame 37 of the 1891 book. The two closed fans have rounded ends.
+// 二本あふき, frame 37 of the 1891 book. The two closed fans have rounded ends.
 import type { Builder } from "../../construct/builder.ts";
 import { carve, disc, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
