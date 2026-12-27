@@ -694,8 +694,8 @@ export const uraUmebachi = defineCrest({
   frame: "none",
   motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
   families: [],
-  aliases: ["うらむめばち"],
-  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, first row, second column from the right: うらむめばち", ja: "左頁、一段目、右から二列目「うらむめばち」" }, read: "2026-12-27", measured: true },
+  aliases: ["うらむめはち"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, first row, second column from the right: うらむめはち", ja: "左頁、一段目、右から二列目「うらむめはち」" }, read: "2026-12-27", measured: true },
   measured: "With the outer reach set to 96, each disc has a radius of about 33 to 35 and a centre 60 to 64 out. The five centres are set 72 degrees apart on radius 62 and the discs to radius 34. The adjacent discs that touch in print now have the same gap as the others.",
   construction: {
     en: "Five round petals stand in a circle around an open centre. A narrow gap separates each petal from the next.",
