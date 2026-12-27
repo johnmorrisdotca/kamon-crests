@@ -676,8 +676,8 @@ export const kokumochiUmebachi = defineCrest({
   frame: "none",
   motifs: [{ motif: "plum", count: 5, arrangement: "radial" }, { motif: "black-disc", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["石持むめばち"],
-  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "right page, second row, fourth column from the right: 石持むめばち", ja: "右頁、二段目、右から四列目「石持むめばち」" }, read: "2026-12-27", measured: true },
+  aliases: ["石持むめはち"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "right page, second row, fourth column from the right: 石持むめはち", ja: "右頁、二段目、右から四列目「石持むめはち」" }, read: "2026-12-27", measured: true },
   measured: "The disc is about 316 pixels across. At radius 96 the five circles have radii of about 25 to 29 and centres 60 to 65 out. They are set to 27 on 63, with the five stems and points evenly spaced. The little dark marks in the petals are compass marks. The larger mark in the middle is kept as a dot.",
   construction: {
     en: "A white plum bowl is cut out of a black disc. Five round petals join a small round centre by five narrow spokes. Five short points stand between the spokes, and a black dot marks the centre.",
