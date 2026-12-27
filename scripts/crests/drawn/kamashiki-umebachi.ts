@@ -1,4 +1,4 @@
-// 鎖梅鉢, frame 29 of the 1891 book. A chain of five rings passes through a sixth at the centre.
+// 釜敷梅鉢, frame 29 of the 1891 book. A chain of five rings passes through a sixth at the centre.
 import type { Builder } from "../../construct/builder.ts";
 import { carve, circleCircle, DEG, disc, rotated, thickArc, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
@@ -22,15 +22,15 @@ function crossing(over: V, under: V, side: "near" | "far" | "left" | "right"): R
   return thickArc(over, r, outer - inner + 2.8, angle - 12 * DEG, angle + 12 * DEG);
 }
 
-export function kusariUmebachiBuild(c: Builder): void {
+export function kamashikiUmebachiBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0, R);
   c.guideCircle(C0, 56);
   const petal = carve([disc(top, outer)], [
-    disc(top, inner), crossing(next, top, "far"), crossing(previous, top, "near"), crossing(centre, top, "right"),
+    disc(top, inner), crossing(next, top, "far"), crossing(previous, top, "near"), crossing(centre, top, "left"),
   ]);
   const turns = [0, 72, 144, 216, 288];
-  const under = crossing(top, centre, "left");
+  const under = crossing(top, centre, "right");
   const cuts = turns.map((turn) => under.map((piece) => rotated(piece, -turn * DEG)));
   const heart = carve([disc(centre, heartRadius + 2.25)], [disc(centre, heartRadius - 2.25), ...cuts]);
   for (const turn of turns) c.fill("plum", toPath(petal, { k: 1, turn }), "evenodd");

@@ -174,7 +174,7 @@ export default {
     "daki-ine-no-maru": "相抱的稻束圍成的圓",
     "ume-bachi": "梅缽",
     "chu-kage-hoshi-umebachi": "中陰星梅缽",
-    "kusari-umebachi": "連環梅缽",
+    "kamashiki-umebachi": "鍋墊形梅缽",
     "ura-umebachi": "背面梅缽",
     "kokumochi-umebachi": "黑圓底上的梅缽",
     "goyo-ume": "五瓣分區梅花",

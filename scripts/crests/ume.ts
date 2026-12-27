@@ -10,7 +10,7 @@ import { kasaneUmeBuild } from "./drawn/kasane-ume.ts";
 import { inyoUraUmeBuild } from "./drawn/inyo-ura-ume.ts";
 import { chuKageHoshiUmebachiBuild } from "./drawn/chu-kage-hoshi-umebachi.ts";
 import { umeNoHanaBuild } from "./drawn/ume-no-hana.ts";
-import { kusariUmebachiBuild } from "./drawn/kusari-umebachi.ts";
+import { kamashikiUmebachiBuild } from "./drawn/kamashiki-umebachi.ts";
 import { uraUmebachiBuild } from "./drawn/ura-umebachi.ts";
 import { kokumochiUmebachiBuild } from "./drawn/kokumochi-umebachi.ts";
 import { yaeUmeBuild, utenaPlumBuild, nozokiPlumBuild, nejiPlumBuild, yaeMukoUmeBuild, mitsumoriUmeBuild, mitsuYoseUraUmeBuild, kageNejiUmeBuild, chuKageEbiraUmeBuild } from "./drawn/ume.ts";
@@ -704,22 +704,22 @@ export const uraUmebachi = defineCrest({
   build: uraUmebachiBuild,
 });
 
-export const kusariUmebachi = defineCrest({
-  id: "kusari-umebachi",
-  name: { en: "Chain plum bowl", ja: "鎖梅鉢" },
-  reading: "くさりうめばち",
-  romaji: "kusari umebachi",
+export const kamashikiUmebachi = defineCrest({
+  id: "kamashiki-umebachi",
+  name: { en: "Pot-stand plum bowl", ja: "釜敷梅鉢" },
+  reading: "かましきうめばち",
+  romaji: "kamashiki umebachi",
   frame: "none",
   motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
   families: [],
-  aliases: ["わましきむめばち"],
-  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, first row, third column from the right: わましきむめばち", ja: "左頁、一段目、右から三列目「わましきむめばち」" }, read: "2026-12-27", measured: true },
-  measured: "The print has six rings, with the outer five about 125 to 136 pixels across and their bands about 8 wide. On a reach of 96 the outer rings are set to radii 40 and 35.5, centred at 56 and spaced by 72 degrees. The clearer crossings on the left give the weave. The central band has a radius of 42 at its middle, slightly larger to keep the crossings clear.",
+  aliases: ["かましきむめはち"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, first row, third column from the right: かましきむめはち", ja: "左頁、一段目、右から三列目「かましきむめはち」" }, read: "2026-12-27", measured: true },
+  measured: "The print has six rings, with the outer five about 125 to 136 pixels across and their bands about 8 wide. On a reach of 96 the outer rings are set to radii 40 and 35.5, centred at 56 and spaced by 72 degrees. The clear left and lower crossings show the middle ring passing over the left side of the upper ring and under the right. Each outer pair also alternates over and under. The central band has a radius of 42 at its middle, slightly larger to keep the crossings clear.",
   construction: {
-    en: "Five round rings link in a circle. Each passes over one neighbour and under the other, and all five are threaded through a sixth ring in the middle.",
-    ja: "五つの輪を円形につなぎます。それぞれ片方の隣の輪の上を通り、もう片方の下を通ります。中央の六つ目の輪に五つとも通します。",
+    en: "Five rings surround a sixth ring in the middle. Each outer ring passes over each neighbour once and under it once. The middle ring also passes over and under each of the five.",
+    ja: "五つの輪を円形に並べ、中央にもう一つの輪を通します。外側の輪は左右の隣の輪と二か所ずつ交わり、一度は上を、一度は下を通ります。中央の輪も外側の五つの輪のそれぞれの上と下を一度ずつ通ります。",
   },
-  build: kusariUmebachiBuild,
+  build: kamashikiUmebachiBuild,
 });
 
 export const umeNoHana = defineCrest({

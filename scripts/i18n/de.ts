@@ -174,7 +174,7 @@ export default {
     "daki-ine-no-maru": "Sich umarmende Reisgarben im Rund",
     "ume-bachi": "Pflaumenschale",
     "chu-kage-hoshi-umebachi": "Sternpflaumenschale in mittlerer Schattenform",
-    "kusari-umebachi": "Pflaumenschale aus verschlungenen Ringen",
+    "kamashiki-umebachi": "Pflaumenschale in Form eines Topfuntersetzers",
     "ura-umebachi": "Pflaumenschale von hinten",
     "kokumochi-umebachi": "Pflaumenschale auf schwarzer Scheibe",
     "goyo-ume": "Pflaumenblüte mit fünf Feldern",
