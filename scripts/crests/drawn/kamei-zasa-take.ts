@@ -4,7 +4,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { carve, carveWhere, disc, inside } from "../../construct/compass.ts";
 import type { V } from "../../construct/compass.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
-import { clockwiseOutline, fillPart, layerParts } from "../library/layers.ts";
+import { fillPart, layerParts } from "../library/layers.ts";
 import { leafLens } from "../library/leaf-lens.ts";
 import { sparrowPerched } from "../library/sparrow-perched.ts";
 import { both, line, pair } from "./heart-tachibana.ts";
@@ -54,24 +54,27 @@ export const kameiZasaTakeBuild = (c: Builder): void => {
   const field = disc([0, 0], radius);
   const pole = both([[0, 46, 1], [23, 46, 1], [23, 20], [26, 2], [29, -5, 1], [24, -19], [23, -35], [26, -59], [30, -78, 1], [0, -78, 1]]);
   const cane = carveWhere([...pole, ...field], (p) => inside(pole, p) && inside(field, p));
-  const joint = line([[-26, -35, 1], [-12, -36], [0, -39, 1], [12, -36], [26, -35, 1]], 3);
+  const joint = line([[-26, -35, 1], [-12, -36], [0, -39, 1], [12, -36], [26, -35, 1]], paper);
   const grain = pair([
-    ...line([[13, 36, 1], [14, 17], [18, 3, 1]], 1.6),
-    ...line([[19, 39, 1], [19, 18], [24, -4, 1]], 1.6),
-    ...line([[19, -8, 1], [17, -28, 1]], 1.6),
-    ...line([[12, -45, 1], [15, -66, 1]], 1.6),
-    ...line([[18, -41, 1], [22, -70, 1]], 1.6),
-    ...line([[6, -58, 1], [7, -71, 1]], 1.6),
+    ...line([[13, 36, 1], [14, 17], [18, 3, 1]], paper),
+    ...line([[19, 39, 1], [19, 18], [24, -4, 1]], paper),
+    ...line([[19, -8, 1], [17, -28, 1]], paper),
+    ...line([[12, -45, 1], [15, -66, 1]], paper),
+    ...line([[18, -41, 1], [22, -70, 1]], paper),
+    ...line([[6, -58, 1], [7, -71, 1]], paper),
   ]);
-  const shoot = line([[0, -30, 1], [0, 29, 1]], 2);
+  const shoot = line([[0, -30, 1], [0, 29, 1]], paper);
   const blades = pair([23, 11, -1, -13, -25].map((y) => smoothRun([[-1, y, 1], [5, y + 6], [11, y + 7, 1], [7, y + 2]])));
   const trunk = carve(cane, [...joint, ...grain, ...shoot, ...blades]);
-  const bough = smoothRun([[20, -25, 1], [52, -17.5, 1], [52, -24.5, 1], [20, -32, 1]]);
-  const perch = carve([bough], [pole, ...line([[24, -21, 1], [24, -35, 1]], 4)]);
+  // The three lines of the right branch run up to the claws. The cane covers both roots.
+  const bough = smoothRun([[19, -28.5, 1], [52, -17.5, 1], [52, -24.5, 1], [19, -35.5, 1]]);
+  const perch = carve([bough], line([[19, -32, 1], [49, -22, 1]], paper));
   const blade = (at: V, turn: number, length: number): void =>
     leafLens.build(c, at, turn, length, { motif: sasa, paper, width: .27, keyline: paper });
-  fillPart(c, sasa, trunk.map(clockwiseOutline), { k: 1 });
-  for (const side of pair(perch)) fillPart(c, sasa, [clockwiseOutline(side)], { k: 1 });
+  layerParts(c, () => {
+    for (const side of pair(perch)) fillPart(c, sasa, [side], { k: 1 });
+    fillPart(c, sasa, trunk, { k: 1 }, paper);
+  }, true);
   layerParts(c, () => {
     for (const side of [1, -1]) {
       blade([side * 18, 62], 180 - side * 51, 28);
