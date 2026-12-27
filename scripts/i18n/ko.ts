@@ -1194,6 +1194,7 @@ export default {
     "hana-fundo": "꽃 저울추",
     "maru-ni-hana-fundo": "원 안의 꽃 저울추",
     "chukage-fundo": "중간 윤곽선 저울추",
+    "chukage-bishi": "중간 윤곽선 마름모",
     "tsukigata-fundo": "초승달 무늬 저울추",
     "kanawa-fundo": "쇠고리 저울추",
     "maru-ni-fundo": "원 안의 저울추",

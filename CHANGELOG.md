@@ -146,6 +146,7 @@ All notable changes to this project are written here. The format follows
 - **三つ割り蔦 (`mitsuwari-tsuta`).** Three veined ivy leaves fill a circle around a three-armed white opening. Measured from frame 27 of the 1891 crest book. 葉脈のある蔦を三枚、丸い形に収め、中心に三方へ伸びる白いすき間を残した紋です。1891年の紋帳の27コマの図から寸法を取りました。
 - **糸輪に三階菱 (`itowa-ni-sangai-bishi`).** Three overlapping lozenges make one stepped shape inside a thread ring. Measured from frame 42 of the 1891 crest book. 糸輪の中で菱を三つ重ね、段のある一つの形にした紋です。1891年の紋帳の42コマの図から寸法を取りました。
 - **二つ重ね菱 (`futatsu-kasane-bishi`).** Two equal lozenges overlap, the upper one in front. Measured from frame 42 of the 1891 crest book. 同じ大きさの菱を二つ重ね、上の菱を手前に置いた紋です。1891年の紋帳の42コマの図から寸法を取りました。
+- **中陰菱 (`chukage-bishi`).** A broad lozenge surrounds a single white opening of the same shape. Measured from frame 42 of the 1891 crest book. 幅の広い菱の内側を同じ形に白く抜いた紋です。1891年の紋帳の42コマの図から寸法を取りました。
 
 ### Changed
 

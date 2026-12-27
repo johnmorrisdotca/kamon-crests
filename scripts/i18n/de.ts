@@ -1194,6 +1194,7 @@ export default {
     "hana-fundo": "Blüten-Waagengewicht",
     "maru-ni-hana-fundo": "Blüten-Waagengewicht im Kreis",
     "chukage-fundo": "Waagengewicht in mittlerer Umrissform",
+    "chukage-bishi": "Raute in mittlerer Umrissform",
     "tsukigata-fundo": "Waagengewicht mit Mondsicheln",
     "kanawa-fundo": "Waagengewichte mit Metallringen",
     "maru-ni-fundo": "Waagengewicht im Kreis",

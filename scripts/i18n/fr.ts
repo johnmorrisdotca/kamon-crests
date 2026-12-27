@@ -1194,6 +1194,7 @@ export default {
     "hana-fundo": "Poids de balance fleuri",
     "maru-ni-hana-fundo": "Poids de balance fleuri dans un cercle",
     "chukage-fundo": "Poids de balance en contour moyen",
+    "chukage-bishi": "Losange en contour moyen",
     "tsukigata-fundo": "Poids de balance à croissants",
     "kanawa-fundo": "Poids de balance à anneaux métalliques",
     "maru-ni-fundo": "Poids de balance dans un cercle",
