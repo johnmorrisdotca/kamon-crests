@@ -1,4 +1,4 @@
-// ちかい扇ひし, frame 37 of the 1891 book. The diagonal guard lies over both level guards.
+// ちかい扇びし, frame 37 of the 1891 book. The diagonal guard lies over both level guards.
 import type { Builder } from "../../construct/builder.ts";
 import { carve, moved, rotated, seg, toPath, vadd, vmul, vsub } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";

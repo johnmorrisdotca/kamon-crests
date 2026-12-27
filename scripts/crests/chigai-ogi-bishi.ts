@@ -10,8 +10,8 @@ export const chigaiOgiBishi = defineCrest({
   frame: "none",
   motifs: [{ motif: "fan", count: 2, arrangement: "facing" }],
   families: [],
-  aliases: ["ちかい扇ひし"],
-  source: { ...MEIJI_MONCHO, frame: 37, place: { en: "right page, first row, fifth column from the right: ちかい扇ひし", ja: "右頁、一段目、右から五列目「ちかい扇ひし」" }, read: "2026-12-27", measured: true },
+  aliases: ["ちかい扇びし"],
+  source: { ...MEIJI_MONCHO, frame: 37, place: { en: "right page, first row, fifth column from the right: ちかい扇びし", ja: "右頁、一段目、右から五列目「ちかい扇びし」" }, read: "2026-12-27", measured: true },
   measured: "The print is about 300 pixels across and 228 high. The two straight diagonal guards slope at about 40 degrees from the horizontal. The two level guards cross behind them. The pivots lie to the left above the middle and to the right below it. The ribs are clear at the upper left, with five narrow bones, and darkened together at the lower right. The two fans are drawn alike, half a turn apart, with five ribs each and the same white gap along the guards.",
   construction: {
     en: "Two open fans face opposite ways to make a lozenge. The upper fan opens to the right and the lower one to the left. Each has a straight edge to its paper and five exposed ribs. The slanting guards cross over the two level ones.",
