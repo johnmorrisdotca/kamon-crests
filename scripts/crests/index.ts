@@ -1164,4 +1164,22 @@ modules.push(kashiwaMeiji);
 import * as chojiMeiji from "./choji-meiji.ts";
 modules.push(chojiMeiji);
 
+import * as hosowaNiHishiYotsume from "./hosowa-ni-hishi-yotsume.ts";
+modules.push(hosowaNiHishiYotsume);
+
+import * as kurumaYotsumeKuzushi from "./kuruma-yotsume-kuzushi.ts";
+modules.push(kurumaYotsumeKuzushi);
+
+import * as mitsumoriMitsume from "./mitsumori-mitsume.ts";
+modules.push(mitsumoriMitsume);
+
+import * as maruNiItsutsuIshi from "./maru-ni-itsutsu-ishi.ts";
+modules.push(maruNiItsutsuIshi);
+
+import * as yotsuIshi from "./yotsu-ishi.ts";
+modules.push(yotsuIshi);
+
+import * as maruNiItsutsuKakuIshi from "./maru-ni-itsutsu-kaku-ishi.ts";
+modules.push(maruNiItsutsuKakuIshi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
