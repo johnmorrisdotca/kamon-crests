@@ -748,8 +748,8 @@ export const chuKageHoshiUmebachi = defineCrest({
   frame: "none",
   motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
   families: [],
-  aliases: ["中陰ほしむめばち"],
-  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, second row, fourth column from the right: 中陰ほしむめばち", ja: "左頁、二段目、右から四列目「中陰ほしむめばち」" }, read: "2026-12-27", measured: true },
+  aliases: ["中蔭ほしむめはち"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, second row, fourth column from the right: 中蔭ほしむめはち", ja: "左頁、二段目、右から四列目「中蔭ほしむめはち」" }, read: "2026-12-27", measured: true },
   measured: "At a reach of 96 the five outer circles have radii of about 32 to 34, their openings 18 to 20, and the middle pair 20 and 10. The five rings are set to 33 and 19 with centres 63 out and 72 degrees apart. The spots in the open centres are read as compass marks.",
   construction: {
     en: "Five equal rings surround a smaller ring. The middle of each ring is open, and a narrow white gap separates each from its neighbours.",
