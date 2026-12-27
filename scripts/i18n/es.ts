@@ -179,7 +179,7 @@ export default {
     "kokumochi-umebachi": "Cuenco de flor de ciruelo sobre disco negro",
     "goyo-ume": "Flor de ciruelo de cinco secciones",
     "kage-neji-ume": "Flor de ciruelo retorcida, en contorno",
-    "wamashiki-ume": "Flor de ciruelo de anillos superpuestos",
+    "kamashiki-ume": "Flor de ciruelo en forma de base para olla",
     "kasane-ume": "Flor de ciruelo de pétalos superpuestos",
     "nioi-muko-ume": "Flor de ciruelo fragante de frente",
     "nioi-ume": "Flor de ciruelo fragante",

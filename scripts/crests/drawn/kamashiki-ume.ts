@@ -1,9 +1,9 @@
-// 輪ましき梅, frame 30 of the 1891 book. Each ring disappears behind the next.
+// 釜敷梅, frame 30 of the 1891 book. Each ring disappears behind the next.
 import type { Builder } from "../../construct/builder.ts";
 import { carve, DEG, disc, onCircle, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
-export function wamashikiUmeBuild(c: Builder): void {
+export function kamashikiUmeBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0, R);
   c.guideCircle(C0, 54);

@@ -1102,7 +1102,7 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
 - 匂い梅 (`nioi-ume`) was measured from [frame 30](https://dl.ndl.go.jp/pid/780551/1/30), right page, second row, third column from the right (匂ひむめ). Read 2026-12-27. / 2026年12月27日に30コマ右頁、二段目、右から三列目「匂ひむめ」を確認しました。
-- 輪ましき梅 (`wamashiki-ume`) was measured from [frame 30](https://dl.ndl.go.jp/pid/780551/1/30), right page, second row, second column from the right (わましき梅). Read 2026-12-27. / 2026年12月27日に30コマ右頁、二段目、右から二列目「わましき梅」を確認しました。
+- 釜敷梅 (`kamashiki-ume`) was measured from [frame 30](https://dl.ndl.go.jp/pid/780551/1/30), right page, second row, second column from the right (かましき梅). Read 2026-12-27. / 2026年12月27日に30コマ右頁、二段目、右から二列目「かましき梅」を確認しました。
 - 光琳裏梅 (`korin-ura-ume`) was measured from [frame 30](https://dl.ndl.go.jp/pid/780551/1/30), right page, second row, first column from the right (光林うらむめ). Read 2026-12-27. / 2026年12月27日に30コマ右頁、二段目、右から一列目「光林うらむめ」を確認しました。
 - 重ね梅 (`kasane-ume`) was measured from [frame 30](https://dl.ndl.go.jp/pid/780551/1/30), right page, first row, third column from the right (かさねむめ). Read 2026-12-27. / 2026年12月27日に30コマ右頁、一段目、右から三列目「かさねむめ」を確認しました。
 - 陰陽裏梅 (`inyo-ura-ume`) was measured from [frame 30](https://dl.ndl.go.jp/pid/780551/1/30), right page, first row, first column from the right (いんやううら梅). Read 2026-12-27. / 2026年12月27日に30コマ右頁、一段目、右から一列目「いんやううら梅」を確認しました。

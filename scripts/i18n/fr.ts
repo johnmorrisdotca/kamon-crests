@@ -179,7 +179,7 @@ export default {
     "kokumochi-umebachi": "Bol de prunier sur disque noir",
     "goyo-ume": "Fleur de prunier à cinq panneaux",
     "kage-neji-ume": "Fleur de prunier torsadée en contour",
-    "wamashiki-ume": "Fleur de prunier en anneaux superposés",
+    "kamashiki-ume": "Fleur de prunier en forme de dessous de marmite",
     "kasane-ume": "Fleur de prunier aux pétales superposés",
     "nioi-muko-ume": "Fleur de prunier parfumée vue de face",
     "nioi-ume": "Fleur de prunier parfumée",

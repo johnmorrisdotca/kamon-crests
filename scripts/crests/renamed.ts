@@ -113,4 +113,5 @@ export const RENAMED: Record<string, string> = {
   "maru-ni-tachi-mokko": "maru-ni-tama-mokko",
   "futatsu-kugishime-kannuki": "futatsu-kuginuki-ni-kannuki",
   "kusari-umebachi": "kamashiki-umebachi",
+  "wamashiki-ume": "kamashiki-ume",
 };
