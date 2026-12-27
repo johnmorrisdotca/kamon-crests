@@ -1463,6 +1463,7 @@ export default {
     "mitsu-matsukawa-bishi": "모은 소나무껍질 마름모 셋",
     "mitsumori-sangai-bishi": "모은 삼층 마름모 셋",
     "sangai-bishi": "삼층 마름모",
+    "itowa-ni-sangai-bishi": "실 고리 안의 삼층 마름모",
     "kasane-sangai-bishi": "쌓은 삼층 마름모",
     "maru-ni-kasane-sangai-bishi": "원 안의 쌓은 삼층 마름모",
     "takeda-bishi": "다케다 마름모",

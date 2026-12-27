@@ -1463,6 +1463,7 @@ export default {
     "mitsu-matsukawa-bishi": "三个聚拢的松皮菱",
     "mitsumori-sangai-bishi": "三个聚拢的三层菱形",
     "sangai-bishi": "三层菱形",
+    "itowa-ni-sangai-bishi": "极细圈内的三层菱形",
     "kasane-sangai-bishi": "叠放的三层菱形",
     "maru-ni-kasane-sangai-bishi": "圆框内叠放的三层菱形",
     "takeda-bishi": "武田菱",

@@ -1463,6 +1463,7 @@ export default {
     "mitsu-matsukawa-bishi": "Drei zusammengestellte Kiefernrindenrauten",
     "mitsumori-sangai-bishi": "Drei zusammengestellte dreistufige Rauten",
     "sangai-bishi": "Dreistöckige Raute",
+    "itowa-ni-sangai-bishi": "Dreistöckige Raute im Fadenring",
     "kasane-sangai-bishi": "Gestapelte dreistöckige Raute",
     "maru-ni-kasane-sangai-bishi": "Gestapelte dreistöckige Raute im Kreis",
     "takeda-bishi": "Takeda-Rauten",

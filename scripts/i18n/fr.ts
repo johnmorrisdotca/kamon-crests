@@ -1463,6 +1463,7 @@ export default {
     "mitsu-matsukawa-bishi": "Trois losanges en écorce de pin réunis",
     "mitsumori-sangai-bishi": "Trois losanges à trois étages réunis",
     "sangai-bishi": "Losange à trois étages",
+    "itowa-ni-sangai-bishi": "Losange à trois étages dans un anneau filiforme",
     "kasane-sangai-bishi": "Losange à trois étages superposés",
     "maru-ni-kasane-sangai-bishi": "Losange à trois étages superposés dans un cercle",
     "takeda-bishi": "Losanges des Takeda",

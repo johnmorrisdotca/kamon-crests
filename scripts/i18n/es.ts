@@ -1463,6 +1463,7 @@ export default {
     "mitsu-matsukawa-bishi": "Tres rombos de corteza de pino juntos",
     "mitsumori-sangai-bishi": "Tres rombos de tres niveles agrupados",
     "sangai-bishi": "Rombo de tres niveles",
+    "itowa-ni-sangai-bishi": "Rombo de tres niveles en un aro de hilo",
     "kasane-sangai-bishi": "Rombo de tres niveles apilado",
     "maru-ni-kasane-sangai-bishi": "Rombo de tres niveles apilado en un círculo",
     "takeda-bishi": "Rombos de los Takeda",

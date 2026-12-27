@@ -1274,6 +1274,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 二つ組み合わせ蔦 (`futatsu-kumiawase-tsuta`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, first row, first column from the right (二ツ組合つた). Read 2026-12-26. / 2026年12月26日に27コマ左頁、一段目、右から一列目「二ツ組合つた」を確認しました。
 - 雪輪蔦 (`yukiwa-tsuta`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, first row, third column from the right (雪わつた). Read 2026-12-26. / 2026年12月26日に27コマ左頁、一段目、右から三列目「雪わつた」を確認しました。
 - 三つ割り蔦 (`mitsuwari-tsuta`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, first row, fourth column from the right (三ツわりつた). Read 2026-12-26. / 2026年12月26日に27コマ左頁、一段目、右から四列目「三ツわりつた」を確認しました。
+- 糸輪に三階菱 (`itowa-ni-sangai-bishi`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), left page, second row, first column from the right (糸わ三かいひし). Read 2026-12-27. / 2026年12月27日に42コマ左頁、二段目、右から一列目「糸わ三かいひし」を確認しました。
 
 ## Names, readings and houses
 
