@@ -1,5 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
-import { carve, carveWhere, inside, disc, toPath } from "../../construct/compass.ts";
+import { clockwiseOutline } from "../library/layers.ts";
+import { carve, carveWhere, inside, disc, thickSeg, onCircle, DEG, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import { line, pair } from "./heart-tachibana.ts";
@@ -19,8 +20,9 @@ export function mitsuwariTsuruGashiwaBuild(c: Builder): void {
   ];
   const base = disc([0, 101], 22);
   const margin = disc([0, 101], 24);
-  const blades = carveWhere([...leaf, ...rim, ...margin, ...ribs.flat()], (p) =>
-    inside(leaf, p) && inside(rim, p) && !inside(margin, p) && !ribs.some((r) => inside(r, p)));
+  const seam = thickSeg([0, 0], onCircle([0, 0], R + w, 30 * DEG), w);
+  const blades = carveWhere([...leaf, ...rim, ...margin, ...seam, ...ribs.flat()], (p) =>
+    inside(leaf, p) && inside(rim, p) && !inside(seam, p) && !inside(margin, p) && !ribs.some((r) => inside(r, p)));
   const foot = carveWhere([...rim, ...base], (p) => inside(rim, p) && inside(base, p));
   const fork = smoothRun([
     [0, 20, 1], [9, 14], [20, 14], [27, 22], [28, 30], [24, 35], [18, 36],
@@ -31,6 +33,6 @@ export function mitsuwariTsuruGashiwaBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0, R);
   for (const turn of [0, 120, 240]) c.group(() => {
-    for (const part of [foot, blades, pair(blades).slice(blades.length), vine]) c.fill("oak", toPath(part, { k: 1, turn }), "evenodd");
+    for (const part of [foot, blades, pair(blades).slice(blades.length), vine]) c.fill("oak", toPath(part.map(clockwiseOutline), { k: 1, turn }), "evenodd");
   });
 }

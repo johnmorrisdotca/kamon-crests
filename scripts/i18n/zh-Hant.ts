@@ -561,7 +561,6 @@ export default {
     "itsutsu-choji": "五枚丁香",
     "mutsu-choji": "六枚丁香",
     "choji-bishi": "丁香菱形",
-    "choji-bishi-daisho": "丁香菱形（大小）",
     "yatsu-choji": "八枚丁香",
     "kokonotsu-choji": "九枚丁香",
     "maru-ni-hitotsu-choji": "圓框內的一枚丁香",

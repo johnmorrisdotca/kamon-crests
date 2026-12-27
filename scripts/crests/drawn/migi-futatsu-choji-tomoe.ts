@@ -1,4 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { DEG, carve, carveWhere, disc, inside, onCircle, rotated, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -21,14 +22,14 @@ export function migiFutatsuChojiTomoeBuild(c: Builder): void {
   ];
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("tomoe", toPath([disc([0, 0], R), channel], { k: 1 }), "evenodd");
+  c.fill("tomoe", toPath([disc([0, 0], R), channel].map(clockwiseOutline), { k: 1 }), "evenodd");
   for (const turn of [0, 180]) c.group(() => {
     for (const [i, [centre, r, from, to]] of petals.entries()) {
       const lobe = disc(centre, r);
       const window = carveWhere([...lobe, ...channel], (p) => inside(lobe, p) && inside(channel, p));
       const neighbour = i === 0 ? disc([0, -14], 15) : disc([0, 14], 15);
       const ink = carve(window, [...seam, neighbour, thickSeg(from, to, 4), disc(to, 2)]);
-      c.fill("clove", toPath(ink, { k: 1, turn }), "evenodd");
+      c.fill("clove", toPath(ink.map(clockwiseOutline), { k: 1, turn }), "evenodd");
     }
   });
 }

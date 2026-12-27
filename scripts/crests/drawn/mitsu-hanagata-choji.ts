@@ -1,4 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { carve, disc, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
@@ -18,7 +19,7 @@ export function mitsuHanagataChojiBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0, R);
   for (const turn of [0, 120, 240]) c.group(() => {
-    for (const part of ink) c.fill("clove", toPath(carve(part, [disc([0, 0], 14)]), { k: 1.06, turn }), "evenodd");
+    for (const part of ink) c.fill("clove", toPath(carve(part, [disc([0, 0], 14)]).map(clockwiseOutline), { k: 1.06, turn }), "evenodd");
   });
-  c.fill("clove", toPath([disc([0, 0], 12)], { k: 1.06 }));
+  c.fill("clove", toPath([disc([0, 0], 12)].map(clockwiseOutline), { k: 1.06 }));
 }

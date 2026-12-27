@@ -1,4 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { arcTo, carve, circleCircle, nearest, toPath } from "../../construct/compass.ts";
 import type { V, Region } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -32,13 +33,14 @@ export function hitotsuTsuruGashiwaBuild(c: Builder): void {
     ...line([[7, -61], [17, -15], [21, 33]], w),
     ...line([[13, -36], [33, -14], [41, 20]], w),
     ...line([[19, 5], [28, 17], [31, 33]], w),
+    ...line([[20, 18], [16, 21], [13, 25]], w),
     ...line([[9, -55], [-5, -34], [-11, -7]], w),
     ...line([[16, -23], [6, -6], [4, 9]], w),
   ];
   const fold = smoothRun([
     [-57, -39, 1], [-59, -30], [-58, -20, 1], [-63, -9], [-62, 3, 1],
     [-65, 16], [-58, 31, 1], [-49, 54, 1], [-29, 50], [-6, 50], [27, 54, 1],
-    [24, 34], [18, 24, 1], [12, 8], [-2, 2, 1], [-12, -14], [-29, -22, 1],
+    [25, 36], [13, 25, 1], [10, 8], [-2, 2, 1], [-12, -14], [-29, -22, 1],
     [-41, -35],
   ]);
   const veins = [
@@ -56,5 +58,5 @@ export function hitotsuTsuruGashiwaBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0, R);
   const ink = stacked([{ ink: carve([vine, stem], []) }, solid(back, ribs), solid(fold, veins)], w);
-  for (const part of ink) c.fill("oak", toPath(part, { k: 1 }), "evenodd");
+  for (const part of ink) c.fill("oak", toPath(part.map(clockwiseOutline), { k: 1 }), "evenodd");
 }

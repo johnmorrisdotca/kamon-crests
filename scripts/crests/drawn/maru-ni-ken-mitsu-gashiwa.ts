@@ -1,4 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { RING_GAP } from "../../construct/builder.ts";
 import { DEG, bowedArc, carve, disc, mirrored, reversedRun, rotated, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
@@ -19,7 +20,7 @@ export function maruNiKenMitsuGashiwaBuild(c: Builder): void {
   const beside = [-60, 60].flatMap((turn) =>
     [sword, ...clear].map((loop) => loop.map((p) => rotated(p, turn * DEG))));
   const leaf = carve(roundOak(9, 2.2), beside);
-  for (const turn of [0, 120, 240]) c.fill("oak", toPath(leaf, { k, turn }), "evenodd");
-  c.fill("oak", toPath([disc([0, 0], 9)], { k }));
-  for (const turn of [60, 180, 300]) c.fill("sword", toPath([sword], { k, turn }));
+  for (const turn of [0, 120, 240]) c.fill("oak", toPath(leaf.map(clockwiseOutline), { k, turn }), "evenodd");
+  c.fill("oak", toPath([disc([0, 0], 9)].map(clockwiseOutline), { k }));
+  for (const turn of [60, 180, 300]) c.fill("sword", toPath([sword].map(clockwiseOutline), { k, turn }));
 }

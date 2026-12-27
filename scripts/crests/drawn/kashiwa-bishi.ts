@@ -1,5 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
-import { toPath } from "../../construct/compass.ts";
+import { clockwiseOutline } from "../library/layers.ts";
+import { rotated, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
 import { line } from "./heart-tachibana.ts";
@@ -33,10 +34,11 @@ export function kashiwaBishiBuild(c: Builder): void {
     ...line([[12, 57], [-8, 54]], w),
     ...line([[12, 57], [9, 44], [1, 36]], w),
   ];
-  const ink = stacked([solid(back, veins), solid(stalk), solid(fold, ribs)], w);
+  const oppositeTip = fold.map((piece) => rotated(piece, Math.PI));
+  const ink = stacked([solid(back, veins), solid(stalk), solid(fold, ribs), { ink: [], edge: oppositeTip }], w);
   c.precision(3);
   c.guideCircle(C0, R);
   for (const turn of [0, 180]) c.group(() => {
-    for (const part of ink) c.fill("oak", toPath(part, { k: 1, turn }), "evenodd");
+    for (const part of ink) c.fill("oak", toPath(part.map(clockwiseOutline), { k: 1, turn }), "evenodd");
   });
 }

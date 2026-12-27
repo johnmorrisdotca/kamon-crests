@@ -561,7 +561,6 @@ export default {
     "itsutsu-choji": "Fünf Gewürznelken",
     "mutsu-choji": "Sechs Gewürznelken",
     "choji-bishi": "Gewürznelkenraute",
-    "choji-bishi-daisho": "Gewürznelkenraute (groß und klein)",
     "yatsu-choji": "Acht Gewürznelken",
     "kokonotsu-choji": "Neun Gewürznelken",
     "maru-ni-hitotsu-choji": "Eine Gewürznelke im Kreis",

@@ -561,7 +561,6 @@ export default {
     "itsutsu-choji": "Cinq clous de girofle",
     "mutsu-choji": "Six clous de girofle",
     "choji-bishi": "Losange de clou de girofle",
-    "choji-bishi-daisho": "Losange de clous de girofle (grands et petits)",
     "yatsu-choji": "Huit clous de girofle",
     "kokonotsu-choji": "Neuf clous de girofle",
     "maru-ni-hitotsu-choji": "Un clou de girofle dans un anneau",
