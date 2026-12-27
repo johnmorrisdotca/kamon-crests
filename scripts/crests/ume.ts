@@ -840,10 +840,10 @@ export const nioiUme = defineCrest({
   families: [],
   aliases: ["匂ひむめ"],
   source: { ...MEIJI_MONCHO, frame: 30, place: { en: "right page, second row, third column from the right: 匂ひむめ", ja: "右頁、二段目、右から三列目「匂ひむめ」" }, read: "2026-12-27", measured: true },
-  measured: "The flower spans about 320 by 265 pixels. The two upper shoulders and the two lower petals are mirrored from the unequal pairs. The fan has seven stamens on either side of a central one, spread at intervals of 8 degrees, with their tips 66 units from the foot and the dots 6.8 across. The heavy printed marks are white.",
+  measured: "The flower spans about 320 by 265 pixels. The two upper shoulders and the two lower petals are mirrored from the unequal pairs. The print has six tips to the left of the highest and seven to its right. The fourteen stamens are set seven to each side of upright, at equal intervals of 112 degrees divided by 13. Their tips are 66 units from the foot and the dots are 6.8 across. The heavy printed marks are white.",
   construction: {
-    en: "A plum blossom seen from the side has three rounded lobes above and two below. Fifteen white stamens with round tips fan out from the point where the lower pair meet.",
-    ja: "横から見た梅の花に、上に丸いふくらみを三つ、下に二つ作ります。下の二つが合うところから、先の丸い白いしべを十五本、扇形に広げます。",
+    en: "A plum blossom seen from the side has three rounded lobes above and two below. Fourteen white stamens with round tips fan out from where the lower pair meet.",
+    ja: "横から見た梅の花には、上に丸いふくらみが三つ、下に二つあります。下の二つが合うところから、先の丸い白いしべが十四本、扇形に広がります。",
   },
   build: nioiUmeBuild,
 });

@@ -18,8 +18,10 @@ export function nioiUmeBuild(c: Builder): void {
     [50, -72], [30, -78], [13, -75], [1, -65, 1],
   ]);
   const base: V = [0, -48];
-  const rays = Array.from({ length: 15 }, (_, i) => {
-    const tip = onCircle(base, 66, (34 + 8 * i) * DEG);
+  const stamenCount = 14;
+  const spacing = 112 / (stamenCount - 1);
+  const rays = Array.from({ length: stamenCount }, (_, i) => {
+    const tip = onCircle(base, 66, (34 + spacing * i) * DEG);
     return [thickSeg(base, tip, 2.2), disc(tip, 3.4)];
   });
   const fan = carve([crown], rays.flat());
