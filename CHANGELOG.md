@@ -149,6 +149,7 @@ All notable changes to this project are written here. The format follows
 - **中陰菱 (`chukage-bishi`).** A broad lozenge surrounds a single white opening of the same shape. Measured from frame 42 of the 1891 crest book. 幅の広い菱の内側を同じ形に白く抜いた紋です。1891年の紋帳の42コマの図から寸法を取りました。
 - **竹輪に二蓋松 (`takewa-ni-nikai-matsu`).** A pine with two crowns stands inside a ring of six bamboo lengths with curved joints. Measured from frame 34 of the 1891 crest book. 弧を描く六つの節で竹をつなぎ、輪の中に二段の松を立てた紋です。1891年の紋帳の34コマの図から寸法を取りました。
 - **糸輪に松菱 (`itowa-ni-matsu-bishi`).** Two pines meet at their feet inside a thread ring, with two round holes along the seam. Measured from frame 34 of the 1891 crest book. 糸輪の中で松を二つ、根もとを合わせて置き、合わせ目に丸い穴を二つ空けた紋です。1891年の紋帳の34コマの図から寸法を取りました。
+- **違い扇菱 (`chigai-ogi-bishi`).** Two open fans with straight paper edges face opposite ways to make a lozenge. Measured from frame 37 of the 1891 crest book. 紙の縁がまっすぐな扇を二本、逆向きに置いて菱形にした紋です。1891年の紋帳の37コマの図から寸法を取りました。
 
 ### Changed
 

@@ -1018,6 +1018,7 @@ export default {
     "maru-ni-nihon-ogi": "원 안의 쥘부채 둘",
     "nakahiraki-chigai-ogi": "반쯤 펼친 엇갈린 쥘부채 둘",
     "ogi-bishi": "쥘부채 마름모",
+    "chigai-ogi-bishi": "엇갈린 쥘부채 마름모",
     "mitsu-suehiro": "스에히로 부채 셋",
     "sanbon-chigai-ogi": "엇갈린 쥘부채 셋",
     "igeta-ogi": "우물 틀 안의 쥘부채",

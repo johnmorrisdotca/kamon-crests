@@ -1018,6 +1018,7 @@ export default {
     "maru-ni-nihon-ogi": "Deux éventails pliants dans un cercle",
     "nakahiraki-chigai-ogi": "Deux éventails pliants croisés à demi ouverts",
     "ogi-bishi": "Losange d’éventail pliant",
+    "chigai-ogi-bishi": "Losange d’éventails pliants croisés",
     "mitsu-suehiro": "Trois éventails suehiro",
     "sanbon-chigai-ogi": "Trois éventails pliants croisés",
     "igeta-ogi": "Éventails pliants dans un cadre de puits",

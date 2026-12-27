@@ -1018,6 +1018,7 @@ export default {
     "maru-ni-nihon-ogi": "圓框內的兩把摺扇",
     "nakahiraki-chigai-ogi": "半開而交叉的兩把摺扇",
     "ogi-bishi": "摺扇菱形",
+    "chigai-ogi-bishi": "交叉摺扇菱形",
     "mitsu-suehiro": "三把末廣扇",
     "sanbon-chigai-ogi": "交叉的三把摺扇",
     "igeta-ogi": "井字框內的摺扇",
