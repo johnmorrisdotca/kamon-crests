@@ -109,8 +109,8 @@ export const karahanaBishiMukaiBana = defineCrest({
   source: { ...MEIJI_MONCHO, frame: 22, place: { en: "right page, first row, second column from the right: 唐花ひし", ja: "右頁、一段目、右から二列目「唐花ひし」" }, read: "2026-12-27", measured: true },
   measured: "The cell spans about 323 by 280 pixels and tilts about 3 degrees. The lozenge is levelled to 192 by 168. The central opening is about 8 high, with two small scallops either side of each middle lobe. The two flowers are mirrored and turned half a turn. The short side veins visible on the right are repeated on the left.",
   construction: {
-    en: "Two half flowers face each other in a tall lozenge. Each has a heart at the corner and three short white veins. A narrow opening with scalloped sides runs from tip to tip.",
-    ja: "縦に長い菱の中で半分の花を二つ向かい合わせます。それぞれ角に花心を置き、短い白い筋を三本入れます。左右の端まで、両側が波打つ細い空きが通ります。",
+    en: "Two half flowers face each other in a wide lozenge. Each has a heart at the corner and three short white veins. A narrow opening with scalloped sides runs from the left tip to the right tip.",
+    ja: "横に広い菱の中に、半分の花を上下に一つずつ、向かい合わせに置きます。それぞれ角に花心を置き、短い白い筋を三本入れます。二つの花の間には、両側が波打つ細いすき間が左右の角まで続きます。",
   },
   build: karahanaBishiMukaiBanaBuild,
 });
