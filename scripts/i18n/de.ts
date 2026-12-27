@@ -1016,6 +1016,7 @@ export default {
     "maru-ni-chigai-ogi": "Zwei gekreuzte Faltfächer im Kreis",
     "kasane-ogi": "Zwei übereinanderliegende Faltfächer",
     "maru-ni-nihon-ogi": "Zwei Faltfächer im Kreis",
+    "nihon-ogi": "Zwei Faltfächer",
     "nakahiraki-chigai-ogi": "Zwei gekreuzte, halb geöffnete Faltfächer",
     "ogi-bishi": "Faltfächerraute",
     "chigai-ogi-bishi": "Raute aus gekreuzten Faltfächern",

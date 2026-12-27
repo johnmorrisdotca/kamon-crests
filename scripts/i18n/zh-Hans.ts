@@ -1016,6 +1016,7 @@ export default {
     "maru-ni-chigai-ogi": "圆框内交叉的两把折扇",
     "kasane-ogi": "重叠的两把折扇",
     "maru-ni-nihon-ogi": "圆框内的两把折扇",
+    "nihon-ogi": "两把折扇",
     "nakahiraki-chigai-ogi": "半开而交叉的两把折扇",
     "ogi-bishi": "折扇菱形",
     "chigai-ogi-bishi": "交叉折扇菱形",

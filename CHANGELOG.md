@@ -150,6 +150,7 @@ All notable changes to this project are written here. The format follows
 - **竹輪に二蓋松 (`takewa-ni-nikai-matsu`).** A pine with two crowns stands inside a ring of six bamboo lengths with curved joints. Measured from frame 34 of the 1891 crest book. 弧を描く六つの節で竹をつなぎ、輪の中に二段の松を立てた紋です。1891年の紋帳の34コマの図から寸法を取りました。
 - **糸輪に松菱 (`itowa-ni-matsu-bishi`).** Two pines meet at their feet inside a thread ring, with two round holes along the seam. Measured from frame 34 of the 1891 crest book. 糸輪の中で松を二つ、根もとを合わせて置き、合わせ目に丸い穴を二つ空けた紋です。1891年の紋帳の34コマの図から寸法を取りました。
 - **違い扇菱 (`chigai-ogi-bishi`).** Two open fans with straight paper edges face opposite ways to make a lozenge. Measured from frame 37 of the 1891 crest book. 紙の縁がまっすぐな扇を二本、逆向きに置いて菱形にした紋です。1891年の紋帳の37コマの図から寸法を取りました。
+- **二本扇 (`nihon-ogi`).** Two closed fans stand side by side, each with a round hole near the end of its handle. Measured from frame 37 of the 1891 crest book. 畳んだ扇を二本並べ、柄の先の近くに丸い穴を一つずつ空けた紋です。1891年の紋帳の37コマの図から寸法を取りました。
 
 ### Changed
 

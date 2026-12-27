@@ -1016,6 +1016,7 @@ export default {
     "maru-ni-chigai-ogi": "Dos abanicos plegables cruzados en un círculo",
     "kasane-ogi": "Dos abanicos plegables superpuestos",
     "maru-ni-nihon-ogi": "Dos abanicos plegables en un círculo",
+    "nihon-ogi": "Dos abanicos plegables",
     "nakahiraki-chigai-ogi": "Dos abanicos plegables cruzados, medio abiertos",
     "ogi-bishi": "Rombo de abanico plegable",
     "chigai-ogi-bishi": "Rombo de abanicos plegables cruzados",

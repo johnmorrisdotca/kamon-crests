@@ -1280,6 +1280,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 竹輪に二蓋松 (`takewa-ni-nikai-matsu`) was measured from [frame 34](https://dl.ndl.go.jp/pid/780551/1/34), left page, first row, second column from the right (竹わ二かい松). Read 2026-12-27. / 2026年12月27日に34コマ左頁、一段目、右から二列目「竹わ二かい松」を確認しました。
 - 糸輪に松菱 (`itowa-ni-matsu-bishi`) was measured from [frame 34](https://dl.ndl.go.jp/pid/780551/1/34), left page, second row, second column from the right (糸わ松ひし). Read 2026-12-27. / 2026年12月27日に34コマ左頁、二段目、右から二列目「糸わ松ひし」を確認しました。
 - 違い扇菱 (`chigai-ogi-bishi`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), right page, first row, fifth column from the right (ちかい扇ひし). Read 2026-12-27. / 2026年12月27日に37コマ右頁、一段目、右から五列目「ちかい扇ひし」を確認しました。
+- 二本扇 (`nihon-ogi`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), left page, second row, fifth column from the right (二本あふぎ). Read 2026-12-27. / 2026年12月27日に37コマ左頁、二段目、右から五列目「二本あふぎ」を確認しました。
 
 ## Names, readings and houses
 

@@ -1016,6 +1016,7 @@ export default {
     "maru-ni-chigai-ogi": "Deux éventails pliants croisés dans un cercle",
     "kasane-ogi": "Deux éventails pliants superposés",
     "maru-ni-nihon-ogi": "Deux éventails pliants dans un cercle",
+    "nihon-ogi": "Deux éventails pliants",
     "nakahiraki-chigai-ogi": "Deux éventails pliants croisés à demi ouverts",
     "ogi-bishi": "Losange d’éventail pliant",
     "chigai-ogi-bishi": "Losange d’éventails pliants croisés",
