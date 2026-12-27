@@ -1,4 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { carveWhere, inside, seg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -34,6 +35,6 @@ export const futatsuKakuChigaiBuild = (c: Builder): void => {
   c.guideCircle(C0, 70.5);
   c.guideSpokes(4);
   c.guidePath(toPath([wide, narrow, raised, lowered], { k: 1 }));
-  c.fill("square-frame", toPath(flat, { k: 1 }), "evenodd");
-  c.fill("square-frame", toPath(tilted, { k: 1 }), "evenodd");
+  c.fill("square-frame", toPath(flat.map(clockwiseOutline), { k: 1 }), "evenodd");
+  c.fill("square-frame", toPath(tilted.map(clockwiseOutline), { k: 1 }), "evenodd");
 };

@@ -1,4 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { DEG, carve, carveWhere, circleThrough, disc, inside, mirrored, reversedRun, rotated, seg, shortArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -34,11 +35,10 @@ export const kenUriNukiBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
   c.guideSpokes(5);
-  for (let i = 0; i < 5; i += 1) {
-    const turn = 72 * i;
-    c.fill("quince-lobes", toPath(band, { k: 1, turn }));
-    c.fill("karahana", toPath(flower, { k: 1, turn }));
-    c.fill("sword", toPath(swords, { k: 1, turn: turn + 36 }));
-  }
-  c.fill("karahana", toPath([disc([0, 0], 12)], { k: 1 }));
+  const turns = [0, 72, 144, 216, 288];
+  const round = (loops: Region[]): Region[] => turns.flatMap((turn) =>
+    loops.map((loop) => loop.map((piece) => rotated(piece, -turn * DEG))));
+  for (const turn of turns) c.fill("quince-lobes", toPath(band.map(clockwiseOutline), { k: 1, turn }));
+  c.fill("karahana", toPath([...round(flower), disc([0, 0], 12)].map(clockwiseOutline), { k: 1 }));
+  c.fill("sword", toPath(round(swords).map(clockwiseOutline), { k: 1, turn: 36 }));
 };

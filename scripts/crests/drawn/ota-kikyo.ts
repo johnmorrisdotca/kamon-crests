@@ -1,4 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { RING_GAP } from "../../construct/builder.ts";
 import { carve, circleThrough, disc, mirrored, reversed, shortArc, toPath, thickSeg } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
@@ -20,6 +21,6 @@ export const otaKikyoBuild = (c: Builder): void => {
   c.guideCircle(C0, reach);
   c.guideCircle(C0, 11.5);
   c.guideSpokes(5);
-  for (let i = 0; i < 5; i += 1) c.fill("bellflower", toPath(petal, { k: 1, turn: 72 * i }));
-  c.fill("bellflower", toPath([disc([0, 0], 10)], { k: 1 }));
+  for (let i = 0; i < 5; i += 1) c.fill("bellflower", toPath(petal.map(clockwiseOutline), { k: 1, turn: 72 * i }));
+  c.fill("bellflower", toPath([disc([0, 0], 10)].map(clockwiseOutline), { k: 1 }));
 };

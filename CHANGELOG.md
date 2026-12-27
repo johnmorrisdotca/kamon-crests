@@ -168,7 +168,7 @@ All notable changes to this project are written here. The format follows
 - **太田桔梗 (`ota-kikyo`).** Five separate pointed petals with short white stamens inside a ring. Measured from frame 40 of the 1891 crest book. 輪の中に先のとがった花びらを五枚離して置き、それぞれに短い白いしべを入れた紋です。1891年の紋帳の40コマの図から寸法を取りました。
 - **割り立ち葵 (`wari-tachi-aoi`).** Two halves of a standing hollyhock leaf flank a long bud above a four-petalled flower. Measured from frame 38 of the 1891 crest book. 立てた葵の葉を左右に分け、間に細長いつぼみ、その下に花びらが四枚の花を置いた紋です。1891年の紋帳の38コマの図から寸法を取りました。
 - **剣瓜（外枠なし） (`ken-uri-nuki`).** Five swords with curved sides divide five petals and five curled bands. Measured from frame 32 of the 1891 crest book. 曲線で描いた剣五本の間に、花びらと両端の巻いた帯を五つずつ置いた紋です。1891年の紋帳の32コマの図から寸法を取りました。
-- **窠菱 (`ka-bishi`).** Two facing halves of a melon-frame flower fill a lozenge. Measured from frame 32 of the 1891 crest book. 窠の半分を二つ向かい合わせ、菱形に収めた紋です。1891年の紋帳の32コマの図から寸法を取りました。
+- **窠菱 (`ka-bishi`).** Two facing halves of a melon-frame flower fill a lozenge. On each side the white opening narrows to a line at the point. Measured from frame 32 of the 1891 crest book. 窠の半分を二つ向かい合わせ、菱形に収めた紋です。左右の白いすき間は細い線になり、菱形の先まで伸びます。1891年の紋帳の32コマの図から寸法を取りました。
 
 ### Changed
 

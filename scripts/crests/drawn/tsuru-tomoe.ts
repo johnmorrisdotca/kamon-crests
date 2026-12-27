@@ -1,4 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { carveWhere, disc, inside, seg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { tomoeRimBuild } from "./tomoe-rim.ts";
@@ -16,8 +17,8 @@ export const tsuruTomoeBuild = (c: Builder): void => {
   c.guideCircle(C0, 80);
   c.guideCircle(C0, 64);
   c.guideSpokes(4);
-  c.fill("tomoe", toPath(rim, { k: 1 }), "evenodd");
+  c.fill("tomoe", toPath(rim.map(clockwiseOutline), { k: 1 }), "evenodd");
   tomoeRimBuild(c, {
     count: 3, rimAngle: 10, head: { c: [0, 43], r: 36.5 }, tailRadius: 68, paperTip: -10,
-  }, true, 62);
+  }, true, 62, undefined, true);
 };
