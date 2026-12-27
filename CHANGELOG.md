@@ -208,6 +208,14 @@ All notable changes to this project are written here. The format follows
 - **三つ花形丁子 (`mitsu-hanagata-choji`).** Three broad, rounded cloves surround a small disc. Three scalloped petals open from each bud, each petal bearing a short white line. Measured from frame 13 of the 1891 crest book. 丸みのある幅広い丁子を三つ、小さな円のまわりに並べます。それぞれのつぼみから波形の縁の花びらを三枚開き、一枚ずつ短い白い筋を入れます。1891年の紋帳の13コマの図から寸法を取りました。
 - **三つ割り丁子 (`mitsuwari-choji`).** Three cloves fill a circle. Each has a rounded bud pointing inward, a broad cap along the rim and two side petals with a short white line apiece. A small opening separates the buds. Measured from frame 13 of the 1891 crest book. 円の中に丁子を三つ並べます。丸いつぼみを内側に向け、円の縁に幅広い花びらを一枚、左右に短い白い筋のある花びらを一枚ずつ置きます。つぼみの間に小さな空きを残します。1891年の紋帳の13コマの図から寸法を取りました。
 - **丸に折れ丁子 (`maru-ni-ore-choji`).** One clove lies across a medium ring. Three petals open to the left and below the bud. The stalk bends down on the right and narrows to a point. Measured from frame 13 of the 1891 crest book. 中輪の中に丁子を一つ横に置きます。つぼみの左と下に花びらを三枚開きます。柄は右で下に折れ、先に向かって細くとがります。1891年の紋帳の13コマの図から寸法を取りました。
+- **糸輪に三階菱 (`itowa-ni-sangai-bishi`).** Three overlapping lozenges make one stepped shape inside a thread ring. Measured from frame 42 of the 1891 crest book. 糸輪の中で菱を三つ重ね、段のある一つの形にした紋です。1891年の紋帳の42コマの図から寸法を取りました。
+- **二つ重ね菱 (`futatsu-kasane-bishi`).** Two equal lozenges overlap, the upper one in front. Measured from frame 42 of the 1891 crest book. 同じ大きさの菱を二つ重ね、上の菱を手前に置いた紋です。1891年の紋帳の42コマの図から寸法を取りました。
+- **中陰菱 (`chukage-bishi`).** A broad lozenge surrounds a single white opening of the same shape. Measured from frame 42 of the 1891 crest book. 幅の広い菱の内側を同じ形に白く抜いた紋です。1891年の紋帳の42コマの図から寸法を取りました。
+- **竹輪に二蓋松 (`takewa-ni-nikai-matsu`).** A pine with two crowns stands inside a ring of six bamboo lengths with curved joints. Measured from frame 34 of the 1891 crest book. 弧を描く六つの節で竹をつなぎ、輪の中に二段の松を立てた紋です。1891年の紋帳の34コマの図から寸法を取りました。
+- **糸輪に松菱 (`itowa-ni-matsu-bishi`).** Two pines meet at their feet inside a thread ring, with two round holes along the seam. Measured from frame 34 of the 1891 crest book. 糸輪の中で松を二つ、根もとを合わせて置き、合わせ目に丸い穴を二つ空けた紋です。1891年の紋帳の34コマの図から寸法を取りました。
+- **違い扇菱 (`chigai-ogi-bishi`).** Two open fans with straight paper edges face opposite ways to make a lozenge. Measured from frame 37 of the 1891 crest book. 紙の縁がまっすぐな扇を二本、逆向きに置いて菱形にした紋です。1891年の紋帳の37コマの図から寸法を取りました。
+- **二本扇 (`nihon-ogi`).** Two closed fans stand side by side, each with a round hole near the end of its handle. Measured from frame 37 of the 1891 crest book. 畳んだ扇を二本並べ、柄の先の近くに丸い穴を一つずつ空けた紋です。1891年の紋帳の37コマの図から寸法を取りました。
+- **打板桐 (`choban-giri`).** A pointed crown with three openings stands above two inward curls and a scalloped foot. Measured from frame 12 of the 1891 crest book. 穴を三つ空けた頂の下に内へ巻く形を二つ置き、下の縁に丸い段をつけた紋です。1891年の紋帳の12コマの図から寸法を取りました。
 
 ### Changed
 

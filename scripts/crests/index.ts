@@ -1102,6 +1102,22 @@ modules.push(kokumochiMitsuBoshi);
 
 import * as maruNiYotsuBoshi from "./maru-ni-yotsu-boshi.ts";
 modules.push(maruNiYotsuBoshi);
+import * as itowaNiSangaiBishi from "./itowa-ni-sangai-bishi.ts";
+modules.push(itowaNiSangaiBishi);
+import * as futatsuKasaneBishi from "./futatsu-kasane-bishi.ts";
+modules.push(futatsuKasaneBishi);
+import * as chukageBishi from "./chukage-bishi.ts";
+modules.push(chukageBishi);
+import * as takewaNiNikaiMatsu from "./takewa-ni-nikai-matsu.ts";
+modules.push(takewaNiNikaiMatsu);
+import * as itowaNiMatsuBishi from "./itowa-ni-matsu-bishi.ts";
+modules.push(itowaNiMatsuBishi);
+import * as chigaiOgiBishi from "./chigai-ogi-bishi.ts";
+modules.push(chigaiOgiBishi);
+import * as nihonOgi from "./nihon-ogi.ts";
+modules.push(nihonOgi);
+import * as chobanGiri from "./choban-giri.ts";
+modules.push(chobanGiri);
 
 import * as futatsuFujiKuzushi from "./futatsu-fuji-kuzushi.ts";
 modules.push(futatsuFujiKuzushi);
