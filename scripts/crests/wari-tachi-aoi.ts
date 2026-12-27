@@ -12,10 +12,10 @@ export const wariTachiAoi = defineCrest({
   families: [],
   aliases: ["わりたちあふひ"],
   source: { ...MEIJI_MONCHO, frame: 38, place: { en: "right page, second row, third column from the right: わりたちあふひ", ja: "右頁、二段目、右から三列目「わりたちあふひ」" }, read: "2026-12-26", measured: true },
-  measured: "The disc spans about 305 pixels. With the rim at 96 the central bud rises from the middle to the top, 15 wide on either side. The two halves mirror the print's veins, rolled feet and long pointed blades. The two curls at the base of the stem and the two outer stems are also matched. A four-petalled flower spans 40, with a round opening at its centre. The ring joins the leaf tips and stems and is drawn as part of the motif. The white cuts are about 2 wide.",
+  measured: "Frame 38, about 305 print pixels across. On a radius of 96 the bud is 15 wide on each side and narrows to a stalk 8 across. Nine vein curves per side meet the two blades and the roll in single white lines about 2 wide. The lowest vein merges with the roll. Both rolls run into the stalk above the four-petalled flower, 40 across with one round opening. The two sides follow the clearer right half, including the curved outer stem where the left is straighter. The thin rim joins the leaf tips and stems and belongs to the motif.",
   construction: {
-    en: "Two upright halves of a hollyhock leaf flank a long central bud. Veins and pointed blades spread up from the curled ends of the leaves. A small flower with four petals and a round opening sits between the stems. Two short curls rise below it.",
-    ja: "立てた葵の葉を左右に分け、間に細長いつぼみを置きます。葉の巻いた端から葉脈と先のとがった細い葉を上へ広げます。茎の間に花びらが四枚の小さな花を置き、中心に丸い穴を空けます。その下から短い巻きひげを二本伸ばします。",
+    en: "Two halves of a standing hollyhock leaf flank a long bud. Curved veins and two pointed blades on each side run down to the rolled ends of the leaves. A small flower with four petals and a round opening sits between the stems. Two short curls rise below it.",
+    ja: "立てた葵の葉を左右に分け、間に細長いつぼみを置きます。左右の葉には曲がった葉脈と先のとがった細い葉が二枚ずつあり、葉の巻いた端まで伸びます。茎の間に花びらが四枚の小さな花を置き、中心に丸い穴を空けます。その下から短い巻きひげを二本伸ばします。",
   },
   build: wariTachiAoiBuild,
 });
