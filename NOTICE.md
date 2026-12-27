@@ -1299,6 +1299,19 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 割り立ち葵 (`wari-tachi-aoi`) was measured from [frame 38](https://dl.ndl.go.jp/pid/780551/1/38), right page, second row, third column from the right (わりたちあふひ). Read 2026-12-26. / 2026年12月26日に38コマ右頁、二段目、右から三列目「わりたちあふひ」を確認しました。
 - 剣瓜（外枠なし） (`ken-uri-nuki`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780551/1/32), left page, first row, third column from the right (けん瓜). Read 2026-12-26. / 2026年12月26日に32コマ左頁、一段目、右から三列目「けん瓜」を確認しました。
 - 窠菱 (`ka-bishi`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780551/1/32), left page, first row, fourth column from the right (くわひし). Read 2026-12-26. / 2026年12月26日に32コマ左頁、一段目、右から四列目「くわひし」を確認しました。
+- 柏菱 (`kashiwa-bishi`) was measured from [frame 18](https://dl.ndl.go.jp/pid/780551/1/18), left page, second row, fifth column from the right (かしはひし). Read 2026-12-26. / 2026年12月26日に18コマ左頁、二段目、右から五列目「かしはひし」を確認しました。
+- 五徳柏 (`gotoku-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), right page, second row, first column from the right (五とくかしは). Read 2026-12-26. / 2026年12月26日に19コマ右頁、二段目、右から一列目「五とくかしは」を確認しました。
+- 丸に剣三つ柏 (`maru-ni-ken-mitsu-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), right page, second row, fourth column from the right (丸ニけん三ツ柏). Read 2026-12-26. / 2026年12月26日に19コマ右頁、二段目、右から四列目「丸ニけん三ツ柏」を確認しました。
+- 三つ割り蔓柏 (`mitsuwari-tsuru-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), right page, second row, fifth column from the right (三ツわりつる柏). Read 2026-12-26. / 2026年12月26日に19コマ右頁、二段目、右から五列目「三ツわりつる柏」を確認しました。
+- 一つ蔓柏 (`hitotsu-tsuru-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), left page, first row, fifth column from the right (一ツつるかしは). Read 2026-12-26. / 2026年12月26日に19コマ左頁、一段目、右から五列目「一ツつるかしは」を確認しました。
+- 折れ柏 (`ore-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), left page, second row, fifth column from the right (折かしは). Read 2026-12-26. / 2026年12月26日に19コマ左頁、二段目、右から五列目「折かしは」を確認しました。
+- 三枚柏（並び） (`sanmai-gashiwa-narabi`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), right page, first row, first column from the right (三まいかしは). Read 2026-12-26. / 2026年12月26日に20コマ右頁、一段目、右から一列目「三まいかしは」を確認しました。
+- 右二つ丁子巴 (`migi-futatsu-choji-tomoe`) was measured from [frame 13](https://dl.ndl.go.jp/pid/780551/1/13), right page, first row, fifth column from the right (右二ツ丁子巴). Read 2026-12-26. / 2026年12月26日に13コマ右頁、一段目、右から五列目「右二ツ丁子巴」を確認しました。
+- 右一つ丁子巴 (`migi-hitotsu-choji-tomoe`) was measured from [frame 13](https://dl.ndl.go.jp/pid/780551/1/13), right page, second row, second column from the right (右一ツ丁子巴). Read 2026-12-26. / 2026年12月26日に13コマ右頁、二段目、右から二列目「右一ツ丁子巴」を確認しました。
+- 三つ花形丁子 (`mitsu-hanagata-choji`) was measured from [frame 13](https://dl.ndl.go.jp/pid/780551/1/13), left page, first row, first column from the right (三ツ花かたちやうじ). Read 2026-12-26. / 2026年12月26日に13コマ左頁、一段目、右から一列目「三ツ花かたちやうじ」を確認しました。
+- 丁子菱（大小） (`choji-bishi-daisho`) was measured from [frame 13](https://dl.ndl.go.jp/pid/780551/1/13), left page, first row, fifth column from the right (丁字びし). Read 2026-12-26. / 2026年12月26日に13コマ左頁、一段目、右から五列目「丁字びし」を確認しました。
+- 三つ割り丁子 (`mitsuwari-choji`) was measured from [frame 13](https://dl.ndl.go.jp/pid/780551/1/13), left page, second row, second column from the right (三ツわり丁字). Read 2026-12-26. / 2026年12月26日に13コマ左頁、二段目、右から二列目「三ツわり丁字」を確認しました。
+- 丸に折れ丁子 (`maru-ni-ore-choji`) was measured from [frame 13](https://dl.ndl.go.jp/pid/780551/1/13), left page, second row, fourth column from the right (丸ニ折丁字). Read 2026-12-26. / 2026年12月26日に13コマ左頁、二段目、右から四列目「丸ニ折丁字」を確認しました。
 
 ## Names, readings and houses
 

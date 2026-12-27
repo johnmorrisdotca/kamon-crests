@@ -503,6 +503,8 @@ export function tagsForCrest(def: CrestDef, family: string): TagId[] {
  */
 const KIND_OF: Record<string, VariantKind> = {
   "maru-ni-mukai-omodaka": "arrangement",
+  "maru-ni-ichimai-gashiwa": "count",
+  "maru-ni-ore-choji": "form",
   "maru-ni-masu": "form",
   "maru-ni-mitsu-cha-no-mi": "form",
   "mamuki-kakitsubata": "form",
