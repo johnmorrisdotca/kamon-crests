@@ -683,6 +683,7 @@ export default {
     "matsuba-zuru": "솔잎 학",
     "ori-matsuba-bishi": "접힌 솔잎 마름모",
     "hosowa-mitsu-matsu": "가는 고리 안의 소나무 셋",
+    "itowa-ni-matsu-bishi": "실 고리 안의 소나무 마름모",
     "chuwa-itsutsu-matsu": "중간 고리 안의 소나무 다섯",
     "takewa-ni-sangai-matsu": "대나무 고리 안의 삼층 소나무",
     "takewa-ni-nikai-matsu": "대나무 고리 안의 이층 소나무",

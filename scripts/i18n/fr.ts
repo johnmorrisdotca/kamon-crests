@@ -683,6 +683,7 @@ export default {
     "matsuba-zuru": "Grue d’aiguilles de pin",
     "ori-matsuba-bishi": "Losange d’aiguilles de pin pliées",
     "hosowa-mitsu-matsu": "Trois pins dans un anneau fin",
+    "itowa-ni-matsu-bishi": "Losange de pins dans un anneau filiforme",
     "chuwa-itsutsu-matsu": "Cinq pins dans un anneau moyen",
     "takewa-ni-sangai-matsu": "Pin à trois étages dans un anneau de bambou",
     "takewa-ni-nikai-matsu": "Pin à deux étages dans un anneau de bambou",

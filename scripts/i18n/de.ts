@@ -683,6 +683,7 @@ export default {
     "matsuba-zuru": "Kranich aus Kiefernnadeln",
     "ori-matsuba-bishi": "Gefaltete Kiefernnadelraute",
     "hosowa-mitsu-matsu": "Drei Kiefern im dünnen Ring",
+    "itowa-ni-matsu-bishi": "Kiefernraute im Fadenring",
     "chuwa-itsutsu-matsu": "Fünf Kiefern im mittleren Ring",
     "takewa-ni-sangai-matsu": "Dreistufige Kiefer im Bambusring",
     "takewa-ni-nikai-matsu": "Zweistufige Kiefer im Bambusring",

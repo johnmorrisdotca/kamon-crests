@@ -683,6 +683,7 @@ export default {
     "matsuba-zuru": "松針鶴",
     "ori-matsuba-bishi": "折疊的松針菱形",
     "hosowa-mitsu-matsu": "細圈內的三株松",
+    "itowa-ni-matsu-bishi": "極細圈內的松菱",
     "chuwa-itsutsu-matsu": "中圈內的五株松",
     "takewa-ni-sangai-matsu": "竹環內的三層松",
     "takewa-ni-nikai-matsu": "竹環內的二層松",

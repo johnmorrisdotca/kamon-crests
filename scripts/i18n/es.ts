@@ -683,6 +683,7 @@ export default {
     "matsuba-zuru": "Grulla de agujas de pino",
     "ori-matsuba-bishi": "Rombo de agujas de pino plegadas",
     "hosowa-mitsu-matsu": "Tres pinos en un aro fino",
+    "itowa-ni-matsu-bishi": "Rombo de pinos en un aro de hilo",
     "chuwa-itsutsu-matsu": "Cinco pinos en un aro medio",
     "takewa-ni-sangai-matsu": "Pino de tres niveles en un anillo de bambú",
     "takewa-ni-nikai-matsu": "Pino de dos niveles en un anillo de bambú",
