@@ -1,5 +1,6 @@
 // 糸輪に三つ割り花菱, frame 9 of the 1891 book. The three flowers almost fill the thread ring.
 import { RING_GAP, type Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { carve, carveWhere, disc, inside, thickSeg, toPath } from "../../construct/compass.ts";
 import { both, pair } from "./heart-tachibana.ts";
 
@@ -20,5 +21,5 @@ export function itowaNiMitsuWariHanabishiBuild(c: Builder): void {
     ...vein(0, 52), ...pair(vein(36, 63)),
   ];
   const flower = [...carve(petals, cuts), ...heart];
-  for (const turn of [0, 120, 240]) c.fill("flower-lozenge", toPath(flower, { k: reach / 90, turn }), "evenodd");
+  for (const turn of [0, 120, 240]) c.fill("flower-lozenge", toPath(flower.map(clockwiseOutline), { k: reach / 90, turn }), "evenodd");
 }

@@ -1,5 +1,6 @@
 // 匂い梅, frame 30 of the 1891 book. A fan of stamens rises between the two lower petals.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { carve, DEG, disc, mirrored, onCircle, thickSeg, toPath } from "../../construct/compass.ts";
 import type { V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -26,6 +27,6 @@ export function nioiUmeBuild(c: Builder): void {
   });
   const fan = carve([crown], rays.flat());
   c.fill("plum", toPath(fan, { k: 1 }), "evenodd");
-  c.fill("plum", toPath([foot], { k: 1 }));
-  c.fill("plum", toPath([foot.map(mirrored)], { k: 1 }));
+  c.fill("plum", toPath([clockwiseOutline(foot)], { k: 1 }));
+  c.fill("plum", toPath([clockwiseOutline(foot.map(mirrored))], { k: 1 }));
 }

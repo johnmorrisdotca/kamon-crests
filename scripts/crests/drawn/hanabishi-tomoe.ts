@@ -1,5 +1,6 @@
 // 花菱巴, frame 9 of the 1891 book. The three petals turn round the open middle.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { carve, carveWhere, disc, inside, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
@@ -23,7 +24,7 @@ export function hanabishiTomoeBuild(c: Builder): void {
   const flower = carve(body, [disc([69, 68], 20), stem, ...seam]);
   const heart = carveWhere([...cap, ...reach], (p) => inside(cap, p) && inside(reach, p));
   for (const turn of [0, 120, 240]) {
-    c.fill("flower-lozenge", toPath([...flower, ...heart], { k: 1, turn }), "evenodd");
+    c.fill("flower-lozenge", toPath([...flower, ...heart].map(clockwiseOutline), { k: 1, turn }), "evenodd");
   }
-  c.fill("flower-lozenge", toPath([rim, field], { k: 1 }), "evenodd");
+  c.fill("flower-lozenge", toPath([rim, field].map(clockwiseOutline), { k: 1 }), "evenodd");
 }

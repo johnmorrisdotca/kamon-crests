@@ -1,5 +1,6 @@
 // 六角三つ割り花菱, frame 9 of the 1891 book. A flower fills every other corner of the hexagon.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { carve, carveWhere, DEG, disc, inside, onCircle, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region } from "../../construct/compass.ts";
 import { R } from "../../construct/geo.ts";
@@ -22,5 +23,5 @@ export function rokkakuMitsuWariHanabishiBuild(c: Builder): void {
     ...vein(0, 56), ...pair(vein(30, 62)),
   ];
   const flower = [...carve(trim(petal), cuts), ...trim(cap)];
-  for (const turn of [0, 120, 240]) c.fill("flower-lozenge", toPath(flower, { k: 1, turn }), "evenodd");
+  for (const turn of [0, 120, 240]) c.fill("flower-lozenge", toPath(flower.map(clockwiseOutline), { k: 1, turn }), "evenodd");
 }

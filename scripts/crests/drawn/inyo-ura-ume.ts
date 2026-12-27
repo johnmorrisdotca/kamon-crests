@@ -1,5 +1,6 @@
 // 陰陽裏梅, frame 30 of the 1891 book. A single, open-faced flower sits over a second row of petals.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { carve, DEG, disc, onCircle, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
@@ -26,7 +27,7 @@ export function inyoUraUmeBuild(c: Builder): void {
   ];
   const face = carve(front(40), []);
   const [body, centre] = stacked([{ ink: face }, solid(calyx, seams)], 2);
-  for (const turn of turns) c.fill("plum", toPath(back, { k: 1, turn: turn + 36 }));
-  c.fill("plum", toPath(body, { k: 1 }), "evenodd");
+  for (const turn of turns) c.fill("plum", toPath(back.map(clockwiseOutline), { k: 1, turn: turn + 36 }));
+  c.fill("plum", toPath(body.map(clockwiseOutline), { k: 1 }), "evenodd");
   c.fill("plum", toPath(centre, { k: 1 }), "evenodd");
 }

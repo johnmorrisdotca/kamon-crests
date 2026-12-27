@@ -1,5 +1,6 @@
 // 光琳裏梅, frame 30 of the 1891 book. The five swells form one broad, low outline.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked } from "../../construct/smooth-run.ts";
@@ -25,6 +26,6 @@ export function korinUraUmeBuild(c: Builder): void {
     ...line([[14, 2, 1], [7, -5], [6, -15], [9, -25, 1]], 2),
   ];
   const [face, centre] = stacked([solid(flower), solid(calyx, cuts)], 2);
-  c.fill("plum", toPath(face, { k: 1 }), "evenodd");
+  c.fill("plum", toPath(face.map(clockwiseOutline), { k: 1 }), "evenodd");
   c.fill("plum", toPath(centre, { k: 1 }), "evenodd");
 }

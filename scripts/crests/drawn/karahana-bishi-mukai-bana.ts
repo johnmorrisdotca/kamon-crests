@@ -1,5 +1,6 @@
 // 唐花菱, frame 22 of the 1891 book. Two facing halves leave a narrow, scalloped opening.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { carve, carveWhere, disc, inside, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -26,5 +27,5 @@ export function karahanaBishiMukaiBanaBuild(c: Builder): void {
     ...vein(0, 49), ...pair(vein(27, 50)),
   ];
   const flower = [...carve(trim(petals), cuts), ...trim(cap)];
-  for (const turn of [0, 180]) c.fill("flower-lozenge", toPath(flower, { k: 1, turn }), "evenodd");
+  for (const turn of [0, 180]) c.fill("flower-lozenge", toPath(flower.map(clockwiseOutline), { k: 1, turn }), "evenodd");
 }

@@ -1,5 +1,6 @@
 // 三つ剣花菱崩し, frame 9 of the 1891 book. The swords' points meet the rim between the three flowers.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { bowedArc, carve, circleThrough, shortArc, vadd, vmul, vsub, carveWhere, disc, inside, mirrored, reversedRun, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -25,8 +26,8 @@ export function mitsuKenHanabishiKuzushiBuild(c: Builder): void {
     shortArc(outer, edge([6, 66]), edge([31, 60])), seg(edge([31, 60]), [31, 60]), shortArc(base, [31, 60], [6, 66])];
   const sword: Region = [...side, seg([6, 66], [-6, 66]), ...reversedRun(side.map(mirrored))];
   for (const turn of [0, 120, 240]) {
-    c.fill("flower-lozenge", toPath([...flower, ...heart], { k: 1, turn }), "evenodd");
+    c.fill("flower-lozenge", toPath([...flower, ...heart].map(clockwiseOutline), { k: 1, turn }), "evenodd");
   }
   for (const turn of [60, 180, 300]) c.fill("sword", toPath([sword], { k: 1, turn }));
-  c.fill("flower-lozenge", toPath([rim, field], { k: 1 }), "evenodd");
+  c.fill("flower-lozenge", toPath([rim, field].map(clockwiseOutline), { k: 1 }), "evenodd");
 }

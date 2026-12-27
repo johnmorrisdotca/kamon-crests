@@ -40,10 +40,11 @@ export const kaBishiBuild = (c: Builder): void => {
   c.guideCircle(C0, R);
   c.guideCircle(C0, 80);
   c.guideSpokes(4);
+  // The flower and the quince lobes both meet the four sides of the lozenge.
   for (const turn of [0, 180]) {
     const sign = turn === 0 ? 1 : -1;
-    c.guideLine([100, 100 - sign * 80], [100 + sign * R, 100]);
-    c.guideLine([100, 100 - sign * 80], [100 - sign * R, 100]);
+    c.guideLine([100, 100 - sign * 80], [100 + sign * R, 100], "karahana");
+    c.guideLine([100, 100 - sign * 80], [100 - sign * R, 100], "karahana");
   }
   for (const turn of [0, 180]) c.fill("quince-lobes", toPath(lobes.map(clockwiseOutline), { k: 1, turn }));
   for (const turn of [0, 180]) c.fill("karahana", toPath(petals.map(clockwiseOutline), { k: 1, turn }));
