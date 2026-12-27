@@ -21,8 +21,8 @@ export function inyoUraUmeBuild(c: Builder): void {
     [-16, -23], [-29, -25, 1], [-24, -6, 1], [-31, 0], [-34, 11, 1], [-16, 13, 1], [-7, 23],
   ]);
   const seams = [
-    ...line([[-9, 3, 1], [-5, -6], [-3, -20, 1]], 2.4),
-    ...line([[14, 4, 1], [6, -6], [6, -16], [9, -24, 1]], 2.4),
+    ...line([[-9, 3, 1], [-6, -8], [-4, -18, 1]], 2),
+    ...line([[14, 4, 1], [6, -6], [6, -15], [8, -22, 1]], 2),
   ];
   const face = carve(front(40), []);
   const [body, centre] = stacked([{ ink: face }, solid(calyx, seams)], 2);
