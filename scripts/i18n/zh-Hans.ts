@@ -399,6 +399,7 @@ export default {
     "kokumochi-jushi-giku": "黑圆底上的十四瓣菊花",
     "gosan-no-kiri": "五三桐（花序三、五、三）",
     "chuwa-ni-choban-giri": "中圈内的云板桐",
+    "choban-giri": "云板桐",
     "agemaki-kiri": "桐与总角结",
     "chukage-kiri": "中阴线的桐",
     "chukage-oni-kiri": "中阴线的锯齿桐",

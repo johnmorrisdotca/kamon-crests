@@ -399,6 +399,7 @@ export default {
     "kokumochi-jushi-giku": "Chrysanthème à quatorze pétales sur disque noir",
     "gosan-no-kiri": "Paulownia, trois-cinq-trois",
     "chuwa-ni-choban-giri": "Paulownia en forme de gong plat dans un anneau moyen",
+    "choban-giri": "Paulownia en forme de gong plat",
     "agemaki-kiri": "Paulownia à nœud de cordon",
     "chukage-kiri": "Paulownia en contour moyen",
     "chukage-oni-kiri": "Paulownia denté en contour moyen",

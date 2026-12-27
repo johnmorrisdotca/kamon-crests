@@ -1116,5 +1116,7 @@ import * as chigaiOgiBishi from "./chigai-ogi-bishi.ts";
 modules.push(chigaiOgiBishi);
 import * as nihonOgi from "./nihon-ogi.ts";
 modules.push(nihonOgi);
+import * as chobanGiri from "./choban-giri.ts";
+modules.push(chobanGiri);
 
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

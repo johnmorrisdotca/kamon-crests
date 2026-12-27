@@ -399,6 +399,7 @@ export default {
     "kokumochi-jushi-giku": "검은 원 위의 열네 꽃잎 국화",
     "gosan-no-kiri": "오동나무, 3-5-3",
     "chuwa-ni-choban-giri": "중간 고리 안의 운판 오동나무",
+    "choban-giri": "운판 오동나무",
     "agemaki-kiri": "아게마키 매듭 오동나무",
     "chukage-kiri": "중간 윤곽선의 오동나무",
     "chukage-oni-kiri": "중간 윤곽선의 톱니 오동나무",

@@ -399,6 +399,7 @@ export default {
     "kokumochi-jushi-giku": "Vierzehnblättrige Chrysantheme auf schwarzer Scheibe",
     "gosan-no-kiri": "Paulownia, drei-fünf-drei",
     "chuwa-ni-choban-giri": "Tempelgong-Paulownia im mittleren Ring",
+    "choban-giri": "Tempelgong-Paulownia",
     "agemaki-kiri": "Paulownia mit Schnurknoten",
     "chukage-kiri": "Paulownia in mittlerer Umrissform",
     "chukage-oni-kiri": "Gezackte Paulownia in mittlerer Umrissform",
