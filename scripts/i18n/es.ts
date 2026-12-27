@@ -685,6 +685,7 @@ export default {
     "hosowa-mitsu-matsu": "Tres pinos en un aro fino",
     "chuwa-itsutsu-matsu": "Cinco pinos en un aro medio",
     "takewa-ni-sangai-matsu": "Pino de tres niveles en un anillo de bambú",
+    "takewa-ni-nikai-matsu": "Pino de dos niveles en un anillo de bambú",
     "daki-myoga": "Myoga abrazado",
     "hitotsu-myoga-tomoe": "Un remolino de myoga",
     "hanadaki-myoga": "Dos brotes de myoga en flor",

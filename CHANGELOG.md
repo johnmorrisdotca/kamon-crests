@@ -147,6 +147,7 @@ All notable changes to this project are written here. The format follows
 - **糸輪に三階菱 (`itowa-ni-sangai-bishi`).** Three overlapping lozenges make one stepped shape inside a thread ring. Measured from frame 42 of the 1891 crest book. 糸輪の中で菱を三つ重ね、段のある一つの形にした紋です。1891年の紋帳の42コマの図から寸法を取りました。
 - **二つ重ね菱 (`futatsu-kasane-bishi`).** Two equal lozenges overlap, the upper one in front. Measured from frame 42 of the 1891 crest book. 同じ大きさの菱を二つ重ね、上の菱を手前に置いた紋です。1891年の紋帳の42コマの図から寸法を取りました。
 - **中陰菱 (`chukage-bishi`).** A broad lozenge surrounds a single white opening of the same shape. Measured from frame 42 of the 1891 crest book. 幅の広い菱の内側を同じ形に白く抜いた紋です。1891年の紋帳の42コマの図から寸法を取りました。
+- **竹輪に二蓋松 (`takewa-ni-nikai-matsu`).** A pine with two crowns stands inside a ring of six bamboo lengths with curved joints. Measured from frame 34 of the 1891 crest book. 弧を描く六つの節で竹をつなぎ、輪の中に二段の松を立てた紋です。1891年の紋帳の34コマの図から寸法を取りました。
 
 ### Changed
 

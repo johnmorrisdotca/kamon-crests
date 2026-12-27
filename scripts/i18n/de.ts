@@ -685,6 +685,7 @@ export default {
     "hosowa-mitsu-matsu": "Drei Kiefern im dünnen Ring",
     "chuwa-itsutsu-matsu": "Fünf Kiefern im mittleren Ring",
     "takewa-ni-sangai-matsu": "Dreistufige Kiefer im Bambusring",
+    "takewa-ni-nikai-matsu": "Zweistufige Kiefer im Bambusring",
     "daki-myoga": "Sich umarmende Myoga",
     "hitotsu-myoga-tomoe": "Ein Myoga-Wirbel",
     "hanadaki-myoga": "Zwei blühende Ingwersprosse",

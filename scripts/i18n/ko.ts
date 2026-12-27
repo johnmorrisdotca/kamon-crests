@@ -685,6 +685,7 @@ export default {
     "hosowa-mitsu-matsu": "가는 고리 안의 소나무 셋",
     "chuwa-itsutsu-matsu": "중간 고리 안의 소나무 다섯",
     "takewa-ni-sangai-matsu": "대나무 고리 안의 삼층 소나무",
+    "takewa-ni-nikai-matsu": "대나무 고리 안의 이층 소나무",
     "daki-myoga": "감싸 안은 양하",
     "hitotsu-myoga-tomoe": "양하 도모에 하나",
     "hanadaki-myoga": "꽃이 핀 양하 싹 둘",

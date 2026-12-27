@@ -685,6 +685,7 @@ export default {
     "hosowa-mitsu-matsu": "細圈內的三株松",
     "chuwa-itsutsu-matsu": "中圈內的五株松",
     "takewa-ni-sangai-matsu": "竹環內的三層松",
+    "takewa-ni-nikai-matsu": "竹環內的二層松",
     "daki-myoga": "相抱的蘘荷",
     "hitotsu-myoga-tomoe": "單個蘘荷巴紋",
     "hanadaki-myoga": "兩枚帶花的蘘荷",

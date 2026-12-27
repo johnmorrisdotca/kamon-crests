@@ -1277,6 +1277,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 糸輪に三階菱 (`itowa-ni-sangai-bishi`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), left page, second row, first column from the right (糸わ三かいひし). Read 2026-12-27. / 2026年12月27日に42コマ左頁、二段目、右から一列目「糸わ三かいひし」を確認しました。
 - 二つ重ね菱 (`futatsu-kasane-bishi`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), left page, second row, third column from the right (二ツ重ねひし). Read 2026-12-27. / 2026年12月27日に42コマ左頁、二段目、右から三列目「二ツ重ねひし」を確認しました。
 - 中陰菱 (`chukage-bishi`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), left page, second row, fourth column from the right (中陰ひし). Read 2026-12-27. / 2026年12月27日に42コマ左頁、二段目、右から四列目「中陰ひし」を確認しました。
+- 竹輪に二蓋松 (`takewa-ni-nikai-matsu`) was measured from [frame 34](https://dl.ndl.go.jp/pid/780551/1/34), left page, first row, second column from the right (竹わ二かい松). Read 2026-12-27. / 2026年12月27日に34コマ左頁、一段目、右から二列目「竹わ二かい松」を確認しました。
 
 ## Names, readings and houses
 
