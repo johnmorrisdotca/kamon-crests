@@ -1,4 +1,4 @@
-// 中陰ひし, frame 42 of the 1891 book. The two lozenges share their upright and level lines.
+// 中蔭ひし, frame 42 of the 1891 book. The two lozenges share their upright and level lines.
 import type { Builder } from "../../construct/builder.ts";
 import { onPage, seg, toPath } from "../../construct/compass.ts";
 import type { V } from "../../construct/compass.ts";
