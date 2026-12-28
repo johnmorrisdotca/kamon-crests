@@ -538,6 +538,7 @@ export default {
     "wakatake-no-maru": "嫩竹圍成的圓",
     "mitsuba-tachibana": "三葉橘",
     "tachibana": "橘",
+    "kawari-tachibana": "變形橘",
     "eda-tachibana": "橘枝",
     "hana-tachibana": "花橘",
     "kokumochi-tachibana": "黑圓底上的橘",

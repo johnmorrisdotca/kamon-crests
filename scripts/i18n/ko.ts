@@ -538,6 +538,7 @@ export default {
     "wakatake-no-maru": "어린 대나무의 원형",
     "mitsuba-tachibana": "잎이 세 장인 귤나무",
     "tachibana": "다치바나 귤",
+    "kawari-tachibana": "변형 다치바나 귤",
     "eda-tachibana": "다치바나 가지",
     "hana-tachibana": "꽃 핀 다치바나",
     "kokumochi-tachibana": "검은 원 위의 다치바나",

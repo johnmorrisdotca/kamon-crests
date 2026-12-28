@@ -538,6 +538,7 @@ export default {
     "wakatake-no-maru": "Junger Bambus im Rund",
     "mitsuba-tachibana": "Tachibana mit drei Blättern",
     "tachibana": "Tachibana-Zitrus",
+    "kawari-tachibana": "Abgewandelte Tachibana-Zitrus",
     "eda-tachibana": "Tachibana-Zweig",
     "hana-tachibana": "Blühende Tachibana",
     "kokumochi-tachibana": "Tachibana-Zitrus auf schwarzer Scheibe",

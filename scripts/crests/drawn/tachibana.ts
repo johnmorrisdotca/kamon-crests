@@ -1,7 +1,7 @@
 // 橘, set out with the compass and the ruler from its own cell of the 1892 crest book (frame 20, left page, third row, third column).
 // Every number is read from that cell on the package's 200-unit page, with the cell turned 3 degrees to stand upright.
 import type { Builder } from "../../construct/builder.ts";
-import { angleOf, carveWhere, circleCircle, circleThrough, disc, inside, lineCircle, mirrored, nearest, seg, thickArc, thickSeg, toPath, vdist, vlen, vmul } from "../../construct/compass.ts";
+import { angleOf, bowedArc, carveWhere, circleCircle, circleThrough, disc, inside, lineCircle, mirrored, nearest, seg, thickArc, thickSeg, toPath, vdist, vlen, vmul } from "../../construct/compass.ts";
 import type { Circle, Piece, Region, V } from "../../construct/compass.ts";
 import { WEIGHT } from "../../construct/builder.ts";
 
@@ -141,4 +141,49 @@ export function tachibanaBuild(c: Builder): void {
   ink(c, stem);
   ink(c, orange);
   ink(c, round(CALYX, 3));
+}
+
+// The 橘 of the 1891 book (frame 24, left page, first row, fifth column): the same fruit, leaves and stem, but the fruit holds
+// three long arches in place of the seven segments, and a small pointed bud sits in the dip of its shoulders.
+const bent = (from: V, to: V, bow: number): Area => {
+  const arc = bowedArc(from, to, bow);
+  if (arc.t !== "A") throw new Error("An arch needs a compass arc.");
+
+  return within(thickArc(arc.c, arc.r, W, arc.a0, arc.a1));
+};
+const arches = any(
+  bent([-12.5, 18], [12.5, 18], 10),
+  pair(any(
+    bent([-12.5, 18], [-10.5, -12], -3),
+    bent([-34, 15], [-12.5, 20], 9),
+    bent([-34, 15], [-30, -12], -3.5),
+  )),
+);
+
+const BUD_SIDE: V = [8, 42];
+const budArc = bowedArc([-BUD_SIDE[0], BUD_SIDE[1]], BUD_SIDE, 4.5);
+const bud = within([budArc, seg(BUD_SIDE, [0, 36]), seg([0, 36], [-BUD_SIDE[0], BUD_SIDE[1]])]);
+const budGap = any(
+  bent([-BUD_SIDE[0] - W / 2, BUD_SIDE[1]], [BUD_SIDE[0] + W / 2, BUD_SIDE[1]], 4.5 + W / 2),
+  pair(within(thickSeg([-BUD_SIDE[0] - W / 2, BUD_SIDE[1]], [0, 36 - W * 0.7], W))),
+);
+
+// The side and lower leaves are narrower here than in the plain crest, so each is the space of two circles read from this cell.
+const longSideAbove: Circle = { c: [62, 12], r: 35 };
+const longSideBelow: Circle = { c: [9, 60], r: 77.5 };
+const longSideTip = cross(longSideAbove, longSideBelow, [84, 39]);
+const longSide = less(all(round(longSideAbove.c, longSideAbove.r), round(longSideBelow.c, longSideBelow.r)), fruitGap, within(thickSeg([0, 0], vmul(longSideTip, 1 - SHORT / vlen(longSideTip)), W)));
+const longLowAbove: Circle = { c: [67, -84], r: 59.5 };
+const longLowBelow: Circle = { c: [30.5, -10], r: 62.5 };
+const longLow = less(all(round(longLowAbove.c, longLowAbove.r), round(longLowBelow.c, longLowBelow.r), round(BASE, 44)), fruitGap, bent([22, -59], [85, -31], 3));
+
+export function kawariTachibanaBuild(c: Builder): void {
+  ink(c, less(crown, budGap, bud));
+  for (const leaf of [longSide, longLow]) {
+    ink(c, leaf);
+    ink(c, leaf, true);
+  }
+  ink(c, stem);
+  ink(c, less(fruit, arches, budGap, bud, marks, stemGap));
+  ink(c, less(bud, pair(within(thickSeg([-BUD_SIDE[0] - W / 2, BUD_SIDE[1]], [0, 36 - W * 0.7], W)))));
 }

@@ -538,6 +538,7 @@ export default {
     "wakatake-no-maru": "Bambú joven en círculo",
     "mitsuba-tachibana": "Tachibana de tres hojas",
     "tachibana": "Naranja tachibana",
+    "kawari-tachibana": "Variante de la naranja tachibana",
     "eda-tachibana": "Rama de tachibana",
     "hana-tachibana": "Tachibana en flor",
     "kokumochi-tachibana": "Tachibana sobre disco negro",

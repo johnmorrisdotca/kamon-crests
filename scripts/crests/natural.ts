@@ -9,11 +9,11 @@ import type { Pt } from "../construct/geo.ts";
 import { maruNiAgehaBookBuild } from "./drawn/ageha-ring-book.ts";
 import { agehaUpperBookBuild } from "./drawn/ageha-upper-book.ts";
 import { sagariFujiBuild } from "./drawn/fuji.ts";
-import { tachibanaBuild } from "./drawn/tachibana.ts";
+import { tachibanaBuild, kawariTachibanaBuild } from "./drawn/tachibana.ts";
 import { usagiBuild } from "./drawn/usagi.ts";
 import { defineCrest, fam } from "./util.ts";
 import { RING_GAP } from "../construct/builder.ts";
-import { READ, SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, READ, SHINSEN_MONCHO } from "./books.ts";
 import { maruNiTachibanaBuild } from "./drawn/maru-ni-tachibana.ts";
 import { hikoneTachibanaBuild } from "./drawn/hikone-tachibana.ts";
 import { sasaRindoBuild } from "./drawn/sasa-rindo.ts";
@@ -220,6 +220,26 @@ export const sasaRindo = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, third row, first column counted from the right: 笹りんだう (measured, and drawn with compass and ruler)", ja: "右頁、三段目、右から一列目「笹りんだう」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-05", measured: true },
   build(c) {
     sasaRindoBuild(c);
+  },
+});
+
+export const kawariTachibana = defineCrest({
+  id: "kawari-tachibana",
+  name: { en: "Variant tachibana orange", ja: "変わり橘" },
+  reading: "かわりたちばな",
+  romaji: "kawari tachibana",
+  frame: "none",
+  motifs: [{ motif: "tachibana", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["立花"],
+  construction: {
+    en: "A round fruit with a leaf standing above it, a leaf to each side, two leaves below and a stem with a twig to each of them. Three long arches stand in the fruit, a small pointed bud sits in the dip of its shoulders, and three white drops stand at its foot.",
+    ja: "丸い実の上に葉を一枚立て、左右に一枚ずつ、下にも二枚の葉を置きます。茎からは、下の葉へ短い枝を一本ずつ出します。実の中には長い弓形の房が三つ並び、肩の間のくぼみに小さな尖ったつぼみがのります。実の下のほうには、白いしずく形を三つ入れます。",
+  },
+  measured: "From its own cell, in the scan's pixels, on the scale of its top leaf tip and stem foot: the fruit, the top leaf and the stem fall on the circles already measured for this crest's plain form, and are drawn with them. The narrower side and lower leaves, the three arches and the bud are compass arcs read from the cell, the two halves averaged.",
+  source: { ...MEIJI_MONCHO, frame: 24, place: { en: "left page, first row, fifth column from the right: 立花", ja: "左頁、一段目、右から五列目「立花」" }, read: "2026-12-28", measured: true },
+  build(c) {
+    kawariTachibanaBuild(c);
   },
 });
 

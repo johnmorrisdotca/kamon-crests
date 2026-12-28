@@ -1361,6 +1361,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 八重花鉄線 (`hana-yae-tessen`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780551/1/36), left page, first row, first column from the right (八重花てつせん). Read 2026-12-28. / 2026年12月28日に36コマ左頁、一段目、右から一列目「八重花てつせん」を確認しました。
 - 手蔓柏 (`tezuru-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), right page, first row, first column from the right (手つるかしは). Read 2026-12-28. / 2026年12月28日に19コマ右頁、一段目、右から一列目「手つるかしは」を確認しました。
 - 変わり花梶 (`kawari-hana-kaji`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), left page, second row, fourth column from the right (花かぢ). Read 2026-12-28. / 2026年12月28日に20コマ左頁、二段目、右から四列目「花かぢ」を確認しました。
+- 変わり橘 (`kawari-tachibana`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, first row, fifth column from the right (立花). Read 2026-12-28. / 2026年12月28日に24コマ左頁、一段目、右から五列目「立花」を確認しました。
 
 ## Names, readings and houses
 

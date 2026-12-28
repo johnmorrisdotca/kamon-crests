@@ -20,6 +20,8 @@ All notable changes to this project are written here. The format follows
 
 Variant paper-mulberry flower, 変わり花梶 (`kawari-hana-kaji`), from the 1891 book: a stalk comes out between the front petals.
 
+Variant tachibana orange, 変わり橘 (`kawari-tachibana`), from the 1891 book: three long arches in the fruit and narrower leaves.
+
 ### Changed
 
 - **丸に三つ引両 (`maru-ni-mitsu-hikiryo`).** Redrawn from its own cell, frame 42 of the 1891 crest book, as three broad bars, parted from each other and from the ring by narrow whites; it is no longer marked a variant. 1891年の紋帳の42コマにある図から描き直し、太い三本の棒を、互いにも輪とも細い白で分ける形にしました。「紋帳にない紋」の印は外しました。
