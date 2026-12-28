@@ -126,7 +126,7 @@ export const inomeKatabami = defineCrest({
 
 export const chukageKatabami = defineCrest({
   id: "chukage-katabami",
-  name: { en: "Medium-shade wood sorrel", ja: "中陰片喰" },
+  name: { en: "Mid-shadow wood sorrel", ja: "中陰片喰" },
   reading: "ちゅうかげかたばみ",
   romaji: "chū kage katabami",
   frame: "none",
@@ -216,7 +216,7 @@ export const kasaneKenKatabami = defineCrest({
 
 export const futokageKatabami = defineCrest({
   id: "futokage-katabami",
-  name: { en: "Broad-shade wood sorrel", ja: "太陰片喰" },
+  name: { en: "Broad-shadow wood sorrel", ja: "太陰片喰" },
   reading: "ふとかげかたばみ",
   romaji: "futo kage katabami",
   frame: "none",

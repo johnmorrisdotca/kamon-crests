@@ -864,7 +864,7 @@ export const mitsuOiKajiNoHa = defineCrest({
 
 export const futokageKajiNoHa = defineCrest({
   id: "futokage-kaji-no-ha",
-  name: { en: "Broad-outline paper-mulberry leaf", ja: "太陰梶の葉" },
+  name: { en: "Broad-shadow paper-mulberry leaf", ja: "太陰梶の葉" },
   reading: "ふとかげかじのは",
   romaji: "futokage kaji no ha",
   frame: "none",

@@ -80,7 +80,7 @@ export const mitsuwariChoji = defineCrest({
 
 export const maruNiOreChoji = defineCrest({
   id: "maru-ni-ore-choji",
-  name: { en: "Bent clove in a ring", ja: "丸に折れ丁子" },
+  name: { en: "Bent clove in a circle", ja: "丸に折れ丁子" },
   reading: "まるにおれちょうじ",
   romaji: "maru ni ore chōji",
   frame: "ring-medium",

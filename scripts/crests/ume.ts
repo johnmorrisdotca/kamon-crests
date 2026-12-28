@@ -742,7 +742,7 @@ export const umeNoHana = defineCrest({
 
 export const chuKageHoshiUmebachi = defineCrest({
   id: "chu-kage-hoshi-umebachi",
-  name: { en: "Medium-shadow star plum bowl", ja: "中陰星梅鉢" },
+  name: { en: "Mid-shadow star plum bowl", ja: "中陰星梅鉢" },
   reading: "ちゅうかげほしうめばち",
   romaji: "chū kage hoshi umebachi",
   frame: "none",

@@ -543,7 +543,7 @@ export default {
     "tachibana-kuzushi": "變形的橘",
     "ura-tachibana": "背面橘",
     "yae-muko-tachibana": "正面重瓣橘",
-    "itsutsu-tachibana": "五個橘子",
+    "itsutsu-tachibana": "五個橘",
     "mitsu-tachibana-kuzushi": "三個變形的橘",
     "rokkaku-tachibana": "六角形的橘",
     "maru-ni-tachibana": "圓框內的橘",

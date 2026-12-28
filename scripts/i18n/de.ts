@@ -1656,7 +1656,7 @@ export default {
     "tachi-tachibana": "Stehende Tachibana",
     "midare-botan": "Zerzauste Pfingstrose",
     "futamata-daikon": "Gegabelter Daikon",
-    "ine-ho": "Getreideähren",
+    "ine-ho": "Drei Getreideähren",
     "sangai-gasa": "Drei übereinanderliegende Hüte",
     "ran-bishi": "Orchideenraute",
     "sugi-no-maru": "Zeder im Rund",

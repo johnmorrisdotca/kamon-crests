@@ -1656,7 +1656,7 @@ export default {
     "tachi-tachibana": "Tachibana erguida",
     "midare-botan": "Peonía desordenada",
     "futamata-daikon": "Daikon bifurcado",
-    "ine-ho": "Espigas de cereal",
+    "ine-ho": "Tres espigas de cereal",
     "sangai-gasa": "Tres sombreros superpuestos",
     "ran-bishi": "Rombo de orquídeas",
     "sugi-no-maru": "Cedro en círculo",

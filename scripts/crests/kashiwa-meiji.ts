@@ -46,7 +46,7 @@ export const gotokuGashiwa = defineCrest({
 
 export const maruNiKenMitsuGashiwa = defineCrest({
   id: "maru-ni-ken-mitsu-gashiwa",
-  name: { en: "Three oak leaves with swords in a ring", ja: "丸に剣三つ柏" },
+  name: { en: "Three oak leaves with swords in a circle", ja: "丸に剣三つ柏" },
   reading: "まるにけんみつがしわ",
   romaji: "maru ni ken mitsu gashiwa",
   frame: "ring-medium",

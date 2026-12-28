@@ -131,7 +131,7 @@ export const mutsuKasaneRyugo = defineCrest({
 
 export const maruNiMitsuRyugo = defineCrest({
   id: "maru-ni-mitsu-ryugo",
-  name: { en: "Three string-spun spools in a ring", ja: "丸に三つ輪鼓" },
+  name: { en: "Three string-spun spools in a circle", ja: "丸に三つ輪鼓" },
   reading: "まるにみつりゅうご",
   romaji: "maru ni mitsu ryūgo",
   frame: "ring-medium",
