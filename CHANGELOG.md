@@ -38,6 +38,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に中陰桐 (`maru-ni-chukage-kiri`).** Each of the three leaf openings now has its centre vein, as both books draw it, and the flower spikes stand taller. 三枚の葉の抜きに、二冊の紋帳のとおり葉脈を一本ずつ入れ、花穂を高くしました。
 
+- **雪持ち根笹 (`yukimochi-ne-zasa`).** It now has three stalks, as both books draw it, not five. 茎を五本から、二冊の紋帳のとおり三本にしました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。

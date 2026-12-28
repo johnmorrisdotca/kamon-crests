@@ -50,8 +50,8 @@ function snow(c: Builder, blades: Blade[], k: number, slim: boolean): void {
     thickSeg([0, 29], [0, 73], 1.8), thickSeg([0, 51], [-20, 64], 1.65), thickSeg([0, 51], [20, 64], 1.65),
     ...bladeMasks,
   ];
-  const roots = slim ? [-22, -11, 0, 11, 22] : [-48, -32, -16, 0, 16, 32, 48];
-  const stalks = roots.map((x) => thickSeg([x * 1.28, -5], [x, -93 + Math.abs(x) * 0.11], 5.9));
+  const roots = slim ? [-21, 0, 21] : [-48, -32, -16, 0, 16, 32, 48];
+  const stalks = roots.map((x) => thickSeg([x * 1.28, -5], [x, -93 + Math.abs(x) * 0.11], slim ? 9 : 5.9));
 
   c.fill(motif, toPath(carve(stalks, bladeMasks), { k }), "evenodd");
   c.fill(motif, toPath(carve(outer, cuts), { k }), "evenodd");
