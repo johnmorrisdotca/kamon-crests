@@ -36,16 +36,6 @@ const lowerWing = paired([
   arc([11, -66], [0, -74], 9, [3, -65]),
 ]);
 
-const scallopedSide: Region = [
-  arc([12, -2], [40, 10], 40, [38, -30]),
-  arc([40, 10], [64, 3], 32, [48, -23]),
-  arc([64, 3], [66, -10], 9, [59, -4]),
-  arc([66, -10], [69, -29], 12, [63, -20]),
-  arc([69, -29], [56, -39], 10, [61, -31]),
-  arc([56, -39], [38, -41], 12, [47, -32]),
-  arc([38, -41], [12, -2], 60, [-10, -50]),
-];
-
 // The ringed cell opens the lower leaf right up to the joint and wider than the plain crest's.
 const openLowerWing = paired([
   arc([0, -9], [8, -10], 20, [0, -28]),

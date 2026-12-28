@@ -1,7 +1,7 @@
 // The divided shuttlecock crest measured from frame 8 right of the 1892 crest book.
 import type { Builder } from "../../construct/builder.ts";
 import { circle } from "../../construct/geo.ts";
-import { DEG, arcTo, carve, circleThrough, disc, lineLine, onCircle, reversedRun, seg, shortArc, thickArc, thickSeg, toPath, type V } from "../../construct/compass.ts";
+import { DEG, arcTo, carve, circleThrough, disc, lineLine, onCircle, seg, shortArc, thickArc, thickSeg, toPath, type V } from "../../construct/compass.ts";
 
 const vaneBow = (from: V, to: V, radius: number, near: V) => shortArc(circleThrough(from, to, radius, near), from, to);
 

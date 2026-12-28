@@ -5,7 +5,7 @@
 import { clockwiseOutline } from "../library/layers.ts";
 import type { Builder } from "../../construct/builder.ts";
 import { C0, CX, CY, Path, R } from "../../construct/geo.ts";
-import { DEG, carve, carveWhere, disc, inside, lineLine, onPage, rotated, seg, thickSeg, toPath } from "../../construct/compass.ts";
+import { DEG, carve, carveWhere, disc, inside, lineLine, onPage, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Placing, Region, V } from "../../construct/compass.ts";
 
 /** The point at distance `r` from the centre at clock angle `deg` (0 straight up, clockwise). */
