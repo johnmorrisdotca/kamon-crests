@@ -72,6 +72,8 @@ All notable changes to this project are written here. The format follows
 
 - **龍の爪 (`ryu-no-tsume`).** The three claws curl the one way, as both books draw them. 紋帳の図のとおり、三つの爪を同じ向きに曲げました。
 
+- **六つ瓢箪 (`mutsu-hyotan`).** Each gourd now has the pinched neck the books draw, with S lines between the gourds. 紋帳の図のとおり、瓢箪の首にくびれを入れ、となり合う瓢箪の間をS字の線にしました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。

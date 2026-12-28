@@ -110,10 +110,10 @@ export const mutsuHyotan = defineCrest({
   families: [],
   aliases: ["六ッ瓢箪"],
   construction: {
-    en: "Six gourds turn about the centre like a pinwheel, a sixth of a turn apart. Each is a round bulb narrowing to the middle, and every two side by side share the curved line between them.",
-    ja: "瓢箪を六つ、六分の一回りずつずらして、風車のように真ん中のまわりに回します。どれも丸いふくらみが真ん中へ細くなり、となり合う二つは間の曲線を分け合います。",
+    en: "Six gourds turn about the centre like a pinwheel, a sixth of a turn apart. Each is a round bulb on a neck that swells near the centre and is pinched before the bulb, and every two side by side share the S line between them, struck as two arcs.",
+    ja: "瓢箪を六つ、六分の一回りずつずらして、風車のように真ん中のまわりに回します。どれも丸いふくらみから首が伸び、ふくらみの手前でくびれます。となり合う二つは、二つの弧でできたS字の線を分け合います。",
   },
-  measured: "The book's cell, in its pixels from the centre: each line between two gourds from the centre through 61.7 across at 48.3 up to 92.9 across at 67.1 up; each bulb round through 149.2 and 123.3 up at 45 and 97 across, reaching about 158 from the centre.",
+  measured: "Read from the cell, and the 1891 book's cell draws the same: each bulb is a circle of radius 33 about a point 63 out, so that the six reach the layout circle and cross about 64 out; the pinwheel stands 25 degrees left of upright. Each line from the centre to a crossing is an S of two arcs that leave their chords by 32 degrees, the first 0.58 of the way.",
   source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, first row, fourth column from the right: 六ッ瓢箪", ja: "右頁、一段目、右から四列目「六ッ瓢箪」" }, read: "2026-11-28", measured: true },
   build: mutsuHyotanBuild,
 });

@@ -1,9 +1,10 @@
-// 六つ瓢箪, as the 1892 crest book draws 六ッ瓢箪 (frame 44, right page, first row, fourth column from the right): six gourds
-// turning about the centre like a pinwheel, each a round bulb narrowing to the middle, every two side by side sharing the line
-// between them. The numbers are the cell's pixels from the centre, y up.
+// 六つ瓢箪, as the 1892 crest book draws 六ッ瓢箪 (frame 44, right page, first row, fourth column from the right) and the 1891
+// book 六ツひょうたん (frame 43, left page, first row, fourth column): six gourds turning about the centre like a pinwheel. Each
+// is a round bulb on a neck that swells near the centre and is pinched before the bulb; every two side by side share the S line
+// between them.
 import type { Builder } from "../../construct/builder.ts";
 import { C0, R } from "../../construct/geo.ts";
-import { DEG, arcTo, carve, lineLine, reversed, thickArc, toPath } from "../../construct/compass.ts";
+import { DEG, arcTo, carve, circleCircle, disc, lineLine, nearest, onCircle, reversedRun, thickArc, toPath } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
 
 /** The arc from `a` through `m` to `b`, its circle struck through the three. */
@@ -14,23 +15,42 @@ const arcVia = (a: V, m: V, b: V): Piece => {
   const cross = (m[0] - a[0]) * (b[1] - a[1]) - (m[1] - a[1]) * (b[0] - a[0]);
   return arcTo({ c: centre, r: Math.hypot(a[0] - centre[0], a[1] - centre[1]) }, a, b, cross > 0);
 };
-/** A point turned clockwise by `deg` about the centre. */
-const cw = ([x, y]: V, deg: number): V => [x * Math.cos(deg * DEG) + y * Math.sin(deg * DEG), -x * Math.sin(deg * DEG) + y * Math.cos(deg * DEG)];
 
-/** The line between two gourds, from the centre through 61.7 left at 48.3 up to 92.9 left at 67.1 up. */
-const SIDE: [V, V, V] = [[0, 0], [-61.7, 48.3], [-92.9, 67.1]];
-/** The bulb, from the end of the next side round through 45 left at 149.2 up and 97 left at 123.3 up, and 99.2 left at 90 up. */
-const BULB: V[] = [[-45, 149.2], [-97, 123.3], [-99.2, 90]];
-const REACH = 158;
-const PARTING = 2.5;
+/** A bulb: its circle's middle this far out on the gourd's axis, and its radius; the two reach the layout circle. */
+const BULB = [63, 33];
+/** The S line leaves its chord by this turn, and passes from one arc to the other this far along it. */
+const BEND = 32;
+const SPLIT = 0.58;
+const PARTING = 2;
+/** The pinwheel stands turned as the cell prints it, a gourd this far left of the top. */
+const TURN = 25;
 
 export const mutsuHyotanBuild = (c: Builder): void => {
-  const k = R / REACH;
   c.guideCircle(C0, R);
-  const side = arcVia(...SIDE);
-  const next = arcVia(SIDE[0], cw(SIDE[1], 60), cw(SIDE[2], 60));
-  const gourd: Region = [next, arcVia(cw(SIDE[2], 60), BULB[0], BULB[1]), arcVia(BULB[1], BULB[2], SIDE[2]), reversed(side)];
-  const parting = (arc: Piece): Region => (arc.t === "A" ? thickArc(arc.c, arc.r, PARTING, arc.a0, arc.a1) : []);
-  const shape = carve([gourd], [parting(side), parting(next)]);
-  for (const turn of [0, 60, 120, 180, 240, 300]) c.fill("bottle-gourd", toPath(shape, { k, turn }));
+  const centre: V = [0, 0];
+  const bulb = { c: onCircle(centre, BULB[0], 90 * DEG), r: BULB[1] };
+  /** Where the bulb crosses the next one, a twelfth of a turn to each side of the axis. */
+  const notch = (side: 1 | -1): V => {
+    const next = { c: onCircle(centre, BULB[0], (90 + side * 60) * DEG), r: BULB[1] };
+
+    return nearest(circleCircle(bulb.c, bulb.r, next.c, next.r), onCircle(centre, R, (90 + side * 30) * DEG));
+  };
+  /** The S line from the centre to a notch: an arc bowed to the left as far as the split, then one bowed to the right. */
+  const line = (end: V): Piece[] => {
+    const along = (part: number, off: number): V => [end[0] * part - end[1] * off, end[1] * part + end[0] * off];
+    const sag = (part: number): number => (part / 2) * Math.tan((BEND / 2) * DEG);
+    const turn = along(SPLIT, 0);
+
+    return [arcVia(centre, along(SPLIT / 2, sag(SPLIT)), turn), arcVia(turn, along((1 + SPLIT) / 2, -sag(1 - SPLIT)), end)];
+  };
+  const [right, left] = [line(notch(-1)), line(notch(1))];
+  const gourd: Region = [...right, arcTo(bulb, notch(-1), notch(1), true), ...reversedRun(left)];
+  // The white along each arc, with a round end at its notch so that the line opens cleanly into the paper.
+  const parting = [
+    ...[...right, ...left].map((arc): Region => (arc.t === "A" ? thickArc(arc.c, arc.r, PARTING, Math.min(arc.a0, arc.a1), Math.max(arc.a0, arc.a1)) : [])),
+    disc(notch(-1), PARTING / 2 + 0.01),
+    disc(notch(1), PARTING / 2 + 0.01),
+  ];
+  const shape = carve([gourd], parting);
+  for (const turn of [0, 60, 120, 180, 240, 300]) c.fill("bottle-gourd", toPath(shape, { k: 1, turn: turn - TURN }));
 };
