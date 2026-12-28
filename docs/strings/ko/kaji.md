@@ -7,7 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `kaji` | 닥나무 (가지) | 梶 (かじ) | Paper mulberry (kaji) |
 | family `kaji` description | 이 계통의 기본 무늬는 ‘닥나무 잎’입니다. 소재는 나무, 풀과 잎입니다. | この系統の基本の紋は「梶の葉」です。題材は木、草や葉です。 | The base crest of this family is “Paper-mulberry leaf”. Motifs: Tree, Grass and leaf. |
 | `kaji-no-ha` name | 닥나무 잎 | 梶の葉 (かじのは) | Paper-mulberry leaf |
-| `futokage-kaji-no-ha` name | 굵은 윤곽선 닥나무 잎 | 太陰梶の葉 (ふとかげかじのは) | Broad-outline paper-mulberry leaf |
+| `futokage-kaji-no-ha` name | 굵은 윤곽선 닥나무 잎 | 太陰梶の葉 (ふとかげかじのは) | Broad-shadow paper-mulberry leaf |
 | `hana-kaji` name | 닥나무 꽃 | 花梶 (はなかじ) | Paper-mulberry flower |
 | `oni-kaji-no-ha` name | 도깨비 닥나무 잎 | 鬼梶の葉 (おにかじのは) | Demon paper-mulberry leaf |
 | `oni-kaji-no-ha-bishi` name | 도깨비 닥나무 잎 마름모 | 鬼梶の葉菱 (おにかじのはびし) | Demon paper-mulberry leaf lozenge |

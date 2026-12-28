@@ -23,10 +23,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `katabami` family source | 服部（服部氏） — 『日本紋章学』（1926年）317コマ | Hattori (Hattori clan) — Japanese Heraldry (1926), frame 317 |
 | `katabami` family source | 大久保（藤原氏宇都宮支流）、西山（藤原氏） — 『日本紋章学』（1926年）317コマ | Okubo (Fujiwara, Utsunomiya branch) · Nishiyama (Fujiwara) — Japanese Heraldry (1926), frame 317 |
 | `katabami` family source | 川島（宇多源氏） — 『日本紋章学』（1926年）316コマ | Kawashima (Uda Genji) — Japanese Heraldry (1926), frame 316 |
-| `chukage-katabami` name | 中陰片喰 (ちゅうかげかたばみ) | Medium-shade wood sorrel |
+| `chukage-katabami` name | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
 | `chukage-katabami` construction | 太い黒い縁が三枚の白いハート形の葉を囲みます。小さな白い円から各葉に先のとがった黒いがくを伸ばします。 | A broad black band surrounds three white heart-shaped leaves. A pointed black sepal rises into each leaf from a small white circle. |
 | `chukage-katabami` source, place | 左頁、一段目、右から二列目「中かげのかたばミ」 | left page, first row, second column from the right: 中かげのかたばミ |
-| `futokage-katabami` name | 太陰片喰 (ふとかげかたばみ) | Broad-shade wood sorrel |
+| `futokage-katabami` name | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
 | `futokage-katabami` construction | 大きな片喰の中に小さな白い片喰を置きます。白い円から三枚の白い葉に先のとがった黒いがくを一つずつ伸ばします。 | A small white sorrel sits inside a much larger one. Three pointed black sepals rise from a white circle into the three white leaves. |
 | `futokage-katabami` source, place | 左頁、二段目、右から三列目「ふとかげかたばミ」 | left page, second row, third column from the right: ふとかげかたばミ |
 | `kasane-ken-katabami` name | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |

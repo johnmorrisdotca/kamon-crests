@@ -7,7 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `kaji` | Morera de papel (kaji) | 梶 (かじ) | Paper mulberry (kaji) |
 | family `kaji` description | La forma básica de esta familia es «Hoja de morera de papel». Temas: Árbol, Hierbas y hojas. | この系統の基本の紋は「梶の葉」です。題材は木、草や葉です。 | The base crest of this family is “Paper-mulberry leaf”. Motifs: Tree, Grass and leaf. |
 | `kaji-no-ha` name | Hoja de morera de papel | 梶の葉 (かじのは) | Paper-mulberry leaf |
-| `futokage-kaji-no-ha` name | Hoja de morera de papel en contorno ancho | 太陰梶の葉 (ふとかげかじのは) | Broad-outline paper-mulberry leaf |
+| `futokage-kaji-no-ha` name | Hoja de morera de papel en contorno ancho | 太陰梶の葉 (ふとかげかじのは) | Broad-shadow paper-mulberry leaf |
 | `hana-kaji` name | Flor de morera de papel | 花梶 (はなかじ) | Paper-mulberry flower |
 | `oni-kaji-no-ha` name | Hoja dentada de morera de papel | 鬼梶の葉 (おにかじのは) | Demon paper-mulberry leaf |
 | `oni-kaji-no-ha-bishi` name | Rombo de hoja dentada de morera de papel | 鬼梶の葉菱 (おにかじのはびし) | Demon paper-mulberry leaf lozenge |

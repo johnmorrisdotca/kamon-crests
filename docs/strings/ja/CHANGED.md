@@ -8,7 +8,7 @@ New and changed rows since `v1.30.0`.
 | term `zigzag` | 山形の枠 (やまがたのわく) | Zigzag frame |
 | term `zigzag` about | 山と谷を交互に並べて図柄を囲む枠です。 | A band of peaks and hollows surrounding the design. |
 | `wari-tachi-aoi` name | 割り立ち葵 (わりたちあおい) | Split standing hollyhock |
-| `wari-tachi-aoi` construction | 立てた葵の葉を左右に分け、間に細長いつぼみを置きます。葉の巻いた端から葉脈と先のとがった細い葉を上へ広げます。茎の間に花びらが四枚の小さな花を置き、中心に丸い穴を空けます。その下から短い巻きひげを二本伸ばします。 | Two upright halves of a hollyhock leaf flank a long central bud. Veins and pointed blades spread up from the curled ends of the leaves. A small flower with four petals and a round opening sits between the stems. Two short curls rise below it. |
+| `wari-tachi-aoi` construction | 立てた葵の葉を左右に分け、間に細長いつぼみを置きます。左右の葉には曲がった葉脈と先のとがった細い葉が二枚ずつあり、葉の巻いた端まで伸びます。茎の間に花びらが四枚の小さな花を置き、中心に丸い穴を空けます。その下から短い巻きひげを二本伸ばします。 | Two halves of a standing hollyhock leaf flank a long bud. Curved veins and two pointed blades on each side run down to the rolled ends of the leaves. A small flower with four petals and a round opening sits between the stems. Two short curls rise below it. |
 | `wari-tachi-aoi` source, place | 右頁、二段目、右から三列目「わりたちあふひ」 | right page, second row, third column from the right: わりたちあふひ |
 | `janome-icho` name | 蛇の目銀杏 (じゃのめいちょう) | Snake-eye ginkgo |
 | `janome-icho` construction | 丸い中心のまわりに幅の広い銀杏の葉を三枚巡らせます。葉に白い葉脈を三本入れ、波形の縁に小さな丸い切れ込みを一つ作ります。短い柄が中央の丸に付き、葉と葉の間に白い弧のすき間を残します。 | Three broad ginkgo leaves turn around a round disc. Each has three white veins and a small round cleft in its scalloped edge. A short stalk joins the disc, and a curved white gap separates each leaf from the next. |
@@ -28,7 +28,7 @@ New and changed rows since `v1.30.0`.
 | `ine-ho` name | いあわ (いあわ) | Three ears of grain |
 | `ine-ho` construction | 曲がった茎に穂が三本つきます。一本は上に立ち、二本は左右に垂れます。茎から細長い葉が六枚広がり、そのうち一枚は右の穂の上に弧を描きます。右下で茎の短い枝が左へ伸び、茎の先は上を向きます。 | Three ears of grain grow from a bent stalk. One stands upright and two droop to the sides. Six long leaves sweep out from the stalk. One arches over the right ear. Near the lower right, a short fork points left and the end of the stalk turns up. |
 | `ine-ho` source, place | 左頁、二段目、右から一列目「いあわ」 | left page, second row, first column from the right: いあわ |
-| `chu-kage-hoshi-umebachi` name | 中陰星梅鉢 (ちゅうかげほしうめばち) | Medium-shadow star plum bowl |
+| `chu-kage-hoshi-umebachi` name | 中陰星梅鉢 (ちゅうかげほしうめばち) | Mid-shadow star plum bowl |
 | `chu-kage-hoshi-umebachi` construction | 同じ大きさの輪五つで、小さな輪を一つ囲みます。どの輪も中を白く抜き、隣り合う輪の間に細い白いすき間を残します。 | Five equal rings surround a smaller ring. The middle of each ring is open, and a narrow white gap separates each from its neighbours. |
 | `chu-kage-hoshi-umebachi` source, place | 左頁、二段目、右から四列目「中蔭ほしむめはち」 | left page, second row, fourth column from the right: 中蔭ほしむめはち |
 | `kamashiki-ume` name | 釜敷梅 (かましきうめ) | Pot-stand plum blossom |
@@ -82,7 +82,7 @@ New and changed rows since `v1.30.0`.
 | `mitsu-kakitsubata` name | 三つ杜若 (みつかきつばた) | Three irises |
 | `mitsu-kakitsubata` construction | 三輪の杜若が、中央を空けて外向きに並びます。どの花もハート形の花びらの左右に広い花びらを一枚ずつ置き、ハート形の花びらの左上と左右の花びらの先に小さな葉を一枚ずつ付けます。中央側には細い花びらを七枚並べ、広い花びらには白い折れ目を一本ずつ入れます。 | Three irises point outwards around an open centre. Each has a heart-shaped petal between two broad side petals, a small leaf on the heart's upper-left shoulder and one at each side tip and a row of seven narrow petals towards the middle. A white fold marks each of the three broad petals. |
 | `mitsu-kakitsubata` source, place | 右頁、二段目、右から三列目「三ツかきつばた」 | right page, second row, third column from the right: 三ツかきつばた |
-| `futokage-kaji-no-ha` name | 太陰梶の葉 (ふとかげかじのは) | Broad-outline paper-mulberry leaf |
+| `futokage-kaji-no-ha` name | 太陰梶の葉 (ふとかげかじのは) | Broad-shadow paper-mulberry leaf |
 | `futokage-kaji-no-ha` construction | 五つの裂片の縁が波打つ梶の葉を、太い黒の輪郭で描きます。黒い葉脈を中央に立てて左右の裂片に分けます。下ではもう一本の葉脈を弧にして、左右の下の裂片まで伸ばします。 | A paper-mulberry leaf with a broad black rim around five scalloped lobes. A black vein rises through the middle and forks into the two side lobes. Another curves across the foot and ends in the two lower lobes. |
 | `futokage-kaji-no-ha` source, place | 左頁、一段目、右から五列目「太かげかぢのは」 | left page, first row, fifth column from the right: 太かげかぢのは |
 | `nimai-kaji-no-ha` name | 二枚梶の葉 (にまいかじのは) | Two paper-mulberry leaves |
@@ -112,13 +112,13 @@ New and changed rows since `v1.30.0`.
 | `sanmai-gashiwa-narabi` name | 三枚柏（並び） (さんまいがしわ) | Three oak leaves (in a row) |
 | `sanmai-gashiwa-narabi` construction | 柏の葉を三枚、横一列に立てます。どの葉にも短く四角い柄があり、まっすぐな主脈から白い葉脈が左右四組、上へ曲がって伸びます。 | Three upright oak leaves stand in a row. Each has a short square-cut stalk and four pairs of white veins curving up from a straight midrib. |
 | `sanmai-gashiwa-narabi` source, place | 右頁、一段目、右から一列目「三まいかしは」 | right page, first row, first column from the right: 三まいかしは |
-| `maru-ni-ken-mitsu-gashiwa` name | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a ring |
+| `maru-ni-ken-mitsu-gashiwa` name | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a circle |
 | `maru-ni-ken-mitsu-gashiwa` construction | 中輪の中で、三枚の柏の葉を小さな円に寄せます。葉と葉の間に剣を一本ずつ置き、両肩を広げて先を輪のほうへ向けます。 | Three oak leaves meet at a small disc inside a medium ring. A sword between each pair opens out to two shoulders and a point at the rim. |
 | `maru-ni-ken-mitsu-gashiwa` source, place | 右頁、二段目、右から四列目「丸ニけん三ツ柏」 | right page, second row, fourth column from the right: 丸ニけん三ツ柏 |
-| `chukage-katabami` name | 中陰片喰 (ちゅうかげかたばみ) | Medium-shade wood sorrel |
+| `chukage-katabami` name | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
 | `chukage-katabami` construction | 太い黒い縁が三枚の白いハート形の葉を囲みます。小さな白い円から各葉に先のとがった黒いがくを伸ばします。 | A broad black band surrounds three white heart-shaped leaves. A pointed black sepal rises into each leaf from a small white circle. |
 | `chukage-katabami` source, place | 左頁、一段目、右から二列目「中かげのかたばミ」 | left page, first row, second column from the right: 中かげのかたばミ |
-| `futokage-katabami` name | 太陰片喰 (ふとかげかたばみ) | Broad-shade wood sorrel |
+| `futokage-katabami` name | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
 | `futokage-katabami` construction | 大きな片喰の中に小さな白い片喰を置きます。白い円から三枚の白い葉に先のとがった黒いがくを一つずつ伸ばします。 | A small white sorrel sits inside a much larger one. Three pointed black sepals rise from a white circle into the three white leaves. |
 | `futokage-katabami` source, place | 左頁、二段目、右から三列目「ふとかげかたばミ」 | left page, second row, third column from the right: ふとかげかたばミ |
 | `kasane-ken-katabami` name | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
@@ -174,7 +174,7 @@ New and changed rows since `v1.30.0`.
 | `ura-zakura` construction | 桜の花を裏から見た形です。先に切れ込みのある花びら五枚が、五つの先を持つがくを囲みます。短い茎が右下へ曲がります。 | A cherry blossom seen from behind. Five petals with notched tips surround a five-pointed calyx. A short stalk bends down to the right. |
 | `ura-zakura` source, place | 左頁、二段目、右から二列目「うらさくら」 | left page, second row, second column from the right: うらさくら |
 | `kamei-zasa-take` name | 亀井笹（竹の幹） (かめいざさ) | Kamei bamboo grass (bamboo cane) |
-| `kamei-zasa-take` construction | 太い竹の幹から出た短い枝に雀が一羽ずつ止まり、向かい合います。幹の正面に五対の葉を持つ白い小枝を入れます。上から葉を五枚垂らし、輪の左右から四枚ずつ広げます。 | Two sparrows face each other from short branches on a thick bamboo cane. A white shoot with five pairs of leaves runs down the front. Five leaves hang above it and four more spread from each side of the ring. |
+| `kamei-zasa-take` construction | 太い竹の幹から出た短い枝に雀が一羽ずつ止まり、向かい合います。枝にはそれぞれ白い筋が一本通っています。どちらの雀も翼をたたみ、尾に筋があります。幹の正面に五対の葉を持つ白い小枝を入れます。上から葉を五枚垂らし、輪の左右から五枚ずつ広げます。いちばん下の葉は雀の頭と肩の後ろに一部隠れます。 | Two sparrows face each other on short branches of a thick bamboo cane. A white line runs along each branch. Each sparrow has a folded wing and a striped tail. A white shoot with five pairs of leaves runs down the front of the cane. Five leaves hang above it. Five spread from each side of the ring, with the lowest partly hidden behind the bird’s head and shoulder. |
 | `kamei-zasa-take` source, place | 右頁、二段目、右から一列目「亀井さゝ」 | right page, second row, first column from the right: 亀井さゝ |
 | `sugi-no-maru` name | 杉の丸 (すぎのまる) | Cedar circle |
 | `sugi-no-maru` construction | 杉を円いっぱいに広げます。真ん中には先のとがった小さな形を七段並べ、下に広がる幹につなげます。左右の枝は縁から内側へ曲がります。木の丸い足もとには三日月形を添えます。 | A cedar fills a circle. Seven small pointed tiers run down the middle to a flaring trunk. On both sides the branches curve in from the edge. A crescent of ink follows the round foot of the tree. |
@@ -197,7 +197,7 @@ New and changed rows since `v1.30.0`.
 | `cha-no-mi-bishi` name | 茶の実菱 (ちゃのみびし) | Tea-fruit lozenge |
 | `cha-no-mi-bishi` construction | 菱の中央で二つの茶の実が向かい合います。どの実も内側に丸い先を置き、白い鉤形を二つ入れ、外側に短い茎を付けます。二本の茎から葉脈のある葉が四枚、左右の角へ伸びます。 | Two tea fruits face each other across the middle of a lozenge. Each has a rounded cap between the fruits, two white hooks and a short stalk. Four veined leaves spread from the two stalks to the side corners. |
 | `cha-no-mi-bishi` source, place | 右頁、二段目、右から二列目「茶のみひし」 | right page, second row, second column from the right: 茶のみひし |
-| `maru-ni-ore-choji` name | 丸に折れ丁子 (まるにおれちょうじ) | Bent clove in a ring |
+| `maru-ni-ore-choji` name | 丸に折れ丁子 (まるにおれちょうじ) | Bent clove in a circle |
 | `maru-ni-ore-choji` construction | 中輪の中に丁子を一つ横に置きます。つぼみの左と下に花びらを三枚開きます。柄は右で下に折れ、先に向かって細くとがります。 | One clove lies across a medium ring. Three petals open to the left and below the bud. The stalk bends down on the right and narrows to a point. |
 | `maru-ni-ore-choji` source, place | 左頁、二段目、右から四列目「丸ニ折丁字」 | left page, second row, fourth column from the right: 丸ニ折丁字 |
 | `mitsu-hanagata-choji` name | 三つ花形丁子 (みつはながたちょうじ) | Three flower-shaped cloves |
@@ -479,7 +479,7 @@ New and changed rows since `v1.30.0`.
 | `yaguruma` name | 矢車 (やぐるま) | Arrow wheel |
 | `yaguruma` construction | 小さな丸い中心から矢を七本、車輪のように広げます。軸の左右に羽根を一枚ずつ置き、それぞれに白い筋を三本ずつ二か所に入れます。中心の近くでは、時計回りに見て、どの矢も左の羽根が一つ前の矢の右の羽根に重なります。 | Seven arrows turn around a small round hub. Each shaft has a feather on each side, crossed by two sets of three white lines. Near the hub, the left feather of each arrow overlaps the right feather of the preceding arrow clockwise. |
 | `yaguruma` source, place | 左頁、二段目、右から二列目「矢くるま」 | left page, second row, second column from the right: 矢くるま |
-| `maru-ni-mitsu-ryugo` name | 丸に三つ輪鼓 (まるにみつりゅうご) | Three string-spun spools in a ring |
+| `maru-ni-mitsu-ryugo` name | 丸に三つ輪鼓 (まるにみつりゅうご) | Three string-spun spools in a circle |
 | `maru-ni-mitsu-ryugo` construction | 輪の中で三つの輪鼓を交差させます。六つの端が星の先になり、左右に一つずつ、上下に二つずつ出ます。輪鼓が交わる中央の六角形を、六本の白い線で囲みます。 | Three spools cross inside a ring. Their six ends form the points of a star, with a point on either side and two above and below. Six white lines outline the hexagon where the spools cross. |
 | `maru-ni-mitsu-ryugo` source, place | 左頁、二段目、右から五列目「丸に三ツりうご」 | left page, second row, fifth column from the right: 丸に三ツりうご |
 | `kasane-izutsu` name | 重ね井筒 (かさねいづつ) | Overlapping well curb |
@@ -554,12 +554,12 @@ New and changed rows since `v1.30.0`.
 | `chukage-bishi` name | 中陰菱 (ちゅうかげびし) | Outlined lozenge |
 | `chukage-bishi` construction | 幅の広い帯で菱を一つ作り、内側を菱形に白く抜きます。二つの菱の中心をそろえ、どちらも上下の角より左右の角を遠くに置きます。 | One broad band forms a lozenge around a white lozenge. The two share a centre, with their side corners farther out than their top and bottom corners. |
 | `chukage-bishi` source, place | 左頁、二段目、右から四列目「中蔭ひし」 | left page, second row, fourth column from the right: 中蔭ひし |
-| `futatsu-kasane-bishi` name | 二つ重ね菱 (ふたつかさねびし) | Two overlapping lozenges |
-| `futatsu-kasane-bishi` construction | 同じ大きさの菱を二つ重ね、上の菱を手前に置きます。上の菱の下側の二辺が後ろの菱に重なるところに、細い白線を残します。 | Two equal lozenges overlap, the upper one in front. A narrow white line follows its two lower edges where they cross the lozenge behind it. |
-| `futatsu-kasane-bishi` source, place | 左頁、二段目、右から三列目「二ツ重ねひし」 | left page, second row, third column from the right: 二ツ重ねひし |
 | `itowa-ni-sangai-bishi` name | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
 | `itowa-ni-sangai-bishi` construction | 糸輪の中で菱を三つ重ねます。いちばん小さい菱を上に、いちばん幅の広い菱を下に置きます。三つを一つに塗り、左右に二つずつ切れ込みを残します。 | Three lozenges overlap inside a thread ring. The smallest is at the top and the widest at the bottom. Together they make one solid shape with two notches on each side. |
 | `itowa-ni-sangai-bishi` source, place | 左頁、二段目、右から一列目「糸わ三かいひし」 | left page, second row, first column from the right: 糸わ三かいひし |
+| `futatsu-kasane-bishi` name | 二つ重ね菱 (ふたつかさねびし) | Two overlapping lozenges |
+| `futatsu-kasane-bishi` construction | 同じ大きさの菱を二つ重ね、上の菱を手前に置きます。上の菱の下側の二辺が後ろの菱に重なるところに、細い白線を残します。 | Two equal lozenges overlap, the upper one in front. A narrow white line follows its two lower edges where they cross the lozenge behind it. |
+| `futatsu-kasane-bishi` source, place | 左頁、二段目、右から三列目「二ツ重ねひし」 | left page, second row, third column from the right: 二ツ重ねひし |
 | `yotsu-ishi` name | 四つ石 (よついし) | Four stones |
 | `yotsu-ishi` construction | 同じ大きさの正方形を四つ、中央に同じ大きさの白い正方形を残して十字に並べます。上下の石は、中央の空きの四隅で左右の石と接します。 | Four upright squares form a cross around an empty square of the same size. The top and bottom stones meet the left and right stones at the four corners of the opening. |
 | `yotsu-ishi` source, place | 右頁、二段目、右から一列目「四ツ石」 | right page, second row, first column from the right: 四ツ石 |

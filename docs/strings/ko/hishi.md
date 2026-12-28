@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `i-no-ji-bishi` name | 「イ」 자 마름모 | イの字菱 (いのじびし) | Lozenge of the character イ |
 | `kage-matsukawa-bishi` name | 윤곽선만 그린 소나무껍질 마름모 | 陰松皮菱 (かげまつかわびし) | Pine-bark lozenge in outline |
 | `mizoguchi-bishi` name | 미조구치 마름모 | 溝口菱 (みぞぐちびし) | Mizoguchi lozenge |
+| `itowa-ni-sangai-bishi` name | 실 고리 안의 삼층 마름모 | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
 | `matsukawa-bishi` name | 소나무껍질 마름모 | 松皮菱 (まつかわびし) | Pine-bark lozenge |
 | `mitsu-matsukawa-bishi-solid` name | 정육면체를 이루는 소나무껍질 마름모 셋 | 三つ松皮菱（立体） (みつまつかわびし) | Three pine-bark lozenges in a cube |
 | `uke-bishi` name | 갈고리 넷으로 받친 마름모 | うけ菱 (うけびし) | Lozenge in four hooks |
@@ -26,7 +27,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-matsukawa-bishi` name | 모은 소나무껍질 마름모 셋 | 三つ松皮菱 (みつまつかわびし) | Three gathered pine-bark lozenges |
 | `mitsumori-sangai-bishi` name | 모은 삼층 마름모 셋 | 三つ盛り三階菱 (みつもりさんがいびし) | Three gathered three-tier lozenges |
 | `sangai-bishi` name | 삼층 마름모 | 三階菱 (さんがいびし) | Three-storey lozenge |
-| `itowa-ni-sangai-bishi` name | 실 고리 안의 삼층 마름모 | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
 | `kasane-sangai-bishi` name | 쌓은 삼층 마름모 | 重ね三階菱 (かさねさんがいびし) | Stacked three-storey lozenge |
 | `maru-ni-kasane-sangai-bishi` name | 원 안의 쌓은 삼층 마름모 | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
 | `takeda-bishi` name | 다케다 마름모 | 武田菱 (たけだびし) | Takeda lozenges |

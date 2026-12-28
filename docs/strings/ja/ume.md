@@ -20,7 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ume-bachi` family source | 福田（源氏、系統不明）、横山（菅原氏） — 沼田頼輔『日本紋章学』298コマ | Fukuda (Genji, line not recorded) · Yokoyama (Sugawara clan) — Numata, Japanese Heraldry, frame 298 |
 | `ume-bachi` family source | 西川（藤原氏） — 『日本紋章学』（1926年）298コマ | Nishikawa (Fujiwara) — Japanese Heraldry (1926), frame 298 |
 | `ume-bachi` family source | 福井 — 『日本紋章学』（1926年）298コマ | Fukui — Japanese Heraldry (1926), frame 298 |
-| `chu-kage-hoshi-umebachi` name | 中陰星梅鉢 (ちゅうかげほしうめばち) | Medium-shadow star plum bowl |
+| `chu-kage-hoshi-umebachi` name | 中陰星梅鉢 (ちゅうかげほしうめばち) | Mid-shadow star plum bowl |
 | `chu-kage-hoshi-umebachi` construction | 同じ大きさの輪五つで、小さな輪を一つ囲みます。どの輪も中を白く抜き、隣り合う輪の間に細い白いすき間を残します。 | Five equal rings surround a smaller ring. The middle of each ring is open, and a narrow white gap separates each from its neighbours. |
 | `chu-kage-hoshi-umebachi` source, place | 左頁、二段目、右から四列目「中蔭ほしむめはち」 | left page, second row, fourth column from the right: 中蔭ほしむめはち |
 | `goyo-ume` name | 五用梅 (ごよううめ) | Five-panel plum blossom |

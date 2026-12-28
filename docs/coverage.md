@@ -750,7 +750,7 @@ Families, the ones with the most still to draw first:
 - [x] 石持ち梅鉢 (kokumochi umebachi) — Plum bowl on a black disc · ours only, not in the list → `kokumochi-umebachi`
 - [x] 中陰裏梅蝶 (chūkage ura ume chō) — Medium-shadow reverse plum butterfly · ours only, not in the list → `chu-kage-ura-ume-cho`
 - [x] 中陰箙梅 (chū kage ebira ume) — Quiver plum blossom in middle shadow · ours only, not in the list → `chu-kage-ebira-ume`
-- [x] 中陰星梅鉢 (chū kage hoshi umebachi) — Medium-shadow star plum bowl · ours only, not in the list → `chu-kage-hoshi-umebachi`
+- [x] 中陰星梅鉢 (chū kage hoshi umebachi) — Mid-shadow star plum bowl · ours only, not in the list → `chu-kage-hoshi-umebachi`
 - [x] 匂い梅 (nioi ume) — Fragrant plum · ours only, not in the list → `nioi-ume`
 - [x] 丸に八重梅 (maru ni yae ume) — Double plum blossom in a circle · ours only, not in the list → `maru-ni-yae-ume`
 - [x] 三つ盛り梅 (mitsumori ume) — Three clustered plum blossoms · ours only, not in the list → `mitsumori-ume`
@@ -874,7 +874,7 @@ Families, the ones with the most still to draw first:
 - [x] 剣に三つ丁子 (ken ni mitsu chōji) — Three cloves and swords · ours only, not in the list → `ken-ni-mitsu-choji`
 - [x] 中輪に六つ丁子 (chūwa ni mutsu chōji) — Six cloves in a medium ring · ours only, not in the list → `chuwa-ni-mutsu-choji`
 - [x] 丸に五つ丁子 (maru ni itsutsu chōji) — Five cloves in a circle · ours only, not in the list → `maru-ni-itsutsu-choji`
-- [x] 丸に折れ丁子 (maru ni ore chōji) — Bent clove in a ring · ours only, not in the list → `maru-ni-ore-choji`
+- [x] 丸に折れ丁子 (maru ni ore chōji) — Bent clove in a circle · ours only, not in the list → `maru-ni-ore-choji`
 - [x] 右一つ丁子巴 (migi hitotsu chōji tomoe) — Right single clove comma · ours only, not in the list → `migi-hitotsu-choji-tomoe`
 - [x] 右二つ丁子巴 (migi futatsu chōji tomoe) — Right pair of clove commas · ours only, not in the list → `migi-futatsu-choji-tomoe`
 - [x] 三つ花形丁子 (mitsu hanagata chōji) — Three flower-shaped cloves · ours only, not in the list → `mitsu-hanagata-choji`
@@ -949,8 +949,8 @@ Families, the ones with the most still to draw first:
 - [x] 重ね剣片喰 (kasane ken katabami) — Layered sword wood sorrel · ours only, not in the list → `kasane-ken-katabami`
 - [x] 剣変り片喰 (ken kawari katabami) — Wood sorrel with fan-shaped swords · ours only, not in the list → `ken-kawari-katabami`
 - [x] 剣蔓片喰 (ken tsuru katabami) — Vine wood sorrel with swords · ours only, not in the list → `ken-tsuru-katabami`
-- [x] 中陰片喰 (chū kage katabami) — Medium-shade wood sorrel · ours only, not in the list → `chukage-katabami`
-- [x] 太陰片喰 (futo kage katabami) — Broad-shade wood sorrel · ours only, not in the list → `futokage-katabami`
+- [x] 中陰片喰 (chū kage katabami) — Mid-shadow wood sorrel · ours only, not in the list → `chukage-katabami`
+- [x] 太陰片喰 (futo kage katabami) — Broad-shadow wood sorrel · ours only, not in the list → `futokage-katabami`
 - [x] 太輪に蔓片喰 (futowa ni tsuru katabami) — Vine wood sorrel in a thick ring · ours only, not in the list → `futowa-ni-tsuru-katabami`
 - [x] 丸に若州片喰 (maru ni jakushū katabami) — Wakasa wood sorrel in a circle · ours only, not in the list → `maru-ni-jakushu-katabami`
 - [x] 三つ剣片喰 (mitsu ken katabami) — Three-part wood sorrel with swords · ours only, not in the list → `mitsu-ken-katabami`
@@ -1571,7 +1571,7 @@ Families, the ones with the most still to draw first:
 
 - [x] 鬼梶の葉菱 (oni kaji no ha bishi) — Demon paper-mulberry leaf lozenge · ours only, not in the list → `oni-kaji-no-ha-bishi`
 - [x] 二枚梶の葉 (nimai kaji no ha) — Two paper-mulberry leaves · ours only, not in the list → `nimai-kaji-no-ha`
-- [x] 太陰梶の葉 (futokage kaji no ha) — Broad-outline paper-mulberry leaf · ours only, not in the list → `futokage-kaji-no-ha`
+- [x] 太陰梶の葉 (futokage kaji no ha) — Broad-shadow paper-mulberry leaf · ours only, not in the list → `futokage-kaji-no-ha`
 - [x] 細輪に三つ梶 (hosowa ni mitsu kaji) — Three paper-mulberry leaves in a thin ring · ours only, not in the list → `hosowa-ni-mitsu-kaji`
 - [x] 丸に抱き梶の葉 (maru ni daki kaji no ha) — Embracing paper-mulberry leaves in a circle · ours only, not in the list → `maru-ni-daki-kaji-no-ha`
 - [x] 三つ追い梶の葉 (mitsu oi kaji no ha) — Three chasing paper-mulberry leaves · ours only, not in the list → `mitsu-oi-kaji-no-ha`
@@ -3530,7 +3530,7 @@ Families, the ones with the most still to draw first:
 
 ### 輪鼓 (String-spun spool (ryūgo)): 7 of 7
 
-- [x] 丸に三つ輪鼓 (maru ni mitsu ryūgo) — Three string-spun spools in a ring · ours only, not in the list → `maru-ni-mitsu-ryugo`
+- [x] 丸に三つ輪鼓 (maru ni mitsu ryūgo) — Three string-spun spools in a circle · ours only, not in the list → `maru-ni-mitsu-ryugo`
 - [x] 三つ入れ子輪鼓 (mitsu ireko ryūgo) — Three nested string-spun spools · ours only, not in the list → `mitsu-ireko-ryugo`
 - [x] 三つ並び輪鼓 (mitsu narabi ryūgo) — Three string-spun spools in a row · ours only, not in the list → `mitsu-narabi-ryugo`
 - [x] 六つ重ね輪鼓 (mutsu kasane ryūgo) — Six string-spun spools in a hexagon · ours only, not in the list → `mutsu-kasane-ryugo`

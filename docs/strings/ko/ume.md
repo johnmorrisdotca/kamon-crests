@@ -7,7 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ume` | 매화 | 梅 (うめ) | Plum |
 | family `ume` description | 이 계통의 기본 무늬는 ‘매화 사발 (우메바치)’입니다. 소재는 꽃, 나무입니다. | この系統の基本の紋は「梅鉢」です。題材は花、木です。 | The base crest of this family is “Plum bowl”. Motifs: Flower, Tree. |
 | `ume-bachi` name | 매화 사발 (우메바치) | 梅鉢 (うめばち) | Plum bowl |
-| `chu-kage-hoshi-umebachi` name | 중음 별 우메바치 | 中陰星梅鉢 (ちゅうかげほしうめばち) | Medium-shadow star plum bowl |
+| `chu-kage-hoshi-umebachi` name | 중음 별 우메바치 | 中陰星梅鉢 (ちゅうかげほしうめばち) | Mid-shadow star plum bowl |
 | `goyo-ume` name | 다섯 구획의 매화 | 五用梅 (ごよううめ) | Five-panel plum blossom |
 | `kage-neji-ume` name | 윤곽선만 그린 비틀린 매화 | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
 | `kamashiki-ume` name | 솥받침 모양 매화 | 釜敷梅 (かましきうめ) | Pot-stand plum blossom |

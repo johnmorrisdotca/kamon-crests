@@ -7,7 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `choji` | 丁香 | 丁子 (ちょうじ) | Clove |
 | family `choji` description | 这一类别的基本纹样是“单枚丁香”。题材：花。 | この系統の基本の紋は「一つ丁子」です。題材は花です。 | The base crest of this family is “One clove”. Motifs: Flower. |
 | `hitotsu-choji` name | 单枚丁香 | 一つ丁子 (ひとつちょうじ) | One clove |
-| `maru-ni-ore-choji` name | 圆框内的弯折丁香 | 丸に折れ丁子 (まるにおれちょうじ) | Bent clove in a ring |
+| `maru-ni-ore-choji` name | 圆框内的弯折丁香 | 丸に折れ丁子 (まるにおれちょうじ) | Bent clove in a circle |
 | `futowa-ni-tsuru-choji` name | 粗圈内带蔓的丁香 | 太輪に蔓丁子 (ふとわにつるちょうじ) | Vine cloves in a thick ring |
 | `mitsu-choji` name | 三枚丁香 | 三つ丁子 (みつちょうじ) | Three cloves |
 | `mitsu-hanagata-choji` name | 三枚花形丁香 | 三つ花形丁子 (みつはながたちょうじ) | Three flower-shaped cloves |

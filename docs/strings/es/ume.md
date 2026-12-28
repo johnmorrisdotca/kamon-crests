@@ -7,7 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ume` | Ciruelo | 梅 (うめ) | Plum |
 | family `ume` description | La forma básica de esta familia es «Cuenco de flor de ciruelo». Temas: Flor, Árbol. | この系統の基本の紋は「梅鉢」です。題材は花、木です。 | The base crest of this family is “Plum bowl”. Motifs: Flower, Tree. |
 | `ume-bachi` name | Cuenco de flor de ciruelo | 梅鉢 (うめばち) | Plum bowl |
-| `chu-kage-hoshi-umebachi` name | Cuenco de flor de ciruelo estrellado en sombra media | 中陰星梅鉢 (ちゅうかげほしうめばち) | Medium-shadow star plum bowl |
+| `chu-kage-hoshi-umebachi` name | Cuenco de flor de ciruelo estrellado en sombra media | 中陰星梅鉢 (ちゅうかげほしうめばち) | Mid-shadow star plum bowl |
 | `goyo-ume` name | Flor de ciruelo de cinco secciones | 五用梅 (ごよううめ) | Five-panel plum blossom |
 | `kage-neji-ume` name | Flor de ciruelo retorcida, en contorno | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
 | `kamashiki-ume` name | Flor de ciruelo en forma de base para olla | 釜敷梅 (かましきうめ) | Pot-stand plum blossom |

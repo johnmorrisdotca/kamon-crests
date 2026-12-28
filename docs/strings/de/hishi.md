@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `i-no-ji-bishi` name | Raute mit dem Zeichen イ | イの字菱 (いのじびし) | Lozenge of the character イ |
 | `kage-matsukawa-bishi` name | Kiefernrindenraute in Umrissform | 陰松皮菱 (かげまつかわびし) | Pine-bark lozenge in outline |
 | `mizoguchi-bishi` name | Mizoguchi-Raute | 溝口菱 (みぞぐちびし) | Mizoguchi lozenge |
+| `itowa-ni-sangai-bishi` name | Dreistöckige Raute im Fadenring | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
 | `matsukawa-bishi` name | Kiefernrindenraute | 松皮菱 (まつかわびし) | Pine-bark lozenge |
 | `mitsu-matsukawa-bishi-solid` name | Drei Kiefernrindenrauten als Würfel | 三つ松皮菱（立体） (みつまつかわびし) | Three pine-bark lozenges in a cube |
 | `uke-bishi` name | Raute in vier Haken | うけ菱 (うけびし) | Lozenge in four hooks |
@@ -26,7 +27,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-matsukawa-bishi` name | Drei zusammengestellte Kiefernrindenrauten | 三つ松皮菱 (みつまつかわびし) | Three gathered pine-bark lozenges |
 | `mitsumori-sangai-bishi` name | Drei zusammengestellte dreistufige Rauten | 三つ盛り三階菱 (みつもりさんがいびし) | Three gathered three-tier lozenges |
 | `sangai-bishi` name | Dreistöckige Raute | 三階菱 (さんがいびし) | Three-storey lozenge |
-| `itowa-ni-sangai-bishi` name | Dreistöckige Raute im Fadenring | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
 | `kasane-sangai-bishi` name | Gestapelte dreistöckige Raute | 重ね三階菱 (かさねさんがいびし) | Stacked three-storey lozenge |
 | `maru-ni-kasane-sangai-bishi` name | Gestapelte dreistöckige Raute im Kreis | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
 | `takeda-bishi` name | Takeda-Rauten | 武田菱 (たけだびし) | Takeda lozenges |

@@ -121,6 +121,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sanmai-gashiwa-narabi` name | 三枚柏（並び） (さんまいがしわ) | Three oak leaves (in a row) |
 | `sanmai-gashiwa-narabi` construction | 柏の葉を三枚、横一列に立てます。どの葉にも短く四角い柄があり、まっすぐな主脈から白い葉脈が左右四組、上へ曲がって伸びます。 | Three upright oak leaves stand in a row. Each has a short square-cut stalk and four pairs of white veins curving up from a straight midrib. |
 | `sanmai-gashiwa-narabi` source, place | 右頁、一段目、右から一列目「三まいかしは」 | right page, first row, first column from the right: 三まいかしは |
-| `maru-ni-ken-mitsu-gashiwa` name | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a ring |
+| `maru-ni-ken-mitsu-gashiwa` name | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a circle |
 | `maru-ni-ken-mitsu-gashiwa` construction | 中輪の中で、三枚の柏の葉を小さな円に寄せます。葉と葉の間に剣を一本ずつ置き、両肩を広げて先を輪のほうへ向けます。 | Three oak leaves meet at a small disc inside a medium ring. A sword between each pair opens out to two shoulders and a point at the rim. |
 | `maru-ni-ken-mitsu-gashiwa` source, place | 右頁、二段目、右から四列目「丸ニけん三ツ柏」 | right page, second row, fourth column from the right: 丸ニけん三ツ柏 |

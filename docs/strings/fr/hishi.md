@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `i-no-ji-bishi` name | Losange avec le caractère イ | イの字菱 (いのじびし) | Lozenge of the character イ |
 | `kage-matsukawa-bishi` name | Losange en écorce de pin, en contour | 陰松皮菱 (かげまつかわびし) | Pine-bark lozenge in outline |
 | `mizoguchi-bishi` name | Losange des Mizoguchi | 溝口菱 (みぞぐちびし) | Mizoguchi lozenge |
+| `itowa-ni-sangai-bishi` name | Losange à trois étages dans un anneau filiforme | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
 | `matsukawa-bishi` name | Losange en écorce de pin | 松皮菱 (まつかわびし) | Pine-bark lozenge |
 | `mitsu-matsukawa-bishi-solid` name | Trois losanges en écorce de pin formant un cube | 三つ松皮菱（立体） (みつまつかわびし) | Three pine-bark lozenges in a cube |
 | `uke-bishi` name | Losange dans quatre crochets | うけ菱 (うけびし) | Lozenge in four hooks |
@@ -26,7 +27,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-matsukawa-bishi` name | Trois losanges en écorce de pin réunis | 三つ松皮菱 (みつまつかわびし) | Three gathered pine-bark lozenges |
 | `mitsumori-sangai-bishi` name | Trois losanges à trois étages réunis | 三つ盛り三階菱 (みつもりさんがいびし) | Three gathered three-tier lozenges |
 | `sangai-bishi` name | Losange à trois étages | 三階菱 (さんがいびし) | Three-storey lozenge |
-| `itowa-ni-sangai-bishi` name | Losange à trois étages dans un anneau filiforme | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
 | `kasane-sangai-bishi` name | Losange à trois étages superposés | 重ね三階菱 (かさねさんがいびし) | Stacked three-storey lozenge |
 | `maru-ni-kasane-sangai-bishi` name | Losange à trois étages superposés dans un cercle | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
 | `takeda-bishi` name | Losanges des Takeda | 武田菱 (たけだびし) | Takeda lozenges |

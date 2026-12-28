@@ -17,7 +17,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-ryugo` name | 二つ輪鼓 (ふたつりゅうご) | Two string-spun spools |
 | `futatsu-ryugo` construction | 背の高い輪鼓を二つ並べて立てます。上下の端の内側の角を中心線の上で合わせ、それぞれ高さの中ほどで短くくびれさせます。 | Two tall spools stand side by side. The inner corners of their ends meet on the upright, and each narrows to a short waist at mid-height. |
 | `futatsu-ryugo` source, place | 左頁、二段目、右から三列目「二ッりんこ」 | left page, second row, third column from the right: 二ッりんこ |
-| `maru-ni-mitsu-ryugo` name | 丸に三つ輪鼓 (まるにみつりゅうご) | Three string-spun spools in a ring |
+| `maru-ni-mitsu-ryugo` name | 丸に三つ輪鼓 (まるにみつりゅうご) | Three string-spun spools in a circle |
 | `maru-ni-mitsu-ryugo` construction | 輪の中で三つの輪鼓を交差させます。六つの端が星の先になり、左右に一つずつ、上下に二つずつ出ます。輪鼓が交わる中央の六角形を、六本の白い線で囲みます。 | Three spools cross inside a ring. Their six ends form the points of a star, with a point on either side and two above and below. Six white lines outline the hexagon where the spools cross. |
 | `maru-ni-mitsu-ryugo` source, place | 左頁、二段目、右から五列目「丸に三ツりうご」 | left page, second row, fifth column from the right: 丸に三ツりうご |
 | `mitsu-ireko-ryugo` name | 三つ入れ子輪鼓 (みついれこりゅうご) | Three nested string-spun spools |

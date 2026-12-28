@@ -7,7 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ume` | Pflaume | 梅 (うめ) | Plum |
 | family `ume` description | Die Grundform dieser Familie ist „Pflaumenschale“. Motive: Blüte, Baum. | この系統の基本の紋は「梅鉢」です。題材は花、木です。 | The base crest of this family is “Plum bowl”. Motifs: Flower, Tree. |
 | `ume-bachi` name | Pflaumenschale | 梅鉢 (うめばち) | Plum bowl |
-| `chu-kage-hoshi-umebachi` name | Sternpflaumenschale in mittlerer Schattenform | 中陰星梅鉢 (ちゅうかげほしうめばち) | Medium-shadow star plum bowl |
+| `chu-kage-hoshi-umebachi` name | Sternpflaumenschale in mittlerer Schattenform | 中陰星梅鉢 (ちゅうかげほしうめばち) | Mid-shadow star plum bowl |
 | `goyo-ume` name | Pflaumenblüte mit fünf Feldern | 五用梅 (ごよううめ) | Five-panel plum blossom |
 | `kage-neji-ume` name | Gedrehte Pflaumenblüte in Umrissform | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
 | `kamashiki-ume` name | Pflaumenblüte in Form eines Topfuntersetzers | 釜敷梅 (かましきうめ) | Pot-stand plum blossom |

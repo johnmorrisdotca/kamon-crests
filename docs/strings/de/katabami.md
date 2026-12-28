@@ -7,8 +7,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `katabami` | Sauerklee | 片喰 (かたばみ) | Wood sorrel |
 | family `katabami` description | Die Grundform dieser Familie ist „Sauerklee“. Motive: Gräser und Blätter. | この系統の基本の紋は「片喰」です。題材は草や葉です。 | The base crest of this family is “Wood sorrel”. Motifs: Grass and leaf. |
 | `katabami` name | Sauerklee | 片喰 (かたばみ) | Wood sorrel |
-| `chukage-katabami` name | Sauerklee mit mittlerer Schattierung | 中陰片喰 (ちゅうかげかたばみ) | Medium-shade wood sorrel |
-| `futokage-katabami` name | Sauerklee mit breiter Schattierung | 太陰片喰 (ふとかげかたばみ) | Broad-shade wood sorrel |
+| `chukage-katabami` name | Sauerklee mit mittlerer Schattierung | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
+| `futokage-katabami` name | Sauerklee mit breiter Schattierung | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
 | `kasane-ken-katabami` name | Sauerklee mit Schwertern und doppelter Kontur | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `mitsu-wari-katabami` name | Drei geteilte Sauerkleeblätter | 三つ割り片喰 (みつわりかたばみ) | Three split wood-sorrel leaves |
 | `rokkaku-kumichigai-katabami` name | Sechseckiger verschränkter Sauerklee | 六角組み違い片喰 (ろっかくくみちがいかたばみ) | Hexagonal interlocked wood sorrel |

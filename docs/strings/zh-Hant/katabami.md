@@ -7,8 +7,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `katabami` | 酢漿草 | 片喰 (かたばみ) | Wood sorrel |
 | family `katabami` description | 這一類別的基本紋樣是「酢漿草」。題材：草和葉。 | この系統の基本の紋は「片喰」です。題材は草や葉です。 | The base crest of this family is “Wood sorrel”. Motifs: Grass and leaf. |
 | `katabami` name | 酢漿草 | 片喰 (かたばみ) | Wood sorrel |
-| `chukage-katabami` name | 中陰酢漿草 | 中陰片喰 (ちゅうかげかたばみ) | Medium-shade wood sorrel |
-| `futokage-katabami` name | 粗陰酢漿草 | 太陰片喰 (ふとかげかたばみ) | Broad-shade wood sorrel |
+| `chukage-katabami` name | 中陰酢漿草 | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
+| `futokage-katabami` name | 粗陰酢漿草 | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
 | `kasane-ken-katabami` name | 雙線劍酢漿草 | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `mitsu-wari-katabami` name | 三等分的酢漿草 | 三つ割り片喰 (みつわりかたばみ) | Three split wood-sorrel leaves |
 | `rokkaku-kumichigai-katabami` name | 六角交錯酢漿草 | 六角組み違い片喰 (ろっかくくみちがいかたばみ) | Hexagonal interlocked wood sorrel |

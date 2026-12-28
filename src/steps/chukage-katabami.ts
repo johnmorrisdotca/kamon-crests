@@ -9,7 +9,7 @@ const guides: Guide[] = openGuides(["wood-sorrel"], [[100,100,96,6],[100,100,15,
 const shapes: Shape[] = [{"part":"wood-sorrel","kind":"fill","d":"M100 28.139a36 36 0 0 1 48-11.277 36 36 0 0 1 14.234 47.207 36 36 0 0 1 33.766 35.931 36 36 0 0 1-33.766 35.931 36 36 0 0 1-14.234 47.207 36 36 0 0 1-48-11.277 36 36 0 0 1-48 11.277 36 36 0 0 1-14.234-47.207 36 36 0 0 1-33.766-35.931 36 36 0 0 1 33.766-35.931 36 36 0 0 1 14.234-47.207 36 36 0 0 1 48 11.277zm-30.073 47.156a25 25 0 0 1-10.298-39.099 25 25 0 0 1 40.371 2.239 25 25 0 0 1 40.371-2.239 25 25 0 0 1-10.298 39.099 32 32 0 0 0-17.496 16.53 15 15 0 0 0-8.743-6.327l5.166-15.498-9-7-9 7 5.166 15.498a15 15 0 0 0-8.743 6.327 32 32 0 0 0-17.496-16.53zm66.505 11.013a25 25 0 0 1 39.009 10.632 25 25 0 0 1-22.124 33.842 25 25 0 0 1-18.246 36.082 25 25 0 0 1-28.713-28.467 32 32 0 0 0-5.567-23.418 15 15 0 0 0 9.851-4.408l10.839 12.223 10.562-4.294-1.562-11.294-16.005-3.275a15 15 0 0 0-1.108-10.736 32 32 0 0 0 23.064-6.887zm-42.79 52.089a25 25 0 0 1-28.713 28.467 25 25 0 0 1-18.246-36.082 25 25 0 0 1-22.124-33.842 25 25 0 0 1 39.009-10.632 32 32 0 0 0 23.064 6.887 15 15 0 0 0-1.108 10.736l-16.005 3.275-1.562 11.294 10.562 4.294 10.839-12.223a15 15 0 0 0 9.851 4.408 32 32 0 0 0-5.567 23.418zm18.358-38.397a12 12 0 0 1-18 10.392 12 12 0 0 1 0-20.784 12 12 0 0 1 18 10.392z","rule":"evenodd","group":1,"unit":0}];
 
 /**
- * How Medium-shade wood sorrel (`chukage-katabami`) is constructed: its 33 layout guides, its 1 shapes and the 43 steps that draw them in order.
+ * How Mid-shadow wood sorrel (`chukage-katabami`) is constructed: its 33 layout guides, its 1 shapes and the 43 steps that draw them in order.
  *
  * @example
  * ```ts no-run
@@ -21,7 +21,7 @@ const shapes: Shape[] = [{"part":"wood-sorrel","kind":"fill","d":"M100 28.139a36
 const construction: Construction = { guides, shapes, steps: stepsOf(guides, shapes) };
 
 /**
- * How Medium-shade wood sorrel (`chukage-katabami`) is constructed, in a line in each language: the text a crest's card shows beside its steps.
+ * How Mid-shadow wood sorrel (`chukage-katabami`) is constructed, in a line in each language: the text a crest's card shows beside its steps.
  * It is here, not on the crest's record, so that the manifest stays small; `crestConstruction()` loads it.
  *
  * @example

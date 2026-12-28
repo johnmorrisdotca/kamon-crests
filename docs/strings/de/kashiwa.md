@@ -41,4 +41,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsuba-gashiwa` name | Drei gekerbte Eichenblätter | 三つ葉柏 (みつばがしわ) | Three notched oak leaves |
 | `sanmai-gashiwa` name | Drei Eichenblätter, eines aufrecht | 三枚柏 (さんまいがしわ) | Three oak leaves, one upright |
 | `sanmai-gashiwa-narabi` name | Drei Eichenblätter (in einer Reihe) | 三枚柏（並び） (さんまいがしわ) | Three oak leaves (in a row) |
-| `maru-ni-ken-mitsu-gashiwa` name | Drei Eichenblätter mit Schwertern im Kreis | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a ring |
+| `maru-ni-ken-mitsu-gashiwa` name | Drei Eichenblätter mit Schwertern im Kreis | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a circle |

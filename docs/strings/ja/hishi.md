@@ -24,6 +24,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mizoguchi-bishi` construction | 菱の中心から両側へ開き、左右の角を三段にします。段と主な四つの先は、直線の交点で決めます。 | A lozenge opens into three levels of corners on either side of its centre. The steps and the four principal points come from intersecting ruled lines. |
 | `mizoguchi-bishi` note | 段は縦横の中心線でそろえます。 | Match the opposite steps across both axes. |
 | `mizoguchi-bishi` source, place | 右頁、二段目、右から二列目「溝口ひし」 | right page, second row, second column from the right: 溝口ひし |
+| `itowa-ni-sangai-bishi` name | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
+| `itowa-ni-sangai-bishi` construction | 糸輪の中で菱を三つ重ねます。いちばん小さい菱を上に、いちばん幅の広い菱を下に置きます。三つを一つに塗り、左右に二つずつ切れ込みを残します。 | Three lozenges overlap inside a thread ring. The smallest is at the top and the widest at the bottom. Together they make one solid shape with two notches on each side. |
+| `itowa-ni-sangai-bishi` source, place | 左頁、二段目、右から一列目「糸わ三かいひし」 | left page, second row, first column from the right: 糸わ三かいひし |
 | `matsukawa-bishi` name | 松皮菱 (まつかわびし) | Pine-bark lozenge |
 | `matsukawa-bishi` construction | 三つの菱形を縦に重ね、真ん中を最も大きくして、重なるところで両側が内へ切れ込むようにします。中央の菱の角は、中心から左右に1、上下に0.61の距離にあります。上の菱と下の菱は、中心から0.44上と下に中心を置き、その角はそれぞれの中心から左右に0.53、上下に0.36の距離にあります。 | Three lozenges stood one on another, the middle one the largest, so that the two sides step in where they meet. The middle lozenge's corners are 1 to the left and right of the centre and 0.61 above and below it; the other two have their centres 0.44 above and below the centre, and their corners 0.53 to the left and right and 0.36 above and below their own centres. |
 | `matsukawa-bishi` source, place | 右頁、三段目、右から三列目「松川菱」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, third column counted from the right: 松川菱 (measured, and drawn with compass and ruler) |
@@ -92,9 +95,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sangai-bishi` family source | 岩田（藤原氏） — 『日本紋章学』（1926年）656コマ | Iwata (Fujiwara) — Japanese Heraldry (1926), frame 656 |
 | `sangai-bishi` family source | 矢野（菅原氏） — 『日本紋章学』（1926年）657コマ | Yano (Sugawara clan) — Japanese Heraldry (1926), frame 657 |
 | `sangai-bishi` family source | 秋山（清和源氏小笠原支流） — 『日本紋章学』（1926年）656コマ | Akiyama (Seiwa Genji, Ogasawara branch) — Japanese Heraldry (1926), frame 656 |
-| `itowa-ni-sangai-bishi` name | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
-| `itowa-ni-sangai-bishi` construction | 糸輪の中で菱を三つ重ねます。いちばん小さい菱を上に、いちばん幅の広い菱を下に置きます。三つを一つに塗り、左右に二つずつ切れ込みを残します。 | Three lozenges overlap inside a thread ring. The smallest is at the top and the widest at the bottom. Together they make one solid shape with two notches on each side. |
-| `itowa-ni-sangai-bishi` source, place | 左頁、二段目、右から一列目「糸わ三かいひし」 | left page, second row, first column from the right: 糸わ三かいひし |
 | `kasane-sangai-bishi` name | 重ね三階菱 (かさねさんがいびし) | Stacked three-storey lozenge |
 | `kasane-sangai-bishi` construction | 三つの菱形を、中心を通る縦の線の上に、一つずつ下に重ねて置きます。下の菱ほど大きく、上の菱の下に隠れ、となり合う菱の間に細い白を残します。横の角は、上の菱から順に、中心を通る縦の線から左右に、半径の0.53、0.74、0.96の距離にあります。白は、上の菱を、その中心はそのままに少し大きく広げた形で、辺はもとの菱の辺と平行に、一定の間隔を置いて走ります。辺はどれも端から端まで引いた直線です。 | Three whole lozenges, one over another on the upright line through the centre, each larger than the one above and lying under it, with a narrow white between neighbours. Their side corners stand 0.53, 0.74 and 0.96 of the radius out, and the white is the lozenge above struck a little larger about its own centre, so that its sides run parallel to the lozenge's at that distance. Every side is a line ruled full length. |
 | `kasane-sangai-bishi` source, place | 左頁、一段目、右から二列目「重ね三がいひし」（ひし形三つの重なり。寸法を測り、コンパスと定規で描いたもの） | left page, first row, second column counted from the right: 重ね三がいひし (three lozenges one over another; measured, and drawn with compass and ruler) |

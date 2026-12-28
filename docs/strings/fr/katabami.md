@@ -7,8 +7,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `katabami` | Oxalide | 片喰 (かたばみ) | Wood sorrel |
 | family `katabami` description | Forme de base de cette famille : Oxalide. Motifs : Herbes et feuilles. | この系統の基本の紋は「片喰」です。題材は草や葉です。 | The base crest of this family is “Wood sorrel”. Motifs: Grass and leaf. |
 | `katabami` name | Oxalide | 片喰 (かたばみ) | Wood sorrel |
-| `chukage-katabami` name | Oxalide en demi-ombre | 中陰片喰 (ちゅうかげかたばみ) | Medium-shade wood sorrel |
-| `futokage-katabami` name | Oxalide à large ombre | 太陰片喰 (ふとかげかたばみ) | Broad-shade wood sorrel |
+| `chukage-katabami` name | Oxalide en demi-ombre | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
+| `futokage-katabami` name | Oxalide à large ombre | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
 | `kasane-ken-katabami` name | Oxalide à épées et double contour | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `mitsu-wari-katabami` name | Trois feuilles d’oxalide divisées | 三つ割り片喰 (みつわりかたばみ) | Three split wood-sorrel leaves |
 | `rokkaku-kumichigai-katabami` name | Oxalide entrelacée en hexagone | 六角組み違い片喰 (ろっかくくみちがいかたばみ) | Hexagonal interlocked wood sorrel |

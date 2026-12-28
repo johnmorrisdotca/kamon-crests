@@ -7,7 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ume` | 梅 | 梅 (うめ) | Plum |
 | family `ume` description | 這一類別的基本紋樣是「梅缽」。題材：花、樹。 | この系統の基本の紋は「梅鉢」です。題材は花、木です。 | The base crest of this family is “Plum bowl”. Motifs: Flower, Tree. |
 | `ume-bachi` name | 梅缽 | 梅鉢 (うめばち) | Plum bowl |
-| `chu-kage-hoshi-umebachi` name | 中陰星梅缽 | 中陰星梅鉢 (ちゅうかげほしうめばち) | Medium-shadow star plum bowl |
+| `chu-kage-hoshi-umebachi` name | 中陰星梅缽 | 中陰星梅鉢 (ちゅうかげほしうめばち) | Mid-shadow star plum bowl |
 | `goyo-ume` name | 五瓣分區梅花 | 五用梅 (ごよううめ) | Five-panel plum blossom |
 | `kage-neji-ume` name | 陰線扭轉的梅花 | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
 | `kamashiki-ume` name | 鍋墊形梅花 | 釜敷梅 (かましきうめ) | Pot-stand plum blossom |

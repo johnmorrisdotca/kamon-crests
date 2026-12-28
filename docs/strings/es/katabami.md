@@ -7,8 +7,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `katabami` | Oxalis | 片喰 (かたばみ) | Wood sorrel |
 | family `katabami` description | La forma básica de esta familia es «Oxalis». Temas: Hierbas y hojas. | この系統の基本の紋は「片喰」です。題材は草や葉です。 | The base crest of this family is “Wood sorrel”. Motifs: Grass and leaf. |
 | `katabami` name | Oxalis | 片喰 (かたばみ) | Wood sorrel |
-| `chukage-katabami` name | Oxalis en sombra media | 中陰片喰 (ちゅうかげかたばみ) | Medium-shade wood sorrel |
-| `futokage-katabami` name | Oxalis en sombra ancha | 太陰片喰 (ふとかげかたばみ) | Broad-shade wood sorrel |
+| `chukage-katabami` name | Oxalis en sombra media | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
+| `futokage-katabami` name | Oxalis en sombra ancha | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
 | `kasane-ken-katabami` name | Oxalis con espadas y doble contorno | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `mitsu-wari-katabami` name | Tres hojas de oxalis divididas | 三つ割り片喰 (みつわりかたばみ) | Three split wood-sorrel leaves |
 | `rokkaku-kumichigai-katabami` name | Oxalis entrelazado en un hexágono | 六角組み違い片喰 (ろっかくくみちがいかたばみ) | Hexagonal interlocked wood sorrel |

@@ -7,7 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ume` | Prunier | 梅 (うめ) | Plum |
 | family `ume` description | Forme de base de cette famille : Bol de prunier. Motifs : Fleur, Arbre. | この系統の基本の紋は「梅鉢」です。題材は花、木です。 | The base crest of this family is “Plum bowl”. Motifs: Flower, Tree. |
 | `ume-bachi` name | Bol de prunier | 梅鉢 (うめばち) | Plum bowl |
-| `chu-kage-hoshi-umebachi` name | Bol de prunier étoilé en ombre moyenne | 中陰星梅鉢 (ちゅうかげほしうめばち) | Medium-shadow star plum bowl |
+| `chu-kage-hoshi-umebachi` name | Bol de prunier étoilé en ombre moyenne | 中陰星梅鉢 (ちゅうかげほしうめばち) | Mid-shadow star plum bowl |
 | `goyo-ume` name | Fleur de prunier à cinq panneaux | 五用梅 (ごよううめ) | Five-panel plum blossom |
 | `kage-neji-ume` name | Fleur de prunier torsadée en contour | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
 | `kamashiki-ume` name | Fleur de prunier en forme de dessous de marmite | 釜敷梅 (かましきうめ) | Pot-stand plum blossom |

@@ -11,8 +11,8 @@ New and changed rows since `v1.30.0`.
 | `mitsuwari-icho` name | Ginkgo en tres partes | 三つ割り銀杏 (みつわりいちょう) | Three-part ginkgo |
 | `kasane-icho` name | Hojas de ginkgo superpuestas | 重ね銀杏 (かさねいちょう) | Overlapping ginkgo leaves |
 | `ken-icho` name | Hojas de ginkgo con espadas | 剣銀杏 (けんいちょう) | Ginkgo with swords |
-| `ine-ho` name | Espigas de cereal | いあわ (いあわ) | Three ears of grain |
-| `chu-kage-hoshi-umebachi` name | Cuenco de flor de ciruelo estrellado en sombra media | 中陰星梅鉢 (ちゅうかげほしうめばち) | Medium-shadow star plum bowl |
+| `ine-ho` name | Tres espigas de cereal | いあわ (いあわ) | Three ears of grain |
+| `chu-kage-hoshi-umebachi` name | Cuenco de flor de ciruelo estrellado en sombra media | 中陰星梅鉢 (ちゅうかげほしうめばち) | Mid-shadow star plum bowl |
 | `kamashiki-ume` name | Flor de ciruelo en forma de base para olla | 釜敷梅 (かましきうめ) | Pot-stand plum blossom |
 | `kamashiki-umebachi` name | Cuenco de flor de ciruelo en forma de base para olla | 釜敷梅鉢 (かましきうめばち) | Pot-stand plum bowl |
 | `kasane-ume` name | Flor de ciruelo de pétalos superpuestos | 重ね梅 (かさねうめ) | Layered plum |
@@ -30,7 +30,7 @@ New and changed rows since `v1.30.0`.
 | `mukai-kakitsubata` name | Iris enfrentados | 向かい杜若 (むかいかきつばた) | Facing irises |
 | `nebiki-nirin-kakitsubata` name | Iris arrancado de raíz (sin abanico de pétalos) | 根引き杜若（扇なし） (ねびきかきつばたおうぎなし) | Uprooted iris (no fan) |
 | `mitsu-kakitsubata` name | Tres iris | 三つ杜若 (みつかきつばた) | Three irises |
-| `futokage-kaji-no-ha` name | Hoja de morera de papel en contorno ancho | 太陰梶の葉 (ふとかげかじのは) | Broad-outline paper-mulberry leaf |
+| `futokage-kaji-no-ha` name | Hoja de morera de papel en contorno ancho | 太陰梶の葉 (ふとかげかじのは) | Broad-shadow paper-mulberry leaf |
 | `nimai-kaji-no-ha` name | Dos hojas de morera de papel | 二枚梶の葉 (にまいかじのは) | Two paper-mulberry leaves |
 | `mitsu-oi-kaji-no-ha` name | Tres hojas de morera de papel en rueda | 三つ追い梶の葉 (みつおいかじのは) | Three chasing paper-mulberry leaves |
 | `wari-kaji-no-ha` name | Hojas partidas de morera de papel | 割り梶の葉 (わりかじのは) | Split paper-mulberry leaves |
@@ -40,9 +40,9 @@ New and changed rows since `v1.30.0`.
 | `ore-gashiwa` name | Hoja de roble doblada | 折れ柏 (おれがしわ) | Folded oak leaf |
 | `kashiwa-bishi` name | Rombo de hojas de roble | 柏菱 (かしわびし) | Oak-leaf lozenge |
 | `sanmai-gashiwa-narabi` name | Tres hojas de roble (en fila) | 三枚柏（並び） (さんまいがしわ) | Three oak leaves (in a row) |
-| `maru-ni-ken-mitsu-gashiwa` name | Tres hojas de roble con espadas en un círculo | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a ring |
-| `chukage-katabami` name | Oxalis en sombra media | 中陰片喰 (ちゅうかげかたばみ) | Medium-shade wood sorrel |
-| `futokage-katabami` name | Oxalis en sombra ancha | 太陰片喰 (ふとかげかたばみ) | Broad-shade wood sorrel |
+| `maru-ni-ken-mitsu-gashiwa` name | Tres hojas de roble con espadas en un círculo | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a circle |
+| `chukage-katabami` name | Oxalis en sombra media | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
+| `futokage-katabami` name | Oxalis en sombra ancha | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
 | `kasane-ken-katabami` name | Oxalis con espadas y doble contorno | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `rokkaku-kumichigai-katabami` name | Oxalis entrelazado en un hexágono | 六角組み違い片喰 (ろっかくくみちがいかたばみ) | Hexagonal interlocked wood sorrel |
 | `yotsu-katabami` name | Oxalis de cuatro hojas | 四つ片喰 (よつかたばみ) | Four-leaf wood sorrel |
@@ -70,7 +70,7 @@ New and changed rows since `v1.30.0`.
 | `maru-ni-mitsu-cha-no-mi` name | Tres frutos del té en un círculo | 丸に三つ茶の実 (まるにみつちゃのみ) | Three tea fruits in a circle |
 | `kikko-cha-no-mi` name | Frutos del té en caparazón de tortuga | 亀甲茶の実 (きっこうちゃのみ) | Tortoiseshell tea fruits |
 | `cha-no-mi-bishi` name | Rombo de frutos del té | 茶の実菱 (ちゃのみびし) | Tea-fruit lozenge |
-| `maru-ni-ore-choji` name | Clavo de olor doblado en un círculo | 丸に折れ丁子 (まるにおれちょうじ) | Bent clove in a ring |
+| `maru-ni-ore-choji` name | Clavo de olor doblado en un círculo | 丸に折れ丁子 (まるにおれちょうじ) | Bent clove in a circle |
 | `mitsu-hanagata-choji` name | Tres clavos de olor en forma de flor | 三つ花形丁子 (みつはながたちょうじ) | Three flower-shaped cloves |
 | `mitsuwari-choji` name | Clavos de olor en tres partes | 三つ割り丁子 (みつわりちょうじ) | Three-part split cloves |
 | `migi-hitotsu-choji-tomoe` name | Tomoe de un clavo de olor a la derecha | 右一つ丁子巴 (みぎひとつちょうじともえ) | Right single clove comma |
@@ -164,7 +164,7 @@ New and changed rows since `v1.30.0`.
 | `futatsu-yahazu` name | Dos culatines de flecha | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
 | `futowa-ni-kage-yahazu` name | Culatín de flecha en contorno dentro de un aro grueso | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
 | `yaguruma` name | Rueda de flechas | 矢車 (やぐるま) | Arrow wheel |
-| `maru-ni-mitsu-ryugo` name | Tres carretes de cuerda en un círculo | 丸に三つ輪鼓 (まるにみつりゅうご) | Three string-spun spools in a ring |
+| `maru-ni-mitsu-ryugo` name | Tres carretes de cuerda en un círculo | 丸に三つ輪鼓 (まるにみつりゅうご) | Three string-spun spools in a circle |
 | `kasane-izutsu` name | Brocal de pozo superpuesto | 重ね井筒 (かさねいづつ) | Overlapping well curb |
 | `itowa-ni-mutsu-tsumi-ishi` name | Seis piedras apiladas en un aro de hilo | 糸輪に六つ積み石 (いとわにむつつみいし) | Six stacked stones in a thread ring |
 | `jusan-ishi` name | Trece piedras | 十三石 (じゅうさんいし) | Thirteen stones |
@@ -190,8 +190,8 @@ New and changed rows since `v1.30.0`.
 | `nitta-nakaguro` name | Barra negra central de los Nitta | 新田中黒 (にったなかぐろ) | Nitta middle black bar |
 | `sumikiri-kaku-ni-futatsu-hiki` name | Dos barras horizontales en un cuadrado de esquinas cortadas | 隅切り角に二つ引 (すみきりかくにふたつひき) | Two level bars in a cut-corner square |
 | `chukage-bishi` name | Rombo en contorno medio | 中陰菱 (ちゅうかげびし) | Outlined lozenge |
-| `futatsu-kasane-bishi` name | Dos rombos superpuestos | 二つ重ね菱 (ふたつかさねびし) | Two overlapping lozenges |
 | `itowa-ni-sangai-bishi` name | Rombo de tres niveles en un aro de hilo | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
+| `futatsu-kasane-bishi` name | Dos rombos superpuestos | 二つ重ね菱 (ふたつかさねびし) | Two overlapping lozenges |
 | `yotsu-ishi` name | Cuatro piedras | 四つ石 (よついし) | Four stones |
 | `maru-ni-itsutsu-ishi` name | Cinco piedras en un círculo | 丸に五つ石 (まるにいつついし) | Five stones in a circle |
 | `maru-ni-itsutsu-kaku-ishi` name | Cinco piedras angulares en un círculo | 丸に五つ角石 (まるにいつつかくいし) | Five corner stones in a circle |

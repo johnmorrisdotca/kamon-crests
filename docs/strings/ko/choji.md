@@ -7,7 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `choji` | 정향 | 丁子 (ちょうじ) | Clove |
 | family `choji` description | 이 계통의 기본 무늬는 ‘정향 하나’입니다. 소재는 꽃입니다. | この系統の基本の紋は「一つ丁子」です。題材は花です。 | The base crest of this family is “One clove”. Motifs: Flower. |
 | `hitotsu-choji` name | 정향 하나 | 一つ丁子 (ひとつちょうじ) | One clove |
-| `maru-ni-ore-choji` name | 원 안의 꺾인 정향 | 丸に折れ丁子 (まるにおれちょうじ) | Bent clove in a ring |
+| `maru-ni-ore-choji` name | 원 안의 꺾인 정향 | 丸に折れ丁子 (まるにおれちょうじ) | Bent clove in a circle |
 | `futowa-ni-tsuru-choji` name | 굵은 고리 안의 덩굴 정향 | 太輪に蔓丁子 (ふとわにつるちょうじ) | Vine cloves in a thick ring |
 | `mitsu-choji` name | 정향 셋 | 三つ丁子 (みつちょうじ) | Three cloves |
 | `mitsu-hanagata-choji` name | 꽃 모양 정향 셋 | 三つ花形丁子 (みつはながたちょうじ) | Three flower-shaped cloves |

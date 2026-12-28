@@ -7,7 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `kaji` | Mûrier à papier (kaji) | 梶 (かじ) | Paper mulberry (kaji) |
 | family `kaji` description | Forme de base de cette famille : Feuille de mûrier à papier. Motifs : Arbre, Herbes et feuilles. | この系統の基本の紋は「梶の葉」です。題材は木、草や葉です。 | The base crest of this family is “Paper-mulberry leaf”. Motifs: Tree, Grass and leaf. |
 | `kaji-no-ha` name | Feuille de mûrier à papier | 梶の葉 (かじのは) | Paper-mulberry leaf |
-| `futokage-kaji-no-ha` name | Feuille de mûrier à papier en contour épais | 太陰梶の葉 (ふとかげかじのは) | Broad-outline paper-mulberry leaf |
+| `futokage-kaji-no-ha` name | Feuille de mûrier à papier en contour épais | 太陰梶の葉 (ふとかげかじのは) | Broad-shadow paper-mulberry leaf |
 | `hana-kaji` name | Fleur de mûrier à papier | 花梶 (はなかじ) | Paper-mulberry flower |
 | `oni-kaji-no-ha` name | Feuille dentée de mûrier à papier | 鬼梶の葉 (おにかじのは) | Demon paper-mulberry leaf |
 | `oni-kaji-no-ha-bishi` name | Losange de feuille dentée de mûrier à papier | 鬼梶の葉菱 (おにかじのはびし) | Demon paper-mulberry leaf lozenge |

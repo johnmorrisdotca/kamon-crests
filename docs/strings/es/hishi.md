@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `i-no-ji-bishi` name | Rombo del carácter イ | イの字菱 (いのじびし) | Lozenge of the character イ |
 | `kage-matsukawa-bishi` name | Rombo de corteza de pino en contorno | 陰松皮菱 (かげまつかわびし) | Pine-bark lozenge in outline |
 | `mizoguchi-bishi` name | Rombo de Mizoguchi | 溝口菱 (みぞぐちびし) | Mizoguchi lozenge |
+| `itowa-ni-sangai-bishi` name | Rombo de tres niveles en un aro de hilo | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
 | `matsukawa-bishi` name | Rombo de corteza de pino | 松皮菱 (まつかわびし) | Pine-bark lozenge |
 | `mitsu-matsukawa-bishi-solid` name | Tres rombos de corteza de pino que forman un cubo | 三つ松皮菱（立体） (みつまつかわびし) | Three pine-bark lozenges in a cube |
 | `uke-bishi` name | Rombo en cuatro ganchos | うけ菱 (うけびし) | Lozenge in four hooks |
@@ -26,7 +27,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-matsukawa-bishi` name | Tres rombos de corteza de pino juntos | 三つ松皮菱 (みつまつかわびし) | Three gathered pine-bark lozenges |
 | `mitsumori-sangai-bishi` name | Tres rombos de tres niveles agrupados | 三つ盛り三階菱 (みつもりさんがいびし) | Three gathered three-tier lozenges |
 | `sangai-bishi` name | Rombo de tres niveles | 三階菱 (さんがいびし) | Three-storey lozenge |
-| `itowa-ni-sangai-bishi` name | Rombo de tres niveles en un aro de hilo | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
 | `kasane-sangai-bishi` name | Rombo de tres niveles apilado | 重ね三階菱 (かさねさんがいびし) | Stacked three-storey lozenge |
 | `maru-ni-kasane-sangai-bishi` name | Rombo de tres niveles apilado en un círculo | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
 | `takeda-bishi` name | Rombos de los Takeda | 武田菱 (たけだびし) | Takeda lozenges |

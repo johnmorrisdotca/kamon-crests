@@ -9,7 +9,7 @@ const guides: Guide[] = openGuides(["wood-sorrel"], [[100,100,96,4],[100,100,16,
 const shapes: Shape[] = [{"part":"wood-sorrel","kind":"fill","d":"M100 25.214a38 38 0 0 1 64.766 37.393 38 38 0 0 1 0 74.786 38 38 0 0 1-64.766 37.393 38 38 0 0 1-64.766-37.393 38 38 0 0 1 0-74.786 38 38 0 0 1 64.766-37.393zm-25 57.997a14 14 0 0 1 5.776-19.752 14 14 0 0 1 19.224 7.345 14 14 0 0 1 19.224-7.345 14 14 0 0 1 5.776 19.752l-12.062 7.376a16 16 0 0 0-10.027-6.32l2.089-6.267-5-5-5 5 2.089 6.267a16 16 0 0 0-10.027 6.32l-12.062-7.376zm52.04 3.533a14 14 0 0 1 14.217 14.878 14 14 0 0 1-15.972 12.976 14 14 0 0 1-3.252 20.321 14 14 0 0 1-19.993-4.874l-0.358-14.134a16 16 0 0 0 10.488-5.524l4.383 4.943 6.83-1.83-1.83-6.83-6.472-1.325a16 16 0 0 0-0.46-11.844l12.419-6.757zm-29.08 43.301a14 14 0 0 1-19.993 4.874 14 14 0 0 1-3.252-20.321 14 14 0 0 1-15.972-12.976 14 14 0 0 1 14.217-14.878l12.419 6.757a16 16 0 0 0-0.46 11.844l-6.472 1.325-1.83 6.83 6.83 1.83 4.383-4.943a16 16 0 0 0 10.488 5.524l-0.358 14.134zm16.04-30.045a14 14 0 0 1-21 12.124 14 14 0 0 1 0-24.248 14 14 0 0 1 21 12.124z","rule":"evenodd","group":1,"unit":0}];
 
 /**
- * How Broad-shade wood sorrel (`futokage-katabami`) is constructed: its 33 layout guides, its 1 shapes and the 41 steps that draw them in order.
+ * How Broad-shadow wood sorrel (`futokage-katabami`) is constructed: its 33 layout guides, its 1 shapes and the 41 steps that draw them in order.
  *
  * @example
  * ```ts no-run
@@ -21,7 +21,7 @@ const shapes: Shape[] = [{"part":"wood-sorrel","kind":"fill","d":"M100 25.214a38
 const construction: Construction = { guides, shapes, steps: stepsOf(guides, shapes) };
 
 /**
- * How Broad-shade wood sorrel (`futokage-katabami`) is constructed, in a line in each language: the text a crest's card shows beside its steps.
+ * How Broad-shadow wood sorrel (`futokage-katabami`) is constructed, in a line in each language: the text a crest's card shows beside its steps.
  * It is here, not on the crest's record, so that the manifest stays small; `crestConstruction()` loads it.
  *
  * @example

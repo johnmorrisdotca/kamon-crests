@@ -23,7 +23,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `futaba-aoi` | 12801 | leaves of many small cells between their veins: many arcs |
 | `hanatsuki-futaba-aoi` | 16836 | leaves of many small cells between their veins: many arcs |
 | `hosowa-ni-hana-tachi-aoi` | 8135 | leaves of many small cells between their veins: many arcs |
-| `wari-tachi-aoi` | 11757 | leaves of many small cells between their veins: many arcs |
+| `wari-tachi-aoi` | 11212 | leaves of many small cells between their veins: many arcs |
 | `maru-ni-hidari-hanare-aoi` | 12202 | leaves of many small cells between their veins: many arcs |
 | `tachi-aoi` | 9719 | leaves of many small cells between their veins: many arcs |
 | `maru-ni-tachi-aoi` | 10305 | leaves of many small cells between their veins: many arcs |
@@ -152,7 +152,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `tabane-zakura` | 23275 | many fine details |
 | `uwajima-zasa` | 14656 | many fine details |
 | `kamei-zasa` | 10116 | many fine details |
-| `kamei-zasa-take` | 11109 | many fine details |
+| `kamei-zasa-take` | 17590 | many fine details |
 | `uesugi-zasa` | 19207 | many fine details |
 | `yonezawa-zasa` | 21447 | many fine details |
 | `yoshida-zasa` | 8355 | many fine details |
@@ -262,7 +262,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `sangai-matsu` | 9376 | many fine details |
 | `chichirin-matsuba-bishi` | 6912 | many fine details |
 | `daki-wakamatsu` | 12908 | many fine details |
-| `itowa-ni-matsu-bishi` | 15112 | many fine details |
+| `itowa-ni-matsu-bishi` | 16157 | many fine details |
 | `wari-wakamatsu` | 13063 | many fine details |
 | `hosowa-mitsu-matsu` | 10961 | many fine details |
 | `chuwa-itsutsu-matsu` | 17630 | many fine details |

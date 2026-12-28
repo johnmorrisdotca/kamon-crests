@@ -41,4 +41,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsuba-gashiwa` name | 톱니 있는 떡갈나무 잎 셋 | 三つ葉柏 (みつばがしわ) | Three notched oak leaves |
 | `sanmai-gashiwa` name | 한 장이 곧게 선 떡갈나무 잎 셋 | 三枚柏 (さんまいがしわ) | Three oak leaves, one upright |
 | `sanmai-gashiwa-narabi` name | 떡갈나무 잎 셋(나란히) | 三枚柏（並び） (さんまいがしわ) | Three oak leaves (in a row) |
-| `maru-ni-ken-mitsu-gashiwa` name | 원 안의 칼과 떡갈나무 잎 셋 | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a ring |
+| `maru-ni-ken-mitsu-gashiwa` name | 원 안의 칼과 떡갈나무 잎 셋 | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a circle |

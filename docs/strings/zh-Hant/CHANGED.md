@@ -12,7 +12,7 @@ New and changed rows since `v1.30.0`.
 | `kasane-icho` name | 重疊的銀杏葉 | 重ね銀杏 (かさねいちょう) | Overlapping ginkgo leaves |
 | `ken-icho` name | 帶劍的銀杏葉 | 剣銀杏 (けんいちょう) | Ginkgo with swords |
 | `ine-ho` name | 三穗穀物 | いあわ (いあわ) | Three ears of grain |
-| `chu-kage-hoshi-umebachi` name | 中陰星梅缽 | 中陰星梅鉢 (ちゅうかげほしうめばち) | Medium-shadow star plum bowl |
+| `chu-kage-hoshi-umebachi` name | 中陰星梅缽 | 中陰星梅鉢 (ちゅうかげほしうめばち) | Mid-shadow star plum bowl |
 | `kamashiki-ume` name | 鍋墊形梅花 | 釜敷梅 (かましきうめ) | Pot-stand plum blossom |
 | `kamashiki-umebachi` name | 鍋墊形梅缽 | 釜敷梅鉢 (かましきうめばち) | Pot-stand plum bowl |
 | `kasane-ume` name | 重疊梅花 | 重ね梅 (かさねうめ) | Layered plum |
@@ -30,7 +30,7 @@ New and changed rows since `v1.30.0`.
 | `mukai-kakitsubata` name | 兩朵相對的燕子花 | 向かい杜若 (むかいかきつばた) | Facing irises |
 | `nebiki-nirin-kakitsubata` name | 連根燕子花（無扇形花瓣） | 根引き杜若（扇なし） (ねびきかきつばたおうぎなし) | Uprooted iris (no fan) |
 | `mitsu-kakitsubata` name | 三朵燕子花 | 三つ杜若 (みつかきつばた) | Three irises |
-| `futokage-kaji-no-ha` name | 粗陰線的構樹葉 | 太陰梶の葉 (ふとかげかじのは) | Broad-outline paper-mulberry leaf |
+| `futokage-kaji-no-ha` name | 粗陰線的構樹葉 | 太陰梶の葉 (ふとかげかじのは) | Broad-shadow paper-mulberry leaf |
 | `nimai-kaji-no-ha` name | 兩片構樹葉 | 二枚梶の葉 (にまいかじのは) | Two paper-mulberry leaves |
 | `mitsu-oi-kaji-no-ha` name | 三片相追的構樹葉 | 三つ追い梶の葉 (みつおいかじのは) | Three chasing paper-mulberry leaves |
 | `wari-kaji-no-ha` name | 分開的構樹葉 | 割り梶の葉 (わりかじのは) | Split paper-mulberry leaves |
@@ -40,9 +40,9 @@ New and changed rows since `v1.30.0`.
 | `ore-gashiwa` name | 折疊的槲葉 | 折れ柏 (おれがしわ) | Folded oak leaf |
 | `kashiwa-bishi` name | 槲葉菱形 | 柏菱 (かしわびし) | Oak-leaf lozenge |
 | `sanmai-gashiwa-narabi` name | 三片槲葉（並排） | 三枚柏（並び） (さんまいがしわ) | Three oak leaves (in a row) |
-| `maru-ni-ken-mitsu-gashiwa` name | 圓框內的三片槲葉和劍 | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a ring |
-| `chukage-katabami` name | 中陰酢漿草 | 中陰片喰 (ちゅうかげかたばみ) | Medium-shade wood sorrel |
-| `futokage-katabami` name | 粗陰酢漿草 | 太陰片喰 (ふとかげかたばみ) | Broad-shade wood sorrel |
+| `maru-ni-ken-mitsu-gashiwa` name | 圓框內的三片槲葉和劍 | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a circle |
+| `chukage-katabami` name | 中陰酢漿草 | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
+| `futokage-katabami` name | 粗陰酢漿草 | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
 | `kasane-ken-katabami` name | 雙線劍酢漿草 | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `rokkaku-kumichigai-katabami` name | 六角交錯酢漿草 | 六角組み違い片喰 (ろっかくくみちがいかたばみ) | Hexagonal interlocked wood sorrel |
 | `yotsu-katabami` name | 四葉酢漿草 | 四つ片喰 (よつかたばみ) | Four-leaf wood sorrel |
@@ -66,11 +66,11 @@ New and changed rows since `v1.30.0`.
 | `sugi-no-maru` name | 圓形杉樹 | 杉の丸 (すぎのまる) | Cedar circle |
 | `sumire` name | 堇菜 | 菫 (すみれ) | Violet |
 | `mitsuba-tachibana` name | 三葉橘 | 三つ葉橘 (みつばたちばな) | Three-leaf tachibana |
-| `itsutsu-tachibana` name | 五個橘子 | 五つ橘 (いつつたちばな) | Five tachibanas |
+| `itsutsu-tachibana` name | 五個橘 | 五つ橘 (いつつたちばな) | Five tachibanas |
 | `maru-ni-mitsu-cha-no-mi` name | 圓框內的三顆茶果 | 丸に三つ茶の実 (まるにみつちゃのみ) | Three tea fruits in a circle |
 | `kikko-cha-no-mi` name | 龜甲形茶果 | 亀甲茶の実 (きっこうちゃのみ) | Tortoiseshell tea fruits |
 | `cha-no-mi-bishi` name | 茶果菱形 | 茶の実菱 (ちゃのみびし) | Tea-fruit lozenge |
-| `maru-ni-ore-choji` name | 圓框內的彎折丁香 | 丸に折れ丁子 (まるにおれちょうじ) | Bent clove in a ring |
+| `maru-ni-ore-choji` name | 圓框內的彎折丁香 | 丸に折れ丁子 (まるにおれちょうじ) | Bent clove in a circle |
 | `mitsu-hanagata-choji` name | 三枚花形丁香 | 三つ花形丁子 (みつはながたちょうじ) | Three flower-shaped cloves |
 | `mitsuwari-choji` name | 三分丁香 | 三つ割り丁子 (みつわりちょうじ) | Three-part split cloves |
 | `migi-hitotsu-choji-tomoe` name | 右旋的單枚丁香巴 | 右一つ丁子巴 (みぎひとつちょうじともえ) | Right single clove comma |
@@ -164,7 +164,7 @@ New and changed rows since `v1.30.0`.
 | `futatsu-yahazu` name | 兩個箭尾 | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
 | `futowa-ni-kage-yahazu` name | 粗圈內的空心箭尾 | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
 | `yaguruma` name | 箭輪 | 矢車 (やぐるま) | Arrow wheel |
-| `maru-ni-mitsu-ryugo` name | 圓框內的三個扯鈴 | 丸に三つ輪鼓 (まるにみつりゅうご) | Three string-spun spools in a ring |
+| `maru-ni-mitsu-ryugo` name | 圓框內的三個扯鈴 | 丸に三つ輪鼓 (まるにみつりゅうご) | Three string-spun spools in a circle |
 | `kasane-izutsu` name | 疊合井欄 | 重ね井筒 (かさねいづつ) | Overlapping well curb |
 | `itowa-ni-mutsu-tsumi-ishi` name | 細圈內堆疊的六塊石 | 糸輪に六つ積み石 (いとわにむつつみいし) | Six stacked stones in a thread ring |
 | `jusan-ishi` name | 十三塊石 | 十三石 (じゅうさんいし) | Thirteen stones |
@@ -190,8 +190,8 @@ New and changed rows since `v1.30.0`.
 | `nitta-nakaguro` name | 新田中央黑帶 | 新田中黒 (にったなかぐろ) | Nitta middle black bar |
 | `sumikiri-kaku-ni-futatsu-hiki` name | 切角方框內的兩道水平橫條 | 隅切り角に二つ引 (すみきりかくにふたつひき) | Two level bars in a cut-corner square |
 | `chukage-bishi` name | 中陰線的菱形 | 中陰菱 (ちゅうかげびし) | Outlined lozenge |
-| `futatsu-kasane-bishi` name | 兩個重疊的菱形 | 二つ重ね菱 (ふたつかさねびし) | Two overlapping lozenges |
 | `itowa-ni-sangai-bishi` name | 極細圈內的三層菱形 | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
+| `futatsu-kasane-bishi` name | 兩個重疊的菱形 | 二つ重ね菱 (ふたつかさねびし) | Two overlapping lozenges |
 | `yotsu-ishi` name | 四塊石 | 四つ石 (よついし) | Four stones |
 | `maru-ni-itsutsu-ishi` name | 圓框內的五塊石 | 丸に五つ石 (まるにいつついし) | Five stones in a circle |
 | `maru-ni-itsutsu-kaku-ishi` name | 圓框內的五塊角石 | 丸に五つ角石 (まるにいつつかくいし) | Five corner stones in a circle |

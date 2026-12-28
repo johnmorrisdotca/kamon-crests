@@ -225,15 +225,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Split standing hollyhock · 割り立ち葵 (`wari-tachi-aoi`)
 
-Two upright halves of a hollyhock leaf flank a long central bud. Veins and pointed blades spread up from the curled ends of the leaves. A small flower with four petals and a round opening sits between the stems. Two short curls rise below it.
+Two halves of a standing hollyhock leaf flank a long bud. Curved veins and two pointed blades on each side run down to the rolled ends of the leaves. A small flower with four petals and a round opening sits between the stems. Two short curls rise below it.
 
-立てた葵の葉を左右に分け、間に細長いつぼみを置きます。葉の巻いた端から葉脈と先のとがった細い葉を上へ広げます。茎の間に花びらが四枚の小さな花を置き、中心に丸い穴を空けます。その下から短い巻きひげを二本伸ばします。
+立てた葵の葉を左右に分け、間に細長いつぼみを置きます。左右の葉には曲がった葉脈と先のとがった細い葉が二枚ずつあり、葉の巻いた端まで伸びます。茎の間に花びらが四枚の小さな花を置き、中心に丸い穴を空けます。その下から短い巻きひげを二本伸ばします。
 
-Measured: The disc spans about 305 pixels. With the rim at 96 the central bud rises from the middle to the top, 15 wide on either side. The two halves mirror the print's veins, rolled feet and long pointed blades. The two curls at the base of the stem and the two outer stems are also matched. A four-petalled flower spans 40, with a round opening at its centre. The ring joins the leaf tips and stems and is drawn as part of the motif. The white cuts are about 2 wide.
+Measured: Frame 38, about 305 print pixels across. On a radius of 96 the bud is 15 wide on each side and narrows to a stalk 8 across. Nine vein curves per side meet the two blades and the roll in single white lines about 2 wide. The lowest vein merges with the roll. Both rolls run into the stalk above the four-petalled flower, 40 across with one round opening. The two sides follow the clearer right half, including the curved outer stem where the left is straighter. The thin rim joins the leaf tips and stems and belongs to the motif.
 
 Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 38, right page, second row, third column from the right: わりたちあふひ (右頁、二段目、右から三列目「わりたちあふひ」); public domain (保護期間満了); read 2026-12-26.
 
-235 guides, 14 shapes, 537 steps.
+263 guides, 12 shapes, 551 steps.
 
 ## Left-parted hollyhock in a circle · 丸に左離れ葵 (`maru-ni-hidari-hanare-aoi`)
 
@@ -792,7 +792,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 10 guides, 6 shapes, 22 steps.
 
-## Medium-shadow star plum bowl · 中陰星梅鉢 (`chu-kage-hoshi-umebachi`)
+## Mid-shadow star plum bowl · 中陰星梅鉢 (`chu-kage-hoshi-umebachi`)
 
 Five equal rings surround a smaller ring. The middle of each ring is open, and a narrow white gap separates each from its neighbours.
 
@@ -1898,7 +1898,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 69 guides, 3 shapes, 84 steps.
 
-## Broad-outline paper-mulberry leaf · 太陰梶の葉 (`futokage-kaji-no-ha`)
+## Broad-shadow paper-mulberry leaf · 太陰梶の葉 (`futokage-kaji-no-ha`)
 
 A paper-mulberry leaf with a broad black rim around five scalloped lobes. A black vein rises through the middle and forks into the two side lobes. Another curves across the foot and ends in the two lower lobes.
 
@@ -2409,7 +2409,7 @@ Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake mon
 
 128 guides, 6 shapes, 219 steps.
 
-## Three oak leaves with swords in a ring · 丸に剣三つ柏 (`maru-ni-ken-mitsu-gashiwa`)
+## Three oak leaves with swords in a circle · 丸に剣三つ柏 (`maru-ni-ken-mitsu-gashiwa`)
 
 Three oak leaves meet at a small disc inside a medium ring. A sword between each pair opens out to two shoulders and a point at the rim.
 
@@ -2439,7 +2439,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 25 guides, 4 shapes, 40 steps.
 
-## Medium-shade wood sorrel · 中陰片喰 (`chukage-katabami`)
+## Mid-shadow wood sorrel · 中陰片喰 (`chukage-katabami`)
 
 A broad black band surrounds three white heart-shaped leaves. A pointed black sepal rises into each leaf from a small white circle.
 
@@ -2451,7 +2451,7 @@ Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake mon
 
 33 guides, 1 shapes, 43 steps.
 
-## Broad-shade wood sorrel · 太陰片喰 (`futokage-katabami`)
+## Broad-shadow wood sorrel · 太陰片喰 (`futokage-katabami`)
 
 A small white sorrel sits inside a much larger one. Three pointed black sepals rise from a white circle into the three white leaves.
 
@@ -4890,15 +4890,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Kamei bamboo grass (bamboo cane) · 亀井笹（竹の幹） (`kamei-zasa-take`)
 
-Two sparrows face each other from short branches on a thick bamboo cane. A white shoot with five pairs of leaves runs down the front. Five leaves hang above it and four more spread from each side of the ring.
+Two sparrows face each other on short branches of a thick bamboo cane. A white line runs along each branch. Each sparrow has a folded wing and a striped tail. A white shoot with five pairs of leaves runs down the front of the cane. Five leaves hang above it. Five spread from each side of the ring, with the lowest partly hidden behind the bird’s head and shoulder.
 
-太い竹の幹から出た短い枝に雀が一羽ずつ止まり、向かい合います。幹の正面に五対の葉を持つ白い小枝を入れます。上から葉を五枚垂らし、輪の左右から四枚ずつ広げます。
+太い竹の幹から出た短い枝に雀が一羽ずつ止まり、向かい合います。枝にはそれぞれ白い筋が一本通っています。どちらの雀も翼をたたみ、尾に筋があります。幹の正面に五対の葉を持つ白い小枝を入れます。上から葉を五枚垂らし、輪の左右から五枚ずつ広げます。いちばん下の葉は雀の頭と肩の後ろに一部隠れます。
 
-Measured: Frame 39, about 1.7 print pixels to the unit. The roughly 17-wide ring takes the package's medium weight and gap. The cane is about 48 across, with a joint 37 below the middle. Five leaf pairs form a white shoot on it. The upper fan has five leaves, the two side fans four each. The two sparrows differ in the print. Both use the perched sparrow from the 1892 book's frame 38, scaled to 42 high, with the pair of branches made level with each other.
+Measured: Frame 39, about 1.7 print pixels per unit. The cane is 46 wide at the top. Its joint dips from 35 to 39 below centre. Both branches follow the clearer right one, rising 1 unit in 3 behind the cane. The branch lines, gaps at the cane, joint, grain and shoot stem are 1.3 wide like the feather cuts. The shoot and three fans make four groups of leaves. Both side fans follow the right one, with five leaves and the lowest partly hidden. The short mark below it is left out. The perched sparrow from frame 38 of the 1892 book is 46 high and tipped 16 degrees outwards. Both wings have three rounded bars from the left bird and three long cuts from the right. Both tails have four stripes and stop short of the 3.5 units of white inside the medium ring, where the print touches the rim.
 
 Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 39, right page, second row, first column from the right: 亀井さゝ (右頁、二段目、右から一列目「亀井さゝ」); public domain (保護期間満了); read 2026-12-26.
 
-197 guides, 19 shapes, 329 steps.
+291 guides, 25 shapes, 483 steps.
 
 ## Cut bamboo and bamboo grass in a circle · 丸に切竹笹 (`maru-ni-kiri-take-zasa`)
 
@@ -5769,7 +5769,7 @@ Variant: No cell of its own in the 1892 crest book: the book prints the single c
 
 14 guides, 4 shapes, 30 steps.
 
-## Bent clove in a ring · 丸に折れ丁子 (`maru-ni-ore-choji`)
+## Bent clove in a circle · 丸に折れ丁子 (`maru-ni-ore-choji`)
 
 One clove lies across a medium ring. Three petals open to the left and below the bud. The stalk bends down on the right and narrows to a point.
 
@@ -7974,7 +7974,7 @@ Two pines stand foot to foot in a thread ring. Each crown has five round lobes. 
 
 糸輪の中で松を二つ、根もとを合わせて置きます。葉のかたまりには丸いふくらみが五つずつあります。中央の縦の筋と曲がった松葉を、両端が鉤形に曲がる白い弧につなぎます。上の松は左右に松葉が十一本ずつあります。下の松は左に十一本、右には短く離れた一本を含めて十四本あります。ここでは上下とも左右に十一本ずつ描きます。根もとの間の白線に丸い穴を二つ置き、それぞれの上下に白い弧を一本ずつ入れます。
 
-Measured: The ring is about 322 pixels across and 17 thick, drawn 10 units thick. The two pines face away from one another, their feet meeting at the middle line. The two crowns have five lobes each. The upper crown has eleven needles on each side. The lower crown has eleven on the left and fourteen on the right, including one short, detached mark. Both crowns have eleven on each side here. The needles and the arch are 1.8 units wide. The crowns are levelled and turned exactly half a turn apart, with the two holes centred on the white seam. The end lobes stand clear of the ring, which they touch in print.
+Measured: The ring is about 322 pixels across and 17 thick. The package’s 2.4-unit thread ring is narrower. The two pines face away from one another, their feet meeting at the middle line. The two crowns have five lobes each. The upper crown has eleven needles on each side. The lower crown has eleven on the left and fourteen on the right, including one short, detached mark. Both crowns have eleven on each side here. Before scaling, the needles and the arch are 1.8 units wide and the outer arc of each end lobe reaches 84.806 from the centre. The crowns are levelled and turned exactly half a turn apart, with the two holes centred on the white seam. The whole pair is enlarged to reach 90.1, leaving 3.5 units of white where the lobes touch the ring in print. The needles and arch then measure about 1.9 units across.
 
 Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 34, left page, second row, second column from the right: 糸わ松ひし (左頁、二段目、右から二列目「糸わ松ひし」); public domain (保護期間満了); read 2026-12-27.
 
@@ -16646,7 +16646,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 11 guides, 2 shapes, 18 steps.
 
-## Three string-spun spools in a ring · 丸に三つ輪鼓 (`maru-ni-mitsu-ryugo`)
+## Three string-spun spools in a circle · 丸に三つ輪鼓 (`maru-ni-mitsu-ryugo`)
 
 Three spools cross inside a ring. Their six ends form the points of a star, with a point on either side and two above and below. Six white lines outline the hexagon where the spools cross.
 
@@ -19318,6 +19318,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 21 guides, 1 shapes, 26 steps.
 
+## Three-tier lozenge in a thread ring · 糸輪に三階菱 (`itowa-ni-sangai-bishi`)
+
+Three lozenges overlap inside a thread ring. The smallest is at the top and the widest at the bottom. Together they make one solid shape with two notches on each side.
+
+糸輪の中で菱を三つ重ねます。いちばん小さい菱を上に、いちばん幅の広い菱を下に置きます。三つを一つに塗り、左右に二つずつ切れ込みを残します。
+
+Measured: The ring measures about 324 pixels across and 15 thick. The package’s 2.4-unit thread ring is narrower. In the print, in units of 2 pixels the three pairs of side corners stand 29, 50 and 65 out, at 44 and 14 above and 18 below the centre. The top and bottom are 67 above and 60 below. The two sides differ by up to 5 in height. Their means give three equal-sided tiers, each as deep below its corners as above. The three tiers are scaled together so the lowest pair of side corners reaches 90.1, leaving 3.5 units of white inside the ring.
+
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 42, left page, second row, first column from the right: 糸わ三かいひし (左頁、二段目、右から一列目「糸わ三かいひし」); public domain (保護期間満了); read 2026-12-27.
+
+24 guides, 2 shapes, 38 steps.
+
 ## Pine-bark lozenge · 松皮菱 (`matsukawa-bishi`)
 
 Three lozenges stood one on another, the middle one the largest, so that the two sides step in where they meet. The middle lozenge's corners are 1 to the left and right of the centre and 0.61 above and below it; the other two have their centres 0.44 above and below the centre, and their corners 0.53 to the left and right and 0.36 above and below their own centres.
@@ -19500,18 +19512,6 @@ Variant: No cell of its own in the 1892 crest book: the book prints the three-st
 - Family use / 使用の記録 — Akiyama (Seiwa Genji, Ogasawara branch) — Japanese Heraldry (1926), frame 656 / 秋山（清和源氏小笠原支流） — 『日本紋章学』（1926年）656コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/656))
 
 23 guides, 1 shapes, 34 steps.
-
-## Three-tier lozenge in a thread ring · 糸輪に三階菱 (`itowa-ni-sangai-bishi`)
-
-Three lozenges overlap inside a thread ring. The smallest is at the top and the widest at the bottom. Together they make one solid shape with two notches on each side.
-
-糸輪の中で菱を三つ重ねます。いちばん小さい菱を上に、いちばん幅の広い菱を下に置きます。三つを一つに塗り、左右に二つずつ切れ込みを残します。
-
-Measured: The ring measures about 324 pixels across and 15 thick, drawn 9 units thick. In units of 2 pixels the three pairs of side corners stand 29, 50 and 65 out, at 44 and 14 above and 18 below the centre. The top and bottom are 67 above and 60 below. The two sides differ by up to 5 in height. Their means give three equal-sided tiers, each as deep below its corners as above. The lowest pair clears the ring by 3.5 units.
-
-Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 42, left page, second row, first column from the right: 糸わ三かいひし (左頁、二段目、右から一列目「糸わ三かいひし」); public domain (保護期間満了); read 2026-12-27.
-
-24 guides, 2 shapes, 38 steps.
 
 ## Stacked three-storey lozenge · 重ね三階菱 (`kasane-sangai-bishi`)
 

@@ -21,7 +21,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yae-muko-tachibana` name | 正面重瓣橘 | 八重向こう橘 (やえむこうたちばな) | Double tachibana from the front |
 | `mitsu-tachibana-kuzushi` name | 三个变形的橘 | 三つ橘崩し (みつたちばなくずし) | Three stylized tachibana |
 | `rokkaku-tachibana` name | 六角形的橘 | 六角橘 (ろっかくたちばな) | Hexagonal tachibana |
-| `itsutsu-tachibana` name | 五个橘子 | 五つ橘 (いつつたちばな) | Five tachibanas |
+| `itsutsu-tachibana` name | 五个橘 | 五つ橘 (いつつたちばな) | Five tachibanas |
 | `maru-ni-tachibana` name | 圆框内的橘 | 丸に橘 (まるにたちばな) | Tachibana orange in a circle |
 | `itowa-ni-tachibana` name | 极细圈内的橘 | 糸輪に橘 (いとわにたちばな) | Tachibana in a thin ring |
 | `daki-tachibana` name | 相抱的橘 | 抱き橘 (だきたちばな) | Embracing tachibana |

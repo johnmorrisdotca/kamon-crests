@@ -10,7 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kaji-no-ha` source, place | 左頁、二段目、右から二列目「梶の葉」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, second column counted from the right: 梶の葉 (measured, and drawn with compass and ruler) |
 | `kaji-no-ha` family | 小松 (こまつ) | Komatsu |
 | `kaji-no-ha` family source | 小松 — 『日本紋章学』（1926年）333コマ | Komatsu — Japanese Heraldry (1926), frame 333 |
-| `futokage-kaji-no-ha` name | 太陰梶の葉 (ふとかげかじのは) | Broad-outline paper-mulberry leaf |
+| `futokage-kaji-no-ha` name | 太陰梶の葉 (ふとかげかじのは) | Broad-shadow paper-mulberry leaf |
 | `futokage-kaji-no-ha` construction | 五つの裂片の縁が波打つ梶の葉を、太い黒の輪郭で描きます。黒い葉脈を中央に立てて左右の裂片に分けます。下ではもう一本の葉脈を弧にして、左右の下の裂片まで伸ばします。 | A paper-mulberry leaf with a broad black rim around five scalloped lobes. A black vein rises through the middle and forks into the two side lobes. Another curves across the foot and ends in the two lower lobes. |
 | `futokage-kaji-no-ha` source, place | 左頁、一段目、右から五列目「太かげかぢのは」 | left page, first row, fifth column from the right: 太かげかぢのは |
 | `hana-kaji` name | 花梶 (はなかじ) | Paper-mulberry flower |

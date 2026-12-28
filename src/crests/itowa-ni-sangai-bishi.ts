@@ -2,7 +2,7 @@
 
 /**
  * The crest 糸輪に三階菱 (Three-tier lozenge in a thread ring), `itowa-ni-sangai-bishi`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 2 shapes, 416 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 2 shapes, 433 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-9 0a87 87 0 1 1-174 0 87 87 0 1 1 174 0z\"/><path d=\"M135.9 45.53l-15.85 12.03 41.85 25.11-22.16 13.29 40.73 26.32-80.47 52-80.47-52 40.73-26.32-22.16-13.29 41.85-25.11-15.85-12.03 35.9-27.24 35.9 27.24z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-2.4 0a93.6 93.6 0 1 1-187.2 0 93.6 93.6 0 1 1 187.2 0z\"/><path d=\"M138.74 41.22l-17.11 12.98 45.16 27.1-23.91 14.35 43.95 28.4-86.83 56.1-86.83-56.1 43.95-28.4-23.91-14.35 45.16-27.1-17.11-12.98 38.74-29.39 38.74 29.39z\"/></svg>";
 
 export default svg;
 export { svg };
