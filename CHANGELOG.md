@@ -70,6 +70,8 @@ All notable changes to this project are written here. The format follows
 
 - **抱き沢瀉 and 丸に抱き沢瀉 (`daki-omodaka`, `maru-ni-daki-omodaka`).** The two large blossoms are now the one broad flower both books print across the stem. The ringed form has its own cell, frame 15 of the 1891 crest book, and is no longer marked a variant. 紋帳の図のとおり、茎の下のほうの二つの花を、茎にかぶさる横長の花一つに描き直しました。丸に抱き沢瀉は、1891年の紋帳の15コマに図があるため、バリエーションの扱いをやめました。
 
+- **龍の爪 (`ryu-no-tsume`).** The three claws curl the one way, as both books draw them. 紋帳の図のとおり、三つの爪を同じ向きに曲げました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。
