@@ -513,10 +513,8 @@ export const maruNiMitsuBoshi = defineCrest({
 
 export const shichiyo = defineCrest({
   id: "shichiyo",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book's seven-disc crests are other forms, such as いんよう七ッほし (frame 10, right page, fourth row, second column) and ともゑ七ッほし (frame 11, right page, fourth row, fourth column); there is no plain seven luminaries. It is a plain geometric construction of seven discs. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の七つの丸の紋は、「いんよう七ッほし」（10コマ、右頁、四段目、右から二列目）や「ともゑ七ッほし」（11コマ、右頁、四段目、右から四列目）のような別の形で、ふつうの七曜はありません。七つの丸を並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
-  },
+  measured: "Read from its own cell, at the middle of the printed lines: seven discs 40.9 across the radius, the six outer centres 96.7 from the middle one on average (93 to 100 in the print). Drawn alike, at equal sixths of a turn (rule 16).",
+  source: { ...MEIJI_MONCHO, frame: 10, place: { en: "left page, second row, third column from the right: 七ッぼし", ja: "左頁、二段目、右から三列目「七ッぼし」" }, read: "2026-12-28", measured: true },
   name: { en: "Seven luminaries", ja: "七曜" },
   reading: "しちよう",
   romaji: "shichiyō",
@@ -534,12 +532,11 @@ export const shichiyo = defineCrest({
   ],
   aliases: ["seven stars", "seven discs", "shichiyou"],
   construction: {
-    en: "A disc with six more round it, all of one size: the compass is stepped round the circle of 0.675 from the top to mark the six centres, and each disc is 0.325 across the radius, so each stands a narrow white from its neighbours and from the middle one.",
-    ja: "同じ大きさの円を七つ、一つを中央に、六つをそのまわりに置きます。半径0.675の円の上に、コンパスを同じ幅のまま12時から時計回りに進めて六つの中心を印します。円の半径はどれも0.325で、となりの円や中央の円との間に細い白を残します。",
+    en: "A disc with six more round it, all of one size: the compass is stepped round the circle of 0.703 from the top to mark the six centres, and each disc is 0.297 across the radius, so each stands clear of its neighbours and of the middle one.",
+    ja: "同じ大きさの円を七つ、一つを中央に、六つをそのまわりに置きます。半径0.703の円の上に、コンパスを同じ幅のまま12時から時計回りに進めて六つの中心を印します。円の半径はどれも0.297で、となりの円や中央の円との間に白を残します。",
   },
   build(c) {
-    // Measured from a public picture of the crest (Wikimedia Commons, Shichiyoumon): discs 0.328 of the outer circle, the six 0.673 out.
-    discsBuild(c, "star", R, { n: 6, ring: 67.5, r: 32.5, centre: 32.5 });
+    discsBuild(c, "star", R, { n: 6, ring: 70.3, r: 29.7, centre: 29.7 });
   },
 });
 
