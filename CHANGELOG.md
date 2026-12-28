@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **丸に三つ引両 (`maru-ni-mitsu-hikiryo`).** Redrawn from its own cell, frame 42 of the 1891 crest book, as three broad bars parted by narrow whites; it is no longer marked a variant. 1891年の紋帳の42コマにある図から描き直し、太い三本の棒を細い白で分ける形にしました。「紋帳にない紋」の印は外しました。
+
 ### Fixed
 
 - **角切り千切 (`kakugiri-chigiri`).** A short bar now joins each lower ring to the upper one, as both books draw it. 下の輪を、二冊の紋帳のとおり短い棒で上の輪につなぎました。

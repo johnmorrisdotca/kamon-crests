@@ -1346,6 +1346,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 違い扇菱 (`chigai-ogi-bishi`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), right page, first row, fifth column from the right (ちかい扇びし). Read 2026-12-27. / 2026年12月27日に37コマ右頁、一段目、右から五列目「ちかい扇びし」を確認しました。
 - 二本扇 (`nihon-ogi`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), left page, second row, fifth column from the right (二本あふき). Read 2026-12-27. / 2026年12月27日に37コマ左頁、二段目、右から五列目「二本あふき」を確認しました。
 - 打板桐 (`choban-giri`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), left page, second row, fifth column from the right (ちやうはんきり). Read 2026-12-27. / 2026年12月27日に12コマ左頁、二段目、右から五列目「ちやうはんきり」を確認しました。
+- 丸に三つ引両 (`maru-ni-mitsu-hikiryo`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), left page, first row, fifth column from the right (丸ニ三ッ引). Read 2026-12-28. / 2026年12月28日に42コマ左頁、一段目、右から五列目「丸ニ三ッ引」を確認しました。
 
 ## Names, readings and houses
 
@@ -1720,7 +1721,7 @@ The shapes of these crests were measured, as numbers only, from present-day pict
 - 一文字 (`ichimonji`)
 - 矢筈 (`yahazu`) and 丸に矢筈 (`maru-ni-yahazu`)
 - 七曜 (`shichiyo`) and 丸に七曜 (`maru-ni-shichiyo`)
-- 二つ引両 (`futatsu-hikiryo`), 三つ引両 (`mitsu-hikiryo`), 丸に三つ引両 (`maru-ni-mitsu-hikiryo`) and 丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`)
+- 二つ引両 (`futatsu-hikiryo`), 三つ引両 (`mitsu-hikiryo`) and 丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`)
 - 丸に籠目 (`maru-ni-kagome`)
 - 丸に井筒 (`maru-ni-izutsu`)
 - 千鳥 (`chidori`): the book has the plover only with waves (frame 23, left page, first row, second column from the right: 浪に千鳥) and no plover alone. Its drawing re-strikes, step by step, the compass construction shown in a modern crest-drawing manual; it is more than numbers read from a picture. It will be rebuilt from a public-domain source when one with a plain plover is found.

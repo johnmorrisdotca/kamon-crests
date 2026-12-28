@@ -7,7 +7,7 @@ import { nagatoMitsuBoshiIchiBuild } from "./drawn/hoshi.ts";
 import { C0, CX, CY, Path, R, circle, lerp, ngonPoints, poly } from "../construct/geo.ts";
 import type { V } from "../construct/compass.ts";
 import type { Builder } from "../construct/builder.ts";
-import { SHINSEN_MONCHO, READ } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO, READ } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
 const rect = (x0: number, y0: number, x1: number, y1: number): Path => poly([[x0, y0], [x1, y0], [x1, y1], [x0, y1]]);
@@ -589,10 +589,8 @@ export const maruNiHitotsuHikiryo = defineCrest({
 
 export const maruNiMitsuHikiryo = defineCrest({
   id: "maru-ni-mitsu-hikiryo",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book's ringed three bars are 丸ニ立三ッ引 (frame 43, left page, second row, third column), upright, and 丸ニ□三ッ引 (third row, third column), its bars clear of the ring: other forms. It is a plain geometric construction of three level bars, set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪に入った三つ引は、縦の「丸ニ立三ッ引」（43コマ、左頁、二段目、右から三列目）と、棒が輪から離れた「丸ニ□三ッ引」（三段目、右から三列目）で、どちらも別の形です。横の棒を三本並べた簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。",
-  },
+  measured: "Read from its own cell in the scan's pixels, at the middle of the printed lines: the ring's inner line 138.5 out, the flat outer edges of the bars 123.5 above and below the middle, and two white seams 11 wide between three bars of 69, 82 and 74. The bars are drawn alike (rule 16), 75 high, in the package's medium ring (rule 6). They run into the ring at the sides, and a sliver of white is left above the top bar and below the bottom one.",
+  source: { ...MEIJI_MONCHO, frame: 42, place: { en: "left page, first row, fifth column from the right: 丸ニ三ッ引", ja: "左頁、一段目、右から五列目「丸ニ三ッ引」" }, read: "2026-12-28", measured: true },
   name: { en: "Three bars in a circle", ja: "丸に三つ引両" },
   reading: "まるにみつひきりょう",
   romaji: "maru ni mitsu hikiryō",
@@ -605,12 +603,11 @@ export const maruNiMitsuHikiryo = defineCrest({
   ],
   aliases: ["mitsu-hikiryo", "three lines", "three bars"],
   construction: {
-    en: "Three level bars across a ring about a tenth of the diameter thick, each bar a little thinner than the white between them.",
-    ja: "直径の約10分の1の太さの輪に、横棒を三本渡します。棒は、間の白より少し細くします。",
+    en: "Three broad level bars fill a ring about a tenth of the diameter thick, parted by two narrow whites. The bars run into the ring at the sides, and the flat edges of the outer two leave a sliver of white under the ring.",
+    ja: "直径の約10分の1の太さの輪の中に、太い横棒を三本入れ、細い白で分けます。棒は左右で輪につながります。上の棒の上と下の棒の下は平らに切り、輪との間に細い白を残します。",
   },
   build(c) {
-    // Measured from a public picture of the crest (Wikimedia Commons, Japanese Crest Maru ni mitu Hiki): bars 0.22 of the radius thick, 0.455 apart.
-    hikiryoBuild(c, "line", [-44, 0, 44], 21.5);
+    hikiryoBuild(c, "line", [-49.2, 0, 49.2], 42.9);
   },
 });
 
