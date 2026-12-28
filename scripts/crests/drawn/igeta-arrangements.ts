@@ -1,6 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
-import { carve, pieceEnd, pieceStart, rotated, seg, toPath, thickSeg, DEG, arcTo, onCircle, disc } from "../../construct/compass.ts";
-import type { Region, V, Circle } from "../../construct/compass.ts";
+import { carve, pieceEnd, pieceStart, rotated, seg, toPath, thickSeg, DEG, onCircle, disc } from "../../construct/compass.ts";
+import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { centred } from "./arms.ts";
 
