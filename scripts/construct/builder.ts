@@ -12,6 +12,8 @@ export interface Guide {
   d: string;
   /** The part it is struck for: the part of the first shape that takes an arc or an edge from it, or the motif it sets out. */
   part: string;
+  /** A second motif that takes an edge from this line when shown alone. */
+  sharedWith?: string;
   /** Guides are struck for the unit that is drawn, which is unit 0. */
   unit: number;
   /** For a circle: its centre, and the number of its compass width (the crest's widths numbered from 1, the smallest first). */
@@ -229,9 +231,10 @@ export class Builder {
     if (this.guides.length > before) this.guides[before].gap = true;
   }
 
-  guideLine(a: Pt, b: Pt): void {
+  guideLine(a: Pt, b: Pt, sharedWith?: string): void {
     const line = this.z(new Path().M(a).L(b)).points;
-    this.rule(line[0], line[1]);
+    const index = this.rule(line[0], line[1]);
+    if (sharedWith !== undefined) this.guides[index].sharedWith = sharedWith;
   }
 
   /** The lines a polygon's edges lie on, each ruled full length: the polygon is where they cross, and is never drawn as a polygon. */
