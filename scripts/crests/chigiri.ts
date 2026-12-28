@@ -84,10 +84,10 @@ export const kakugiriChigiri = defineCrest({
   families: [],
   aliases: ["角切ちぎり"],
   construction: {
-    en: "Three rings with their corners cut off stand one above two, their facing corners nearly meeting. Each is the band between two corner-cut squares.",
-    ja: "角を切った輪を三つ、一つを上に二つを下に置き、向かい合う角をほとんど合わせます。どれも角を切った二つの四角の間の帯です。",
+    en: "Three rings with their corners cut off stand one above two, each the band between two corner-cut squares. A short bar joins each lower ring to the upper one at their facing corners, with a notch on either side of it.",
+    ja: "角を切った輪を三つ、一つを上に二つを下に置きます。どれも角を切った二つの四角の間の帯です。下の輪はそれぞれ、向かい合う角で上の輪と短い棒でつなぎ、棒の両脇に切り込みを残します。",
   },
-  measured: "The book's rings, in its pixels: each outside 113 across and 100 high, its flat top and foot 39 long and its upright sides 26; each inside 74 across and 66 high, its top 33 and its sides 25. The lower rings stand 81 to either side of the upper one and 73 below it, so the facing cut corners are 11 apart. The book draws a small notch where each pair of corners nearly meets; it is left out.",
+  measured: "The book's rings, in its pixels: each outside 113 across and 100 high, its flat top and foot 39 long and its upright sides 26; each inside 74 across and 66 high, its top 33 and its sides 25. The lower rings stand 81 to either side of the upper one and 73 below it, so the facing cut corners are 11 apart. A bar 16 wide joins each pair, leaving the book's small notch on each side of it. The 1891 book joins them the same way (its frame 12, left page, first row).",
   source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "left page, second row, second column from the right: 角切ちぎり", ja: "左頁、二段目、右から二列目「角切ちぎり」" }, read: "2026-11-28", measured: true },
   build: kakugiriChigiriBuild,
 });
