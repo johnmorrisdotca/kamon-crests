@@ -586,7 +586,7 @@ export const maruNiHitotsuHikiryo = defineCrest({
 
 export const maruNiMitsuHikiryo = defineCrest({
   id: "maru-ni-mitsu-hikiryo",
-  measured: "Read from its own cell in the scan's pixels, at the middle of the printed lines: the ring's inner line 138.5 out, the flat outer edges of the bars 123.5 above and below the middle, and two white seams 11 wide between three bars of 69, 82 and 74. The bars are drawn alike (rule 16), 75 high, in the package's medium ring (rule 6). They run into the ring at the sides, and a sliver of white is left above the top bar and below the bottom one.",
+  measured: "Read from its own cell in the scan's pixels, at the middle of the printed lines: the ring's inner line 138.5 out, the flat outer edges of the bars 123.5 above and below the middle, and two white seams 11 wide between three bars of 69, 82 and 74. The bars are drawn alike (rule 16), 75 high, in the package's medium ring (rule 6). The cell draws the ring's inner line unbroken past the ends of the bars, so ring and bars are separate: the bars end on a smaller circle, the package's ring white (3.5) inside the ring, and the flat edges of the outer two leave more white above and below them.",
   source: { ...MEIJI_MONCHO, frame: 42, place: { en: "left page, first row, fifth column from the right: 丸ニ三ッ引", ja: "左頁、一段目、右から五列目「丸ニ三ッ引」" }, read: "2026-12-28", measured: true },
   name: { en: "Three bars in a circle", ja: "丸に三つ引両" },
   reading: "まるにみつひきりょう",
@@ -600,11 +600,11 @@ export const maruNiMitsuHikiryo = defineCrest({
   ],
   aliases: ["mitsu-hikiryo", "three lines", "three bars"],
   construction: {
-    en: "Three broad level bars fill a ring about a tenth of the diameter thick, parted by two narrow whites. The bars run into the ring at the sides, and the flat edges of the outer two leave a sliver of white under the ring.",
-    ja: "直径の約10分の1の太さの輪の中に、太い横棒を三本入れ、細い白で分けます。棒は左右で輪につながります。上の棒の上と下の棒の下は平らに切り、輪との間に細い白を残します。",
+    en: "Three broad level bars fill the inside of a ring about a tenth of the diameter thick, parted by two narrow whites. The bars end on a smaller circle, with a narrow white between them and the ring, and the outer two are cut flat at the top and the bottom.",
+    ja: "直径の約10分の1の太さの輪の中に、太い横棒を三本入れ、細い白で分けます。棒の両端は少し小さい円で切り、輪との間に細い白を残します。上の棒の上と下の棒の下は平らに切ります。",
   },
   build(c) {
-    hikiryoBuild(c, "line", [-49.2, 0, 49.2], 42.9);
+    hikiryoBuild(c, "line", [-49.2, 0, 49.2], 42.9, undefined, RING_GAP);
   },
 });
 

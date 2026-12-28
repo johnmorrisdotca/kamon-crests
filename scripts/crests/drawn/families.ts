@@ -34,18 +34,21 @@ export const discsBuild = (c: Builder, part: string, reach: number, o: { n: numb
 /**
  * Bars pulled across a ring (引両). Each bar is the space between two level lines ruled the full width of the layout circle, and
  * it ends on that circle, under the ring. `offsets` are the bars' centres from the middle, `h` the thickness of one, `ring` the
- * ring's width where the crest's own cell prints it, in place of the package's medium ring.
+ * ring's width where the crest's own cell prints it, in place of the package's medium ring. With `gap`, where the book draws the
+ * ring's inner line unbroken past the bars' ends, each bar ends that far short of the ring instead.
  */
-export const hikiryoBuild = (c: Builder, part: string, offsets: number[], h: number, ring?: number): void => {
-  c.ring("ring-medium", R, ring);
-  // Half of the chord the layout circle cuts from a level line at height `y`.
-  const half = (y: number): number => Math.sqrt(R * R - (y - CY) ** 2);
+export const hikiryoBuild = (c: Builder, part: string, offsets: number[], h: number, ring?: number, gap = 0): void => {
+  const inner = c.ring("ring-medium", R, ring);
+  const end = gap ? inner - gap : R;
+  if (gap) c.guideCircle(C0, end);
+  // Half of the chord the end circle cuts from a level line at height `y`.
+  const half = (y: number): number => Math.sqrt(end * end - (y - CY) ** 2);
   for (const dy of offsets) {
     const y = CY + dy;
     const [top, foot] = [y - h / 2, y + h / 2];
     c.guideLine([CX - R, top], [CX + R, top]);
     c.guideLine([CX - R, foot], [CX + R, foot]);
-    c.fill(part, new Path().M([CX - half(top), top]).L([CX + half(top), top]).A(R, 0, 1, [CX + half(foot), foot]).L([CX - half(foot), foot]).A(R, 0, 1, [CX - half(top), top]).Z());
+    c.fill(part, new Path().M([CX - half(top), top]).L([CX + half(top), top]).A(end, 0, 1, [CX + half(foot), foot]).L([CX - half(foot), foot]).A(end, 0, 1, [CX - half(top), top]).Z());
   }
 };
 
