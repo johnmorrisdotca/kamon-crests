@@ -80,6 +80,8 @@ All notable changes to this project are written here. The format follows
 
 - **右一つ巴 (`migi-hitotsu-tomoe`).** Redrawn from its own cell, frame 11 of the 1891 crest book. Its comma stands turned, with the tail running under the head, so it is no longer the left one mirrored and no longer a variant. 1891年の紋帳の11コマの図から描き直しました。尾が頭の下を回る向きに描かれているので、左一つ巴の裏返しではなくなり、派生の扱いもやめました。
 
+- **桔梗 and 丸に桔梗 (`kikyo`, `maru-ni-kikyo`).** Redrawn from their own cells, frame 40 of the 1891 crest book: each petal now runs out to a drawn-out tip and the stamens are longer. They are no longer variants. 1891年の紋帳の40コマの図から描き直し、花びらの先を細く引き、しべを長くしました。派生の扱いもやめました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。
