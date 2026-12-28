@@ -164,8 +164,8 @@ test("says when the parts are a crest of the catalogue, links its card and names
 test("is that very crest when one copy is drawn the way the catalogue draws it, and new when nothing has its parts", async ({ page }) => {
   await open(page, "?frame=ring-medium&motif=bellflower&count=1&arr=single");
   const match = page.getByTestId("bld-match");
-  await expect(match).toHaveAttribute("data-found", "maru-ni-kikyo,maru-ni-toki-kikyo");
-  await expect(match).toHaveAttribute("data-same", "true,false");
+  await expect(match).toHaveAttribute("data-found", "maru-ni-kikyo,maru-ni-toki-kikyo,ota-kikyo");
+  await expect(match).toHaveAttribute("data-same", "true,false,false");
   await expect(match).toContainText("This is a crest in the catalogue: Bellflower in a circle");
   await open(page, "?frame=ring-medium&motif=plum&count=3&arr=ring");
   await expect(page.getByTestId("bld-match")).toContainText("Not in the catalogue yet");

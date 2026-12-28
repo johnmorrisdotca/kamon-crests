@@ -100,7 +100,7 @@ export const itowaNiMitsuWariHanabishi = defineCrest({
 export const karahanaBishiMukaiBana = defineCrest({
   id: "karahana-bishi-mukai-bana",
   name: { en: "Chinese flower lozenge (facing flowers)", ja: "唐花菱（向かい花）" },
-  reading: "からはなびし（むかいばな）",
+  reading: "からはなびしむかいばな",
   romaji: "karahana bishi mukai bana",
   frame: "none",
   motifs: [{ motif: "flower-lozenge", count: 2, arrangement: "facing" }],

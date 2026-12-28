@@ -223,6 +223,7 @@ All notable changes to this project are written here. The format follows
 
 - **鬼 (oni) is "demon" in every English name.** Eight crests change their English name only: demon ivy (`oni-tsuta`), the demon flower lozenges (`oni-hanabishi`, `maru-ni-oni-hanabishi`) and the demon paulownias (`goshichi-oni-kiri`, `gosan-oni-kiri`, `maru-ni-gosan-oni-kiri`, `chukage-oni-kiri`, `mitsu-oni-kiri`). The old words, ogre, rough and serrated, still find them. No id and no drawing changes. 英語名の「鬼」を、すべて「demon」にそろえました。変わるのは八つの紋の英語名だけです。前の英語でも検索できます。idと紋の形は変わりません。
 - **Two parts of a crest can share one guide line.** A guide may name a second motif in `sharedWith`. That motif keeps the line when it is shown alone. The melon-frame flower lozenge (`ka-bishi`) is the first to use it. 補助線に `sharedWith` でもう一つの部品を書けます。その部品だけを見せるときも、共有する線が残ります。最初に使ったのは窠菱（`ka-bishi`）です。
+- **The Build page names the plain crest first.** Among crests with the same parts, a plain one or its form in a ring comes before the others. 「組み立てる」のページは、同じ部品の紋のうち、基本の紋やそれを輪に入れた紋を先に出します。
 
 ## [1.30.0] - 2026-12-24
 

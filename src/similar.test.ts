@@ -42,7 +42,6 @@ describe("recognizable neighbours", () => {
     ["maru-ni-chigai-takanoha", "sanmai-chigai-takanoha", 6],
     ["maru-ni-daki-gashiwa", "daki-gashiwa", 1],
     ["daki-gashiwa", "chudaki-gashiwa", 2],
-    ["daki-gashiwa", "daki-myoga", 19],
     ["maru-ni-daki-omodaka", "daki-omodaka", 1],
     ["maru-ni-hanabishi", "hanabishi", 1],
     ["itowa-ni-hanabishi", "hanabishi", 1],

@@ -504,6 +504,12 @@ export function tagsForCrest(def: CrestDef, family: string): TagId[] {
 const KIND_OF: Record<string, VariantKind> = {
   "itowa-ni-mitsu-wari-hanabishi": "form",
   "itowa-ni-sangai-bishi": "form",
+  "inome-katabami": "form",
+  "ota-kikyo": "form",
+  "futowa-ni-kage-yahazu": "form",
+  "maru-ni-de-futatsu-hiki": "form",
+  "maru-ni-wari-kanawa": "arrangement",
+  "maru-ni-itsutsu-ishi": "arrangement",
   "maru-ni-heishi": "arrangement",
   "maru-ni-mitsu-ho": "arrangement",
   "maru-ni-itsutsu-kaku-ishi": "arrangement",
@@ -680,13 +686,10 @@ const KIND_OF: Record<string, VariantKind> = {
 
 /** A frame variant's plain twin, where the parts name two crests: the left and the right manji, the 五三桐 and the 五七桐, the fan and the five-rib fan, and the plain and the Kaga plum bowl have the same parts. */
 const TWIN_OF: Record<string, string> = {
-  "maru-ni-itsutsu-ishi": "itsutsu-ishi",
   "hosowa-ni-hishi-yotsume": "hishi-yotsume",
-  "ota-kikyo": "yase-kikyo",
   "mitsu-ogi": "mitsu-shiri-awase-ogi",
   "chuwa-ni-tama": "kokumochi-hoju",
   "futowa-ni-tsuru-katabami": "tsuru-katabami",
-  "inome-katabami": "katabami",
   "maru-ni-ken-katabami": "ken-katabami",
   "maru-ni-jakushu-katabami": "ken-katabami",
   "maru-ni-kaji-no-ha": "kaji-no-ha",

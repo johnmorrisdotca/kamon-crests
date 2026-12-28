@@ -1,3 +1,4 @@
+import { MANJI_NOTE } from "./plain-forms.ts";
 import { MEIJI_MONCHO } from "./books.ts";
 import { chuwaNiYaseManjiBuild } from "./drawn/chuwa-ni-yase-manji.ts";
 import { defineCrest } from "./util.ts";
@@ -11,6 +12,7 @@ export const chuwaNiYaseManji = defineCrest({
   motifs: [{ motif: "manji", count: 1, arrangement: "single" }],
   families: [],
   aliases: ["中わやせまんじ"],
+  note: MANJI_NOTE,
   source: { ...MEIJI_MONCHO, frame: 34, place: { en: "right page, second row, third column from the right: 中わやせまんじ", ja: "右頁、二段目、右から三列目「中わやせまんじ」" }, read: "2026-12-26", measured: true },
   measured: "The four narrow arms bend left. Their outer corners stand about 85 units from the centre on the sides and 72 above and below, at an outer radius of 96. The drawing sets the arms at equal quarter turns, then scales the upright and level spans in the ratio 85 to 100. The angles and gaps are even. The print has a thin ring with the side tips almost touching. The standard medium ring leaves 3.5 at the widest points.",
   construction: {
