@@ -40,7 +40,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `kasane-icho` | 7820 | many fine details |
 | `ken-icho` | 7258 | many fine details |
 | `chigai-ine` | 12293 | many fine details |
-| `ine-ho` | 10047 | many fine details |
+| `ine-ho` | 10048 | many fine details |
 | `ine-no-maru` | 8984 | many fine details |
 | `daki-ine-no-maru` | 14346 | many fine details |
 | `futatsu-ine` | 19091 | many fine details |

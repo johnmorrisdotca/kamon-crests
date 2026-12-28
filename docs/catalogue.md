@@ -62,7 +62,7 @@
 | 731 | `icho-zuru` | book | 銀杏鶴 | Ginkgo crane | icho | combination | none | ginkgo ×1, crane ×1 | 1669 |
 | 1589 | `ken-icho` | book | 剣銀杏 | Ginkgo with swords | icho | combination | none | ginkgo ×3, sword ×3 | 7258 |
 | 741 | `chigai-ine` | book | 違い稲 | Crossed rice stalks | ine | base | none | rice ×2 | 12293 |
-| 1543 | `ine-ho` | book | いあわ | Three ears of grain | ine | arrangement | none | rice ×1 | 10047 |
+| 1543 | `ine-ho` | book | いあわ | Three ears of grain | ine | arrangement | none | rice ×1 | 10048 |
 | 1193 | `ine-no-maru` | book | 稲の丸 | Rice circle | ine | arrangement | none | rice ×1 | 8984 |
 | 1322 | `daki-ine-no-maru` | book | 抱き稲の丸 | Embracing rice circle | ine | arrangement | none | rice ×2 | 14346 |
 | 1257 | `futatsu-ine` | book | 二つ稲 | Two rice sheaves | ine | arrangement | none | rice ×2 | 19091 |
