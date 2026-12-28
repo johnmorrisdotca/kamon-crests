@@ -556,6 +556,7 @@ export default {
     "mitsu-cha-no-mi": "三顆茶果",
     "mitsu-yase-cha-no-mi": "三顆纖細的茶果",
     "mitsu-yose-cha-no-mi": "三顆聚攏的茶果",
+    "mitsu-manto-cha-no-mi": "葉間三茶果",
     "itsutsu-cha-no-mi": "五顆茶果",
     "itowa-ni-hitotsu-cha-no-mi": "極細圈內的一顆茶果",
     "maru-ni-hitotsu-cha-no-mi": "圓框內的一顆茶果",

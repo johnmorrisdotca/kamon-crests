@@ -1,4 +1,4 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { mitsuChaNoMiBuild } from "./drawn/mitsu-cha-no-mi.ts";
 import * as drawn from "./drawn/tea-fruit.ts";
@@ -168,6 +168,28 @@ export const mitsuYoseChaNoMi = defineCrest({
   measured: "The labelled cell gives the compact hub, short stalks and three pairs of long leaves. The leaves are equalised within each pair and repeated in exact thirds.",
   source: { ...SHINSEN_MONCHO, frame: 12, place: { en: "left page, fourth row, third column from the right: 三ッよせ茶のみ", ja: "左頁、四段目、右から三列目「三ッよせ茶のみ」" }, read: "2026-11-28", measured: true },
   build: drawn.mitsuYoseChaNoMiBuild,
+});
+
+export const mitsuMantoChaNoMi = defineCrest({
+  id: "mitsu-manto-cha-no-mi",
+  name: { en: "Three tea fruits with a leaf between each", ja: "三つまんとう茶の実" },
+  reading: "みつまんとうちゃのみ",
+  romaji: "mitsu mantō cha no mi",
+  frame: "none",
+  motifs: [{ motif: "tea-fruit", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッまんとう茶のみ"],
+  construction: {
+    en: "Three tea fruits gather round a round hub on short stalks, and one broad pointed leaf with a white vein lies between each pair, partly under the fruit heads.",
+    ja: "丸い中心に短い茎を三本集め、先に茶の実を置きます。実と実の間には、とがった大きめの葉を一枚ずつ添え、葉脈を白く抜きます。葉の一部は実の下に隠れます。",
+  },
+  measured: "From its own cell, in the scan's pixels: the hub 24 in radius, the leaf tips and the top of each fruit about 153 from the middle, each fruit about 141 wide, one leaf in each interval. Drawn alike, at exact thirds (rule 16).",
+  source: { ...MEIJI_MONCHO, frame: 14, place: { en: "right page, first row, third column from the right: 三ッまんとう茶のみ", ja: "右頁、一段目、右から三列目「三ッまんとう茶のみ」" }, read: "2026-12-28", measured: true },
+  note: {
+    en: "The book names this cell 三ッまんとう茶のみ in cursive script. We read まんとう but are not sure of it, and the book gives no characters for the word.",
+    ja: "紋帳の図の名は、くずし字の「三ッまんとう茶のみ」です。「まんとう」と読みましたが、確かではありません。漢字は紋帳に書かれていません。",
+  },
+  build: drawn.mitsuMantoTeaFruitBuild,
 });
 
 export const futowaNiKatamomiChaNoMi = defineCrest({

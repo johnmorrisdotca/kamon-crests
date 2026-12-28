@@ -556,6 +556,7 @@ export default {
     "mitsu-cha-no-mi": "Trois fruits du théier",
     "mitsu-yase-cha-no-mi": "Trois fruits du théier minces",
     "mitsu-yose-cha-no-mi": "Trois fruits du théier réunis",
+    "mitsu-manto-cha-no-mi": "Trois fruits du théier séparés par des feuilles",
     "itsutsu-cha-no-mi": "Cinq fruits du théier",
     "itowa-ni-hitotsu-cha-no-mi": "Un fruit du théier dans un anneau filiforme",
     "maru-ni-hitotsu-cha-no-mi": "Un fruit du théier dans un cercle",

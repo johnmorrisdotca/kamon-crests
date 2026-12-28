@@ -556,6 +556,7 @@ export default {
     "mitsu-cha-no-mi": "찻열매 셋",
     "mitsu-yase-cha-no-mi": "가는 찻열매 셋",
     "mitsu-yose-cha-no-mi": "모은 찻열매 셋",
+    "mitsu-manto-cha-no-mi": "사이마다 잎이 있는 찻열매 셋",
     "itsutsu-cha-no-mi": "찻열매 다섯",
     "itowa-ni-hitotsu-cha-no-mi": "실 고리 안의 찻열매 하나",
     "maru-ni-hitotsu-cha-no-mi": "원 안의 찻열매 하나",

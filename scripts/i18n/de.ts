@@ -556,6 +556,7 @@ export default {
     "mitsu-cha-no-mi": "Drei Teefrüchte",
     "mitsu-yase-cha-no-mi": "Drei schlanke Teefrüchte",
     "mitsu-yose-cha-no-mi": "Drei zusammengestellte Teefrüchte",
+    "mitsu-manto-cha-no-mi": "Drei Teefrüchte mit je einem Blatt dazwischen",
     "itsutsu-cha-no-mi": "Fünf Teefrüchte",
     "itowa-ni-hitotsu-cha-no-mi": "Eine Teefrucht im Fadenring",
     "maru-ni-hitotsu-cha-no-mi": "Eine Teefrucht im Kreis",

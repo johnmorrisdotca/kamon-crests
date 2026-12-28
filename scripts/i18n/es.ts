@@ -556,6 +556,7 @@ export default {
     "mitsu-cha-no-mi": "Tres frutos del té",
     "mitsu-yase-cha-no-mi": "Tres frutos del té delgados",
     "mitsu-yose-cha-no-mi": "Tres frutos del té juntos",
+    "mitsu-manto-cha-no-mi": "Tres frutos del té con una hoja entre cada dos",
     "itsutsu-cha-no-mi": "Cinco frutos del té",
     "itowa-ni-hitotsu-cha-no-mi": "Un fruto del té en un aro fino",
     "maru-ni-hitotsu-cha-no-mi": "Un fruto del té en un círculo",
