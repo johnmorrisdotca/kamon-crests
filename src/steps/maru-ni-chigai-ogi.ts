@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"A medium ring encloses the two crossed folding fans. The closed fans cross with a white gap at the overlap. The book's 丸に二本扇 (frame 35, left page, fourth row, second column from the right) shows a different pair of fans.","ja":"「違い扇」を中輪の中に収めます。閉じた扇二本を交差させ、重なりには白いすき間を残します。紋帳の「丸に二本扇」（35コマ、左頁、四段目、右から二列目）は別の組み合わせです。"};
+const description: { en: string; ja: string } = {"en":"A medium ring encloses the two crossed folding fans. The closed fans cross with a white gap at the overlap.","ja":"「違い扇」を中輪の中に収めます。閉じた扇二本を交差させ、重なりには白いすき間を残します。"};
 
 export default construction;
 export { construction, description };

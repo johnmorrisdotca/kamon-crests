@@ -13,13 +13,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itokage-musubi-gashiwa` description | 三條平滑的帶子交織成結。細帶內側留白，形成三片葉子的形狀。 | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
 | `kashiwa-tomoe` name | 槲葉巴紋 | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` description | 三片寬大的槲葉繞圓形連接處旋轉。每處重疊都有白縫隔開。 | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
+| `kawari-tsuru-gashiwa` name | 變形帶蔓的槲葉 | 変わり蔓柏 (かわりつるがしわ) | Variant trailing oak leaves |
 | `maru-ni-demitsu-kashiwa` name | 圓框內外展的三片槲葉 | 丸に出三つ柏 (まるにでみつかしわ) | Three spreading oak leaves in a circle |
 | `maru-ni-demitsu-kashiwa` description | 三片寬槲葉越過圓環內緣，在中央的圓形連接處匯合。 | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |
 | `mitsuwari-tsuru-gashiwa` name | 三分帶蔓槲葉 | 三つ割り蔓柏 (みつわりつるがしわ) | Three-part vine oak |
 | `musubi-gashiwa` name | 打結的槲葉 | 結び柏 (むすびがしわ) | Knotted oak leaves |
 | `musubi-gashiwa` description | 三條波浪邊的帶子交織成槲葉形的結。白色斷口表示哪條帶子從下方穿過。 | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
 | `oni-gashiwa` name | 鬼槲葉 | 鬼柏 (おにがしわ) | Demon oak leaves |
-| `tezuru-gashiwa` name | 捲鬚柏葉 | 手蔓柏 (てづるがしわ) | Tendril oak leaves |
 | `tsuru-gashiwa` name | 帶蔓的槲葉 | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuyo-itowa-tosa-gashiwa` name | 極細圈內的土佐槲葉 | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
 | `tsuyo-itowa-tosa-gashiwa` description | 極細圈圍住三片尖頭槲葉，葉片匯於一個小圓心。 | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |

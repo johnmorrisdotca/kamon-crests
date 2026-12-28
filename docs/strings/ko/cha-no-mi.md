@@ -11,7 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mitsu-cha-no-mi` name | 원 안의 찻열매 셋 | 丸に三つ茶の実 (まるにみつちゃのみ) | Three tea fruits in a circle |
 | `kikko-cha-no-mi` name | 귀갑 모양 찻열매 | 亀甲茶の実 (きっこうちゃのみ) | Tortoiseshell tea fruits |
 | `mitsu-cha-no-mi` name | 찻열매 셋 | 三つ茶の実 (みつちゃのみ) | Three tea fruits |
-| `mitsu-manto-cha-no-mi` name | 사이마다 잎이 있는 찻열매 셋 | 三つまんとう茶の実 (みつまんとうちゃのみ) | Three tea fruits with a leaf between each |
+| `mitsu-rindo-cha-no-mi` name | 용담 모양 찻열매 셋 | 三つ竜胆茶の実 (みつりんどうちゃのみ) | Three tea fruits set like gentian |
 | `mitsu-yase-cha-no-mi` name | 가는 찻열매 셋 | 三つ痩せ茶の実 (みつやせちゃのみ) | Thin three tea fruits |
 | `mitsu-yose-cha-no-mi` name | 모은 찻열매 셋 | 三つ寄せ茶の実 (みつよせちゃのみ) | Three tea fruits drawn together |
 | `itsutsu-cha-no-mi` name | 찻열매 다섯 | 五つ茶の実 (いつつちゃのみ) | Five tea fruits |

@@ -1728,8 +1728,7 @@
     "14-R-4-2": {
       "status": "drawn",
       "crestIds": [
-        "daki-omodaka",
-        "maru-ni-daki-omodaka"
+        "daki-omodaka"
       ]
     },
     "14-R-4-3": {
@@ -5790,7 +5789,6 @@
       "crestIds": [
         "hinomaru-ogi",
         "gohonbone-ogi",
-        "maru-ni-gohonbone-ogi",
         "maru-ni-hinomaru-ogi"
       ]
     },
@@ -5989,8 +5987,7 @@
     "36-R-4-1": {
       "status": "drawn",
       "crestIds": [
-        "chigai-ogi",
-        "maru-ni-chigai-ogi"
+        "chigai-ogi"
       ]
     },
     "36-R-4-2": {

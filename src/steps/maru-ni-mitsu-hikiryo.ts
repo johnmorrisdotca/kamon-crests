@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Three broad level bars fill the inside of a ring about a tenth of the diameter thick, parted by two narrow whites. The bars end on a smaller circle, with a narrow white between them and the ring, and the outer two are cut flat at the top and the bottom.","ja":"直径の約10分の1の太さの輪の中に、太い横棒を三本入れ、細い白で分けます。棒の両端は少し小さい円で切り、輪との間に細い白を残します。上の棒の上と下の棒の下は平らに切ります。"};
+const description: { en: string; ja: string } = {"en":"Three broad level bars fill the inside of a ring about a tenth of the diameter thick, parted by two narrow whites. The bars end on a smaller circle, with a narrow white between them and the ring, and the outer two are cut flat at the top and the bottom.","ja":"直径の約10分の1の太さの輪の中に、太い横棒を三本入れ、細い白で分けます。棒の両端は輪の内側よりひと回り小さい円で切り、輪との間に細い白を残します。上の棒の上側と下の棒の下側は平らに切ります。"};
 
 export default construction;
 export { construction, description };

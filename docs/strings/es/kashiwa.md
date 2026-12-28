@@ -13,13 +13,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itokage-musubi-gashiwa` description | Tres cintas lisas se cruzan en un nudo. Las cintas estrechas dejan abiertas las tres siluetas de las hojas. | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
 | `kashiwa-tomoe` name | Tres hojas de roble en remolino | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` description | Tres hojas anchas de roble giran alrededor de una unión redonda. Una línea blanca las separa en cada cruce. | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
+| `kawari-tsuru-gashiwa` name | Variante de las hojas de roble trepadoras | 変わり蔓柏 (かわりつるがしわ) | Variant trailing oak leaves |
 | `maru-ni-demitsu-kashiwa` name | Tres hojas de roble desplegadas en un círculo | 丸に出三つ柏 (まるにでみつかしわ) | Three spreading oak leaves in a circle |
 | `maru-ni-demitsu-kashiwa` description | Tres hojas anchas de roble rebasan el borde interior del aro. Una unión redonda reúne las tres hojas. | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |
 | `mitsuwari-tsuru-gashiwa` name | Hojas de roble con zarcillos en tres partes | 三つ割り蔓柏 (みつわりつるがしわ) | Three-part vine oak |
 | `musubi-gashiwa` name | Hojas de roble anudadas | 結び柏 (むすびがしわ) | Knotted oak leaves |
 | `musubi-gashiwa` description | Tres cintas onduladas forman un nudo de hojas de roble. Una interrupción blanca indica qué cinta pasa por debajo. | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
 | `oni-gashiwa` name | Hojas de roble de demonio | 鬼柏 (おにがしわ) | Demon oak leaves |
-| `tezuru-gashiwa` name | Hojas de roble con zarcillos | 手蔓柏 (てづるがしわ) | Tendril oak leaves |
 | `tsuru-gashiwa` name | Hojas de roble trepadoras | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuyo-itowa-tosa-gashiwa` name | Hojas de roble de Tosa en un aro de hilo | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
 | `tsuyo-itowa-tosa-gashiwa` description | Un aro de hilo rodea tres hojas puntiagudas de roble. Las hojas se unen en un punto redondo. | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |

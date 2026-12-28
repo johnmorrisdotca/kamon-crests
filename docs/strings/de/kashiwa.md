@@ -13,13 +13,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itokage-musubi-gashiwa` description | Drei glatte Bänder kreuzen sich zu einem Knoten. Die schmalen Bänder lassen die drei Blattformen offen. | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
 | `kashiwa-tomoe` name | Drei Eichenblätter im Wirbel | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` description | Drei breite Eichenblätter drehen sich um einen runden Knotenpunkt. Eine weiße Fuge trennt die Blätter an jeder Überlappung. | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
+| `kawari-tsuru-gashiwa` name | Abgewandelte rankende Eichenblätter | 変わり蔓柏 (かわりつるがしわ) | Variant trailing oak leaves |
 | `maru-ni-demitsu-kashiwa` name | Drei ausgebreitete Eichenblätter im Kreis | 丸に出三つ柏 (まるにでみつかしわ) | Three spreading oak leaves in a circle |
 | `maru-ni-demitsu-kashiwa` description | Drei breite Eichenblätter ragen über den Innenrand des Rings. Ein runder Knotenpunkt verbindet sie. | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |
 | `mitsuwari-tsuru-gashiwa` name | Dreigeteilte Eichenblätter mit Ranken | 三つ割り蔓柏 (みつわりつるがしわ) | Three-part vine oak |
 | `musubi-gashiwa` name | Geknotete Eichenblätter | 結び柏 (むすびがしわ) | Knotted oak leaves |
 | `musubi-gashiwa` description | Drei gewellte Bänder bilden einen Eichenblattknoten. Eine weiße Unterbrechung zeigt, welches Band unten verläuft. | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
 | `oni-gashiwa` name | Dämonen-Eichenblätter | 鬼柏 (おにがしわ) | Demon oak leaves |
-| `tezuru-gashiwa` name | Eichenblätter mit Ranken | 手蔓柏 (てづるがしわ) | Tendril oak leaves |
 | `tsuru-gashiwa` name | Rankende Eichenblätter | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuyo-itowa-tosa-gashiwa` name | Tosa-Eichenblätter im Fadenring | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
 | `tsuyo-itowa-tosa-gashiwa` description | Ein fadenfeiner Ring umgibt drei spitze Eichenblätter. Sie treffen an einem kleinen runden Knotenpunkt zusammen. | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |

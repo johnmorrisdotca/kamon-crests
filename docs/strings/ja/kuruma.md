@@ -14,7 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kazaguruma` construction | 轂から細いふちに八本の細い輻を渡します。その外側に八枚の正方形の羽根を置き、各羽根の角を輻と同じ軸に合わせます。 | Eight fine spokes lead from the hub to a narrow rim. Outside it eight square vanes meet the same axes at their corners. |
 | `kazaguruma` source, place | 右頁、二段目、右から三列目「かざぐるま」 | right page, second row, third column from the right: かざぐるま |
 | `mutsu-wari-genji-guruma` name | 六つ割り源氏車 (むつわりげんじぐるま) | Six-part Genji wheel |
-| `mutsu-wari-genji-guruma` construction | 外輪と輪木をそれぞれ六つに分け、継ぎ目を互い違いにします。轂から外に向けて、幅の広がる輻を六本引きます。 | Divide the tyre and felloes into six pieces each, staggering their joins. Six widening spokes lead out from the hub. |
+| `mutsu-wari-genji-guruma` construction | 外輪を六つに分け、その内側に輪木を六つ置きます。輪木と輪木の間には、外輪の一部を輪木の内側の円まで下ろして、外輪と輪木の継ぎ目を段にします。外輪の継ぎ目は、それぞれ輪木の真ん中の外に来ます。轂から外に向けて、幅の広がる輻を六本引きます。 | Divide the tyre into six pieces and set six felloe blocks inside it. Between each two blocks a tongue of the tyre reaches down to their inner circle, so that the joint between tyre and felloes is stepped; each join of the tyre stands over the middle of a block. Six widening spokes lead out from the hub. |
 | `mutsu-wari-genji-guruma` source, place | 右頁、二段目、右から二列目「六ッワリ源氏車」 | right page, second row, second column from the right: 六ッワリ源氏車 |
 | `nanatsu-wari-genji-guruma` name | 七つ割り源氏車 (ななつわりげんじぐるま) | Seven-part Genji wheel |
 | `nanatsu-wari-genji-guruma` construction | 丸い轂から七本の輻が外へ向かって広がり、七つの弧形の輪木につながります。まわりを幅広い外輪が囲み、輪木の一つ一つの真ん中に外輪の継ぎ目が来ます。上の輻はまっすぐ上を向きます。 | Seven spokes widen from a round hub to seven curved blocks. A broad rim runs round them, with one joint above the middle of each block. The top spoke points straight up. |

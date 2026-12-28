@@ -2,16 +2,16 @@
 import type { Construction } from "../render";
 
 /**
- * How Right one-comma tomoe (`migi-hitotsu-tomoe`) is constructed: its 6 layout guides, its 1 shapes and the 15 steps that draw them in order.
+ * How Right one-comma tomoe (`migi-hitotsu-tomoe`) is constructed: its 9 layout guides, its 1 shapes and the 20 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/migi-hitotsu-tomoe";
  *
- * console.log(construction.steps.length); // 15
+ * console.log(construction.steps.length); // 20
  * ```
  */
-const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"tomoe","unit":0,"at":[100,100],"width":5},{"type":"circle","d":"M85.6 54.88a48.96 48.96 0 1 1 0 97.92 48.96 48.96 0 1 1 0-97.92z","part":"tomoe","unit":0,"at":[85.6,103.84],"width":1},{"type":"circle","d":"M75.04 40.48a50.88 50.88 0 1 1 0 101.76 50.88 50.88 0 1 1 0-101.76z","part":"tomoe","unit":0,"at":[75.04,91.36],"width":2},{"type":"circle","d":"M82.72 9.76a67.2 67.2 0 1 1 0 134.4 67.2 67.2 0 1 1 0-134.4z","part":"tomoe","unit":0,"at":[82.72,76.96],"width":3},{"type":"circle","d":"M85.6 8.8a72 72 0 1 1 0 144 72 72 0 1 1 0-144z","part":"tomoe","unit":0,"at":[85.6,80.8],"width":4},{"type":"line","d":"M42.4 23.2l115.2 153.6","part":"tomoe","unit":0}],"shapes":[{"part":"tomoe","kind":"fill","d":"M42.4 23.2a96 96 0 0 1 152.91 65.32 96 96 0 0 1-133.02 99.76 96 96 0 0 1-19.89-165.08 72 72 0 0 0 43.2 129.6 48.96 48.96 0 0 0 35.84-82.31 50.88 50.88 0 0 1-70.34 65.76 67.2 67.2 0 0 1-8.7-113.05z","group":1,"unit":0}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"centres","guides":[2]},{"op":"guide","guide":2},{"op":"centres","guides":[3]},{"op":"guide","guide":3},{"op":"centres","guides":[4]},{"op":"guide","guide":4},{"op":"guide","guide":5},{"op":"trace","shapes":[0]},{"op":"thicken","shapes":[0]},{"op":"draw","part":"tomoe","shapes":[0]},{"op":"fade"}]};
+const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"tomoe","unit":0,"at":[100,100],"width":6},{"type":"circle","d":"M102.88 83.9a40.49 40.49 0 1 1 0 80.97 40.49 40.49 0 1 1 0-80.97z","part":"tomoe","unit":0,"at":[102.88,124.38],"width":1},{"type":"circle","d":"M105.86 67.84a52.13 52.13 0 1 1 0 104.26 52.13 52.13 0 1 1 0-104.26z","part":"tomoe","unit":0,"at":[105.86,119.97],"width":2},{"type":"circle","d":"M85.51 70.03a58.2 58.2 0 1 1 0 116.39 58.2 58.2 0 1 1 0-116.39z","part":"tomoe","unit":0,"at":[85.51,128.22],"width":3},{"type":"circle","d":"M81.47 65.99a62.24 62.24 0 1 1 0 124.47 62.24 62.24 0 1 1 0-124.47z","part":"tomoe","unit":0,"at":[81.47,128.22],"width":4},{"type":"circle","d":"M79.47 41.2a73.24 73.24 0 1 1 0 146.49 73.24 73.24 0 1 1 0-146.49z","part":"tomoe","unit":0,"at":[79.47,114.44],"width":5},{"type":"circle","d":"M61.09-18.15a106.77 106.77 0 1 1 0 213.55 106.77 106.77 0 1 1 0-213.55z","part":"tomoe","unit":0,"at":[61.09,88.63],"width":7},{"type":"line","d":"M152.68 19.75l-105.36 160.5","part":"tomoe","unit":0},{"type":"line","d":"M186.77 58.93l-182.27 50.88","part":"tomoe","unit":0}],"shapes":[{"part":"tomoe","kind":"fill","d":"M47.32 180.25a96 96 0 0 0 148.52-74.75 96 96 0 0 0-139-91.25 96 96 0 0 0-9.52 166zm13.24-86.09a52.13 52.13 0 0 1 73.18-18.24 52.13 52.13 0 0 1 14.82 73.95 106.77 106.77 0 0 1-38.61 33.69 62.24 62.24 0 0 1-62.63-3.31 73.24 73.24 0 0 0 61.58 1.27 58.2 58.2 0 0 0 34.81-53.3 62.24 62.24 0 0 0-0.98-10.98 40.49 40.49 0 0 0-50.74-31.85l-31.43 8.77z","group":1,"unit":0}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"centres","guides":[2]},{"op":"guide","guide":2},{"op":"centres","guides":[3]},{"op":"guide","guide":3},{"op":"centres","guides":[4]},{"op":"guide","guide":4},{"op":"centres","guides":[5]},{"op":"guide","guide":5},{"op":"centres","guides":[6]},{"op":"guide","guide":6},{"op":"guide","guide":7},{"op":"guide","guide":8},{"op":"trace","shapes":[0]},{"op":"thicken","shapes":[0]},{"op":"draw","part":"tomoe","shapes":[0]},{"op":"fade"}]};
 
 /**
  * How Right one-comma tomoe (`migi-hitotsu-tomoe`) is constructed, in a line in each language: the text a crest's card shows beside its steps.
@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"The left one-comma tomoe turned the other way: the same circles, struck in place the other way round, so that the tail wraps round the head the other way and thins to a point on the outer circle at the upper left.","ja":"左一つ巴と同じ円を、左右に返して同じ位置に描いたものです。尾は頭のまわりを逆向きに回り、左上で細くなって、外円の上で尖ります。"};
+const description: { en: string; ja: string } = {"en":"One comma fills the outer circle: its round head lies below the middle and its tail runs under it to the lower left, thinning to a point on the outer circle. The white is one horn. Its outer edge is a circle and then a flatter arc down the tail. Its inner edge is a ruled line from the left point touching the head's circle, then the head, then the wider back, and two last arcs that narrow the white to the tip, where the back touches the outer circle.","ja":"巴一つで外円をいっぱいに使います。丸い頭は真ん中より下にあり、尾は頭の下を回って左下で細くなり、外円の上で尖ります。白い部分は角の形が一本だけです。外側の縁は、一つの円と、そこから尾へ下るゆるい弧でできています。内側の縁は、左の先から頭の円に接する直線を引き、次に頭の円と大きい円に沿い、最後は二つの弧で白い部分を先まで細くします。大きい円は、尾の先で外円に接します。"};
 
 export default construction;
 export { construction, description };

@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Three open compass bands stand one third of a turn apart and meet round a small space, only a printed line apart. The opening in each band turns outwards from the middle of the crest. Each end is a round curl as wide as the band, cut underneath by one more arc.","ja":"コンパスで描いた開いた帯を、3分の1回転ずつ回して三つ置きます。三つは小さなすき間を囲んで接し、間は紋帳の線一本の幅だけあけます。どの帯も開いた方を外へ向け、両端を帯の幅の丸い巻きにして、下側をもう一つの弧で切ります。"};
+const description: { en: string; ja: string } = {"en":"Three open compass bands stand one third of a turn apart and meet round a small space, only a printed line apart. The opening in each band turns outwards from the middle of the crest. Each end is a round curl as wide as the band, cut underneath by one more arc.","ja":"コンパスで描いた開いた帯を、3分の1回転ずつ回して三つ置きます。三つは小さなすき間を囲むように寄せ、帯どうしの間は紋帳の線一本の幅だけあけます。どの帯も開いた方を外へ向け、両端を帯の幅の丸い巻きにして、下側をもう一つの弧で切ります。"};
 
 export default construction;
 export { construction, description };

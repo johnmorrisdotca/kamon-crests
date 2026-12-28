@@ -980,12 +980,12 @@ Families, the ones with the most still to draw first:
 - [x] 鬼柏 (oni gashiwa) — Demon oak leaves · ours only, not in the list → `oni-gashiwa`
 - [x] 柏巴 (kashiwa tomoe) — Three turning oak leaves · ours only, not in the list → `kashiwa-tomoe`
 - [x] 柏菱 (kashiwa bishi) — Oak-leaf lozenge · ours only, not in the list → `kashiwa-bishi`
+- [x] 変わり蔓柏 (kawari tsurugashiwa) — Variant trailing oak leaves · ours only, not in the list → `kawari-tsuru-gashiwa`
 - [x] 亀甲に三つ柏 (kikkō ni mitsu-gashiwa) — Three oak leaves in a hexagon · ours only, not in the list → `kikko-ni-mitsu-gashiwa`
 - [x] 五徳柏 (gotoku gashiwa) — Trivet oak · ours only, not in the list → `gotoku-gashiwa`
 - [x] 三枚柏（並び） (sanmai gashiwa (narabi)) — Three oak leaves (in a row) · ours only, not in the list → `sanmai-gashiwa-narabi`
 - [x] 中抱き柏 (chūdaki kashiwa) — Two deeply curved oak leaves · ours only, not in the list → `chudaki-gashiwa`
 - [x] 通用糸輪土佐柏 (tsūyō itowa tosa kashiwa) — Tosa oak leaves in a thread ring · ours only, not in the list → `tsuyo-itowa-tosa-gashiwa`
-- [x] 手蔓柏 (tezuru gashiwa) — Tendril oak leaves · ours only, not in the list → `tezuru-gashiwa`
 - [x] 一つ蔓柏 (hitotsu tsuru gashiwa) — One vine oak · ours only, not in the list → `hitotsu-tsuru-gashiwa`
 - [x] 細輪にいも柏 (hosowa ni imo kashiwa) — Three small-scaled oak leaves in a fine ring · ours only, not in the list → `hosowa-ni-imo-kashiwa`
 - [x] 丸に出三つ柏 (maru ni demitsu kashiwa) — Three spreading oak leaves in a circle · ours only, not in the list → `maru-ni-demitsu-kashiwa`
@@ -1337,7 +1337,7 @@ Families, the ones with the most still to draw first:
 - [x] 太輪に片もみ茶の実 (futowa ni katamomi cha no mi) — Katamomi tea fruit in a thick ring · ours only, not in the list → `futowa-ni-katamomi-cha-no-mi`
 - [x] 丸に一つ茶の実 (maru ni hitotsu cha no mi) — One tea fruit in a circle · ours only, not in the list → `maru-ni-hitotsu-cha-no-mi`
 - [x] 丸に三つ茶の実 (maru ni mitsu cha no mi) — Three tea fruits in a circle · ours only, not in the list → `maru-ni-mitsu-cha-no-mi`
-- [x] 三つまんとう茶の実 (mitsu mantō cha no mi) — Three tea fruits with a leaf between each · ours only, not in the list → `mitsu-manto-cha-no-mi`
+- [x] 三つ竜胆茶の実 (mitsu rindō cha no mi) — Three tea fruits set like gentian · ours only, not in the list → `mitsu-rindo-cha-no-mi`
 - [x] 五つ茶の実 (itsutsu cha no mi) — Five tea fruits · tier 3 → `itsutsu-cha-no-mi`
 - [x] 糸輪に三つ剣茶の実 (itowa ni mitsu ken chanomi) — Three sword tea fruits in a thin ring · tier 3 → `itowa-ni-mitsu-ken-cha-no-mi`
 - [x] 一つ茶の実 (hitotsu chanomi) — One tea fruit · tier 3 → `hitotsu-cha-no-mi`

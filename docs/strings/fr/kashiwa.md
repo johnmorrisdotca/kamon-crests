@@ -13,13 +13,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itokage-musubi-gashiwa` description | Trois bandes lisses se croisent en un nœud. Leur finesse laisse ouvertes les trois formes de feuilles. | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
 | `kashiwa-tomoe` name | Trois feuilles de chêne en tomoe | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` description | Trois larges feuilles de chêne tournent autour d’une jonction ronde. Un filet blanc sépare les feuilles à chaque chevauchement. | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
+| `kawari-tsuru-gashiwa` name | Variante des feuilles de chêne à vrilles | 変わり蔓柏 (かわりつるがしわ) | Variant trailing oak leaves |
 | `maru-ni-demitsu-kashiwa` name | Trois feuilles de chêne déployées dans un cercle | 丸に出三つ柏 (まるにでみつかしわ) | Three spreading oak leaves in a circle |
 | `maru-ni-demitsu-kashiwa` description | Trois larges feuilles de chêne franchissent le bord intérieur de l’anneau. Une jonction ronde les réunit. | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |
 | `mitsuwari-tsuru-gashiwa` name | Feuilles de chêne à vrilles en trois parties | 三つ割り蔓柏 (みつわりつるがしわ) | Three-part vine oak |
 | `musubi-gashiwa` name | Feuilles de chêne nouées | 結び柏 (むすびがしわ) | Knotted oak leaves |
 | `musubi-gashiwa` description | Trois bandes festonnées forment un nœud de feuilles de chêne. Une coupure blanche indique quelle bande passe dessous. | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
 | `oni-gashiwa` name | Feuilles de chêne du démon | 鬼柏 (おにがしわ) | Demon oak leaves |
-| `tezuru-gashiwa` name | Feuilles de chêne à vrilles | 手蔓柏 (てづるがしわ) | Tendril oak leaves |
 | `tsuru-gashiwa` name | Feuilles de chêne à vrilles | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuyo-itowa-tosa-gashiwa` name | Feuilles de chêne de Tosa dans un anneau filiforme | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
 | `tsuyo-itowa-tosa-gashiwa` description | Un anneau filiforme entoure trois feuilles de chêne pointues. Elles se rejoignent en une petite jonction ronde. | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |

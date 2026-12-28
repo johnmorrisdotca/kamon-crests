@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Six broad petals, each with a forked white vein, lie over six smaller points. A crown of twelve stamens stands at the middle with white round it.","ja":"二股の白い筋を入れた六枚の大きな花びらを、六つの小さな花びらの先に重ねます。中心には十二の先を持つ雄しべを置き、まわりに白を残します。"};
+const description: { en: string; ja: string } = {"en":"Six broad petals, each with a forked white vein, lie over six smaller points. A crown of twelve stamens stands at the middle with white round it.","ja":"二股の白い筋を入れた大きな花びら六枚を、小さな花びら六枚の上に重ね、間から先をのぞかせます。中心には先が十二にとがった雄しべを冠のように置き、まわりを白く抜きます。"};
 
 export default construction;
 export { construction, description };

@@ -34,7 +34,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hosowa` source, place | 右頁、二段目、右から四列目「細輪」 | right page, second row, fourth column from the right: 細輪 |
 | `chuwa` name | 中輪 (ちゅうわ) | Medium ring |
 | `chuwa` construction | 同じ中心に円を二つ描きます。外側は割付の円、内側はそこから16.8内側の円で、幅は直径の約10分の1です。 | Two circles about the centre, the outer the layout circle and the inner struck 16.8 inside it, about a tenth of the diameter. |
-| `chuwa` source, place | 右頁、二段目、右から三列目「丸已」 | right page, second row, third column from the right: 丸已 |
+| `chuwa` source, place | 右頁、二段目、右から三列目「丸わ」 | right page, second row, third column from the right: 丸わ |
 | `hyojun-futowa` name | 標準太輪 (ひょうじゅんふとわ) | Standard thick ring |
 | `hyojun-futowa` construction | 同じ中心に円を二つ描きます。外側は割付の円、内側はそこから24内側の円で、幅は半径の4分の1、直径の8分の1です。 | Two circles about the centre, the outer the layout circle and the inner struck 24 inside it, a quarter of the radius, an eighth of the diameter. |
 | `hyojun-futowa` note | 紋帳の「太ワニ一ッこま」（33コマ、左頁、一段目、右から三列目）と比べました。その紋を囲む輪の幅は、外側の直径の約0.13から0.14です。この紋の0.125より少し太く、太輪の図の0.22よりずっと細い幅です。幅24は、このパッケージの太い輪の太さです。 | Compared with the book's 太ワニ一ッこま (frame 33, left page, first row, third column from the right): its framing band is about 0.13 to 0.14 of its outside diameter, a little broader than this ring's 0.125, and much narrower than the 太輪 cell's 0.22. The width of 24 is the package's own thick-ring weight. |

@@ -2,7 +2,7 @@
 
 /**
  * The crest 一つ羽根 (One shuttlecock), `hitotsu-hane`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 4 shapes, 547 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 1 shapes, 1067 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100.13 145.66v-65.87h-6.32v65.87a11.62 11.62 0 0 0-3.85 20.45 11.62 11.62 0 0 0 18.63-9.27 11.62 11.62 0 0 0-8.46-11.18z\"/><path d=\"M98.23 68.42l-2.52 17.69a296.39 296.39 0 0 0-58.11 58.1 62.8 62.8 0 0 1 60.63-75.79z\"/><path d=\"M95.71 68.42a62.8 62.8 0 0 1 60.63 75.79 296.39 296.39 0 0 0-58.11-58.1l-2.52-17.69z\"/><path d=\"M28.76 38.11a223.3 223.3 0 0 1 142.73 34.1 200.21 200.21 0 0 1-142.73-34.1z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M103.12 53.87a80.98 80.98 0 0 0-77.58-11.5 103.4 103.4 0 0 1 67.4 30.16l4.9-8.97a116.86 116.86 0 0 0-53.03-18.52l0.22-2.28a119.16 119.16 0 0 1 53.91 18.78l4.18-7.67zm80.52 25.73a128.4 128.4 0 0 0-78-25.02l-3.91 7.17a109.75 109.75 0 0 1 67.14 11.22l-1.06 2.04a107.45 107.45 0 0 0-67.47-10.71l-4.18 7.67a189.72 189.72 0 0 1 63.27 2.81l-0.02 0.1a264.35 264.35 0 0 1 24.23 4.72zm-93.03-5.49l-25.8 4.98a100.67 100.67 0 0 0-31.62 70.89 87.45 87.45 0 0 1 8.53-19.16l-0.4-0.18a127.1 127.1 0 0 1 49.29-56.53zm-41.5 46.21a87.45 87.45 0 0 1 41.58-28.06v58.16a11.73 11.73 0 0 0-3.89 20.64 11.73 11.73 0 0 0 18.81-9.35 11.73 11.73 0 0 0-8.54-11.29v-58.07a89.82 89.82 0 0 1 47.42 37.86 112.64 112.64 0 0 0-50.58-55.42 124.81 124.81 0 0 0-0.03 0.02 124.81 124.81 0 0 0-44.77 45.51zm71.29-45.31l-18.75-1.08a187.17 187.17 0 0 0-3.83 0.41 114.93 114.93 0 0 1 49.14 55.82l-1.99 0.83a89.82 89.82 0 0 1 9.09 20.52 78.8 78.8 0 0 0-33.66-76.5z\"/></svg>";
 
 export default svg;
 export { svg };
