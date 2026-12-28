@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **繋ぎ十三目 (`tsunagi-jusanme`).** Thirteen eyed squares in five rows share their sides. The book labels the cell つなぎ九ッ目 (linked nine eyes) but draws thirteen. Measured from frame 24 of the 1891 crest book. 目のある正方形を十三、五段に並べて辺を共にした紋です。紋帳の図の名は「つなぎ九ッ目」ですが、描かれているのは十三です。1891年の紋帳の24コマの図から寸法を取りました。
+
 ### Changed
 
 - **丸に三つ引両 (`maru-ni-mitsu-hikiryo`).** Redrawn from its own cell, frame 42 of the 1891 crest book, as three broad bars parted by narrow whites; it is no longer marked a variant. 1891年の紋帳の42コマにある図から描き直し、太い三本の棒を細い白で分ける形にしました。「紋帳にない紋」の印は外しました。

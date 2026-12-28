@@ -1566,6 +1566,7 @@ export default {
     "maru-ni-mutsume": "圆框内的六眼",
     "kokonotsume": "九眼",
     "tsunagi-kokonotsume": "相连的九眼",
+    "tsunagi-jusanme": "相连的十三眼",
     "juroku-me": "十六眼",
     "maru-ni-sumitate-yotsume": "圆框内斜置的四眼",
     "maru-ni-mitsume": "圆框内的三眼",

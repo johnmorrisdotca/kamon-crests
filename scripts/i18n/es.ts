@@ -1566,6 +1566,7 @@ export default {
     "maru-ni-mutsume": "Seis ojos en un círculo",
     "kokonotsume": "Nueve ojos",
     "tsunagi-kokonotsume": "Nueve ojos enlazados",
+    "tsunagi-jusanme": "Trece ojos enlazados",
     "juroku-me": "Dieciséis ojos",
     "maru-ni-sumitate-yotsume": "Cuatro ojos sobre sus esquinas en un círculo",
     "maru-ni-mitsume": "Tres ojos en un círculo",
