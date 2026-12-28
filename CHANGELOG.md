@@ -54,6 +54,8 @@ All notable changes to this project are written here. The format follows
 
 - **三つ花輪違い (`mitsu-hana-wachigai`).** The lenses the circles share are now solid like the others, with no white slivers. 円どうしが分け合う形も、ほかと同じように黒くし、細い白の欠けをなくしました。
 
+The three-part well frame in a thread ring (`itowa-ni-mitsuwari-igeta`) has its three seams alike and even on both sides, as the 1892 and 1891 books print them; one had bent to one side.
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。

@@ -54,7 +54,7 @@ export const itowaNiMitsuwariIgeta = defineCrest({
     en: "Three broad stepped figures share a small hexagonal opening. Their matching edges interlock around the opening and a shallow angled seam separates each rounded edge at the thread ring.",
     ja: "段になった三つの形で小さな六角形の空きを囲みます。内側の辺はかみ合い、それぞれの外側は糸輪の近くまで広げ、浅い角形の白筋で分けます。",
   },
-  measured: "Three stepped seams divide the circular field on equal axes. A second angle reaches from each circular edge to about 0.64 of its radius on the same axis. The thin outer lines and central proportions are read from the printed cell. The small hexagon is centred and fills the inner ends of the seams.",
+  measured: "Three stepped seams divide the circular field on equal axes. Each seam runs straight out from the hexagon and forks back evenly on both sides, and a shallow point between each pair reaches in to about 0.70 of the radius. The thin outer lines and central proportions are read from the printed cell. The small hexagon is centred and fills the inner ends of the seams.",
   source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "right page, third row, fourth column from the right: 糸ワニ三ッ割いげた", ja: "右頁、三段目、右から四列目「糸ワニ三ッ割いげた」" }, read: READ, measured: true },
   build(c) {
     itowaMitsuwariIgetaBuild(c, c.ring("ring-thread") - RING_GAP);
