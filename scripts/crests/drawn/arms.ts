@@ -303,8 +303,8 @@ const yahazuOutline = ([wide, lean, notch, point, top, bottom]: Nock = [29.65, 0
   return polygon([[0, top], right[0], right[1], [0, bottom], [-right[1][0], right[1][1]], [-right[0][0], right[0][1]]]);
 };
 
-export const yahazuBuild = (c: Builder, part: string, reach: number, keep = false): void => {
-  const { sets, placing } = centred([[yahazuOutline()]], reach, keep);
+export const yahazuBuild = (c: Builder, part: string, reach: number, keep = false, measures?: Nock): void => {
+  const { sets, placing } = centred([[yahazuOutline(measures)]], reach, keep);
   c.guideCircle(C0, reach);
   c.guideLine(onPage([0, -100], placing), onPage([0, 100], placing));
   c.fill(part, toPath(sets[0], placing));

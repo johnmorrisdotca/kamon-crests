@@ -1352,6 +1352,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 角九曜 (`kaku-kuyo`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), left page, first row, fifth column from the right (角九よう). Read 2026-12-28. / 2026年12月28日に10コマ左頁、一段目、右から五列目「角九よう」を確認しました。
 - 七曜 (`shichiyo`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), left page, second row, third column from the right (七ッぼし). Read 2026-12-28. / 2026年12月28日に10コマ左頁、二段目、右から三列目「七ッぼし」を確認しました。
 - 平角 (`hira-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, first row, fifth column from the right (平角). Read 2026-12-28. / 2026年12月28日に22コマ左頁、一段目、右から五列目「平角」を確認しました。
+- 矢筈 (`yahazu`) was measured from [frame 33](https://dl.ndl.go.jp/pid/780551/1/33), left page, second row, fourth column from the right (矢はづ). Read 2026-12-28. / 2026年12月28日に33コマ左頁、二段目、右から四列目「矢はづ」を確認しました。
 
 ## Names, readings and houses
 
@@ -1723,7 +1724,7 @@ The shapes of these crests were measured, as numbers only, from present-day pict
 - 鳥居 (`torii`)
 - 三つ葉葵 (`mitsuba-aoi`) and 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`): the book's 37 right page, first row, first column faces the other way.
 - 一文字 (`ichimonji`)
-- 矢筈 (`yahazu`) and 丸に矢筈 (`maru-ni-yahazu`)
+- 丸に矢筈 (`maru-ni-yahazu`)
 - 丸に七曜 (`maru-ni-shichiyo`)
 - 二つ引両 (`futatsu-hikiryo`) and 三つ引両 (`mitsu-hikiryo`)
 - 丸に籠目 (`maru-ni-kagome`)
