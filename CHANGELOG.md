@@ -76,6 +76,8 @@ All notable changes to this project are written here. The format follows
 
 - **光琳蔦 (`korin-tsuta`).** The five lobes are open, as both books draw them, where ours were solid. 紋帳の図のとおり、五つの葉先の中を白く抜きました。
 
+- **六つ割り源氏車 (`mutsu-wari-genji-guruma`).** The joint between the tyre and the felloes is stepped, as both books draw it. 紋帳の図のとおり、外輪と輪木の継ぎ目を段にしました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。
