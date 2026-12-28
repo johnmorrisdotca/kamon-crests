@@ -11,12 +11,12 @@ const gardeniaArc = (from: V, to: V, radius: number, hint: V): Region[number] =>
 export const mitsuwariKuchinashiBuild = (c: Builder): void => {
   c.precision(3);
   const near: V = [0, 5];
-  const bend: V = [20, 49];
-  const tip: V = [0, 76];
-  const side = [gardeniaArc(near, bend, 55, [50, 10]), gardeniaArc(bend, tip, 39, [34, 75])];
+  const bend: V = [21, 48];
+  const tip: V = [0, 96];
+  const side = [gardeniaArc(near, bend, 60, [50, 10]), gardeniaArc(bend, tip, 75, [34, 75])];
   const aperture = [...side, ...reversedRun(side.map(mirrored))];
   const cuts = [60, 180, 300].map((turn) => aperture.map((piece) => rotated(piece, turn * DEG)));
-  for (const turn of [0, 120, 240]) cuts.push(disc([0, 97], 13).map((piece) => rotated(piece, turn * DEG)));
+  for (const turn of [0, 120, 240]) cuts.push(disc([0, 99], 17.3).map((piece) => rotated(piece, turn * DEG)));
   c.guideCircle(C0, 96);
   c.guideSpokes(6, 0, 96);
   c.fill("gardenia", toPath(carve([disc([0, 0], 96)], cuts), { k: 1 }));

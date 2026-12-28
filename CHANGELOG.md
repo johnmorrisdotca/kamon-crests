@@ -12,6 +12,8 @@ All notable changes to this project are written here. The format follows
 
 - **三つ環 (`mitsu-kan`).** The three bands now meet round the middle as the book draws them, and their ends curl the same way. 三つの帯を紋帳のとおり中央で接するようにし、両端の巻きも紋帳の形にしました。
 
+- **三つ割り梔子 (`mitsuwari-kuchinashi`).** The three diamonds now run out to the rim, as both books draw them, and the rim cuts take the book's size. 三つの菱を二冊の紋帳のとおり縁まで届かせ、縁の抜きも紋帳の大きさにしました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。
