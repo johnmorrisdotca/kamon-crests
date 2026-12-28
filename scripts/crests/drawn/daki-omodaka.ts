@@ -3,8 +3,8 @@
 //
 // The frame: the stem is the upright through (0, 0), x to the right, y up, in the page's own units. The left leaf is struck and
 // the right leaf is its mirror. Every compass width is a whole number. A white line is 2 wide.
-// The blossoms stand in for the print's, which are drawn by hand: each is a ring of equal circles about a middle one, and the bud
-// on top of the stem is three equal circles.
+// The blossoms stand in for the print's, which are drawn by hand: each small one is a ring of equal circles about a middle one, the
+// broad one across the stem is a union of circles, and the bud on top of the stem is three equal circles.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import { DEG, angleOf, arcTo, carve, circleCircle, disc, lineCircle, mirrored, nearest, onCircle, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
@@ -58,8 +58,18 @@ const SMALL: [number, V][] = [
   [50, [18, 60]],
   [28, [21, 40]],
 ];
-/** The large blossom on the right of the stem, which lies against it. */
-const LARGE: V = [18, 5];
+/** The right half of the one broad flower lying across the stem: its lobes, each a middle and a radius. */
+const BROAD: [V, number][] = [
+  [[13, 9], 10],
+  [[24, 4], 9],
+  [[15, -1], 9],
+  [[0, 3], 10],
+];
+/** The curved stroke inside each half of the flower: its middle and radius, between these two bearings. */
+const STROKE: Circle = { c: [13, 19], r: 16 };
+const STROKE_SPAN = [247, 293];
+/** The small half round that hangs below the flower on each side of the stem. */
+const BRACT: Circle = { c: [9, -12.5], r: 7 };
 /** The bud on top of the stem: three equal circles, two side by side and one above, not a ring. */
 const BUD_R = 6;
 const BUD: V[] = [
@@ -67,10 +77,20 @@ const BUD: V[] = [
   [5, 77],
   [0, 83],
 ];
+const above: Region = thickSeg([BRACT.c[0] - BRACT.r - 1, BRACT.c[1] + BRACT.r], [BRACT.c[0] + BRACT.r + 1, BRACT.c[1] + BRACT.r], 2 * BRACT.r);
+const broad = BROAD.map(([middle, radius]) => disc(middle, radius));
+/** The bract: the lower half of its round, a white line and more clear of the flower above it. */
+const bract = carve([disc(BRACT.c, BRACT.r)], [above]);
 const flowers = (): Region[] => {
-  const right: Region[] = [...SMALL.flatMap(([from, middle]): Region[] => [thickSeg([0, from], middle, GAP), ...blossom(middle, 4, 4, 4, 45)]), ...blossom(LARGE, 5, 7, 8, 90)];
+  const right: Region[] = [...SMALL.flatMap(([from, middle]): Region[] => [thickSeg([0, from], middle, GAP), ...blossom(middle, 4, 4, 4, 45)]), ...broad, ...bract];
 
   return [...right, ...right.map((region) => region.map(mirrored)), ...BUD.map((middle) => disc(middle, BUD_R))];
+};
+/** The strokes are struck white in the flower, the right one and its mirror. */
+const strokes = (): Region[] => {
+  const right = thickArc(STROKE.c, STROKE.r, GAP, STROKE_SPAN[0] * DEG, STROKE_SPAN[1] * DEG);
+
+  return [right, right.map(mirrored)];
 };
 
 /** Strikes the left leaf and opens its ribs, mirrors it, then strikes the stem with its leaf stalks and flowers. */
@@ -80,5 +100,5 @@ export const dakiOmodakaBuild = (c: Builder): void => {
   c.fill("sword-leaf", toPath(left, PLACING));
   c.fill("sword-leaf", toPath(left.map((region) => region.map(mirrored)), PLACING));
   const stalk = thickSeg(NOTCH, STALK_FOOT, STALK);
-  c.fill("sword-leaf", toPath(carve([thickSeg([0, -RIM.r], [0, STEM_TOP], STEM), stalk, stalk.map(mirrored), ...flowers()], []), PLACING));
+  c.fill("sword-leaf", toPath(carve([thickSeg([0, -RIM.r], [0, STEM_TOP], STEM), stalk, stalk.map(mirrored), ...flowers()], strokes()), PLACING));
 };
