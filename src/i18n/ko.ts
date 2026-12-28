@@ -1630,6 +1630,7 @@ export const CREST_NAMES: CrestNames = {
   "maru-ni-mutsume": "원 안의 여섯 눈",
   "kokonotsume": "아홉 눈",
   "tsunagi-kokonotsume": "이어진 아홉 눈",
+  "tsunagi-jusanme": "이어진 열세 눈",
   "juroku-me": "열여섯 눈",
   "maru-ni-sumitate-yotsume": "원 안에 모서리를 세운 네 눈",
   "maru-ni-mitsume": "원 안의 세 눈",

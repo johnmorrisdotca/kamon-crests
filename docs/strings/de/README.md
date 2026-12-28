@@ -166,7 +166,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Lozenge](hishi.md) | 菱 | 34 |
 | [Woven-ribbon pattern](fusen-ryo.md) | 浮線綾 | 1 |
 | [Manji](manji.md) | 卍 | 12 |
-| [Knot-eye](meyui.md) | 目結 | 27 |
+| [Knot-eye](meyui.md) | 目結 | 28 |
 | [Ring](wa.md) | 輪 | 17 |
 | [Linked rings](wachigai.md) | 輪違い | 15 |
 | [Character "well"](i-no-kanji.md) | 井 | 1 |

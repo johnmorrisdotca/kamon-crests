@@ -4237,11 +4237,11 @@ Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the 
 
 ## Three-part gardenia · 三つ割り梔子 (`mitsuwari-kuchinashi`)
 
-Three curved diamonds divide the roundel and three small cuts open at its rim.
+Three curved diamonds divide the roundel, each running from near the middle out to the rim. Between them three round bites open in the rim.
 
-丸の中を三つの曲がった菱で分け、縁の三か所を白く抜きます。
+丸の中を、中央の近くから縁まで届く三つの曲がった菱で分けます。その間の縁を三か所、丸く白く抜きます。
 
-Measured: The outer cuts and the inner diamonds use alternating spoke directions.
+Measured: The diamonds and the rim cuts use alternating spoke directions. On a rim of 96, each diamond runs from 5 out to the rim itself, its side corners 48 out and 21 from its axis; its inner sides are arcs of radius 60 and its outer sides of radius 75. Each rim cut is a circle of radius 17.3 centred 99 out. Drawn exact (rule 16): the print's three lean a few degrees.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, left page, second row, fourth column from the right: 三ッ割くちなし (左頁、二段目、右から四列目「三ッ割くちなし」); public domain (保護期間満了); read 2026-11-26.
 
@@ -11231,23 +11231,25 @@ Variant: No cell of its own in the 1892 crest book: the book has 九曜 (frame 1
 
 ## Nine luminaries in a square · 角九曜 (`kaku-kuyo`)
 
-Nine discs of one size in three rows of three. A circle of the spacing of the centres is struck about the middle, and the upright and level lines through its crossings with the two axes are ruled full length; a disc of radius 0.49 of the spacing is struck on each of the nine crossings, so a narrow white lies between neighbours. The outermost points of the four corner discs stand on the outer circle.
+Nine discs of one size in three rows of three. A circle of the spacing of the centres is struck about the middle, and the upright and level lines through its crossings with the two axes are ruled full length; a disc of radius 0.44 of the spacing is struck on each of the nine crossings, so a white lies between neighbours. The outermost points of the four corner discs stand on the outer circle.
 
-同じ大きさの円を、三段に三つずつ、九つ並べます。中央に、円の中心どうしの間隔を半径とする円を描き、その円と縦横の中心線との交点を通る縦と横の直線を端から端まで引きます。九つの交点にそれぞれ、半径が間隔の0.49の円を置き、となり合う円の間に細い白を残します。四隅の円のいちばん外の点は、外円の上に置きます。
+同じ大きさの円を、三段に三つずつ、九つ並べます。中央に、円の中心どうしの間隔を半径とする円を描き、その円と縦横の中心線との交点を通る縦と横の直線を端から端まで引きます。九つの交点にそれぞれ、半径が間隔の0.44の円を置き、となり合う円の間に白を残します。四隅の円のいちばん外の点は、外円の上に置きます。
 
-Measured: The Wikimedia Commons picture Japanese Crest kaku Kuyoh, as numbers in its own units: each disc 91.3 across the radius, the centres 186.8 apart (0.4888); the white between neighbours is 0.0075 of the crest's width.
+Measured: Read from its own cell, at the middle of the printed lines: nine round discs 40.2 across the radius, their centres 91.5 apart, so the radius is 0.44 of the spacing and the white between neighbours 0.12 of it.
 
-Variant: No cell of its own in the 1892 crest book: the book's nine-disc crests (frame 10, right page, third column) have round discs, and there are no square ones. It is a plain geometric construction of nine squares. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の九曜（10コマ、右頁、右から三列目）はどれも丸で、四角の九曜はありません。四角を九つ並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。)
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 10, left page, first row, fifth column from the right: 角九よう (左頁、一段目、右から五列目「角九よう」); public domain (保護期間満了); read 2026-12-28.
 
 17 guides, 9 shapes, 40 steps.
 
 ## Seven luminaries · 七曜 (`shichiyo`)
 
-A disc with six more round it, all of one size: the compass is stepped round the circle of 0.675 from the top to mark the six centres, and each disc is 0.325 across the radius, so each stands a narrow white from its neighbours and from the middle one.
+A disc with six more round it, all of one size: the compass is stepped round the circle of 0.703 from the top to mark the six centres, and each disc is 0.297 across the radius, so each stands clear of its neighbours and of the middle one.
 
-同じ大きさの円を七つ、一つを中央に、六つをそのまわりに置きます。半径0.675の円の上に、コンパスを同じ幅のまま12時から時計回りに進めて六つの中心を印します。円の半径はどれも0.325で、となりの円や中央の円との間に細い白を残します。
+同じ大きさの円を七つ、一つを中央に、六つをそのまわりに置きます。半径0.703の円の上に、コンパスを同じ幅のまま12時から時計回りに進めて六つの中心を印します。円の半径はどれも0.297で、となりの円や中央の円との間に白を残します。
 
-Variant: No cell of its own in the 1892 crest book: the book's seven-disc crests are other forms, such as いんよう七ッほし (frame 10, right page, fourth row, second column) and ともゑ七ッほし (frame 11, right page, fourth row, fourth column); there is no plain seven luminaries. It is a plain geometric construction of seven discs. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の七つの丸の紋は、「いんよう七ッほし」（10コマ、右頁、四段目、右から二列目）や「ともゑ七ッほし」（11コマ、右頁、四段目、右から四列目）のような別の形で、ふつうの七曜はありません。七つの丸を並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。)
+Measured: Read from its own cell, at the middle of the printed lines: seven discs 40.9 across the radius, the six outer centres 96.7 from the middle one on average (93 to 100 in the print). Drawn alike, at equal sixths of a turn (rule 16).
+
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 10, left page, second row, third column from the right: 七ッぼし (左頁、二段目、右から三列目「七ッぼし」); public domain (保護期間満了); read 2026-12-28.
 
 - Family use / 使用の記録 — Ishikawa (Seiwa Genji, Yorichika line) · Wada (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 198 / 石川（清和源氏頼親流）、和田（平氏良文流） — 沼田頼輔『日本紋章学』198コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/198))
 - Family use / 使用の記録 — Hoshino (Uda Genji) — Japanese Heraldry (1926), frame 198 / 星野（宇多源氏） — 『日本紋章学』（1926年）198コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/198))
@@ -14573,15 +14575,13 @@ Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake mon
 
 ## Sandbar tray · 州浜 (`suhama`)
 
-A round lobe above two round lobes side by side, as a sandbar is drawn. Three circles are struck: 66.3 about a point 29.6 above the centre, and 44.5 about the two points 48 either side of the centre and 18.6 below it; the top of the big lobe and the outsides of the lower lobes stand on the outer circle. The outline runs over the big lobe to where the lower circles cross it, round the outside of each lower lobe, and in along two ruled lines to a little roof over the narrow slit between them.
+A round lobe above two round lobes side by side, as a sandbar is drawn. Three circles are struck: 69.7 about a point 26.3 above the centre, and 43.9 about the two points 46.7 either side of the centre and 23.1 below it; the top of the big lobe and the outsides of the lower lobes stand on the outer circle. The outline runs over the big lobe to where the lower circles cross it, round the outside of each lower lobe, and in along two ruled lines to a little roof over the narrow slit between them.
 
-砂州（すなす）のように、上に丸いふくらみを一つ、その下に丸いふくらみを二つ並べます。円は三つ。中心の29.6上の点を中心にした半径66.3の円と、中心から左右に48、下に18.6の二点を中心にした半径44.5の円です。上のふくらみの頂と、下のふくらみの外側は外円の上に置きます。輪郭は、上のふくらみを回り、下の二つの円と交わる点から、それぞれの下のふくらみの外側を回って、二本の直線で、二つの間のせまいすき間の小さな屋根へ入ります。
+砂州（すなす）のように、上に丸いふくらみを一つ、その下に丸いふくらみを二つ並べます。円は三つ。中心の26.3上の点を中心にした半径69.7の円と、中心から左右に46.7、下に23.1の二点を中心にした半径43.9の円です。上のふくらみの頂と、下のふくらみの外側は外円の上に置きます。輪郭は、上のふくらみを回り、下の二つの円と交わる点から、それぞれの下のふくらみの外側を回って、二本の直線で、二つの間のせまいすき間の小さな屋根へ入ります。
 
-Measured: Measured from the book's cell 丸にすはま, in its pixels, at the outer edge of the printed outline, from the ring's centre (the ring's outer edge 152.1 from it): the upper lobe 85.0 across the radius about a point 27.5 above, the lower lobes 57.1 across the radius about points 61.6 either side and 34.5 below, so the slit between them is 9 wide, its roof's point 3 below. The print's lobes are a little uneven and a few pixels off the ring's middle line; they are drawn alike and centred. In the ring's units (outer radius 96) that is 53.7 about (0, 17.4), 36.0 about (±38.9, -21.7), a slit of 5.7. The plain crest is that tray without its ring, taken at 1.235 times that size and centred on the smallest circle that holds the three lobes, so the top of the upper lobe and the outsides of the lower lobes stand on the outer circle: 66.3 about (0, 29.6) and 44.5 about (±48, -18.6).
+Measured: Read from its own cell, at the middle of the printed lines: the upper lobe 106.9 across the radius; the lower lobes 65.6 and 69.2, about centres 71.7 either side of the middle and 75.8 below the upper one's; the roof over the slit 21.6 below that centre, its corners 19 out and 36 below. Drawn alike (rule 16) and centred on the smallest circle that holds the three lobes, 0.652 of a unit to a pixel.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, first row, third column: 丸にすはま, the same three lobes in a ring (measured without the ring, and drawn with compass and ruler) (左頁、一段目の三列目「丸にすはま」、輪の中の同じ三つの丸（輪をのぞいて寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
-
-Variant: No cell of its own in the 1892 crest book: the book prints the three-lobed sandbar tray only in a ring, 丸にすはま (frame 45, left page, first row, third column from the right), the package's maru-ni-suhama; its other sandbar trays are other forms. This is that cell's tray without the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の三つの丸の州浜は、輪に入った「丸にすはま」（45コマ、左頁、一段目、右から三列目。このパッケージの「丸に州浜」）だけで、ほかの州浜の図は別の形です。この紋は、その図の州浜を輪なしで描いたものです。)
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 45, right page, second row, first column from the right: 須濱 (右頁、二段目、右から一列目「須濱」); public domain (保護期間満了); read 2026-12-28.
 
 - Family use / 使用の記録 — Oda (the Oda clan's representative crest; the text says Shishido came out of Oda) — Japanese Heraldry (1926), frame 550 / 小田（小田氏の代表家紋。宍戸氏は小田氏から出たとある） — 『日本紋章学』（1926年）550コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/550))
 - Family use / 使用の記録 — Honda — Medieval Kantō banner register, weak, one recorded house, Japanese Heraldry (1926), frame 550 / 本田 — 『関東幕注文』に載る一戸、弱い根拠、『日本紋章学』（1926年）550コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/550))
@@ -14882,15 +14882,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Three corner-cut weaving beams · 角切り千切 (`kakugiri-chigiri`)
 
-Three rings with their corners cut off stand one above two, their facing corners nearly meeting. Each is the band between two corner-cut squares.
+Three rings with their corners cut off stand one above two, each the band between two corner-cut squares. A short bar joins each lower ring to the upper one at their facing corners, with a notch on either side of it.
 
-角を切った輪を三つ、一つを上に二つを下に置き、向かい合う角をほとんど合わせます。どれも角を切った二つの四角の間の帯です。
+角を切った輪を三つ、一つを上に二つを下に置きます。どれも角を切った二つの四角の間の帯です。下の輪はそれぞれ、向かい合う角で上の輪と短い棒でつなぎ、棒の両脇に切り込みを残します。
 
-Measured: The book's rings, in its pixels: each outside 113 across and 100 high, its flat top and foot 39 long and its upright sides 26; each inside 74 across and 66 high, its top 33 and its sides 25. The lower rings stand 81 to either side of the upper one and 73 below it, so the facing cut corners are 11 apart. The book draws a small notch where each pair of corners nearly meets; it is left out.
+Measured: The book's rings, in its pixels: each outside 113 across and 100 high, its flat top and foot 39 long and its upright sides 26; each inside 74 across and 66 high, its top 33 and its sides 25. The lower rings stand 81 to either side of the upper one and 73 below it, so the facing cut corners are 11 apart. A bar 16 wide joins each pair, leaving the book's small notch on each side of it. The 1891 book joins them the same way (its frame 12, left page, first row).
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, left page, second row, second column from the right: 角切ちぎり (左頁、二段目、右から二列目「角切ちぎり」); public domain (保護期間満了); read 2026-11-28.
 
-45 guides, 3 shapes, 54 steps.
+53 guides, 4 shapes, 64 steps.
 
 ## Temple gong plate · 打板 (`choban`)
 
@@ -16268,9 +16268,9 @@ The end of an arrow that takes the bowstring, as six ruled lines: two sides that
 
 弓の弦にかける矢の端を、六本の直線で描きます。左右の辺は上へ行くほど外へ開き、上には切れ込み、下にはとがった先を作ります。切れ込みの線と先の線は、外へ向かって同じ傾きで上がります。
 
-Measured: The Wikimedia Commons picture Japanese crest Maru ni Yahazu, in units of its ring's outer radius: the sides 29.65 out at the middle, leaning out 0.098 for each unit up; the foot of the notch 52.9 up and the point 78.4 down, their lines rising 0.48 outwards. No picture of the nock with no ring was found, so this is the ringed crest's nock with its ring left out; the 1892 crest book (frame 29) has the same form three in a ring and two crossed.
+Measured: Read from its own cell in the scan's pixels: the tips of the two prongs 181 apart and 282 above the point, the notch 53 deep, the sides closing to 129 at the foot and the point 33 below that. The two sides are drawn alike (rule 16). The print's right side runs on a little below the foot, and that overrun is left out.
 
-Variant: No cell of its own in the 1892 crest book: the book has only 違ひ矢筈 (frame 29, left page, third row, third column), two crossed nocks, and no single nock. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは、二つの矢筈を交差させた「違ひ矢筈」（29コマ、左頁、三段目、右から三列目）だけで、矢筈一つの図はありません。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。)
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 33, left page, second row, fourth column from the right: 矢はづ (左頁、二段目、右から四列目「矢はづ」); public domain (保護期間満了); read 2026-12-28.
 
 8 guides, 1 shapes, 13 steps.
 
@@ -17426,15 +17426,13 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Flat square · 平角 (`hira-kaku`)
 
-A square frame with its sides level and upright: the outer corners on the outer circle, the inner corners on a circle 26 inside it, the black between them. The two lines through the centre at 45 degrees meet the two circles in the eight corners, and the eight sides are ruled full length.
+A square frame with its sides level and upright: the outer corners on the outer circle, the inner corners on a circle 0.62 of its radius, the black between them. The two lines through the centre at 45 degrees meet the two circles in the eight corners, and the eight sides are ruled full length.
 
-辺を縦横にそろえた正方形の枠です。外側の角は外円の上、内側の角は外円より26内側の円の上に置き、その間を黒くします。中心を通る斜め45度の二本の直線が二つの円と交わる八つの点が角で、八つの辺は端から端まで引きます。
+辺を縦横にそろえた正方形の枠です。外側の角は外円の上、内側の角は半径が外円の0.62の円の上に置き、その間を黒くします。中心を通る斜め45度の二本の直線が二つの円と交わる八つの点が角で、八つの辺は端から端まで引きます。
 
-Measured: The すみたち角 of the 1892 crest book (frame 19, right page, row 1, column 3 from the right), as the package's sumitachi-kaku reads it in the frame's own pixels: the outer square 300 across its corners and the inner one 219, so the inner is 0.72 of the outer and the band 0.14 of the outer side. Nothing else is measured: the frame is turned an eighth of a turn, the outer corners on the outer circle and the inner corners on a circle 26 inside it.
+Measured: Read from its own cell, at the middle of the printed lines: the outer square 238.5 wide and 252 high, the inner one 146 and 158. Drawn square (rule 16), the inner side is 0.62 of the outer and the band 0.19 of it, much broader than the frame of すみたち角 that the package's sumitachi-kaku is drawn from.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, right page, row 1, third column from the right: すみたち角, set flat (measured, and drawn with compass and ruler) (右頁、一段目、右から三列目「すみたち角」を平らに置いたもの（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-21.
-
-Variant: No cell of its own in the 1892 crest book: the book prints the plain square frame only stood on its corner, すみたち角 (frame 19, right page, first row, third column from the right), the package's sumitachi-kaku. This is that cell's frame, the same size and the same band, set flat with its sides level and upright. (1892年の紋帳に、この紋そのものの図はありません。紋帳にあるただの四角い枠は、角を上下左右に向けた「すみたち角」（19コマ、右頁、一段目、右から三列目。このパッケージの「隅立ち角」）だけです。この紋は、その図の枠を、大きさも枠の太さもそのままに、辺を縦横にそろえて置いたものです。)
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 22, left page, first row, fifth column from the right: 平角 (左頁、一段目、右から五列目「平角」); public domain (保護期間満了); read 2026-12-28.
 
 12 guides, 1 shapes, 18 steps.
 
@@ -17750,15 +17748,15 @@ Variant: No cell of its own in the 1892 crest book: the book has no basket eye, 
 
 ## Three curled bands · 三つ環 (`mitsu-kan`)
 
-Three open compass bands stand one third of a turn apart. The opening in each band turns outwards from the middle of the crest. Its two ends widen into rounded curls.
+Three open compass bands stand one third of a turn apart and meet round a small space, only a printed line apart. The opening in each band turns outwards from the middle of the crest. Each end is a round curl as wide as the band, cut underneath by one more arc.
 
-コンパスで描いた開いた帯を、3分の1回転ずつ回して三つ置きます。どの帯も開いた方を外へ向け、両端を丸く太くして内へ巻きます。
+コンパスで描いた開いた帯を、3分の1回転ずつ回して三つ置きます。三つは小さなすき間を囲んで接し、間は紋帳の線一本の幅だけあけます。どの帯も開いた方を外へ向け、両端を帯の幅の丸い巻きにして、下側をもう一つの弧で切ります。
 
-Measured: Three curved bands sit around a small triangular space. The upper band spans about 165 pixels, and its broad rounded ends curl inward. The open ends face away from the centre. The drawing gives the three bands equal angles and keeps a narrow gap between them.
+Measured: Read from the upper band of its own cell, in the scan's pixels about the centre of its outer circle: the outer circle 90.5, the inner circle 65.5 with its centre 4.5 lower, so the band is 25 wide at the sides and 20 at the foot. Each end is a disc of radius 24.5 whose centre stands 5.7 degrees above level, touching the outer circle inside, and cut underneath by a circle of radius 37. The three bands stand about 107 from the middle with their open ends outwards, and meet: where their printed lines run together, a white one line wide (4 pixels) parts them. Drawn exact (rule 16): all three are the upper band turned by thirds.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, left page, row 2, first column from the right: 三ッくワん (measured, and drawn with compass and ruler) (左頁、二段目、右から一列目「三ッくワん」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-11 guides, 3 shapes, 22 steps.
+7 guides, 3 shapes, 17 steps.
 
 ## Three Kara bands · 三つ唐環 (`mitsu-kara-kan`)
 
@@ -19162,11 +19160,13 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Three bars in a circle · 丸に三つ引両 (`maru-ni-mitsu-hikiryo`)
 
-Three level bars across a ring about a tenth of the diameter thick, each bar a little thinner than the white between them.
+Three broad level bars fill a ring about a tenth of the diameter thick, parted by two narrow whites. The bars run into the ring at the sides, and the flat edges of the outer two leave a sliver of white under the ring.
 
-直径の約10分の1の太さの輪に、横棒を三本渡します。棒は、間の白より少し細くします。
+直径の約10分の1の太さの輪の中に、太い横棒を三本入れ、細い白で分けます。棒は左右で輪につながります。上の棒の上と下の棒の下は平らに切り、輪との間に細い白を残します。
 
-Variant: No cell of its own in the 1892 crest book: the book's ringed three bars are 丸ニ立三ッ引 (frame 43, left page, second row, third column), upright, and 丸ニ□三ッ引 (third row, third column), its bars clear of the ring: other forms. It is a plain geometric construction of three level bars, set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の輪に入った三つ引は、縦の「丸ニ立三ッ引」（43コマ、左頁、二段目、右から三列目）と、棒が輪から離れた「丸ニ□三ッ引」（三段目、右から三列目）で、どちらも別の形です。横の棒を三本並べた簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。)
+Measured: Read from its own cell in the scan's pixels, at the middle of the printed lines: the ring's inner line 138.5 out, the flat outer edges of the bars 123.5 above and below the middle, and two white seams 11 wide between three bars of 69, 82 and 74. The bars are drawn alike (rule 16), 75 high, in the package's medium ring (rule 6). They run into the ring at the sides, and a sliver of white is left above the top bar and below the bottom one.
+
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 42, left page, first row, fifth column from the right: 丸ニ三ッ引 (左頁、一段目、右から五列目「丸ニ三ッ引」); public domain (保護期間満了); read 2026-12-28.
 
 - Family use / 使用の記録 — Miura (Sagami Miura line. Also recorded at Narusawa) — Narusawa village history, pp. 476–478 / 三浦（相模の三浦氏の流れ。鳴沢村にも記録がある） — 鳴沢村誌 476〜478ページ ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18))
 
@@ -19186,13 +19186,13 @@ Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake mon
 
 ## Two upright bars in a circle · 丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`)
 
-Two upright bars across a ring about a tenth of the diameter thick, each bar as wide as the white between them.
+Two upright bars across a ring about a tenth of the diameter thick, each bar as wide as the white between them. The bars run into the ring at the top and the bottom.
 
-直径の約10分の1の太さの輪に、縦棒を二本渡します。棒の幅は、二本の間の白と同じです。
+直径の約10分の1の太さの輪に、縦棒を二本渡します。棒の幅は二本の間の白と同じです。棒は上と下で輪につながります。
 
-Measured: The Wikimedia Commons picture Maru ni tate futatsu hikiryo, read along the level line through the centre as parts of the ring's diameter: ring 0.084, each bar 0.167 wide with the same of white between, the bars' centres 0.167 either side of the middle.
+Measured: Read from its own cell in the scan's pixels: the ring's inner line 124.5 out, the sides of the bars 100 and 36 left of the middle and 31 and 100 right of it. The two bars are drawn alike (rule 16), 66.5 across with 67 of white between them, in the package's medium ring (rule 6). They run into the ring at the top and bottom and stand clear of its sides.
 
-Variant: No cell of its own in the 1892 crest book: the book's upright bars in a ring are three, 丸ニ立三ッ引 (frame 43, left page, second row, third column), and there are no two upright bars in a ring. It is a plain geometric construction of two upright bars, set in the package's medium ring (rule 6). Its proportions were measured from present-day pictures (NOTICE.md), not from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の輪に入った縦の棒は三本の「丸ニ立三ッ引」（43コマ、左頁、二段目、右から三列目）で、縦の棒二本を輪に入れた図はありません。縦の棒を二本並べた簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。)
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 43, right page, second row, second column from the right: 丸ニ立二ッ引 (右頁、二段目、右から二列目「丸ニ立二ッ引」); public domain (保護期間満了); read 2026-12-28.
 
 6 guides, 3 shapes, 16 steps.
 
@@ -19389,11 +19389,9 @@ The single lozenge laid out inside a ring about a tenth of the diameter thick, i
 
 直径の約10分の1の太さの輪の内側に、左右の角が輪に触れないよう細い白を残して、一つ菱を割り付けます。
 
-Measured: The lozenge is the book's 菱 (frame 43, left page, first row, first column from the right), 330 pixels across and 252 high at the outer edge of its outline, so 0.76; the book prints no ringed one, so the ring is the package's medium ring and the white between ring and lozenge the package's.
+Measured: Read from its own cell: the lozenge 243 across and 187.5 high at the middle of its printed lines, so 0.77 as high as it is wide. The book's ring is thinner than the package's and its lozenge reaches 0.90 of the ring's inner circle; the drawing keeps the package's medium ring and white (rule 6).
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, the lozenge only, left page, first row, first column counted from the right: ひし (measured, and drawn with compass and ruler) (菱の形だけ。左頁、一段目、右から一列目「ひし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
-
-Variant: No cell of its own in the 1892 crest book: the book prints no single lozenge in a ring. Its lozenge is measured from the book's ひし (frame 43, left page, first row, first column), set in the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。輪に入った菱一つの図はありません。菱は、紋帳の「ひし」（43コマ、左頁、一段目、右から一列目）から測ったもので、このパッケージの中輪（ルール6）に入れています。)
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 42, left page, second row, second column from the right: 丸ニひし (左頁、二段目、右から二列目「丸ニひし」); public domain (保護期間満了); read 2026-12-28.
 
 10 guides, 2 shapes, 20 steps.
 
@@ -20059,6 +20057,18 @@ Measured: The cell spans about 286 by 270 pixels. Adjacent centres are about 95 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, right page, row 3, third column from the right: つなぎ九ッ目 (measured, and drawn with compass and ruler) (右頁、三段目、右から三列目「つなぎ九ッ目」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
 35 guides, 9 shapes, 56 steps.
+
+## Linked thirteen eyes · 繋ぎ十三目 (`tsunagi-jusanme`)
+
+Thirteen squares stood on their corners, in rows of three, two, three, two and three. Neighbours share their sides, parted by one narrow white line. The eight furthest tips lie on the layout circle, and every square has a small square opening.
+
+角を上下左右に向けた正方形を十三、上から三つ、二つ、三つ、二つ、三つと並べます。隣り合う正方形は辺を共にし、その境を細い白い線で分けます。いちばん外側の八つの角は外円の上に置き、一つずつ小さな四角い目を白く抜きます。
+
+Measured: Read from its own cell: thirteen squares stood on their corners, in rows of three, two, three, two and three, sharing their sides. The whole is about 280 across and 295 high in the scan's pixels, each square about 47 from its centre to a corner and each opening about 12. The cell is labelled つなぎ九ッ目 (linked nine eyes) but draws thirteen squares, so the crest is named by what it shows. Drawn square (rule 16): the furthest corners on the outer circle, a white 2.5 wide where two squares share a side, and openings 7 units from centre to corner.
+
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 24, right page, second row, third column from the right: つなぎ九ッ目 (右頁、二段目、右から三列目「つなぎ九ッ目」); public domain (保護期間満了); read 2026-12-28.
+
+51 guides, 13 shapes, 80 steps.
 
 ## Sixteen eyes · 十六目 (`juroku-me`)
 

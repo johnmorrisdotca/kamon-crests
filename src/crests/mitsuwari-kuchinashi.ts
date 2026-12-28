@@ -2,7 +2,7 @@
 
 /**
  * The crest 三つ割り梔子 (Three-part gardenia), `mitsuwari-kuchinashi`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 1 shapes, 729 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 1 shapes, 725 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M196 100a96 96 0 0 0-83.135-95.134 13 13 0 0 1-12.865 11.134 13 13 0 0 1-12.865-11.134 96 96 0 0 0-75.956 131.559 13 13 0 0 1 16.075 5.575 13 13 0 0 1-3.21 16.709 96 96 0 0 0 151.912 0 13 13 0 0 1-3.21-16.709 13 13 0 0 1 16.075-5.575 96 96 0 0 0 7.179-36.425zm-128.435-41.821a55 55 0 0 0 28.105 39.321 55 55 0 0 0-48.105-4.679 39 39 0 0 0-13.383-30.821 39 39 0 0 0 33.383-3.821zm12.435 90.821a55 55 0 0 0 20-44 55 55 0 0 0 20 44 39 39 0 0 0-20 27 39 39 0 0 0-20-27zm72.435-56.179a55 55 0 0 0-48.105 4.679 55 55 0 0 0 28.105-39.321 39 39 0 0 0 33.383 3.821 39 39 0 0 0-13.383 30.821z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M196 100a96 96 0 0 0-12.862-48 75 75 0 0 0-31.069 42.187 60 60 0 0 0-47.739 3.313 60 60 0 0 0 26.739-39.687 75 75 0 0 0 52.069-5.813 96 96 0 0 0-66.424-46.534 17.3 17.3 0 0 1-33.428 0 96 96 0 0 0-66.424 46.534 96 96 0 0 0-7.088 80.793 17.3 17.3 0 0 1 16.714 28.948 96 96 0 0 0 73.512 34.259 96 96 0 0 0 73.512-34.259 17.3 17.3 0 0 1 16.714-28.948 96 96 0 0 0 5.774-32.793zm-127.069-42.187a60 60 0 0 0 26.739 39.687 60 60 0 0 0-47.739-3.313 75 75 0 0 0-31.069-42.187 75 75 0 0 0 52.069 5.813zm10.069 90.187a60 60 0 0 0 21-43 60 60 0 0 0 21 43 75 75 0 0 0-21 48 75 75 0 0 0-21-48z\"/></svg>";
 
 export default svg;
 export { svg };

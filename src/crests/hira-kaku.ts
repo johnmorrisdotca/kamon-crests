@@ -2,7 +2,7 @@
 
 /**
  * The crest 平角 (Flat square), `hira-kaku`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 1 shapes, 229 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 1 shapes, 238 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M167.88 32.12v135.76h-135.76v-135.76zm-18.38 18.38v99h-99v-99z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M167.88 32.12v135.76h-135.76v-135.76zm-25.81 25.81v84.14h-84.14v-84.14z\"/></svg>";
 
 export default svg;
 export { svg };

@@ -1630,6 +1630,7 @@ export const CREST_NAMES: CrestNames = {
   "maru-ni-mutsume": "Sechs Knotenaugen im Kreis",
   "kokonotsume": "Neun Knotenaugen",
   "tsunagi-kokonotsume": "Neun verbundene Knotenaugen",
+  "tsunagi-jusanme": "Dreizehn verbundene Knotenaugen",
   "juroku-me": "Sechzehn Knotenaugen",
   "maru-ni-sumitate-yotsume": "Vier Knotenaugen über Eck im Kreis",
   "maru-ni-mitsume": "Drei Knotenaugen im Kreis",

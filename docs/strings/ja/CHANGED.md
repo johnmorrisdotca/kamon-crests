@@ -1,26 +1,27 @@
 # String changes (ja)
 
-New and changed rows since `v1.31.0`.
+New and changed rows since `v1.31.1`.
 [Review index](README.md).
 
 | Where | 日本語 | English |
 | --- | --- | --- |
-| demo `api_skip` | 本文へ移動 | Skip to the content |
-| demo `api_docs` | Kamon Crests のドキュメント | Kamon Crests documentation |
-| demo `api_title` | Kamon Crests APIの全エクスポート | Kamon Crests API: every export |
-| demo `api_description` | 各エントリーポイントのエクスポートを一覧にし、個別のページにリンクしています。以前のリファレンスのアドレスも使えます。 | Every export of every entry point, each with its own page. This page keeps the addresses the old one-page reference had. |
-| demo `api_crests` | 全{n}点の家紋に、IDを名前にしたモジュールが一つずつあります。SVG文字列をデフォルトと svg の両方でエクスポートします。同じSVGを /svg/<id>.svg から取得できます。作図手順を表示するときは /steps/<id> を読み込みます。 | One module for each of the {n} crests, named by its id. Each exports the crest’s SVG string as its default export and as svg. The same SVG is a file at /svg/<id>.svg. Load /steps/<id> to draw the crest step by step. |
-| demo `example_steps` | 作図の手順を一つずつ見る | how it is constructed, step by step |
-| demo `example_ring` | 輪の中に同じ図柄が三つある家紋を探す | ringed crests with three of something |
-| demo `example_motif` | 桐を使った家紋をすべて探す | every crest with paulownia |
-| demo `example_load` | 必要なときに読み込む | loaded when asked |
-| demo `example_module` | 家紋ごとに独立したモジュール | one crest, one module |
-| demo `searchFrame` | 家紋の検索 | Search the crests |
-| demo `searchDescription` | 名前、読み、部品、一族、紋帳のページから家紋を探します。 | Find a crest by its name, reading, parts, clan or book page. |
-| demo `buildFrame` | 家紋の組み立て | Build a crest |
-| demo `buildDescription` | 枠と図柄を組み合わせて、家紋が描かれていく様子を見られます。 | Put a frame and a motif together and watch the crest draw itself. |
-| demo `coverageFrame` | 収録状況 | Drawn and still to draw |
-| demo `coverageDescription` | 紋帳に載る家紋のうち、描いたものとこれから描くものを示します。 | The crests the crest books list, with the ones drawn and the ones still to draw. |
-| demo `foot` | 家紋を部品から探し、作図の過程を一手ずつ見られます。 | Find a crest by its parts and watch it draw itself step by step. |
-| demo `credits` | 家紋の図は、1892年と1891年の紋帳をもとに、このパッケージのために描いたものです（MIT）。 | Crest drawings made for this package (MIT), from crest books of 1892 and 1891. |
-| demo `browse_views` | 家紋一覧の表示 | Catalogue views |
+| `mitsuwari-kuchinashi` construction | 丸の中を、中央の近くから縁まで届く三つの曲がった菱で分けます。その間の縁を三か所、丸く白く抜きます。 | Three curved diamonds divide the roundel, each running from near the middle out to the rim. Between them three round bites open in the rim. |
+| `kaku-kuyo` construction | 同じ大きさの円を、三段に三つずつ、九つ並べます。中央に、円の中心どうしの間隔を半径とする円を描き、その円と縦横の中心線との交点を通る縦と横の直線を端から端まで引きます。九つの交点にそれぞれ、半径が間隔の0.44の円を置き、となり合う円の間に白を残します。四隅の円のいちばん外の点は、外円の上に置きます。 | Nine discs of one size in three rows of three. A circle of the spacing of the centres is struck about the middle, and the upright and level lines through its crossings with the two axes are ruled full length; a disc of radius 0.44 of the spacing is struck on each of the nine crossings, so a white lies between neighbours. The outermost points of the four corner discs stand on the outer circle. |
+| `kaku-kuyo` source, place | 左頁、一段目、右から五列目「角九よう」 | left page, first row, fifth column from the right: 角九よう |
+| `shichiyo` construction | 同じ大きさの円を七つ、一つを中央に、六つをそのまわりに置きます。半径0.703の円の上に、コンパスを同じ幅のまま12時から時計回りに進めて六つの中心を印します。円の半径はどれも0.297で、となりの円や中央の円との間に白を残します。 | A disc with six more round it, all of one size: the compass is stepped round the circle of 0.703 from the top to mark the six centres, and each disc is 0.297 across the radius, so each stands clear of its neighbours and of the middle one. |
+| `shichiyo` source, place | 左頁、二段目、右から三列目「七ッぼし」 | left page, second row, third column from the right: 七ッぼし |
+| `suhama` construction | 砂州（すなす）のように、上に丸いふくらみを一つ、その下に丸いふくらみを二つ並べます。円は三つ。中心の26.3上の点を中心にした半径69.7の円と、中心から左右に46.7、下に23.1の二点を中心にした半径43.9の円です。上のふくらみの頂と、下のふくらみの外側は外円の上に置きます。輪郭は、上のふくらみを回り、下の二つの円と交わる点から、それぞれの下のふくらみの外側を回って、二本の直線で、二つの間のせまいすき間の小さな屋根へ入ります。 | A round lobe above two round lobes side by side, as a sandbar is drawn. Three circles are struck: 69.7 about a point 26.3 above the centre, and 43.9 about the two points 46.7 either side of the centre and 23.1 below it; the top of the big lobe and the outsides of the lower lobes stand on the outer circle. The outline runs over the big lobe to where the lower circles cross it, round the outside of each lower lobe, and in along two ruled lines to a little roof over the narrow slit between them. |
+| `suhama` source, place | 右頁、二段目、右から一列目「須濱」 | right page, second row, first column from the right: 須濱 |
+| `kakugiri-chigiri` construction | 角を切った輪を三つ、一つを上に二つを下に置きます。どれも角を切った二つの四角の間の帯です。下の輪はそれぞれ、向かい合う角で上の輪と短い棒でつなぎ、棒の両脇に切り込みを残します。 | Three rings with their corners cut off stand one above two, each the band between two corner-cut squares. A short bar joins each lower ring to the upper one at their facing corners, with a notch on either side of it. |
+| `yahazu` source, place | 左頁、二段目、右から四列目「矢はづ」 | left page, second row, fourth column from the right: 矢はづ |
+| `hira-kaku` construction | 辺を縦横にそろえた正方形の枠です。外側の角は外円の上、内側の角は半径が外円の0.62の円の上に置き、その間を黒くします。中心を通る斜め45度の二本の直線が二つの円と交わる八つの点が角で、八つの辺は端から端まで引きます。 | A square frame with its sides level and upright: the outer corners on the outer circle, the inner corners on a circle 0.62 of its radius, the black between them. The two lines through the centre at 45 degrees meet the two circles in the eight corners, and the eight sides are ruled full length. |
+| `hira-kaku` source, place | 左頁、一段目、右から五列目「平角」 | left page, first row, fifth column from the right: 平角 |
+| `mitsu-kan` construction | コンパスで描いた開いた帯を、3分の1回転ずつ回して三つ置きます。三つは小さなすき間を囲んで接し、間は紋帳の線一本の幅だけあけます。どの帯も開いた方を外へ向け、両端を帯の幅の丸い巻きにして、下側をもう一つの弧で切ります。 | Three open compass bands stand one third of a turn apart and meet round a small space, only a printed line apart. The opening in each band turns outwards from the middle of the crest. Each end is a round curl as wide as the band, cut underneath by one more arc. |
+| `maru-ni-mitsu-hikiryo` construction | 直径の約10分の1の太さの輪の中に、太い横棒を三本入れ、細い白で分けます。棒は左右で輪につながります。上の棒の上と下の棒の下は平らに切り、輪との間に細い白を残します。 | Three broad level bars fill a ring about a tenth of the diameter thick, parted by two narrow whites. The bars run into the ring at the sides, and the flat edges of the outer two leave a sliver of white under the ring. |
+| `maru-ni-mitsu-hikiryo` source, place | 左頁、一段目、右から五列目「丸ニ三ッ引」 | left page, first row, fifth column from the right: 丸ニ三ッ引 |
+| `maru-ni-tate-futatsu-hikiryo` construction | 直径の約10分の1の太さの輪に、縦棒を二本渡します。棒の幅は二本の間の白と同じです。棒は上と下で輪につながります。 | Two upright bars across a ring about a tenth of the diameter thick, each bar as wide as the white between them. The bars run into the ring at the top and the bottom. |
+| `maru-ni-tate-futatsu-hikiryo` source, place | 右頁、二段目、右から二列目「丸ニ立二ッ引」 | right page, second row, second column from the right: 丸ニ立二ッ引 |
+| `maru-ni-hitotsu-bishi` source, place | 左頁、二段目、右から二列目「丸ニひし」 | left page, second row, second column from the right: 丸ニひし |
+| `tsunagi-jusanme` name | 繋ぎ十三目 (つなぎじゅうさんめ) | Linked thirteen eyes |
+| `tsunagi-jusanme` construction | 角を上下左右に向けた正方形を十三、上から三つ、二つ、三つ、二つ、三つと並べます。隣り合う正方形は辺を共にし、その境を細い白い線で分けます。いちばん外側の八つの角は外円の上に置き、一つずつ小さな四角い目を白く抜きます。 | Thirteen squares stood on their corners, in rows of three, two, three, two and three. Neighbours share their sides, parted by one narrow white line. The eight furthest tips lie on the layout circle, and every square has a small square opening. |
+| `tsunagi-jusanme` source, place | 右頁、二段目、右から三列目「つなぎ九ッ目」 | right page, second row, third column from the right: つなぎ九ッ目 |

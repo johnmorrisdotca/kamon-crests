@@ -41,9 +41,9 @@ Take a crest from the <a href="https://github.com/johnmorrisdotca/kamon-crests/i
 <br><em lang="ja">スマートフォンで表示した日本語の家紋一覧です。</em>
 </p>
 
-Kamon Crests is the crest set a site can add when it wants a family crest as a real vector, not a clip-art picture: <!-- count:catalogue -->1672 crests<!-- /count -->, every one drawn for this package: the geometric ones from the construction (割付, *wari-tsuke*) that their shape is set out by, with the circles struck with a compass and the lines ruled, and the leaves and flowers vectorised from public-domain Meiji crest books and made exactly symmetric, at proportions and line weights that are the same from one crest to the next. Each crest is a module of its own, so a page carries only the crests it imports.
+Kamon Crests is the crest set a site can add when it wants a family crest as a real vector, not a clip-art picture: <!-- count:catalogue -->1673 crests<!-- /count -->, every one drawn for this package: the geometric ones from the construction (割付, *wari-tsuke*) that their shape is set out by, with the circles struck with a compass and the lines ruled, and the leaves and flowers vectorised from public-domain Meiji crest books and made exactly symmetric, at proportions and line weights that are the same from one crest to the next. Each crest is a module of its own, so a page carries only the crests it imports.
 
-Kamon Crests なら、サイトに家紋をクリップアートではなくベクター画像として載せられます。収録する<!-- count:catalogue-ja -->家紋1672点<!-- /count -->は、すべてこのパッケージのために描いたものです。幾何学的な紋は、その形を決める割付（わりつけ）に沿って、コンパスで円を描き、定規で線を引きます。葉や花の紋は、著作権の切れた明治の紋帳からベクター化し、正確な対称に整えています。比率と線の太さは、家紋どうしでそろえています。家紋ごとにモジュールが分かれているので、ページはインポートした家紋だけを読み込みます。
+Kamon Crests なら、サイトに家紋をクリップアートではなくベクター画像として載せられます。収録する<!-- count:catalogue-ja -->家紋1673点<!-- /count -->は、すべてこのパッケージのために描いたものです。幾何学的な紋は、その形を決める割付（わりつけ）に沿って、コンパスで円を描き、定規で線を引きます。葉や花の紋は、著作権の切れた明治の紋帳からベクター化し、正確な対称に整えています。比率と線の太さは、家紋どうしでそろえています。家紋ごとにモジュールが分かれているので、ページはインポートした家紋だけを読み込みます。
 
 ## The best of it / 特長
 
@@ -146,8 +146,8 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
 
 ## Features / 機能
 
-- <!-- count:catalogue -->1672 crests<!-- /count -->: clan crests (Tokugawa, Takeda, Sanada, Oda, Shimazu, Hojo, Mori, Ashikaga and others), the paulownia and chrysanthemum, and the plants, animals, objects and plain shapes the crests are made of.
-  <br><!-- count:catalogue-ja -->家紋1672点<!-- /count -->を収録しています。徳川家、武田家、真田家、織田家、島津家、北条家、毛利家、足利家などの家紋、桐や菊の紋のほか、植物・動物・器物・単純な図形を図柄にした紋があります。
+- <!-- count:catalogue -->1673 crests<!-- /count -->: clan crests (Tokugawa, Takeda, Sanada, Oda, Shimazu, Hojo, Mori, Ashikaga and others), the paulownia and chrysanthemum, and the plants, animals, objects and plain shapes the crests are made of.
+  <br><!-- count:catalogue-ja -->家紋1673点<!-- /count -->を収録しています。徳川家、武田家、真田家、織田家、島津家、北条家、毛利家、足利家などの家紋、桐や菊の紋のほか、植物・動物・器物・単純な図形を図柄にした紋があります。
 - A vocabulary of parts, in English and Japanese with readings, and every crest described by it. Each part's name is also given in Chinese (Simplified and Traditional), German, French, Spanish and Korean.
   <br>部品の用語を日本語と英語でそろえ、読みも添えています。すべての家紋をこの用語で説明しています。部品名は、中国語（簡体字と繁体字）、ドイツ語、フランス語、スペイン語、韓国語でも表示できます。
 - A construction animation for every crest but the few still being redrawn, which are shown finished. It is plain SVG and CSS.
@@ -169,12 +169,12 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
 
 | What / 項目 | How many / 件数 |
 | --- | --- |
-| Crests<br>家紋 | 1672 |
+| Crests<br>家紋 | 1673 |
 | Crests in a ring<br>輪の付いた家紋 | 380 |
 | Crests of a plant<br>植物紋 | 745 |
 | Crests of an animal<br>動物紋 | 149 |
 | Crests of a made thing<br>器物紋 | 554 |
-| Crests of a plain shape<br>図形紋 | 278 |
+| Crests of a plain shape<br>図形紋 | 279 |
 | Motifs in the vocabulary<br>用語集の図柄 | 191 |
 | Crests with a present-day user, with its source<br>現在の使用者を出典付きで記録した家紋 | 3 |
 
@@ -333,8 +333,8 @@ The package guide explains [crest colour, background, and ring weights](./docs/g
 
 ## Limits / 制限
 
-- The catalogue is <!-- count:catalogue -->1672 crests<!-- /count -->, not the thousands that exist. Each is a well-known design; more are added by release.
-  <br>数千ある家紋のうち、ここで収録しているのは<!-- count:catalogue-ja -->家紋1672点<!-- /count -->です。どれもよく知られている図案で、リリースのたびに増えていきます。
+- The catalogue is <!-- count:catalogue -->1673 crests<!-- /count -->, not the thousands that exist. Each is a well-known design; more are added by release.
+  <br>数千ある家紋のうち、ここで収録しているのは<!-- count:catalogue-ja -->家紋1673点<!-- /count -->です。どれもよく知られている図案で、リリースのたびに増えていきます。
 - The drawings follow each design's usual construction and are this package's own: another maker's drawing of the same crest will differ in small things. That is how crests have always been: a crest is a design, and each maker draws it afresh.
   <br>このパッケージの図は、家紋ごとの一般的な作図に沿って独自に描いています。同じ家紋でも作者が違えば細部は少し違います。家紋はもともと図案で、作者ごとに描き起こすものです。
 - The families listed are the houses generally recorded as bearing a crest; many crests were borne by many houses.

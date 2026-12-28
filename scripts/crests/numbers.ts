@@ -1674,4 +1674,5 @@ export const NUMBERS: Record<string, number> = {
   "chukage-bishi": 1671,
   "futatsu-kasane-bishi": 1672,
   "itowa-ni-sangai-bishi": 1673,
+  "tsunagi-jusanme": 1674,
 };
