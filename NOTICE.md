@@ -1349,6 +1349,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 丸に三つ引両 (`maru-ni-mitsu-hikiryo`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), left page, first row, fifth column from the right (丸ニ三ッ引). Read 2026-12-28. / 2026年12月28日に42コマ左頁、一段目、右から五列目「丸ニ三ッ引」を確認しました。
 - 丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`) was measured from [frame 43](https://dl.ndl.go.jp/pid/780551/1/43), right page, second row, second column from the right (丸ニ立二ッ引). Read 2026-12-28. / 2026年12月28日に43コマ右頁、二段目、右から二列目「丸ニ立二ッ引」を確認しました。
 - 丸に一つ菱 (`maru-ni-hitotsu-bishi`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), left page, second row, second column from the right (丸ニひし). Read 2026-12-28. / 2026年12月28日に42コマ左頁、二段目、右から二列目「丸ニひし」を確認しました。
+- 角九曜 (`kaku-kuyo`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), left page, first row, fifth column from the right (角九よう). Read 2026-12-28. / 2026年12月28日に10コマ左頁、一段目、右から五列目「角九よう」を確認しました。
 
 ## Names, readings and houses
 
@@ -1726,7 +1727,7 @@ The shapes of these crests were measured, as numbers only, from present-day pict
 - 丸に籠目 (`maru-ni-kagome`)
 - 丸に井筒 (`maru-ni-izutsu`)
 - 千鳥 (`chidori`): the book has the plover only with waves (frame 23, left page, first row, second column from the right: 浪に千鳥) and no plover alone. Its drawing re-strikes, step by step, the compass construction shown in a modern crest-drawing manual; it is more than numbers read from a picture. It will be rebuilt from a public-domain source when one with a plain plover is found.
-- 丸に九曜 (`maru-ni-kuyo`) and 角九曜 (`kaku-kuyo`): the book's 10 right page, first row, third column is plain, eight round discs about one.
+- 丸に九曜 (`maru-ni-kuyo`): the book's 10 right page, first row, third column is plain, eight round discs about one.
 - 丸に三つ盛り亀甲に花菱 (`maru-ni-mitsumori-kikko-ni-hanabishi`): the book's 41 right page, first row, second column is the form without a ring, and the book has no ringed cell. Its drawing still uses the old bands (35, 25, 23 and 21), read as numbers only from the Wikimedia Commons pictures Japanese Crest mitumori Kikkou ni Hanabishi (CC BY-SA 3.0) and Japanese Crest Maru ni mitumori Kikkou ni Hanabishi (CC BY-SA 4.0), not the bands since measured from the book for 三つ盛り亀甲に花菱. Its ring is now the package's medium ring.
 
 ## Third-party development tools

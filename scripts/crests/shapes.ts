@@ -144,17 +144,14 @@ export const maruNiHiraYotsume = defineCrest({
 });
 
 /**
- * The nine discs in a square 角九曜: three rows of three, each disc 0.4888 of the spacing of the centres, so a narrow white lies
+ * The nine discs in a square 角九曜: three rows of three, each disc 0.44 of the spacing of the centres, so a white lies
  * between neighbours. The six lines through the centres are ruled full length, upright and level, a circle of the spacing marks
  * where they stand, and a disc is struck on each crossing. The outermost points of the corner discs stand on the layout circle.
  */
 export const kakuKuyo = defineCrest({
   id: "kaku-kuyo",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book's nine-disc crests (frame 10, right page, third column) have round discs, and there are no square ones. It is a plain geometric construction of nine squares. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の九曜（10コマ、右頁、右から三列目）はどれも丸で、四角の九曜はありません。四角を九つ並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
-  },
-  measured: "The Wikimedia Commons picture Japanese Crest kaku Kuyoh, as numbers in its own units: each disc 91.3 across the radius, the centres 186.8 apart (0.4888); the white between neighbours is 0.0075 of the crest's width.",
+  measured: "Read from its own cell, at the middle of the printed lines: nine round discs 40.2 across the radius, their centres 91.5 apart, so the radius is 0.44 of the spacing and the white between neighbours 0.12 of it.",
+  source: { ...MEIJI_MONCHO, frame: 10, place: { en: "left page, first row, fifth column from the right: 角九よう", ja: "左頁、一段目、右から五列目「角九よう」" }, read: "2026-12-28", measured: true },
   name: { en: "Nine luminaries in a square", ja: "角九曜" },
   reading: "かくくよう",
   romaji: "kaku kuyō",
@@ -163,14 +160,13 @@ export const kakuKuyo = defineCrest({
   families: [],
   aliases: ["nine discs", "square kuyo", "nine stars in a square", "kaku kuyou"],
   construction: {
-    en: "Nine discs of one size in three rows of three. A circle of the spacing of the centres is struck about the middle, and the upright and level lines through its crossings with the two axes are ruled full length; a disc of radius 0.49 of the spacing is struck on each of the nine crossings, so a narrow white lies between neighbours. The outermost points of the four corner discs stand on the outer circle.",
-    ja: "同じ大きさの円を、三段に三つずつ、九つ並べます。中央に、円の中心どうしの間隔を半径とする円を描き、その円と縦横の中心線との交点を通る縦と横の直線を端から端まで引きます。九つの交点にそれぞれ、半径が間隔の0.49の円を置き、となり合う円の間に細い白を残します。四隅の円のいちばん外の点は、外円の上に置きます。",
+    en: "Nine discs of one size in three rows of three. A circle of the spacing of the centres is struck about the middle, and the upright and level lines through its crossings with the two axes are ruled full length; a disc of radius 0.44 of the spacing is struck on each of the nine crossings, so a white lies between neighbours. The outermost points of the four corner discs stand on the outer circle.",
+    ja: "同じ大きさの円を、三段に三つずつ、九つ並べます。中央に、円の中心どうしの間隔を半径とする円を描き、その円と縦横の中心線との交点を通る縦と横の直線を端から端まで引きます。九つの交点にそれぞれ、半径が間隔の0.44の円を置き、となり合う円の間に白を残します。四隅の円のいちばん外の点は、外円の上に置きます。",
   },
   build(c) {
-    // Measured as numbers from a public picture of the crest (Wikimedia Commons, Japanese Crest kaku Kuyoh): each disc 91.3 across the radius, the centres 186.8 apart: 0.4888 of the spacing.
     const placing: Placing = { k: R / 100 };
-    const d = 100 / (Math.SQRT2 + 0.4888);
-    const r = 0.4888 * d;
+    const d = 100 / (Math.SQRT2 + 0.44);
+    const r = 0.44 * d;
     c.guideCircle(C0, R);
     c.guideCircle(C0, d * placing.k);
     for (const side of [-1, 1]) {
