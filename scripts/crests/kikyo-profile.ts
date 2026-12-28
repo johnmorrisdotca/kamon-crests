@@ -21,10 +21,10 @@ export const maruNiHitotsuGyoyo = defineCrest({
   families: [],
   aliases: ["丸ニ一ツきやうよう"],
   construction: {
-    en: "A single harness leaf stands inside a ring. Pointed rear lobes rise around a short curl. The two front parts fan from a chalice-shaped base, which curves down to a short foot.",
-    ja: "輪の中に、杏葉を一つ立てます。短い巻きのまわりに、先のとがった奥の部分が立ちます。手前の二つの部分は杯のような形から広がり、下には短い曲がった足を置きます。",
+    en: "A single harness leaf stands inside a ring. Two front parts rise from a foot that turns to the left, with the flower's stamens between them. Behind them are five pointed parts, two on the left and three on the right, and at the top a curl on a stalk.",
+    ja: "輪の中に、杏葉を一つ立てます。左へ曲がった足から手前の二枚が広がり、その間に雄しべを置きます。奥には先のとがった部分が左に二つ、右に三つ重なり、いちばん上に、茎の先の巻きがあります。",
   },
-  measured: "The ring spans approximately 306 pixels. Its two ruled boundaries are about 20 pixels apart where they meet the horizontal centre line, or about 0.065 of the span. The package ring is 16.8 on a span of 192. The leaf extends about 177 pixels across, and from 44 to 301 vertically. Its swept foot and broad front cup are retained. The fan of dark lines becomes seven short ruled white rays.",
+  measured: "Frame 41 of the 1892 book, read from the middle of the cell's ring. Each printed line is an arc through three points of it: the outline as the edge of the ink, the lines inside it as white of the thread weight. The six stamens beside the middle line are ruled. The package's ring and white (rule 6) hold the leaf, which reaches 75.5 from the centre, so its foot clears the ring where the cell's foot touches it.",
   source: {
     ...SHINSEN_MONCHO,
     frame: 41,
