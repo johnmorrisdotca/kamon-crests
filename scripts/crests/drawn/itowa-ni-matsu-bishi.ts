@@ -1,8 +1,7 @@
 // 糸わ松ひし, frame 34 of the 1891 book. Each pine has half of each opening at its foot.
-import type { Builder } from "../../construct/builder.ts";
+import { RING_GAP, type Builder } from "../../construct/builder.ts";
 import { bowedArc, carve, disc, mirrored, reversedRun, thickArc, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
-import { R } from "../../construct/geo.ts";
 import { smoothRun } from "../../construct/smooth-run.ts";
 import type { Mark } from "../../construct/smooth-run.ts";
 import { clockwiseOutline } from "../library/layers.ts";
@@ -60,7 +59,9 @@ function foot(): Region[] {
 
 export function itowaNiMatsuBishiBuild(c: Builder): void {
   c.precision(3);
-  c.ring("ring-thread", R, 10);
+  const reach = c.ring("ring-thread") - RING_GAP;
+  // The outermost point lies on the curve of the end lobe, beyond its two marked ends.
+  const k = reach / 84.806;
   const pine = [...crown(), ...foot()].map(clockwiseOutline);
-  for (const turn of [0, 180]) c.fill("pine", toPath(pine, { k: 1, turn }), "evenodd");
+  for (const turn of [0, 180]) c.fill("pine", toPath(pine, { k, turn }), "evenodd");
 }

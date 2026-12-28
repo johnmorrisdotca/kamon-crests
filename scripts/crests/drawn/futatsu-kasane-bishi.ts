@@ -1,6 +1,7 @@
 // 二ツ重ねひし, frame 42 of the 1891 book. The upper lozenge covers the top of the lower one.
 import type { Builder } from "../../construct/builder.ts";
 import { carve, onPage, seg, toPath } from "../../construct/compass.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import type { V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
@@ -25,6 +26,6 @@ export function futatsuKasaneBishiBuild(c: Builder): void {
     c.guideCircle(centre, height);
     c.guideLine(onPage([-run, y], placing), onPage([run, y], placing));
   }
-  c.fill("diamond", toPath(carve([lozenge(-offset)], [lozenge(offset, paper)]), placing));
+  c.fill("diamond", toPath(carve([lozenge(-offset)], [lozenge(offset, paper)]).map(clockwiseOutline), placing));
   c.fill("diamond", toPath([lozenge(offset)], placing));
 }

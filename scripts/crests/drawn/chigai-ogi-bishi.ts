@@ -1,5 +1,6 @@
 // ちかい扇びし, frame 37 of the 1891 book. The diagonal guard lies over both level guards.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { carve, moved, rotated, seg, toPath, vadd, vmul, vsub } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
@@ -36,5 +37,5 @@ export function chigaiOgiBishiBuild(c: Builder): void {
   const face = carve([sheet, ...ribs], [cover, cover.map((p) => rotated(p, Math.PI)), rib(level, end, guard + 2 * paper, true)]);
   const straight = carve([bars[0]], [cover, cover.map((p) => rotated(p, Math.PI))]);
   const fan = [...face, ...straight, bars[1]];
-  for (const turn of [0, 180]) c.fill("fan", toPath(fan, { k: 1, turn }), "evenodd");
+  for (const turn of [0, 180]) c.fill("fan", toPath(fan.map(clockwiseOutline), { k: 1, turn }), "evenodd");
 }

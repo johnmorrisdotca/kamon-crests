@@ -503,6 +503,7 @@ export function tagsForCrest(def: CrestDef, family: string): TagId[] {
  */
 const KIND_OF: Record<string, VariantKind> = {
   "itowa-ni-mitsu-wari-hanabishi": "form",
+  "itowa-ni-sangai-bishi": "form",
   "maru-ni-heishi": "arrangement",
   "maru-ni-mitsu-ho": "arrangement",
   "maru-ni-itsutsu-kaku-ishi": "arrangement",
@@ -704,7 +705,6 @@ const TWIN_OF: Record<string, string> = {
   "maru-ni-chigai-ya": "chigai-ya",
   "maru-ni-hitotsu-matsu": "hitotsu-matsu",
   "maru-ni-hitotsu-bishi": "hitotsu-bishi",
-  "itowa-ni-sangai-bishi": "sangai-bishi",
   "maru-ni-mitsuba-aoi": "mitsuba-aoi",
   "maru-ni-izutsu": "izutsu",
   "itowa-ni-hanabishi": "hanabishi",

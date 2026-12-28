@@ -5,7 +5,7 @@ import type { V } from "../../construct/compass.ts";
 import { R } from "../../construct/geo.ts";
 
 export function itowaNiSangaiBishiBuild(c: Builder): void {
-  const reach = c.ring("ring-thread", R, 9) - RING_GAP;
+  const reach = c.ring("ring-thread") - RING_GAP;
   const placing = { k: reach / Math.hypot(65, 18) };
   const line = (a: V, b: V) => c.guideLine(onPage(a, placing), onPage(b, placing));
   const radius = R / placing.k;
