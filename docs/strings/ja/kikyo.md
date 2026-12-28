@@ -48,6 +48,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `musubi-kikyo` name | 結び桔梗 (むすびききょう) | Knotted balloon flower |
 | `musubi-kikyo` construction | 先のとがった帯を五本、中心のまわりに並べます。それぞれ次の帯の上を通り、花の中心に向かって巻きます。巻いた先と帯の間に白いすき間を残します。 | Five pointed bands turn around the centre. Each band passes over the next and rolls in towards the heart, with white left between the two ends of its curl. |
 | `musubi-kikyo` source, place | 右頁、四段目、右から三列目「むすびききやう」 | right page, fourth row, third column from the right: むすびききやう |
+| `ota-kikyo` name | 太田桔梗 (おおたききょう) | Ōta bellflower |
+| `ota-kikyo` construction | 中輪の中で、小さな丸い中心から先のとがった細い花びらを五枚広げます。花びらは互いに離れ、それぞれに中心から短い白いしべを一本伸ばします。 | Five narrow pointed petals spread from a small round centre inside a medium ring. A short white stamen runs along each petal from the centre. The five petals stand apart. |
+| `ota-kikyo` source, place | 右頁、一段目、右から四列目「太田きゝやう」 | right page, first row, fourth column from the right: 太田きゝやう |
 | `tsuru-kikyo` name | 蔓桔梗 (つるききょう) | Vine balloon flower |
 | `tsuru-kikyo` construction | 白いしべを入れた曲線の花びら五枚で、丸い中心を囲みます。となり合う花びらの間には細い蔓を通し、その先を二つに分けて円弧で巻きます。花びらと蔓は白いすき間で分けます。 | Five curved petals with a white ray in each surround a round heart. A narrow stem between each pair of petals forks at the rim into two compass curls. White gaps separate the vines from the petals. |
 | `tsuru-kikyo` source, place | 左頁、四段目、右から二列目「蔓桔梗」 | left page, fourth row, second column from the right: 蔓桔梗 |
@@ -73,9 +76,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-kikyo` construction | 直径の約10分の1の太さの輪の中に桔梗を収めます。 | The bellflower inside a ring about a tenth of the diameter thick. |
 | `maru-ni-kikyo` variant source | 1892年の紋帳に、この紋そのものの図はありません。40コマと41コマには、正面から見た桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。桔梗はこのパッケージの「桔梗」と同じ形で、紋帳でいちばん近い図は「土岐ききやう」（40コマ、右頁、一段目、右から四列目）です。このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: frames 40 and 41 have no bellflower in a ring seen from the front: 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. Its bellflower is the package's 桔梗 kikyo, whose nearest cell is 土岐ききやう (frame 40, right page, first row, fourth column), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. |
 | `maru-ni-kikyo` family | 土岐 (とき) | Toki |
-| `ota-kikyo` name | 太田桔梗 (おおたききょう) | Ōta bellflower |
-| `ota-kikyo` construction | 中輪の中で、小さな丸い中心から先のとがった細い花びらを五枚広げます。花びらは互いに離れ、それぞれに中心から短い白いしべを一本伸ばします。 | Five narrow pointed petals spread from a small round centre inside a medium ring. A short white stamen runs along each petal from the centre. The five petals stand apart. |
-| `ota-kikyo` source, place | 右頁、一段目、右から四列目「太田きゝやう」 | right page, first row, fourth column from the right: 太田きゝやう |
 | `maru-ni-yae-kikyo` name | 丸に八重桔梗 (まるにやえききょう) | Double balloon flower in a circle |
 | `maru-ni-yae-kikyo` construction | 八重桔梗を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The double balloon flower scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-yae-kikyo` source, place | 右頁、二段目、右から四列目「八重ききやう」 | right page, second row, fourth column from the right: 八重ききやう |

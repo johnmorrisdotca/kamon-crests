@@ -9,13 +9,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `katabami` name | Oxalis | 片喰 (かたばみ) | Wood sorrel |
 | `chukage-katabami` name | Oxalis en sombra media | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
 | `futokage-katabami` name | Oxalis en sombra ancha | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
+| `inome-katabami` name | Oxalis con ojos de corazón | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
 | `kasane-ken-katabami` name | Oxalis con espadas y doble contorno | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `mitsu-wari-katabami` name | Tres hojas de oxalis divididas | 三つ割り片喰 (みつわりかたばみ) | Three split wood-sorrel leaves |
 | `rokkaku-kumichigai-katabami` name | Oxalis entrelazado en un hexágono | 六角組み違い片喰 (ろっかくくみちがいかたばみ) | Hexagonal interlocked wood sorrel |
 | `tsuru-katabami` name | Oxalis con zarcillos | 蔓片喰 (つるかたばみ) | Vine wood sorrel |
 | `tsuru-katabami` description | Tres pares de lóbulos enroscados se unen en punta. Quedan espacios abiertos entre los extremos curvados. | 先の巻いた葉を三組、外のとがった所でつなぎます。巻きの間は白くあけます。 | Three pairs of curled lobes meet at pointed joints. The spaces between the curled ends stay open. |
 | `yotsu-katabami` name | Oxalis de cuatro hojas | 四つ片喰 (よつかたばみ) | Four-leaf wood sorrel |
-| `inome-katabami` name | Oxalis con ojos de corazón | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
 | `maru-ni-katabami` name | Oxalis en un círculo | 丸に片喰 (まるにかたばみ) | Wood sorrel in a circle |
 | `kikko-ni-katabami` name | Oxalis en un hexágono | 亀甲に片喰 (きっこうにかたばみ) | Wood sorrel in a hexagon |
 | `futowa-ni-tsuru-katabami` name | Oxalis con zarcillos en un aro grueso | 太輪に蔓片喰 (ふとわにつるかたばみ) | Vine wood sorrel in a thick ring |

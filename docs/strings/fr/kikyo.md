@@ -15,6 +15,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-kikyo-gumi` name | Cinq pétales de platycodon imbriqués | 五つ桔梗組み (いつつききょうぐみ) | Five interlocking bellflower petals |
 | `kotoji-kikyo` name | Platycodon à chevalet de koto | 琴柱桔梗 (ことじききょう) | Koto-bridge bellflower |
 | `musubi-kikyo` name | Platycodon noué | 結び桔梗 (むすびききょう) | Knotted balloon flower |
+| `ota-kikyo` name | Platycodon d’Ōta | 太田桔梗 (おおたききょう) | Ōta bellflower |
 | `tsuru-kikyo` name | Platycodon à vrilles | 蔓桔梗 (つるききょう) | Vine balloon flower |
 | `yase-kikyo` name | Platycodon mince | 痩せ桔梗 (やせききょう) | Thin balloon flower |
 | `kikyo-no-hana-zuru` name | Grue en fleurs de platycodon | 桔梗の花鶴 (ききょうのはなづる) | Balloon-flower blossom crane |
@@ -22,7 +23,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-kikyo` name | Platycodon fleuri | 花桔梗 (はなききょう) | Flower balloon flower |
 | `yae-kikyo` name | Platycodon double | 八重桔梗 (やえききょう) | Double balloon flower |
 | `maru-ni-kikyo` name | Platycodon dans un cercle | 丸に桔梗 (まるにききょう) | Bellflower in a circle |
-| `ota-kikyo` name | Platycodon d’Ōta | 太田桔梗 (おおたききょう) | Ōta bellflower |
 | `maru-ni-yae-kikyo` name | Platycodon double dans un cercle | 丸に八重桔梗 (まるにやえききょう) | Double balloon flower in a circle |
 | `kikyo-bishi` name | Losange de platycodon | 桔梗菱 (ききょうびし) | Balloon flower lozenge |
 | `ken-kikyo` name | Platycodon à épée | 剣桔梗 (けんききょう) | Sword balloon flower |

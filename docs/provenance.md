@@ -2463,6 +2463,18 @@ Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake mon
 
 33 guides, 1 shapes, 41 steps.
 
+## Heart-eye wood sorrel · 猪の目片喰 (`inome-katabami`)
+
+Three heart-shaped leaves almost meet along their sides inside a ring. A white drop runs from the round centre into each leaf, widening to a rounded end.
+
+輪の中で三枚のハート形の葉が脇を寄せ合います。丸い芯から各葉に白いしずくを伸ばし、先を幅広く丸めます。
+
+Measured: The printed ring has radii about 152 and 133 pixels. The leaves touch its inner line in places. The standard ring and gap give a reach of 75.7 units. The lobes and tangents are those of 片ばミ (1892, frame 15). The three cuts reach about 74 pixels from the heart and are 16 to 20 wide. They share a round end 12 units across at a reach of 49 on the leaf grid. The higher centre is centred and the leaves turn by 120 degrees.
+
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 17, right page, second row, fifth column from the right: いの目片ばミ (右頁、二段目、右から五列目「いの目片ばミ」); public domain (保護期間満了); read 2026-12-26.
+
+12 guides, 5 shapes, 28 steps.
+
 ## Layered sword wood sorrel · 重ね剣片喰 (`kasane-ken-katabami`)
 
 A broad border runs around three heart-shaped leaves and three swords. Each leaf has a dark pointed sepal. The round centre, the leaves and the blades are white.
@@ -2524,18 +2536,6 @@ Measured: The four leaves are set at quarter turns, with the two lobes of each e
 Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 17, left page, first row, third column from the right: 四ツかたばミ (左頁、一段目、右から三列目「四ツかたばミ」); public domain (保護期間満了); read 2026-12-26.
 
 13 guides, 5 shapes, 25 steps.
-
-## Heart-eye wood sorrel · 猪の目片喰 (`inome-katabami`)
-
-Three heart-shaped leaves almost meet along their sides inside a ring. A white drop runs from the round centre into each leaf, widening to a rounded end.
-
-輪の中で三枚のハート形の葉が脇を寄せ合います。丸い芯から各葉に白いしずくを伸ばし、先を幅広く丸めます。
-
-Measured: The printed ring has radii about 152 and 133 pixels. The leaves touch its inner line in places. The standard ring and gap give a reach of 75.7 units. The lobes and tangents are those of 片ばミ (1892, frame 15). The three cuts reach about 74 pixels from the heart and are 16 to 20 wide. They share a round end 12 units across at a reach of 49 on the leaf grid. The higher centre is centred and the leaves turn by 120 degrees.
-
-Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 17, right page, second row, fifth column from the right: いの目片ばミ (右頁、二段目、右から五列目「いの目片ばミ」); public domain (保護期間満了); read 2026-12-26.
-
-12 guides, 5 shapes, 28 steps.
 
 ## Wood sorrel in a circle · 丸に片喰 (`maru-ni-katabami`)
 
@@ -3019,6 +3019,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 9 guides, 5 shapes, 20 steps.
 
+## Ōta bellflower · 太田桔梗 (`ota-kikyo`)
+
+Five narrow pointed petals spread from a small round centre inside a medium ring. A short white stamen runs along each petal from the centre. The five petals stand apart.
+
+中輪の中で、小さな丸い中心から先のとがった細い花びらを五枚広げます。花びらは互いに離れ、それぞれに中心から短い白いしべを一本伸ばします。
+
+Measured: The ring measures about 326 pixels across, its band about 24. With 96 to the rim the petal tips reach 77 to 82, the middle disc has radius 10 and the five stamens reach 32 to 37. The five petals are matched at 72 degrees apart, each bounded by two arcs of radius 45. The solid petals carry a narrow white cut each. The standard medium ring is slightly wider and leaves 3.5 of white to the tips.
+
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 40, right page, first row, fourth column from the right: 太田きゝやう (右頁、一段目、右から四列目「太田きゝやう」); public domain (保護期間満了); read 2026-12-26.
+
+15 guides, 7 shapes, 43 steps.
+
 ## Vine balloon flower · 蔓桔梗 (`tsuru-kikyo`)
 
 Five curved petals with a white ray in each surround a round heart. A narrow stem between each pair of petals forks at the rim into two compass curls. White gaps separate the vines from the petals.
@@ -3104,18 +3116,6 @@ The bellflower inside a ring about a tenth of the diameter thick.
 Variant: No cell of its own in the 1892 crest book: frames 40 and 41 have no bellflower in a ring seen from the front: 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. Its bellflower is the package's 桔梗 kikyo, whose nearest cell is 土岐ききやう (frame 40, right page, first row, fourth column), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。40コマと41コマには、正面から見た桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。桔梗はこのパッケージの「桔梗」と同じ形で、紋帳でいちばん近い図は「土岐ききやう」（40コマ、右頁、一段目、右から四列目）です。このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。)
 
 20 guides, 7 shapes, 54 steps.
-
-## Ōta bellflower · 太田桔梗 (`ota-kikyo`)
-
-Five narrow pointed petals spread from a small round centre inside a medium ring. A short white stamen runs along each petal from the centre. The five petals stand apart.
-
-中輪の中で、小さな丸い中心から先のとがった細い花びらを五枚広げます。花びらは互いに離れ、それぞれに中心から短い白いしべを一本伸ばします。
-
-Measured: The ring measures about 326 pixels across, its band about 24. With 96 to the rim the petal tips reach 77 to 82, the middle disc has radius 10 and the five stamens reach 32 to 37. The five petals are matched at 72 degrees apart, each bounded by two arcs of radius 45. The solid petals carry a narrow white cut each. The standard medium ring is slightly wider and leaves 3.5 of white to the tips.
-
-Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 40, right page, first row, fourth column from the right: 太田きゝやう (右頁、一段目、右から四列目「太田きゝやう」); public domain (保護期間満了); read 2026-12-26.
-
-15 guides, 7 shapes, 43 steps.
 
 ## Double balloon flower in a circle · 丸に八重桔梗 (`maru-ni-yae-kikyo`)
 
@@ -13257,18 +13257,6 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 10 guides, 2 shapes, 23 steps.
 
-## Split metal rings in a circle · 丸に割り金輪 (`maru-ni-wari-kanawa`)
-
-Two half rings stand back to back inside a ring of the same width and cross above and below the middle. The right one is on top at the upper crossing and the left one at the lower, with a white line where one passes over the other. Both stop just short of the ring.
-
-輪の中に、輪と同じ太さの半分の輪を二つ、背中合わせに置き、中心の上と下で交わらせます。上の交わりでは右の輪が、下の交わりでは左の輪が上になり、重なるところに白い線を入れます。どちらも、外の輪の少し手前で止めます。
-
-Measured: In units of 1.6 print pixels the ring is 91.5 to its outer line and 14 wide, a little oval in print. Each half ring is 14.6 wide on a circle of 88; in the middle the two stand back to back with one line between them, and they cross 43 above and 47 below it. Ours has both halves alike, as wide as the ring, 15 of the 96. At the top the right half lies over the left one, at the bottom the left over the right, as printed.
-
-Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 18, left page, first row, third column from the right: 丸ニわり金わ (左頁、一段目、右から三列目「丸ニわり金わ」); public domain (保護期間満了); read 2026-12-26.
-
-7 guides, 3 shapes, 24 steps.
-
 ## Crossed metal rings in a thin ring · 糸輪に違い金輪 (`itowa-ni-chigai-kanawa`)
 
 Strike two equal bands on a horizontal axis inside the thread ring. The right band passes over at the upper crossing and under at the lower crossing.
@@ -13280,6 +13268,18 @@ Measured: Across the cell's centre line the outer circle measures about 302 pixe
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, first row, second column from the right: 糸ワニちがひ金輪 (measured, and drawn with compass and ruler) (左頁、一段目、右から二列目「糸ワニちがひ金輪」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
 12 guides, 3 shapes, 29 steps.
+
+## Split metal rings in a circle · 丸に割り金輪 (`maru-ni-wari-kanawa`)
+
+Two half rings stand back to back inside a ring of the same width and cross above and below the middle. The right one is on top at the upper crossing and the left one at the lower, with a white line where one passes over the other. Both stop just short of the ring.
+
+輪の中に、輪と同じ太さの半分の輪を二つ、背中合わせに置き、中心の上と下で交わらせます。上の交わりでは右の輪が、下の交わりでは左の輪が上になり、重なるところに白い線を入れます。どちらも、外の輪の少し手前で止めます。
+
+Measured: In units of 1.6 print pixels the ring is 91.5 to its outer line and 14 wide, a little oval in print. Each half ring is 14.6 wide on a circle of 88; in the middle the two stand back to back with one line between them, and they cross 43 above and 47 below it. Ours has both halves alike, as wide as the ring, 15 of the 96. At the top the right half lies over the left one, at the bottom the left over the right, as printed.
+
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 18, left page, first row, third column from the right: 丸ニわり金わ (左頁、一段目、右から三列目「丸ニわり金わ」); public domain (保護期間満了); read 2026-12-26.
+
+7 guides, 3 shapes, 24 steps.
 
 ## Fire bell · 半鐘 (`hansho`)
 
@@ -16250,6 +16250,18 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 85 guides, 2 shapes, 121 steps.
 
+## Outlined arrow nock in a thick ring · 太輪に陰矢筈 (`futowa-ni-kage-yahazu`)
+
+One upright arrow nock in a thick ring. A smaller opening follows the notch at the top and the point at the foot.
+
+太い輪の中に矢筈を一つ立てます。上の切れ込みと下のとがった先に沿って、内側を一回り小さく白く抜きます。
+
+Measured: Frame 33, about 1.6 print pixels to the unit. The thick ring is 32 wide at radius 96. The nock is 72 across at the tips, 52 at the lower corners. Its two sides are averaged and reflected. The print touches the rim at the prongs and foot. The package's 3.5 units of white separate them here. The dot in the opening is a centre mark.
+
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 33, left page, first row, fourth column from the right: 太わかけ矢はづ (左頁、一段目、右から四列目「太わかけ矢はづ」); public domain (保護期間満了); read 2026-12-26.
+
+14 guides, 2 shapes, 22 steps.
+
 ## Arrow nock · 矢筈 (`yahazu`)
 
 The end of an arrow that takes the bowstring, as six ruled lines: two sides that lean out towards the top, a notch cut into the top and a point at the foot, the notch's lines and the point's rising outwards at one slope.
@@ -16357,18 +16369,6 @@ Measured: The Wikimedia Commons picture Japanese crest Maru ni Yahazu, in units 
 Variant: No cell of its own in the 1892 crest book: the book has only 違ひ矢筈 (frame 29, left page, third row, third column), two crossed nocks, and no nock in a ring. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは、二つの矢筈を交差させた「違ひ矢筈」（29コマ、左頁、三段目、右から三列目）だけで、輪に入った矢筈の図はありません。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。)
 
 10 guides, 2 shapes, 19 steps.
-
-## Outlined arrow nock in a thick ring · 太輪に陰矢筈 (`futowa-ni-kage-yahazu`)
-
-One upright arrow nock in a thick ring. A smaller opening follows the notch at the top and the point at the foot.
-
-太い輪の中に矢筈を一つ立てます。上の切れ込みと下のとがった先に沿って、内側を一回り小さく白く抜きます。
-
-Measured: Frame 33, about 1.6 print pixels to the unit. The thick ring is 32 wide at radius 96. The nock is 72 across at the tips, 52 at the lower corners. Its two sides are averaged and reflected. The print touches the rim at the prongs and foot. The package's 3.5 units of white separate them here. The dot in the opening is a centre mark.
-
-Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 33, left page, first row, fourth column from the right: 太わかけ矢はづ (左頁、一段目、右から四列目「太わかけ矢はづ」); public domain (保護期間満了); read 2026-12-26.
-
-14 guides, 2 shapes, 22 steps.
 
 ## One arrow in a circle · 丸に一本矢 (`maru-ni-ippon-ya`)
 
@@ -19071,6 +19071,18 @@ Variant: No cell of its own in the 1892 crest book: the book's two bars are in a
 
 7 guides, 2 shapes, 14 steps.
 
+## Two bars projecting through a ring · 丸に出二つ引 (`maru-ni-de-futatsu-hiki`)
+
+Two equal bars run through a ring. Their four square ends project beyond the curved sides, with a white band between the bars.
+
+同じ幅の横棒を二本、輪を通して渡します。四つの端は角を立てて輪の左右に突き出し、棒の間に白い帯を残します。
+
+Measured: The print spans about 312 pixels across the bars. At full width 171 the two ring radii are 77 and 62. The bars run from about 16 to 44 above and below the middle. Both bars have square ends at 85.3 from the centre, in place of the 2-degree slope and the slight difference in length in print. The ring is crossed by the bars and takes its width from the cell.
+
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 43, right page, second row, third column from the right: 丸ニ出二ツ引 (右頁、二段目、右から三列目「丸ニ出二ツ引」); public domain (保護期間満了); read 2026-12-26.
+
+9 guides, 3 shapes, 20 steps.
+
 ## One bar in a circle · 丸に一つ引両 (`maru-ni-hitotsu-hikiryo`)
 
 One level bar across the middle of a ring about an eighth of the diameter thick, the bar twice as thick as the ring. The bar runs into the ring, so the two are one black piece.
@@ -19099,18 +19111,6 @@ Variant: No cell of its own in the 1892 crest book: the book's three bars are in
 - Family use / 使用の記録 — Iwamoto (Seiwa Genji) · Miyata — Japanese Heraldry (1926), frame 673 / 岩本（清和源氏）、宮田 — 『日本紋章学』（1926年）673コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/673))
 
 9 guides, 3 shapes, 18 steps.
-
-## Two bars projecting through a ring · 丸に出二つ引 (`maru-ni-de-futatsu-hiki`)
-
-Two equal bars run through a ring. Their four square ends project beyond the curved sides, with a white band between the bars.
-
-同じ幅の横棒を二本、輪を通して渡します。四つの端は角を立てて輪の左右に突き出し、棒の間に白い帯を残します。
-
-Measured: The print spans about 312 pixels across the bars. At full width 171 the two ring radii are 77 and 62. The bars run from about 16 to 44 above and below the middle. Both bars have square ends at 85.3 from the centre, in place of the 2-degree slope and the slight difference in length in print. The ring is crossed by the bars and takes its width from the cell.
-
-Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 43, right page, second row, third column from the right: 丸ニ出二ツ引 (右頁、二段目、右から三列目「丸ニ出二ツ引」); public domain (保護期間満了); read 2026-12-26.
-
-9 guides, 3 shapes, 20 steps.
 
 ## Two bars in a circle · 丸に二つ引両 (`ni-hikiryo`)
 
@@ -19703,6 +19703,8 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Four slender arms bend to the left around a small centre. The figure stands on a corner in a medium ring, with its left and right tips farther out than the other two.
 
 細い腕が四本、中央から伸びて左に曲がります。中輪の中で隅を立て、左右の先を上下の先より外まで伸ばします。
+
+Note: The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. (卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。)
 
 Measured: The four narrow arms bend left. Their outer corners stand about 85 units from the centre on the sides and 72 above and below, at an outer radius of 96. The drawing sets the arms at equal quarter turns, then scales the upright and level spans in the ratio 85 to 100. The angles and gaps are even. The print has a thin ring with the side tips almost touching. The standard medium ring leaves 3.5 at the widest points.
 

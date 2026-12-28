@@ -9,13 +9,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `katabami` name | 酢漿草 | 片喰 (かたばみ) | Wood sorrel |
 | `chukage-katabami` name | 中陰酢漿草 | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
 | `futokage-katabami` name | 粗陰酢漿草 | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
+| `inome-katabami` name | 豬目酢漿草 | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
 | `kasane-ken-katabami` name | 雙線劍酢漿草 | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `mitsu-wari-katabami` name | 三等分的酢漿草 | 三つ割り片喰 (みつわりかたばみ) | Three split wood-sorrel leaves |
 | `rokkaku-kumichigai-katabami` name | 六角交錯酢漿草 | 六角組み違い片喰 (ろっかくくみちがいかたばみ) | Hexagonal interlocked wood sorrel |
 | `tsuru-katabami` name | 帶蔓的酢漿草 | 蔓片喰 (つるかたばみ) | Vine wood sorrel |
 | `tsuru-katabami` description | 三對捲曲葉瓣在尖角處相接，捲梢之間留空。 | 先の巻いた葉を三組、外のとがった所でつなぎます。巻きの間は白くあけます。 | Three pairs of curled lobes meet at pointed joints. The spaces between the curled ends stay open. |
 | `yotsu-katabami` name | 四葉酢漿草 | 四つ片喰 (よつかたばみ) | Four-leaf wood sorrel |
-| `inome-katabami` name | 豬目酢漿草 | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
 | `maru-ni-katabami` name | 圓框內的酢漿草 | 丸に片喰 (まるにかたばみ) | Wood sorrel in a circle |
 | `kikko-ni-katabami` name | 六邊形內的酢漿草 | 亀甲に片喰 (きっこうにかたばみ) | Wood sorrel in a hexagon |
 | `futowa-ni-tsuru-katabami` name | 粗圈內帶蔓的酢漿草 | 太輪に蔓片喰 (ふとわにつるかたばみ) | Vine wood sorrel in a thick ring |

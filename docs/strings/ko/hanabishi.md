@@ -33,7 +33,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kikko-ni-hanabishi` name | 귀갑 안의 꽃마름모 | 亀甲に花菱 (きっこうにはなびし) | Flower lozenge in a hexagon |
 | `maru-ni-shiho-hanabishi` name | 원 안의 사방 꽃마름모 | 丸に四方花菱 (まるにしほうはなびし) | Four-way flower lozenge in a circle |
 | `maru-ni-oni-hanabishi` name | 원 안의 거친 꽃마름모 | 丸に鬼花菱 (まるにおにはなびし) | Demon flower lozenge in a circle |
-| `karahana-bishi-mukai-bana` name | 당화 마름모 (마주 보는 꽃) | 唐花菱（向かい花） (からはなびし（むかいばな）) | Chinese flower lozenge (facing flowers) |
+| `karahana-bishi-mukai-bana` name | 당화 마름모 (마주 보는 꽃) | 唐花菱（向かい花） (からはなびしむかいばな) | Chinese flower lozenge (facing flowers) |
 | `wari-hanabishi` name | 나눈 꽃마름모 | 割り花菱 (わりはなびし) | Split flower lozenge |
 | `itowa-ni-mitsumori-kikko-ni-hanabishi` name | 실 고리 안에 귀갑 셋을 모은 꽃마름모 | 糸輪に三つ盛り亀甲に花菱 (いとわにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a thread ring |
 | `maru-ni-mitsumori-kikko-ni-hanabishi` name | 원 안에 귀갑 셋을 모은 꽃마름모 | 丸に三つ盛り亀甲に花菱 (まるにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a circle |

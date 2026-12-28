@@ -15,6 +15,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-kikyo-gumi` name | 五片桔梗花瓣相扣 | 五つ桔梗組み (いつつききょうぐみ) | Five interlocking bellflower petals |
 | `kotoji-kikyo` name | 琴柱形桔梗 | 琴柱桔梗 (ことじききょう) | Koto-bridge bellflower |
 | `musubi-kikyo` name | 打結的桔梗 | 結び桔梗 (むすびききょう) | Knotted balloon flower |
+| `ota-kikyo` name | 太田桔梗 | 太田桔梗 (おおたききょう) | Ōta bellflower |
 | `tsuru-kikyo` name | 帶蔓的桔梗 | 蔓桔梗 (つるききょう) | Vine balloon flower |
 | `yase-kikyo` name | 纖細的桔梗 | 痩せ桔梗 (やせききょう) | Thin balloon flower |
 | `kikyo-no-hana-zuru` name | 桔梗花鶴 | 桔梗の花鶴 (ききょうのはなづる) | Balloon-flower blossom crane |
@@ -22,7 +23,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-kikyo` name | 花形桔梗 | 花桔梗 (はなききょう) | Flower balloon flower |
 | `yae-kikyo` name | 重瓣桔梗 | 八重桔梗 (やえききょう) | Double balloon flower |
 | `maru-ni-kikyo` name | 圓框內的桔梗 | 丸に桔梗 (まるにききょう) | Bellflower in a circle |
-| `ota-kikyo` name | 太田桔梗 | 太田桔梗 (おおたききょう) | Ōta bellflower |
 | `maru-ni-yae-kikyo` name | 圓框內的重瓣桔梗 | 丸に八重桔梗 (まるにやえききょう) | Double balloon flower in a circle |
 | `kikyo-bishi` name | 桔梗菱形 | 桔梗菱 (ききょうびし) | Balloon flower lozenge |
 | `ken-kikyo` name | 帶劍的桔梗 | 剣桔梗 (けんききょう) | Sword balloon flower |

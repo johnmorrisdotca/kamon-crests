@@ -29,6 +29,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futokage-katabami` name | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
 | `futokage-katabami` construction | 大きな片喰の中に小さな白い片喰を置きます。白い円から三枚の白い葉に先のとがった黒いがくを一つずつ伸ばします。 | A small white sorrel sits inside a much larger one. Three pointed black sepals rise from a white circle into the three white leaves. |
 | `futokage-katabami` source, place | 左頁、二段目、右から三列目「ふとかげかたばミ」 | left page, second row, third column from the right: ふとかげかたばミ |
+| `inome-katabami` name | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
+| `inome-katabami` construction | 輪の中で三枚のハート形の葉が脇を寄せ合います。丸い芯から各葉に白いしずくを伸ばし、先を幅広く丸めます。 | Three heart-shaped leaves almost meet along their sides inside a ring. A white drop runs from the round centre into each leaf, widening to a rounded end. |
+| `inome-katabami` source, place | 右頁、二段目、右から五列目「いの目片ばミ」 | right page, second row, fifth column from the right: いの目片ばミ |
 | `kasane-ken-katabami` name | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `kasane-ken-katabami` construction | 太い縁が三枚のハート形の葉と三本の剣を囲みます。各葉に黒いがくを一つ置き、丸い芯、葉、剣を白く抜きます。 | A broad border runs around three heart-shaped leaves and three swords. Each leaf has a dark pointed sepal. The round centre, the leaves and the blades are white. |
 | `kasane-ken-katabami` source, place | 左頁、二段目、右から二列目「かさねツてふ」 | left page, second row, second column from the right: かさねツてふ |
@@ -45,9 +48,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yotsu-katabami` name | 四つ片喰 (よつかたばみ) | Four-leaf wood sorrel |
 | `yotsu-katabami` construction | 丸い芯を四枚のハート形の葉が囲みます。各葉には先のとがった白いがくが一つあり、隣り合う葉の間には細い空きがあります。 | Four heart-shaped leaves surround a round centre. Each has a pointed white sepal. A narrow opening lies between each pair of leaves. |
 | `yotsu-katabami` source, place | 左頁、一段目、右から三列目「四ツかたばミ」 | left page, first row, third column from the right: 四ツかたばミ |
-| `inome-katabami` name | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
-| `inome-katabami` construction | 輪の中で三枚のハート形の葉が脇を寄せ合います。丸い芯から各葉に白いしずくを伸ばし、先を幅広く丸めます。 | Three heart-shaped leaves almost meet along their sides inside a ring. A white drop runs from the round centre into each leaf, widening to a rounded end. |
-| `inome-katabami` source, place | 右頁、二段目、右から五列目「いの目片ばミ」 | right page, second row, fifth column from the right: いの目片ばミ |
 | `maru-ni-katabami` name | 丸に片喰 (まるにかたばみ) | Wood sorrel in a circle |
 | `maru-ni-katabami` construction | 直径の約10分の1の太さの輪の中に片喰を収めます。 | The wood sorrel inside a ring about a tenth of the diameter thick. |
 | `maru-ni-katabami` source, place | 左頁、三段目、右から三列目「丸に片ばミ」 | left page, third row, third column from the right: 丸に片ばミ |

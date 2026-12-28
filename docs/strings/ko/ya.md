@@ -7,6 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ya` | 화살 | 矢 (や) | Arrow |
 | family `ya` description | 이 계통의 기본 무늬는 ‘엇갈린 화살’입니다. 소재는 무기입니다. | この系統の基本の紋は「違い矢」です。題材は武器です。 | The base crest of this family is “Crossed arrows”. Motifs: Weapon. |
 | `chigai-ya` name | 엇갈린 화살 | 違い矢 (ちがいや) | Crossed arrows |
+| `futowa-ni-kage-yahazu` name | 굵은 고리 안의 윤곽선 화살오늬 | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
 | `yahazu` name | 화살 오늬 | 矢筈 (やはず) | Arrow nock |
 | `chigai-yahazu` name | 엇갈린 화살 오늬 | 違い矢筈 (ちがいやはず) | Crossed arrow nocks |
 | `futatsu-yahazu` name | 화살오늬 둘 | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
@@ -16,7 +17,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mushikui-sanbon-ya` name | 벌레 먹은 화살 셋 | 虫喰い三本矢 (むしくいさんぼんや) | Three worm-eaten arrows |
 | `maru-ni-chigai-ya` name | 원 안의 엇갈린 화살 | 丸に違い矢 (まるにちがいや) | Crossed arrows in a circle |
 | `maru-ni-yahazu` name | 원 안의 화살 오늬 | 丸に矢筈 (まるにやはず) | Arrow nock in a circle |
-| `futowa-ni-kage-yahazu` name | 굵은 고리 안의 윤곽선 화살오늬 | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
 | `maru-ni-ippon-ya` name | 원 안의 화살 하나 | 丸に一本矢 (まるにいっぽんや) | One arrow in a circle |
 | `maru-ni-chigai-yahazu` name | 원 안의 엇갈린 화살 오늬 | 丸に違い矢筈 (まるにちがいやはず) | Crossed arrow nocks in a circle |
 | `narabi-ya` name | 나란한 화살 | 並び矢 (ならびや) | Arrows side by side |

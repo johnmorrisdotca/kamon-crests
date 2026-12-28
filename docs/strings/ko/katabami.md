@@ -9,13 +9,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `katabami` name | 괭이밥 | 片喰 (かたばみ) | Wood sorrel |
 | `chukage-katabami` name | 중간 음영 괭이밥 | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
 | `futokage-katabami` name | 굵은 음영 괭이밥 | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
+| `inome-katabami` name | 하트 눈 괭이밥 | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
 | `kasane-ken-katabami` name | 이중 테두리 검 괭이밥 | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `mitsu-wari-katabami` name | 삼등분한 괭이밥 | 三つ割り片喰 (みつわりかたばみ) | Three split wood-sorrel leaves |
 | `rokkaku-kumichigai-katabami` name | 육각형 안에 엇갈린 괭이밥 | 六角組み違い片喰 (ろっかくくみちがいかたばみ) | Hexagonal interlocked wood sorrel |
 | `tsuru-katabami` name | 덩굴괭이밥 | 蔓片喰 (つるかたばみ) | Vine wood sorrel |
 | `tsuru-katabami` description | 끝이 말린 잎 세 쌍이 뾰족한 곳에서 이어집니다. 말린 끝 사이에는 빈 곳이 있습니다. | 先の巻いた葉を三組、外のとがった所でつなぎます。巻きの間は白くあけます。 | Three pairs of curled lobes meet at pointed joints. The spaces between the curled ends stay open. |
 | `yotsu-katabami` name | 네 잎 괭이밥 | 四つ片喰 (よつかたばみ) | Four-leaf wood sorrel |
-| `inome-katabami` name | 하트 눈 괭이밥 | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
 | `maru-ni-katabami` name | 원 안의 괭이밥 | 丸に片喰 (まるにかたばみ) | Wood sorrel in a circle |
 | `kikko-ni-katabami` name | 귀갑 안의 괭이밥 | 亀甲に片喰 (きっこうにかたばみ) | Wood sorrel in a hexagon |
 | `futowa-ni-tsuru-katabami` name | 굵은 고리 안의 덩굴괭이밥 | 太輪に蔓片喰 (ふとわにつるかたばみ) | Vine wood sorrel in a thick ring |

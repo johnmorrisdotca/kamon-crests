@@ -7,9 +7,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `hikiryo` | Barra (hikiryo) | 引両 (ひきりょう) | Bar |
 | family `hikiryo` description | La forma básica de esta familia es «Dos barras». Temas: Motivo, Figura geométrica. | この系統の基本の紋は「二つ引両」です。題材は模様、図形です。 | The base crest of this family is “Two bars”. Motifs: Pattern, Geometric shape. |
 | `futatsu-hikiryo` name | Dos barras | 二つ引両 (ふたつひきりょう) | Two bars |
+| `maru-ni-de-futatsu-hiki` name | Dos barras que sobresalen de un anillo | 丸に出二つ引 (まるにでふたつひき) | Two bars projecting through a ring |
 | `maru-ni-hitotsu-hikiryo` name | Una barra en un círculo | 丸に一つ引両 (まるにひとつひきりょう) | One bar in a circle |
 | `mitsu-hikiryo` name | Tres barras | 三つ引両 (みつひきりょう) | Three bars |
-| `maru-ni-de-futatsu-hiki` name | Dos barras que sobresalen de un anillo | 丸に出二つ引 (まるにでふたつひき) | Two bars projecting through a ring |
 | `ni-hikiryo` name | Dos barras en un círculo | 丸に二つ引両 (まるにふたつひきりょう) | Two bars in a circle |
 | `nanatsuwari-futatsu-hikiryo` name | Dos barras en un aro dividido en siete | 七つ割り二つ引両 (ななつわりふたつひきりょう) | Two bars in a ring, divided in seven |
 | `hosowa-ni-mitsu-hiki` name | Tres barras en un aro fino | 細輪に三つ引 (ほそわにみつひき) | Three bars in a thin ring |

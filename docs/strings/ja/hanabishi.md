@@ -111,7 +111,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-oni-hanabishi` name | 丸に鬼花菱 (まるにおにはなびし) | Demon flower lozenge in a circle |
 | `maru-ni-oni-hanabishi` construction | 輪の内側に四枚の角のある花びらを置き、しべを白く抜いて、丸い花心を囲みます。 | Four angular petals and their pointed white cuts sit around a round heart inside the enclosing ring. |
 | `maru-ni-oni-hanabishi` source, place | 左頁、四段目、右から一列目「丸ニ鬼花びし」 | left page, fourth row, first column from the right: 丸ニ鬼花びし |
-| `karahana-bishi-mukai-bana` name | 唐花菱（向かい花） (からはなびし（むかいばな）) | Chinese flower lozenge (facing flowers) |
+| `karahana-bishi-mukai-bana` name | 唐花菱（向かい花） (からはなびしむかいばな) | Chinese flower lozenge (facing flowers) |
 | `karahana-bishi-mukai-bana` construction | 横に広い菱の中に、半分の花を上下に一つずつ、向かい合わせに置きます。それぞれ角に花心を置き、短い白い筋を三本入れます。二つの花の間には、両側が波打つ細いすき間が左右の角まで続きます。 | Two half flowers face each other in a wide lozenge. Each has a heart at the corner and three short white veins. A narrow opening with scalloped sides runs from the left tip to the right tip. |
 | `karahana-bishi-mukai-bana` source, place | 右頁、一段目、右から二列目「唐花ひし」 | right page, first row, second column from the right: 唐花ひし |
 | `wari-hanabishi` name | 割り花菱 (わりはなびし) | Split flower lozenge |

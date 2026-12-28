@@ -33,7 +33,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kikko-ni-hanabishi` name | Blütenraute im Sechseck | 亀甲に花菱 (きっこうにはなびし) | Flower lozenge in a hexagon |
 | `maru-ni-shiho-hanabishi` name | Vierseitige Blütenraute im Kreis | 丸に四方花菱 (まるにしほうはなびし) | Four-way flower lozenge in a circle |
 | `maru-ni-oni-hanabishi` name | Grobe Blütenraute im Kreis | 丸に鬼花菱 (まるにおにはなびし) | Demon flower lozenge in a circle |
-| `karahana-bishi-mukai-bana` name | Chinesische Blütenraute (gegenüberstehende Blüten) | 唐花菱（向かい花） (からはなびし（むかいばな）) | Chinese flower lozenge (facing flowers) |
+| `karahana-bishi-mukai-bana` name | Chinesische Blütenraute (gegenüberstehende Blüten) | 唐花菱（向かい花） (からはなびしむかいばな) | Chinese flower lozenge (facing flowers) |
 | `wari-hanabishi` name | Geteilte Blütenraute | 割り花菱 (わりはなびし) | Split flower lozenge |
 | `itowa-ni-mitsumori-kikko-ni-hanabishi` name | Blütenraute in drei Sechsecken im Fadenring | 糸輪に三つ盛り亀甲に花菱 (いとわにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a thread ring |
 | `maru-ni-mitsumori-kikko-ni-hanabishi` name | Blütenraute in drei Sechsecken im Kreis | 丸に三つ盛り亀甲に花菱 (まるにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a circle |

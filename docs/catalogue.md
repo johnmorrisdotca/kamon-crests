@@ -201,12 +201,12 @@
 | 13 | `katabami` | book | 片喰 | Wood sorrel | katabami | base | none | wood-sorrel ×3 | 980 |
 | 1571 | `chukage-katabami` | book | 中陰片喰 | Mid-shadow wood sorrel | katabami | form | none | wood-sorrel ×3 | 1348 |
 | 1572 | `futokage-katabami` | book | 太陰片喰 | Broad-shadow wood sorrel | katabami | form | none | wood-sorrel ×3 | 1097 |
+| 1576 | `inome-katabami` | book | 猪の目片喰 | Heart-eye wood sorrel | katabami | form | ring-medium | wood-sorrel ×3 | 1416 |
 | 1573 | `kasane-ken-katabami` | book | 重ね剣片喰 | Layered sword wood sorrel | katabami | form | none | wood-sorrel ×3 | 4949 |
 | 358 | `mitsu-wari-katabami` | book | 三つ割り片喰 | Three split wood-sorrel leaves | katabami | form | none | wood-sorrel ×3 | 1887 |
 | 1574 | `rokkaku-kumichigai-katabami` | book | 六角組み違い片喰 | Hexagonal interlocked wood sorrel | katabami | form | none | wood-sorrel ×3 | 3203 |
 | 1070 | `tsuru-katabami` | book | 蔓片喰 | Vine wood sorrel | katabami | form | none | wood-sorrel ×3 | 3124 |
 | 1575 | `yotsu-katabami` | book | 四つ片喰 | Four-leaf wood sorrel | katabami | count | none | wood-sorrel ×4 | 1470 |
-| 1576 | `inome-katabami` | book | 猪の目片喰 | Heart-eye wood sorrel | katabami | frame | ring-medium | wood-sorrel ×3 | 1416 |
 | 14 | `maru-ni-katabami` | book | 丸に片喰 | Wood sorrel in a circle | katabami | frame | ring-medium | wood-sorrel ×3 | 1285 |
 | 15 | `kikko-ni-katabami` | variant | 亀甲に片喰 | Wood sorrel in a hexagon | katabami | frame | hexagon | wood-sorrel ×3 | 1353 |
 | 1071 | `futowa-ni-tsuru-katabami` | book | 太輪に蔓片喰 | Vine wood sorrel in a thick ring | katabami | frame | ring-thick | wood-sorrel ×3 | 2663 |
@@ -245,6 +245,7 @@
 | 289 | `itsutsu-kikyo-gumi` | book | 五つ桔梗組み | Five interlocking bellflower petals | kikyo | form | none | bellflower ×5 | 486 |
 | 904 | `kotoji-kikyo` | book | 琴柱桔梗 | Koto-bridge bellflower | kikyo | form | none | bellflower ×5 | 3062 |
 | 310 | `musubi-kikyo` | book | 結び桔梗 | Knotted balloon flower | kikyo | form | none | bellflower ×5 | 1272 |
+| 1629 | `ota-kikyo` | book | 太田桔梗 | Ōta bellflower | kikyo | form | ring-medium | bellflower ×5 | 1349 |
 | 312 | `tsuru-kikyo` | book | 蔓桔梗 | Vine balloon flower | kikyo | form | none | bellflower ×5 | 5028 |
 | 165 | `yase-kikyo` | book | 痩せ桔梗 | Thin balloon flower | kikyo | form | none | bellflower ×5 | 1117 |
 | 767 | `kikyo-no-hana-zuru` | book | 桔梗の花鶴 | Balloon-flower blossom crane | kikyo | count | none | bellflower ×3 | 9765 |
@@ -252,7 +253,6 @@
 | 311 | `hana-kikyo` | book | 花桔梗 | Flower balloon flower | kikyo | count | none | bellflower ×10 | 1475 |
 | 166 | `yae-kikyo` | book | 八重桔梗 | Double balloon flower | kikyo | count | none | bellflower ×10 | 2490 |
 | 17 | `maru-ni-kikyo` | variant | 丸に桔梗 | Bellflower in a circle | kikyo | frame | ring-medium | bellflower ×5 | 1638 |
-| 1629 | `ota-kikyo` | book | 太田桔梗 | Ōta bellflower | kikyo | frame | ring-medium | bellflower ×5 | 1349 |
 | 980 | `maru-ni-yae-kikyo` | variant | 丸に八重桔梗 | Double balloon flower in a circle | kikyo | frame | ring-medium | bellflower ×10 | 2590 |
 | 291 | `kikyo-bishi` | book | 桔梗菱 | Balloon flower lozenge | kikyo | arrangement | none | bellflower ×2 | 2370 |
 | 170 | `ken-kikyo` | book | 剣桔梗 | Sword balloon flower | kikyo | combination | none | bellflower ×5, sword ×5 | 2310 |
@@ -1069,8 +1069,8 @@
 | 859 | `kaku-kase` | book | 角桛 | Square skein-winding frame | kase | form | none | skein-frame ×1 | 931 |
 | 534 | `mitsu-narabi-kanawa` | book | 三つ並び金輪 | Three metal rings in a row | kanawa | base | none | linked-rings ×3 | 908 |
 | 630 | `chigai-kanawa` | book | 違い金輪 | Crossed metal rings | kanawa | arrangement | none | linked-rings ×2 | 645 |
-| 1495 | `maru-ni-wari-kanawa` | book | 丸に割り金輪 | Split metal rings in a circle | kanawa | frame | ring-medium | linked-rings ×2 | 820 |
 | 609 | `itowa-ni-chigai-kanawa` | book | 糸輪に違い金輪 | Crossed metal rings in a thin ring | kanawa | arrangement | ring-thread | linked-rings ×2 | 781 |
+| 1495 | `maru-ni-wari-kanawa` | book | 丸に割り金輪 | Split metal rings in a circle | kanawa | arrangement | ring-medium | linked-rings ×2 | 820 |
 | 488 | `hansho` | book | 半鐘 | Fire bell | kane | base | none | fire-bell ×1 | 5935 |
 | 1439 | `yukiwa-gata-hansho` | book | 雪輪形半鐘 | Small bell with a snow-ring rim | kane | form | none | fire-bell ×1 | 20023 |
 | 1057 | `hoshi-kabuto` | book | 星兜 | Star-studded helmet | kabuto | base | none | kabuto-helmet ×1 | 11084 |
@@ -1314,6 +1314,7 @@
 | 850 | `hiraki-bumi` | book | 開き文 | Opened letter | musubi-bumi | form | none | folded-letter ×1 | 1025 |
 | 1173 | `maru-ni-fumi` | book | 丸に文 | Folded letter in a circle | musubi-bumi | form | ring-medium | folded-letter ×1 | 1389 |
 | 61 | `chigai-ya` | book | 違い矢 | Crossed arrows | ya | base | none | arrow ×2 | 2198 |
+| 1619 | `futowa-ni-kage-yahazu` | book | 太輪に陰矢筈 | Outlined arrow nock in a thick ring | ya | form | ring-thick | arrow-nock ×1 | 436 |
 | 62 | `yahazu` | variant | 矢筈 | Arrow nock | ya | form | none | arrow-nock ×1 | 232 |
 | 791 | `chigai-yahazu` | book | 違い矢筈 | Crossed arrow nocks | ya | form | none | arrow-nock ×2 | 391 |
 | 1618 | `futatsu-yahazu` | book | 二つ矢筈 | Two arrow nocks | ya | form | none | arrow-nock ×2 | 361 |
@@ -1323,7 +1324,6 @@
 | 1403 | `mushikui-sanbon-ya` | book | 虫喰い三本矢 | Three worm-eaten arrows | ya | count | none | arrow ×3 | 16456 |
 | 63 | `maru-ni-chigai-ya` | book | 丸に違い矢 | Crossed arrows in a circle | ya | frame | ring-medium | arrow ×2 | 1988 |
 | 64 | `maru-ni-yahazu` | variant | 丸に矢筈 | Arrow nock in a circle | ya | frame | ring-medium | arrow-nock ×1 | 366 |
-| 1619 | `futowa-ni-kage-yahazu` | book | 太輪に陰矢筈 | Outlined arrow nock in a thick ring | ya | frame | ring-thick | arrow-nock ×1 | 436 |
 | 519 | `maru-ni-ippon-ya` | book | 丸に一本矢 | One arrow in a circle | ya | arrangement | ring-medium | arrow ×1 | 1059 |
 | 521 | `maru-ni-chigai-yahazu` | book | 丸に違い矢筈 | Crossed arrow nocks in a circle | ya | arrangement | ring-medium | arrow-nock ×2 | 526 |
 | 65 | `narabi-ya` | book | 並び矢 | Arrows side by side | ya | arrangement | none | arrow ×2 | 1699 |
@@ -1543,9 +1543,9 @@
 | 174 | `maru-ni-ken-hanabishi` | book | 丸に剣花菱 | Sword flower lozenge in a circle | hanabishi | frame | ring-thin | flower-lozenge ×1, sword ×4 | 2670 |
 | 1665 | `mitsu-ken-hanabishi-kuzushi` | book | 三つ剣花菱崩し | Freely drawn flower lozenges with three swords | hanabishi | combination | none | flower-lozenge ×3, sword ×3 | 4387 |
 | 91 | `futatsu-hikiryo` | variant | 二つ引両 | Two bars | hikiryo | base | none | line ×2 | 228 |
+| 1563 | `maru-ni-de-futatsu-hiki` | book | 丸に出二つ引 | Two bars projecting through a ring | hikiryo | form | ring-medium | line ×2 | 416 |
 | 92 | `maru-ni-hitotsu-hikiryo` | book | 丸に一つ引両 | One bar in a circle | hikiryo | count | ring-medium | line ×1 | 332 |
 | 93 | `mitsu-hikiryo` | variant | 三つ引両 | Three bars | hikiryo | count | none | line ×3 | 272 |
-| 1563 | `maru-ni-de-futatsu-hiki` | book | 丸に出二つ引 | Two bars projecting through a ring | hikiryo | frame | ring-medium | line ×2 | 416 |
 | 94 | `ni-hikiryo` | book | 丸に二つ引両 | Two bars in a circle | hikiryo | frame | ring-medium | line ×2 | 427 |
 | 923 | `nanatsuwari-futatsu-hikiryo` | book | 七つ割り二つ引両 | Two bars in a ring, divided in seven | hikiryo | frame | ring-thick | line ×2 | 455 |
 | 1564 | `hosowa-ni-mitsu-hiki` | book | 細輪に三つ引 | Three bars in a thin ring | hikiryo | frame | ring-thin | line ×3 | 502 |
@@ -1586,7 +1586,7 @@
 | 1645 | `yotsu-ishi` | book | 四つ石 | Four stones | hishi | arrangement | none | diamond ×4 | 311 |
 | 228 | `itsutsu-bishi` | book | 五つ菱 | Five lozenges | hishi | arrangement | none | diamond ×5 | 510 |
 | 231 | `itsutsu-ishi` | book | 五つ石 | Five stones | hishi | arrangement | none | diamond ×5 | 354 |
-| 1646 | `maru-ni-itsutsu-ishi` | book | 丸に五つ石 | Five stones in a circle | hishi | frame | ring-medium | diamond ×5 | 493 |
+| 1646 | `maru-ni-itsutsu-ishi` | book | 丸に五つ石 | Five stones in a circle | hishi | arrangement | ring-medium | diamond ×5 | 493 |
 | 1647 | `maru-ni-itsutsu-kaku-ishi` | book | 丸に五つ角石 | Five corner stones in a circle | hishi | arrangement | ring-medium | diamond ×5 | 566 |
 | 229 | `tsunagi-bishi` | book | 繋ぎ菱 | Linked lozenges | hishi | arrangement | none | diamond ×5 | 355 |
 | 550 | `itowa-ni-mitsu-sangai-bishi` | book | 糸輪に三つ三階菱 | Three folded three-tier lozenges in a thread ring | hishi | arrangement | ring-thread | diamond ×9 | 852 |

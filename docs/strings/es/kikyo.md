@@ -15,6 +15,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-kikyo-gumi` name | Cinco pétalos de campanilla entrelazados | 五つ桔梗組み (いつつききょうぐみ) | Five interlocking bellflower petals |
 | `kotoji-kikyo` name | Campanilla china con puente de koto | 琴柱桔梗 (ことじききょう) | Koto-bridge bellflower |
 | `musubi-kikyo` name | Campanilla china anudada | 結び桔梗 (むすびききょう) | Knotted balloon flower |
+| `ota-kikyo` name | Campanilla china de Ōta | 太田桔梗 (おおたききょう) | Ōta bellflower |
 | `tsuru-kikyo` name | Campanilla china con tallo | 蔓桔梗 (つるききょう) | Vine balloon flower |
 | `yase-kikyo` name | Campanilla china delgada | 痩せ桔梗 (やせききょう) | Thin balloon flower |
 | `kikyo-no-hana-zuru` name | Grulla de flores de campanilla china | 桔梗の花鶴 (ききょうのはなづる) | Balloon-flower blossom crane |
@@ -22,7 +23,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-kikyo` name | Flor de campanilla china | 花桔梗 (はなききょう) | Flower balloon flower |
 | `yae-kikyo` name | Campanilla china doble | 八重桔梗 (やえききょう) | Double balloon flower |
 | `maru-ni-kikyo` name | Campanilla china en un círculo | 丸に桔梗 (まるにききょう) | Bellflower in a circle |
-| `ota-kikyo` name | Campanilla china de Ōta | 太田桔梗 (おおたききょう) | Ōta bellflower |
 | `maru-ni-yae-kikyo` name | Campanilla china doble en un círculo | 丸に八重桔梗 (まるにやえききょう) | Double balloon flower in a circle |
 | `kikyo-bishi` name | Rombo de campanilla china | 桔梗菱 (ききょうびし) | Balloon flower lozenge |
 | `ken-kikyo` name | Campanilla china con espada | 剣桔梗 (けんききょう) | Sword balloon flower |

@@ -43,10 +43,10 @@ New and changed rows since `v1.30.0`.
 | `maru-ni-ken-mitsu-gashiwa` name | Trois feuilles de chêne avec des épées dans un cercle | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a circle |
 | `chukage-katabami` name | Oxalide en demi-ombre | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
 | `futokage-katabami` name | Oxalide à large ombre | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
+| `inome-katabami` name | Oxalide à yeux en cœur | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
 | `kasane-ken-katabami` name | Oxalide à épées et double contour | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `rokkaku-kumichigai-katabami` name | Oxalide entrelacée en hexagone | 六角組み違い片喰 (ろっかくくみちがいかたばみ) | Hexagonal interlocked wood sorrel |
 | `yotsu-katabami` name | Oxalide à quatre feuilles | 四つ片喰 (よつかたばみ) | Four-leaf wood sorrel |
-| `inome-katabami` name | Oxalide à yeux en cœur | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
 | `ken-kawari-katabami` name | Oxalide à épées en éventail | 剣変り片喰 (けんかわりかたばみ) | Wood sorrel with fan-shaped swords |
 | `ken-tsuru-katabami` name | Oxalide à vrilles et épées | 剣蔓片喰 (けんつるかたばみ) | Vine wood sorrel with swords |
 | `mitsu-ken-katabami` name | Oxalide en trois parties avec des épées | 三つ剣片喰 (みつけんかたばみ) | Three-part wood sorrel with swords |
@@ -161,8 +161,8 @@ New and changed rows since `v1.30.0`.
 | `kasumi-ni-ho` name | Voile au-dessus de la brume | 霞に帆 (かすみにほ) | Sail above mist |
 | `mitsuwari-tama` name | Joyau sacré en trois parts | 三つ割り玉 (みつわりたま) | Three-part sacred jewel |
 | `maru-ni-masu` name | Boîte de mesure dans un cercle | 丸に枡 (まるにます) | Measuring box in a circle |
-| `futatsu-yahazu` name | Deux encoches de flèche | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
 | `futowa-ni-kage-yahazu` name | Encoche de flèche en contour dans un anneau épais | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
+| `futatsu-yahazu` name | Deux encoches de flèche | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
 | `yaguruma` name | Roue de flèches | 矢車 (やぐるま) | Arrow wheel |
 | `maru-ni-mitsu-ryugo` name | Trois diabolos dans un cercle | 丸に三つ輪鼓 (まるにみつりゅうご) | Three string-spun spools in a circle |
 | `kasane-izutsu` name | Margelle de puits à planches superposées | 重ね井筒 (かさねいづつ) | Overlapping well curb |
@@ -183,7 +183,7 @@ New and changed rows since `v1.30.0`.
 | `hanabishi-tomoe` name | Tourbillon de losanges fleuris | 花菱巴 (はなびしともえ) | Swirling flower lozenges |
 | `rokkaku-mitsu-wari-hanabishi` name | Losange fleuri hexagonal divisé en trois | 六角三つ割り花菱 (ろっかくみつわりはなびし) | Hexagonal three-part flower lozenge |
 | `maru-ni-oni-hanabishi` name | Losange fleuri rude dans un cercle | 丸に鬼花菱 (まるにおにはなびし) | Demon flower lozenge in a circle |
-| `karahana-bishi-mukai-bana` name | Losange fleuri chinois (fleurs face à face) | 唐花菱（向かい花） (からはなびし（むかいばな）) | Chinese flower lozenge (facing flowers) |
+| `karahana-bishi-mukai-bana` name | Losange fleuri chinois (fleurs face à face) | 唐花菱（向かい花） (からはなびしむかいばな) | Chinese flower lozenge (facing flowers) |
 | `mitsu-ken-hanabishi-kuzushi` name | Losanges fleuris stylisés avec trois sabres | 三つ剣花菱崩し (みつけんはなびしくずし) | Freely drawn flower lozenges with three swords |
 | `maru-ni-de-futatsu-hiki` name | Deux barres dépassant d’un anneau | 丸に出二つ引 (まるにでふたつひき) | Two bars projecting through a ring |
 | `hosowa-ni-mitsu-hiki` name | Trois barres dans un anneau fin | 細輪に三つ引 (ほそわにみつひき) | Three bars in a thin ring |

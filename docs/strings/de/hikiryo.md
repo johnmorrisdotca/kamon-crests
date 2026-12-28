@@ -7,9 +7,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `hikiryo` | Balken | 引両 (ひきりょう) | Bar |
 | family `hikiryo` description | Die Grundform dieser Familie ist „Zwei Balken“. Motive: Muster, Geometrische Form. | この系統の基本の紋は「二つ引両」です。題材は模様、図形です。 | The base crest of this family is “Two bars”. Motifs: Pattern, Geometric shape. |
 | `futatsu-hikiryo` name | Zwei Balken | 二つ引両 (ふたつひきりょう) | Two bars |
+| `maru-ni-de-futatsu-hiki` name | Zwei über einen Ring hinausragende Balken | 丸に出二つ引 (まるにでふたつひき) | Two bars projecting through a ring |
 | `maru-ni-hitotsu-hikiryo` name | Ein Balken im Kreis | 丸に一つ引両 (まるにひとつひきりょう) | One bar in a circle |
 | `mitsu-hikiryo` name | Drei Balken | 三つ引両 (みつひきりょう) | Three bars |
-| `maru-ni-de-futatsu-hiki` name | Zwei über einen Ring hinausragende Balken | 丸に出二つ引 (まるにでふたつひき) | Two bars projecting through a ring |
 | `ni-hikiryo` name | Zwei Balken im Kreis | 丸に二つ引両 (まるにふたつひきりょう) | Two bars in a circle |
 | `nanatsuwari-futatsu-hikiryo` name | Zwei Balken im Ring, in Siebenteilung | 七つ割り二つ引両 (ななつわりふたつひきりょう) | Two bars in a ring, divided in seven |
 | `hosowa-ni-mitsu-hiki` name | Drei Balken in einem dünnen Ring | 細輪に三つ引 (ほそわにみつひき) | Three bars in a thin ring |

@@ -43,10 +43,10 @@ New and changed rows since `v1.30.0`.
 | `maru-ni-ken-mitsu-gashiwa` name | 圓框內的三片槲葉和劍 | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a circle |
 | `chukage-katabami` name | 中陰酢漿草 | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
 | `futokage-katabami` name | 粗陰酢漿草 | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
+| `inome-katabami` name | 豬目酢漿草 | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
 | `kasane-ken-katabami` name | 雙線劍酢漿草 | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `rokkaku-kumichigai-katabami` name | 六角交錯酢漿草 | 六角組み違い片喰 (ろっかくくみちがいかたばみ) | Hexagonal interlocked wood sorrel |
 | `yotsu-katabami` name | 四葉酢漿草 | 四つ片喰 (よつかたばみ) | Four-leaf wood sorrel |
-| `inome-katabami` name | 豬目酢漿草 | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
 | `ken-kawari-katabami` name | 扇形劍酢漿草 | 剣変り片喰 (けんかわりかたばみ) | Wood sorrel with fan-shaped swords |
 | `ken-tsuru-katabami` name | 帶劍的蔓生酢漿草 | 剣蔓片喰 (けんつるかたばみ) | Vine wood sorrel with swords |
 | `mitsu-ken-katabami` name | 三分帶劍酢漿草 | 三つ剣片喰 (みつけんかたばみ) | Three-part wood sorrel with swords |
@@ -161,8 +161,8 @@ New and changed rows since `v1.30.0`.
 | `kasumi-ni-ho` name | 霞上的帆 | 霞に帆 (かすみにほ) | Sail above mist |
 | `mitsuwari-tama` name | 三等分的寶珠 | 三つ割り玉 (みつわりたま) | Three-part sacred jewel |
 | `maru-ni-masu` name | 圓框內的方升 | 丸に枡 (まるにます) | Measuring box in a circle |
-| `futatsu-yahazu` name | 兩個箭尾 | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
 | `futowa-ni-kage-yahazu` name | 粗圈內的空心箭尾 | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
+| `futatsu-yahazu` name | 兩個箭尾 | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
 | `yaguruma` name | 箭輪 | 矢車 (やぐるま) | Arrow wheel |
 | `maru-ni-mitsu-ryugo` name | 圓框內的三個扯鈴 | 丸に三つ輪鼓 (まるにみつりゅうご) | Three string-spun spools in a circle |
 | `kasane-izutsu` name | 疊合井欄 | 重ね井筒 (かさねいづつ) | Overlapping well curb |
@@ -183,7 +183,7 @@ New and changed rows since `v1.30.0`.
 | `hanabishi-tomoe` name | 旋轉的花菱 | 花菱巴 (はなびしともえ) | Swirling flower lozenges |
 | `rokkaku-mitsu-wari-hanabishi` name | 六角三等分花菱 | 六角三つ割り花菱 (ろっかくみつわりはなびし) | Hexagonal three-part flower lozenge |
 | `maru-ni-oni-hanabishi` name | 圓框內粗壯的花菱 | 丸に鬼花菱 (まるにおにはなびし) | Demon flower lozenge in a circle |
-| `karahana-bishi-mukai-bana` name | 唐花菱（相對的花） | 唐花菱（向かい花） (からはなびし（むかいばな）) | Chinese flower lozenge (facing flowers) |
+| `karahana-bishi-mukai-bana` name | 唐花菱（相對的花） | 唐花菱（向かい花） (からはなびしむかいばな) | Chinese flower lozenge (facing flowers) |
 | `mitsu-ken-hanabishi-kuzushi` name | 三劍變形花菱 | 三つ剣花菱崩し (みつけんはなびしくずし) | Freely drawn flower lozenges with three swords |
 | `maru-ni-de-futatsu-hiki` name | 伸出圓環的兩道橫條 | 丸に出二つ引 (まるにでふたつひき) | Two bars projecting through a ring |
 | `hosowa-ni-mitsu-hiki` name | 細圓框內的三道橫條 | 細輪に三つ引 (ほそわにみつひき) | Three bars in a thin ring |

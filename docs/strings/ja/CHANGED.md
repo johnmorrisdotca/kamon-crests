@@ -121,6 +121,9 @@ New and changed rows since `v1.30.0`.
 | `futokage-katabami` name | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
 | `futokage-katabami` construction | 大きな片喰の中に小さな白い片喰を置きます。白い円から三枚の白い葉に先のとがった黒いがくを一つずつ伸ばします。 | A small white sorrel sits inside a much larger one. Three pointed black sepals rise from a white circle into the three white leaves. |
 | `futokage-katabami` source, place | 左頁、二段目、右から三列目「ふとかげかたばミ」 | left page, second row, third column from the right: ふとかげかたばミ |
+| `inome-katabami` name | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
+| `inome-katabami` construction | 輪の中で三枚のハート形の葉が脇を寄せ合います。丸い芯から各葉に白いしずくを伸ばし、先を幅広く丸めます。 | Three heart-shaped leaves almost meet along their sides inside a ring. A white drop runs from the round centre into each leaf, widening to a rounded end. |
+| `inome-katabami` source, place | 右頁、二段目、右から五列目「いの目片ばミ」 | right page, second row, fifth column from the right: いの目片ばミ |
 | `kasane-ken-katabami` name | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `kasane-ken-katabami` construction | 太い縁が三枚のハート形の葉と三本の剣を囲みます。各葉に黒いがくを一つ置き、丸い芯、葉、剣を白く抜きます。 | A broad border runs around three heart-shaped leaves and three swords. Each leaf has a dark pointed sepal. The round centre, the leaves and the blades are white. |
 | `kasane-ken-katabami` source, place | 左頁、二段目、右から二列目「かさねツてふ」 | left page, second row, second column from the right: かさねツてふ |
@@ -130,9 +133,6 @@ New and changed rows since `v1.30.0`.
 | `yotsu-katabami` name | 四つ片喰 (よつかたばみ) | Four-leaf wood sorrel |
 | `yotsu-katabami` construction | 丸い芯を四枚のハート形の葉が囲みます。各葉には先のとがった白いがくが一つあり、隣り合う葉の間には細い空きがあります。 | Four heart-shaped leaves surround a round centre. Each has a pointed white sepal. A narrow opening lies between each pair of leaves. |
 | `yotsu-katabami` source, place | 左頁、一段目、右から三列目「四ツかたばミ」 | left page, first row, third column from the right: 四ツかたばミ |
-| `inome-katabami` name | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
-| `inome-katabami` construction | 輪の中で三枚のハート形の葉が脇を寄せ合います。丸い芯から各葉に白いしずくを伸ばし、先を幅広く丸めます。 | Three heart-shaped leaves almost meet along their sides inside a ring. A white drop runs from the round centre into each leaf, widening to a rounded end. |
-| `inome-katabami` source, place | 右頁、二段目、右から五列目「いの目片ばミ」 | right page, second row, fifth column from the right: いの目片ばミ |
 | `ken-kawari-katabami` name | 剣変り片喰 (けんかわりかたばみ) | Wood sorrel with fan-shaped swords |
 | `ken-kawari-katabami` construction | 丸い芯を囲んで、ハート形の葉と扇形の剣を三つずつ交互に並べます。剣の先は中央が丸く、両脇に角があります。全体を細い円で囲みます。 | Three heart-shaped leaves and three fan-shaped blades alternate round a disc. Each blade has a rounded middle and two outer tips. A fine circle surrounds the design. |
 | `ken-kawari-katabami` source, place | 右頁、二段目、右から一列目「けんかハりかたばミ」 | right page, second row, first column from the right: けんかハりかたばミ |
@@ -470,12 +470,12 @@ New and changed rows since `v1.30.0`.
 | `maru-ni-masu` name | 丸に枡 (まるにます) | Measuring box in a circle |
 | `maru-ni-masu` construction | 輪の中に枡をまっすぐ置きます。太い四角の縁で、正方形の穴を一つ囲みます。 | A measuring box stands upright inside a circle. A broad square rim surrounds a single square opening. |
 | `maru-ni-masu` source, place | 左頁、二段目、右から四列目「丸ニます」 | left page, second row, fourth column from the right: 丸ニます |
-| `futatsu-yahazu` name | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
-| `futatsu-yahazu` construction | 矢筈を二つ立てて横に並べます。内側の二つの先が上でほとんど合わさります。どちらも下のとがった先に向けて幅が狭くなります。 | Two upright arrow nocks stand side by side. Their inner prongs almost meet at the top. The sides draw closer together above the point of each nock. |
-| `futatsu-yahazu` source, place | 左頁、一段目、右から五列目「二ツ矢はづ」 | left page, first row, fifth column from the right: 二ツ矢はづ |
 | `futowa-ni-kage-yahazu` name | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
 | `futowa-ni-kage-yahazu` construction | 太い輪の中に矢筈を一つ立てます。上の切れ込みと下のとがった先に沿って、内側を一回り小さく白く抜きます。 | One upright arrow nock in a thick ring. A smaller opening follows the notch at the top and the point at the foot. |
 | `futowa-ni-kage-yahazu` source, place | 左頁、一段目、右から四列目「太わかけ矢はづ」 | left page, first row, fourth column from the right: 太わかけ矢はづ |
+| `futatsu-yahazu` name | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
+| `futatsu-yahazu` construction | 矢筈を二つ立てて横に並べます。内側の二つの先が上でほとんど合わさります。どちらも下のとがった先に向けて幅が狭くなります。 | Two upright arrow nocks stand side by side. Their inner prongs almost meet at the top. The sides draw closer together above the point of each nock. |
+| `futatsu-yahazu` source, place | 左頁、一段目、右から五列目「二ツ矢はづ」 | left page, first row, fifth column from the right: 二ツ矢はづ |
 | `yaguruma` name | 矢車 (やぐるま) | Arrow wheel |
 | `yaguruma` construction | 小さな丸い中心から矢を七本、車輪のように広げます。軸の左右に羽根を一枚ずつ置き、それぞれに白い筋を三本ずつ二か所に入れます。中心の近くでは、時計回りに見て、どの矢も左の羽根が一つ前の矢の右の羽根に重なります。 | Seven arrows turn around a small round hub. Each shaft has a feather on each side, crossed by two sets of three white lines. Near the hub, the left feather of each arrow overlaps the right feather of the preceding arrow clockwise. |
 | `yaguruma` source, place | 左頁、二段目、右から二列目「矢くるま」 | left page, second row, second column from the right: 矢くるま |
@@ -533,7 +533,7 @@ New and changed rows since `v1.30.0`.
 | `rokkaku-mitsu-wari-hanabishi` source, place | 左頁、一段目、右から五列目「六角三ッ割花菱」 | left page, first row, fifth column from the right: 六角三ッ割花菱 |
 | `maru-ni-hanabishi` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の花菱が並ぶ8コマには、糸輪に入った花菱（「糸に花びし」、左頁、二段目、右から一列目）と、輪に入った剣花菱と鬼花菱（「丸にけん花びし」「丸に鬼花びし」）はありますが、中輪に入ったふつうの花菱はありません。図柄は、紋帳の8コマ、左頁、一段目、右から一列目の「花びし」から測った、このパッケージの「花菱」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。 | No cell of its own in the 1892 crest book: frame 8, where the book prints its flower lozenges, has it in a thread ring (糸に花びし, left page, second row, first column) and the sword and demon ones in a ring (丸にけん花びし, 丸に鬼花びし), but not the plain flower lozenge in a medium ring. The motif is the package's 花菱 hanabishi, measured from its cell, frame 8, left page, first row, first column from the right (花びし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). |
 | `maru-ni-oni-hanabishi` name | 丸に鬼花菱 (まるにおにはなびし) | Demon flower lozenge in a circle |
-| `karahana-bishi-mukai-bana` name | 唐花菱（向かい花） (からはなびし（むかいばな）) | Chinese flower lozenge (facing flowers) |
+| `karahana-bishi-mukai-bana` name | 唐花菱（向かい花） (からはなびしむかいばな) | Chinese flower lozenge (facing flowers) |
 | `karahana-bishi-mukai-bana` construction | 横に広い菱の中に、半分の花を上下に一つずつ、向かい合わせに置きます。それぞれ角に花心を置き、短い白い筋を三本入れます。二つの花の間には、両側が波打つ細いすき間が左右の角まで続きます。 | Two half flowers face each other in a wide lozenge. Each has a heart at the corner and three short white veins. A narrow opening with scalloped sides runs from the left tip to the right tip. |
 | `karahana-bishi-mukai-bana` source, place | 右頁、一段目、右から二列目「唐花ひし」 | right page, first row, second column from the right: 唐花ひし |
 | `mitsu-ken-hanabishi-kuzushi` name | 三つ剣花菱崩し (みつけんはなびしくずし) | Freely drawn flower lozenges with three swords |
@@ -571,6 +571,7 @@ New and changed rows since `v1.30.0`.
 | `maru-ni-itsutsu-kaku-ishi` source, place | 右頁、二段目、右から四列目「丸く五ツ角石」 | right page, second row, fourth column from the right: 丸く五ツ角石 |
 | `chuwa-ni-yase-manji` name | 中輪に痩せ万字 (ちゅうわにやせまんじ) | Slender manji in a medium ring |
 | `chuwa-ni-yase-manji` construction | 細い腕が四本、中央から伸びて左に曲がります。中輪の中で隅を立て、左右の先を上下の先より外まで伸ばします。 | Four slender arms bend to the left around a small centre. The figure stands on a corner in a medium ring, with its left and right tips farther out than the other two. |
+| `chuwa-ni-yase-manji` note | 卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。 | The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. |
 | `chuwa-ni-yase-manji` source, place | 右頁、二段目、右から三列目「中わやせまんじ」 | right page, second row, third column from the right: 中わやせまんじ |
 | `mitsumori-mitsume` name | 三つ盛り三つ目 (みつもりみつめ) | Three eyes heaped |
 | `mitsumori-mitsume` construction | 辺を縦横に向けた正方形を上に一つ、下に二つ並べます。それぞれの中央に小さな正方形の目を白く抜きます。上の正方形は下の二つの間の真上に置き、三つの正方形の間に細い白いすき間を残します。 | Three upright squares stand one above two. Each has a small square opening in its centre. The upper square stands over the gap between the lower two, with a narrow white space on all three sides of the gap. |

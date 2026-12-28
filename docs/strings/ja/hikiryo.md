@@ -25,6 +25,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-hikiryo` family source | 服部（藤原氏） — 『日本紋章学』（1926年）672コマ | Hattori (Fujiwara) — Japanese Heraldry (1926), frame 672 |
 | `futatsu-hikiryo` family source | 松岡、篠原、富田、松浦（嵯峨源氏）、高山（清和源氏足利支流）、関口（清和源氏足利支流） — 『日本紋章学』（1926年）671コマ | Matsuoka · Shinohara · Tomita · Matsuura (Saga Genji) · Takayama (Seiwa Genji, Ashikaga branch) · Sekiguchi (Seiwa Genji, Ashikaga branch) — Japanese Heraldry (1926), frame 671 |
 | `futatsu-hikiryo` family source | 石橋 — 吉良・澁河・斯波・細川などと並べて二引両を用いた家に挙げられる。『日本紋章学』（1926年）668コマ（本文は『見聞諸家紋』による） | Ishibashi — named with Kira, Shibukawa, Shiba, Hosokawa and others among the houses that used the two-line crest, Japanese Heraldry (1926), frame 668 (the text cites the Kenmon Shokamon crest register) |
+| `maru-ni-de-futatsu-hiki` name | 丸に出二つ引 (まるにでふたつひき) | Two bars projecting through a ring |
+| `maru-ni-de-futatsu-hiki` construction | 同じ幅の横棒を二本、輪を通して渡します。四つの端は角を立てて輪の左右に突き出し、棒の間に白い帯を残します。 | Two equal bars run through a ring. Their four square ends project beyond the curved sides, with a white band between the bars. |
+| `maru-ni-de-futatsu-hiki` source, place | 右頁、二段目、右から三列目「丸ニ出二ツ引」 | right page, second row, third column from the right: 丸ニ出二ツ引 |
 | `maru-ni-hitotsu-hikiryo` name | 丸に一つ引両 (まるにひとつひきりょう) | One bar in a circle |
 | `maru-ni-hitotsu-hikiryo` construction | 直径の約8分の1の太さの輪に、真ん中を通る横棒を一本渡します。棒の太さは輪の約2倍です。棒は輪までのびて、輪と一つの黒い形になります。 | One level bar across the middle of a ring about an eighth of the diameter thick, the bar twice as thick as the ring. The bar runs into the ring, so the two are one black piece. |
 | `maru-ni-hitotsu-hikiryo` source, place | 左頁、一段目、右から四列目「丸ニ一ッ引」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth column counted from the right: 丸ニ一ッ引 (measured, and drawn with compass and ruler) |
@@ -40,9 +43,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-hikiryo` family source | 石井（系統不明） — 沼田頼輔『日本紋章学』674コマ | Ishii (Line not recorded) — Numata, Japanese Heraldry, frame 674 |
 | `mitsu-hikiryo` family source | 高野（清和源氏武田支流） — 『日本紋章学』（1926年）673コマ | Takano (Seiwa Genji, Takeda branch) — Japanese Heraldry (1926), frame 673 |
 | `mitsu-hikiryo` family source | 岩本（清和源氏）、宮田 — 『日本紋章学』（1926年）673コマ | Iwamoto (Seiwa Genji) · Miyata — Japanese Heraldry (1926), frame 673 |
-| `maru-ni-de-futatsu-hiki` name | 丸に出二つ引 (まるにでふたつひき) | Two bars projecting through a ring |
-| `maru-ni-de-futatsu-hiki` construction | 同じ幅の横棒を二本、輪を通して渡します。四つの端は角を立てて輪の左右に突き出し、棒の間に白い帯を残します。 | Two equal bars run through a ring. Their four square ends project beyond the curved sides, with a white band between the bars. |
-| `maru-ni-de-futatsu-hiki` source, place | 右頁、二段目、右から三列目「丸ニ出二ツ引」 | right page, second row, third column from the right: 丸ニ出二ツ引 |
 | `ni-hikiryo` name | 丸に二つ引両 (まるにふたつひきりょう) | Two bars in a circle |
 | `ni-hikiryo` construction | 直径の約10分の1の太さの輪に、横棒を二本渡します。棒は、間の白より少し太くします。 | Two level bars across a ring about a tenth of the diameter thick, each bar a little thicker than the white between them. |
 | `ni-hikiryo` source, place | 左頁、四段目、右から三列目「七ッワリ二ッ引」（輪に二本の棒。名前には「七ッワリ」とあります。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, fourth row, third column counted from the right: 七ッワリ二ッ引 (a ring and two bars; the label says divided in seven; the drawing was compared with this cell on 2026-12-06, not measured from it) |

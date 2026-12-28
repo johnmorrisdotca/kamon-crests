@@ -7,6 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ya` | 箭 | 矢 (や) | Arrow |
 | family `ya` description | 這一類別的基本紋樣是「交叉的箭」。題材：武器。 | この系統の基本の紋は「違い矢」です。題材は武器です。 | The base crest of this family is “Crossed arrows”. Motifs: Weapon. |
 | `chigai-ya` name | 交叉的箭 | 違い矢 (ちがいや) | Crossed arrows |
+| `futowa-ni-kage-yahazu` name | 粗圈內的空心箭尾 | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
 | `yahazu` name | 箭尾槽 | 矢筈 (やはず) | Arrow nock |
 | `chigai-yahazu` name | 交叉的箭尾槽 | 違い矢筈 (ちがいやはず) | Crossed arrow nocks |
 | `futatsu-yahazu` name | 兩個箭尾 | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
@@ -16,7 +17,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mushikui-sanbon-ya` name | 蟲蛀的三支箭 | 虫喰い三本矢 (むしくいさんぼんや) | Three worm-eaten arrows |
 | `maru-ni-chigai-ya` name | 圓框內交叉的箭 | 丸に違い矢 (まるにちがいや) | Crossed arrows in a circle |
 | `maru-ni-yahazu` name | 圓框內的箭尾槽 | 丸に矢筈 (まるにやはず) | Arrow nock in a circle |
-| `futowa-ni-kage-yahazu` name | 粗圈內的空心箭尾 | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
 | `maru-ni-ippon-ya` name | 圓框內的一支箭 | 丸に一本矢 (まるにいっぽんや) | One arrow in a circle |
 | `maru-ni-chigai-yahazu` name | 圓框內交叉的箭尾槽 | 丸に違い矢筈 (まるにちがいやはず) | Crossed arrow nocks in a circle |
 | `narabi-ya` name | 並排的箭 | 並び矢 (ならびや) | Arrows side by side |

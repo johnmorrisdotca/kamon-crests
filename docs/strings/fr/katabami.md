@@ -9,13 +9,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `katabami` name | Oxalide | 片喰 (かたばみ) | Wood sorrel |
 | `chukage-katabami` name | Oxalide en demi-ombre | 中陰片喰 (ちゅうかげかたばみ) | Mid-shadow wood sorrel |
 | `futokage-katabami` name | Oxalide à large ombre | 太陰片喰 (ふとかげかたばみ) | Broad-shadow wood sorrel |
+| `inome-katabami` name | Oxalide à yeux en cœur | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
 | `kasane-ken-katabami` name | Oxalide à épées et double contour | 重ね剣片喰 (かさねけんかたばみ) | Layered sword wood sorrel |
 | `mitsu-wari-katabami` name | Trois feuilles d’oxalide divisées | 三つ割り片喰 (みつわりかたばみ) | Three split wood-sorrel leaves |
 | `rokkaku-kumichigai-katabami` name | Oxalide entrelacée en hexagone | 六角組み違い片喰 (ろっかくくみちがいかたばみ) | Hexagonal interlocked wood sorrel |
 | `tsuru-katabami` name | Oxalide à vrilles | 蔓片喰 (つるかたばみ) | Vine wood sorrel |
 | `tsuru-katabami` description | Trois paires de lobes enroulés se rejoignent en pointe. Les espaces entre leurs extrémités restent ouverts. | 先の巻いた葉を三組、外のとがった所でつなぎます。巻きの間は白くあけます。 | Three pairs of curled lobes meet at pointed joints. The spaces between the curled ends stay open. |
 | `yotsu-katabami` name | Oxalide à quatre feuilles | 四つ片喰 (よつかたばみ) | Four-leaf wood sorrel |
-| `inome-katabami` name | Oxalide à yeux en cœur | 猪の目片喰 (いのめかたばみ) | Heart-eye wood sorrel |
 | `maru-ni-katabami` name | Oxalide dans un cercle | 丸に片喰 (まるにかたばみ) | Wood sorrel in a circle |
 | `kikko-ni-katabami` name | Oxalide dans un hexagone | 亀甲に片喰 (きっこうにかたばみ) | Wood sorrel in a hexagon |
 | `futowa-ni-tsuru-katabami` name | Oxalide à vrilles dans un anneau épais | 太輪に蔓片喰 (ふとわにつるかたばみ) | Vine wood sorrel in a thick ring |

@@ -7,6 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ya` | Flecha | 矢 (や) | Arrow |
 | family `ya` description | La forma básica de esta familia es «Flechas cruzadas». Temas: Arma. | この系統の基本の紋は「違い矢」です。題材は武器です。 | The base crest of this family is “Crossed arrows”. Motifs: Weapon. |
 | `chigai-ya` name | Flechas cruzadas | 違い矢 (ちがいや) | Crossed arrows |
+| `futowa-ni-kage-yahazu` name | Culatín de flecha en contorno dentro de un aro grueso | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
 | `yahazu` name | Muesca de flecha | 矢筈 (やはず) | Arrow nock |
 | `chigai-yahazu` name | Muescas de flecha cruzadas | 違い矢筈 (ちがいやはず) | Crossed arrow nocks |
 | `futatsu-yahazu` name | Dos culatines de flecha | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
@@ -16,7 +17,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mushikui-sanbon-ya` name | Tres flechas carcomidas | 虫喰い三本矢 (むしくいさんぼんや) | Three worm-eaten arrows |
 | `maru-ni-chigai-ya` name | Flechas cruzadas en un círculo | 丸に違い矢 (まるにちがいや) | Crossed arrows in a circle |
 | `maru-ni-yahazu` name | Muesca de flecha en un círculo | 丸に矢筈 (まるにやはず) | Arrow nock in a circle |
-| `futowa-ni-kage-yahazu` name | Culatín de flecha en contorno dentro de un aro grueso | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
 | `maru-ni-ippon-ya` name | Una flecha en un círculo | 丸に一本矢 (まるにいっぽんや) | One arrow in a circle |
 | `maru-ni-chigai-yahazu` name | Muescas de flecha cruzadas en un círculo | 丸に違い矢筈 (まるにちがいやはず) | Crossed arrow nocks in a circle |
 | `narabi-ya` name | Flechas lado a lado | 並び矢 (ならびや) | Arrows side by side |

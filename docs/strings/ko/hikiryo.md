@@ -7,9 +7,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `hikiryo` | 줄 (히키료) | 引両 (ひきりょう) | Bar |
 | family `hikiryo` description | 이 계통의 기본 무늬는 ‘두 줄’입니다. 소재는 무늬, 기하학 도형입니다. | この系統の基本の紋は「二つ引両」です。題材は模様、図形です。 | The base crest of this family is “Two bars”. Motifs: Pattern, Geometric shape. |
 | `futatsu-hikiryo` name | 두 줄 | 二つ引両 (ふたつひきりょう) | Two bars |
+| `maru-ni-de-futatsu-hiki` name | 원 밖으로 뻗은 두 줄 | 丸に出二つ引 (まるにでふたつひき) | Two bars projecting through a ring |
 | `maru-ni-hitotsu-hikiryo` name | 원 안의 한 줄 | 丸に一つ引両 (まるにひとつひきりょう) | One bar in a circle |
 | `mitsu-hikiryo` name | 세 줄 | 三つ引両 (みつひきりょう) | Three bars |
-| `maru-ni-de-futatsu-hiki` name | 원 밖으로 뻗은 두 줄 | 丸に出二つ引 (まるにでふたつひき) | Two bars projecting through a ring |
 | `ni-hikiryo` name | 원 안의 두 줄 | 丸に二つ引両 (まるにふたつひきりょう) | Two bars in a circle |
 | `nanatsuwari-futatsu-hikiryo` name | 일곱 등분한 고리 안의 두 줄 | 七つ割り二つ引両 (ななつわりふたつひきりょう) | Two bars in a ring, divided in seven |
 | `hosowa-ni-mitsu-hiki` name | 가는 원 안의 세 줄 | 細輪に三つ引 (ほそわにみつひき) | Three bars in a thin ring |

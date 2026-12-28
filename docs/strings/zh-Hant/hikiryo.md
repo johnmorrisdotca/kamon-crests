@@ -7,9 +7,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `hikiryo` | 引兩 | 引両 (ひきりょう) | Bar |
 | family `hikiryo` description | 這一類別的基本紋樣是「兩道橫條」。題材：紋樣、幾何圖形。 | この系統の基本の紋は「二つ引両」です。題材は模様、図形です。 | The base crest of this family is “Two bars”. Motifs: Pattern, Geometric shape. |
 | `futatsu-hikiryo` name | 兩道橫條 | 二つ引両 (ふたつひきりょう) | Two bars |
+| `maru-ni-de-futatsu-hiki` name | 伸出圓環的兩道橫條 | 丸に出二つ引 (まるにでふたつひき) | Two bars projecting through a ring |
 | `maru-ni-hitotsu-hikiryo` name | 圓框內的一道橫條 | 丸に一つ引両 (まるにひとつひきりょう) | One bar in a circle |
 | `mitsu-hikiryo` name | 三道橫條 | 三つ引両 (みつひきりょう) | Three bars |
-| `maru-ni-de-futatsu-hiki` name | 伸出圓環的兩道橫條 | 丸に出二つ引 (まるにでふたつひき) | Two bars projecting through a ring |
 | `ni-hikiryo` name | 圓框內的兩道橫條 | 丸に二つ引両 (まるにふたつひきりょう) | Two bars in a circle |
 | `nanatsuwari-futatsu-hikiryo` name | 圓框內七等分的兩道橫條 | 七つ割り二つ引両 (ななつわりふたつひきりょう) | Two bars in a ring, divided in seven |
 | `hosowa-ni-mitsu-hiki` name | 細圓框內的三道橫條 | 細輪に三つ引 (ほそわにみつひき) | Three bars in a thin ring |
