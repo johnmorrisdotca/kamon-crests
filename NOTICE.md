@@ -1353,6 +1353,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 七曜 (`shichiyo`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), left page, second row, third column from the right (七ッぼし). Read 2026-12-28. / 2026年12月28日に10コマ左頁、二段目、右から三列目「七ッぼし」を確認しました。
 - 平角 (`hira-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, first row, fifth column from the right (平角). Read 2026-12-28. / 2026年12月28日に22コマ左頁、一段目、右から五列目「平角」を確認しました。
 - 矢筈 (`yahazu`) was measured from [frame 33](https://dl.ndl.go.jp/pid/780551/1/33), left page, second row, fourth column from the right (矢はづ). Read 2026-12-28. / 2026年12月28日に33コマ左頁、二段目、右から四列目「矢はづ」を確認しました。
+- 州浜 (`suhama`) was measured from [frame 45](https://dl.ndl.go.jp/pid/780551/1/45), right page, second row, first column from the right (須濱). Read 2026-12-28. / 2026年12月28日に45コマ右頁、二段目、右から一列目「須濱」を確認しました。
 
 ## Names, readings and houses
 
@@ -1655,7 +1656,6 @@ The other hawk-feather crests were redrawn from their own cells of the 1892 cres
 並び矢 (`narabi-ya`) was measured from frame 29 of the 1892 crest book (right page, fourth row, fourth column from the right). It was redrawn from that cell.
 丸に並び矢 (`maru-ni-narabi-ya`) was measured from frame 29 of the 1892 crest book (left page, third row, first column from the right). It was redrawn from that cell.
 丸に違い矢 (`maru-ni-chigai-ya`) was measured from frame 29 of the 1892 crest book (left page, second row, first column from the right). It was redrawn from that cell.
-州浜 (`suhama`) was measured from frame 45 of the 1892 crest book (left page, first row, third column from the right, the lobes without the ring). It was redrawn from that cell.
 丸に州浜 (`maru-ni-suhama`) was measured from frame 45 of the 1892 crest book (left page, first row, third column from the right). It was redrawn from that cell.
 三つ頭合わせ山形 (`mitsu-kashira-awase-yamagata`) was measured from frame 28 of the 1892 crest book (left page, first row, third column from the right).
 折り合わせ角 (`oriawase-tsuno`) was measured from frame 23 of the 1892 crest book (right page, first row, second column from the right).
