@@ -40,6 +40,8 @@ All notable changes to this project are written here. The format follows
 
 - **雪持ち根笹 (`yukimochi-ne-zasa`).** It now has three stalks, as both books draw it, not five. 茎を五本から、二冊の紋帳のとおり三本にしました。
 
+- **三つ柏瓢箪 (`mitsu-gashiwa-hyotan`).** The three stems now join in the middle, as both books draw them. 三つの茎を、二冊の紋帳のとおり中心でつなぎました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。

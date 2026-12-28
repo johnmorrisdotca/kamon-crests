@@ -91,7 +91,7 @@ export const hyotanBuild = (c: Builder): void => {
   c.fill("bottle-gourd", toPath([outline], { k: 1 }));
 };
 
-/** A wider open arrangement of three inward-pointing bottle gourds. */
+/** A wider arrangement of three inward-pointing bottle gourds whose stems join in the middle, a shallow notch between each pair. */
 export const mitsuChigaiHyotanBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, 96);
@@ -99,4 +99,7 @@ export const mitsuChigaiHyotanBuild = (c: Builder): void => {
   for (const turn of [0, 120, 240]) {
     c.fill("bottle-gourd", toPath([radiantGourd(30, 18, 7.8)], { k: 1, turn }));
   }
+  const at = (x: number, y: number, turn: number): V => [x * Math.cos(turn) + y * Math.sin(turn), y * Math.cos(turn) - x * Math.sin(turn)];
+  const corners = [0, 1, 2].flatMap((i) => [at(-6.5, 14, (i * 2 * Math.PI) / 3), at(6.5, 14, (i * 2 * Math.PI) / 3), at(0, 9, ((i * 2 + 1) * Math.PI) / 3)]);
+  c.fill("bottle-gourd", toPath([corners.map((from, i) => seg(from, corners[(i + 1) % corners.length] as V))], { k: 1 }));
 };
