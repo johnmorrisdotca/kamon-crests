@@ -186,7 +186,7 @@ const kikyoBuild = (c: Parameters<(typeof umeBachi)["build"]>[0], reach: number)
 export const kikyo = defineCrest({
   id: "kikyo",
   source: { ...MEIJI_MONCHO, frame: 40, place: { en: "right page, second row, fifth column from the right: きゝやう", ja: "右頁、二段目、右から五列目「きゝやう」" }, read: "2026-12-28", measured: true },
-  measured: "The 1891 crest book's cell (frame 40, right page, second row, fifth column from the right, きゝやう), read with the centre at (0, 0) and the tip of a petal at 100: the notches between petals about 62 out; each shoulder about one circle of 32 on (6, 57), the petal about 78 across; the edge hollow for the last stretch up to a sharp tip; the five stamens to about 46; and a small round centre.",
+  measured: "The 1891 crest book's cell (frame 40, right page, second row, fifth column from the right, きゝやう), read with the centre at (0, 0) and the tip of a petal at 100: the notches between petals about 62 out; each shoulder about one circle of 31 on (6, 57), the petal about 78 across; the edge hollow for the last stretch up to a sharp tip; the five stamens to about 46; and a small round centre.",
   name: { en: "Bellflower", ja: "桔梗" },
   reading: "ききょう",
   romaji: "kikyō",
@@ -223,7 +223,7 @@ export const kikyo = defineCrest({
 export const maruNiKikyo = defineCrest({
   id: "maru-ni-kikyo",
   source: { ...MEIJI_MONCHO, frame: 40, place: { en: "left page, first row, first column from the right: 丸に桔梗", ja: "左頁、一段目、右から一列目「丸に桔梗」" }, read: "2026-12-28", measured: true },
-  measured: "The 1891 crest book's cell (frame 40, left page, first row, first column from the right, 丸に桔梗): the same bellflower as its きゝやう, with a tip of each petal pointed to a ring. The ring is the package's medium ring (rule 6), with its usual white inside; the book's ring is a little thinner and its petals reach it.",
+  measured: "The 1891 crest book's cell (frame 40, left page, first row, first column from the right, 丸に桔梗): the same bellflower as its きゝやう, one petal pointing up, inside a ring. The ring is the package's medium ring (rule 6), with its usual white inside; the book's ring is a little thinner and its petals reach it.",
   name: { en: "Bellflower in a circle", ja: "丸に桔梗" },
   reading: "まるにききょう",
   romaji: "maru ni kikyō",

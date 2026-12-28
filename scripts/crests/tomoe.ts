@@ -343,7 +343,7 @@ export const migiFutatsuTomoe = defineCrest({
 export const migiHitotsuTomoe = defineCrest({
   id: "migi-hitotsu-tomoe",
   source: { ...MEIJI_MONCHO, frame: 11, place: { en: "left page, first row, fourth column from the right: 右一ッどもへ", ja: "左頁、一段目、右から四列目「右一ッどもへ」" }, read: "2026-12-28", measured: true },
-  measured: "The 1891 crest book's cell (frame 11, 右一ッどもへ), read as circles through the edges of its white horn, in hundredths of the outer circle's radius, the centre at (0, 0), x to the right and y up. The outer edge is one circle: 54.3 on (6.1, -20.8). The inner edge is a ruled tangent from the left point to the head, the head 42 on (3, -25.4), and then the back on (-19.3, -29.4), which touches the outer circle where the tail ends, about 213 degrees clockwise from the top. The book's two lines run as one for the last stretch, so the white narrows there to nothing on the outer circle. The 1892 book has only the left-turning comma.",
+  measured: "The 1891 crest book's cell (frame 11, 右一ッどもへ), read as circles through the edges of its white horn, in hundredths of the outer circle's radius, the centre at (0, 0), x to the right and y up. The outer edge is a circle of 54.3 on (6.1, -20.8) and, from the lower right, a flatter one that runs down onto the back. The inner edge is a ruled tangent from the left point to the head, the head 42 on (3, -25.4), and then the back on (-19.3, -29.4), which touches the outer circle where the tail ends, about 213 degrees clockwise from the top. Toward the tip the inner edge leaves the back in two arcs, 2.4 inside it at the narrowest, and meets it again at the tip. The book's two lines run as one for the last stretch, so the white narrows there to nothing on the outer circle. The 1892 book has only the left-turning comma.",
   name: { en: "Right one-comma tomoe", ja: "右一つ巴" },
   reading: "みぎひとつどもえ",
   romaji: "migi hitotsudomoe",
@@ -352,8 +352,8 @@ export const migiHitotsuTomoe = defineCrest({
   families: [],
   aliases: ["hitotsudomoe", "hitotsu tomoe", "one tomoe", "一つ巴", "丸に右一つ巴", "maru ni migi hitotsu tomoe"],
   construction: {
-    en: "One comma fills the outer circle: its head stands over the middle and its tail runs under it to the lower left, thinning to a point on the outer circle. The white is one horn. Its outer edge is one circle. Its inner edge is a ruled line from the left point touching the head's circle, then the head, then the wider back, which touches the head on the right and the outer circle at the tail's end.",
-    ja: "巴一つで外円をいっぱいに使います。頭は真ん中の上にあり、尾は頭の下を回って左下で細くなり、外円の上で尖ります。白い部分は角の形が一本だけです。外側の縁は一つの円です。内側の縁は、左の先から頭の円に接する直線を引き、次に頭の円、そのあと大きい円に沿います。大きい円は、右側で頭の円に接し、尾の先で外円に接します。",
+    en: "One comma fills the outer circle: its head stands over the middle and its tail runs under it to the lower left, thinning to a point on the outer circle. The white is one horn. Its outer edge is a circle and then a flatter arc down the tail. Its inner edge is a ruled line from the left point touching the head's circle, then the head, then the wider back, and two last arcs that narrow the white to the tip, where the back touches the outer circle.",
+    ja: "巴一つで外円をいっぱいに使います。頭は真ん中の上にあり、尾は頭の下を回って左下で細くなり、外円の上で尖ります。白い部分は角の形が一本だけです。外側の縁は、一つの円と、そこから尾へ下るゆるい弧でできています。内側の縁は、左の先から頭の円に接する直線を引き、次に頭の円と大きい円に沿い、最後は二つの弧で白い部分を先まで細くします。大きい円は、尾の先で外円に接します。",
   },
   build(c) {
     migiHitotsuBuild(c);
