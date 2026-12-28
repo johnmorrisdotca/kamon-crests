@@ -1,51 +1,62 @@
-// The header every page of the demo shows (api.html is the docs site's index of the reference, so it has none): the same pages in the same order with the current one marked, the Resources menu, and
+// The header every page of the demo shows: the same pages in the same order with the current one marked, the Resources menu, and
 // the family's Menu. The Menu's own behaviour (open, close, keys, placement) is tested in kazoku-ui; this checks the pages and that
 // the language and the cloth chosen in it follow the visitor from page to page.
 import { expect, test } from "@playwright/test";
 
 import { WORDS } from "../scripts/demo-words.ts";
+import { headerLink } from "./header.mjs";
 
 const PAGES = [
   ["/", "demo"],
   ["/search.html", "search"],
   ["/coverage/", "coverage"],
   ["/build/", "build"],
+  ["/api.html", "api"],
 ];
 const ORDER = ["demo", "search", "build", "coverage", "docs", "api", "help"];
 const SAY = { demo: "pageBack", search: "search", docs: "pageDocs", api: "pageApi", coverage: "pageCoverage", build: "pageBuild", help: "pageHelp" };
 const RESOURCES = ["docs", "api", "help"];
 const REPO = "https://github.com/johnmorrisdotca/kamon-crests";
 
-const pageLinks = (page) => page.locator("header nav a[data-say]:not([data-say='nameLink'])");
-const menuOf = (page) => page.locator("header kazoku-menu.fam-menu");
+const menuOf = (page) => page.locator("header > nav > kazoku-menu.fam-menu");
+const pageLinks = (page) => page.locator('header > nav > a[data-say], header > nav > kazoku-menu[which="resources"] > a[data-say]');
+const menuLinks = (page) => menuOf(page).locator(".fam-menu-pages > a[data-say]");
 const speak = async (page, lang) => {
-  await page.locator("header kazoku-language-picker button.opener").click();
-  await page.locator(`header kazoku-language-picker button[data-v="${lang}"]`).click();
+  await page.locator("header > nav > kazoku-language-picker button.opener").click();
+  await page.locator(`header > nav > kazoku-language-picker button[data-v="${lang}"]`).click();
 };
 
 for (const [path, here] of PAGES) {
   test(`${path} shows the same pages in the same order, with this one marked`, async ({ page }) => {
     await page.goto(`${path}?lang=en`);
-    const links = pageLinks(page);
-    await expect(links).toHaveText(ORDER.map((name) => WORDS.en[SAY[name]]));
+    const names = ORDER.map((name) => WORDS.en[SAY[name]]);
+    await expect(pageLinks(page)).toHaveText(names);
+    await expect(menuLinks(page)).toHaveText(names);
     // The pages beside the Resources menu are pills; docs, API and help are in the Resources menu.
-    await expect(page.locator("header nav > a[data-say]")).toHaveText(ORDER.filter((name) => !RESOURCES.includes(name)).map((name) => WORDS.en[SAY[name]]));
-    await expect(page.locator("header kazoku-menu[which=resources] > a")).toHaveText(RESOURCES.map((name) => WORDS.en[SAY[name]]));
+    await expect(page.locator("header > nav > a[data-say]")).toHaveText(ORDER.filter((name) => !RESOURCES.includes(name)).map((name) => WORDS.en[SAY[name]]));
+    await expect(page.locator("header > nav > kazoku-menu[which=resources] > a")).toHaveText(RESOURCES.map((name) => WORDS.en[SAY[name]]));
     // Exactly one is the current page, and it is this one: a pill, or the Resources menu's button when it is one of its links.
-    const marked = RESOURCES.includes(here) ? page.locator("header kazoku-menu[which=resources]") : page.locator(`header nav > a[data-say="${SAY[here]}"]`);
-    await expect(page.locator('header nav > :is(a[data-say], kazoku-menu)[aria-current="page"]')).toHaveCount(1);
+    const marked = RESOURCES.includes(here) ? page.locator("header > nav > kazoku-menu[which=resources]") : page.locator(`header > nav > a[data-say="${SAY[here]}"]`);
+    await expect(page.locator('header > nav > :is(a[data-say], kazoku-menu)[aria-current="page"]')).toHaveCount(1);
     await expect(marked).toHaveAttribute("aria-current", "page");
+    const current = menuLinks(page).and(page.locator('[aria-current="page"]'));
+    await expect(current).toHaveCount(1);
+    await expect(current).toHaveAttribute("data-say", SAY[here]);
     // The same links go to the same places from every page.
-    const where = await links.evaluateAll((nodes) => nodes.map((node) => new URL(node.href).href));
     const origin = new URL(page.url()).origin;
-    expect(where).toEqual([`${origin}/`, `${origin}/search.html`, `${origin}/build/`, `${origin}/coverage/`, `${origin}/docs/`, `${origin}/api.html`, `${REPO}/blob/main/docs/guides/draw-a-crest.md`]);
+    const destinations = [`${origin}/`, `${origin}/search.html`, `${origin}/build/`, `${origin}/coverage/`, `${origin}/docs/`, `${origin}/api.html`, `${REPO}/blob/main/docs/guides/draw-a-crest.md`];
+    for (const links of [pageLinks(page), menuLinks(page)]) {
+      expect(await links.evaluateAll((nodes) => nodes.map((node) => node.href))).toEqual(destinations);
+    }
   });
 }
 
 test("says the pages in Japanese, on every page", async ({ page }) => {
   for (const [path] of PAGES) {
     await page.goto(`${path}?lang=ja`);
-    await expect(pageLinks(page)).toHaveText(ORDER.map((name) => WORDS.ja[SAY[name]]));
+    const names = ORDER.map((name) => WORDS.ja[SAY[name]]);
+    await expect(pageLinks(page)).toHaveText(names);
+    await expect(menuLinks(page)).toHaveText(names);
   }
 });
 
@@ -58,7 +69,8 @@ test("changes the language in the header and the cloth in the Menu, and both sta
   await menuOf(page).locator('[data-cloth="black"]').click();
   await expect(page.locator("html")).toHaveAttribute("data-cloth", "black");
   await expect(menuOf(page).locator('[data-cloth="black"]')).toHaveAttribute("aria-checked", "true");
-  await page.locator('header nav > a[data-say="pageBuild"]').click();
+  const build = await headerLink(page, 'a[data-say="pageBuild"]');
+  await build.click();
   await expect(page).toHaveURL(/\/build\//);
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
   await expect(page.locator("html")).toHaveAttribute("data-cloth", "black");

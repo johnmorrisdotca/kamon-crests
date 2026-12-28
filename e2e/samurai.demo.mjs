@@ -3,10 +3,11 @@
 import { expect, test } from "@playwright/test";
 
 import { SAMURAI } from "../scripts/samurai.mjs";
+import { headerLink } from "./header.mjs";
 
 test("shows each samurai with their crests, drawn ones opening their cards in the tab and wanted ones linking to an issue", async ({ page }) => {
   await page.goto("/samurai/");
-  const cards = page.locator("#samurai > li");
+  const cards = page.locator("#samurai-list > li");
   await expect(cards).toHaveCount(SAMURAI.length);
   const nobunaga = page.getByTestId("sam-oda-nobunaga");
   await expect(nobunaga).toContainText("Oda Nobunaga");
@@ -71,7 +72,7 @@ test("keeps a Samurai crest painted while its hover preview loads and starts", a
     await request;
     expect(await svg.innerHTML()).toBe(finished);
 
-    const tab = page.getByRole("tab", { name: "Samurai" });
+    const tab = page.locator("[data-family-tabs]").getByRole("tab", { name: "Samurai" });
     await tab.hover();
     const response = page.waitForResponse(steps);
     releaseSteps();
@@ -117,8 +118,8 @@ test("previews a Samurai crest on keyboard focus and restores the finished crest
   await tile.focus();
   await expect(picture).toHaveAttribute("animate", "");
   await expect.poll(() => picture.evaluate((element) => element.at)).toBeGreaterThanOrEqual(0);
-  await expect(page.locator("#samurai kamon-crest[animate]")).toHaveCount(1);
-  await page.getByRole("tab", { name: "Samurai" }).focus();
+  await expect(page.locator("#samurai-list kamon-crest[animate]")).toHaveCount(1);
+  await page.locator("[data-family-tabs]").getByRole("tab", { name: "Samurai" }).focus();
   await expect(picture).not.toHaveAttribute("animate", "");
   await expect.poll(() => picture.evaluate((element) => element.at)).toBe(-1);
 });
@@ -137,11 +138,11 @@ test("follows the page's language, and fits the screen", async ({ page }) => {
 
 test("Samurai is a front-page tab and the header still links to the guide for helping draw", async ({ page }) => {
   await page.goto("/");
-  await page.getByRole("tab", { name: "Samurai" }).click();
+  await page.locator("[data-family-tabs]").getByRole("tab", { name: "Samurai" }).click();
   await expect(page.getByRole("tabpanel", { name: "Samurai" })).toBeVisible();
   await expect(page).toHaveURL(/tab=samurai/);
-  await page.locator("header kazoku-menu[which=resources] button.opener").click();
-  await expect(page.locator('a[href$="docs/guides/draw-a-crest.md"]')).toBeVisible();
+  const guide = await headerLink(page, 'a[href$="docs/guides/draw-a-crest.md"]', { resource: true });
+  await expect(guide).toBeVisible();
 });
 
 test("filters Samurai by clan and crest, restores the URL state and clears the choices", async ({ page }) => {

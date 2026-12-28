@@ -9,9 +9,9 @@ test("ranks every crest from the simplest, each with its counts under it, withou
   await page.goto("/");
   await expect(page.getByTestId("grid").locator(".counts")).toHaveCount(0);
   const all = await page.getByTestId("grid").locator("li").count();
-  await page.getByRole("tab", { name: "Complexity" }).click();
+  await page.locator("#view-complexity").and(page.getByRole("button", { name: "Complexity", exact: true })).click();
   await expect(page).toHaveURL(/tab=complexity/);
-  await expect(page.getByRole("tab", { name: "Complexity" })).toHaveAttribute("aria-selected", "true");
+  await expect(page.locator("#view-complexity").and(page.getByRole("button", { name: "Complexity", exact: true }))).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByTestId("blurb")).toContainText("from the simplest to the most complex");
   await expect(page.getByTestId("grid").locator("li")).toHaveCount(all);
   // The crests still being redrawn show no counts: theirs would be of a traced drawing.
@@ -31,7 +31,7 @@ test("ranks every crest from the simplest, each with its counts under it, withou
   expect(redrawing.filter(Boolean)).toHaveLength(waiting);
   expect(redrawing.slice(-waiting).every(Boolean)).toBe(true);
   await expect(page.getByTestId("tile-fuji-no-maru").locator(".note")).toHaveText("Being redrawn");
-  await page.getByRole("tab", { name: "Catalogue" }).click();
+  await page.locator("#view-catalogue").and(page.getByRole("button", { name: "Catalogue", exact: true })).click();
   await expect(page.getByTestId("grid").locator(".redrawing")).toHaveCount(0);
   await expect(page.locator("details")).toHaveCount(0);
 });
@@ -55,11 +55,13 @@ test("ranks by any count, either way, and narrows by the parts chips", async ({ 
   expect(ids.filter((id) => /^maru-ni-/.test(id)).length).toBeGreaterThan(3);
   expect(ids).toContain("nozoki-umebachi");
   // The choices stay when the view changes, and come back from the address.
-  await page.getByRole("tab", { name: "Catalogue" }).click();
+  await page.locator("#view-catalogue").and(page.getByRole("button", { name: "Catalogue", exact: true })).click();
   await expect(page.getByTestId("grid").locator("li")).toHaveCount(ids.length);
   await expect(page.getByTestId("sort-row")).toBeHidden();
   await page.goto("/?tab=complexity&by=steps&order=desc&lang=ja");
-  await expect(page.getByRole("tab", { name: "複雑さ" })).toHaveAttribute("aria-selected", "true");
+  const complexity = page.locator("#view-complexity");
+  await expect(complexity).toHaveAccessibleName("複雑さ");
+  await expect(complexity).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByTestId("sort-row").getByRole("button", { name: "手順" })).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByTestId("tile-janome").locator(".counts")).toHaveText("点数 15・手順 8・円 2・直線 0・弧 2");
 });

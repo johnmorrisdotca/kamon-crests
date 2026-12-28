@@ -65,7 +65,7 @@ const remember = () => {
 };
 
 const button = (label: string, pressed: boolean, onClick: () => void) => {
-  const node = make("button", { type: "button", textContent: label });
+  const node = make("button", { type: "button", className: "fam-chip", textContent: label });
   node.setAttribute("aria-pressed", String(pressed));
   node.addEventListener("click", onClick);
   return node;
@@ -128,7 +128,7 @@ const render = () => {
         render();
       });
       node.dataset.testid = `chapter-${id}`;
-      node.className = "cov-chapter";
+      node.classList.add("cov-chapter");
       node.append(make("span", { className: "cov-name", textContent: chapterName(id) }), make("span", { className: "cov-have", textContent: `${number(own.have)} / ${number(own.total)} · ${percent(own.have, own.total)}` }), bar(own.have, own.total));
 
       return make("li", {}, node);
@@ -148,7 +148,7 @@ const render = () => {
         render();
       });
       node.dataset.testid = `family-${one.key}`;
-      node.className = "cov-family";
+      node.classList.add("cov-family");
       node.append(
         make("span", { className: "cov-name", textContent: ja() ? one.family : one.en || one.family }),
         make("small", { textContent: ja() ? one.en : one.family }),

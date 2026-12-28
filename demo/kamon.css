@@ -4,24 +4,18 @@ html { touch-action: manipulation; }
 :root { --tile: 150px; }
 @media (max-width: 520px) { :root { --tile: 128px; } }
 
-.fam-tabs { margin: 0 0 12px; gap: 4px; }
-.fam-tabs button { font-size: 1rem; }
+.browse-views { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
 .blurb { color: var(--muted); font-size: .9rem; line-height: 1.5; max-width: 75ch; }
 .fam-panel > .fam-row .fam-field { flex: 1 1 14rem; width: 0; min-width: 11rem; font-size: 1rem; }
 .fam-label { min-width: 5.5rem; }
 @media (max-width: 520px) { .fam-panel > .fam-row .fam-label { min-width: 100%; } .fam-panel > .fam-row .fam-field { flex-basis: 100%; } }
 /* The rows of choices: a row of chips that wraps, never a fold. */
 .choices { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; flex: 1 1 18rem; }
-.choices button { min-height: 44px; border: 1px solid var(--rule); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 0 12px; font: inherit; font-size: .9rem; font-weight: 600; font-variant-numeric: tabular-nums; }
-.choices button:hover:not(:disabled) { border-color: var(--ink); }
-.choices button[aria-pressed="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
 .choices button:disabled { opacity: .45; cursor: default; }
 .choices .n { margin-left: 6px; color: var(--muted); font-weight: 400; }
 .choices button[aria-pressed="true"] .n { color: inherit; opacity: .7; }
 /* The search stays in view, with one fold for the choices. */
 .demo-main { --tile: 128px; }
-.demo-tabs { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
-.demo-tabs button { overflow-wrap: anywhere; }
 .demo-main .fam-panel > h2 { font-size: 1.2rem; }
 .browse-controls { display: grid; gap: 14px; }
 .browse-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
@@ -39,7 +33,6 @@ html { touch-action: manipulation; }
 .filters .fam-row { display: grid; grid-template-columns: minmax(6rem, 9rem) minmax(0, 1fr); align-items: start; gap: 4px 8px; margin: 0; }
 .filters .fam-label { min-width: 0; padding-block: 12px; font-size: .72rem; }
 @media (max-width: 600px) {
-  .demo-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .browse-search { flex-basis: 100%; }
   .active-filters { order: 1; flex-basis: 100%; }
   .active-filters .fam-button { min-height: 44px; }
@@ -52,8 +45,8 @@ html { touch-action: manipulation; }
 /* The grid: every tile the same size, so filtering moves nothing but the tiles. */
 .grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--tile), 1fr)); gap: 10px; }
 .grid li { min-width: 0; }
-.tile { width: 100%; height: 100%; min-height: 44px; display: grid; grid-template-rows: auto auto; gap: 6px; padding: 10px 8px; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); color: inherit; text-align: center; cursor: pointer; font: inherit; }
-.tile:hover { border-color: var(--ink); }
+button.tile, a.tile, div.tile { width: 100%; height: 100%; min-height: 44px; display: grid; grid-template-rows: auto auto; gap: 6px; padding: 10px 8px; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); color: inherit; text-align: center; cursor: pointer; font: inherit; }
+button.tile:hover, a.tile:hover { border-color: var(--ink); }
 .pic { display: flex; align-items: center; justify-content: center; min-width: 0; color: var(--ink); }
 .label { display: grid; gap: 2px; min-width: 0; }
 .label .name { font-size: .85rem; font-weight: 600; line-height: 1.25; overflow-wrap: anywhere; }
@@ -92,7 +85,7 @@ html { touch-action: manipulation; }
 .latest-tag-new { background: color-mix(in srgb, var(--good) 12%, var(--surface)); }
 .latest-tag-fixed { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
 .latest-note { margin-top: 2px; font-size: .86rem; line-height: 1.45; }
-@media (max-width: 520px) { .latest-row { grid-template-columns: 72px minmax(0, 1fr); gap: 10px; padding: 8px; } .latest-picture { min-height: 72px; } .fam-tabs button { min-width: 0; padding-inline: 2px; font-size: .9rem; } }
+@media (max-width: 520px) { .latest-row { grid-template-columns: 72px minmax(0, 1fr); gap: 10px; padding: 8px; } .latest-picture { min-height: 72px; } }
 
 /* The crest's window is kazoku-ui's detail view: the drawing first and as large as the room allows, its player under it, the name and the tabs beside it (a phone: under it). */
 .detail { --kazoku-ink: var(--ink); --kazoku-surface: var(--surface); --kazoku-line: var(--rule); --kazoku-accent: var(--accent); }
@@ -146,7 +139,6 @@ kazoku-detail-view { --_full: min(100vw, 43dvh); }
 .player .fam-button { min-width: 44px; }
 .part-about { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.45; min-height: 2.9em; }
 #parts-row { display: flex; flex-wrap: wrap; gap: 6px; }
-#parts-row .fam-chip[aria-pressed="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
 #part-actions { align-items: center; }
 #part-actions[hidden] { display: none; }
 #more-part { font-size: .9rem; }
@@ -190,13 +182,13 @@ kazoku-embed-panel kamon-crest[controls] { width: 100%; }
 .shortlist-card a { font-size: .82rem; }
 .shortlist-card p[data-stale="true"] { color: var(--ink); font-weight: 600; padding-left: 8px; border-left: 3px solid var(--accent); }
 .shortlist-pick > span:last-child { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; min-height: 2.5em; line-height: 1.25; }
-.shortlist-pick { display: grid; gap: 4px; padding: 4px; font: inherit; font-size: .9rem; color: var(--ink); background: var(--surface); border: 2px solid var(--rule); border-radius: 8px; cursor: pointer; }
+button.shortlist-pick { display: grid; gap: 4px; padding: 4px; font: inherit; font-size: .9rem; color: var(--ink); background: var(--surface); border: 2px solid var(--rule); border-radius: 8px; cursor: pointer; }
 @media (max-width: 600px) { .shortlist-pick { font-size: .8rem; } .shortlist-pick > span:last-child { min-height: 3.75em; } }
-.shortlist-pick[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+button.shortlist-pick[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
 #detail-shortlist-status:empty { display: none; }
 #detail-shortlist-status { margin: 6px 0 10px; }
 .shortlist-thumb { background: repeating-conic-gradient(#dedede 0 25%, white 0 50%) 0 / 12px 12px; }
-.swatch[data-value=""] { background: repeating-conic-gradient(#dedede 0 25%, white 0 50%) 0 0 / 10px 10px content-box; }
+button.swatch[data-value=""] { background: repeating-conic-gradient(#dedede 0 25%, white 0 50%) 0 0 / 10px 10px content-box; }
 .shortlist-thumb { display: block; aspect-ratio: 1; }
 .shortlist-thumb img { display: block; width: 100%; height: 100%; }
 .shortlist-pick:focus-visible, .shortlist-card .fam-button:focus-visible, .export-panel :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -228,7 +220,7 @@ kazoku-embed-panel kamon-crest[controls] { width: 100%; }
 .detail-family { margin: 0; color: var(--muted); font-size: .85rem; overflow-wrap: anywhere; }
 .variants-count { margin: 0 0 8px; color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; }
 .variants-row, .similar-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; margin: 0; padding: 2px; list-style: none; }
-.vtile { width: 100%; min-height: 44px; display: grid; grid-template-rows: auto auto; gap: 6px; justify-items: center; align-content: start; padding: 8px 6px; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); color: inherit; font: inherit; cursor: pointer; }
+button.vtile, a.vtile { width: 100%; min-height: 44px; display: grid; grid-template-rows: auto auto; gap: 6px; justify-items: center; align-content: start; padding: 8px 6px; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); color: inherit; font: inherit; cursor: pointer; }
 /* The crests most like this one, as a grid, with a choice of what "like" means. */
 .similar-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; min-height: 44px; margin-bottom: 6px; }
 .similar-head h3 { display: flex; align-items: center; min-height: 44px; margin: 0; }
@@ -242,9 +234,9 @@ kazoku-embed-panel kamon-crest[controls] { width: 100%; }
 .similar-row .vtile { text-decoration: none; }
 .similar-row .why { min-height: 2.4em; }
 .vtile .why { color: var(--muted); font-size: .62rem; line-height: 1.2; text-align: center; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.vtile:hover { border-color: var(--ink); }
+button.vtile:hover, a.vtile:hover { border-color: var(--ink); }
 .vtile:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.vtile[aria-current="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); background: color-mix(in srgb, var(--ink) 6%, var(--surface)); cursor: default; }
+button.vtile[aria-current="true"], a.vtile[aria-current="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); background: color-mix(in srgb, var(--ink) 6%, var(--surface)); cursor: default; }
 .vtile .pic { color: var(--ink); }
 .vtile .name { min-height: 2.5em; font-size: .72rem; line-height: 1.25; text-align: center; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .variants-name { min-height: 1.4em; margin: 2px 0 0; color: var(--muted); font-size: .82rem; line-height: 1.4; overflow-wrap: anywhere; }
@@ -258,7 +250,7 @@ kazoku-embed-panel kamon-crest[controls] { width: 100%; }
 .colour-row .fam-label { min-width: 6.5rem; }
 .swatches { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0; }
 /* Each swatch is 44px to the touch with a 28px patch in it, the chosen one ringed, as the cloth patches are. */
-.swatch { width: 44px; height: 44px; padding: 8px; border: 0; border-radius: 12px; background: linear-gradient(var(--swatch), var(--swatch)) content-box, linear-gradient(var(--rule), var(--rule)) center / 30px 30px no-repeat; box-shadow: inset 0 0 0 8px transparent; cursor: pointer; }
+button.swatch { width: 44px; height: 44px; padding: 8px; border: 0; border-radius: 12px; background: linear-gradient(var(--swatch), var(--swatch)) content-box, linear-gradient(var(--rule), var(--rule)) center / 30px 30px no-repeat; box-shadow: inset 0 0 0 8px transparent; cursor: pointer; }
 .swatch[aria-pressed="true"] { outline: 2px solid currentColor; outline-offset: -5px; }
 .swatch-field { width: 44px; height: 44px; padding: 8px; border: 0; background: transparent; cursor: pointer; }
 .swatch-field[data-chosen="true"] { outline: 2px solid currentColor; outline-offset: -5px; border-radius: 12px; }

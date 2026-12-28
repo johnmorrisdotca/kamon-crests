@@ -4,9 +4,9 @@
  * @example
  * ```ts
  * import { VERSION } from "@johnmorrisdotca/kamon-crests";
- * console.log(VERSION); // "1.31.0"
+ * console.log(VERSION); // "1.31.1"
  * ```
  */
-const VERSION = "1.31.0";
+const VERSION = "1.31.1";
 
 export { VERSION };

@@ -52,7 +52,9 @@ const statsText = (stats: CrestStats, keys: (keyof CrestStats)[] = [...COUNTS, "
 const complexityText = (stats: CrestStats) => `${say("complexity")} ${stats.meter}${ja() ? "・" : " · "}${termName(GRADES[stats.grade - 1])}`;
 const KINDS: MotifTerm["kind"][] = ["plant", "animal", "object", "shape", "sky"];
 const FRAME_CHOICES = ["all", "none", "ring", "hexagon", "mokko"];
-const TABS = ["catalogue", "samurai", "latest", "book", "complexity", "parts", "shortlist"];
+const VIEWS = ["catalogue", "latest", "complexity", "parts", "shortlist"];
+const TABS = [...VIEWS, "samurai", "book"];
+const familyTab = (view: string) => VIEWS.includes(view) ? "browse" : view;
 const BROWSE_TABS = ["catalogue", "samurai", "latest", "complexity"];
 const FILTERS_KEY = "kamon-catalogue-filters";
 const FILTER_DEFAULTS: { frame: string; kind: MotifTerm["kind"] | "all"; motif: string; count: string; arrangement: string; used: boolean; origin: CrestRecord["origin"] | "all"; grouped: boolean; kana: string; motifFamily: string; turn: "" | "left" | "right" } = { frame: "all", kind: "all", motif: "all", count: "any", arrangement: "any", used: false, origin: "all", grouped: false, kana: "", motifFamily: "", turn: "" };
@@ -64,7 +66,26 @@ const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 
 const asked = new URLSearchParams(location.search);
 const pick = <T extends string, F>(value: string | null, allowed: readonly T[], fallback: F): T | F => (value !== null && allowed.includes(value as T) ? value as T : fallback);
-const initialTab = pick(asked.get("tab"), TABS, "catalogue");
+// The old catalogue links name a view in the query, a tab or panel in the fragment, or a book cell or clan.
+const addressView = (params: URLSearchParams) => {
+  const hash = location.hash.slice(1);
+  if (hash.startsWith("cell-")) return "book";
+  if (hash.startsWith("sam-")) return "samurai";
+  const name = hash.replace(/^tab-/, "").replace(/-panel$/, "");
+  if (name === "more" || name === "use") return name;
+  const query = pick(params.get("tab"), TABS, "catalogue");
+  return pick(name, TABS, name === "browse" && !VIEWS.includes(query) ? "catalogue" : query);
+};
+const initialTab = addressView(asked);
+let browseView = VIEWS.includes(initialTab) ? initialTab : "catalogue";
+if (initialTab === "book") {
+  asked.set("tab", "book");
+  const cell = /^#cell-(\d+)-([LR])-/.exec(location.hash);
+  if (cell) {
+    asked.set("frame", cell[1]);
+    asked.set("page", cell[2]);
+  }
+}
 const browse = BROWSE_TABS.includes(initialTab) ? asked : new URLSearchParams();
 const linkedSimilar = manifest(asked.get("similar") ?? "");
 const state = {
@@ -94,7 +115,8 @@ const remember = (push = false) => {
   const query = url.searchParams;
   const put = (key: string, value: string | boolean | null, plain: string | boolean | null | undefined) => (value === plain || value === "" || value === null || value === false ? query.delete(key) : query.set(key, value === true ? "1" : value));
   for (const key of [...BOOK_PARAMS, ...FILTER_PARAMS, "group", "release"]) query.delete(key);
-  put("tab", state.tab, "catalogue");
+  const page = familyTab(state.tab);
+  put("tab", TABS.includes(state.tab) ? state.tab : null, "catalogue");
   if (BROWSE_TABS.includes(state.tab)) {
     if (state.tab === "complexity") {
       put("by", state.by, "score");
@@ -117,8 +139,10 @@ const remember = (push = false) => {
   if (state.tab === "parts") put("group", state.group, "plant");
   if (state.tab === "book") {
     bookPanel.writeUrl(query);
-    url.hash = bookPanel.hash;
-  } else if (url.hash.startsWith("#cell-")) {
+    url.hash = bookPanel.hash || "book";
+  } else if (page !== "browse") {
+    if (page !== "samurai" || !url.hash.startsWith("#sam-")) url.hash = page;
+  } else if (url.hash !== "#browse") {
     url.hash = "";
   }
   put("open", state.similar ? null : state.open, null);
@@ -133,7 +157,7 @@ const remember = (push = false) => {
 };
 
 const button = (label: string | null, pressed: boolean, onClick: () => void, extra: Partial<HTMLButtonElement> = {}) => {
-  const node = make("button", { type: "button", textContent: label, ...extra });
+  const node = make("button", { type: "button", className: "fam-chip", textContent: label, ...extra });
   node.setAttribute("aria-pressed", String(pressed));
   node.addEventListener("click", onClick);
   return node;
@@ -528,7 +552,7 @@ const renderBrowse = (view: string) => {
   else {
     const ranked = state.tab === "complexity";
     $("blurb").textContent = say(ranked ? "blurb_complexity" : "blurb_catalogue");
-    $("catalogue-panel").setAttribute("aria-labelledby", `tab-${state.tab}`);
+    $("catalogue-panel").setAttribute("aria-labelledby", `view-${state.tab}`);
     paintGrid(ranked ? rankCrests({ by: state.by, order: state.order }, found) : found, ranked, !ranked && state.grouped);
     const { text, ...filters } = queryOf(null);
     const showBook = !ranked && text !== undefined && Object.keys(filters).every((key) => key === "origin") && state.origin !== "variant";
@@ -537,22 +561,31 @@ const renderBrowse = (view: string) => {
   renderFilters(view, countFacets, found, allowed?.size ?? MANIFEST.length, anyShown);
 };
 
-const refresh = () => {
+const refresh = (writeAddress = true) => {
   stopPreview();
-  for (const tab of $("tabs").querySelectorAll<HTMLButtonElement>("[data-tab]")) {
-    const selected = tab.dataset.tab === state.tab;
-    tab.setAttribute("aria-selected", String(selected));
-    tab.tabIndex = selected ? 0 : -1;
+  if (VIEWS.includes(state.tab)) browseView = state.tab;
+  for (const chip of $("browse-views").querySelectorAll<HTMLButtonElement>("[data-view]")) {
+    const selected = chip.dataset.view === browseView;
+    chip.setAttribute("aria-pressed", String(selected));
+    chip.tabIndex = selected ? 0 : -1;
   }
   const view = state.tab === "complexity" ? "catalogue" : state.tab;
-  for (const panel of ["catalogue", "samurai", "latest", "book", "parts", "shortlist"]) $(`${panel}-panel`).hidden = panel !== view;
-  remember();
+  if (VIEWS.includes(view)) {
+    for (const panel of ["catalogue", "latest", "parts", "shortlist"]) $(`${panel}-panel`).hidden = panel !== view;
+  }
+  if (writeAddress) remember();
+  const page = familyTab(state.tab);
   if (view === "parts") renderParts();
   else if (view === "book") bookPanel.show();
   else if (view === "shortlist") shortlist.render();
-  else renderBrowse(view);
+  else if (page === "browse" || page === "samurai") renderBrowse(view);
+  // The family tabs follow the hash. Render linked cells and clans before asking them to follow it.
+  if ($(`tab-${page}`).getAttribute("aria-selected") !== "true") {
+    if (page === "browse" || !writeAddress) history.replaceState(history.state, "", `#${page}`);
+    window.dispatchEvent(new Event("hashchange"));
+  }
   familyHelp?.refresh?.();
-  markReady($(`${view}-panel`));
+  markReady($(page === "more" || page === "use" ? page : `${view}-panel`));
 };
 // The pictures in the README wait for the eagerly loaded crests in the active view.
 let renderVersion = 0;
@@ -985,7 +1018,7 @@ const showTab = (tab: string) => {
     state.tab = tab;
     refresh();
   }
-  $(`tab-${tab}`).focus();
+  $(`view-${tab}`).focus();
 };
 const shortlist = mountShortlist({ asked, say, lang: () => language.lang, show: showTab, onChange: remember, bookLinks: BOOK_LINKS });
 // The crest window's two shortlist buttons: add or remove this crest, and go to the list, with how many it holds.
@@ -1082,14 +1115,30 @@ const init = () => {
     Object.assign(state, FILTER_DEFAULTS, { query: "", by: "score", order: "asc" });
     refresh();
   });
-  for (const tab of $("tabs").querySelectorAll<HTMLButtonElement>("[data-tab]")) tab.addEventListener("click", () => showTab(tab.dataset.tab!));
-  $("tab-catalogue").parentElement!.addEventListener("keydown", (event) => {
-    const index = TABS.indexOf((event.target as HTMLElement).dataset.tab!);
-    const actions = { ArrowLeft: (index + TABS.length - 1) % TABS.length, ArrowRight: (index + 1) % TABS.length, Home: 0, End: TABS.length - 1 };
+  document.addEventListener("family-tab", (event) => {
+    const { tab } = (event as CustomEvent<{ tab: string }>).detail;
+    if (tab === familyTab(state.tab)) return;
+    state.tab = tab === "browse" ? browseView : tab;
+    refresh();
+  });
+  const followAddress = () => {
+    const view = addressView(new URLSearchParams(location.search));
+    if (view === state.tab) return;
+    state.tab = view;
+    refresh(false);
+  };
+  // Read the history entry before the shared tabs announce a change.
+  window.addEventListener("popstate", followAddress, true);
+  window.addEventListener("hashchange", followAddress, true);
+  const views = $("browse-views");
+  for (const chip of views.querySelectorAll<HTMLButtonElement>("[data-view]")) chip.addEventListener("click", () => showTab(chip.dataset.view!));
+  views.addEventListener("keydown", (event) => {
+    const index = VIEWS.indexOf((event.target as HTMLElement).dataset.view!);
+    const actions = { ArrowLeft: (index + VIEWS.length - 1) % VIEWS.length, ArrowRight: (index + 1) % VIEWS.length, Home: 0, End: VIEWS.length - 1 };
     const next = actions[event.key as keyof typeof actions];
     if (index < 0 || next === undefined) return;
     event.preventDefault();
-    showTab(TABS[next]);
+    showTab(VIEWS[next]);
   });
   // The window closes by itself unless it was opened from a list: then Close goes back through the history this visit added (and Back does the same), so the list is where it was.
   const added = () => history.state?.kcDepth ?? 0;

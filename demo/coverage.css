@@ -9,9 +9,7 @@
 .cov-bars { grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
 .cov-families { grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); }
 .cov-list li { min-width: 0; }
-.cov-chapter, .cov-family { width: 100%; min-height: 44px; display: grid; gap: 4px; align-content: start; text-align: left; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); color: var(--ink); font: inherit; }
-.cov-chapter:hover, .cov-family:hover { border-color: var(--ink); }
-.cov-chapter[aria-pressed="true"], .cov-family[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.cov-chapter, .cov-family { width: 100%; min-height: 44px; display: grid; gap: 4px; place-content: start stretch; text-align: left; padding: 10px 12px; }
 .cov-name { font-weight: 700; font-size: .9rem; line-height: 1.25; overflow-wrap: anywhere; }
 .cov-family small { color: var(--muted); font-size: .72rem; overflow-wrap: anywhere; }
 .cov-have { color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; }

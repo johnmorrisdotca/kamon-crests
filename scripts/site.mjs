@@ -13,10 +13,10 @@ import { contributedBy } from "./contributors.mjs";
 import { latestReleases } from "./latest-data.mjs";
 import { SAMURAI, wantedLink } from "./samurai.mjs";
 import { playerMarkup, speedMarkup } from "./player-markup.mjs";
-import { partsScript, siteHeader } from "./site-header.mjs";
+import { partsScript, siteFooter as footer, siteHeader } from "./site-header.mjs";
 import { shortlistArchive } from "./shortlist-archive.mjs";
-import { FAMILY_SCRIPT, familyFooter, familyHead, familyUnreviewed } from "@johnmorrisdotca/kazoku-ui/family-template";
-import { pageCreditsHtml, pageHeaderHtml } from "@johnmorrisdotca/kazoku-ui/page-frame";
+import { FAMILY_SCRIPT, familyHead, familyUnreviewed, withFamilyTabs } from "@johnmorrisdotca/kazoku-ui/family-template";
+import { pageHeaderHtml } from "@johnmorrisdotca/kazoku-ui/page-frame";
 
 const id = "kamon-crests";
 const { MANIFEST, MOTIF_FAMILIES } = await import(new URL("../dist/manifest.js", import.meta.url).href);
@@ -43,23 +43,13 @@ const latestJapanese = Object.fromEntries(await Promise.all([...latestIds].map(a
 })));
 const revisionHistory = JSON.parse(readFileSync("dist/revisions.json", "utf8")).crests;
 
-const REPO = "https://github.com/johnmorrisdotca/kamon-crests";
-// Each page's line under its header, saying what it shows, and the credit line (kazoku-ui's page frame).
-const frameTexts = (what, description, whatJa, descriptionJa) => ({ en: { name: "Kamon Crests", what, description }, ja: { name: "Kamon Crests 家紋", what: whatJa, description: descriptionJa } });
-const FRAME_TEXTS = {
-  demo: frameTexts("The catalogue", "The catalogue of Japanese family crests, drawn from their compass-and-ruler construction.", "家紋一覧", "コンパスと定規で作図した、日本の家紋の一覧です。"),
-  search: frameTexts("Search the crests", "Find a crest by its name, reading, parts, clan or book page.", "家紋の検索", "名前、読み、部品、一族、紋帳のページから家紋を探します。"),
-  build: frameTexts("Build a crest", "Put a frame and a motif together and watch the crest draw itself.", "家紋の組み立て", "枠と図柄を組み合わせて、家紋が描かれていく様子を見られます。"),
-  coverage: frameTexts("Drawn and still to draw", "The crests the crest books list, with the ones drawn and the ones still to draw.", "収録状況", "紋帳に載る家紋のうち、描いたものとこれから描くものを示します。"),
-};
-const FRAME_CREDITS = {
-  en: "Crest drawings made for this package (MIT), from crest books of 1892 and 1891.",
-  ja: "家紋の図は、1892年と1891年の紋帳をもとに、このパッケージのために描いたものです（MIT）。",
-};
+const frameTexts = (page) => ({
+  en: { name: "Kamon Crests", what: WORDS.en[`${page}Frame`], description: WORDS.en[`${page}Description`] },
+  ja: { name: "Kamon Crests 家紋", what: WORDS.ja[`${page}Frame`], description: WORDS.ja[`${page}Description`] },
+});
 
 // The line is the header's last row, so it comes before the header closes.
-const framedHeader = (page, base) => `${siteHeader({ id, page, base }).replace(/\s*<\/header>\s*$/, "")}\n      ${pageHeaderHtml(FRAME_TEXTS[page], { home: `${base}index.html` })}\n      </header>`;
-const frameCredits = () => pageCreditsHtml(FRAME_CREDITS, { href: `${REPO}/blob/main/NOTICE.md` });
+const framedHeader = (page, base) => `${siteHeader({ id, page, base }).replace(/\s*<\/header>\s*$/, "")}\n      ${pageHeaderHtml(frameTexts(page), { home: `${base}index.html` })}\n      </header>`;
 
 // A hollyhock-like trefoil of rings in the family's green.
 const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232f5d4a'/%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='%23f3efe4' stroke-width='6'/%3E%3Cg fill='%23f3efe4'%3E%3Ccircle cx='50' cy='34' r='9'/%3E%3Ccircle cx='36' cy='58' r='9'/%3E%3Ccircle cx='64' cy='58' r='9'/%3E%3C/g%3E%3C/svg%3E";
@@ -68,7 +58,7 @@ const escapeHtml = (text) => String(text).replace(/&/g, "&amp;").replace(/</g, "
 const row = (help, content, extra = "") => `<div class="fam-row"${extra} data-help-en="${escapeHtml(help[0])}" data-help-ja="${escapeHtml(help[1])}">${content}</div>`;
 const choices = (name, say, help) => row(help, `<span class="fam-label" data-say="${say}"></span><div class="choices" id="${name}-row" data-testid="${name}-row" role="group" data-say-label="${say}"></div>`);
 
-const catalogue = `<section class="fam-panels" id="catalogue-panel" role="tabpanel" aria-labelledby="tab-catalogue" data-testid="catalogue-panel">
+const catalogue = `<section class="fam-panels" id="catalogue-panel" aria-labelledby="view-catalogue" data-testid="catalogue-panel">
         <div class="fam-panel">
           <h2 class="fam-sr" data-say="tab_catalogue"></h2>
           <p class="blurb" id="blurb" data-testid="blurb" data-say="blurb_catalogue"></p>
@@ -110,7 +100,7 @@ const catalogue = `<section class="fam-panels" id="catalogue-panel" role="tabpan
         </div>
       </section>`;
 
-const parts = `<section class="fam-panels" id="parts-panel" role="tabpanel" aria-labelledby="tab-parts" data-testid="parts-panel" hidden>
+const parts = `<section class="fam-panels" id="parts-panel" aria-labelledby="view-parts" data-testid="parts-panel" hidden>
         <div class="fam-panel">
           <p class="blurb" data-say="blurb_parts"></p>
           ${row(["Choose a kind of part: the frames, a kind of motif, how they are arranged, or which way they turn.", "部品の種類を選びます。枠、図柄の種類、配置、向きのいずれかです。"], `<span class="fam-label" data-say="parts_group"></span><div class="choices" id="group-row" data-testid="group-row" role="group" data-say-label="parts_group"></div>`)}
@@ -118,7 +108,7 @@ const parts = `<section class="fam-panels" id="parts-panel" role="tabpanel" aria
         </div>
       </section>`;
 
-const latestPanel = `<section class="latest" id="latest-panel" role="tabpanel" aria-labelledby="tab-latest" data-testid="latest-panel" hidden>
+const latestPanel = `<section class="latest" id="latest-panel" aria-labelledby="view-latest" data-testid="latest-panel" hidden>
         <div id="latest-browse"></div>
         <div class="choices latest-versions" id="latest-versions" data-testid="latest-versions" role="group" data-say-label="latest_releases"></div>
         <div id="latest-releases"></div>
@@ -150,7 +140,7 @@ const exportPanel = (prefix, print = "") => `<section class="export-panel" id="$
       </div>`}
     </section>`;
 
-const shortlistPanel = `<section class="fam-panel shortlist" id="shortlist-panel" role="tabpanel" aria-labelledby="tab-shortlist" hidden>
+const shortlistPanel = `<section class="fam-panel shortlist" id="shortlist-panel" aria-labelledby="view-shortlist" hidden>
       <div class="shortlist-head">
         <h2 data-say="tab_shortlist"></h2>
         <a id="shortlist-browse" href="?" data-say="shortlist_browse"></a>
@@ -166,18 +156,17 @@ const shortlistPanel = `<section class="fam-panel shortlist" id="shortlist-panel
       ${exportPanel("shortlist-")}
     </section>`;
 
-
 const uses = [
-  `import crest from "@johnmorrisdotca/kamon-crests/crests/mitsuba-aoi";  // one crest, one module`,
-  `import { crest } from "@johnmorrisdotca/kamon-crests/load";`,
-  `await crest("maru-ni-juji", { color: "#8a1c1c" })  // loaded when asked`,
-  `findCrests({ motif: "paulownia" })  // every crest with paulownia`,
-  `findCrests({ ring: true, count: 3 })  // ringed crests with three of something`,
-  `await crestSteps("kikyo")  // how it is constructed, step by step`,
-  `<kamon-crest crest="sasa-rindo" size="96" animate loop></kamon-crest>`,
+  [`import crest from "@johnmorrisdotca/kamon-crests/crests/mitsuba-aoi";`, "example_module"],
+  [`import { crest } from "@johnmorrisdotca/kamon-crests/load";`],
+  [`await crest("maru-ni-juji", { color: "#8a1c1c" })`, "example_load"],
+  [`findCrests({ motif: "paulownia" })`, "example_motif"],
+  [`findCrests({ ring: true, count: 3 })`, "example_ring"],
+  [`await crestSteps("kikyo")`, "example_steps"],
+  [`<kamon-crest crest="sasa-rindo" size="96" animate loop></kamon-crest>`],
 ];
 
-const samuraiPanel = `<section class="fam-panels" id="samurai-panel" role="tabpanel" aria-labelledby="tab-samurai" hidden>
+const samuraiPanel = `<section class="fam-panels" id="samurai-panel">
         <div class="fam-panel">
           <h2 id="sam-title" data-say="sam_title"></h2>
           <p class="blurb" data-say="sam_blurb"></p>
@@ -187,10 +176,10 @@ const samuraiPanel = `<section class="fam-panels" id="samurai-panel" role="tabpa
             <p class="blurb" data-say="sam_surname_note"></p>
             <div class="sam-crests" id="samurai-surname-crests"></div>
           </section>
-          <ul class="sam-grid" id="samurai" data-testid="samurai"></ul>
+          <ul class="sam-grid" id="samurai-list" data-testid="samurai"></ul>
         </div>
       </section>`;
-const bookPanel = `<section class="fam-panels" id="book-panel" role="tabpanel" aria-labelledby="tab-book" hidden>
+const bookPanel = `<section class="fam-panels" id="book-panel">
         <div class="fam-panel book-panel">
           <h2 id="book-title" data-say="book_title"></h2>
           <div class="book-frame">
@@ -227,7 +216,7 @@ const samuraiData = SAMURAI.map((one) => ({
 
 const similarModes = ["all", "shape", "motif", "frame", "arrangement"].map((mode) => `<button type="button" data-mode="${mode}" aria-pressed="${mode === "all"}" data-say="similar_${mode}"></button>`).join("");
 
-// The front page is demo/index.html; each <!--family:…-->, <!--frame:…--> and <!--site:…--> in it is filled here.
+// The front page is demo/index.html; each <!--family:…-->, <!--site:…--> in it is filled here.
 const page = (archived) => {
   const values = {
     "family:head": familyHead({
@@ -237,15 +226,17 @@ const page = (archived) => {
       ogTitle: "Kamon Crests 家紋 — Japanese family crests as SVG",
       ogDescription: `${MANIFEST.length} crests drawn from their construction, searchable by their parts, each able to draw itself step by step, in English and Japanese.`,
     }),
-    "frame:credits": frameCredits(),
     "site:icon": ICON,
-    // The page's own line is the header's last row, so it comes before the header closes.
-    "site:header": siteHeader({ id, page: "demo", base: "" }).replace(/\s*<\/header>\s*$/, ""),
-    "frame:header": `${pageHeaderHtml(FRAME_TEXTS.demo)}\n      </header>`,
-    "site:panels": [catalogue, samuraiPanel, latestPanel, bookPanel, parts, shortlistPanel].join("\n      "),
+    "site:header": siteHeader({ id, page: "demo", base: "" }),
+    "site:panels": [catalogue, latestPanel, parts, shortlistPanel].join("\n      "),
+    "site:samurai": samuraiPanel,
+    "site:book": bookPanel,
     "site:unreviewed": familyUnreviewed({ id }),
-    "site:uses": uses.map((line) => `<li><code>${escapeHtml(line)}</code></li>`).join("\n          "),
-    "site:footer": familyFooter({ id }),
+    "site:uses": uses.map(([line, key]) => {
+      const comment = key ? `  // <span data-say="${key}"></span>` : "";
+      return `<li><code>${escapeHtml(line)}${comment}</code></li>`;
+    }).join("\n          "),
+    "site:footer": footer,
     "site:player": playerMarkup(),
     "site:speed": speedMarkup(),
     "site:similar-modes": similarModes,
@@ -259,9 +250,17 @@ const page = (archived) => {
     "site:samurai-data": inlineJson(samuraiData),
   };
 
-  return readFileSync("demo/index.html", "utf8").replace(/<!--((?:family|frame|site):[a-z-]+)-->/g, (_mark, key) => {
+  const html = readFileSync("demo/index.html", "utf8").replace(/<!--(family:head|site:[a-z-]+)-->/g, (_mark, key) => {
     if (!(key in values)) throw new Error(`demo/index.html asks for ${key}, which scripts/site.mjs does not make`);
     return values[key];
+  });
+  return withFamilyTabs(html, {
+    id,
+    own: [
+      { id: "samurai", en: WORDS.en.pageSamurai, ja: WORDS.ja.pageSamurai },
+      { id: "book", en: WORDS.en.pageBook, ja: WORDS.ja.pageBook },
+    ],
+    api: "api.html",
   });
 };
 
@@ -319,8 +318,7 @@ const coveragePage = (list) => {
         </div>
       </section>
       ${familyUnreviewed({ id })}
-      ${frameCredits()}
-      ${familyFooter({ id })}
+      ${footer}
     </main>
     <script type="application/json" id="coverage-data">${data}</script>
     <script>${FAMILY_SCRIPT}</script>
@@ -376,8 +374,7 @@ const searchPage = `<!doctype html>
         <div id="search-results" data-testid="search-results"></div>
       </section>
       ${familyUnreviewed({ id })}
-      ${frameCredits()}
-      ${familyFooter({ id })}
+      ${footer}
     </main>
     <script>${FAMILY_SCRIPT}</script>
     ${partsScript("")}
@@ -433,7 +430,7 @@ const buildPage = () => {
               <p class="caption bld-caption" id="bld-caption" data-testid="bld-caption" aria-live="polite"></p>
             </div>
             <div class="bld-controls">
-              <div class="bld-tabs" role="tablist" data-testid="bld-tabs">${["frame", "motif", "count", "arrangement", "turn"].map(tab).join("")}</div>
+              <div class="fam-tabs bld-tabs" role="tablist" data-testid="bld-tabs">${["frame", "motif", "count", "arrangement", "turn"].map(tab).join("")}</div>
               <div class="choices bld-chips" id="bld-chips" data-testid="bld-chips" role="tabpanel"></div>
               <p class="bld-about" id="bld-about" data-testid="bld-about" aria-live="polite"></p>
               <p class="bld-how" id="bld-how" data-testid="bld-how"></p>
@@ -451,8 +448,7 @@ const buildPage = () => {
         </div>
       </section>
       ${familyUnreviewed({ id })}
-      ${frameCredits()}
-      ${familyFooter({ id })}
+      ${footer}
     </main>
     <script>${FAMILY_SCRIPT}</script>
     ${partsScript("../")}

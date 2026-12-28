@@ -2,41 +2,67 @@ import { expect, test } from "@playwright/test";
 
 import { WORDS } from "../scripts/demo-words.ts";
 
-const tabs = [
+const views = [
   ["catalogue", WORDS.en.tab_catalogue],
-  ["samurai", WORDS.en.pageSamurai],
   ["latest", WORDS.en.tab_latest],
-  ["book", WORDS.en.pageBook],
   ["complexity", WORDS.en.tab_complexity],
   ["parts", WORDS.en.tab_parts],
   ["shortlist", WORDS.en.tab_shortlist],
 ];
 
-test("lists seven tabs in order, with a shareable address and the selected view on reload", async ({ page }) => {
+test("lists the family tabs and the five Browse views in order, with shareable addresses", async ({ page }) => {
   await page.goto("/?lang=en");
-  const items = page.getByTestId("tabs").getByRole("tab");
-  await expect(items).toHaveText(tabs.map(([, name]) => name));
-  for (const [id, name] of tabs) {
-    const tab = page.getByRole("tab", { name, exact: true });
-    await tab.click();
-    await expect(tab).toHaveAttribute("aria-selected", "true");
+  const tabs = page.locator("[data-family-tabs] > .fam-tabs").getByRole("tab");
+  const more = page.viewportSize().width <= 700 ? "More" : "More drawings";
+  const names = ["Browse", WORDS.en.pageSamurai, WORDS.en.pageBook, more, "Use it"];
+  await expect(tabs).toHaveCount(names.length);
+  for (const [index, name] of names.entries()) await expect(tabs.nth(index)).toHaveAccessibleName(name);
+  await expect(page.locator("#browse-views").getByRole("button")).toHaveText(views.map(([, name]) => name));
+  for (const [id, name] of views) {
+    const chip = page.locator(`#view-${id}`).and(page.getByRole("button", { name, exact: true }));
+    await chip.click();
+    await expect(chip).toHaveAttribute("aria-pressed", "true");
     expect(new URL(page.url()).searchParams.get("tab") ?? "catalogue").toBe(id);
     await page.reload();
+    await expect(page.locator("#tab-browse")).toHaveAttribute("aria-selected", "true");
+    await expect(chip).toHaveAttribute("aria-pressed", "true");
+    await expect(page.locator(`#${id === "complexity" ? "catalogue" : id}-panel`)).toBeVisible();
+  }
+  for (const id of ["samurai", "book", "more", "use"]) {
+    const tab = page.locator(`#tab-${id}`);
+    await tab.click();
     await expect(tab).toHaveAttribute("aria-selected", "true");
-    await expect(page.getByRole("tabpanel", { name, exact: true })).toBeVisible();
+    const url = new URL(page.url());
+    expect(id === "samurai" || id === "book" ? url.searchParams.get("tab") : url.hash.slice(1)).toBe(id);
+    await page.reload();
+    await expect(tab).toHaveAttribute("aria-selected", "true");
+    await expect(page.locator(`#${id}`)).toBeVisible();
+  }
+});
+
+test("opens the original seven views from their query and fragment addresses", async ({ page }) => {
+  for (const id of [...views.map(([id]) => id), "samurai", "book"]) {
+    const browse = views.some(([view]) => view === id);
+    for (const address of [`?tab=${id}`, `#${id}`, `#tab-${id}`, `#${id}-panel`]) {
+      await page.goto(`/${address}`);
+      await expect(page.locator(`#tab-${browse ? "browse" : id}`)).toHaveAttribute("aria-selected", "true");
+      if (browse) await expect(page.locator(`#view-${id}`)).toHaveAttribute("aria-pressed", "true");
+      await expect(page.locator(`#${id === "complexity" ? "catalogue" : id}-panel`)).toBeVisible();
+    }
   }
 });
 
 test("keeps the Book search and the catalogue search independent", async ({ page }) => {
   await page.goto("/?q=hollyhock&frame=ring&lang=en");
-  const book = page.getByRole("tab", { name: WORDS.en.pageBook });
-  const catalogue = page.getByRole("tab", { name: WORDS.en.tab_catalogue });
+  const book = page.locator("[data-family-tabs]").getByRole("tab", { name: WORDS.en.pageBook });
+  const catalogue = page.locator("#view-catalogue").and(page.getByRole("button", { name: WORDS.en.tab_catalogue, exact: true }));
   await book.click();
   await expect(page.locator("#book-search")).toHaveValue("");
   await expect(page.getByTestId("book-grid")).toBeVisible();
   const label = await page.getByTestId("book-grid").locator(".book-label").first().textContent();
   await page.locator("#book-search").fill(label);
   expect(new URL(page.url()).searchParams.get("q")).toBe(label);
+  await page.locator("#tab-browse").click();
   await catalogue.click();
   await expect(page.getByTestId("search")).toHaveValue("hollyhock");
   expect(new URL(page.url()).searchParams.get("frame")).toBe("ring");
@@ -62,7 +88,7 @@ test("ranks descriptions, filters by first kana, and links to an undrawn book ce
   const undrawn = page.getByRole("region", { name: WORDS.en.search_book_title });
   await expect(undrawn.getByRole("link", { name: "三つ割り陰合わせ丁子", exact: true })).toBeVisible();
   await undrawn.getByRole("link", { name: "三つ割り陰合わせ丁子", exact: true }).click();
-  await expect(page.getByRole("tab", { name: WORDS.en.pageBook })).toHaveAttribute("aria-selected", "true");
+  await expect(page.locator("[data-family-tabs]").getByRole("tab", { name: WORDS.en.pageBook })).toHaveAttribute("aria-selected", "true");
   await expect(page.locator("#cell-12-R-3-4")).toBeFocused();
 });
 

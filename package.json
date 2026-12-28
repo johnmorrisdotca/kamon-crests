@@ -1,6 +1,6 @@
 {
   "name": "@johnmorrisdotca/kamon-crests",
-  "version": "1.31.0",
+  "version": "1.31.1",
   "description": "Kamon Crests 家紋 — Japanese family crests as SVG: drawn from their traditional compass-and-ruler construction, broken into searchable parts (frame, motif, count, arrangement), each able to draw itself step by step. One module per crest, lazy loading, an optional custom element. Zero dependencies.",
   "keywords": [
     "kamon",
@@ -157,6 +157,19 @@
   "engines": {
     "node": ">=24"
   },
+  "family": {
+    "ownButtons": {
+      "button.tile": "A crest drawing in the catalogue or latest releases",
+      "button.tile:hover": "A crest drawing in the catalogue or latest releases",
+      "button.shortlist-pick": "A shortlisted crest drawing selected for export",
+      "button.shortlist-pick[aria-pressed=\"true\"]": "A shortlisted crest drawing selected for export",
+      "button.vtile": "A variant drawing in the crest detail panel",
+      "button.vtile:hover": "A variant drawing in the crest detail panel",
+      "button.vtile[aria-current=\"true\"]": "A variant drawing in the crest detail panel",
+      "button.swatch": "A colour sample for the crest ink or paper",
+      "button.swatch[data-value=\"\"]": "A colour sample for the crest ink or paper"
+    }
+  },
   "scripts": {
     "build": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\" && tsup && node scripts/build-extras.ts",
     "lint": "biome lint",
@@ -186,7 +199,7 @@
     "@angular/platform-browser": "^22.3.3",
     "@axe-core/playwright": "4.14.1",
     "@biomejs/biome": "2.6.10",
-    "@johnmorrisdotca/kazoku-ui": "1.18.0",
+    "@johnmorrisdotca/kazoku-ui": "^2.1.0",
     "@playwright/test": "1.64.0",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@types/node": "^24.0.0",

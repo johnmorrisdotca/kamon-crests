@@ -140,7 +140,7 @@ test("has the player on the card: pause and play, a step back and forward, a scr
   await expect(page.getByTestId("scrub")).toHaveValue(String(total));
   // The same card, with the same player, from the Complexity tab.
   await closeButton(page).click();
-  await page.getByRole("tab", { name: "Complexity" }).click();
+  await page.locator("#view-complexity").and(page.getByRole("button", { name: "Complexity", exact: true })).click();
   await page.getByTestId("tile-janome").click();
   await startDrawing(page);
   await expect(player.getByRole("button", { name: "Pause" })).toBeVisible();

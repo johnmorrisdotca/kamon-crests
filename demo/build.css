@@ -10,11 +10,10 @@
 .bld-name small { color: var(--muted); font-size: .8rem; font-weight: 600; }
 .bld-controls { grid-area: controls; display: grid; gap: 10px; min-width: 0; align-content: start; }
 /* The tabs: the five choices in order, each with what is chosen under its name. */
-.bld-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; border: 1px solid var(--rule); border-radius: 14px; padding: 4px; background: var(--page); }
-.bld-tabs button { min-height: 52px; min-width: 0; display: grid; gap: 1px; align-content: center; padding: 4px 2px; border: 0; border-radius: 10px; background: transparent; color: var(--muted); font: inherit; text-align: center; }
+.bld-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; padding: 4px; }
+.bld-tabs button { min-height: 52px; min-width: 0; display: grid; gap: 1px; align-content: center; padding: 4px 2px; text-align: center; }
 .bld-tabs button span { font-size: .72rem; font-weight: 700; letter-spacing: .04em; }
 .bld-tabs button small { color: var(--ink); font-size: .78rem; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.bld-tabs button[aria-selected="true"] { background: var(--ink); color: var(--surface); }
 .bld-tabs button[aria-selected="true"] small { color: inherit; }
 .bld-chips { min-height: 3rem; align-content: start; }
 .bld-motif { display: grid; gap: 8px; align-content: start; flex: none; }
@@ -22,9 +21,7 @@
 .bld-motif .choices button { min-height: 36px; font-size: .8rem; padding: 0 8px; }
 /* The motifs of one kind: a grid of small crests that scrolls inside its own box, not the page. */
 .bld-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 6px; grid-auto-rows: max-content; align-content: start; max-height: 14rem; overflow-y: auto; padding: 2px; }
-.bld-motif-chip { display: grid; justify-items: center; gap: 2px; padding: 4px 2px; min-height: 44px; border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); color: var(--ink); font: inherit; }
-.bld-motif-chip:hover { border-color: var(--ink); }
-.bld-motif-chip[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); background: color-mix(in srgb, var(--ink) 8%, var(--surface)); }
+.bld-motif-chip { display: grid; justify-items: center; gap: 2px; padding: 4px 2px; min-height: 44px; }
 .bld-motif-chip .name { font-size: .68rem; line-height: 1.2; text-align: center; overflow-wrap: anywhere; }
 .bld-about, .bld-how { margin: 0; color: var(--muted); font-size: .85rem; line-height: 1.45; }
 .bld-about:empty { display: none; }

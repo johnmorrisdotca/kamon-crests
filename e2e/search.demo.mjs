@@ -1,6 +1,7 @@
 import { URLSearchParams } from "node:url";
 
 import { expect, test } from "@playwright/test";
+import { headerLink } from "./header.mjs";
 
 test("opens grouped search from the catalogue and follows a motif family filter", async ({ page }) => {
   await page.goto("/?lang=en");
@@ -33,7 +34,9 @@ test("takes an exact person result to the Samurai card even when its crest is un
 
 test("opens the Search page from the top of the demo, groups what it finds with counts, and shows one group whole", async ({ page }) => {
   await page.goto("/?lang=en");
-  await page.locator("header nav").getByRole("link", { name: "Search", exact: true }).click();
+  const search = await headerLink(page, 'a[data-say="search"]');
+  await expect(search).toHaveAccessibleName("Search");
+  await search.click();
   await expect(page).toHaveURL(/search\.html/);
   const box = page.getByTestId("group-search");
   await expect(box).toBeFocused();

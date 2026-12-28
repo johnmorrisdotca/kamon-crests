@@ -85,7 +85,7 @@ export function mountSamurai({ say, ja, onOpen, preview }: SamuraiOptions) {
         const wanted = showWanted ? one.wanted : [];
         return crests.length > 0 || wanted.length > 0 ? [card(one, crests, wanted)] : [];
       });
-      $("samurai").replaceChildren(...cards);
+      $("samurai-list").replaceChildren(...cards);
       return cards.length > 0 || surnameTiles.length > 0;
     },
   };

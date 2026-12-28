@@ -16,7 +16,7 @@ test("the old Book address preserves the frame, page and cell in the Book tab", 
   const cells = await book(page);
   const cell = cells.find(({ frame, page }) => frame === 39 && page === "R");
   await page.goto(`/book/?frame=39&page=R&lang=en#${id(cell)}`);
-  await expect(page.getByRole("tab", { name: WORDS.en.pageBook })).toHaveAttribute("aria-selected", "true");
+  await expect(page.locator("[data-family-tabs]").getByRole("tab", { name: WORDS.en.pageBook })).toHaveAttribute("aria-selected", "true");
   const url = new URL(page.url());
   expect(url.pathname).toBe("/");
   expect(url.searchParams.get("tab")).toBe("book");

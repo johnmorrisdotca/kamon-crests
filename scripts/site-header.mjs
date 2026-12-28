@@ -1,8 +1,17 @@
 // The demo's header, the same on every page: the pages in one order with the current one marked, the Resources menu, and the
 // family's Menu (language, table cloth, theme, Help, GitHub and npm). The header is kazoku-ui's; this only says which pages there are.
-import { familyHeader } from "@johnmorrisdotca/kazoku-ui/family-template";
+import { familyFooter, familyHeader } from "@johnmorrisdotca/kazoku-ui/family-template";
+
+import { WORDS } from "./demo-words.ts";
 
 const REPO = "https://github.com/johnmorrisdotca/kamon-crests";
+
+export const siteFooter = familyFooter({
+  id: "kamon-crests",
+  credits: WORDS.en.credits,
+  creditsJa: WORDS.ja.credits,
+  creditsHref: `${REPO}/blob/main/NOTICE.md`,
+});
 
 /** The pages, in the order every page shows them. `at` is where the page lives; `say` is its word; `group` puts it in the Resources menu. */
 export const PAGES = [
