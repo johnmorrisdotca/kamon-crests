@@ -28,30 +28,41 @@ const wings = paired([
   arc([19, -78], [0, -87], 28, [0, -59]),
 ]);
 
-const lowerWing = (shoulder: number) => paired([
-  arc([0, shoulder], [17, -34], 40, [-21, -46]),
-  arc([17, -34], [22, -53], 26, [-4, -51]),
-  arc([22, -53], [14, -64], 16, [11, -50]),
-  arc([14, -64], [0, -71], 15, [0, -56]),
+// The openings of the unringed cell follow the leaf's own edge: rounds that meet in points turned into the opening.
+const lowerWing = paired([
+  arc([0, -14], [23, -34], 45, [-18, -50]),
+  arc([23, -34], [21, -52], 14, [12, -43]),
+  arc([21, -52], [11, -66], 11, [11, -55]),
+  arc([11, -66], [0, -74], 9, [3, -65]),
 ]);
+
+const scallopedSide: Region = [
+  arc([12, -2], [40, 10], 40, [38, -30]),
+  arc([40, 10], [64, 3], 32, [48, -23]),
+  arc([64, 3], [66, -10], 9, [59, -4]),
+  arc([66, -10], [69, -29], 12, [63, -20]),
+  arc([69, -29], [56, -39], 10, [61, -31]),
+  arc([56, -39], [38, -41], 12, [47, -32]),
+  arc([38, -41], [12, -2], 60, [-10, -50]),
+];
 
 // The ringed cell opens the lower leaf right up to the joint and wider than the plain crest's.
 const openLowerWing = paired([
   arc([0, -9], [8, -10], 20, [0, -28]),
-  arc([8, -10], [26, -38], 60, [-33, -51]),
-  arc([26, -38], [30, -52], 22, [9, -49]),
-  arc([30, -52], [20, -65], 18, [13, -48]),
-  arc([20, -65], [0, -71], 27, [4, -44]),
+  arc([8, -10], [28, -40], 55, [-26, -50]),
+  arc([28, -40], [26, -55], 13, [17, -48]),
+  arc([26, -55], [13, -65], 11, [15, -55]),
+  arc([13, -65], [0, -72], 10, [4, -63]),
 ]);
 
 const sideWing = (root: V): Region => [
-  arc(root, [42, 9], 45, [39, -36]),
-  arc([42, 9], [67, 9], 44, [52, -30]),
-  arc([67, 9], [78, -3], 20, [61, -11]),
-  arc([78, -3], [74, -27], 27, [52, -15]),
-  arc([74, -27], [62, -35], 15, [59, -21]),
-  arc([62, -35], [43, -33], 42, [55, 5]),
-  arc([43, -33], root, 52, [-1, -56]),
+  arc(root, [40, 10], 40, [38, -30]),
+  arc([40, 10], [64, 3], 32, [48, -23]),
+  arc([64, 3], [66, -10], 9, [59, -4]),
+  arc([66, -10], [69, -29], 12, [63, -20]),
+  arc([69, -29], [56, -39], 10, [61, -31]),
+  arc([56, -39], [38, -41], 12, [47, -32]),
+  arc([38, -41], root, 60, [-10, -50]),
 ];
 
 const spike = paired([
@@ -87,7 +98,7 @@ function shadowKiri(c: Builder, ringed: boolean): void {
   for (const x of [-61, 61]) softSpike(c, { k: ringed ? 0.68 : 0.61, at: [x, 9] }, [50]);
   const upper = sideWing(ringed ? [10, -1] : [12, -2]);
   const centre = disc([0, 0], 12.2);
-  const cuts = [upper, upper.map(mirrored), ringed ? openLowerWing : lowerWing(-14), centre];
+  const cuts = [upper, upper.map(mirrored), ringed ? openLowerWing : lowerWing, centre];
   c.fill("paulownia", toPath(carve([wings], cuts), { k: 1 }), "evenodd");
   c.fill("paulownia", toPath([disc([0, 0], 10.1)], { k: 1 }));
   if (!ringed) return;

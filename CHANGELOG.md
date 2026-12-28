@@ -66,6 +66,8 @@ All notable changes to this project are written here. The format follows
 
 - **花形井筒 (`hanagata-izutsu`).** The two well curbs now weave over and under each other as the 1892 cell prints them, and the rail ends are shorter. 紋帳の図のとおり、二つの井筒が上下交互に組み合わさる形にし、外に出る材の端を短くしました。
 
+- **中陰桐 and 丸に中陰桐 (`chukage-kiri`, `maru-ni-chukage-kiri`).** The openings in the leaves are scalloped, as their cells draw them. 紋帳の図のとおり、葉の抜いたところの縁も丸く刻みました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。
