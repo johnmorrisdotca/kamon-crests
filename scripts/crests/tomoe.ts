@@ -1,9 +1,9 @@
 // The tomoe 巴: a comma whose round head leads and whose tail follows round the edge of the circle it is laid in.
 import { C0, R } from "../construct/geo.ts";
 import { WEIGHT } from "../construct/builder.ts";
-import { DEG, arcTo, circleCircle, nearest, onPage, seg, toPath, touch } from "../construct/compass.ts";
+import { DEG, angleOf, arcTo, circleCircle, lineCircle, nearest, onCircle, onPage, seg, toPath, touch } from "../construct/compass.ts";
 import type { Circle, Placing, Region, V } from "../construct/compass.ts";
-import { READ, SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, READ, SHINSEN_MONCHO } from "./books.ts";
 import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
 import { itakuraTomoeUnit, ringedThreeTomoe, tomoeBishiBuild, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
 import { hosoMitsuDomoeBuild } from "./drawn/hoso-mitsu-domoe.ts";
@@ -237,6 +237,61 @@ export const hitotsuBuild = (
   c.fill("tomoe", toPath([[arcTo(RIM, TIP, TIP, true), arcTo(SWEEP, TIP, low, false), arcTo(HOOK, low, point, false), arcTo(HEAD, point, under, true), arcTo(BACK, under, TIP, true)]], placing));
 };
 
+// The right one-comma tomoe of the 1891 crest book (frame 11, left page, first row, fourth column, 右一ッどもへ), in the same
+// hundredths of the outer radius. Its comma stands turned from the left one's: the tail runs under the head to the lower left.
+// Outside, the horn is one circle and then a flatter one; inside it is the head and then the back, which touches the outer
+// circle where the tail ends. The book's two lines run as one for the last stretch, so the white narrows there to nothing.
+const RIGHT_OUTER: Circle = { c: [6.1, -20.8], r: 54.3 };
+const RIGHT_BACK_CENTRE: V = [-19.3, -29.4];
+const RIGHT_BACK: Circle = { c: RIGHT_BACK_CENTRE, r: RIM.r - Math.hypot(...RIGHT_BACK_CENTRE) };
+const RIGHT_HEAD_CENTRE: V = [3, -25.4];
+const RIGHT_HEAD: Circle = { c: RIGHT_HEAD_CENTRE, r: RIGHT_BACK.r - Math.hypot(RIGHT_HEAD_CENTRE[0] - RIGHT_BACK_CENTRE[0], RIGHT_HEAD_CENTRE[1] - RIGHT_BACK_CENTRE[1]) };
+
+const migiHitotsuBuild = (c: Parameters<(typeof hidariMitsuTomoe)["build"]>[0]): void => {
+  const placing: Placing = { k: R / RIM.r };
+  const on = (circle: Circle, deg: number, inside = 0): V => [circle.c[0] + (circle.r - inside) * Math.cos(deg * DEG), circle.c[1] + (circle.r - inside) * Math.sin(deg * DEG)];
+  const bearing = (circle: Circle, point: V): number => Math.atan2(point[1] - circle.c[1], point[0] - circle.c[0]) / DEG;
+  // The horn's left point is where the ruled tangent from the head's top meets the outer edge.
+  const top = on(RIGHT_HEAD, 105.6);
+  const along: V = [top[0] - 50 * Math.sin(105.6 * DEG), top[1] + 50 * Math.cos(105.6 * DEG)];
+  const point = nearest(lineCircle(top, along, RIGHT_OUTER.c, RIGHT_OUTER.r), [-40, 6]);
+  const tail = onCircle(RIM.c, RIM.r, angleOf(RIM.c, RIGHT_BACK.c));
+  // Below the outer circle the edge runs on in a flatter one, which leaves it without a corner and lays itself against the back.
+  const leave = on(RIGHT_OUTER, -35);
+  const out: V = [Math.cos(-35 * DEG), Math.sin(-35 * DEG)];
+  const gap: V = [leave[0] - RIGHT_BACK.c[0], leave[1] - RIGHT_BACK.c[1]];
+  const radius = (gap[0] ** 2 + gap[1] ** 2 - RIGHT_BACK.r ** 2) / (2 * (gap[0] * out[0] + gap[1] * out[1] - RIGHT_BACK.r));
+  const flat: Circle = { c: [leave[0] - radius * out[0], leave[1] - radius * out[1]], r: radius };
+  const lies = touch(flat, RIGHT_BACK);
+  const narrow = on(RIGHT_BACK, bearing(RIGHT_BACK, lies), 2.4);
+  const back = on(RIGHT_BACK, 0);
+  const under = touch(RIGHT_BACK, RIGHT_HEAD);
+  // The inner edge leaves the back the same way, in two arcs that run into each other through the narrow place to the tip.
+  const runsOn = (from: Circle, at: V, to: V): Circle => {
+    const arm: V = [at[0] - from.c[0], at[1] - from.c[1]];
+    const way: V = [from.c[0] - to[0], from.c[1] - to[1]];
+    const along = (from.r ** 2 - way[0] ** 2 - way[1] ** 2) / (2 * (arm[0] * way[0] + arm[1] * way[1] + from.r ** 2));
+    return { c: [from.c[0] + along * arm[0], from.c[1] + along * arm[1]], r: (1 - along) * from.r };
+  };
+  const waist = runsOn(RIGHT_BACK, back, narrow);
+  const tip = runsOn(waist, narrow, tail);
+  const centre = onPage([0, 0], placing);
+  c.guideCircle(centre, R);
+  c.guideLine(centre, onPage(tail, placing));
+  for (const circ of [RIGHT_OUTER, RIGHT_BACK, RIGHT_HEAD, flat]) c.guideCircle(onPage(circ.c, placing), circ.r * placing.k);
+  const horn: Region = [
+    arcTo(RIGHT_OUTER, point, leave, false),
+    arcTo(flat, leave, lies, false),
+    arcTo(RIGHT_BACK, lies, tail, false),
+    arcTo(tip, tail, narrow, true),
+    arcTo(waist, narrow, back, true),
+    arcTo(RIGHT_BACK, back, under, true),
+    arcTo(RIGHT_HEAD, under, top, true),
+    seg(top, point),
+  ];
+  c.fill("tomoe", toPath([[arcTo(RIM, tail, tail, true)], horn], placing));
+};
+
 export const hidariHitotsuTomoe = defineCrest({
   id: "hidari-hitotsu-tomoe",
   measured: "The 1892 crest book's cell (frame 11, 左り一ツ巴), read as circles through the two edges of its white horn, in hundredths of the outer circle's radius, the centre at (0, 0), x to the right and y up. The edge beside the head is one circle to within 1: 56 on (32, 12). The tail's inner edge is two arcs, one running on from the other: 72 on (18, 17), which touches the outer circle at the tail's tip, about 43 degrees clockwise from the top, and then 47 on (13, -6). The horn's other point is at (-25, 26), and the horn is about 10 across at its widest, at the lower left. Beside the tip the book's two lines run as one, so the head's edge cannot be read there. The drawing takes whole numbers on grid points: the tip at (60, 80), 37 degrees from the top; the sweep 75 on (15, 20) and the hook 51 on (15, -4); the head 53 on (26, 9); and beside the tip the back, 70 on (18, 24), which stands 5 inside the sweep at its farthest, so that the white opens from nothing at the tip.",
@@ -287,11 +342,8 @@ export const migiFutatsuTomoe = defineCrest({
 
 export const migiHitotsuTomoe = defineCrest({
   id: "migi-hitotsu-tomoe",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book has only the left-turning 左一ッ巴 (frame 11, right page, second row, first column). This is the package's left one-comma tomoe struck the other way round, its proportions as that crest's.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは左向きの「左一ッ巴」（11コマ、右頁、二段目、右から一列目）だけです。この紋は、このパッケージの「左一つ巴」を反対向きに描いたもので、寸法はその紋と同じです。",
-  },
-  measured: "None of its own: it is the left one-comma tomoe's circles struck the other way round, so its proportions are that crest's (the sweep 0.75, the back 0.70, the head 0.53 and the hook 0.51 of the radius; see the left crest). The 1892 crest book's cell (frame 11, 左り一ツ巴) was read turned left to right.",
+  source: { ...MEIJI_MONCHO, frame: 11, place: { en: "left page, first row, fourth column from the right: 右一ッどもへ", ja: "左頁、一段目、右から四列目「右一ッどもへ」" }, read: "2026-12-28", measured: true },
+  measured: "The 1891 crest book's cell (frame 11, 右一ッどもへ), read as circles through the edges of its white horn, in hundredths of the outer circle's radius, the centre at (0, 0), x to the right and y up. The outer edge is one circle: 54.3 on (6.1, -20.8). The inner edge is a ruled tangent from the left point to the head, the head 42 on (3, -25.4), and then the back on (-19.3, -29.4), which touches the outer circle where the tail ends, about 213 degrees clockwise from the top. The book's two lines run as one for the last stretch, so the white narrows there to nothing on the outer circle. The 1892 book has only the left-turning comma.",
   name: { en: "Right one-comma tomoe", ja: "右一つ巴" },
   reading: "みぎひとつどもえ",
   romaji: "migi hitotsudomoe",
@@ -300,11 +352,11 @@ export const migiHitotsuTomoe = defineCrest({
   families: [],
   aliases: ["hitotsudomoe", "hitotsu tomoe", "one tomoe", "一つ巴", "丸に右一つ巴", "maru ni migi hitotsu tomoe"],
   construction: {
-    en: "The left one-comma tomoe turned the other way: the same circles, struck in place the other way round, so that the tail wraps round the head the other way and thins to a point on the outer circle at the upper left.",
-    ja: "左一つ巴と同じ円を、左右に返して同じ位置に描いたものです。尾は頭のまわりを逆向きに回り、左上で細くなって、外円の上で尖ります。",
+    en: "One comma fills the outer circle: its head stands over the middle and its tail runs under it to the lower left, thinning to a point on the outer circle. The white is one horn. Its outer edge is one circle. Its inner edge is a ruled line from the left point touching the head's circle, then the head, then the wider back, which touches the head on the right and the outer circle at the tail's end.",
+    ja: "巴一つで外円をいっぱいに使います。頭は真ん中の上にあり、尾は頭の下を回って左下で細くなり、外円の上で尖ります。白い部分は角の形が一本だけです。外側の縁は一つの円です。内側の縁は、左の先から頭の円に接する直線を引き、次に頭の円、そのあと大きい円に沿います。大きい円は、右側で頭の円に接し、尾の先で外円に接します。",
   },
   build(c) {
-    hitotsuBuild(c, true);
+    migiHitotsuBuild(c);
   },
 });
 

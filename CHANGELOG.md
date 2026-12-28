@@ -78,6 +78,8 @@ All notable changes to this project are written here. The format follows
 
 - **六つ割り源氏車 (`mutsu-wari-genji-guruma`).** The joint between the tyre and the felloes is stepped, as both books draw it. 紋帳の図のとおり、外輪と輪木の継ぎ目を段にしました。
 
+- **右一つ巴 (`migi-hitotsu-tomoe`).** Redrawn from its own cell, frame 11 of the 1891 crest book. Its comma stands turned, with the tail running under the head, so it is no longer the left one mirrored and no longer a variant. 1891年の紋帳の11コマの図から描き直しました。尾が頭の下を回る向きに描かれているので、左一つ巴の裏返しではなくなり、派生の扱いもやめました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。
