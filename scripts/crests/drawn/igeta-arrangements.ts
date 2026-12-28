@@ -1,6 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
-import { carve, pieceEnd, pieceStart, rotated, seg, toPath, thickSeg, DEG, arcTo, onCircle } from "../../construct/compass.ts";
-import type { Region, V, Circle } from "../../construct/compass.ts";
+import { carve, pieceEnd, pieceStart, rotated, seg, toPath, thickSeg, DEG, onCircle, disc } from "../../construct/compass.ts";
+import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { centred } from "./arms.ts";
 
@@ -86,21 +86,27 @@ export const mitsuIgetaBuild = (c: Builder): void => {
 
 const turn = (regions: Region[], degrees: number): Region[] => regions.map((region) => region.map((piece) => rotated(piece, degrees * DEG)));
 
-/** Frame 6, right r3c4. Three stepped regions fill a thread ring and meet around a small hexagonal opening. */
+/**
+ * Frame 6, right r3c4. A thread ring holds a round field cut by white lines: a small hexagon at the middle, three straight lines
+ * from every other corner of it, each forking back in a chevron and running on as two parallel lines to the rim, and a shallow
+ * point between each pair.
+ */
 export const itowaMitsuwariIgetaBuild = (c: Builder, reach: number): void => {
-  const rim: Circle = { c: [0, 0], r: reach };
-  const edge = onCircle(rim.c, reach, 30 * DEG);
-  const innerRadius = Math.round(0.208 * reach * 2) / 2;
+  const innerRadius = Math.round(0.23 * reach * 2) / 2;
+  c.precision(3);
   c.stepRound(innerRadius);
   const at = (x: number, y: number): V => [x * reach, y * reach];
-  const notch: V[] = [edge, at(0.56, 0.323), at(0.68, 0.2), at(0.46, 0.07), at(0.46, 0.214), at(0.25, 0.145), onCircle(rim.c, innerRadius, 30 * DEG)];
-  const oppose = notch.map(([x, y]): V => [-x / 2 - y * Math.sqrt(3) / 2, x * Math.sqrt(3) / 2 - y / 2]);
-  const lines = (points: V[]): Region => points.slice(0, -1).map((point, i) => seg(point, points[i + 1]));
-  const inner: V[] = [oppose[oppose.length - 1], [0, innerRadius], notch[notch.length - 1]];
-  const cap = [arcTo(rim, edge, oppose[0], true), ...lines(oppose), ...lines(inner), ...lines(notch.slice().reverse())];
-  const clearance = [notch, oppose].flatMap((points) => points.slice(0, -1).map((point, i) => thickSeg(point, points[i + 1], 2)));
-  const bend: V = [0, 0.64 * reach];
-  const outerNotch = [67, 113].map((angle) => thickSeg(bend, onCircle(rim.c, 1.04 * reach, angle * DEG), 1.8));
-  const unit = carve([cap], [...clearance, ...outerNotch]);
-  for (const angle of [0, 120, 240]) c.fill(PART, toPath(turn(unit, -angle), { k: 1 }), "evenodd");
+  const line = (a: V, b: V): Region => thickSeg(a, b, 2);
+  // Every slanted arm leans 30 degrees from level, so the turned copies fall on the same few parallel sets.
+  const slope = Math.tan(30 * DEG);
+  const fork = -0.69 + 0.23 * slope;
+  const down = [
+    line([0, -innerRadius], at(0, -0.69)),
+    ...[-0.23, 0.23].flatMap((x) => [line(at(x, fork), at(0, -0.69)), line(at(x, fork), at(x, -1.05))]),
+  ];
+  const point = [-0.45, 0.45].map((x) => line(at(0, 0.7), at(x, 0.7 + 0.45 * slope)));
+  const hexagon: Region = [90, 30, 330, 270, 210, 150].map((angle, i, all) =>
+    seg(onCircle([0, 0], innerRadius, angle * DEG), onCircle([0, 0], innerRadius, (all[(i + 1) % 6] as number) * DEG)));
+  const cuts = [hexagon, ...[0, 120, 240].flatMap((angle) => turn([...down, ...point], angle))];
+  c.fill(PART, toPath(carve([disc([0, 0], reach)], cuts), { k: 1 }), "evenodd");
 };

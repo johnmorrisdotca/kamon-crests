@@ -13,6 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itokage-musubi-gashiwa` description | Drei glatte Bänder kreuzen sich zu einem Knoten. Die schmalen Bänder lassen die drei Blattformen offen. | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
 | `kashiwa-tomoe` name | Drei Eichenblätter im Wirbel | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` description | Drei breite Eichenblätter drehen sich um einen runden Knotenpunkt. Eine weiße Fuge trennt die Blätter an jeder Überlappung. | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
+| `kawari-tsuru-gashiwa` name | Abgewandelte rankende Eichenblätter | 変わり蔓柏 (かわりつるがしわ) | Variant trailing oak leaves |
 | `maru-ni-demitsu-kashiwa` name | Drei ausgebreitete Eichenblätter im Kreis | 丸に出三つ柏 (まるにでみつかしわ) | Three spreading oak leaves in a circle |
 | `maru-ni-demitsu-kashiwa` description | Drei breite Eichenblätter ragen über den Innenrand des Rings. Ein runder Knotenpunkt verbindet sie. | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |
 | `mitsuwari-tsuru-gashiwa` name | Dreigeteilte Eichenblätter mit Ranken | 三つ割り蔓柏 (みつわりつるがしわ) | Three-part vine oak |

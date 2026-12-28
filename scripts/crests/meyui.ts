@@ -1,4 +1,5 @@
-import { knottedFourEyes, linkedNineEyes, ringedSixEyes, stackedFiveEyes } from "./drawn/meyui.ts";
+import { knottedFourEyes, linkedNineEyes, linkedThirteenEyes, ringedSixEyes, stackedFiveEyes } from "./drawn/meyui.ts";
+import { MEIJI_MONCHO } from "./books.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
@@ -36,6 +37,24 @@ export const tsunagiKokonotsume = defineCrest({
     ja: "角を上下左右に向けた正方形を、横に三つずつ三段に並べ、角を触れ合わせます。いちばん外側の八つの角は外円の上に置きます。一つずつ小さな四角い目を白く抜き、正方形の間には大きな菱形の白が四つ残ります。",
   },
   build: linkedNineEyes,
+});
+
+export const tsunagiJusanme = defineCrest({
+  id: "tsunagi-jusanme",
+  name: { en: "Linked thirteen eyes", ja: "繋ぎ十三目" },
+  reading: "つなぎじゅうさんめ",
+  romaji: "tsunagi jūsanme",
+  frame: "none",
+  motifs: [{ motif: "knot-eye", count: 13, arrangement: "rows" }],
+  families: [],
+  source: { ...MEIJI_MONCHO, frame: 24, place: { en: "right page, second row, third column from the right: つなき九ッ目", ja: "右頁、二段目、右から三列目「つなき九ッ目」" }, read: "2026-12-28", measured: true },
+  measured:
+    "Read from its own cell: thirteen squares stood on their corners, in rows of three, two, three, two and three, sharing their sides. The whole is about 280 across and 295 high in the scan's pixels, each square about 47 from its centre to a corner and each opening about 12. The cell is labelled つなき九ッ目 (linked nine eyes) but draws thirteen squares, so the crest is named by what it shows. Drawn square (rule 16): the furthest corners on the outer circle, a white 2.5 wide where two squares share a side, and openings 7 units from centre to corner.",
+  construction: {
+    en: "Thirteen squares stood on their corners, in rows of three, two, three, two and three. Neighbours share their sides, parted by one narrow white line. The eight furthest tips lie on the layout circle, and every square has a small square opening.",
+    ja: "角を上下左右に向けた正方形を十三、上から三つ、二つ、三つ、二つ、三つと並べます。隣り合う正方形は辺を共にし、その境を細い白い線で分けます。いちばん外側の八つの角は外円の上に置きます。どの正方形にも、小さな四角い目を一つずつ白く抜きます。",
+  },
+  build: linkedThirteenEyes,
 });
 
 export const musubiYotsume = defineCrest({

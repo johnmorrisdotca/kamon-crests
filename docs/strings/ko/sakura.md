@@ -13,6 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `edo-sakura` name | 에도 벚꽃 | 江戸桜 (えどざくら) | Edo cherry blossom |
 | `hashiki-sakura` name | 잎 위의 벚꽃 | 葉敷き桜 (はしきざくら) | Cherry blossom with leaves beneath |
 | `kasane-sakura` name | 겹친 벚꽃 | 重ね桜 (かさねざくら) | Layered cherry blossom |
+| `kawari-yae-sakura` name | 변형 겹벚꽃 | 変わり八重桜 (かわりやえざくら) | Variant double cherry blossom |
 | `naka-biraki-eda-zakura` name | 반쯤 핀 가지 벚꽃 | 中開き枝桜 (なかびらきえだざくら) | Half-open cherry on a branch |
 | `sakura` name | 벚꽃 | 桜 (さくら) | Cherry blossom |
 | `sakurai-sakura` name | 사쿠라이 벚꽃 | 桜井桜 (さくらいざくら) | Sakurai cherry blossom |

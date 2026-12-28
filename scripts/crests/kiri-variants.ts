@@ -36,8 +36,8 @@ export const korinKiri = defineCrest({
   motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
   families: [],
   aliases: ["こうりんきり"],
-  construction: { en: "Three smooth wings curve around a small round joint, with a white opening inside each. Above them stand three branches with five round buds in the middle and three on each side.", ja: "小さな丸い節を中心に、なめらかな葉を三枚広げ、一枚ずつ内側を白く抜きます。その上に花穂を三本立て、中央に五つ、左右に三つずつ丸いつぼみをつけます。" },
-  measured: "The print has three rounded hollow leaves, a round joint and simple circular buds. The middle stem has five buds and both side stems have three, before they reach the shoulders.",
+  construction: { en: "Three smooth wings curve around a small round joint, with a white opening inside each. A long vein runs from the joint into each side opening and a short one into the lower one. Above them stand three branches with five round buds in the middle and three on each side.", ja: "小さな丸い節を中心に、なめらかな葉を三枚広げ、一枚ずつ内側を白く抜きます。節からは、左右の抜きへ長い葉脈を、下の抜きへ短い葉脈を伸ばします。その上に花穂を三本立て、中央に五つ、左右に三つずつ丸いつぼみをつけます。" },
+  measured: "The print has three rounded hollow leaves, a round joint and simple circular buds. The middle stem has five buds and both side stems have three, before they reach the shoulders. Frame 38 also draws the three veins, closed shapes from the joint, which are inked.",
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, fourth row, second column from the right: こうりんきり", ja: "左頁、四段目、右から二列目「こうりんきり」" }, read: "2026-11-26", measured: true },
   build(c) {
     korinKiriBuild(c);
@@ -135,7 +135,7 @@ export const chukageKiri = defineCrest({
   motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
   families: [],
   aliases: ["中かげ桐"],
-  construction: { en: "Three flower spikes rise above three hollow leaves. The leaf edges are scalloped, with a round joint where all three leaves meet.", ja: "白く抜いた葉を三枚広げ、その上に花穂を三本立てます。葉の縁を丸く刻み、三枚の葉が集まるところに丸い節を置きます。" },
+  construction: { en: "Three flower spikes rise above three hollow leaves. The leaves are scalloped outside and inside, each opening following the edge in small rounds, with a round joint where all three leaves meet.", ja: "白く抜いた葉を三枚広げ、その上に花穂を三本立てます。葉の外の縁も、抜いたところの縁も、丸く刻みます。三枚の葉が集まるところに丸い節を置きます。" },
   measured: "The print has a round central joint and three solid scalloped leaf borders surrounding empty leaf panels. The split stalks separate the scalloped flower tiers.",
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, second row, fourth column from the right: 中かげ桐", ja: "右頁、二段目、右から四列目「中かげ桐」" }, read: "2026-11-26", measured: true },
   build(c) {
@@ -186,8 +186,8 @@ export const maruNiChukageKiri = defineCrest({
   motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
   families: [],
   aliases: ["丸ニ中かげきり"],
-  construction: { en: "Three hollow scalloped leaves spread around a small joint. Short channels sit beside the joint and three flower spikes rise above it. A round frame encloses the plant.", ja: "白く抜いた葉を三枚、小さな節のまわりに広げます。節のわきに短いすき間を置き、その上に花穂を三本立てます。全体を丸い輪に収めます。" },
-  measured: "This cell adds three short white openings near the joint, compared with the plain shadow crest. The medium ring and the reach of the leaves follow the named form.",
+  construction: { en: "Three hollow scalloped leaves spread around a small joint. Each opening reaches the joint and holds one centre vein. Three flower spikes rise above. A round frame encloses the plant.", ja: "白く抜いた葉を三枚、小さな節のまわりに広げます。抜いたところは節まで伸ばし、それぞれに葉脈を一本ずつ置きます。上には花穂を三本立てます。全体を丸い輪に収めます。" },
+  measured: "Read from its own cell, and the 1891 book's cell draws the same: each of the three openings runs up to the joint and holds one centre vein with a round end, out to about 0.4 of the ring's inner circle; the centre flower spike reaches 0.75 of the outer radius. The medium ring and the reach of the leaves follow the named form.",
   source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "right page, third row, first column from the right: 丸ニ中かげきり", ja: "右頁、三段目、右から一列目「丸ニ中かげきり」" }, read: "2026-11-26", measured: true },
   build(c) {
     maruNiChukageKiriBuild(c);

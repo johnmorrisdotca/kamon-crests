@@ -50,8 +50,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-matsukawa-bishi` source, place | 左頁、三段目、右から二列目「五ッ松川ひし」（五つの松皮菱の星。寸法を測り、コンパスと定規で描いたもの） | left page, third row, second column counted from the right: 五ッ松川ひし (five pine-bark lozenges in a star; measured, and drawn with compass and ruler) |
 | `maru-ni-hitotsu-bishi` name | 丸に一つ菱 (まるにひとつびし) | Single lozenge in a circle |
 | `maru-ni-hitotsu-bishi` construction | 直径の約10分の1の太さの輪の内側に、左右の角が輪に触れないよう細い白を残して、一つ菱を割り付けます。 | The single lozenge laid out inside a ring about a tenth of the diameter thick, its side corners a narrow white from the ring. |
-| `maru-ni-hitotsu-bishi` source, place | 菱の形だけ。左頁、一段目、右から一列目「ひし」（寸法を測り、コンパスと定規で描いたもの） | the lozenge only, left page, first row, first column counted from the right: ひし (measured, and drawn with compass and ruler) |
-| `maru-ni-hitotsu-bishi` variant source | 1892年の紋帳に、この紋そのものの図はありません。輪に入った菱一つの図はありません。菱は、紋帳の「ひし」（43コマ、左頁、一段目、右から一列目）から測ったもので、このパッケージの中輪（ルール6）に入れています。 | No cell of its own in the 1892 crest book: the book prints no single lozenge in a ring. Its lozenge is measured from the book's ひし (frame 43, left page, first row, first column), set in the package's medium ring (rule 6). |
+| `maru-ni-hitotsu-bishi` source, place | 左頁、二段目、右から二列目「丸ニひし」 | left page, second row, second column from the right: 丸ニひし |
 | `maru-ni-matsukawa-bishi` name | 丸に松皮菱 (まるにまつかわびし) | Pine-bark lozenge in a circle |
 | `maru-ni-matsukawa-bishi` construction | 松皮菱を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The pine-bark lozenge set in a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-matsukawa-bishi` source, place | 右頁、三段目、右から三列目「松川菱」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, third column counted from the right: 松川菱 (measured, and drawn with compass and ruler) |

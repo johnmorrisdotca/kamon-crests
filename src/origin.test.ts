@@ -21,12 +21,12 @@ describe("a crest's origin", () => {
   });
 
   it("marks the published crests that are not drawn from a cell of their own", () => {
-    const marked = ["maru-ni-igeta", "kagome", "kikko-ni-katabami", "maru-ni-yamazakura", "maru-ni-mitsu-icho", "ogi", "hokake-bune", "mikazuki", "fuji-no-maru", "tonbo", "mukai-hashiai-karigane", "maru-ni-kikyo"];
-    marked.push("maru-ni-hitotsu-bishi", "migi-futatsu-tomoe", "kumai-zasa", "gohonbone-ogi", "maru-ni-gohonbone-ogi", "maru-ni-daki-myoga", "maru-ni-mitsumori-kikko-ni-hanabishi");
-    marked.push("torii", "maru-ni-mitsuba-aoi", "maru-ni-tachi-aoi", "ichimonji", "yahazu", "maru-ni-yahazu", "shichiyo", "maru-ni-shichiyo", "futatsu-hikiryo", "mitsu-hikiryo", "maru-ni-mitsu-hikiryo");
-    marked.push("maru-ni-tate-futatsu-hikiryo", "sangai-bishi", "maru-ni-kagome", "maru-ni-izutsu", "chidori", "maru-ni-kuyo", "kaku-kuyo", "migi-hitotsu-tomoe");
-    marked.push("itowa", "chuwa", "kokumochi", "kikyo");
-    marked.push("takeda-bishi", "wari-bishi", "wachigai", "jumonji", "hitotsu-choji", "gosan-no-kiri", "uchiwa", "suhama", "kikko");
+    const marked = ["maru-ni-igeta", "kagome", "kikko-ni-katabami", "maru-ni-yamazakura", "maru-ni-mitsu-icho", "ogi", "hokake-bune", "mikazuki", "fuji-no-maru", "tonbo", "mukai-hashiai-karigane"];
+    marked.push("migi-futatsu-tomoe", "kumai-zasa", "gohonbone-ogi", "maru-ni-daki-myoga", "maru-ni-mitsumori-kikko-ni-hanabishi");
+    marked.push("torii", "maru-ni-mitsuba-aoi", "maru-ni-tachi-aoi", "ichimonji", "maru-ni-yahazu", "maru-ni-shichiyo", "futatsu-hikiryo", "mitsu-hikiryo");
+    marked.push("sangai-bishi", "maru-ni-kagome", "maru-ni-izutsu", "chidori", "maru-ni-kuyo");
+    marked.push("itowa", "kokumochi");
+    marked.push("takeda-bishi", "wari-bishi", "wachigai", "jumonji", "hitotsu-choji", "gosan-no-kiri", "uchiwa", "kikko");
     for (const id of marked) {
       expect(manifest(id)?.origin, id).toBe("variant");
     }
@@ -75,8 +75,8 @@ describe("filtering by origin", () => {
     expect(book.every((record) => record.origin === "book")).toBe(true);
     expect(variant.every((record) => record.origin === "variant")).toBe(true);
     expect(variant.map((record) => record.id)).toEqual(MANIFEST.filter((record) => record.origin === "variant").map((record) => record.id));
-    expect(findCrests({ origin: "book", ring: true }).some((record) => record.id === "maru-ni-kikyo")).toBe(false);
-    expect(findCrests({ origin: "variant", ring: true }).some((record) => record.id === "maru-ni-kikyo")).toBe(true);
+    expect(findCrests({ origin: "book", ring: true }).some((record) => record.id === "maru-ni-igeta")).toBe(false);
+    expect(findCrests({ origin: "variant", ring: true }).some((record) => record.id === "maru-ni-igeta")).toBe(true);
   });
 
   it("counts each origin in the facets", () => {

@@ -59,8 +59,8 @@ export const yukimochiNeZasa = defineCrest({
   motifs: [{ motif: "bamboo-grass", count: 1, arrangement: "upright" }],
   families: [],
   aliases: ["ゆきもち根さゝ"],
-  construction: { en: "A scalloped snow cap rises behind long diagonal leaves. Narrow exposed stalks extend below them.", ja: "丸い刻みのある雪を、斜めに長く伸びる笹の葉の後ろに置きます。下には細い茎を出します。" },
-  measured: "Several long leaves angle across the line of the root stalks. The central blade points down-left, and a round scalloped cap sits behind.",
+  construction: { en: "A scalloped snow cap rises behind long diagonal leaves. Three narrow stalks extend below them.", ja: "丸い刻みのある雪を、斜めに長く伸びる笹の葉の後ろに置きます。下には細い茎を三本出します。" },
+  measured: "Several long leaves angle across the line of three root stalks, as the cell draws them (and the 1891 book's cell too). The central blade points down-left, and a round scalloped cap sits behind. The five leaves spring from under the front one. The cap comes down behind them all the way across, and one even white line parts the snow from the leaves and each leaf from the next.",
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, fourth row, first column from the right: ゆきもち根さゝ", ja: "右頁、四段目、右から一列目「ゆきもち根さゝ」" }, read: "2026-11-26", measured: true },
   build(c) {
     yukimochiNeZasaBuild(c);

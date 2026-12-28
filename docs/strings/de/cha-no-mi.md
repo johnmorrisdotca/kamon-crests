@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mitsu-cha-no-mi` name | Drei Teefrüchte im Kreis | 丸に三つ茶の実 (まるにみつちゃのみ) | Three tea fruits in a circle |
 | `kikko-cha-no-mi` name | Teefrüchte im Schildkrötenpanzer | 亀甲茶の実 (きっこうちゃのみ) | Tortoiseshell tea fruits |
 | `mitsu-cha-no-mi` name | Drei Teefrüchte | 三つ茶の実 (みつちゃのみ) | Three tea fruits |
+| `mitsu-rindo-cha-no-mi` name | Drei Teefrüchte nach Art des Enzians | 三つ竜胆茶の実 (みつりんどうちゃのみ) | Three tea fruits set like gentian |
 | `mitsu-yase-cha-no-mi` name | Drei schlanke Teefrüchte | 三つ痩せ茶の実 (みつやせちゃのみ) | Thin three tea fruits |
 | `mitsu-yose-cha-no-mi` name | Drei zusammengestellte Teefrüchte | 三つ寄せ茶の実 (みつよせちゃのみ) | Three tea fruits drawn together |
 | `itsutsu-cha-no-mi` name | Fünf Teefrüchte | 五つ茶の実 (いつつちゃのみ) | Five tea fruits |

@@ -312,7 +312,7 @@ proportions do not come from pictures. The hollyhock's proportions (how large a 
 only, from pictures of the crests, and it is listed under "Crests measured from present-day pictures" below; no outline or
 pixel of any picture was traced or copied. The ginkgo was checked against the 1892 book as well (frame 5, left page, 三ついてふ), and its proportions were measured
 from that page. The hollyhock leaf's veins were measured from frame 37 (right page, first row, first column from the right: 三ツあふひ, which the book draws
-with its leaves' tips outwards) and checked against the single leaf of frame 36 (left page, second row, third column from the right: 一ツつるあふひ). The one-comma tomoe (`hidari-hitotsu-tomoe`, `migi-hitotsu-tomoe`) was measured from frame 11 (right page, second
+with its leaves' tips outwards) and checked against the single leaf of frame 36 (left page, second row, third column from the right: 一ツつるあふひ). The left one-comma tomoe (`hidari-hitotsu-tomoe`) was measured from frame 11 (right page, second
 row, fourth column: 左り一ツ巴), and the Oda quince (`oda-mokko`) from frame 28 (right page, second row, third column from the right, and fourth
 row, second column from the right). The white ring round the Oda quince's centre disc has no line in those cells: its width was set in the drawing and is unresolved until the drawing is reviewed. The ivy leaf (`tsuta`) was measured from frame 22 (right page, fourth row, fourth column: つた), the embracing ginger (`daki-myoga`) from frame 42 (right page, fourth row, third column: だきめうが). The flower lozenge (`hanabishi`) was measured from frame 8 (left page, first row, first column: 花びし). The standing hollyhock (`tachi-aoi`, and `maru-ni-tachi-aoi` in its ring) was measured from frame 36 (left page, third row, third column: 立あふひ). The Gion amulet (`gion-mamori`) was measured from frame 31 (left page, third row, third column: ぎおんまもり). The wood sorrel (`katabami`, `kikko-ni-katabami`) was measured from frame 15 (left
 page, fourth row, third column from the right: 片ばミ), and the round fan (`uchiwa`, `maru-ni-uchiwa`) from frame 26 (right page, fourth row,
@@ -334,7 +334,7 @@ The following ringed variants have no cells of their own. Each uses the stated 1
 - 丸に重ね三階菱 (`maru-ni-kasane-sangai-bishi`) uses frame 43, left page, first row, second column from the right: 重ね三がいひし.
 - 丸に菊一 (`maru-ni-kiku-ichi`) uses frame 39, left page, second row, third column from the right: きく一.
 - 丸に剣桔梗 (`maru-ni-ken-kikyo`) uses frame 40, right page, fourth row, fourth column from the right: 釼ききやう.
-- 丸に違い扇 (`maru-ni-chigai-ogi`) uses frame 36, right page, fourth row, first column from the right: ちがひあふぎ.
+- The fans of 丸に違い扇 (`maru-ni-chigai-ogi`) are those of frame 36, right page, fourth row, first column from the right: ちがひあふぎ.
 - 丸に隅立て井筒 (`maru-ni-sumitate-izutsu`) uses frame 6, right page, third row, first column from the right: 角立いづつ.
 - 丸に抱き梶の葉 (`maru-ni-daki-kaji-no-ha`) uses frame 17, left page, third row, third column from the right: 抱きかぢのは.
 - 丸に三つ輪宝 (`maru-ni-mitsu-rinpo`) uses frame 13, left page, third row, first column from the right: 三ッりんぼう.
@@ -1307,6 +1307,12 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 丸に向かい沢瀉 (`maru-ni-mukai-omodaka`) was measured from [frame 15](https://dl.ndl.go.jp/pid/780551/1/15), left page, first row, third column from the right (丸に向ひ沢だか). Read 2026-12-26. / 2026年12月26日に15コマ左頁、一段目、右から三列目「丸に向ひ沢だか」を確認しました。
 - 三つ立ち沢瀉（三枚葉） (`mitsu-tachi-omodaka-sanmai`) was measured from [frame 15](https://dl.ndl.go.jp/pid/780551/1/15), left page, second row, third column from the right (三ツたちおもたか). Read 2026-12-26. / 2026年12月26日に15コマ左頁、二段目、右から三列目「三ツたちおもたか」を確認しました。
 - 三つ寄せ沢瀉 (`mitsu-yose-omodaka`) was measured from [frame 15](https://dl.ndl.go.jp/pid/780551/1/15), left page, second row, fourth column from the right (三ツよせ沢瀉). Read 2026-12-26. / 2026年12月26日に15コマ左頁、二段目、右から四列目「三ツよせ沢瀉」を確認しました。
+- 丸に抱き沢瀉 (`maru-ni-daki-omodaka`) was measured from [frame 15](https://dl.ndl.go.jp/pid/780551/1/15), left page, second row, second column from the right (中わにだきおもたか). Read 2026-12-28. / 2026年12月28日に15コマ左頁、二段目、右から二列目の「中わにだきおもたか」を確認しました。
+- 右一つ巴 (`migi-hitotsu-tomoe`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780551/1/11), left page, first row, fourth column from the right (右一ッどもへ). Read 2026-12-28. / 2026年12月28日に11コマ左頁、一段目、右から四列目「右一ッどもへ」を確認しました。
+- 桔梗 (`kikyo`) was measured from [frame 40](https://dl.ndl.go.jp/pid/780551/1/40), right page, second row, fifth column from the right (きゝやう). Read 2026-12-28. / 2026年12月28日に40コマ右頁、二段目、右から五列目「きゝやう」を確認しました。
+- 丸に桔梗 (`maru-ni-kikyo`) was measured from [frame 40](https://dl.ndl.go.jp/pid/780551/1/40), left page, first row, first column from the right (丸に桔梗). Read 2026-12-28. / 2026年12月28日に40コマ左頁、一段目、右から一列目「丸に桔梗」を確認しました。
+- 丸に違い扇 (`maru-ni-chigai-ogi`) is set as [frame 37](https://dl.ndl.go.jp/pid/780551/1/37) prints it, left page, first row, fourth column from the right (中わにちがひ扇). Read 2026-12-28. / 2026年12月28日に37コマ左頁、一段目、右から四列目「中わにちがひ扇」を確認しました。
+- 丸に五本骨扇 (`maru-ni-gohonbone-ogi`) is set as [frame 37](https://dl.ndl.go.jp/pid/780551/1/37) prints it, left page, second row, first column from the right (丸にあふき). Read 2026-12-28. / 2026年12月28日に37コマ左頁、二段目、右から一列目「丸にあふき」を確認しました。
 - 裏桜 (`ura-zakura`) was measured from [frame 38](https://dl.ndl.go.jp/pid/780551/1/38), left page, second row, second column from the right (うらさくら). Read 2026-12-26. / 2026年12月26日に38コマ左頁、二段目、右から二列目「うらさくら」を確認しました。
 - 亀井笹（竹の幹） (`kamei-zasa-take`) was measured from [frame 39](https://dl.ndl.go.jp/pid/780551/1/39), right page, second row, first column from the right (亀井さゝ). Read 2026-12-26. / 2026年12月26日に39コマ右頁、二段目、右から一列目「亀井さゝ」を確認しました。
 - 五つ橘 (`itsutsu-tachibana`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, second row, first column from the right (五ツたちはな). Read 2026-12-26. / 2026年12月26日に24コマ左頁、二段目、右から一列目「五ツたちはな」を確認しました。
@@ -1346,6 +1352,22 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 違い扇菱 (`chigai-ogi-bishi`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), right page, first row, fifth column from the right (ちかい扇びし). Read 2026-12-27. / 2026年12月27日に37コマ右頁、一段目、右から五列目「ちかい扇びし」を確認しました。
 - 二本扇 (`nihon-ogi`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), left page, second row, fifth column from the right (二本あふき). Read 2026-12-27. / 2026年12月27日に37コマ左頁、二段目、右から五列目「二本あふき」を確認しました。
 - 打板桐 (`choban-giri`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), left page, second row, fifth column from the right (ちやうはんきり). Read 2026-12-27. / 2026年12月27日に12コマ左頁、二段目、右から五列目「ちやうはんきり」を確認しました。
+- 丸に三つ引両 (`maru-ni-mitsu-hikiryo`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), left page, first row, fifth column from the right (丸ニ三ッ引). Read 2026-12-28. / 2026年12月28日に42コマ左頁、一段目、右から五列目「丸ニ三ッ引」を確認しました。
+- 丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`) was measured from [frame 43](https://dl.ndl.go.jp/pid/780551/1/43), right page, second row, second column from the right (丸ニ立二ッ引). Read 2026-12-28. / 2026年12月28日に43コマ右頁、二段目、右から二列目「丸ニ立二ッ引」を確認しました。
+- 丸に一つ菱 (`maru-ni-hitotsu-bishi`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), left page, second row, second column from the right (丸ニひし). Read 2026-12-28. / 2026年12月28日に42コマ左頁、二段目、右から二列目「丸ニひし」を確認しました。
+- 角九曜 (`kaku-kuyo`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), left page, first row, fifth column from the right (角九よう). Read 2026-12-28. / 2026年12月28日に10コマ左頁、一段目、右から五列目「角九よう」を確認しました。
+- 七曜 (`shichiyo`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), left page, second row, third column from the right (七ッぼし). Read 2026-12-28. / 2026年12月28日に10コマ左頁、二段目、右から三列目「七ッぼし」を確認しました。
+- 平角 (`hira-kaku`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780551/1/22), left page, first row, fifth column from the right (平角). Read 2026-12-28. / 2026年12月28日に22コマ左頁、一段目、右から五列目「平角」を確認しました。
+- 矢筈 (`yahazu`) was measured from [frame 33](https://dl.ndl.go.jp/pid/780551/1/33), left page, second row, fourth column from the right (矢はつ). Read 2026-12-28. / 2026年12月28日に33コマ左頁、二段目、右から四列目「矢はつ」を確認しました。
+- 州浜 (`suhama`) was measured from [frame 45](https://dl.ndl.go.jp/pid/780551/1/45), right page, second row, first column from the right (須濱). Read 2026-12-28. / 2026年12月28日に45コマ右頁、二段目、右から一列目「須濱」を確認しました。
+- 繋ぎ十三目 (`tsunagi-jusanme`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), right page, second row, third column from the right (つなき九ッ目). Read 2026-12-28. / 2026年12月28日に24コマ右頁、二段目、右から三列目「つなき九ッ目」を確認しました。
+- 中輪 (`chuwa`) was measured from [frame 17](https://dl.ndl.go.jp/pid/780551/1/17), right page, second row, third column from the right (丸わ). Read 2026-12-28. / 2026年12月28日に17コマ右頁、二段目、右から三列目「丸わ」を確認しました。
+- 三つ竜胆茶の実 (`mitsu-rindo-cha-no-mi`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780551/1/14), right page, first row, third column from the right (三ッりんとう茶のミ). Read 2026-12-28. / 2026年12月28日に14コマ右頁、一段目、右から三列目「三ッりんとう茶のミ」を確認しました。
+- 変わり八重桜 (`kawari-yae-sakura`) was measured from [frame 38](https://dl.ndl.go.jp/pid/780551/1/38), left page, first row, second column from the right (八重さくら). Read 2026-12-28. / 2026年12月28日に38コマ左頁、一段目、右から二列目「八重さくら」を確認しました。
+- 八重花鉄線 (`hana-yae-tessen`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780551/1/36), left page, first row, fifth column from the right (八重花てつせん). Read 2026-12-28. / 2026年12月28日に36コマ左頁、一段目、右から五列目「八重花てつせん」を確認しました。
+- 変わり蔓柏 (`kawari-tsuru-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), right page, first row, fifth column from the right (□てつるかしは). Read 2026-12-28. / 2026年12月28日に19コマ右頁、一段目、右から五列目「□てつるかしは」を確認しました。
+- 変わり花梶 (`kawari-hana-kaji`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), left page, second row, fourth column from the right (花かち). Read 2026-12-28. / 2026年12月28日に20コマ左頁、二段目、右から四列目「花かち」を確認しました。
+- 変わり橘 (`kawari-tachibana`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, first row, fifth column from the right (立花). Read 2026-12-28. / 2026年12月28日に24コマ左頁、一段目、右から五列目「立花」を確認しました。
 
 ## Names, readings and houses
 
@@ -1598,7 +1620,6 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 丸に向かい茶の実 (`maru-ni-mukai-cha-no-mi`) was measured from frame 12 of the 1892 crest book (left page, first row, fourth column from the right).
 飛び鶴 (`tobi-zuru`) was measured from frame 22 of the 1892 crest book (right page, third row, second column from the right).
 一つ菱 (`hitotsu-bishi`) was measured from frame 43 of the 1892 crest book (left page, first row, first column from the right). It was redrawn from that cell.
-丸に一つ菱 (`maru-ni-hitotsu-bishi`) was measured from frame 43 of the 1892 crest book (left page, first row, first column from the right, the lozenge only; the book prints no ringed one). It was redrawn from that cell.
 十文字 (`jumonji`) was measured from frame 42 of the 1892 crest book (left page, fourth row, second column from the right). It was redrawn from that cell.
 丸に十文字 (`maru-ni-jumonji`) was measured from frame 42 of the 1892 crest book (left page, fourth row, second column from the right). It was redrawn from that cell.
 
@@ -1639,7 +1660,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 丸に揚羽蝶 (`maru-ni-agehacho`) was measured from frame 34 of the 1892 crest book (left page, first row, first column from the right). It was redrawn from that cell.
 
-五本骨扇 (`gohonbone-ogi`) was measured from the fan of 五本骨日の丸扇 in frame 35 of the 1892 crest book (right page, third row, fourth column from the right), without its sun disc: the book has no cell for the plain fan. It was redrawn from that cell. 丸に五本骨扇 (`maru-ni-gohonbone-ogi`) is that fan in the package's ring; the book has no cell for it.
+五本骨扇 (`gohonbone-ogi`) was measured from the fan of 五本骨日の丸扇 in frame 35 of the 1892 crest book (right page, third row, fourth column from the right), without its sun disc: the book has no cell for the plain fan. It was redrawn from that cell. 丸に五本骨扇 (`maru-ni-gohonbone-ogi`) is that fan in the package's ring; its cell is in the 1891 book.
 日の丸扇 (`hinomaru-ogi`) was measured from the same cell, 五本骨日の丸扇 in frame 35 of the 1892 crest book (right page, third row, fourth column from the right): the five-bone fan with its sun disc.
 左二つ巴 (`hidari-futatsu-tomoe`) was measured from frame 11 of the 1892 crest book (right page, third row, first column from the right: 左り二ッともゑ) and redrawn from that cell. 右二つ巴 (`migi-futatsu-tomoe`) is that cell reflected left to right; the book has no cell for it. 丸に左二つ巴 (`maru-ni-hidari-futatsu-tomoe`) was measured from the same frame (right page, fourth row, first column from the right: 丸に二ッともゑ), which draws the same commas in a ring; the ring is the package's.
 違い鷹の羽 (`chigai-takanoha`) was measured from frame 21 of the 1892 crest book (right page, fourth row, first column from the right: 違鷹), and 丸に違い鷹の羽 (`maru-ni-chigai-takanoha`) from the same frame (right page, first row, first column from the right: 丸にちがひ鷹), which draws the same pair in a ring. Both were redrawn from those cells; the ring is the package's.
@@ -1649,7 +1670,6 @@ The other hawk-feather crests were redrawn from their own cells of the 1892 cres
 並び矢 (`narabi-ya`) was measured from frame 29 of the 1892 crest book (right page, fourth row, fourth column from the right). It was redrawn from that cell.
 丸に並び矢 (`maru-ni-narabi-ya`) was measured from frame 29 of the 1892 crest book (left page, third row, first column from the right). It was redrawn from that cell.
 丸に違い矢 (`maru-ni-chigai-ya`) was measured from frame 29 of the 1892 crest book (left page, second row, first column from the right). It was redrawn from that cell.
-州浜 (`suhama`) was measured from frame 45 of the 1892 crest book (left page, first row, third column from the right, the lobes without the ring). It was redrawn from that cell.
 丸に州浜 (`maru-ni-suhama`) was measured from frame 45 of the 1892 crest book (left page, first row, third column from the right). It was redrawn from that cell.
 三つ頭合わせ山形 (`mitsu-kashira-awase-yamagata`) was measured from frame 28 of the 1892 crest book (left page, first row, third column from the right).
 折り合わせ角 (`oriawase-tsuno`) was measured from frame 23 of the 1892 crest book (right page, first row, second column from the right).
@@ -1718,13 +1738,13 @@ The shapes of these crests were measured, as numbers only, from present-day pict
 - 鳥居 (`torii`)
 - 三つ葉葵 (`mitsuba-aoi`) and 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`): the book's 37 right page, first row, first column faces the other way.
 - 一文字 (`ichimonji`)
-- 矢筈 (`yahazu`) and 丸に矢筈 (`maru-ni-yahazu`)
-- 七曜 (`shichiyo`) and 丸に七曜 (`maru-ni-shichiyo`)
-- 二つ引両 (`futatsu-hikiryo`), 三つ引両 (`mitsu-hikiryo`), 丸に三つ引両 (`maru-ni-mitsu-hikiryo`) and 丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`)
+- 丸に矢筈 (`maru-ni-yahazu`)
+- 丸に七曜 (`maru-ni-shichiyo`)
+- 二つ引両 (`futatsu-hikiryo`) and 三つ引両 (`mitsu-hikiryo`)
 - 丸に籠目 (`maru-ni-kagome`)
 - 丸に井筒 (`maru-ni-izutsu`)
 - 千鳥 (`chidori`): the book has the plover only with waves (frame 23, left page, first row, second column from the right: 浪に千鳥) and no plover alone. Its drawing re-strikes, step by step, the compass construction shown in a modern crest-drawing manual; it is more than numbers read from a picture. It will be rebuilt from a public-domain source when one with a plain plover is found.
-- 丸に九曜 (`maru-ni-kuyo`) and 角九曜 (`kaku-kuyo`): the book's 10 right page, first row, third column is plain, eight round discs about one.
+- 丸に九曜 (`maru-ni-kuyo`): the book's 10 right page, first row, third column is plain, eight round discs about one.
 - 丸に三つ盛り亀甲に花菱 (`maru-ni-mitsumori-kikko-ni-hanabishi`): the book's 41 right page, first row, second column is the form without a ring, and the book has no ringed cell. Its drawing still uses the old bands (35, 25, 23 and 21), read as numbers only from the Wikimedia Commons pictures Japanese Crest mitumori Kikkou ni Hanabishi (CC BY-SA 3.0) and Japanese Crest Maru ni mitumori Kikkou ni Hanabishi (CC BY-SA 4.0), not the bands since measured from the book for 三つ盛り亀甲に花菱. Its ring is now the package's medium ring.
 
 ## Third-party development tools

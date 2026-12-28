@@ -1,4 +1,4 @@
-import { maruNiMitsuHaneBuild, mitsuHaneBuild, mitsuwariHaneBuild } from "./drawn/hane.ts";
+import { hitotsuHaneBuild, maruNiMitsuHaneBuild, mitsuwariHaneBuild } from "./drawn/hane.ts";
 import { yotsuHaneBuild } from "./drawn/yotsu-hane.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
@@ -30,12 +30,12 @@ export const hitotsuHane = defineCrest({
   families: [],
   aliases: ["一ツ羽根"],
   construction: {
-    en: "A shuttlecock seen from the side: three curved vanes spring from the top of its stem, one arching over to both sides and two drooping, and a round bead weights its foot.",
-    ja: "横から見た羽根です。柄の上から三枚の曲がった羽が出て、一枚は左右に弓なりに、二枚は垂れ下がります。柄の下には丸い玉がつきます。",
+    en: "A shuttlecock seen from the side: four curved vanes spring from the top of its stem, two arching over to the sides and two drooping, each with its quill left white, and a round bead weights its foot.",
+    ja: "横から見た羽根です。柄の上から四枚の曲がった羽が出て、二枚は左右に弓なりに張り出し、二枚は垂れ下がります。どの羽にも羽軸を白く残し、柄の下には丸い玉がつきます。",
   },
-  measured: "The book's shuttlecock, in its pixels from the top of the stem: the upper vane from 135 left and 62.5 up to 147.5 right and 5 down, between arcs through (6, 54) and (-2.5, 2.5), tilted as printed; the lower vanes from the stem to tips 117.5 to either side and 147.5 down, their edges arcs through (70, -22) and (62, -84); the stem 12.5 wide; the bead a disc of 23, its centre 172.5 down.",
+  measured: "The book's shuttlecock, in its pixels from the joint of the vanes, x to the right and y up: the upper vanes' tips at (-134, 61) and (176, -12), the lower ones' at (-119, -150) and (118, -153), every edge an arc through a third point read from the cell; the top of the stem leans to (20, 37) between the upper two; a quill left white in each vane; the stem 12.5 wide; the bead a disc of 23, its centre 173 down.",
   source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, first row, first column from the right: 一ツ羽根", ja: "右頁、一段目、右から一列目「一ツ羽根」" }, read: "2026-11-28", measured: true },
-  build: mitsuHaneBuild,
+  build: hitotsuHaneBuild,
 });
 
 export const maruNiMitsuHane = defineCrest({

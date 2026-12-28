@@ -33,6 +33,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kashiwa-tomoe` construction | 16コマの図から波形の葉、曲がる葉脈、丸い中心を測ります。一枚の葉を三等分の角度で回し、となりの葉に重なるところを白く抜きます。 | Frame 16 gives the scalloped blade, curved ribs and round joint. One blade is turned in three equal places, with white cut along its overlap with the next leaf. |
 | `kashiwa-tomoe` note | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
 | `kashiwa-tomoe` source, place | 左頁、三段目、右から四列目「かしワともゑ」 | left page, third row, fourth column from the right: かしワともゑ |
+| `kawari-tsuru-gashiwa` name | 変わり蔓柏 (かわりつるがしわ) | Variant trailing oak leaves |
+| `kawari-tsuru-gashiwa` construction | 丸い中心のまわりに葉脈のある柏の葉を三枚置き、葉と葉の間から蔓を一本ずつ伸ばして、同じ向きに巻きます。 | Three veined oak leaves turn about a round hub, and between each pair a tendril runs out and winds into a coil, all three the same way. |
+| `kawari-tsuru-gashiwa` note | 紋帳の図の名は、くずし字の「□てつるかしは」です。最初の一字が読めないため、このパッケージでは「変わり蔓柏」と呼んでいます。 | The book's label is □てつるかしは in cursive script. We cannot read its first character, so this package calls the crest 変わり蔓柏, variant trailing oak leaves. |
+| `kawari-tsuru-gashiwa` source, place | 右頁、一段目、右から五列目「□てつるかしは」 | right page, first row, fifth column from the right: □てつるかしは |
 | `maru-ni-demitsu-kashiwa` name | 丸に出三つ柏 (まるにでみつかしわ) | Three spreading oak leaves in a circle |
 | `maru-ni-demitsu-kashiwa` construction | 17コマの図では、輪の太さは作図で約14単位になり、葉先はその内側の縁を越えます。一枚の葉を主脈で左右対称にして三等分の角度で回し、葉先の後ろで輪を抜きます。 | Frame 17 gives a ring about 14 units thick and leaf tips that cross its inner edge. One measured blade is mirrored across its rib and turned in exact thirds, with the ring cut behind each tip. |
 | `maru-ni-demitsu-kashiwa` note | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |

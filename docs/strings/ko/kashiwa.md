@@ -13,6 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itokage-musubi-gashiwa` description | 매끄러운 띠 세 개가 교차해 매듭을 이룹니다. 좁은 띠 안으로 잎 세 장의 빈 모양이 드러납니다. | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
 | `kashiwa-tomoe` name | 떡갈나무 잎 도모에 | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` description | 넓은 떡갈잎 세 장이 둥근 중심을 돕니다. 잎이 겹치는 곳마다 흰 틈이 있습니다. | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
+| `kawari-tsuru-gashiwa` name | 변형 덩굴 떡갈나무 잎 | 変わり蔓柏 (かわりつるがしわ) | Variant trailing oak leaves |
 | `maru-ni-demitsu-kashiwa` name | 원 안의 펼쳐진 떡갈나무 잎 셋 | 丸に出三つ柏 (まるにでみつかしわ) | Three spreading oak leaves in a circle |
 | `maru-ni-demitsu-kashiwa` description | 넓은 떡갈잎 세 장이 고리 안쪽 가장자리에 겹칩니다. 세 잎은 둥근 중심에 모입니다. | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |
 | `mitsuwari-tsuru-gashiwa` name | 세 갈래 덩굴 떡갈나무 잎 | 三つ割り蔓柏 (みつわりつるがしわ) | Three-part vine oak |

@@ -7,7 +7,7 @@ import { nagatoMitsuBoshiIchiBuild } from "./drawn/hoshi.ts";
 import { C0, CX, CY, Path, R, circle, lerp, ngonPoints, poly } from "../construct/geo.ts";
 import type { V } from "../construct/compass.ts";
 import type { Builder } from "../construct/builder.ts";
-import { SHINSEN_MONCHO, READ } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO, READ } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
 const rect = (x0: number, y0: number, x1: number, y1: number): Path => poly([[x0, y0], [x1, y0], [x1, y1], [x0, y1]]);
@@ -513,10 +513,8 @@ export const maruNiMitsuBoshi = defineCrest({
 
 export const shichiyo = defineCrest({
   id: "shichiyo",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book's seven-disc crests are other forms, such as いんよう七ッほし (frame 10, right page, fourth row, second column) and ともゑ七ッほし (frame 11, right page, fourth row, fourth column); there is no plain seven luminaries. It is a plain geometric construction of seven discs. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の七つの丸の紋は、「いんよう七ッほし」（10コマ、右頁、四段目、右から二列目）や「ともゑ七ッほし」（11コマ、右頁、四段目、右から四列目）のような別の形で、ふつうの七曜はありません。七つの丸を並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
-  },
+  measured: "Read from its own cell, at the middle of the printed lines: seven discs 40.9 across the radius, the six outer centres 96.7 from the middle one on average (93 to 100 in the print). Drawn alike, at equal sixths of a turn (rule 16).",
+  source: { ...MEIJI_MONCHO, frame: 10, place: { en: "left page, second row, third column from the right: 七ッぼし", ja: "左頁、二段目、右から三列目「七ッぼし」" }, read: "2026-12-28", measured: true },
   name: { en: "Seven luminaries", ja: "七曜" },
   reading: "しちよう",
   romaji: "shichiyō",
@@ -534,12 +532,11 @@ export const shichiyo = defineCrest({
   ],
   aliases: ["seven stars", "seven discs", "shichiyou"],
   construction: {
-    en: "A disc with six more round it, all of one size: the compass is stepped round the circle of 0.675 from the top to mark the six centres, and each disc is 0.325 across the radius, so each stands a narrow white from its neighbours and from the middle one.",
-    ja: "同じ大きさの円を七つ、一つを中央に、六つをそのまわりに置きます。半径0.675の円の上に、コンパスを同じ幅のまま12時から時計回りに進めて六つの中心を印します。円の半径はどれも0.325で、となりの円や中央の円との間に細い白を残します。",
+    en: "A disc with six more round it, all of one size: the compass is stepped round the circle of 0.703 from the top to mark the six centres, and each disc is 0.297 across the radius, so each stands clear of its neighbours and of the middle one.",
+    ja: "同じ大きさの円を七つ、一つを中央に、六つをそのまわりに置きます。半径0.703の円の上に、コンパスを同じ幅のまま12時から時計回りに進めて六つの中心を印します。円の半径はどれも0.297で、となりの円や中央の円との間に白を残します。",
   },
   build(c) {
-    // Measured from a public picture of the crest (Wikimedia Commons, Shichiyoumon): discs 0.328 of the outer circle, the six 0.673 out.
-    discsBuild(c, "star", R, { n: 6, ring: 67.5, r: 32.5, centre: 32.5 });
+    discsBuild(c, "star", R, { n: 6, ring: 70.3, r: 29.7, centre: 29.7 });
   },
 });
 
@@ -589,10 +586,8 @@ export const maruNiHitotsuHikiryo = defineCrest({
 
 export const maruNiMitsuHikiryo = defineCrest({
   id: "maru-ni-mitsu-hikiryo",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book's ringed three bars are 丸ニ立三ッ引 (frame 43, left page, second row, third column), upright, and 丸ニ□三ッ引 (third row, third column), its bars clear of the ring: other forms. It is a plain geometric construction of three level bars, set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪に入った三つ引は、縦の「丸ニ立三ッ引」（43コマ、左頁、二段目、右から三列目）と、棒が輪から離れた「丸ニ□三ッ引」（三段目、右から三列目）で、どちらも別の形です。横の棒を三本並べた簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。",
-  },
+  measured: "Read from its own cell in the scan's pixels, at the middle of the printed lines: the ring's inner line 138.5 out, the flat outer edges of the bars 123.5 above and below the middle, and two white seams 11 wide between three bars of 69, 82 and 74. The bars are drawn alike (rule 16), 75 high, in the package's medium ring (rule 6). The cell draws the ring's inner line unbroken past the ends of the bars, so ring and bars are separate: the bars end on a smaller circle, the package's ring white (3.5) inside the ring, and the flat edges of the outer two leave more white above and below them.",
+  source: { ...MEIJI_MONCHO, frame: 42, place: { en: "left page, first row, fifth column from the right: 丸ニ三ッ引", ja: "左頁、一段目、右から五列目「丸ニ三ッ引」" }, read: "2026-12-28", measured: true },
   name: { en: "Three bars in a circle", ja: "丸に三つ引両" },
   reading: "まるにみつひきりょう",
   romaji: "maru ni mitsu hikiryō",
@@ -605,12 +600,11 @@ export const maruNiMitsuHikiryo = defineCrest({
   ],
   aliases: ["mitsu-hikiryo", "three lines", "three bars"],
   construction: {
-    en: "Three level bars across a ring about a tenth of the diameter thick, each bar a little thinner than the white between them.",
-    ja: "直径の約10分の1の太さの輪に、横棒を三本渡します。棒は、間の白より少し細くします。",
+    en: "Three broad level bars fill the inside of a ring about a tenth of the diameter thick, parted by two narrow whites. The bars end on a smaller circle, with a narrow white between them and the ring, and the outer two are cut flat at the top and the bottom.",
+    ja: "直径の約10分の1の太さの輪の中に、太い横棒を三本入れ、細い白で分けます。棒の両端は輪の内側よりひと回り小さい円で切り、輪との間に細い白を残します。上の棒の上側と下の棒の下側は平らに切ります。",
   },
   build(c) {
-    // Measured from a public picture of the crest (Wikimedia Commons, Japanese Crest Maru ni mitu Hiki): bars 0.22 of the radius thick, 0.455 apart.
-    hikiryoBuild(c, "line", [-44, 0, 44], 21.5);
+    hikiryoBuild(c, "line", [-49.2, 0, 49.2], 42.9, undefined, RING_GAP);
   },
 });
 

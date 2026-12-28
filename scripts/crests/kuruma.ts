@@ -31,10 +31,10 @@ export const mutsuWariGenjiGuruma = defineCrest({
   families: [],
   aliases: ["六つ割源氏車", "六ッワリ源氏車"],
   construction: {
-    en: "Divide the tyre and felloes into six pieces each, staggering their joins. Six widening spokes lead out from the hub.",
-    ja: "外輪と輪木をそれぞれ六つに分け、継ぎ目を互い違いにします。轂から外に向けて、幅の広がる輻を六本引きます。",
+    en: "Divide the tyre into six pieces and set six felloe blocks inside it. Between each two blocks a tongue of the tyre reaches down to their inner circle, so that the joint between tyre and felloes is stepped; each join of the tyre stands over the middle of a block. Six widening spokes lead out from the hub.",
+    ja: "外輪を六つに分け、その内側に輪木を六つ置きます。輪木と輪木の間には、外輪の一部を輪木の内側の円まで下ろして、外輪と輪木の継ぎ目を段にします。外輪の継ぎ目は、それぞれ輪木の真ん中の外に来ます。轂から外に向けて、幅の広がる輻を六本引きます。",
   },
-  measured: "From the cell, the outside circle is about 154 in radius, the tyre ends at 128, the felloes end at 96 and the hub is 21. The layout uses 96, 80, 60 and 12, with equally spaced joins.",
+  measured: "From the cell, the outside circle is about 154 in radius, the felloe blocks end at 128, their inner circle is 96 and the hub is 21. The layout uses 96, 77, 60 and 12, with openings 14 wide between the blocks and equally spaced joins; the 1891 book's cell draws the same stepped joint.",
   source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "right page, second row, second column from the right: 六ッワリ源氏車", ja: "右頁、二段目、右から二列目「六ッワリ源氏車」" }, read: "2026-11-26", measured: true },
   build: mutsuWariGenjiGurumaBuild,
 });

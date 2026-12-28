@@ -2,7 +2,7 @@
 
 /**
  * The crest 角切り千切 (Three corner-cut weaving beams), `kakugiri-chigiri`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 3 shapes, 703 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 4 shapes, 825 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M112.81 43.18h-25.62l-24.31 24.3v17.08l24.31 24.31h25.62l24.31-24.31v-17.08l-24.31-24.3zm-23.65 11.16h21.68l13.47 13.47v16.42l-13.47 13.47h-21.68l-13.47-13.47v-16.42l13.47-13.47z\"/><path d=\"M59.6 91.13h-25.62l-24.31 24.31v17.08l24.31 24.3h25.62l24.31-24.3v-17.08l-24.31-24.31zm-23.65 11.17h21.68l13.47 13.47v16.42l-13.47 13.47h-21.68l-13.47-13.47v-16.42l13.47-13.47z\"/><path d=\"M166.02 91.13h-25.62l-24.31 24.31v17.08l24.31 24.3h25.62l24.31-24.3v-17.08l-24.31-24.31zm-23.65 11.17h21.68l13.47 13.47v16.42l-13.47 13.47h-21.68l-13.47-13.47v-16.42l13.47-13.47z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M82.86 97.97l-11.5 11.49-7.43-7.43 11.5-11.49 7.43 7.43zm41.71-7.43l11.5 11.49-7.43 7.43-11.5-11.49 7.43-7.43z\"/><path d=\"M112.81 43.18h-25.62l-24.31 24.3v17.08l24.31 24.31h25.62l24.31-24.31v-17.08l-24.31-24.3zm-23.65 11.16h21.68l13.47 13.47v16.42l-13.47 13.47h-21.68l-13.47-13.47v-16.42l13.47-13.47z\"/><path d=\"M59.6 91.13h-25.62l-24.31 24.31v17.08l24.31 24.3h25.62l24.31-24.3v-17.08l-24.31-24.31zm-23.65 11.17h21.68l13.47 13.47v16.42l-13.47 13.47h-21.68l-13.47-13.47v-16.42l13.47-13.47z\"/><path d=\"M166.02 91.13h-25.62l-24.31 24.31v17.08l24.31 24.3h25.62l24.31-24.3v-17.08l-24.31-24.31zm-23.65 11.17h21.68l13.47 13.47v16.42l-13.47 13.47h-21.68l-13.47-13.47v-16.42l13.47-13.47z\"/></svg>";
 
 export default svg;
 export { svg };

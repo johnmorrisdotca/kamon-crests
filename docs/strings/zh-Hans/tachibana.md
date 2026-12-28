@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `fusen-tachibana` name | 浮线橘 | 浮線橘 (ふせんたちばな) | Floating-line tachibana |
 | `gyoyo-tachibana` name | 杏叶橘 | 杏葉橘 (ぎょうようたちばな) | Harness-leaf tachibana |
 | `hana-tachibana` name | 花橘 | 花橘 (はなたちばな) | Flowering tachibana |
+| `kawari-tachibana` name | 变形橘 | 変わり橘 (かわりたちばな) | Variant tachibana orange |
 | `kawari-tachibana-bishi` name | 变体橘菱形 | 変わり橘菱 (かわりたちばなびし) | Variant tachibana lozenge |
 | `kokumochi-tachibana` name | 黑圆底上的橘 | 石持ち橘 (こくもちたちばな) | Tachibana in a filled roundel |
 | `korin-tachibana` name | 光琳橘 | 光琳橘 (こうりんたちばな) | Kōrin tachibana |

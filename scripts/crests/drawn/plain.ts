@@ -4,7 +4,7 @@
 import { WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { DEG, arcA, carve, carveWhere, circleCircle, circleThrough, disc, inside, lineCircle, mirrored, nearest, onPage, reversed, rotated, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { DEG, arcA, carve, carveWhere, circleCircle, circleThrough, disc, inside, lineCircle, mirrored, nearest, onPage, reversed, rotated, seg, shortArc, thickArc, thickSeg, toPath, touch } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 
 const TAU = Math.PI * 2;
@@ -32,17 +32,32 @@ const bellflowerUnit = (toki: boolean, gap = 0): { petal: Region; shoulder: Circ
 };
 
 /**
+ * The petal of the 1891 book's きゝやう: a wider round shoulder, and touching it from outside a small circle that hollows the
+ * edge as it runs up to a drawn-out tip.
+ */
+const pointedBellflowerUnit = (): ReturnType<typeof bellflowerUnit> => {
+  const notch = polar(62, 54);
+  const shoulder = { c: [6, 57] as V, r: Math.hypot(notch[0] - 6, notch[1] - 57) };
+  const hollow = { c: nearest(circleCircle([0, 100], 24, shoulder.c, shoulder.r + 24), [21, 111]), r: 24 };
+  const touchAt = touch(shoulder, hollow);
+  const right: Piece[] = [shortArc(shoulder, notch, touchAt), shortArc(hollow, touchAt, [0, 100])];
+  const left = right.map(mirrored).map(reversed).reverse();
+
+  return { petal: [seg([0, 0], notch), ...right, ...left, seg([-notch[0], notch[1]], [0, 0])], shoulder, flat: hollow, notch };
+};
+
+/**
  * The bellflower, 桔梗. A petal's outline is four arcs and two ruled lines: on each side a round shoulder, the arc of a circle of
  * 22 from the notch between petals (62 out), and touching it a flatter arc of 60 that runs up to the tip (100), where the two
  * sides meet in a small sharp point; below the notches its sides are ruled to the centre. Between neighbours a white gap; up
  * the middle of each petal a short white ray; and in the centre a plain round disc, a white line round it.
  */
-export const kikyoBuild = (c: Builder, part: string, reach: number, toki = false): void => {
+export const kikyoBuild = (c: Builder, part: string, reach: number, toki = false, pointed = false): void => {
   const placing: Placing = { k: reach / 100 };
-  const { petal, shoulder, flat, notch } = bellflowerUnit(toki);
+  const { petal, shoulder, flat, notch } = pointed ? pointedBellflowerUnit() : bellflowerUnit(toki);
   const middle = toki ? 15 : 11;
   const middleGap = 4;
-  const rayReach = toki ? 36 : 37;
+  const rayReach = pointed ? 46 : toki ? 36 : 37;
   c.guideCircle(C0, reach);
   c.guideCircle(C0, (toki ? Math.hypot(...notch) : 62) * placing.k);
   c.guideSpokes(10, 0, reach);

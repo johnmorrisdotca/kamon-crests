@@ -13,6 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itokage-musubi-gashiwa` description | 三條平滑的帶子交織成結。細帶內側留白，形成三片葉子的形狀。 | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
 | `kashiwa-tomoe` name | 槲葉巴紋 | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` description | 三片寬大的槲葉繞圓形連接處旋轉。每處重疊都有白縫隔開。 | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
+| `kawari-tsuru-gashiwa` name | 變形帶蔓的槲葉 | 変わり蔓柏 (かわりつるがしわ) | Variant trailing oak leaves |
 | `maru-ni-demitsu-kashiwa` name | 圓框內外展的三片槲葉 | 丸に出三つ柏 (まるにでみつかしわ) | Three spreading oak leaves in a circle |
 | `maru-ni-demitsu-kashiwa` description | 三片寬槲葉越過圓環內緣，在中央的圓形連接處匯合。 | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |
 | `mitsuwari-tsuru-gashiwa` name | 三分帶蔓槲葉 | 三つ割り蔓柏 (みつわりつるがしわ) | Three-part vine oak |

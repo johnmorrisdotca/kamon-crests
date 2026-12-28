@@ -2,16 +2,16 @@
 import type { Construction } from "../render";
 
 /**
- * How Two upright bars in a circle (`maru-ni-tate-futatsu-hikiryo`) is constructed: its 6 layout guides, its 3 shapes and the 16 steps that draw them in order.
+ * How Two upright bars in a circle (`maru-ni-tate-futatsu-hikiryo`) is constructed: its 7 layout guides, its 3 shapes and the 18 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/maru-ni-tate-futatsu-hikiryo";
  *
- * console.log(construction.steps.length); // 16
+ * console.log(construction.steps.length); // 18
  * ```
  */
-const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"frame","unit":0,"at":[100,100],"width":2},{"type":"circle","d":"M100 20.8a79.2 79.2 0 1 1 0 158.4 79.2 79.2 0 1 1 0-158.4z","part":"frame","unit":0,"at":[100,100],"width":1},{"type":"line","d":"M52 16.86v166.28","part":"line","unit":0},{"type":"line","d":"M84 5.34v189.32","part":"line","unit":0},{"type":"line","d":"M116 5.34v189.32","part":"line","unit":0},{"type":"line","d":"M148 16.86v166.28","part":"line","unit":0}],"shapes":[{"part":"frame","kind":"fill","d":"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z","rule":"evenodd","group":1,"unit":0},{"part":"line","kind":"fill","d":"M52 16.86a96 96 0 0 1 32-11.52v189.32a96 96 0 0 1-32-11.52v-166.28z","group":2,"unit":0},{"part":"line","kind":"fill","d":"M116 5.34a96 96 0 0 1 32 11.52v166.28a96 96 0 0 1-32 11.52v-189.32z","group":3,"unit":0}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"guide","guide":2},{"op":"guide","guide":3},{"op":"guide","guide":4},{"op":"guide","guide":5},{"op":"trace","shapes":[0]},{"op":"trace","shapes":[1]},{"op":"trace","shapes":[2]},{"op":"thicken","shapes":[0,1,2]},{"op":"draw","part":"frame","shapes":[0]},{"op":"draw","part":"line","shapes":[1]},{"op":"draw","part":"line","shapes":[2]},{"op":"fade"}]};
+const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"frame","unit":0,"at":[100,100],"width":3},{"type":"circle","d":"M100 20.8a79.2 79.2 0 1 1 0 158.4 79.2 79.2 0 1 1 0-158.4z","part":"frame","unit":0,"at":[100,100],"width":2},{"type":"circle","d":"M100 24.3a75.7 75.7 0 1 1 0 151.4 75.7 75.7 0 1 1 0-151.4z","part":"line","unit":0,"at":[100,100],"width":1},{"type":"line","d":"M36.35 28.13v143.74","part":"line","unit":0},{"type":"line","d":"M78.65 6.4v187.2","part":"line","unit":0},{"type":"line","d":"M121.35 6.4v187.2","part":"line","unit":0},{"type":"line","d":"M163.65 28.13v143.74","part":"line","unit":0}],"shapes":[{"part":"frame","kind":"fill","d":"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z","rule":"evenodd","group":1,"unit":0},{"part":"line","kind":"fill","d":"M36.35 59.02a75.7 75.7 0 0 1 42.3-31.65v145.26a75.7 75.7 0 0 1-42.3-31.65v-81.96z","group":2,"unit":0},{"part":"line","kind":"fill","d":"M121.35 27.37a75.7 75.7 0 0 1 42.3 31.65v81.96a75.7 75.7 0 0 1-42.3 31.65v-145.26z","group":3,"unit":0}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"centres","guides":[2]},{"op":"guide","guide":2},{"op":"guide","guide":3},{"op":"guide","guide":4},{"op":"guide","guide":5},{"op":"guide","guide":6},{"op":"trace","shapes":[0]},{"op":"trace","shapes":[1]},{"op":"trace","shapes":[2]},{"op":"thicken","shapes":[0,1,2]},{"op":"draw","part":"frame","shapes":[0]},{"op":"draw","part":"line","shapes":[1]},{"op":"draw","part":"line","shapes":[2]},{"op":"fade"}]};
 
 /**
  * How Two upright bars in a circle (`maru-ni-tate-futatsu-hikiryo`) is constructed, in a line in each language: the text a crest's card shows beside its steps.
@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Two upright bars across a ring about a tenth of the diameter thick, each bar as wide as the white between them.","ja":"直径の約10分の1の太さの輪に、縦棒を二本渡します。棒の幅は、二本の間の白と同じです。"};
+const description: { en: string; ja: string } = {"en":"Two upright bars inside a ring about a tenth of the diameter thick, each bar as wide as the white between them. The bars end on a smaller circle, with a narrow white between them and the ring.","ja":"直径の約10分の1の太さの輪の内側に、縦棒を二本入れます。棒の幅は二本の間の白と同じです。棒は輪の内側よりひと回り小さい円で切り、輪との間に細い白を残します。"};
 
 export default construction;
 export { construction, description };

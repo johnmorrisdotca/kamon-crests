@@ -2,9 +2,30 @@ import { sanmaiGashiwaBuild } from "./drawn/sanmai-gashiwa.ts";
 import { itowaNiMusubiGashiwaBuild, musubiGashiwaBuild } from "./drawn/kashiwa-knots.ts";
 import { chudakiGashiwaBuild, kashiwaTomoeBuild, maruNiDemitsuKashiwaBuild, tsuyoItowaTosaGashiwaBuild, yotsuTsuruGashiwaBuild } from "./drawn/kashiwa-depth.ts";
 import { RING_GAP } from "../construct/builder.ts";
-import { TSURU_GASHIWA_REACH, tsuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { TSURU_GASHIWA_REACH, tsuruGashiwaBuild, kawariTsuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
+
+export const kawariTsuruGashiwa = defineCrest({
+  id: "kawari-tsuru-gashiwa",
+  name: { en: "Variant trailing oak leaves", ja: "変わり蔓柏" },
+  reading: "かわりつるがしわ",
+  romaji: "kawari tsurugashiwa",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["てつるかしは"],
+  construction: { en: "Three veined oak leaves turn about a round hub, and between each pair a tendril runs out and winds into a coil, all three the same way.", ja: "丸い中心のまわりに葉脈のある柏の葉を三枚置き、葉と葉の間から蔓を一本ずつ伸ばして、同じ向きに巻きます。" },
+  measured: "From its own cell, in the scan's pixels, half 172 to the layout circle's 96: the leaves reach about 84 of 96, each tendril runs out and winds counter-clockwise, its coil reaching the outer circle. Drawn alike, at exact thirds (rule 16).",
+  source: { ...MEIJI_MONCHO, frame: 19, place: { en: "right page, first row, fifth column from the right: □てつるかしは", ja: "右頁、一段目、右から五列目「□てつるかしは」" }, read: "2026-12-28", measured: true },
+  note: {
+    en: "The book's label is □てつるかしは in cursive script. We cannot read its first character, so this package calls the crest 変わり蔓柏, variant trailing oak leaves.",
+    ja: "紋帳の図の名は、くずし字の「□てつるかしは」です。最初の一字が読めないため、このパッケージでは「変わり蔓柏」と呼んでいます。",
+  },
+  build(c) {
+    kawariTsuruGashiwaBuild(c);
+  },
+});
 
 export const tsuruGashiwa = defineCrest({
   id: "tsuru-gashiwa",

@@ -85,3 +85,21 @@ export const hosowaNiImoKashiwaBuild = (c: Builder, inner: number): void => {
   c.precision(3);
   threeImoOak(c, inner - 2.7);
 };
+
+/** Three veined leaves alternate with single tendrils, each a long arc winding into two turns that get smaller. */
+export const kawariTsuruGashiwaBuild = (c: Builder): void => {
+  c.precision(3);
+  const tendril = [
+    bowOak([0, 8], [8.3, 75], 250, [200, 10], 4.6),
+    thickArc([-6, 81], 15.5, 4.6, -0.397, 4.363),
+    thickArc([-8.1, 75.4], 9.5, 4.6, 4.363, 8.1),
+  ];
+  const leaf = veinedOak(84);
+  c.guideCircle(C0, 96);
+  c.guideSpokes(6, 0, 96);
+  for (const turn of [0, 120, 240]) {
+    c.fill("oak", toPath(leaf.map((loop) => turnOak(loop, turn)), { k: 1 }));
+    for (const part of tendril) c.fill("oak", toPath([turnOak(part, turn + 60)], { k: 0.96 }));
+  }
+  c.fill("oak", toPath([disc([0, 0], 10)], { k: 1 }));
+};

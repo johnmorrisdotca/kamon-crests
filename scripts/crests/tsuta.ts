@@ -11,8 +11,8 @@ export const korinTsuta = defineCrest({
   motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
   families: [],
   aliases: ["光林のつた"],
-  construction: { en: "Five clear rounded lobes meet at a small heart, with no fine veins.", ja: "細かい筋を入れない丸い五つの葉を、小さな丸い中心に合わせます。" },
-  measured: "The two upper lobes and the two side lobes mirror each other about the broad lower lobe.",
+  construction: { en: "Five broad rounded lobes make one leaf round a small heart. Each lobe is opened, which leaves a band along the edge of the leaf and five stems of ink drawn in to the heart.", ja: "丸い五つの大きな葉先が、小さな丸い中心のまわりで一枚の葉になります。葉先はそれぞれ中を白く抜き、葉の縁の帯と、中心へ集まる五本の筋を残します。" },
+  measured: "Read from the cell, and the 1891 book's cell draws the same: the edge and each opening are arcs through points read from the print, and the two halves mirror each other.",
   source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, third row, first column from the right: 光林のつた", ja: "左頁、三段目、右から一列目「光林のつた」" }, read: "2026-11-26", measured: true },
   build(c) {
     korinTsutaBuild(c);

@@ -11,6 +11,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `goyo-tessen-nakabana` name | 五葉鉄線（中花） (ごようてっせん) | Five-petalled clematis with a flower at the centre |
 | `goyo-tessen-nakabana` construction | 先のとがった幅広い花びら五枚で、六つの先を持つ小さな花を囲みます。五枚の花びらには、先が二つに分かれる白い筋を一本ずつ入れます。真ん中には短い弧を二本、向かい合わせに置きます。 | Five broad petals with pointed tips surround a smaller flower of six points. A forked white line runs along each of the five petals. Two short curved marks face each other in the middle. |
 | `goyo-tessen-nakabana` source, place | 左頁、二段目、右から五列目「五ようてつせん」 | left page, second row, fifth column from the right: 五ようてつせん |
+| `hana-yae-tessen` name | 八重花鉄線 (やえはなてっせん) | Double-flowered clematis |
+| `hana-yae-tessen` construction | 二股の白い筋を入れた大きな花びら六枚を、小さな花びら六枚の上に重ね、間から先をのぞかせます。中心には先が十二にとがった雄しべを冠のように置き、まわりを白く抜きます。 | Six broad petals, each with a forked white vein, lie over six smaller points. A crown of twelve stamens stands at the middle with white round it. |
+| `hana-yae-tessen` source, place | 左頁、一段目、右から五列目「八重花てつせん」 | left page, first row, fifth column from the right: 八重花てつせん |
 | `yae-tessen` name | 八重鉄線 (やえてっせん) | Double clematis |
 | `yae-tessen` construction | 筋のある六つの大きな花びらの間から、一列の小さな花びらが見えます。 | A row of smaller petals shows between the six main veined petals. |
 | `yae-tessen` source, place | 左頁、三段目、右から三列目「八重てつせん」 | left page, third row, third column from the right: 八重てつせん |

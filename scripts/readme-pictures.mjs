@@ -108,7 +108,7 @@ await takePictures({
       height: 1000,
       async prepare(page) {
         // The parts are under the Parts button on the Draw tab, closed to begin with.
-        await page.getByRole("tab", { name: "Draw" }).click();
+        await page.locator("#detail").getByRole("tab", { name: "Draw", exact: true }).click();
         await page.getByTestId("options").click();
         await page.locator("#card-parts").click();
         await page.locator('#parts-row [data-kind="part_frame"]').click();

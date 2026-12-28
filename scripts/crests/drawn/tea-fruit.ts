@@ -45,11 +45,11 @@ function incision(from: V, to: V, radius: number, centreSide: V, width: number):
   return thickArc(circle.c, circle.r, width, Math.min(edge.a0, edge.a1), Math.max(edge.a0, edge.a1));
 }
 
-function paint(c: Builder, loops: Region[], placing: Placing): void {
-  fillPart(c, "tea-fruit", loops, placing);
+function paint(c: Builder, loops: Region[], placing: Placing, keyline = 0): void {
+  fillPart(c, "tea-fruit", loops, placing, keyline);
 }
 
-function head(c: Builder, placing: Placing): void {
+function head(c: Builder, placing: Placing, keyline = 0): void {
   const base: V = [0, -18];
   const crown = roundedRun([[0, 62], [14, 72], [34, 76], [50, 69], [59, 51], [60, 30], [53, 11], [39, -5], [20, -15], base], [0, 31]);
   const body: Region = [...crown, ...reversedRun(crown.map(mirrored))];
@@ -60,12 +60,12 @@ function head(c: Builder, placing: Placing): void {
     incision([8, -16], [19, -4], 19, [21, -18], 2.35),
   ];
   const capRim = roundedRun([[-22, 69], [-14, 87], [0, 94], [14, 87], [22, 69]], [0, 60]);
-  paint(c, carve([[...capRim, seg([22, 69], [-22, 69])]], [body]), placing);
+  paint(c, carve([[...capRim, seg([22, 69], [-22, 69])]], [body]), placing, keyline);
   const veins = [
     curve, curve.map(mirrored), ...side, ...side.map((vein) => vein.map(mirrored)),
     thickSeg([0, -17], [0, -3], 2.15),
   ];
-  paint(c, carve([body], veins), placing);
+  paint(c, carve([body], veins), placing, keyline);
 }
 
 const leafRight = (() => {
@@ -296,6 +296,29 @@ export function itsutsuChaNoMiBuild(c: Builder): void {
           motif: "tea-fruit", width: .32, keyline: PAPER,
         });
       }
+    });
+  });
+  paint(c, [disc([0, 0], 15.8)], { k: 1 });
+}
+
+/** Three fruits drawn round the hub with one broad pointed leaf in each interval, the heads lying over the leaves. */
+export function mitsuRindoTeaFruitBuild(c: Builder): void {
+  c.precision(3);
+  c.guideCircle(C0, R);
+  c.guideSpokes(6);
+
+  const root = 17.4;
+  const tip = 96;
+  const middle = (root + tip) / 2;
+  const turns = [0, 120, 240];
+  c.group(() => {
+    for (const turn of turns) paint(c, [thickSeg([0, 14], [0, 26], 11)], { k: 1, turn });
+    layerParts(c, () => {
+      for (const turn of turns) {
+        const between = turn + 60;
+        leafLens.build(c, polar(between, middle), between, tip - root, { motif: "tea-fruit", width: .33 });
+      }
+      for (const turn of turns) head(c, { k: .76, turn, at: polar(turn, 27) }, PAPER);
     });
   });
   paint(c, [disc([0, 0], 15.8)], { k: 1 });

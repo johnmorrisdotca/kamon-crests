@@ -2,7 +2,7 @@
 import type { Builder } from "../../construct/builder.ts";
 import { carve, carveWhere, circleThrough, DEG, disc, inside, rotated, seg, shortArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Placing, Region, V } from "../../construct/compass.ts";
-import { C0, CX, CY, Path, R } from "../../construct/geo.ts";
+import { C0, CX, CY, R } from "../../construct/geo.ts";
 
 const centre: V = [0, 0];
 const quarters = [0, 90, 180, 270];
@@ -56,9 +56,12 @@ export const hishiWachigaiBuild = (c: Builder): void => {
 export const mitsuHanaWachigaiBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
-  const places: Placing[] = [{ k: 0.5, at: [0, 25] }, { k: 0.5, at: [-47, -25] }, { k: 0.5, at: [47, -25] }];
+  // Each lower circle's centre stands one radius across and one down from the top one's, so the lens they share is one and the same.
+  const places: Placing[] = [{ k: 0.5, at: [0, 25] }, { k: 0.5, at: [-48, -23] }, { k: 0.5, at: [48, -23] }];
   const panels = circularPanels();
-  const overlapping = places.reduce((path, placing) => path.join(toPath(panels, placing)), new Path());
-  c.fill("linked-rings", overlapping, "evenodd");
+  const shared = [-1, 0, 3];
+  places.forEach((placing, i) => {
+    for (const panel of panels.filter((_, n) => n !== shared[i])) c.fill("linked-rings", toPath([panel], placing));
+  });
   for (const placing of places) flower(c, placing);
 };

@@ -20,6 +20,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-cha-no-mi` name | 三つ茶の実 (みつちゃのみ) | Three tea fruits |
 | `mitsu-cha-no-mi` construction | 茶の実三つを、三分の一回りずつずらして中心へ向けます。実はそれぞれ、縁のすぐ内側にある短い横棒の形の茎から下がり、白い弧の筋を三本、茎の先に短い筋を三本、中心側の端に丸いふくらみを持ちます。葉二枚は縁に沿って伸び、隣の実の葉と一点で出会うので、葉と茎の外側が切れ目のない一つの円になります。葉の筋は、茎と葉の間の白い線から始まり、葉の先の近くまで伸びます。茎と葉の間の白い線は、縁のすぐ内側で止まります。 | Three tea fruits turn towards the centre, a third of a turn apart. Each hangs from a short bar of stalk under the rim and has three white arches, three short ticks at the stem and a round cap at its far end. Its two leaves lie along the rim and meet the next fruit's leaves at a point, so that the leaves and stalks together follow one unbroken circle. Each leaf's vein starts at the white line between stalk and leaf, which stops just inside the rim, and runs almost to the leaf's tip. |
 | `mitsu-cha-no-mi` source, place | 左頁、三段目、右から三列目「三ッ茶のみ」 | left page, third row, third column from the right: 三ッ茶のみ |
+| `mitsu-rindo-cha-no-mi` name | 三つ竜胆茶の実 (みつりんどうちゃのみ) | Three tea fruits set like gentian |
+| `mitsu-rindo-cha-no-mi` construction | 丸い中心に短い茎を三本集め、その先に茶の実を置きます。実と実の間には、とがった大きめの葉を一枚ずつ添え、葉脈を白く抜きます。葉の一部は実の下に隠れます。 | Three tea fruits gather round a round hub on short stalks, and one broad pointed leaf with a white vein lies between each pair, partly under the fruit heads. |
+| `mitsu-rindo-cha-no-mi` note | 紋帳の図の名は「三ッりんとう茶のミ」です。「りんとう」は竜胆（りんどう）のことです。 | The book writes this cell's name as 三ッりんとう茶のミ. りんとう means gentian (竜胆, rindō). |
+| `mitsu-rindo-cha-no-mi` source, place | 右頁、一段目、右から三列目「三ッりんとう茶のミ」 | right page, first row, third column from the right: 三ッりんとう茶のミ |
 | `mitsu-yase-cha-no-mi` name | 三つ痩せ茶の実 (みつやせちゃのみ) | Thin three tea fruits |
 | `mitsu-yase-cha-no-mi` construction | 丸い中心から長い茎を三本伸ばし、小さな実を外へ向けます。隣り合う実の間には、筋のあるとがった葉を一枚ずつ置きます。 | Three small fruits turn outwards on long stems from a round centre. A pointed veined leaf stands in each space between neighbouring fruits. |
 | `mitsu-yase-cha-no-mi` source, place | 左頁、四段目、右から四列目「三ッやせ茶のみ」 | left page, fourth row, fourth column from the right: 三ッやせ茶のみ |

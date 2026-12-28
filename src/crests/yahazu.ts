@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 36.27l44.47-21.35-16.43 167.62-28.04 13.46-28.04-13.46-16.43-167.62 44.47 21.35z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 54.59l55.98-32.58-16.05 153.63-39.93 20.36-39.93-20.36-16.05-153.63 55.98 32.58z\"/></svg>";
 
 export default svg;
 export { svg };

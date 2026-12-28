@@ -16,6 +16,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-kaji` name | 花梶 (はなかじ) | Paper-mulberry flower |
 | `hana-kaji` construction | ふちが波打つ広い花びらが五枚の、梶の花です。奥に三枚が広がり、手前に二枚が垂れ、どれにも長いひだが白く入ります。中央に種が十二個並びます。 | A paper-mulberry flower has five broad, wavy-edged petals. Three spread behind and two hang in front, all with long white folds, and twelve seeds lie in the middle. |
 | `hana-kaji` source, place | 左頁、一段目、右から四列目「花かぢ」 | left page, first row, fourth column from the right: 花かぢ |
+| `kawari-hana-kaji` name | 変わり花梶 (かわりはなかじ) | Variant paper-mulberry flower |
+| `kawari-hana-kaji` construction | ふちが波打つ広い花びらを奥に三枚広げ、手前に二枚垂らした梶の花です。どれにも長いひだが白く入り、手前の二枚の間から軸が出ています。 | A paper-mulberry flower with three broad, wavy-edged petals spread behind and two hanging in front, all with long white folds. A stalk comes out between the two front petals. |
+| `kawari-hana-kaji` source, place | 左頁、二段目、右から四列目「花かち」 | left page, second row, fourth column from the right: 花かち |
 | `oni-kaji-no-ha` name | 鬼梶の葉 (おにかじのは) | Demon paper-mulberry leaf |
 | `oni-kaji-no-ha` construction | 切れ込みの深い、ふちがぎざぎざの梶の葉が一枚です。中央の葉脈から、細い葉脈がすべての葉先へ白く分かれ、下に短い茎がつきます。 | One paper-mulberry leaf has deep lobes and sharp teeth. White veins run from the middle rib into every lobe, and a short stem stands below. |
 | `oni-kaji-no-ha` source, place | 左頁、四段目、右から三列目「おにかぢの葉」 | left page, fourth row, third column from the right: おにかぢの葉 |

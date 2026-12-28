@@ -169,7 +169,6 @@ const ALLOWED: Record<string, number> = {
   "hiraki-bumi": 1,
   "hidari-futatsu-tomoe": 2,
   "migi-futatsu-tomoe": 2,
-  "mitsu-hana-wachigai": 8,
 };
 
 const found = async (id: (typeof CREST_IDS)[number]): Promise<number> => {

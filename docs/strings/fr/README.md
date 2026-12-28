@@ -13,8 +13,8 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Arrowhead (omodaka)](omodaka.md) | 沢瀉 | 23 |
 | [Maple](kaede.md) | 楓 | 11 |
 | [Rock iris (kakitsubata)](kakitsubata.md) | 杜若 | 11 |
-| [Paper mulberry (kaji)](kaji.md) | 梶 | 14 |
-| [Oak leaf (kashiwa)](kashiwa.md) | 柏 | 29 |
+| [Paper mulberry (kaji)](kaji.md) | 梶 | 15 |
+| [Oak leaf (kashiwa)](kashiwa.md) | 柏 | 30 |
 | [Wood sorrel](katabami.md) | 片喰 | 20 |
 | [Karahana (arabesque flower)](karahana.md) | 唐花 | 18 |
 | [Balloon flower](kikyo.md) | 桔梗 | 25 |
@@ -23,7 +23,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Gardenia](kuchinashi.md) | 梔子 | 3 |
 | [Walnut](kurumi.md) | 胡桃 | 1 |
 | [Spatterdock (kōhone)](kohone.md) | 河骨 | 12 |
-| [Cherry blossom](sakura.md) | 桜 | 21 |
+| [Cherry blossom](sakura.md) | 桜 | 22 |
 | [Bamboo grass](sasa.md) | 笹 | 22 |
 | [Palm](shuro.md) | 棕櫚 | 3 |
 | [Cedar](sugi.md) | 杉 | 6 |
@@ -31,11 +31,11 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [China pink](sekichiku.md) | 石竹 | 6 |
 | [Radish (daikon)](daikon.md) | 大根 | 4 |
 | [Bamboo](take.md) | 竹 | 5 |
-| [Tachibana citrus](tachibana.md) | 橘 | 23 |
-| [Tea fruit](cha-no-mi.md) | 茶の実 | 14 |
+| [Tachibana citrus](tachibana.md) | 橘 | 24 |
+| [Tea fruit](cha-no-mi.md) | 茶の実 | 15 |
 | [Clove](choji.md) | 丁子 | 29 |
 | [Ivy](tsuta.md) | 蔦 | 23 |
-| [Clematis](tessen.md) | 鉄線 | 8 |
+| [Clematis](tessen.md) | 鉄線 | 9 |
 | [Chili pepper](togarashi.md) | 唐辛子 | 2 |
 | [Pear](nashi.md) | 梨 | 4 |
 | [Eggplant](nasu.md) | 茄子 | 5 |
@@ -166,7 +166,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Lozenge](hishi.md) | 菱 | 34 |
 | [Woven-ribbon pattern](fusen-ryo.md) | 浮線綾 | 1 |
 | [Manji](manji.md) | 卍 | 12 |
-| [Knot-eye](meyui.md) | 目結 | 27 |
+| [Knot-eye](meyui.md) | 目結 | 28 |
 | [Ring](wa.md) | 輪 | 17 |
 | [Linked rings](wachigai.md) | 輪違い | 15 |
 | [Character "well"](i-no-kanji.md) | 井 | 1 |

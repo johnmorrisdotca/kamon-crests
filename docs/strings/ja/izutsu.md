@@ -11,7 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `izutsu` family | 北村 (きたむら) | Kitamura |
 | `izutsu` family source | 北村（清和源氏新田支流） — 『日本紋章学』（1926年）609コマ | Kitamura (Seiwa Genji, Nitta branch) — Japanese Heraldry (1926), frame 609 |
 | `hanagata-izutsu` name | 花形井筒 (はながたいづつ) | Flower-shaped well curb |
-| `hanagata-izutsu` construction | 縦横と斜めの井筒の材を八角形の穴のまわりに組みます。交わる材の間から角ばった端が二つずつ四か所に出て、花形の外縁になります。 | Upright and diagonal well rails alternate around an octagonal opening. Four pairs of squared ends project between the crossed rails, giving the well its flower-shaped outline. |
+| `hanagata-izutsu` construction | 二つの井筒を同じ中心で、45度ずらして重ねます。それぞれの井筒の角はつながったままにし、もう一つの井筒の材と交わる八か所は、上と下が交互になるように組みます。下になる材は、上の材の両わきの同じ幅の白い線で分けます。 | Two well curbs share one centre, one turned half a right angle from the other. Each keeps its own corners solid; where a rail of one crosses a rail of the other they pass over and under in turn, eight crossings in all, the rail beneath parted by an even white line on each side of the rail above. |
 | `hanagata-izutsu` source, place | 右頁、一段目、右から二列目「花形いづつ」 | right page, first row, second column from the right: 花形いづつ |
 | `izutsu-kuzushi` name | 井筒崩し (いづつくずし) | Woven well curb on point |
 | `izutsu-kuzushi` construction | 四本の太い棒を組んだ井桁を角で立て、細長い枠を二つ、直角に織り込みます。細い帯は太い棒の上と下を交互に通り、二つの枠も中央でたがいに上と下を通ります。 | A broad well curb of four crossing bars stands on its corner, and two long narrow frames are woven through it at right angles. Every narrow band goes over one bar and under the next, and the two frames pass over and under each other in the middle. |

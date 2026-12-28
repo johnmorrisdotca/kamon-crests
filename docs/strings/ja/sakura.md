@@ -27,6 +27,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kasane-sakura` name | 重ね桜 (かさねざくら) | Layered cherry blossom |
 | `kasane-sakura` construction | 五枚ずつの花びらを三重に重ね、その間に細い空きを残します。 | Three five-petalled outlines sit one inside another, with fine gaps between them. |
 | `kasane-sakura` source, place | 右頁、一段目、右から四列目「かさねさくら」 | right page, first row, fourth column from the right: かさねさくら |
+| `kawari-yae-sakura` name | 変わり八重桜 (かわりやえざくら) | Variant double cherry blossom |
+| `kawari-yae-sakura` construction | 先を鋭く割った手前の花びら五枚に、先の丸い雄しべを一本ずつ置きます。奥の花びら五枚は、先を直線でぎざぎざに切ります。 | Five front petals, each cut by a sharp cleft and holding a round-tipped stamen, lie over five rear petals whose tips are cut in ruled points. |
+| `kawari-yae-sakura` source, place | 左頁、一段目、右から二列目「八重さくら」 | left page, first row, second column from the right: 八重さくら |
 | `naka-biraki-eda-zakura` name | 中開き枝桜 (なかびらきえだざくら) | Half-open cherry on a branch |
 | `naka-biraki-eda-zakura` construction | 先の割れた正面の花弁に、左右の広い花弁が重なります。その下で枝が二つに分かれ、先のとがった葉には斜めの短い葉脈を入れます。 | A notched front petal overlaps two wide side petals. A forked twig bends beneath them to a pointed leaf with short diagonal veins. |
 | `naka-biraki-eda-zakura` source, place | 左頁、三段目、右から一列目「中ひらき枝さくら」 | left page, third row, first column from the right: 中ひらき枝さくら |

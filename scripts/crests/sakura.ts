@@ -1,7 +1,7 @@
 import { RING_GAP } from "../construct/builder.ts";
-import { SAKURA_REACH, sakuraBuild, edoSakuraBuild, yaeSakuraBuild, hosokawaSakuraBuild, kasaneSakuraBuild, chuKageSakuraBuild, chuKageUraSakuraBuild, chiriSakuraBuild, chuKageKaraZakuraBuild, sakuraiSakuraBuild, mitsuWariYamazakuraBuild, hashikiSakuraBuild, yaeUraSakuraBuild, fusenZakuraBuild } from "./drawn/sakura.ts";
+import { SAKURA_REACH, sakuraBuild, edoSakuraBuild, yaeSakuraBuild, hosokawaSakuraBuild, kasaneSakuraBuild, chuKageSakuraBuild, chuKageUraSakuraBuild, chiriSakuraBuild, chuKageKaraZakuraBuild, sakuraiSakuraBuild, mitsuWariYamazakuraBuild, hashikiSakuraBuild, yaeUraSakuraBuild, fusenZakuraBuild, kawariYaeSakuraBuild } from "./drawn/sakura.ts";
 import { warabiZakuraBuild } from "./drawn/warabi-zakura.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
 export const sakura = defineCrest({
@@ -52,6 +52,23 @@ export const yaeSakura = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "right page, fourth row, third column from the right: 八重ざくら", ja: "右頁、四段目、右から三列目「八重ざくら」" }, read: "2026-11-26", measured: true },
   build(c) {
     yaeSakuraBuild(c);
+  },
+});
+
+export const kawariYaeSakura = defineCrest({
+  id: "kawari-yae-sakura",
+  name: { en: "Variant double cherry blossom", ja: "変わり八重桜" },
+  reading: "かわりやえざくら",
+  romaji: "kawari yae zakura",
+  frame: "none",
+  motifs: [{ motif: "cherry", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: [],
+  construction: { en: "Five front petals, each cut by a sharp cleft and holding a round-tipped stamen, lie over five rear petals whose tips are cut in ruled points.", ja: "先を鋭く割った手前の花びら五枚に、先の丸い雄しべを一本ずつ置きます。奥の花びら五枚は、先を直線でぎざぎざに切ります。" },
+  measured: "From its own cell, in the scan's pixels, half 180 to the layout circle's 96: the front petals reach about 94 of 96, their shoulders 28 either side, the cleft 9 below the two tips; the stamen dots stand 34 out; the rear petals are ruled in points. Drawn alike, at exact fifths (rule 16).",
+  source: { ...MEIJI_MONCHO, frame: 38, place: { en: "left page, first row, second column from the right: 八重さくら", ja: "左頁、一段目、右から二列目「八重さくら」" }, read: "2026-12-28", measured: true },
+  build(c) {
+    kawariYaeSakuraBuild(c);
   },
 });
 

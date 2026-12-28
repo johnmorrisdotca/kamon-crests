@@ -1,5 +1,5 @@
 import { dakiHyotanBuild } from "./drawn/daki-hyotan.ts";
-import { hyotanBuild, itsutsuHyotanBuild, maruNiHyotanBuild, mitsuChigaiHyotanBuild } from "./drawn/hyotan.ts";
+import { hyotanBuild, itsutsuHyotanBuild, maruNiHyotanBuild, mitsuGashiwaHyotanBuild } from "./drawn/hyotan.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { mutsuHyotanBuild } from "./drawn/mutsu-hyotan.ts";
 import { defineCrest } from "./util.ts";
@@ -88,15 +88,15 @@ export const mitsuGashiwaHyotan = defineCrest({
   motifs: [{ motif: "bottle-gourd", count: 3, arrangement: "radial" }],
   families: [],
   aliases: ["三ッがしはひようたん"],
-  construction: { en: "Three broad bottle gourds turn their narrow stems in toward the same point.", ja: "幅広の瓢箪を三つ並べ、細い茎を同じ中心へ向けます。" },
-  measured: "Three axes from the open centre meet the wide ends of the bottles.",
+  construction: { en: "Three bottle gourds turn their narrow ends to the middle. Each has a large round bulb, a waist, a small bulb and a neck that curves into a straight stem. The three stems are equally wide and meet in a Y.", ja: "瓢箪を三つ、細いほうを中心に向けて並べます。どれも大きなふくらみ、くびれ、小さなふくらみがあり、首はなめらかに曲がってまっすぐな茎になります。三本の茎は同じ太さで、中心でY字に合わさります。" },
+  measured: "Frame 44 of the 1892 book, read from the middle of the Y, in units of the 96 the gourds reach: the large bulb a circle of 31 centred 65 out, the small bulb a circle of 20 centred 26 out and rounded in below by a circle of 12, and a stem 12 wide. The waist and the neck are circles of 8 and 3 that touch the bulbs. The cell's three gourds differ by a few units and are drawn alike, a third of a turn apart. The 1891 book joins the three stems the same way.",
   source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, second row, third column from the right: 三ッがしはひようたん", ja: "右頁、二段目、右から三列目「三ッがしはひようたん」" }, read: "2026-11-26", measured: true },
   note: {
     en: "The last letter of がしは in the label is hard to read. As the three gourds are set like the three leaves of 三つ柏 (mitsugashiwa, three oak leaves), we read it as that word.",
     ja: "紋帳の「がしは」は、最後の字が読みにくくなっています。三つの瓢箪が三つ柏の葉と同じように並ぶので、「三つ柏」と読みました。",
   },
   build(c) {
-    mitsuChigaiHyotanBuild(c);
+    mitsuGashiwaHyotanBuild(c);
   },
 });
 
@@ -110,10 +110,10 @@ export const mutsuHyotan = defineCrest({
   families: [],
   aliases: ["六ッ瓢箪"],
   construction: {
-    en: "Six gourds turn about the centre like a pinwheel, a sixth of a turn apart. Each is a round bulb narrowing to the middle, and every two side by side share the curved line between them.",
-    ja: "瓢箪を六つ、六分の一回りずつずらして、風車のように真ん中のまわりに回します。どれも丸いふくらみが真ん中へ細くなり、となり合う二つは間の曲線を分け合います。",
+    en: "Six gourds turn about the centre like a pinwheel, a sixth of a turn apart. Each is a round bulb on a neck that swells near the centre and is pinched before the bulb, and every two side by side share the S line between them, struck as two arcs.",
+    ja: "瓢箪を六つ、六分の一回りずつずらして、風車のように真ん中のまわりに回します。どれも丸いふくらみから首が伸び、ふくらみの手前でくびれます。となり合う二つは、二つの弧でできたS字の線を分け合います。",
   },
-  measured: "The book's cell, in its pixels from the centre: each line between two gourds from the centre through 61.7 across at 48.3 up to 92.9 across at 67.1 up; each bulb round through 149.2 and 123.3 up at 45 and 97 across, reaching about 158 from the centre.",
+  measured: "Read from the cell, and the 1891 book's cell draws the same: each bulb is a circle of radius 33 about a point 63 out, so that the six reach the layout circle and cross about 64 out; the pinwheel stands 25 degrees left of upright. Each line from the centre to a crossing is an S of two arcs that leave their chords by 32 degrees, the first 0.58 of the way.",
   source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, first row, fourth column from the right: 六ッ瓢箪", ja: "右頁、一段目、右から四列目「六ッ瓢箪」" }, read: "2026-11-28", measured: true },
   build: mutsuHyotanBuild,
 });

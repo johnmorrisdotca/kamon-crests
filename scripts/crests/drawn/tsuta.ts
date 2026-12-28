@@ -2,7 +2,7 @@
 // proportions were measured from the 1892 crest book (伊呂波分新撰紋帳, frame 22, つた).
 import type { Builder } from "../../construct/builder.ts";
 import { C0, R } from "../../construct/geo.ts";
-import { DEG, carve, carveWhere, circleThrough, disc, inside, mirrored, onPage, rotated, seg, shortArc, thickArc, thickSeg, toPath, vdist } from "../../construct/compass.ts";
+import { DEG, arcTo, carve, carveWhere, circleThrough, disc, inside, lineLine, mirrored, onPage, reversedRun, rotated, seg, shortArc, thickArc, thickSeg, toPath, vdist } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { longLast } from "./leafy.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
@@ -136,25 +136,57 @@ const ivyStroke = (piece: Region[number], width: number): Region => piece.t === 
   ? thickArc(piece.c, piece.r, width, piece.a0, piece.a1)
   : thickSeg(piece.a, piece.b, width);
 
-const korinLobes = (): Region[] => [
-  disc([0, -42], 47.0), disc([41, 31], 40.0), disc([-41, 31], 40.0),
-  disc([58, -10], 41.0), disc([-58, -10], 41.0), disc([0, 7], 39.6),
-];
+/** The arc from `a` through `m` to `b`, its circle struck through the three. */
+const arcVia = (a: V, m: V, b: V): Piece => {
+  const mid = (p: V, q: V): V => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2];
+  const turn = (p: V, q: V): V => [p[0] - (q[1] - p[1]), p[1] + (q[0] - p[0])];
+  const centre = lineLine(mid(a, m), turn(mid(a, m), m), mid(m, b), turn(mid(m, b), b));
+  const cross = (m[0] - a[0]) * (b[1] - a[1]) - (m[1] - a[1]) * (b[0] - a[0]);
 
-/** Rounded lobes meet at the small heart along five sweeping white seams. */
+  return arcTo({ c: centre, r: Math.hypot(a[0] - centre[0], a[1] - centre[1]) }, a, b, cross > 0);
+};
+
+/** The right half of the leaf's edge, clockwise from the notch at the top: the upper, side and lower lobes. */
+const KORIN_EDGE: [V, V, V][] = [
+  [[0, 57], [28, 71], [67, 33]],
+  [[67, 33], [90, -6], [39, -41]],
+  [[39, -41], [26, -62], [0, -71]],
+];
+/** The openings in the right upper lobe and the right side lobe, each from the heart round and back to it. */
+const KORIN_UPPER: [V, V, V][] = [
+  [[3, 27], [12.4, 49.6], [35, 59]],
+  [[35, 59], [47.9, 53.7], [52, 34]],
+  [[52, 34], [28, 29], [8, 22]],
+  [[8, 22], [4, 24], [3, 27]],
+];
+const KORIN_SIDE: [V, V, V][] = [
+  [[9, 17], [37, 23], [66, 16]],
+  [[66, 16], [73, -6], [62, -24]],
+  [[62, -24], [50, -30], [40, -25]],
+  [[40, -25], [30, -8], [9, 11]],
+  [[9, 11], [8, 14], [9, 17]],
+];
+/** The right half of the opening in the lower lobe, from the heart to its foot. */
+const KORIN_LOWER: [V, V, V][] = [
+  [[0, 12], [10, 0], [20, -25]],
+  [[20, -25], [15.6, -49.6], [0, -56]],
+];
+/** The small heart, and the white round it. */
+const KORIN_HEART: V = [0, 16];
+
+const korinRun = (arcs: [V, V, V][]): Region => arcs.map(([from, over, to]) => arcVia(from, over, to));
+
+/** A leaf of five broad lobes, each opened, the openings drawn in to a small heart. */
 export const korinTsutaBuild = (c: Builder): void => {
   c.precision(3);
-  const centre: V = [0, 10];
-  const edges: Region[] = [disc(centre, 8.65)];
-  for (const sign of [-1, 1]) {
-    edges.push(ivyStroke(ivyBow([0, 13], [sign * 86, 27], 76, [sign * 36, -46]), 4.0));
-    edges.push(ivyStroke(ivyBow([0, 6], [sign * 41, -71], 77, [sign * 78, -8]), 3.7));
-  }
-  edges.push(thickSeg([0, 15], [0, 64], 3.9));
+  const edge = korinRun(KORIN_EDGE);
+  const lower = korinRun(KORIN_LOWER);
+  const [upper, side] = [korinRun(KORIN_UPPER), korinRun(KORIN_SIDE)];
+  const openings = [upper, upper.map(mirrored), side, side.map(mirrored), [...lower, ...reversedRun(lower.map(mirrored))]];
   c.guideCircle(C0, 96);
   c.guideLine([100, 4], [100, 196]);
-  c.fill("ivy", toPath(carve(korinLobes(), edges), { k: 0.955 }));
-  c.fill("ivy", toPath([disc(centre, 6.9)], { k: 0.955 }));
+  c.fill("ivy", toPath(carve([[...edge, ...reversedRun(edge.map(mirrored))]], [...openings, disc(KORIN_HEART, 9.6)]), { k: 1 }), "evenodd");
+  c.fill("ivy", toPath([disc(KORIN_HEART, 7.4)], { k: 1 }));
 };
 
 const ivyTiles = (): Region[] => {

@@ -3,7 +3,7 @@
 import { yariChigaiUchishimeBuild } from "./drawn/yari-chigai-uchishime.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
-import { READ, SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, READ, SHINSEN_MONCHO } from "./books.ts";
 
 const READ_TODAY = "2026-11-25";
 import { chigaiYaBuild, chigaiYaWholeBuild, narabiYaBuild, yahazuBuild } from "./drawn/arms.ts";
@@ -95,11 +95,8 @@ export const maruNiNarabiYa = defineCrest({
 
 export const yahazu = defineCrest({
   id: "yahazu",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book has only 違ひ矢筈 (frame 29, left page, third row, third column), two crossed nocks, and no single nock. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは、二つの矢筈を交差させた「違ひ矢筈」（29コマ、左頁、三段目、右から三列目）だけで、矢筈一つの図はありません。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
-  },
-  measured: "The Wikimedia Commons picture Japanese crest Maru ni Yahazu, in units of its ring's outer radius: the sides 29.65 out at the middle, leaning out 0.098 for each unit up; the foot of the notch 52.9 up and the point 78.4 down, their lines rising 0.48 outwards. No picture of the nock with no ring was found, so this is the ringed crest's nock with its ring left out; the 1892 crest book (frame 29) has the same form three in a ring and two crossed.",
+  measured: "Read from its own cell in the scan's pixels: the tips of the two prongs 181 apart and 282 above the point, the notch 53 deep, the sides closing to 129 at the foot and the point 33 below that. The two sides are drawn alike (rule 16). The print's right side runs on a little below the foot, and that overrun is left out.",
+  source: { ...MEIJI_MONCHO, frame: 33, place: { en: "left page, second row, fourth column from the right: 矢はつ", ja: "左頁、二段目、右から四列目「矢はつ」" }, read: "2026-12-28", measured: true },
   name: { en: "Arrow nock", ja: "矢筈" },
   reading: "やはず",
   romaji: "yahazu",
@@ -112,7 +109,7 @@ export const yahazu = defineCrest({
     ja: "弓の弦にかける矢の端を、六本の直線で描きます。左右の辺は上へ行くほど外へ開き、上には切れ込み、下にはとがった先を作ります。切れ込みの線と先の線は、外へ向かって同じ傾きで上がります。",
   },
   build(c) {
-    yahazuBuild(c, "arrow-nock", R);
+    yahazuBuild(c, "arrow-nock", R, false, [38, 0.1045, 0.582, 0.51, 44.1, -70.5]);
   },
 });
 

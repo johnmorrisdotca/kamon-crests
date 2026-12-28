@@ -2,7 +2,7 @@
 
 /**
  * The crest 右一つ巴 (Right one-comma tomoe), `migi-hitotsu-tomoe`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 1 shapes, 343 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 1 shapes, 490 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M42.4 23.2a96 96 0 0 1 152.91 65.32 96 96 0 0 1-133.02 99.76 96 96 0 0 1-19.89-165.08 72 72 0 0 0 43.2 129.6 48.96 48.96 0 0 0 35.84-82.31 50.88 50.88 0 0 1-70.34 65.76 67.2 67.2 0 0 1-8.7-113.05z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M47.32 180.25a96 96 0 0 0 148.52-74.75 96 96 0 0 0-139-91.25 96 96 0 0 0-9.52 166zm13.24-86.09a52.13 52.13 0 0 1 73.18-18.24 52.13 52.13 0 0 1 14.82 73.95 106.77 106.77 0 0 1-38.61 33.69 62.24 62.24 0 0 1-62.63-3.31 73.24 73.24 0 0 0 61.58 1.27 58.2 58.2 0 0 0 34.81-53.3 62.24 62.24 0 0 0-0.98-10.98 40.49 40.49 0 0 0-50.74-31.85l-31.43 8.77z\"/></svg>";
 
 export default svg;
 export { svg };

@@ -9,7 +9,7 @@ import { carve, disc, onPage, reversedRun, seg, shortArc, toPath } from "../cons
 import type { Circle, Placing, Piece, Region, V } from "../construct/compass.ts";
 import { hanabishiBuild, shihoHanabishiBuild } from "./drawn/hanabishi.ts";
 import { yukiwaBuild } from "./drawn/yukiwa.ts";
-import { READ, SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, READ, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
 const polygon = (points: V[]): Region => points.map((p, i) => seg(p, points[(i + 1) % points.length]));
@@ -144,17 +144,14 @@ export const maruNiHiraYotsume = defineCrest({
 });
 
 /**
- * The nine discs in a square 角九曜: three rows of three, each disc 0.4888 of the spacing of the centres, so a narrow white lies
+ * The nine discs in a square 角九曜: three rows of three, each disc 0.44 of the spacing of the centres, so a white lies
  * between neighbours. The six lines through the centres are ruled full length, upright and level, a circle of the spacing marks
  * where they stand, and a disc is struck on each crossing. The outermost points of the corner discs stand on the layout circle.
  */
 export const kakuKuyo = defineCrest({
   id: "kaku-kuyo",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book's nine-disc crests (frame 10, right page, third column) have round discs, and there are no square ones. It is a plain geometric construction of nine squares. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の九曜（10コマ、右頁、右から三列目）はどれも丸で、四角の九曜はありません。四角を九つ並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
-  },
-  measured: "The Wikimedia Commons picture Japanese Crest kaku Kuyoh, as numbers in its own units: each disc 91.3 across the radius, the centres 186.8 apart (0.4888); the white between neighbours is 0.0075 of the crest's width.",
+  measured: "Read from its own cell, at the middle of the printed lines: nine round discs 40.2 across the radius, their centres 91.5 apart, so the radius is 0.44 of the spacing and the white between neighbours 0.12 of it.",
+  source: { ...MEIJI_MONCHO, frame: 10, place: { en: "left page, first row, fifth column from the right: 角九よう", ja: "左頁、一段目、右から五列目「角九よう」" }, read: "2026-12-28", measured: true },
   name: { en: "Nine luminaries in a square", ja: "角九曜" },
   reading: "かくくよう",
   romaji: "kaku kuyō",
@@ -163,14 +160,13 @@ export const kakuKuyo = defineCrest({
   families: [],
   aliases: ["nine discs", "square kuyo", "nine stars in a square", "kaku kuyou"],
   construction: {
-    en: "Nine discs of one size in three rows of three. A circle of the spacing of the centres is struck about the middle, and the upright and level lines through its crossings with the two axes are ruled full length; a disc of radius 0.49 of the spacing is struck on each of the nine crossings, so a narrow white lies between neighbours. The outermost points of the four corner discs stand on the outer circle.",
-    ja: "同じ大きさの円を、三段に三つずつ、九つ並べます。中央に、円の中心どうしの間隔を半径とする円を描き、その円と縦横の中心線との交点を通る縦と横の直線を端から端まで引きます。九つの交点にそれぞれ、半径が間隔の0.49の円を置き、となり合う円の間に細い白を残します。四隅の円のいちばん外の点は、外円の上に置きます。",
+    en: "Nine discs of one size in three rows of three. A circle of the spacing of the centres is struck about the middle, and the upright and level lines through its crossings with the two axes are ruled full length; a disc of radius 0.44 of the spacing is struck on each of the nine crossings, so a white lies between neighbours. The outermost points of the four corner discs stand on the outer circle.",
+    ja: "同じ大きさの円を、三段に三つずつ、九つ並べます。中央に、円の中心どうしの間隔を半径とする円を描き、その円と縦横の中心線との交点を通る縦と横の直線を端から端まで引きます。九つの交点にそれぞれ、半径が間隔の0.44倍の円を置き、となり合う円の間に白を残します。四隅の円のいちばん外の点は、外円の上に置きます。",
   },
   build(c) {
-    // Measured as numbers from a public picture of the crest (Wikimedia Commons, Japanese Crest kaku Kuyoh): each disc 91.3 across the radius, the centres 186.8 apart: 0.4888 of the spacing.
     const placing: Placing = { k: R / 100 };
-    const d = 100 / (Math.SQRT2 + 0.4888);
-    const r = 0.4888 * d;
+    const d = 100 / (Math.SQRT2 + 0.44);
+    const r = 0.44 * d;
     c.guideCircle(C0, R);
     c.guideCircle(C0, d * placing.k);
     for (const side of [-1, 1]) {
@@ -187,27 +183,27 @@ export const kakuKuyo = defineCrest({
 
 /**
  * Upright bars across a ring 竪引両: each bar is the space between two upright lines ruled the full height of the layout circle,
- * and it ends on that circle, under the ring. `offsets` are the bars' centres from the middle, `w` the width of one.
+ * and it ends on that circle, under the ring. `offsets` are the bars' centres from the middle, `w` the width of one; with `gap`,
+ * each bar ends that far short of the ring instead.
  */
-const tateHikiryoBuild = (c: Builder, part: string, offsets: number[], w: number, ring?: number): void => {
-  c.ring("ring-medium", R, ring);
-  // Half of the chord the layout circle cuts from an upright line at `x`.
-  const half = (x: number): number => Math.sqrt(R * R - (x - CX) ** 2);
+const tateHikiryoBuild = (c: Builder, part: string, offsets: number[], w: number, ring?: number, gap = 0): void => {
+  const inner = c.ring("ring-medium", R, ring);
+  const end = gap ? inner - gap : R;
+  if (gap) c.guideCircle([CX, CY], end);
+  // Half of the chord the end circle cuts from an upright line at `x`.
+  const half = (x: number): number => Math.sqrt(end * end - (x - CX) ** 2);
   for (const dx of offsets) {
     const [left, right] = [CX + dx - w / 2, CX + dx + w / 2];
     c.guideLine([left, CY - R], [left, CY + R]);
     c.guideLine([right, CY - R], [right, CY + R]);
-    c.fill(part, new Path().M([left, CY - half(left)]).A(R, 0, 1, [right, CY - half(right)]).L([right, CY + half(right)]).A(R, 0, 1, [left, CY + half(left)]).L([left, CY - half(left)]).Z());
+    c.fill(part, new Path().M([left, CY - half(left)]).A(end, 0, 1, [right, CY - half(right)]).L([right, CY + half(right)]).A(end, 0, 1, [left, CY + half(left)]).L([left, CY - half(left)]).Z());
   }
 };
 
 export const maruNiTateFutatsuHikiryo = defineCrest({
   id: "maru-ni-tate-futatsu-hikiryo",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book's upright bars in a ring are three, 丸ニ立三ッ引 (frame 43, left page, second row, third column), and there are no two upright bars in a ring. It is a plain geometric construction of two upright bars, set in the package's medium ring (rule 6). Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪に入った縦の棒は三本の「丸ニ立三ッ引」（43コマ、左頁、二段目、右から三列目）で、縦の棒二本を輪に入れた図はありません。縦の棒を二本並べた簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
-  },
-  measured: "The Wikimedia Commons picture Maru ni tate futatsu hikiryo, read along the level line through the centre as parts of the ring's diameter: ring 0.084, each bar 0.167 wide with the same of white between, the bars' centres 0.167 either side of the middle.",
+  measured: "Read from its own cell in the scan's pixels: the ring's inner line 124.5 out, the sides of the bars 100 and 36 left of the middle and 31 and 100 right of it. The two bars are drawn alike (rule 16), 66.5 across with 67 of white between them, in the package's medium ring (rule 6). The cell draws the ring's inner line unbroken past the ends of the bars, so ring and bars are separate: the bars end on a smaller circle, the package's ring white (3.5) inside the ring.",
+  source: { ...MEIJI_MONCHO, frame: 43, place: { en: "right page, second row, second column from the right: 丸ニ立二ッ引", ja: "右頁、二段目、右から二列目「丸ニ立二ッ引」" }, read: "2026-12-28", measured: true },
   name: { en: "Two upright bars in a circle", ja: "丸に竪二つ引両" },
   reading: "まるにたてふたつひきりょう",
   romaji: "maru ni tate futatsu hikiryō",
@@ -216,12 +212,11 @@ export const maruNiTateFutatsuHikiryo = defineCrest({
   families: [],
   aliases: ["tate futatsu hikiryo", "two upright lines", "two vertical bars", "丸に立二つ引両", "丸に縦二つ引両"],
   construction: {
-    en: "Two upright bars across a ring about a tenth of the diameter thick, each bar as wide as the white between them.",
-    ja: "直径の約10分の1の太さの輪に、縦棒を二本渡します。棒の幅は、二本の間の白と同じです。",
+    en: "Two upright bars inside a ring about a tenth of the diameter thick, each bar as wide as the white between them. The bars end on a smaller circle, with a narrow white between them and the ring.",
+    ja: "直径の約10分の1の太さの輪の内側に、縦棒を二本入れます。棒の幅は二本の間の白と同じです。棒は輪の内側よりひと回り小さい円で切り、輪との間に細い白を残します。",
   },
   build(c) {
-    // Measured as numbers from a public picture of the crest (Wikimedia Commons, Maru ni tate futatsu hikiryo): of the ring's radius, bars 0.333 wide, their centres 0.333 either side of the middle.
-    tateHikiryoBuild(c, "line", [-32, 32], 32);
+    tateHikiryoBuild(c, "line", [-42.5, 42.5], 42.3, undefined, RING_GAP);
   },
 });
 
@@ -323,9 +318,9 @@ export const sangaiBishi = defineCrest({
  * `reach`, and its top and bottom corners on the upright line, 0.76 of that out (the book's 菱 is 330 pixels across and 252 high at the
  * outer edge of its outline). Each side is a line ruled full length.
  */
-const hitotsuBishiBuild = (c: Builder, part: string, reach: number): void => {
+const hitotsuBishiBuild = (c: Builder, part: string, reach: number, high = 76): void => {
   const placing: Placing = { k: reach / 100 };
-  const [a, b] = [100, 76];
+  const [a, b] = [100, high];
   c.guideCircle(C0, reach);
   c.guideCircle(C0, b * placing.k);
   c.guideLine(onPage([-a, 0], placing), onPage([a, 0], placing));
@@ -359,11 +354,8 @@ export const hitotsuBishi = defineCrest({
 
 export const maruNiHitotsuBishi = defineCrest({
   id: "maru-ni-hitotsu-bishi",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book prints no single lozenge in a ring. Its lozenge is measured from the book's ひし (frame 43, left page, first row, first column), set in the package's medium ring (rule 6).",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。輪に入った菱一つの図はありません。菱は、紋帳の「ひし」（43コマ、左頁、一段目、右から一列目）から測ったもので、このパッケージの中輪（ルール6）に入れています。",
-  },
-  measured: "The lozenge is the book's 菱 (frame 43, left page, first row, first column from the right), 330 pixels across and 252 high at the outer edge of its outline, so 0.76; the book prints no ringed one, so the ring is the package's medium ring and the white between ring and lozenge the package's.",
+  measured: "Read from its own cell: the lozenge 243 across and 187.5 high at the middle of its printed lines, so 0.77 as high as it is wide. The book's ring is thinner than the package's and its lozenge reaches 0.90 of the ring's inner circle; the drawing keeps the package's medium ring and white (rule 6).",
+  source: { ...MEIJI_MONCHO, frame: 42, place: { en: "left page, second row, second column from the right: 丸ニひし", ja: "左頁、二段目、右から二列目「丸ニひし」" }, read: "2026-12-28", measured: true },
   name: { en: "Single lozenge in a circle", ja: "丸に一つ菱" },
   reading: "まるにひとつびし",
   romaji: "maru ni hitotsu-bishi",
@@ -375,10 +367,9 @@ export const maruNiHitotsuBishi = defineCrest({
     en: "The single lozenge laid out inside a ring about a tenth of the diameter thick, its side corners a narrow white from the ring.",
     ja: "直径の約10分の1の太さの輪の内側に、左右の角が輪に触れないよう細い白を残して、一つ菱を割り付けます。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "the lozenge only, left page, first row, first column counted from the right: ひし (measured, and drawn with compass and ruler)", ja: "菱の形だけ。左頁、一段目、右から一列目「ひし」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
-    hitotsuBishiBuild(c, "diamond", inner - RING_GAP);
+    hitotsuBishiBuild(c, "diamond", inner - RING_GAP, 77);
   },
 });
 

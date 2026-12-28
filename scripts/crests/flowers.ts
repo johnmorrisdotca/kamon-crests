@@ -7,7 +7,7 @@ import { DEG, disc, onPage, toPath } from "../construct/compass.ts";
 import type { Placing, V } from "../construct/compass.ts";
 import { katabamiBuild as katabami3, kenKikyoBuild, kenKatabamiBuild, kikyoBuild as kikyo5, sakuraBuild as sakura5, yaeKikyoBuild, yaseKikyoBuild } from "./drawn/plain.ts";
 import { maruNiUmeBachiBuild } from "./drawn/maru-ni-ume-bachi.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
 /** The plum bowl's five discs on a circle, and the sunburst in the middle where there is one; `petal`, `middle` and `blocks` are fractions of `reach`. */
@@ -181,14 +181,12 @@ export const maruNiYamazakura = defineCrest({
 });
 
 /** A bellflower: five broad petals with a point at the tip, parted by thin white lines, round a small black disc. */
-const kikyoBuild = (c: Parameters<(typeof umeBachi)["build"]>[0], reach: number): void => kikyo5(c, "bellflower", reach);
+const kikyoBuild = (c: Parameters<(typeof umeBachi)["build"]>[0], reach: number): void => kikyo5(c, "bellflower", reach, false, true);
 
 export const kikyo = defineCrest({
   id: "kikyo",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: frames 40 and 41 draw no plain bellflower alone. Its petals are built as those of 土岐ききやう (frame 40, right page, first row, fourth column), the nearest cell, round a smaller centre ringed in white. No record says its numbers were measured from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。40コマと41コマに、桔梗だけの図はありません。花びらは、いちばん近い図の「土岐ききやう」（40コマ、右頁、一段目、右から四列目）と同じ作り方で、まん中は白い輪で囲んだ小さめの丸です。寸法を紋帳から測った記録はありません。",
-  },
+  source: { ...MEIJI_MONCHO, frame: 40, place: { en: "right page, second row, fifth column from the right: きゝやう", ja: "右頁、二段目、右から五列目「きゝやう」" }, read: "2026-12-28", measured: true },
+  measured: "The 1891 crest book's cell (frame 40, right page, second row, fifth column from the right, きゝやう), read with the centre at (0, 0) and the tip of a petal at 100: the notches between petals about 62 out; each shoulder about one circle of 31 on (6, 57), the petal about 78 across; the edge hollow for the last stretch up to a sharp tip; the five stamens to about 46; and a small round centre.",
   name: { en: "Bellflower", ja: "桔梗" },
   reading: "ききょう",
   romaji: "kikyō",
@@ -214,8 +212,8 @@ export const kikyo = defineCrest({
   ],
   aliases: ["platycodon", "balloon flower", "akechi"],
   construction: {
-    en: "Five petals. On each side of a petal a round shoulder, the arc of a circle from the notch between petals, and touching it a flatter arc that runs up to the tip, where the two sides meet in a small sharp point; below the notches its sides are ruled to the centre. A white gap parts neighbours, a short white ray runs up the middle of each petal, and in the centre is a plain round disc with a white line round it.",
-    ja: "花弁は五枚です。花弁の両側は、花弁の間の切れ込みから始まる円の弧（丸い肩）と、それに接して先まで伸びるゆるい弧でできていて、左右の弧が先で小さく尖って出会います。切れ込みから下の辺は、中心への直線です。隣どうしは白い隙間で分け、各花弁の中央に短い白い線を一本入れます。中心には、白い線で囲んだ丸を置きます。",
+    en: "Five petals. On each side of a petal a round shoulder, the arc of a circle from the notch between petals, and touching it from outside a smaller circle that hollows the edge up to a drawn-out tip; below the notches its sides are ruled to the centre. A white gap parts neighbours, a short white ray runs up the middle of each petal, and in the centre is a plain round disc with a white line round it.",
+    ja: "花弁は五枚です。花弁の両側は、花弁の間の切れ込みから始まる円の弧（丸い肩）と、その外側で接する小さい円の弧でできていて、先に向かって内へ反り、細く尖ります。切れ込みから下の辺は、中心への直線です。隣どうしは白い隙間で分け、各花弁の中央に短い白い線を一本入れます。中心には、白い線で囲んだ丸を置きます。",
   },
   build(c) {
     kikyoBuild(c, 90);
@@ -224,10 +222,8 @@ export const kikyo = defineCrest({
 
 export const maruNiKikyo = defineCrest({
   id: "maru-ni-kikyo",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: frames 40 and 41 have no bellflower in a ring seen from the front: 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. Its bellflower is the package's 桔梗 kikyo, whose nearest cell is 土岐ききやう (frame 40, right page, first row, fourth column), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。40コマと41コマには、正面から見た桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。桔梗はこのパッケージの「桔梗」と同じ形で、紋帳でいちばん近い図は「土岐ききやう」（40コマ、右頁、一段目、右から四列目）です。このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。",
-  },
+  source: { ...MEIJI_MONCHO, frame: 40, place: { en: "left page, first row, first column from the right: 丸に桔梗", ja: "左頁、一段目、右から一列目「丸に桔梗」" }, read: "2026-12-28", measured: true },
+  measured: "The 1891 crest book's cell (frame 40, left page, first row, first column from the right, 丸に桔梗): the same bellflower as its きゝやう, one petal pointing up, inside a ring. The ring is the package's medium ring (rule 6), with its usual white inside; the book's ring is a little thinner and its petals reach it.",
   name: { en: "Bellflower in a circle", ja: "丸に桔梗" },
   reading: "まるにききょう",
   romaji: "maru ni kikyō",

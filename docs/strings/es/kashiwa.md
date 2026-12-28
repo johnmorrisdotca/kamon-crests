@@ -13,6 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itokage-musubi-gashiwa` description | Tres cintas lisas se cruzan en un nudo. Las cintas estrechas dejan abiertas las tres siluetas de las hojas. | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
 | `kashiwa-tomoe` name | Tres hojas de roble en remolino | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` description | Tres hojas anchas de roble giran alrededor de una unión redonda. Una línea blanca las separa en cada cruce. | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
+| `kawari-tsuru-gashiwa` name | Variante de las hojas de roble trepadoras | 変わり蔓柏 (かわりつるがしわ) | Variant trailing oak leaves |
 | `maru-ni-demitsu-kashiwa` name | Tres hojas de roble desplegadas en un círculo | 丸に出三つ柏 (まるにでみつかしわ) | Three spreading oak leaves in a circle |
 | `maru-ni-demitsu-kashiwa` description | Tres hojas anchas de roble rebasan el borde interior del aro. Una unión redonda reúne las tres hojas. | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |
 | `mitsuwari-tsuru-gashiwa` name | Hojas de roble con zarcillos en tres partes | 三つ割り蔓柏 (みつわりつるがしわ) | Three-part vine oak |

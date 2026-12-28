@@ -13,8 +13,8 @@ export const mitsuwariKuchinashi = defineCrest({
   motifs: [{ motif: "gardenia", count: 3, arrangement: "radial" }],
   families: [],
   aliases: ["三ッ割くちなし"],
-  construction: { en: "Three curved diamonds divide the roundel and three small cuts open at its rim.", ja: "丸の中を三つの曲がった菱で分け、縁の三か所を白く抜きます。" },
-  measured: "The outer cuts and the inner diamonds use alternating spoke directions.",
+  construction: { en: "Three curved diamonds divide the roundel, each running from near the middle out to the rim. Between them three round bites open in the rim.", ja: "丸の中を、中央の近くから縁まで届く三つの曲がった菱で分けます。その間の縁を三か所、丸く白く抜きます。" },
+  measured: "The diamonds and the rim cuts use alternating spoke directions. On a rim of 96, each diamond runs from 5 out to the rim itself, its side corners 48 out and 21 from its axis; its inner sides are arcs of radius 60 and its outer sides of radius 75. Each rim cut is a circle of radius 17.3 centred 99 out. Drawn exact (rule 16): the print's three lean a few degrees.",
   source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "left page, second row, fourth column from the right: 三ッ割くちなし", ja: "左頁、二段目、右から四列目「三ッ割くちなし」" }, read: "2026-11-26", measured: true },
   build(c) {
     mitsuwariKuchinashiBuild(c);

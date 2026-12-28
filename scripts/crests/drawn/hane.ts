@@ -1,7 +1,7 @@
 // The divided shuttlecock crest measured from frame 8 right of the 1892 crest book.
 import type { Builder } from "../../construct/builder.ts";
 import { circle } from "../../construct/geo.ts";
-import { DEG, arcTo, carve, circleThrough, disc, lineLine, onCircle, reversedRun, seg, shortArc, thickArc, thickSeg, toPath, type V } from "../../construct/compass.ts";
+import { DEG, arcTo, carve, circleThrough, disc, lineLine, onCircle, seg, shortArc, thickArc, thickSeg, toPath, type V } from "../../construct/compass.ts";
 
 const vaneBow = (from: V, to: V, radius: number, near: V) => shortArc(circleThrough(from, to, radius, near), from, to);
 
@@ -53,31 +53,42 @@ const arcVia = (a: V, m: V, b: V) => {
 };
 
 /**
- * 三つ羽根 (frame 8, right r1c1): a shuttlecock seen from the side, three curved vanes from the top of its stem and a bead at its
- * foot. In the book's pixels from the top of the stem: the upper vane a crescent from 135 left and 62.5 up to 147.5 right and 5
- * down, between arcs through (6, 54) and (-2.5, 2.5), tilted as printed; the lower vanes crescents from the stem to tips 117.5
- * to either side and 147.5 down; the stem 12.5 wide to the bead, a disc of 23 whose centre stands 172.5 down.
+ * 一つ羽根 (frame 8, right r1c1): a shuttlecock seen from the side, four vanes from the top of its stem, two over and two hanging,
+ * each with its quill left white, and a bead at its foot. In the book's pixels from the joint of the vanes, x to the right and
+ * y up: the upper tips at (-134, 61) and (176, -12), the lower at (-119, -150) and (118, -153); the upper pair parted by the top
+ * of the stem, which leans to (20, 37); the stem 12.5 wide down to the bead, a disc of 23 whose centre stands 173 down.
  */
-export const mitsuHaneBuild = (c: Builder): void => {
-  const [left, right]: V[] = [[-135, 62.5], [147.5, -5]];
-  const upper = [arcVia(left, [6, 54], right), arcVia(right, [-2.5, 2.5], left)];
-  const lower = (side: 1 | -1) => {
-    const tip: V = [side * 117.5, -147.5];
-    const run = [arcVia([side * -2.5, 2.5], [side * 70, -22], tip), arcVia(tip, [side * 62, -84], [side * 2.5, -32.5]), seg([side * 2.5, -32.5], [side * -2.5, 2.5])];
-    return side === 1 ? run : reversedRun(run);
+export const hitotsuHaneBuild = (c: Builder): void => {
+  const joint: V = [0, 0];
+  const top: V = [20, 37];
+  const vane = (from: V, over: V, tip: V, under: V, to: V) => [arcVia(from, over, tip), arcVia(tip, under, to), seg(to, from)];
+  // The hanging vanes leave the joint level and only then bend down, so each outer edge is a ruled start and an arc.
+  const hanging = (knee: V, over: V, tip: V, under: V) => [seg(joint, knee), arcVia(knee, over, tip), arcVia(tip, under, [0, -35]), seg([0, -35], joint)];
+  const vanes = [
+    vane(top, [-73, 71], [-134, 61], [-49, 37], joint),
+    vane(top, [77, 32], [176, -12], [81, 2], joint),
+    hanging([-57, -11], [-99, -68], [-119, -150], [-49, -57]),
+    hanging([52, -3], [108, -72], [118, -153], [64, -70]),
+  ];
+  const line = (from: V, via: V, to: V, width: number) => {
+    const run = arcVia(from, via, to);
+    return run.t === "A" ? thickArc(run.c, run.r, width, run.a0, run.a1) : [];
   };
+  const white = [
+    thickSeg(joint, [24, 44], 5),
+    line([1, 0], [81, 2], [128, -5], 5),
+    line([11, 20], [-44, 47], [-96, 58], 4.5),
+    line([11, 20], [84, 20], [146, -1], 4.5),
+    line(joint, [-69, -60], [-101, -113], 4.5),
+    line(joint, [74, -63], [102, -112], 4.5),
+  ];
   const stem = thickSeg([0, -20], [0, -152], 12.5);
-  const bead = disc([0, -172.5], 23);
-  const centre: V = [6, -60];
-  const k = 96 / 190;
+  const bead = disc([0, -173], 23);
+  const centre: V = [12, -52];
+  const k = 0.51;
   const placing = { k, at: [-centre[0] * k, -centre[1] * k] as V };
   c.guideCircle([100, 100], 96);
-  c.group(() => {
-    c.fill("shuttlecock", toPath(carve([stem, bead], []), placing));
-    c.fill("shuttlecock", toPath([lower(-1)], placing));
-    c.fill("shuttlecock", toPath([lower(1)], placing));
-    c.fill("shuttlecock", toPath([upper], placing));
-  });
+  c.fill("shuttlecock", toPath(carve([...vanes, stem, bead], white), placing));
 };
 
 /**

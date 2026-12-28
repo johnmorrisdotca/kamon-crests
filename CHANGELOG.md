@@ -6,6 +6,88 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.32.0] - 2026-12-28
+
+### Added
+
+- **繋ぎ十三目 (`tsunagi-jusanme`).** Thirteen eyed squares in five rows share their sides. The book labels the cell つなき九ッ目 (linked nine eyes) but draws thirteen. Measured from frame 24 of the 1891 crest book. 目のある正方形十三個を五段に並べ、辺どうしをつないだ紋です。紋帳の図の名は「つなき九ッ目」ですが、描かれているのは十三個です。1891年の紋帳の24コマの図から寸法を取りました。
+
+- **三つ竜胆茶の実 (`mitsu-rindo-cha-no-mi`).** Three tea fruits set like gentian, with one broad leaf between each pair, from frame 14 of the 1891 crest book. 茶の実三つの間に大きめの葉を一枚ずつ添えた紋です。1891年の紋帳の14コマの図から描きました。
+
+- **変わり八重桜 (`kawari-yae-sakura`).** A double cherry blossom with sharply cleft front petals and rear petals cut in points, from frame 38 of the 1891 crest book. 手前の花びらを鋭く割り、奥の花びらをぎざぎざにした八重桜です。1891年の紋帳の38コマの図から描きました。
+
+- **八重花鉄線 (`hana-yae-tessen`).** A double clematis with a crown of stamens and a forked vein on each petal, from frame 36 of the 1891 crest book. 雄しべを冠のように描き、花びら一枚ずつに二股の筋を入れた八重の鉄線です。1891年の紋帳の36コマの図から描きました。
+
+- **変わり蔓柏 (`kawari-tsuru-gashiwa`).** Three oak leaves with a coiled tendril between each pair, from frame 19 of the 1891 crest book. 柏の葉三枚の間から、巻いた蔓を一本ずつ伸ばした紋です。1891年の紋帳の19コマの図から描きました。
+
+- **変わり花梶 (`kawari-hana-kaji`).** A variant paper-mulberry flower with a stalk between the two front petals, from frame 20 of the 1891 crest book. 手前の二枚の花びらの間から軸が出た梶の花です。1891年の紋帳の20コマの図から描きました。
+
+- **変わり橘 (`kawari-tachibana`).** A variant tachibana orange with three long arches in the fruit and narrower leaves, from frame 24 of the 1891 crest book. 実の中に長い弓形の房を三つ描き、葉を細くした橘です。1891年の紋帳の24コマの図から描きました。
+
+### Changed
+
+- **丸に三つ引両 (`maru-ni-mitsu-hikiryo`).** Redrawn from its own cell, frame 42 of the 1891 crest book, as three broad bars, parted from each other and from the ring by narrow whites; it is no longer marked a variant. 1891年の紋帳の42コマにある図から描き直し、太い三本の棒の間と、棒と輪の間に、細い白を入れました。「紋帳にない紋」の印は外しました。
+
+- **丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`).** Redrawn from its own cell, frame 43 of the 1891 crest book, with broader bars that stop just short of the ring; it is no longer marked a variant. 1891年の紋帳の43コマにある図から描き直し、棒を太くして、輪との間に細い白を残しました。「紋帳にない紋」の印は外しました。
+
+- **丸に一つ菱 (`maru-ni-hitotsu-bishi`).** Now drawn from its own cell, frame 42 of the 1891 crest book, with a lozenge a hair taller; it is no longer marked a variant. 1891年の紋帳の42コマにある図から描くようにしました。菱がわずかに高くなりました。「紋帳にない紋」の印は外しました。
+
+- **角九曜 (`kaku-kuyo`).** Redrawn from its own cell, frame 10 of the 1891 crest book, with smaller discs and more white between them; it is no longer marked a variant. 1891年の紋帳の10コマにある図から描き直し、丸を小さくして間の白を広げました。「紋帳にない紋」の印は外しました。
+
+- **七曜 (`shichiyo`).** Redrawn from its own cell, frame 10 of the 1891 crest book, with smaller discs; it is no longer marked a variant. 1891年の紋帳の10コマにある図から描き直し、丸を小さくしました。「紋帳にない紋」の印は外しました。
+
+- **平角 (`hira-kaku`).** Redrawn from its own cell, frame 22 of the 1891 crest book, with a much broader band; it is no longer marked a variant. 1891年の紋帳の22コマにある図から描き直し、枠をずっと太くしました。「紋帳にない紋」の印は外しました。
+
+- **矢筈 (`yahazu`).** Redrawn from its own cell, frame 33 of the 1891 crest book, as a wider nock; it is no longer marked a variant. 1891年の紋帳の33コマにある図から描き直し、矢筈の幅を広くしました。「紋帳にない紋」の印は外しました。
+
+- **州浜 (`suhama`).** Now drawn from its own cell, frame 45 of the 1891 crest book, with smaller lower lobes and a wider roof over the slit; it is no longer marked a variant. 1891年の紋帳の45コマにある図から描くようにしました。下の二つの丸が少し小さくなり、すき間の屋根が広くなりました。「紋帳にない紋」の印は外しました。
+
+- **中輪 (`chuwa`).** Its source is now its own cell, frame 17 of the 1891 crest book, and it is no longer marked a variant; the drawing is unchanged. 出典を1891年の紋帳の17コマにある図にし、「紋帳にない紋」の印を外しました。形は変わりません。
+
+- **右一つ巴 (`migi-hitotsu-tomoe`).** Redrawn from its own cell, frame 11 of the 1891 crest book. Its comma stands turned, with the tail running under the head, so it is no longer the left one mirrored and no longer a variant. 1891年の紋帳の11コマの図から描き直しました。紋帳の巴は向きが違い、尾が頭の下を回ります。左一つ巴を裏返した形ではなくなったので、「紋帳にない紋」の印も外しました。
+
+- **桔梗 and 丸に桔梗 (`kikyo`, `maru-ni-kikyo`).** Redrawn from their own cells, frame 40 of the 1891 crest book: each petal now runs out to a drawn-out tip and the stamens are longer. They are no longer variants. 1891年の紋帳の40コマの図から描き直し、花びらの先を細くとがらせ、しべを長くしました。「紋帳にない紋」の印も外しました。
+
+- **丸に違い扇 and 丸に五本骨扇 (`maru-ni-chigai-ogi`, `maru-ni-gohonbone-ogi`).** Both have a cell of their own, frame 37 of the 1891 crest book, so they are no longer variants. The drawings are unchanged. どちらも1891年の紋帳の37コマに図があるので、「紋帳にない紋」の印を外しました。絵は変わりません。
+
+### Fixed
+
+- **角切り千切 (`kakugiri-chigiri`).** A short bar now joins each lower ring to the upper one, as both books draw it. 下の輪を、二冊の紋帳のとおり短い棒で上の輪につなぎました。
+
+- **三つ環 (`mitsu-kan`).** The three bands now meet round the middle as the book draws them, and their ends curl the same way. 三つの帯が紋帳のとおり中央で寄り合うようにし、両端の巻きも紋帳の形にしました。
+
+- **三つ割り梔子 (`mitsuwari-kuchinashi`).** The three diamonds now run out to the rim, as both books draw them, and the rim cuts take the book's size. 三つの菱を二冊の紋帳のとおり縁まで届かせ、縁の抜きも紋帳の大きさにしました。
+
+- **丸に中陰桐 (`maru-ni-chukage-kiri`).** Each of the three leaf openings now has its centre vein, as both books draw it, and the flower spikes stand taller. 三枚の葉の抜きに、二冊の紋帳のとおり葉脈を一本ずつ入れ、花穂を高くしました。
+
+- **雪持ち根笹 (`yukimochi-ne-zasa`) and 丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`).** Three stalks, as both books draw it, not five. The leaves now spring from under the front one, the snow comes down to them, and even white lines part them. 茎を五本から、二冊の紋帳のとおり三本にしました。葉は手前の一枚の下から出て、雪は葉のところまで下り、同じ幅の白い線で分かれます。
+
+- **三つ柏瓢箪 (`mitsu-gashiwa-hyotan`).** Redrawn: the necks curve smoothly into three straight stems of one width, which meet in a clean Y. 首をなめらかに曲げ、同じ太さのまっすぐな三本の茎が中心できれいに合わさる形に描き直しました。
+
+- **三つ花輪違い (`mitsu-hana-wachigai`).** The lenses the circles share are now solid like the others, with no white slivers. 円が重なる部分もほかと同じように黒くし、細い白が残らないようにしました。
+
+- **糸輪に三つ割り井桁 (`itowa-ni-mitsuwari-igeta`).** The three seams are alike and even on both sides, as the 1892 and 1891 books print them; one had bent to one side. 三本の合わせ目を、1892年と1891年の紋帳のとおり左右そろえました。一本が片側に曲がっていました。
+
+- **丸に一つ杏葉 (`maru-ni-hitotsu-gyoyo`).** Redrawn from its cell, frame 41 of the 1892 crest book: the curl now stands on its stalk, and even white lines part the leaf as the book draws it. 1892年の紋帳の41コマの図から描き直しました。巻きを茎につなぎ、部分と部分の間を同じ幅の白い線で分けました。
+
+- **光琳桐 (`korin-kiri`).** The three veins the book draws from the joint are added, and the white slits inside the top buds are gone. 紋帳にある節から伸びる三本の葉脈を入れ、いちばん上のつぼみの中にあった白い筋をなくしました。
+
+- **花形井筒 (`hanagata-izutsu`).** The two well curbs now weave over and under each other as the 1892 cell prints them, and the rail ends are shorter. 紋帳の図のとおり、二つの井筒が上下交互に組み合わさる形にし、外に出る材の端を短くしました。
+
+- **中陰桐 and 丸に中陰桐 (`chukage-kiri`, `maru-ni-chukage-kiri`).** The openings in the leaves are scalloped, as their cells draw them. 紋帳の図のとおり、葉の抜いたところの縁も丸く刻みました。
+
+- **抱き沢瀉 and 丸に抱き沢瀉 (`daki-omodaka`, `maru-ni-daki-omodaka`).** The two large blossoms are now the one broad flower both books print across the stem. The ringed form has its own cell, frame 15 of the 1891 crest book, and is no longer marked a variant. 紋帳の図のとおり、茎の下のほうの二つの花を、茎にかぶさる横長の花一つに描き直しました。丸に抱き沢瀉は、1891年の紋帳の15コマに図があるため、「紋帳にない紋」の印を外しました。
+
+- **龍の爪 (`ryu-no-tsume`).** The three claws curl the one way, as both books draw them. 紋帳の図のとおり、三つの爪を同じ向きに曲げました。
+
+- **六つ瓢箪 (`mutsu-hyotan`).** Each gourd now has the pinched neck the books draw, with S lines between the gourds. 紋帳の図のとおり、瓢箪の首にくびれを入れ、となり合う瓢箪の間をS字の線にしました。
+
+- **光琳蔦 (`korin-tsuta`).** The five lobes are open, as both books draw them, where ours were solid. 紋帳の図のとおり、五つの葉先の中を白く抜きました。
+
+- **六つ割り源氏車 (`mutsu-wari-genji-guruma`).** The joint between the tyre and the felloes is stepped, as both books draw it. 紋帳の図のとおり、外輪と輪木の継ぎ目を段にしました。
+
+- **一つ羽根 (`hitotsu-hane`).** Four vanes, two over and two hanging, as both books draw it, not three, and each has its quill left white. 二冊の紋帳のとおり羽を三枚から四枚にし、どの羽にも羽軸を白く残しました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。
@@ -2948,7 +3030,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.31.1...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.32.0...HEAD
+[1.32.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.31.1...v1.32.0
 [1.31.1]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.31.0...v1.31.1
 [1.31.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.30.0...v1.31.0
 [1.30.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.29.0...v1.30.0

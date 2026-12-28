@@ -17,10 +17,10 @@ export const hanagataIzutsu = defineCrest({
   families: [],
   aliases: ["花形いづつ"],
   construction: {
-    en: "Upright and diagonal well rails alternate around an octagonal opening. Four pairs of squared ends project between the crossed rails, giving the well its flower-shaped outline.",
-    ja: "縦横と斜めの井筒の材を八角形の穴のまわりに組みます。交わる材の間から角ばった端が二つずつ四か所に出て、花形の外縁になります。",
+    en: "Two well curbs share one centre, one turned half a right angle from the other. Each keeps its own corners solid; where a rail of one crosses a rail of the other they pass over and under in turn, eight crossings in all, the rail beneath parted by an even white line on each side of the rail above.",
+    ja: "二つの井筒を同じ中心で、45度ずらして重ねます。それぞれの井筒の角はつながったままにし、もう一つの井筒の材と交わる八か所は、上と下が交互になるように組みます。下になる材は、上の材の両わきの同じ幅の白い線で分けます。",
   },
-  measured: "One set of rails turns half a right angle from the other. The regular opening and the squared ends follow the straight edges of the printed flower shape.",
+  measured: "Over and under are read at each crossing of the printed cell, and the length the ends stand out is set to it. The rails are as wide as lets the white line beside one end on the corner it reaches.",
   source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "right page, first row, second column from the right: 花形いづつ", ja: "右頁、一段目、右から二列目「花形いづつ」" }, read: READ, measured: true },
   build(c) {
     hanagataIzutsuBuild(c, PART, R);

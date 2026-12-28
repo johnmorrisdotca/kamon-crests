@@ -47,7 +47,7 @@ export const kakeMitsuChigiriBuild = (c: Builder): void => {
 };
 
 /**
- * 角切り千切 (frame 11, left r2c2): three corner-cut rings, one above two, their facing corners nearly meeting. In the book's
+ * 角切り千切 (frame 11, left r2c2): three corner-cut rings, one above two, joined at their facing corners. In the book's
  * pixels: each ring's outside 113 across and 100 high, its flat top 39 long and its upright sides 26; its inside 74 across and
  * 66 high, its top 33 and its sides 25. The lower rings stand 81 to either side of the upper one and 73 below it.
  */
@@ -60,6 +60,9 @@ export const kakugiriChigiriBuild = (c: Builder): void => {
   const centres: V[] = [[0, middle], [-across, middle - down], [across, middle - down]];
   // The lower rings' outer side corners are the farthest points.
   const placing = { k: R / Math.hypot(across + 56.5, middle + 13) };
+  // A bar 16 wide joins each pair of facing cut corners, and stops inside the two bands.
+  const links = [-1, 1].map((side) => thickSeg([side * 31.75, 8.75], [side * 49.25, -8.75], 16));
   c.guideCircle(C0, R);
+  c.fill("weaving-beam", toPath(links, placing));
   for (const [x, y] of centres) c.fill("weaving-beam", toPath(carve([octagon(x, y, 56.5, 50, 19.5, 13)], [octagon(x, y, 37, 33, 16.5, 12.5)]), placing));
 };

@@ -16,7 +16,7 @@ import { YAGURUMA_REACH, yatsuYagurumaBuild } from "./drawn/yaguruma.ts";
 import { maruNiDakiNamiBuild } from "./drawn/nami.ts";
 import { namiDomoeBuild } from "./drawn/nami-domoe.ts";
 import { hitotsuKumoBuild } from "./traced/hitotsu-kumo.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
 /** The day these pages were read. */
@@ -147,12 +147,8 @@ const suhamaBuild = (c: Builder, o: Lobes): void => {
  */
 export const suhama = defineCrest({
   id: "suhama",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book prints the three-lobed sandbar tray only in a ring, 丸にすはま (frame 45, left page, first row, third column from the right), the package's maru-ni-suhama; its other sandbar trays are other forms. This is that cell's tray without the ring.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の三つの丸の州浜は、輪に入った「丸にすはま」（45コマ、左頁、一段目、右から三列目。このパッケージの「丸に州浜」）だけで、ほかの州浜の図は別の形です。この紋は、その図の州浜を輪なしで描いたものです。",
-  },
-  measured: "Measured from the book's cell 丸にすはま, in its pixels, at the outer edge of the printed outline, from the ring's centre (the ring's outer edge 152.1 from it): the upper lobe 85.0 across the radius about a point 27.5 above, the lower lobes 57.1 across the radius about points 61.6 either side and 34.5 below, so the slit between them is 9 wide, its roof's point 3 below. The print's lobes are a little uneven and a few pixels off the ring's middle line; they are drawn alike and centred. In the ring's units (outer radius 96) that is 53.7 about (0, 17.4), 36.0 about (±38.9, -21.7), a slit of 5.7. The plain crest is that tray without its ring, taken at 1.235 times that size and centred on the smallest circle that holds the three lobes, so the top of the upper lobe and the outsides of the lower lobes stand on the outer circle: 66.3 about (0, 29.6) and 44.5 about (±48, -18.6).",
-  source: { ...SHINSEN_MONCHO, frame: 45, place: { en: "left page, first row, third column: 丸にすはま, the same three lobes in a ring (measured without the ring, and drawn with compass and ruler)", ja: "左頁、一段目の三列目「丸にすはま」、輪の中の同じ三つの丸（輪をのぞいて寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
+  measured: "Read from its own cell, at the middle of the printed lines: the upper lobe 106.9 across the radius; the lower lobes 65.6 and 69.2, about centres 71.7 either side of the middle and 75.8 below the upper one's; the roof over the slit 21.6 below that centre, its corners 19 out and 36 below. Drawn alike (rule 16) and centred on the smallest circle that holds the three lobes, 0.652 of a unit to a pixel.",
+  source: { ...MEIJI_MONCHO, frame: 45, place: { en: "right page, second row, first column from the right: 須濱", ja: "右頁、二段目、右から一列目「須濱」" }, read: "2026-12-28", measured: true },
   name: { en: "Sandbar tray", ja: "州浜" },
   reading: "すはま",
   romaji: "suhama",
@@ -175,11 +171,11 @@ export const suhama = defineCrest({
   ],
   aliases: ["suhama", "sandbar", "sandbank tray", "洲浜"],
   construction: {
-    en: "A round lobe above two round lobes side by side, as a sandbar is drawn. Three circles are struck: 66.3 about a point 29.6 above the centre, and 44.5 about the two points 48 either side of the centre and 18.6 below it; the top of the big lobe and the outsides of the lower lobes stand on the outer circle. The outline runs over the big lobe to where the lower circles cross it, round the outside of each lower lobe, and in along two ruled lines to a little roof over the narrow slit between them.",
-    ja: "砂州（すなす）のように、上に丸いふくらみを一つ、その下に丸いふくらみを二つ並べます。円は三つ。中心の29.6上の点を中心にした半径66.3の円と、中心から左右に48、下に18.6の二点を中心にした半径44.5の円です。上のふくらみの頂と、下のふくらみの外側は外円の上に置きます。輪郭は、上のふくらみを回り、下の二つの円と交わる点から、それぞれの下のふくらみの外側を回って、二本の直線で、二つの間のせまいすき間の小さな屋根へ入ります。",
+    en: "A round lobe above two round lobes side by side, as a sandbar is drawn. Three circles are struck: 69.7 about a point 26.3 above the centre, and 43.9 about the two points 46.7 either side of the centre and 23.1 below it; the top of the big lobe and the outsides of the lower lobes stand on the outer circle. The outline runs over the big lobe to where the lower circles cross it, round the outside of each lower lobe, and in along two ruled lines to a little roof over the narrow slit between them.",
+    ja: "砂州（さす）のように、上に丸いふくらみを一つ、その下に丸いふくらみを二つ並べます。円は三つ。中心から26.3上の点を中心にした半径69.7の円と、中心から左右に46.7、下に23.1の二点を中心にした半径43.9の円です。上のふくらみの頂と、下のふくらみの外側は外円の上に置きます。輪郭は、上のふくらみを回り、下の二つの円と交わる点から、それぞれの下のふくらみの外側を回って、二本の直線で内側へ入り、二つの間のせまいすき間の上で小さな屋根の形になります。",
   },
   build(c) {
-    suhamaBuild(c, { top: { c: [0, 29.6], r: 66.3 }, low: { x: 48, y: -18.6, r: 44.5 }, apex: [0, 6.7], roof: [4.7, -1.5] });
+    suhamaBuild(c, { top: { c: [0, 26.3], r: 69.7 }, low: { x: 46.7, y: -23.1, r: 43.9 }, apex: [0, 12.2], roof: [12.6, 2.6] });
   },
 });
 

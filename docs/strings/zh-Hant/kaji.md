@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kaji-no-ha` name | 構樹葉 | 梶の葉 (かじのは) | Paper-mulberry leaf |
 | `futokage-kaji-no-ha` name | 粗陰線的構樹葉 | 太陰梶の葉 (ふとかげかじのは) | Broad-shadow paper-mulberry leaf |
 | `hana-kaji` name | 構樹花 | 花梶 (はなかじ) | Paper-mulberry flower |
+| `kawari-hana-kaji` name | 變形構樹花 | 変わり花梶 (かわりはなかじ) | Variant paper-mulberry flower |
 | `oni-kaji-no-ha` name | 鬼構樹葉 | 鬼梶の葉 (おにかじのは) | Demon paper-mulberry leaf |
 | `oni-kaji-no-ha-bishi` name | 鬼構樹葉菱形 | 鬼梶の葉菱 (おにかじのはびし) | Demon paper-mulberry leaf lozenge |
 | `nimai-kaji-no-ha` name | 兩片構樹葉 | 二枚梶の葉 (にまいかじのは) | Two paper-mulberry leaves |

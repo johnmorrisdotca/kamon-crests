@@ -93,18 +93,29 @@ export function korinKiriBuild(c: Builder): void {
   c.precision(2);
   c.guideCircle(C0, R);
   kiriWings(c, false);
-  c.fill("paulownia", toPath([thickSeg([0, 11], [0, 76], 3.05), disc([0, 76], 10.2)], { k: 1 }));
+  // The veins the book runs from the joint into the openings: a long drop into each side one, a short stalk into the lower one.
+  const vein: Region = [
+    short([6, 0], [44, -6], 40, [22, -38]),
+    short([44, -6], [38, -15], 6, [38, -9]),
+    short([38, -15], [6, -8], 62, [13, -70]),
+    seg([6, -8], [6, 0]),
+  ];
+  const core = disc([0, 0], 11.3);
+  const stalk: Region[] = [thickSeg([0, -6], [0, -27], 8.6), disc([0, -27], 4.3)];
+  c.fill("paulownia", toPath(carve([vein, vein.map(mirrored)], [core]), { k: 1 }));
+  c.fill("paulownia", toPath(carve(stalk, [core]), { k: 1 }));
+  c.fill("paulownia", toPath(carve([thickSeg([0, 11], [0, 76], 3.05), disc([0, 76], 10.2)], []), { k: 1 }));
   for (const mirror of [false, true]) {
     const placing = { k: 1, mirror };
     c.group(() => {
-      c.fill("paulownia", toPath([thickSeg([63.5, 14], [63.5, 54], 2.9), disc([63.5, 54], 9.8)], placing));
+      c.fill("paulownia", toPath(carve([thickSeg([63.5, 14], [63.5, 54], 2.9), disc([63.5, 54], 9.8)], []), placing));
       const sprays: Region[] = [
         arcBand([0, 27], [19, 41], 33, [0, 63], 2.65), disc([19, 41], 8.35),
         arcBand([0, 48], [20, 60], 33, [0, 77], 2.65), disc([20, 60], 8.35),
         arcBand([63.5, 21], [82, 35], 31, [64, 49], 2.5), disc([82, 35], 8.55),
         arcBand([63.5, 21], [43.5, 35], 31, [59, 49], 2.5), disc([43.5, 35], 8.55),
       ];
-      c.fill("paulownia", toPath(sprays, placing));
+      c.fill("paulownia", toPath(carve(sprays, []), placing));
     });
   }
 }

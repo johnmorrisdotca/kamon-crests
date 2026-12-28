@@ -2,7 +2,7 @@
 
 /**
  * The crest 七曜 (Seven luminaries), `shichiyo`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 7 shapes, 853 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 7 shapes, 914 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M131.2 100a31.2 31.2 0 0 0-46.8-27.02 31.2 31.2 0 0 0 0 54.04 31.2 31.2 0 0 0 46.8-27.02z\"/><path d=\"M131.2 35.2a31.2 31.2 0 0 0-46.8-27.02 31.2 31.2 0 0 0 0 54.04 31.2 31.2 0 0 0 46.8-27.02z\"/><path d=\"M187.32 67.6a31.2 31.2 0 0 0-46.8-27.02 31.2 31.2 0 0 0 0 54.04 31.2 31.2 0 0 0 46.8-27.02z\"/><path d=\"M187.32 132.4a31.2 31.2 0 0 0-46.8-27.02 31.2 31.2 0 0 0 0 54.04 31.2 31.2 0 0 0 46.8-27.02z\"/><path d=\"M131.2 164.8a31.2 31.2 0 0 0-46.8-27.02 31.2 31.2 0 0 0 0 54.04 31.2 31.2 0 0 0 46.8-27.02z\"/><path d=\"M75.08 132.4a31.2 31.2 0 0 0-46.8-27.02 31.2 31.2 0 0 0 0 54.04 31.2 31.2 0 0 0 46.8-27.02z\"/><path d=\"M75.08 67.6a31.2 31.2 0 0 0-46.8-27.02 31.2 31.2 0 0 0 0 54.04 31.2 31.2 0 0 0 46.8-27.02z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M128.51 100a28.51 28.51 0 0 0-42.77-24.69 28.51 28.51 0 0 0 0 49.38 28.51 28.51 0 0 0 42.77-24.69z\"/><path d=\"M128.51 32.51a28.51 28.51 0 0 0-42.77-24.69 28.51 28.51 0 0 0 0 49.38 28.51 28.51 0 0 0 42.77-24.69z\"/><path d=\"M186.96 66.26a28.51 28.51 0 0 0-42.77-24.7 28.51 28.51 0 0 0 0 49.39 28.51 28.51 0 0 0 42.77-24.69z\"/><path d=\"M186.96 133.74a28.51 28.51 0 0 0-42.77-24.69 28.51 28.51 0 0 0 0 49.39 28.51 28.51 0 0 0 42.77-24.7z\"/><path d=\"M128.51 167.49a28.51 28.51 0 0 0-42.77-24.69 28.51 28.51 0 0 0 0 49.38 28.51 28.51 0 0 0 42.77-24.69z\"/><path d=\"M70.07 133.74a28.51 28.51 0 0 0-42.77-24.69 28.51 28.51 0 0 0 0 49.39 28.51 28.51 0 0 0 42.77-24.7z\"/><path d=\"M70.07 66.26a28.51 28.51 0 0 0-42.77-24.7 28.51 28.51 0 0 0 0 49.39 28.51 28.51 0 0 0 42.77-24.69z\"/></svg>";
 
 export default svg;
 export { svg };

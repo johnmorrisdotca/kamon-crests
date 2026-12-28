@@ -23,6 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mutsume` name | Seis ojos en un círculo | 丸に六つ目 (まるにむつめ) | Six eyes in a circle |
 | `kokonotsume` name | Nueve ojos | 九つ目 (ここのつめ) | Nine eyes |
 | `tsunagi-kokonotsume` name | Nueve ojos enlazados | 繋ぎ九つ目 (つなぎここのつめ) | Linked nine eyes |
+| `tsunagi-jusanme` name | Trece ojos enlazados | 繋ぎ十三目 (つなぎじゅうさんめ) | Linked thirteen eyes |
 | `juroku-me` name | Dieciséis ojos | 十六目 (じゅうろくめ) | Sixteen eyes |
 | `maru-ni-sumitate-yotsume` name | Cuatro ojos sobre sus esquinas en un círculo | 丸に隅立て四つ目 (まるにすみたてよつめ) | Four eyes on their corners in a circle |
 | `maru-ni-mitsume` name | Tres ojos en un círculo | 丸に三つ目 (まるにみつめ) | Three eyes in a circle |

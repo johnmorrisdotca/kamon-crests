@@ -30,12 +30,21 @@ const ring = (origin: V, outer: number, inner: number, count: number, turn: numb
   return carve([disc(origin, outer)], [disc(origin, inner), ...gaps]);
 };
 
-/** Six joins in the tyre and six staggered inside it, with spokes splayed toward the felloes. */
+/**
+ * Six joins in the tyre and six staggered inside it, with spokes splayed toward the felloes. The joint between the two is
+ * stepped: six felloe blocks, and between each pair a tongue of the tyre that reaches down to the felloes' inner circle.
+ */
 export const mutsuWariGenjiGurumaBuild = (c: Builder): void => {
-  for (const reach of [96, 79, 60, 12]) c.guideCircle(C0, reach);
-  c.guideSpokes(12, 0, 96);
-  c.fill("wheel", toPath(ring(centre, 96, 80, 6, 0, 2.3), placement));
-  c.fill("wheel", toPath(ring(centre, 77, 60, 6, 30, 2.5), placement));
+  const [rim, step, inner, white, gap] = [96, 77, 60, 2.5, 14];
+  for (const reach of [rim, step, inner, 12]) c.guideCircle(C0, reach);
+  c.guideSpokes(12, 0, rim);
+  /** The six openings in the felloes, ruled `width` wide along their radii, the first at 30 degrees. */
+  const openings = (width: number): Region[] =>
+    Array.from({ length: 6 }, (_, i) => thickSeg(polar(centre, inner - 14, 30 + 60 * i), polar(centre, step + 12, 30 + 60 * i), width));
+  const joins = Array.from({ length: 6 }, (_, i) => thickSeg(polar(centre, step, 60 * i), polar(centre, rim + 2, 60 * i), 2.3));
+  const sunk = carve([disc(centre, step + white)], openings(gap - 2 * white));
+  c.fill("wheel", toPath(carve([disc(centre, rim)], [disc(centre, inner), ...sunk, ...joins]), placement), "evenodd");
+  c.fill("wheel", toPath(carve([disc(centre, step)], [disc(centre, inner), ...openings(gap)]), placement), "evenodd");
   c.group(() => {
     for (const spoke of spokes(centre, 6, 0, 15, 57, 2.25, 8)) c.fill("wheel", toPath([spoke], placement));
   });
