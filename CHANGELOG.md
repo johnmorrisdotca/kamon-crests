@@ -54,7 +54,7 @@ Variant tachibana orange, 変わり橘 (`kawari-tachibana`), from the 1891 book:
 
 - **雪持ち根笹 (`yukimochi-ne-zasa`) and 丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`).** Three stalks, as both books draw it, not five. The leaves now spring from under the front one, the snow comes down to them, and even white lines part them. 茎を五本から、二冊の紋帳のとおり三本にしました。葉は手前の一枚の下から出て、雪は葉のところまで下り、同じ幅の白い線で分かれます。
 
-- **三つ柏瓢箪 (`mitsu-gashiwa-hyotan`).** The three stems now join in the middle, as both books draw them. 三つの茎を、二冊の紋帳のとおり中心でつなぎました。
+- **三つ柏瓢箪 (`mitsu-gashiwa-hyotan`).** Redrawn: the necks curve smoothly into three straight stems of one width, which meet in a clean Y. 首をなめらかに曲げ、同じ太さのまっすぐな三本の茎が中心できれいに合わさる形に描き直しました。
 
 - **三つ花輪違い (`mitsu-hana-wachigai`).** The lenses the circles share are now solid like the others, with no white slivers. 円どうしが分け合う形も、ほかと同じように黒くし、細い白の欠けをなくしました。
 

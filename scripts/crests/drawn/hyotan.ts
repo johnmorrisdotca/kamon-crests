@@ -91,15 +91,33 @@ export const hyotanBuild = (c: Builder): void => {
   c.fill("bottle-gourd", toPath([outline], { k: 1 }));
 };
 
-/** A wider arrangement of three inward-pointing bottle gourds whose stems join in the middle, a shallow notch between each pair. */
-export const mitsuChigaiHyotanBuild = (c: Builder): void => {
+/**
+ * Three gourds with their stems joined in a Y, as the cell of 三ッがしはひようたん draws them. One gourd is built upright: a large
+ * bulb, a waist, a small bulb rounded in more tightly below, and a neck that curves into a stem with straight, parallel sides
+ * running to the centre. The same gourd stands at every third of a turn, so the three stems meet in clean corners.
+ */
+export const mitsuGashiwaHyotanBuild = (c: Builder): void => {
   c.precision(3);
+  const stem = 6;
+  const large: Circle = { c: [0, 65], r: 31 };
+  const small: Circle = { c: [0, 26], r: 20 };
+  const under: Circle = { c: [8, 26], r: 12 };
+  const waist = tangentCircle(large, 1, small, 1, 8, [26, 36]);
+  const neckRound = 3;
+  const neck: Circle = { c: [stem + neckRound, under.c[1] - Math.sqrt((under.r + neckRound) ** 2 - (stem + neckRound - under.c[0]) ** 2)], r: neckRound };
+  const top: V = [0, large.c[1] + large.r];
+  const side = [
+    arcTo(large, top, touch(large, waist), false),
+    arcTo(waist, touch(waist, large), touch(waist, small), true),
+    arcTo(small, touch(small, waist), [small.r, small.c[1]], false),
+    arcTo(under, [small.r, small.c[1]], touch(under, neck), false),
+    arcTo(neck, touch(neck, under), [stem, neck.c[1]], true),
+    seg([stem, neck.c[1]], [stem, 0]),
+  ];
+  const outline = [...side, seg([stem, 0], [-stem, 0]), ...reversedRun(side.map(mirrored))];
   c.guideCircle(C0, 96);
   c.guideSpokes(6, 0, 96);
   for (const turn of [0, 120, 240]) {
-    c.fill("bottle-gourd", toPath([radiantGourd(30, 18, 7.8)], { k: 1, turn }));
+    c.fill("bottle-gourd", toPath([outline], { k: 1, turn }));
   }
-  const at = (x: number, y: number, turn: number): V => [x * Math.cos(turn) + y * Math.sin(turn), y * Math.cos(turn) - x * Math.sin(turn)];
-  const corners = [0, 1, 2].flatMap((i) => [at(-6.5, 14, (i * 2 * Math.PI) / 3), at(6.5, 14, (i * 2 * Math.PI) / 3), at(0, 9, ((i * 2 + 1) * Math.PI) / 3)]);
-  c.fill("bottle-gourd", toPath([corners.map((from, i) => seg(from, corners[(i + 1) % corners.length] as V))], { k: 1 }));
 };
