@@ -6,9 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.32.0] - 2026-12-28
+
 ### Added
 
-- **繋ぎ十三目 (`tsunagi-jusanme`).** Thirteen eyed squares in five rows share their sides. The book labels the cell つなぎ九ッ目 (linked nine eyes) but draws thirteen. Measured from frame 24 of the 1891 crest book. 目のある正方形十三個を五段に並べ、辺どうしをつないだ紋です。紋帳の図の名は「つなぎ九ッ目」ですが、描かれているのは十三です。1891年の紋帳の24コマの図から寸法を取りました。
+- **繋ぎ十三目 (`tsunagi-jusanme`).** Thirteen eyed squares in five rows share their sides. The book labels the cell つなき九ッ目 (linked nine eyes) but draws thirteen. Measured from frame 24 of the 1891 crest book. 目のある正方形十三個を五段に並べ、辺どうしをつないだ紋です。紋帳の図の名は「つなき九ッ目」ですが、描かれているのは十三個です。1891年の紋帳の24コマの図から寸法を取りました。
 
 - **三つ竜胆茶の実 (`mitsu-rindo-cha-no-mi`).** Three tea fruits set like gentian, with one broad leaf between each pair, from frame 14 of the 1891 crest book. 茶の実三つの間に大きめの葉を一枚ずつ添えた紋です。1891年の紋帳の14コマの図から描きました。
 
@@ -42,11 +44,11 @@ All notable changes to this project are written here. The format follows
 
 - **中輪 (`chuwa`).** Its source is now its own cell, frame 17 of the 1891 crest book, and it is no longer marked a variant; the drawing is unchanged. 出典を1891年の紋帳の17コマにある図にし、「紋帳にない紋」の印を外しました。形は変わりません。
 
-- **右一つ巴 (`migi-hitotsu-tomoe`).** Redrawn from its own cell, frame 11 of the 1891 crest book. Its comma stands turned, with the tail running under the head, so it is no longer the left one mirrored and no longer a variant. 1891年の紋帳の11コマの図から描き直しました。尾が頭の下を回る向きに描かれているので、左一つ巴の裏返しではなくなり、派生の扱いもやめました。
+- **右一つ巴 (`migi-hitotsu-tomoe`).** Redrawn from its own cell, frame 11 of the 1891 crest book. Its comma stands turned, with the tail running under the head, so it is no longer the left one mirrored and no longer a variant. 1891年の紋帳の11コマの図から描き直しました。紋帳の巴は向きが違い、尾が頭の下を回ります。左一つ巴を裏返した形ではなくなったので、「紋帳にない紋」の印も外しました。
 
-- **桔梗 and 丸に桔梗 (`kikyo`, `maru-ni-kikyo`).** Redrawn from their own cells, frame 40 of the 1891 crest book: each petal now runs out to a drawn-out tip and the stamens are longer. They are no longer variants. 1891年の紋帳の40コマの図から描き直し、花びらの先を細く引き、しべを長くしました。派生の扱いもやめました。
+- **桔梗 and 丸に桔梗 (`kikyo`, `maru-ni-kikyo`).** Redrawn from their own cells, frame 40 of the 1891 crest book: each petal now runs out to a drawn-out tip and the stamens are longer. They are no longer variants. 1891年の紋帳の40コマの図から描き直し、花びらの先を細くとがらせ、しべを長くしました。「紋帳にない紋」の印も外しました。
 
-- **丸に違い扇 and 丸に五本骨扇 (`maru-ni-chigai-ogi`, `maru-ni-gohonbone-ogi`).** Both have a cell of their own, frame 37 of the 1891 crest book, so they are no longer variants. The drawings are unchanged. どちらも1891年の紋帳の37コマに図があるので、派生の扱いをやめました。絵は変わりません。
+- **丸に違い扇 and 丸に五本骨扇 (`maru-ni-chigai-ogi`, `maru-ni-gohonbone-ogi`).** Both have a cell of their own, frame 37 of the 1891 crest book, so they are no longer variants. The drawings are unchanged. どちらも1891年の紋帳の37コマに図があるので、「紋帳にない紋」の印を外しました。絵は変わりません。
 
 ### Fixed
 
@@ -74,7 +76,7 @@ All notable changes to this project are written here. The format follows
 
 - **中陰桐 and 丸に中陰桐 (`chukage-kiri`, `maru-ni-chukage-kiri`).** The openings in the leaves are scalloped, as their cells draw them. 紋帳の図のとおり、葉の抜いたところの縁も丸く刻みました。
 
-- **抱き沢瀉 and 丸に抱き沢瀉 (`daki-omodaka`, `maru-ni-daki-omodaka`).** The two large blossoms are now the one broad flower both books print across the stem. The ringed form has its own cell, frame 15 of the 1891 crest book, and is no longer marked a variant. 紋帳の図のとおり、茎の下のほうの二つの花を、茎にかぶさる横長の花一つに描き直しました。丸に抱き沢瀉は、1891年の紋帳の15コマに図があるため、バリエーションの扱いをやめました。
+- **抱き沢瀉 and 丸に抱き沢瀉 (`daki-omodaka`, `maru-ni-daki-omodaka`).** The two large blossoms are now the one broad flower both books print across the stem. The ringed form has its own cell, frame 15 of the 1891 crest book, and is no longer marked a variant. 紋帳の図のとおり、茎の下のほうの二つの花を、茎にかぶさる横長の花一つに描き直しました。丸に抱き沢瀉は、1891年の紋帳の15コマに図があるため、「紋帳にない紋」の印を外しました。
 
 - **龍の爪 (`ryu-no-tsume`).** The three claws curl the one way, as both books draw them. 紋帳の図のとおり、三つの爪を同じ向きに曲げました。
 
@@ -3028,7 +3030,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.31.1...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.32.0...HEAD
+[1.32.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.31.1...v1.32.0
 [1.31.1]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.31.0...v1.31.1
 [1.31.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.30.0...v1.31.0
 [1.30.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.29.0...v1.30.0
