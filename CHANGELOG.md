@@ -42,6 +42,12 @@ All notable changes to this project are written here. The format follows
 
 - **中輪 (`chuwa`).** Its source is now its own cell, frame 17 of the 1891 crest book, and it is no longer marked a variant; the drawing is unchanged. 出典を1891年の紋帳の17コマにある図にし、「紋帳にない紋」の印を外しました。形は変わりません。
 
+- **右一つ巴 (`migi-hitotsu-tomoe`).** Redrawn from its own cell, frame 11 of the 1891 crest book. Its comma stands turned, with the tail running under the head, so it is no longer the left one mirrored and no longer a variant. 1891年の紋帳の11コマの図から描き直しました。尾が頭の下を回る向きに描かれているので、左一つ巴の裏返しではなくなり、派生の扱いもやめました。
+
+- **桔梗 and 丸に桔梗 (`kikyo`, `maru-ni-kikyo`).** Redrawn from their own cells, frame 40 of the 1891 crest book: each petal now runs out to a drawn-out tip and the stamens are longer. They are no longer variants. 1891年の紋帳の40コマの図から描き直し、花びらの先を細く引き、しべを長くしました。派生の扱いもやめました。
+
+- **丸に違い扇 and 丸に五本骨扇 (`maru-ni-chigai-ogi`, `maru-ni-gohonbone-ogi`).** Both have a cell of their own, frame 37 of the 1891 crest book, so they are no longer variants. The drawings are unchanged. どちらも1891年の紋帳の37コマに図があるので、派生の扱いをやめました。絵は変わりません。
+
 ### Fixed
 
 - **角切り千切 (`kakugiri-chigiri`).** A short bar now joins each lower ring to the upper one, as both books draw it. 下の輪を、二冊の紋帳のとおり短い棒で上の輪につなぎました。
@@ -77,12 +83,6 @@ All notable changes to this project are written here. The format follows
 - **光琳蔦 (`korin-tsuta`).** The five lobes are open, as both books draw them, where ours were solid. 紋帳の図のとおり、五つの葉先の中を白く抜きました。
 
 - **六つ割り源氏車 (`mutsu-wari-genji-guruma`).** The joint between the tyre and the felloes is stepped, as both books draw it. 紋帳の図のとおり、外輪と輪木の継ぎ目を段にしました。
-
-- **右一つ巴 (`migi-hitotsu-tomoe`).** Redrawn from its own cell, frame 11 of the 1891 crest book. Its comma stands turned, with the tail running under the head, so it is no longer the left one mirrored and no longer a variant. 1891年の紋帳の11コマの図から描き直しました。尾が頭の下を回る向きに描かれているので、左一つ巴の裏返しではなくなり、派生の扱いもやめました。
-
-- **桔梗 and 丸に桔梗 (`kikyo`, `maru-ni-kikyo`).** Redrawn from their own cells, frame 40 of the 1891 crest book: each petal now runs out to a drawn-out tip and the stamens are longer. They are no longer variants. 1891年の紋帳の40コマの図から描き直し、花びらの先を細く引き、しべを長くしました。派生の扱いもやめました。
-
-- **丸に違い扇 and 丸に五本骨扇 (`maru-ni-chigai-ogi`, `maru-ni-gohonbone-ogi`).** Both have a cell of their own, frame 37 of the 1891 crest book, so they are no longer variants. The drawings are unchanged. どちらも1891年の紋帳の37コマに図があるので、派生の扱いをやめました。絵は変わりません。
 
 - **一つ羽根 (`hitotsu-hane`).** Four vanes, two over and two hanging, as both books draw it, not three, and each has its quill left white. 二冊の紋帳のとおり羽を三枚から四枚にし、どの羽にも羽軸を白く残しました。
 
