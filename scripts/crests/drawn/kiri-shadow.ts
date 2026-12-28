@@ -35,6 +35,15 @@ const lowerWing = (shoulder: number) => paired([
   arc([14, -64], [0, -71], 15, [0, -56]),
 ]);
 
+// The ringed cell opens the lower leaf right up to the joint and wider than the plain crest's.
+const openLowerWing = paired([
+  arc([0, -9], [8, -10], 20, [0, -28]),
+  arc([8, -10], [26, -38], 60, [-33, -51]),
+  arc([26, -38], [30, -52], 22, [9, -49]),
+  arc([30, -52], [20, -65], 18, [13, -48]),
+  arc([20, -65], [0, -71], 27, [4, -44]),
+]);
+
 const sideWing = (root: V): Region => [
   arc(root, [42, 9], 45, [39, -36]),
   arc([42, 9], [67, 9], 44, [52, -30]),
@@ -74,17 +83,17 @@ function shadowKiri(c: Builder, ringed: boolean): void {
     c.zoom((room - RING_GAP) / R);
   }
   c.guideCircle(C0, R);
-  softSpike(c, { k: 0.95, at: [0, -7] }, [49, 71]);
-  for (const x of [-61, 61]) softSpike(c, { k: 0.61, at: [x, 9] }, [50]);
-  const upper = sideWing(ringed ? [18, 0] : [12, -2]);
+  softSpike(c, ringed ? { k: 1.12, at: [0, -6] } : { k: 0.95, at: [0, -7] }, [49, 71]);
+  for (const x of [-61, 61]) softSpike(c, { k: ringed ? 0.68 : 0.61, at: [x, 9] }, [50]);
+  const upper = sideWing(ringed ? [10, -1] : [12, -2]);
   const centre = disc([0, 0], 12.2);
-  const cuts = [upper, upper.map(mirrored), lowerWing(ringed ? -27 : -14), centre];
-  if (ringed) {
-    const loop = ribbon([13, -4.4], [33, -11.7], 34, [16, -35], 3.4);
-    cuts.push(loop, loop.map(mirrored), thickSeg([0, -12], [0, -22], 3.3));
-  }
+  const cuts = [upper, upper.map(mirrored), ringed ? openLowerWing : lowerWing(-14), centre];
   c.fill("paulownia", toPath(carve([wings], cuts), { k: 1 }), "evenodd");
   c.fill("paulownia", toPath([disc([0, 0], 10.1)], { k: 1 }));
+  if (!ringed) return;
+  // A centre vein stands in each leaf's opening, parted from the joint by the joint's own white.
+  const veins: [V, V][] = [[[0, -12.2], [0, -36]], [[-11.9, -2.7], [-42, -9.6]], [[11.9, -2.7], [42, -9.6]]];
+  for (const [from, to] of veins) c.fill("paulownia", toPath(carve([thickSeg(from, to, 7.6), disc(to, 3.8)], []), { k: 1 }));
 }
 
 export function chukageKiriBuild(c: Builder): void {

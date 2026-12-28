@@ -186,8 +186,8 @@ export const maruNiChukageKiri = defineCrest({
   motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
   families: [],
   aliases: ["丸ニ中かげきり"],
-  construction: { en: "Three hollow scalloped leaves spread around a small joint. Short channels sit beside the joint and three flower spikes rise above it. A round frame encloses the plant.", ja: "白く抜いた葉を三枚、小さな節のまわりに広げます。節のわきに短いすき間を置き、その上に花穂を三本立てます。全体を丸い輪に収めます。" },
-  measured: "This cell adds three short white openings near the joint, compared with the plain shadow crest. The medium ring and the reach of the leaves follow the named form.",
+  construction: { en: "Three hollow scalloped leaves spread around a small joint. Each opening reaches the joint and holds one centre vein. Three flower spikes rise above. A round frame encloses the plant.", ja: "白く抜いた葉を三枚、小さな節のまわりに広げます。抜いたところは節までのばし、それぞれに葉脈を一本ずつ置きます。上には花穂を三本立てます。全体を丸い輪に収めます。" },
+  measured: "Read from its own cell, and the 1891 book's cell draws the same: each of the three openings runs up to the joint and holds one centre vein with a round end, out to about 0.4 of the ring's inner circle; the centre flower spike reaches 0.75 of the outer radius. The medium ring and the reach of the leaves follow the named form.",
   source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "right page, third row, first column from the right: 丸ニ中かげきり", ja: "右頁、三段目、右から一列目「丸ニ中かげきり」" }, read: "2026-11-26", measured: true },
   build(c) {
     maruNiChukageKiriBuild(c);

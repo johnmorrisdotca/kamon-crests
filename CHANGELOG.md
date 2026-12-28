@@ -36,6 +36,8 @@ All notable changes to this project are written here. The format follows
 
 - **三つ割り梔子 (`mitsuwari-kuchinashi`).** The three diamonds now run out to the rim, as both books draw them, and the rim cuts take the book's size. 三つの菱を二冊の紋帳のとおり縁まで届かせ、縁の抜きも紋帳の大きさにしました。
 
+- **丸に中陰桐 (`maru-ni-chukage-kiri`).** Each of the three leaf openings now has its centre vein, as both books draw it, and the flower spikes stand taller. 三枚の葉の抜きに、二冊の紋帳のとおり葉脈を一本ずつ入れ、花穂を高くしました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。
