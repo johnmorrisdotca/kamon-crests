@@ -36,8 +36,8 @@ export const korinKiri = defineCrest({
   motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
   families: [],
   aliases: ["こうりんきり"],
-  construction: { en: "Three smooth wings curve around a small round joint, with a white opening inside each. Above them stand three branches with five round buds in the middle and three on each side.", ja: "小さな丸い節を中心に、なめらかな葉を三枚広げ、一枚ずつ内側を白く抜きます。その上に花穂を三本立て、中央に五つ、左右に三つずつ丸いつぼみをつけます。" },
-  measured: "The print has three rounded hollow leaves, a round joint and simple circular buds. The middle stem has five buds and both side stems have three, before they reach the shoulders.",
+  construction: { en: "Three smooth wings curve around a small round joint, with a white opening inside each. A long vein runs from the joint into each side opening and a short one into the lower one. Above them stand three branches with five round buds in the middle and three on each side.", ja: "小さな丸い節を中心に、なめらかな葉を三枚広げ、一枚ずつ内側を白く抜きます。節からは、左右の抜きへ長い葉脈を、下の抜きへ短い葉脈を伸ばします。その上に花穂を三本立て、中央に五つ、左右に三つずつ丸いつぼみをつけます。" },
+  measured: "The print has three rounded hollow leaves, a round joint and simple circular buds. The middle stem has five buds and both side stems have three, before they reach the shoulders. Frame 38 also draws the three veins, closed shapes from the joint, which are inked.",
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, fourth row, second column from the right: こうりんきり", ja: "左頁、四段目、右から二列目「こうりんきり」" }, read: "2026-11-26", measured: true },
   build(c) {
     korinKiriBuild(c);

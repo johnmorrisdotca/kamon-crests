@@ -62,6 +62,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に一つ杏葉 (`maru-ni-hitotsu-gyoyo`).** Redrawn from its cell, frame 41 of the 1892 crest book: the curl now stands on its stalk, and even white lines part the leaf as the book draws it. 1892年の紋帳の41コマの図から描き直しました。巻きを茎につなぎ、部分と部分の間を同じ幅の白い線で分けました。
 
+- **光琳桐 (`korin-kiri`).** The three veins the book draws from the joint are added, and the white slits inside the top buds are gone. 紋帳にある節から伸びる三本の葉脈を入れ、いちばん上のつぼみの中にあった白い筋をなくしました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。
