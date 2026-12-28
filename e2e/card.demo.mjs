@@ -1,7 +1,7 @@
 // The crest window's layout: no control over another at a desk or on a phone, the widths key clear of the controls, and the window's reading order on a phone.
 import { expect, test } from "@playwright/test";
 
-import { settleCard } from "./card-ready.mjs";
+import { settleCard, showTab } from "./card-ready.mjs";
 
 const SIZES = [
   ["desk", { width: 1280, height: 900 }],
@@ -22,13 +22,13 @@ for (const [name, viewport] of SIZES) {
     await page.goto("/?open=maru-ni-mitsuba-aoi");
     await settleCard(page);
     expect(await overlaps(page), "About").toEqual([]);
-    await page.getByRole("tab", { name: "Draw" }).click();
+    await showTab(page, "Draw");
     await page.getByTestId("options").click();
     await page.getByTestId("card-parts").click();
     await page.getByTestId("parts-row").getByRole("button").first().click();
     expect(await overlaps(page), "Draw").toEqual([]);
     for (const tab of ["Variants", "Similar crests", "Use"]) {
-      await page.getByRole("tab", { name: new RegExp(`^${tab}`) }).click();
+      await showTab(page, new RegExp(`^${tab}`));
       expect(await overlaps(page), tab).toEqual([]);
     }
     // The size of the PNG stands apart from its button, and the row stays inside the card.

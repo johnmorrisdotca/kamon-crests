@@ -13,18 +13,21 @@
   <body>
     <main class="demo-main">
       <!--site:header-->
-      <!--frame:header-->
-      <div class="fam-tabs demo-tabs" id="tabs" role="tablist" data-testid="tabs">
-        <button type="button" role="tab" id="tab-catalogue" aria-controls="catalogue-panel" data-tab="catalogue" data-say="tab_catalogue"></button>
-        <button type="button" role="tab" id="tab-samurai" aria-controls="samurai-panel" data-tab="samurai" data-say="pageSamurai"></button>
-        <button type="button" role="tab" id="tab-latest" aria-controls="latest-panel" data-tab="latest" data-say="tab_latest"></button>
-        <button type="button" role="tab" id="tab-book" aria-controls="book-panel" data-tab="book" data-say="pageBook"></button>
-        <button type="button" role="tab" id="tab-complexity" aria-controls="catalogue-panel" data-tab="complexity" data-say="tab_complexity"></button>
-        <button type="button" role="tab" id="tab-parts" aria-controls="parts-panel" data-tab="parts" data-say="tab_parts"></button>
-        <button type="button" role="tab" id="tab-shortlist" aria-controls="shortlist-panel" data-tab="shortlist" data-say="tab_shortlist"></button>
+      <!--family:tabs-->
+      <!--tab:browse-->
+      <div class="browse-views" id="browse-views" role="group" data-say-label="browse_views">
+        <button type="button" class="fam-chip" id="view-catalogue" data-view="catalogue" data-say="tab_catalogue" aria-controls="catalogue-panel" aria-pressed="true"></button>
+        <button type="button" class="fam-chip" id="view-latest" data-view="latest" data-say="tab_latest" aria-controls="latest-panel" aria-pressed="false"></button>
+        <button type="button" class="fam-chip" id="view-complexity" data-view="complexity" data-say="tab_complexity" aria-controls="catalogue-panel" aria-pressed="false"></button>
+        <button type="button" class="fam-chip" id="view-parts" data-view="parts" data-say="tab_parts" aria-controls="parts-panel" aria-pressed="false"></button>
+        <button type="button" class="fam-chip" id="view-shortlist" data-view="shortlist" data-say="tab_shortlist" aria-controls="shortlist-panel" aria-pressed="false"></button>
       </div>
       <!--site:panels-->
-      <!--site:unreviewed-->
+      <!--tab:samurai-->
+      <!--site:samurai-->
+      <!--tab:book-->
+      <!--site:book-->
+      <!--tab:use-->
       <section class="more" aria-labelledby="more-title">
         <h2 id="more-title" data-say="moreTitle"></h2>
         <p data-say="moreText"></p>
@@ -32,7 +35,8 @@
           <!--site:uses-->
         </ul>
       </section>
-      <!--frame:credits-->
+      <!--/family:tabs-->
+      <!--site:unreviewed-->
       <!--site:footer-->
     </main>
     <kazoku-detail-view id="detail" class="detail" data-testid="detail" has-prev has-next>

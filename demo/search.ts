@@ -130,7 +130,7 @@ const example = (text: string) => {
 };
 
 const groupButton = (group: string, label: string, count?: number) => {
-  const node = make("button", { type: "button" }, make("span", { textContent: label }));
+  const node = make("button", { type: "button", className: "fam-chip" }, make("span", { textContent: label }));
   if (count !== undefined) node.append(make("span", { className: "n", textContent: count.toLocaleString(language.lang) }));
   node.dataset.group = group;
   node.setAttribute("aria-pressed", String(state.group === group));

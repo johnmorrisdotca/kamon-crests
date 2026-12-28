@@ -41,7 +41,7 @@ for (const lang of ["en", "ja"]) {
       await expect(add).toHaveText(words.shortlist_remove_this);
       await closeButton(page).click();
     }
-    await page.getByRole("tab", { name: words.tab_shortlist }).click();
+    await page.locator("#view-shortlist").and(page.getByRole("button", { name: words.tab_shortlist, exact: true })).click();
     const cards = page.locator(".shortlist-card");
     await expect(cards).toHaveCount(3);
     await expect(cards.locator("img[src]")).toHaveCount(3);
@@ -58,7 +58,7 @@ for (const lang of ["en", "ja"]) {
     await page.goto(shareURL);
     await expect(cards).toHaveCount(3);
     await expect(cards.locator("img[src]")).toHaveCount(3);
-    await expect(page.getByRole("tab", { name: words.tab_shortlist })).toHaveAttribute("aria-selected", "true");
+    await expect(page.locator("#view-shortlist").and(page.getByRole("button", { name: words.tab_shortlist, exact: true }))).toHaveAttribute("aria-pressed", "true");
     const remove = cards.first().locator("button").last();
     await remove.focus();
     await page.keyboard.press("Enter");

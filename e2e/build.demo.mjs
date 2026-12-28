@@ -8,6 +8,7 @@ import { expect, test } from "@playwright/test";
 import { WORDS } from "../scripts/demo-words.ts";
 import { FAMILY_WORDS } from "@johnmorrisdotca/kazoku-ui/family-template";
 import { settleCard } from "./card-ready.mjs";
+import { headerLink } from "./header.mjs";
 
 const open = async (page, query = "") => {
   await page.goto(`/build/${query}`);
@@ -210,8 +211,8 @@ test("has the crest, its name and its choices on one screen, and nothing spills 
   for (const name of ["frame", "motif", "count", "arrangement", "turn"]) {
     await tab(page, name).click();
     await page.locator(".fam-panel").evaluate((node) => window.scrollTo(0, node.getBoundingClientRect().top + window.scrollY - 8));
-    const box = async (selector) => page.locator(selector).first().boundingBox();
-    const [pic, tabs, chips, height] = [await box("#bld-pic"), await box("#bld-tabs, .bld-tabs"), await box("#bld-chips"), page.viewportSize().height];
+    const box = async (selector) => page.locator(selector).boundingBox();
+    const [pic, tabs, chips, height] = [await box("#bld-pic"), await box('[data-testid="bld-tabs"]'), await box("#bld-chips"), page.viewportSize().height];
     expect(pic.y).toBeGreaterThanOrEqual(0);
     expect(tabs.y + tabs.height).toBeLessThanOrEqual(height);
     expect(chips.y + Math.min(chips.height, 120)).toBeLessThanOrEqual(height);
@@ -222,8 +223,9 @@ test("has the crest, its name and its choices on one screen, and nothing spills 
 
 test("follows the page's language, and its header links to it from the catalogue", async ({ page }) => {
   await page.goto("/");
-  await expect(page.locator('a[href="build/"]')).toBeVisible();
-  await page.locator('a[href="build/"]').click();
+  const build = await headerLink(page, 'a[href="build/"]');
+  await expect(build).toBeVisible();
+  await build.click();
   await expect(page).toHaveURL(/\/build\/$/);
   await open(page, "?lang=ja");
   await expect(page.locator("#bld-title")).toHaveText(WORDS.ja.bld_title);

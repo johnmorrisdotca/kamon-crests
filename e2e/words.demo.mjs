@@ -29,10 +29,17 @@ for (const lang of ["en", "ja"]) {
     await page.goto(`/?lang=${lang}`);
     await expect(page.locator('main[data-ready="true"]')).toBeAttached();
     await expect(page.locator("header [data-help-switch]")).toHaveText(FAMILY_WORDS[lang].help);
-    await expect(page.locator('footer [data-say="family_board"]')).toHaveText(FAMILY_WORDS[lang].family_board);
+    await expect(page.locator('footer [data-say="foot"]')).toHaveText(WORDS[lang].foot);
+    await expect(page.locator("footer .fam-notes section:last-child p")).toHaveText(WORDS[lang].credits);
+    await expect(page.locator("header .slogan")).not.toHaveText("");
+    await expect(page.locator('header [data-say="pitch"]')).toHaveText(WORDS[lang].pitch);
     const texts = await said(page);
-    for (const tab of ["samurai", "latest", "book", "complexity", "parts", "catalogue"]) {
-      await page.locator(`[data-tab="${tab}"]`).click();
+    for (const tab of ["samurai", "book", "more", "use", "browse"]) {
+      await page.locator(`#tab-${tab}`).click();
+      texts.push(...(await said(page)));
+    }
+    for (const view of ["latest", "complexity", "parts", "shortlist", "catalogue"]) {
+      await page.locator(`#view-${view}`).click();
       texts.push(...(await said(page)));
     }
     await page.getByTestId("tile-maru-ni-juji").click();

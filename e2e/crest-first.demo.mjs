@@ -41,7 +41,7 @@ for (const [name, viewport] of SIZES) {
       expect(bigger.others).toEqual([]);
       // By it: the name, the player with its speed, and the tabs, all on the first screen.
       for (const testId of ["detail-title", "player", "speed", "caption"]) await expect(page.getByTestId(testId), testId).toBeInViewport({ ratio: 1 });
-      await expect(page.getByRole("tab", { name: "About" })).toBeInViewport({ ratio: 1 });
+      await expect(page.getByTestId("detail").getByRole("tab", { name: "About" })).toBeInViewport({ ratio: 1 });
       await expect(page.getByTestId("detail").getByRole("button", { name: "Close" })).toBeInViewport({ ratio: 1 });
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(viewport.width);
     });
@@ -93,15 +93,15 @@ test("keeps the rest in tabs: About, Draw, Variants, Similar crests and Use, eac
   await expect(page.getByTestId("detail-book")).toBeVisible();
   await expect(page.getByTestId("construction-note")).toBeVisible();
   await expect(page.getByRole("button", { name: "Add to shortlist" })).toBeVisible();
-  await page.getByRole("tab", { name: "Draw" }).click();
+  await page.getByTestId("detail").getByRole("tab", { name: "Draw" }).click();
   await expect(page.getByTestId("options")).toBeVisible();
   await expect(page.getByTestId("card-parts")).toBeVisible();
   await expect(page.getByTestId("stats").locator(".fact")).toHaveCount(8);
-  await page.getByRole("tab", { name: /^Variants/ }).click();
+  await page.getByTestId("detail").getByRole("tab", { name: /^Variants/ }).click();
   await expect(page.getByTestId("variants").getByRole("button")).toHaveCount(variantCount);
-  await page.getByRole("tab", { name: "Similar crests" }).click();
+  await page.getByTestId("detail").getByRole("tab", { name: "Similar crests" }).click();
   await expect(page.getByTestId("similar-list").getByRole("link")).toHaveCount(12);
-  await page.getByRole("tab", { name: "Use" }).click();
+  await page.getByTestId("detail").getByRole("tab", { name: "Use", exact: true }).click();
   await expect(page.getByTestId("embed")).toBeVisible();
   await expect(page.getByTestId("download-svg")).toBeVisible();
   // A crest with no variants has no Variants tab.

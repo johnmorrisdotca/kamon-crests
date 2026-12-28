@@ -81,7 +81,7 @@ const sayAll = () => {
 };
 
 const chip = (label: string | null, pressed: boolean, onClick: () => void, { dataset = {}, ...extra }: { dataset?: Record<string, string>; disabled?: boolean } = {}) => {
-  const node = make("button", { type: "button", textContent: label, ...extra });
+  const node = make("button", { type: "button", className: "fam-chip", textContent: label, ...extra });
   Object.assign(node.dataset, dataset);
   node.setAttribute("aria-pressed", String(pressed));
   node.addEventListener("click", onClick);
@@ -143,7 +143,7 @@ const renderControls = () => {
 const motifChip = (one: MotifTerm) => {
   const picture = make("kamon-crest");
   for (const [name, value] of [["crest", UNITS.get(one.id)!.id], ["size", "44"], ["loading", "eager"], ["label", termName(one)]]) picture.setAttribute(name, value);
-  const node = make("button", { type: "button", className: "bld-motif-chip" }, make("span", { className: "pic" }, picture), make("span", { className: "name", textContent: termName(one) }));
+  const node = make("button", { type: "button", className: "fam-chip bld-motif-chip" }, make("span", { className: "pic" }, picture), make("span", { className: "name", textContent: termName(one) }));
   node.dataset.value = one.id;
   node.setAttribute("aria-pressed", String(state.motif === one.id));
   node.addEventListener("click", () => change({ motif: one.id }));

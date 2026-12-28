@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 
 import { expect, test } from "@playwright/test";
 import { pageProblems } from "@johnmorrisdotca/kazoku-ui/page-frame";
+import { expectFamilyFrame } from "./page-frame.mjs";
 
 test("the embed page draws the crest its address names, and fetches no other crest", async ({ page }) => {
   const crests = [];
@@ -27,7 +28,7 @@ test("the embed page says, in its language, that there is no such crest", async 
 
 test("a crest's Use tab writes the code for each way a page is made, from the choices", async ({ page }) => {
   await page.goto("?open=mitsuba-aoi");
-  await page.getByRole("tab", { name: "Use" }).click();
+  await page.getByTestId("detail").getByRole("tab", { name: "Use" }).click();
   const panel = page.getByTestId("embed");
   const code = panel.locator("[part=code]");
   await expect(code).toContainText('<kamon-crest crest="mitsuba-aoi" animate size="320">');
@@ -43,6 +44,6 @@ test("a crest's Use tab writes the code for each way a page is made, from the ch
 });
 
 test("the built front page and embed page have the page frame", () => {
-  expect(pageProblems(readFileSync("site/index.html", "utf8"))).toEqual([]);
+  expectFamilyFrame("index.html");
   expect(pageProblems(readFileSync("site/embed.html", "utf8"), { embed: true })).toEqual([]);
 });

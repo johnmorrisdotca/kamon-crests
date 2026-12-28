@@ -4,14 +4,14 @@ import { closeButton, settleCard } from "./card-ready.mjs";
 
 test("opens Latest with the keyboard and keeps the chosen release in the URL", async ({ page }) => {
   await page.goto("/");
-  const catalogue = page.getByRole("tab", { name: "Catalogue" });
-  const tab = page.getByRole("tab", { name: "Latest" });
+  const catalogue = page.locator("#view-catalogue").and(page.getByRole("button", { name: "Catalogue", exact: true }));
+  const tab = page.locator("#view-latest").and(page.getByRole("button", { name: "Latest", exact: true }));
   await catalogue.focus();
-  const steps = await catalogue.locator("xpath=..").getByRole("tab").evaluateAll((tabs) => tabs.findIndex((one) => one.textContent.trim() === "Latest"));
+  const steps = await catalogue.locator("xpath=..").getByRole("button").evaluateAll((tabs) => tabs.findIndex((one) => one.textContent.trim() === "Latest"));
   expect(steps).toBeGreaterThan(0);
   for (let step = 0; step < steps; step += 1) await page.keyboard.press("ArrowRight");
   await expect(tab).toBeFocused();
-  await expect(tab).toHaveAttribute("aria-selected", "true");
+  await expect(tab).toHaveAttribute("aria-pressed", "true");
   await expect(page).toHaveURL(/tab=latest/);
   await expect(page.getByTestId("catalogue-panel")).toBeHidden();
 
@@ -28,7 +28,7 @@ test("opens Latest with the keyboard and keeps the chosen release in the URL", a
   await expect(page).toHaveURL((url) => url.searchParams.get("release") === listed[1]);
   await expect(releases.getByRole("heading")).toBeFocused();
   await page.reload();
-  await expect(tab).toHaveAttribute("aria-selected", "true");
+  await expect(tab).toHaveAttribute("aria-pressed", "true");
   await expect(releases).toHaveAttribute("data-version", listed[1]);
 });
 
@@ -53,7 +53,7 @@ test("localizes the release list in Japanese and fits each cloth without horizon
   const panel = page.getByTestId("latest-panel");
   for (const cloth of ["green", "blue", "red", "black", "wood"]) {
     await page.goto(`/?tab=latest&lang=ja&cloth=${cloth}`);
-    await expect(page.getByRole("tab", { name: "最新" })).toHaveAttribute("aria-selected", "true");
+    await expect(page.getByRole("button", { name: "最新" })).toHaveAttribute("aria-pressed", "true");
     const root = page.locator("html");
     await expect(root).toHaveAttribute("data-cloth", cloth);
     expect(await root.evaluate((node) => node.scrollWidth)).toBeLessThanOrEqual(await root.evaluate((node) => node.clientWidth));

@@ -2,6 +2,9 @@
 // without the one-module-per-crest entries, so this puts back the addresses the old one-page reference had.
 import { readFileSync, writeFileSync } from "node:fs";
 
+import { FAMILY_SCRIPT, familyUnreviewed } from "@johnmorrisdotca/kazoku-ui/family-template";
+import { WORDS } from "./demo-words.ts";
+import { partsScript, siteFooter, siteHeader } from "./site-header.mjs";
 import { MANIFEST } from "../dist/manifest.js";
 
 const { exports } = JSON.parse(readFileSync("package.json", "utf8"));
@@ -13,9 +16,33 @@ for (const key of Object.keys(exports)) {
   html = html.replace(new RegExp(`<(section class="api-entry"|article) id="${old.replaceAll("/", "-")}-([^"]*)">`, "g"), (tag, _element, name) => `${tag}<span id="${old}-${name}"></span>`);
 }
 
+const id = "kamon-crests";
+const words = Object.fromEntries(Object.entries(WORDS).map(([lang, table]) => {
+  const frame = Object.fromEntries(Object.entries(table).filter(([key]) => key.startsWith("api_") || key.startsWith("page") || ["pitch", "name", "nameLink", "search", "foot"].includes(key)));
+  frame.api_crests = table.api_crests.replace("{n}", MANIFEST.length.toLocaleString(lang));
+  return [lang, frame];
+}));
 const crests = `<section class="api-entry" id="crests-"><h2><code>@johnmorrisdotca/kamon-crests/crests/&lt;id&gt;</code></h2>
-        <p>One module for each of the ${MANIFEST.length} crests, named by its id: <code>/crests/mitsuba-aoi</code>, <code>/crests/janome</code>. Each exports the crest's SVG string as its default export and as <code>svg</code>. The same SVG is a file at <code>/svg/&lt;id&gt;.svg</code>, and <code>/steps/&lt;id&gt;</code> is the crest's construction, loaded only when it is drawn step by step.</p>
+        <p data-say="api_crests"></p>
+        <p><code>/crests/mitsuba-aoi</code>, <code>/crests/janome</code></p>
       </section>`;
 const first = '<section class="api-entry"';
+const entry = '<section class="api-entry" lang="en"';
 if (!html.includes(first)) throw new Error("api-anchors: site/api.html has no entry to put the crests' own before");
-writeFileSync("site/api.html", html.replace(first, `${crests}\n      ${first}`));
+
+// The one-page reference has its own HTML shell. Use the same frame and language switch as the demo.
+html = html
+  .replace('<div class="docs-page">', `<div class="docs-page">\n      ${siteHeader({ id, page: "api", base: "" })}`)
+  .replace('<a class="docs-skip"', '<a class="docs-skip" data-say="api_skip"')
+  .replace('<a href="docs/index.html">', '<a href="docs/index.html" data-say="api_docs">')
+  .replace('<title>', '<title data-say="api_title">')
+  .replace('<h1>', '<h1 data-say="api_title">')
+  .replace('</h1>\n        <p>', '</h1>\n        <p data-say="api_description">')
+  .replaceAll(first, entry)
+  .replace(entry, `${crests}\n      ${entry}`)
+  .replace('</main>', `</main>\n      ${familyUnreviewed({ id })}\n      ${siteFooter}`)
+  .replace('</body>', `<script>${FAMILY_SCRIPT}</script>
+    ${partsScript("")}
+    <script>familyLanguage({ id: "${id}", words: ${JSON.stringify(words).replaceAll("<", "\\u003c")} });</script>
+  </body>`);
+writeFileSync("site/api.html", html);

@@ -8,6 +8,11 @@
     "en": "Kamon (家紋) is Japanese for a family crest.",
     "ja": "「家紋（かもん）」は、家の紋章を表す日本語です。"
   },
+  "credits": {
+    "en": "Crest drawings made for this package (MIT), from crest books of 1892 and 1891.",
+    "ja": "家紋の図は、1892年と1891年の紋帳をもとに、このパッケージのために描いたものです（MIT）。",
+    "href": "https://github.com/johnmorrisdotca/kamon-crests/blob/main/NOTICE.md"
+  },
   "entries": {
     ".": { "en": "Crest ids and SVG painting", "ja": "家紋のIDとSVGの色付け", "platform": "neutral" },
     "./load": { "en": "Loading a crest by its id", "ja": "IDで家紋を読み込む", "platform": "neutral" },
