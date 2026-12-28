@@ -9,7 +9,7 @@ import { carve, disc, onPage, reversedRun, seg, shortArc, toPath } from "../cons
 import type { Circle, Placing, Piece, Region, V } from "../construct/compass.ts";
 import { hanabishiBuild, shihoHanabishiBuild } from "./drawn/hanabishi.ts";
 import { yukiwaBuild } from "./drawn/yukiwa.ts";
-import { READ, SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, READ, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
 const polygon = (points: V[]): Region => points.map((p, i) => seg(p, points[(i + 1) % points.length]));
@@ -203,11 +203,8 @@ const tateHikiryoBuild = (c: Builder, part: string, offsets: number[], w: number
 
 export const maruNiTateFutatsuHikiryo = defineCrest({
   id: "maru-ni-tate-futatsu-hikiryo",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book's upright bars in a ring are three, 丸ニ立三ッ引 (frame 43, left page, second row, third column), and there are no two upright bars in a ring. It is a plain geometric construction of two upright bars, set in the package's medium ring (rule 6). Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪に入った縦の棒は三本の「丸ニ立三ッ引」（43コマ、左頁、二段目、右から三列目）で、縦の棒二本を輪に入れた図はありません。縦の棒を二本並べた簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
-  },
-  measured: "The Wikimedia Commons picture Maru ni tate futatsu hikiryo, read along the level line through the centre as parts of the ring's diameter: ring 0.084, each bar 0.167 wide with the same of white between, the bars' centres 0.167 either side of the middle.",
+  measured: "Read from its own cell in the scan's pixels: the ring's inner line 124.5 out, the sides of the bars 100 and 36 left of the middle and 31 and 100 right of it. The two bars are drawn alike (rule 16), 66.5 across with 67 of white between them, in the package's medium ring (rule 6). They run into the ring at the top and bottom and stand clear of its sides.",
+  source: { ...MEIJI_MONCHO, frame: 43, place: { en: "right page, second row, second column from the right: 丸ニ立二ッ引", ja: "右頁、二段目、右から二列目「丸ニ立二ッ引」" }, read: "2026-12-28", measured: true },
   name: { en: "Two upright bars in a circle", ja: "丸に竪二つ引両" },
   reading: "まるにたてふたつひきりょう",
   romaji: "maru ni tate futatsu hikiryō",
@@ -216,12 +213,11 @@ export const maruNiTateFutatsuHikiryo = defineCrest({
   families: [],
   aliases: ["tate futatsu hikiryo", "two upright lines", "two vertical bars", "丸に立二つ引両", "丸に縦二つ引両"],
   construction: {
-    en: "Two upright bars across a ring about a tenth of the diameter thick, each bar as wide as the white between them.",
-    ja: "直径の約10分の1の太さの輪に、縦棒を二本渡します。棒の幅は、二本の間の白と同じです。",
+    en: "Two upright bars across a ring about a tenth of the diameter thick, each bar as wide as the white between them. The bars run into the ring at the top and the bottom.",
+    ja: "直径の約10分の1の太さの輪に、縦棒を二本渡します。棒の幅は二本の間の白と同じです。棒は上と下で輪につながります。",
   },
   build(c) {
-    // Measured as numbers from a public picture of the crest (Wikimedia Commons, Maru ni tate futatsu hikiryo): of the ring's radius, bars 0.333 wide, their centres 0.333 either side of the middle.
-    tateHikiryoBuild(c, "line", [-32, 32], 32);
+    tateHikiryoBuild(c, "line", [-42.5, 42.5], 42.3);
   },
 });
 
