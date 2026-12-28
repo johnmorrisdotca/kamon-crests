@@ -84,6 +84,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に違い扇 and 丸に五本骨扇 (`maru-ni-chigai-ogi`, `maru-ni-gohonbone-ogi`).** Both have a cell of their own, frame 37 of the 1891 crest book, so they are no longer variants. The drawings are unchanged. どちらも1891年の紋帳の37コマに図があるので、派生の扱いをやめました。絵は変わりません。
 
+- **一つ羽根 (`hitotsu-hane`).** Four vanes, two over and two hanging, as both books draw it, not three, and each has its quill left white. 二冊の紋帳のとおり羽を三枚から四枚にし、どの羽にも羽軸を白く残しました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。
