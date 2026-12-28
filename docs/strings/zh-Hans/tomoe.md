@@ -16,8 +16,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `migi-futatsu-tomoe` name | 右旋双巴 | 右二つ巴 (みぎふたつどもえ) | Right two-comma tomoe |
 | `hanare-mitsu-domoe` name | 分离的圆形三巴 | 離れ三つ巴 (はなれみつどもえ) | Three separated round tomoe |
 | `hidari-mitsu-tomoe` name | 左旋三巴 | 左三つ巴 (ひだりみつどもえ) | Left three-comma tomoe |
+| `kasane-mitsu-domoe` name | 三重叠巴 | 重ね三つ巴 (かさねみつどもえ) | Three overlapping tomoe |
 | `komochi-mitsu-domoe` name | 子母三巴 | 子持ち三つ巴 (こもちみつどもえ) | Three tomoe with children |
 | `kumi-tomoe` name | 交织的巴 | 組み巴 (くみともえ) | Interlaced tomoe |
+| `tsuru-tomoe` name | 分环内的三巴 | 弦巴 (つるともえ) | Three tomoe in a split ring |
 | `migi-mitsu-tomoe` name | 右旋三巴 | 右三つ巴 (みぎみつどもえ) | Right three-comma tomoe |
 | `maru-ni-hidari-futatsu-tomoe` name | 圆框内的左旋双巴 | 丸に左二つ巴 (まるにひだりふたつどもえ) | Left two-comma tomoe in a circle |
 | `maru-ni-migi-futatsu-tomoe` name | 圆框内的右旋双巴 | 丸に右二つ巴 (まるにみぎふたつどもえ) | Right two-comma tomoe in a circle |

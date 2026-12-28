@@ -28,11 +28,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sangai-matsu` name | Dreistufige Kiefer | 三階松 (さんがいまつ) | Three-tiered pine |
 | `chichirin-matsuba-bishi` name | Raute aus Kiefernnadeln und Zapfen | ちちりん松葉菱 (ちちりんまつばびし) | Pine-cone and pine-needle diamond |
 | `daki-wakamatsu` name | Sich umarmende junge Kiefern | 抱き若松 (だきわかまつ) | Embracing young pines |
+| `itowa-ni-matsu-bishi` name | Kiefernraute im Fadenring | 糸輪に松菱 (いとわにまつびし) | Pine lozenge in a thread ring |
 | `matsuba-bishi` name | Kiefernnadelraute | 松葉菱 (まつばびし) | Pine-needle lozenge |
 | `ori-matsuba-bishi` name | Gefaltete Kiefernnadelraute | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
 | `wari-wakamatsu` name | Geteilte junge Kiefer | 割り若松 (わりわかまつ) | Split young pine |
 | `hosowa-mitsu-matsu` name | Drei Kiefern im dünnen Ring | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |
 | `chuwa-itsutsu-matsu` name | Fünf Kiefern im mittleren Ring | 中輪五つ松 (ちゅうわいつつまつ) | Five pines in a medium ring |
 | `matsuba-cho` name | Schmetterling aus Kiefernnadeln | 松葉蝶 (まつばちょう) | Pine-needle butterfly |
+| `takewa-ni-nikai-matsu` name | Zweistufige Kiefer im Bambusring | 竹輪に二蓋松 (たけわににかいまつ) | Two-tier pine in a bamboo ring |
 | `takewa-ni-sangai-matsu` name | Dreistufige Kiefer im Bambusring | 竹輪に三階松 (たけわにさんがいまつ) | Tiered pine in a bamboo ring |
 | `matsuba-zuru` name | Kranich aus Kiefernnadeln | 松葉鶴 (まつばづる) | Pine-needle crane |

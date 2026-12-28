@@ -22,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `rokkaku-kumai-zasa` name | Neun Zwergbambusblätter im Sechseck | 六角九枚笹 (ろっかくくまいざさ) | Nine bamboo-grass leaves in a hexagon |
 | `uwajima-zasa` name | Uwajima-Zwergbambus | 宇和島笹 (うわじまざさ) | Uwajima bamboo grass |
 | `kamei-zasa` name | Kamei-Zwergbambus | 亀井笹 (かめいざさ) | Kamei bamboo grass |
+| `kamei-zasa-take` name | Kamei-Zwergbambus (Bambushalm) | 亀井笹（竹の幹） (かめいざさ) | Kamei bamboo grass (bamboo cane) |
 | `maru-ni-kiri-take-zasa` name | Geschnittener Bambus und Zwergbambus im Kreis | 丸に切竹笹 (まるにきりたけざさ) | Cut bamboo and bamboo grass in a circle |
 | `uesugi-zasa` name | Uesugi-Zwergbambus | 上杉笹 (うえすぎざさ) | Uesugi bamboo grass |
 | `yonezawa-zasa` name | Yonezawa-Zwergbambus | 米沢笹 (よねざわざさ) | Yonezawa bamboo grass |

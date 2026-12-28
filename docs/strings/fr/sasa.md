@@ -22,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `rokkaku-kumai-zasa` name | Neuf feuilles de bambou nain dans un hexagone | 六角九枚笹 (ろっかくくまいざさ) | Nine bamboo-grass leaves in a hexagon |
 | `uwajima-zasa` name | Bambou nain d’Uwajima | 宇和島笹 (うわじまざさ) | Uwajima bamboo grass |
 | `kamei-zasa` name | Bambou nain des Kamei | 亀井笹 (かめいざさ) | Kamei bamboo grass |
+| `kamei-zasa-take` name | Bambou nain des Kamei (tige de bambou) | 亀井笹（竹の幹） (かめいざさ) | Kamei bamboo grass (bamboo cane) |
 | `maru-ni-kiri-take-zasa` name | Bambou coupé et bambou nain dans un cercle | 丸に切竹笹 (まるにきりたけざさ) | Cut bamboo and bamboo grass in a circle |
 | `uesugi-zasa` name | Bambou nain des Uesugi | 上杉笹 (うえすぎざさ) | Uesugi bamboo grass |
 | `yonezawa-zasa` name | Bambou nain de Yonezawa | 米沢笹 (よねざわざさ) | Yonezawa bamboo grass |

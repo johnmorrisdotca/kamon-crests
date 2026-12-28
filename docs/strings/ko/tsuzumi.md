@@ -11,3 +11,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chigai-kodo` name | 엇갈린 북통 | 違い鼓胴 (ちがいこどう) | Crossed drum bodies |
 | `chigai-tsuzumi` name | 엇갈린 쓰즈미 | 違い鼓 (ちがいつづみ) | Crossed hand drums |
 | `narabi-kodo` name | 나란한 북통 둘 | 並び鼓胴 (ならびこどう) | Two drum bodies side by side |
+| `mitsu-narabi-kodo` name | 나란한 북통 셋 | 三つ並び鼓胴 (みつならびつづみどう) | Three drum bodies side by side |

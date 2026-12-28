@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-inazuma` name | Drei Blitzspiralen | 三つ稲妻 (みついなづま) | Three lightning spirals |
 | `maru-ni-mitsu-inazuma` name | Drei Blitzspiralen im Kreis | 丸に三つ稲妻 (まるにみついなずま) | Three lightning spirals in a circle |
 | `itowa-ni-yotsu-inazumabishi` name | Vier Blitzrauten im Fadenring | 糸輪に四つ稲妻菱 (いとわによついなづまびし) | Four lightning lozenges in a thread ring |
+| `hira-inazuma` name | Blitzspirale | 稲妻 (いなづま) | Lightning spiral |
 | `inazumabishi` name | Blitzraute | 稲妻菱 (いなずまびし) | Lightning lozenge |
 | `maru-ni-inazumabishi` name | Blitzraute im Kreis | 丸に稲妻菱 (まるにいなずまびし) | Lightning lozenge in a circle |
 | `rokkaku-inazuma` name | Sechseckiger Blitz | 六角稲妻 (ろっかくいなずま) | Hexagonal lightning |

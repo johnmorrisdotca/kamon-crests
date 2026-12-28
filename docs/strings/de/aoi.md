@@ -23,6 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanatsuki-futaba-aoi` name | Zwei Stockrosenblätter mit Blüte | 花付き二葉葵 (はなつきふたばあおい) | Two-leaved hollyhock with a flower |
 | `hosowa-ni-hana-tachi-aoi` name | Stehende blühende Stockrose im dünnen Ring | 細輪に花立ち葵 (ほそわにはなたちあおい) | Flowering standing hollyhock in a fine ring |
 | `matsuba-aoi` name | Stockrose mit Kiefernnadeln | 松葉葵 (まつばあおい) | Pine-needle hollyhock |
+| `wari-tachi-aoi` name | Geteilte stehende Stockrose | 割り立ち葵 (わりたちあおい) | Split standing hollyhock |
 | `maru-ni-hidari-hanare-aoi` name | Links abgesetzte Stockrose im Kreis | 丸に左離れ葵 (まるにひだりはなれあおい) | Left-parted hollyhock in a circle |
 | `tachi-aoi` name | Stehende Stockrose | 立ち葵 (たちあおい) | Standing hollyhock |
 | `maru-ni-tachi-aoi` name | Stehende Stockrose im Kreis | 丸に立ち葵 (まるにたちあおい) | Standing hollyhock in a circle |

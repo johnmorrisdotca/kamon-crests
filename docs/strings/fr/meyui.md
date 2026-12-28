@@ -8,10 +8,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `meyui` description | Forme de base de cette famille : Quatre yeux. Motifs : Motif, Forme géométrique. | この系統の基本の紋は「四つ目結」です。題材は模様、図形です。 | The base crest of this family is “Four eyes”. Motifs: Pattern, Geometric shape. |
 | `yotsume-yui` name | Quatre yeux | 四つ目結 (よつめゆい) | Four eyes |
 | `mitsume` name | Trois yeux | 三つ目 (みつめ) | Three eyes |
+| `mitsumori-mitsume` name | Trois yeux empilés | 三つ盛り三つ目 (みつもりみつめ) | Three eyes heaped |
 | `hishi-yotsume` name | Quatre yeux en losange | 菱四つ目 (ひしよつめ) | Lozenge four eyes |
 | `kake-yotsume` name | Quatre yeux emboîtés | 掛け四つ目 (かけよつめ) | Four nested eyes |
 | `kase-yotsume-bishi` name | Quatre yeux en losange à cadre croisé | 桛四つ目菱 (かせよつめびし) | Four lozenge eyes with a crossed frame |
 | `ken-yotsume` name | Quatre yeux à épées | 剣四つ目 (けんよつめ) | Four eyes with swords |
+| `kuruma-yotsume-kuzushi` name | Roue de quatre yeux défaits | 車四つ目崩し (くるまよつめくずし) | Wheel of broken four eyes |
 | `musubi-yotsume` name | Quatre yeux noués | 結び四つ目 (むすびよつめ) | Knotted four eyes |
 | `neji-yotsume` name | Quatre yeux torsadés | 捻じ四つ目 (ねじよつめ) | Twisted four eyes |
 | `tsunagi-yotsume` name | Quatre yeux reliés | 繋ぎ四つ目 (つなぎよつめ) | Linked four eyes |
@@ -24,6 +26,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `juroku-me` name | Seize yeux | 十六目 (じゅうろくめ) | Sixteen eyes |
 | `maru-ni-sumitate-yotsume` name | Quatre yeux sur la pointe dans un cercle | 丸に隅立て四つ目 (まるにすみたてよつめ) | Four eyes on their corners in a circle |
 | `maru-ni-mitsume` name | Trois yeux dans un cercle | 丸に三つ目 (まるにみつめ) | Three eyes in a circle |
+| `hosowa-ni-hishi-yotsume` name | Quatre yeux en losange dans un anneau fin | 細輪に菱四つ目 (ほそわにひしよつめ) | Lozenge four eyes in a thin ring |
 | `hosowa-ni-musubi-yotsume` name | Quatre yeux noués dans un anneau fin | 細輪に結び四つ目 (ほそわにむすびよつめ) | Knotted four eyes in a thin ring |
 | `maru-ni-yotsume` name | Quatre yeux dans un cercle | 丸に四つ目 (まるによつめ) | Four eyes in a circle |
 | `hira-yotsume` name | Quatre yeux à plat | 平四つ目 (ひらよつめ) | Flat four eyes |

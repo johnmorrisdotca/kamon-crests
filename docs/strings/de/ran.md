@@ -11,3 +11,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ran-no-maru` name | Orchideenkreis | 蘭の丸 (らんのまる) | Orchid round |
 | `mitsu-ran` name | Drei Orchideen | 三つ蘭 (みつらん) | Three orchids |
 | `mitsuwari-ran` name | Dreifach geteilte Orchidee | 三つ割り蘭 (みつわりらん) | Three-part orchid |
+| `ran-bishi` name | Orchideenraute | 蘭菱 (らんびし) | Orchid lozenge |

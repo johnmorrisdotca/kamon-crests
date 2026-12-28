@@ -20,6 +20,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ume-bachi` family source | 福田（源氏、系統不明）、横山（菅原氏） — 沼田頼輔『日本紋章学』298コマ | Fukuda (Genji, line not recorded) · Yokoyama (Sugawara clan) — Numata, Japanese Heraldry, frame 298 |
 | `ume-bachi` family source | 西川（藤原氏） — 『日本紋章学』（1926年）298コマ | Nishikawa (Fujiwara) — Japanese Heraldry (1926), frame 298 |
 | `ume-bachi` family source | 福井 — 『日本紋章学』（1926年）298コマ | Fukui — Japanese Heraldry (1926), frame 298 |
+| `chu-kage-hoshi-umebachi` name | 中陰星梅鉢 (ちゅうかげほしうめばち) | Medium-shadow star plum bowl |
+| `chu-kage-hoshi-umebachi` construction | 同じ大きさの輪五つで、小さな輪を一つ囲みます。どの輪も中を白く抜き、隣り合う輪の間に細い白いすき間を残します。 | Five equal rings surround a smaller ring. The middle of each ring is open, and a narrow white gap separates each from its neighbours. |
+| `chu-kage-hoshi-umebachi` source, place | 左頁、二段目、右から四列目「中蔭ほしむめはち」 | left page, second row, fourth column from the right: 中蔭ほしむめはち |
 | `goyo-ume` name | 五用梅 (ごよううめ) | Five-panel plum blossom |
 | `goyo-ume` construction | 丸い花びら五枚が、しべ三十本のある中央を囲みます。花びらの間にできる五つの角に、点を三つずつ置きます。 | Five round petal caps border a central field of thirty stamens. Three dots sit in each of the five corners between the caps. |
 | `goyo-ume` note | 図では花びらの角度が数度ずれています。作図では一枚を72度ずつ回し、三十本のしべを12度ずつにそろえました。 | The print's petal axes are a few degrees uneven. Turn one cap at 72° intervals and space the thirty stamens every 12°. |
@@ -27,6 +30,18 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kage-neji-ume` name | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
 | `kage-neji-ume` construction | 丸い中心のまわりで五枚の花びらを同じ向きに回します。各花びらに二本の円弧と先の曲がった短い雄しべを置きます。 | Five open petals turn in one direction around a round heart. Two arcs and a short hooked stamen mark each petal. |
 | `kage-neji-ume` source, place | 右頁、一段目、右から四列目「かげ捻ぢむめ」 | right page, first row, fourth column from the right: かげ捻ぢむめ |
+| `kamashiki-ume` name | 釜敷梅 (かましきうめ) | Pot-stand plum blossom |
+| `kamashiki-ume` construction | 五つの輪を中央を空けて回しながら並べます。どの輪も一つ前の輪の上を通り、次の輪の後ろに隠れます。 | Five rings turn around an open centre. Each ring passes over the one before it and disappears behind the next. |
+| `kamashiki-ume` source, place | 右頁、二段目、右から二列目「かましき梅」 | right page, second row, second column from the right: かましき梅 |
+| `kamashiki-umebachi` name | 釜敷梅鉢 (かましきうめばち) | Pot-stand plum bowl |
+| `kamashiki-umebachi` construction | 五つの輪を円形に並べ、中央にもう一つの輪を通します。外側の輪は左右の隣の輪と二か所ずつ交わり、一度は上を、一度は下を通ります。中央の輪も外側の五つの輪のそれぞれの上と下を一度ずつ通ります。 | Five rings surround a sixth ring in the middle. Each outer ring passes over each neighbour once and under it once. The middle ring also passes over and under each of the five. |
+| `kamashiki-umebachi` source, place | 左頁、一段目、右から三列目「かましきむめはち」 | left page, first row, third column from the right: かましきむめはち |
+| `kasane-ume` name | 重ね梅 (かさねうめ) | Layered plum |
+| `kasane-ume` construction | 丸い花びら五枚を一点のまわりに回して並べます。それぞれ一つ前の花びらに重なり、中央から縁まで白い曲線が一本ずつ通ります。 | Five round petals turn around a single point. Each overlaps the one before it, leaving a curved white line from the middle to the edge. |
+| `kasane-ume` source, place | 右頁、一段目、右から三列目「かさねむめ」 | right page, first row, third column from the right: かさねむめ |
+| `korin-ura-ume` name | 光琳裏梅 (こうりんうらうめ) | Kōrin reverse plum |
+| `korin-ura-ume` construction | 横に広い梅の花の輪郭に、丸いふくらみが五つあります。中央に先が五つに分かれたがくが一つあります。がくには白い曲線が二本あり、短い柄の先は右を向いています。 | One outline forms five soft lobes on a broad plum blossom. A single five-pointed calyx sits in the middle. It has two curved white lines and a short stalk that ends to the right. |
+| `korin-ura-ume` source, place | 右頁、二段目、右から一列目「光林うらむめ」 | right page, second row, first column from the right: 光林うらむめ |
 | `maru-ni-ume-bachi` name | 丸に梅鉢 (まるにうめばち) | Plum bowl in a circle |
 | `maru-ni-ume-bachi` construction | 直径の約10分の1の太さの輪の中に、同じ大きさの円を五つ、中心のまわりの円の上に並べます。中央に小さな円を置き、となり合う円の間には、先を外に向けた小さな正五角形を一つずつ、中央の円から少し離して置きます。正五角形の角は、コンパスで描いた小さな円の上にとります。 | Inside a ring about a tenth of the diameter thick, five equal discs on a circle round the centre, a small disc in the middle, and between neighbouring discs a small regular pentagon pointing outwards, its corners on a small struck circle, its base a white line clear of the middle disc. |
 | `maru-ni-ume-bachi` source, place | 左頁、四段目、右から一列目「丸にむめばち」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, first column from the right: 丸にむめばち (measured, and drawn with compass and ruler) |
@@ -41,10 +56,19 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `nioi-muko-ume` construction | 五枚の丸い花びらを一つの輪郭でつなぎます。丸い中心のまわりに先の丸いしべを三十本入れ、各花びらに点を三角形に三つ置きます。 | Five round lobes share one outline. Thirty stamens with round tips surround a small disc, and a triangle of dots sits in each lobe. |
 | `nioi-muko-ume` note | 一枚の輪郭と三つの点を72度ずつ回します。三十本のしべは丸い中心のまわりに等間隔で置きます。 | Turn one outline and dot group at 72° intervals. Space the thirty rays equally around the heart. |
 | `nioi-muko-ume` source, place | 左頁、三段目、右から四列目「にほひむかふ梅」 | left page, third row, fourth column from the right: にほひむかふ梅 |
+| `nioi-ume` name | 匂い梅 (においうめ) | Fragrant plum |
+| `nioi-ume` construction | 横から見た梅の花には、上に丸いふくらみが三つ、下に二つあります。下の二つが合うところから、先の丸い白いしべが十四本、扇形に広がります。 | A plum blossom seen from the side has three rounded lobes above and two below. Fourteen white stamens with round tips fan out from where the lower pair meet. |
+| `nioi-ume` source, place | 右頁、二段目、右から三列目「匂ひむめ」 | right page, second row, third column from the right: 匂ひむめ |
+| `ume-no-hana` name | 梅の花 (うめのはな) | Plum blossom |
+| `ume-no-hana` construction | 小さな丸い中心のまわりに丸い花びらを五枚並べます。それぞれに先の丸い短い白いしべを一本入れ、花びらを細い白線五本で分けます。 | Five rounded petals meet around a small round centre. Each has one short white stamen with a rounded end. Five fine white lines divide the petals. |
+| `ume-no-hana` source, place | 左頁、一段目、右から五列目「むめのはな」 | left page, first row, fifth column from the right: むめのはな |
 | `ura-neji-ume` name | 裏捻じ梅 (うらねじうめ) | Twisted rear-facing plum blossom |
 | `ura-neji-ume` construction | 輪になった五枚の花びらを時計回りに重ねます。中央のがくには長く曲がる先を一つと、曲がった筋を二本入れます。 | Five hollow petals overlap clockwise around a calyx with one long hook and two curved seams. |
 | `ura-neji-ume` note | 花びら一枚を72度ずつ回し、がくは図にある形に沿って別に描きました。 | Turn one petal at 72° intervals and give the calyx its own outline from the print. |
 | `ura-neji-ume` source, place | 右頁、二段目、右から二列目「うら捻ぢむめ」 | right page, second row, second column from the right: うら捻ぢむめ |
+| `ura-umebachi` name | 裏梅鉢 (うらうめばち) | Reverse plum bowl |
+| `ura-umebachi` construction | 丸い花びら五枚を、中央を空けて円形に並べます。隣り合う花びらの間に細いすき間を残します。 | Five round petals stand in a circle around an open centre. A narrow gap separates each petal from the next. |
+| `ura-umebachi` source, place | 左頁、一段目、右から二列目「うらむめはち」 | left page, first row, second column from the right: うらむめはち |
 | `utena-umebachi` name | うてな梅鉢 (うてなうめばち) | Calyx plum bowl |
 | `utena-umebachi` construction | 星形のがくのまわりに、離れた楕円形の花びらを五枚並べます。花びらは接する四つの円弧で作図し、下の二枚を短くします。がくの下から短い曲がった柄を伸ばします。 | Five separate oval petals lie around the star of the calyx. Four tangent arcs make each oval, with a shorter oval in the lower pair. A short curved stalk leaves the calyx below. |
 | `utena-umebachi` source, place | 左頁、四段目、右から二列目「うてなむめばち」 | left page, fourth row, second column from the right: うてなむめばち |
@@ -78,6 +102,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ume-eda-maru` construction | 曲がった幹で、重なった正面向きの梅二輪と横向きの梅一輪を囲みます。幹には二股の小枝やつぼみを添えます。 | A curved trunk encircles two overlapping front-facing plum blossoms and one side-facing bloom. Short forked branches and buds join the trunk. |
 | `ume-eda-maru` note | 正面向きの花には花びらを五枚ずつ等間隔に置き、花の大きさの違いを残します。下の花が重なるところは白いすき間を一本入れます。 | Space each front-facing flower's five petals evenly and keep the flowers' different sizes. Leave one white seam where the lower blossoms overlap. |
 | `ume-eda-maru` source, place | 右頁、三段目、右から三列目「梅えだ丸」 | right page, third row, third column from the right: 梅えだ丸 |
+| `inyo-ura-ume` name | 陰陽裏梅 (いんよううらうめ) | Yin-yang reverse plum |
+| `inyo-ura-ume` construction | 手前の丸い花びら五枚が一つにつながり、奥からさらに五枚の花びらがのぞきます。中央に先が五つに分かれたがくを一つ重ねます。がくには白い曲線が二本あり、短い柄が右に曲がります。 | Five rounded petals join in front, with five more peeking out behind them. A single five-pointed calyx lies over the middle. It has two curved white lines and a short stalk that bends to the right. |
+| `inyo-ura-ume` source, place | 右頁、一段目、右から一列目「いんやううら梅」 | right page, first row, first column from the right: いんやううら梅 |
 | `yae-muko-ume` name | 八重向こう梅 (やえむこううめ) | Double front-facing plum blossom |
 | `yae-muko-ume` construction | 五つの丸いふくらみで梅の花の正面を形作り、その間から二重目の丸い花びらの先をのぞかせます。小さな丸い中心から、先に点のある細い白いしべを三十本放射状に伸ばします。 | Five rounded lobes form the face of the plum. The rounded tips of a second row show between them. Thirty fine white stamens, each tipped with a dot, radiate from the small round heart. |
 | `yae-muko-ume` source, place | 左頁、一段目、右から四列目「八重むかふ梅」 | left page, first row, fourth column from the right: 八重むかふ梅 |
@@ -130,6 +157,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-ken-umebachi` construction | 剣梅鉢を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The sword plum bowl scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-ken-umebachi` source, place | 左頁、一段目、右から二列目「けんむめばち」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, second column from the right: けんむめばち (measured, and drawn with compass and ruler) |
 | `maru-ni-ken-umebachi` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の梅鉢が並ぶ24コマには、輪に入ったふつうの梅鉢（「丸にむめばち」、左頁、四段目、右から一列目）はありますが、輪に入った剣梅鉢はありません。図柄は、紋帳の24コマ、左頁、一段目、右から二列目の「けんむめばち」から測った、このパッケージの「剣梅鉢」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。 | No cell of its own in the 1892 crest book: frame 24, where the book prints its plum bowls, has the plain plum bowl in a ring (丸にむめばち, left page, fourth row, first column) but not the sword plum bowl. The motif is the package's 剣梅鉢 ken-umebachi, measured from its cell, frame 24, left page, first row, second column from the right (けんむめばち), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). |
+| `kokumochi-umebachi` name | 石持ち梅鉢 (こくもちうめばち) | Plum bowl on a black disc |
+| `kokumochi-umebachi` construction | 黒い円から梅鉢を白く抜きます。丸い花びら五枚を細い筋五本で小さな丸い中心につなぎます。筋の間に短いとがった形を五つ置き、中央に黒い点を一つ入れます。 | A white plum bowl is cut out of a black disc. Five round petals join a small round centre by five narrow spokes. Five short points stand between the spokes, and a black dot marks the centre. |
+| `kokumochi-umebachi` source, place | 右頁、二段目、右から四列目「石持むめはち」 | right page, second row, fourth column from the right: 石持むめはち |
 | `youken-umebachi` name | 幼剣梅鉢 (ようけんうめばち) | Short-sword plum bowl |
 | `youken-umebachi` construction | 小さな丸い中心のまわりに、円の花びらを五枚置き、それぞれの手前に短い柄を引きます。柄と柄の間には短い剣を一つずつ置きます。 | Five circular petals have short ruled stalks beside a small central disc. Five short swords alternate with the stalks, within the spaces between the petal circles. |
 | `youken-umebachi` note | 円の花びらを72度ずつ回して置きます。剣は先を短くとがらせ、柄の両端には細い白を残します。 | Set the petal circles at 72° intervals. Give the swords their short points and keep white lines at the ends of the stalks. |

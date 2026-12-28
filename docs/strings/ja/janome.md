@@ -26,6 +26,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ken-janome` name | 剣蛇の目 (けんじゃのめ) | Snake's eyes with sword points |
 | `ken-janome` construction | 小さな丸を囲んで、太い輪を上に二つ、下に一つ置きます。その間に、小さな丸から細い軸で伸びて先が広がる剣を三本置きます。 | Three thick rings stand round a small disc, two above and one below. Between them three blades run out from the disc on narrow shafts and open into broad, blunt points. |
 | `ken-janome` source, place | 左頁、四段目、右から一列目「釼しやの目」 | left page, fourth row, first column from the right: 釼しやの目 |
+| `ken-janome-ken-sagari` name | 剣蛇の目（剣下がり） (けんじゃのめけんさがり) | Snake's eyes with a sword pointing down |
+| `ken-janome-ken-sagari` construction | 小さな黒い丸を囲んで、太い輪を上に一つ、下に二つ置きます。輪と輪の間には剣を三本置きます。剣の軸は丸のそばで細く、外へ向かって先が広がります。下の剣はまっすぐ下を向きます。 | One thick ring above two more surrounds a small black disc. Three swords fill the spaces between the rings. Each has a narrow shaft beside the disc and a broad point facing out. The bottom sword points straight down. |
+| `ken-janome-ken-sagari` source, place | 左頁、二段目、右から二列目「けんじやの目」 | left page, second row, second column from the right: けんじやの目 |
 | `ken-ume-janome` name | 剣梅蛇の目 (けんうめじゃのめ) | Sword plum snake's eyes |
 | `ken-ume-janome` construction | 外の五つの蛇の目を短い軸で中央の小さな蛇の目につなぎます。外の蛇の目の間に、先が広がって角のある剣を五本置きます。 | Join five pierced eyes to a sixth, smaller eye with short straight stems. Between the outer eyes place five curved blades with flared, angular tips. |
 | `ken-ume-janome` source, place | 左頁、二段目、右から二列目「けんむめじやの目」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, second column from the right: けんむめじやの目 (measured, and drawn with compass and ruler) |

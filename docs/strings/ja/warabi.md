@@ -26,3 +26,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsuwari-warabi` name | 三つ割り蕨 (みつわりわらび) | Three-part bracken |
 | `mitsuwari-warabi` construction | 丸い根元から三つの蕨を内側へ向けます。それぞれの根元の後ろを輪に沿う弧が通り、その両端を内へ巻きます。同じ形を三分の一回転ずつ置きます。 | Three fern forks point inward from round feet. Behind each foot, an arc follows the ring and curls inward at both ends. The three units turn by equal thirds. |
 | `mitsuwari-warabi` source, place | 右頁、一段目、右から三列目「三ッわりワらび」 | right page, first row, third column from the right: 三ッわりワらび |
+| `warabi-mokko` name | 蕨木瓜 (わらびもっこう) | Bracken quince blossom |
+| `warabi-mokko` construction | 巻いた蕨の先を二つずつ四組にして木瓜の花を作ります。どの組も中心から外へ曲がり、先を内側に巻きます。小さな丸い中心から短い棒を四本出し、それぞれのすき間に向けます。 | Four pairs of curling bracken tips form a quince flower. Each pair bends out from the centre and turns inward at the end. A small round centre has a short bar pointing into each of the four openings. |
+| `warabi-mokko` source, place | 左頁、一段目、右から三列目「わらび木瓜」 | left page, first row, third column from the right: わらび木瓜 |

@@ -8,6 +8,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-ippon-sugi` name | 丸に一本杉 (まるにいっぽんすぎ) | One cedar in a circle |
 | `maru-ni-ippon-sugi` construction | 輪を打ち、中心線に幹を引きます。樹冠を左右反転した弧で塗り、斜め下へ伸びる枝の切れ込みを白く残します。 | Strike the ring and rule the trunk on its centre line. Fill the crown in mirrored arcs and leave the descending branch cuts white. |
 | `maru-ni-ippon-sugi` source, place | 左頁、一段目、右から一列目「丸ニ一本杉」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, first column from the right: 丸ニ一本杉 (measured, and drawn with compass and ruler) |
+| `sugi-no-maru` name | 杉の丸 (すぎのまる) | Cedar circle |
+| `sugi-no-maru` construction | 杉を円いっぱいに広げます。真ん中には先のとがった小さな形を七段並べ、下に広がる幹につなげます。左右の枝は縁から内側へ曲がります。木の丸い足もとには三日月形を添えます。 | A cedar fills a circle. Seven small pointed tiers run down the middle to a flaring trunk. On both sides the branches curve in from the edge. A crescent of ink follows the round foot of the tree. |
+| `sugi-no-maru` source, place | 左頁、二段目、右から四列目「すぎのまる」 | left page, second row, fourth column from the right: すぎのまる |
 | `itowa-ni-sugi` name | 糸輪に杉 (いとわにすぎ) | Cedar in a thin ring |
 | `itowa-ni-sugi` construction | 糸輪を打ち、裾へ広がる幹を引きます。樹冠を幅広く取り、中心から白い枝を長く伸ばします。 | Strike the fine ring and rule the taper of the trunk. Give the crown wide shoulders and take the white branches farther out from the centre. |
 | `itowa-ni-sugi` source, place | 左頁、二段目、右から一列目「糸ワニ杉」（寸法を測り、コンパスと定規で描いたもの） | left page, row 2, first column from the right: 糸ワニ杉 (measured, and drawn with compass and ruler) |

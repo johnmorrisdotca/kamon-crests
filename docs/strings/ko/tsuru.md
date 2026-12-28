@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsuru-no-maru` name | 원 안의 학 | 鶴の丸 (つるのまる) | Crane in a circle |
 | `cho-no-ji-tsuru` name | 「長」 자 학 | 長の字鶴 (ちょうのじづる) | Crane in the character 長 |
 | `chukage-tsuru-no-maru` name | 원 안의 중간 윤곽선 학 | 中陰鶴の丸 (ちゅうかげつるのまる) | Mid-shadow crane in a circle |
+| `chuwa-ni-tsukuri-zuru` name | 중간 고리 안의 양식화한 학 | 中輪に作り鶴 (ちゅうわにつくりづる) | Stylized crane in a medium ring |
 | `korin-zuru` name | 고린 학 | 光琳鶴 (こうりんづる) | Kōrin crane |
 | `mai-zuru` name | 춤추는 학 | 舞鶴 (まいづる) | Dancing crane |
 | `mamuki-tsuru-no-maru` name | 원 안의 정면을 향한 학 | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |

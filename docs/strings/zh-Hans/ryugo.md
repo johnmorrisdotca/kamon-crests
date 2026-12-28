@@ -10,6 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mutsu-kasane-ryugo` name | 六个叠放成六边形的空竹 | 六つ重ね輪鼓 (むつかさねりゅうご) | Six string-spun spools in a hexagon |
 | `maru-ni-ryugo` name | 圆框内的空竹 | 丸に輪鼓 (まるにりゅうご) | String-spun spool in a circle |
 | `futatsu-ryugo` name | 两个空竹 | 二つ輪鼓 (ふたつりゅうご) | Two string-spun spools |
+| `maru-ni-mitsu-ryugo` name | 圆框内的三个空竹 | 丸に三つ輪鼓 (まるにみつりゅうご) | Three string-spun spools in a ring |
 | `mitsu-ireko-ryugo` name | 三个套叠的空竹 | 三つ入れ子輪鼓 (みついれこりゅうご) | Three nested string-spun spools |
 | `mitsu-narabi-ryugo` name | 并排的三个空竹 | 三つ並び輪鼓 (みつならびりゅうご) | Three string-spun spools in a row |
 | `mitsu-ryugo` name | 三个空竹 | 三つ輪鼓 (みつりゅうご) | Three string-spun spools |

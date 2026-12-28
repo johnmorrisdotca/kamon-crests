@@ -14,6 +14,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chigai-yahazu` name | 違い矢筈 (ちがいやはず) | Crossed arrow nocks |
 | `chigai-yahazu` construction | 幅の広い矢筈を二つ斜めにして交差させ、輪は付けません。右上がりの矢筈を手前に置き、重なりに細い白を残します。 | Two broad, notched pieces cross on diagonals with no ring. The piece that rises to the right passes over the other with a narrow line of white between them. |
 | `chigai-yahazu` source, place | 左頁、三段目、右から三列目「違ひ矢筈」 | left page, third row, third column from the right: 違ひ矢筈 |
+| `futatsu-yahazu` name | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
+| `futatsu-yahazu` construction | 矢筈を二つ立てて横に並べます。内側の二つの先が上でほとんど合わさります。どちらも下のとがった先に向けて幅が狭くなります。 | Two upright arrow nocks stand side by side. Their inner prongs almost meet at the top. The sides draw closer together above the point of each nock. |
+| `futatsu-yahazu` source, place | 左頁、一段目、右から五列目「二ツ矢はづ」 | left page, first row, fifth column from the right: 二ツ矢はづ |
 | `wari-ya` name | 割り矢 (わりや) | Split arrows |
 | `wari-ya` construction | 曲がった矢の軸と、その上側だけに付く羽根を描き、間に白い線を残します。羽根には三本ずつの白い線を三か所に入れます。左右を返してもう一本を作り、後ろになる矢は前の矢に沿って白い線の幅だけ切ります。 | Draw one bent shaft with a feather along its upper side, a white line between them, and cut three groups of three white lines across the feather. Mirror it for the second arrow, and cut the second back by a white line where it passes behind the first. |
 | `wari-ya` source, place | 左頁、二段目、右から三列目「わり矢」 | left page, second row, third column from the right: わり矢 |
@@ -32,6 +35,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-yahazu` name | 丸に矢筈 (まるにやはず) | Arrow nock in a circle |
 | `maru-ni-yahazu` construction | 直径の約10分の1の太さの輪の真ん中に矢筈を置きます。上の角と下の先は、輪から細い白線一本分だけ離します。 | The arrow's nock set on the centre of a ring about a tenth of the diameter thick, its upper corners and its point a narrow white line from the ring. |
 | `maru-ni-yahazu` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは、二つの矢筈を交差させた「違ひ矢筈」（29コマ、左頁、三段目、右から三列目）だけで、輪に入った矢筈の図はありません。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。 | No cell of its own in the 1892 crest book: the book has only 違ひ矢筈 (frame 29, left page, third row, third column), two crossed nocks, and no nock in a ring. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. |
+| `futowa-ni-kage-yahazu` name | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
+| `futowa-ni-kage-yahazu` construction | 太い輪の中に矢筈を一つ立てます。上の切れ込みと下のとがった先に沿って、内側を一回り小さく白く抜きます。 | One upright arrow nock in a thick ring. A smaller opening follows the notch at the top and the point at the foot. |
+| `futowa-ni-kage-yahazu` source, place | 左頁、一段目、右から四列目「太わかけ矢はづ」 | left page, first row, fourth column from the right: 太わかけ矢はづ |
 | `maru-ni-ippon-ya` name | 丸に一本矢 (まるにいっぽんや) | One arrow in a circle |
 | `maru-ni-ippon-ya` construction | 縦の軸の左右に直線で囲んだ羽を置きます。羽の傾きに沿って白い線を上下に入れ、軸の両端を輪の内側に近づけます。 | An upright shaft carries a straight-edged vane to either side. Two groups of diagonal white lines follow the slant of the vanes, and the ends of the shaft approach the ring. |
 | `maru-ni-ippon-ya` source, place | 右頁、三段目、右から四列目「丸ニ一本矢」 | right page, third row, fourth column from the right: 丸ニ一本矢 |
@@ -60,6 +66,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chigai-yajiri` name | 違い矢尻 (ちがいやじり) | Crossed arrowheads |
 | `chigai-yajiri` construction | 三本の軸が中央で交わり、どの軸も一方の端に穴のあいた丸い矢尻、もう一方の端に二股の矢尻が付きます。一本の軸の両端に丸い矢尻と二股の矢尻を描き、三分の一回転ずつ回して三本にし、中央に小さな丸を入れます。 | Three rods cross at the middle, each with a round head at one end and a forked head at the other. Draw one round pointed head with its hole and one forked head at the two ends of a rod, turn them by thirds to make three rods, and put a small disc in the middle. |
 | `chigai-yajiri` source, place | 左頁、二段目、右から四列目「ちがひ矢じり」 | left page, second row, fourth column from the right: ちがひ矢じり |
+| `yaguruma` name | 矢車 (やぐるま) | Arrow wheel |
+| `yaguruma` construction | 小さな丸い中心から矢を七本、車輪のように広げます。軸の左右に羽根を一枚ずつ置き、それぞれに白い筋を三本ずつ二か所に入れます。中心の近くでは、時計回りに見て、どの矢も左の羽根が一つ前の矢の右の羽根に重なります。 | Seven arrows turn around a small round hub. Each shaft has a feather on each side, crossed by two sets of three white lines. Near the hub, the left feather of each arrow overlaps the right feather of the preceding arrow clockwise. |
+| `yaguruma` source, place | 左頁、二段目、右から二列目「矢くるま」 | left page, second row, second column from the right: 矢くるま |
 | `yatsu-yaguruma` name | 八つ矢車 (やつやぐるま) | Eight-arrow wheel |
 | `yatsu-yaguruma` construction | 小さな丸い軸のまわりに、八本の矢を描きます。矢は、棒の左右に羽が一枚ずつつきます。羽は、棒と外側の直線の間にあり、上のはしと下のはしは、棒に対して30度にななめに引いた直線です。羽には、同じ向きの白いすじを三本ずつ、二か所に入れます。上の矢を先に作図し、同じ矢を8分の1回転ずつまわした位置に、時計回りに、その場で作図します。軸の近くでは、どの矢も、左の羽が一つ前の矢の右の羽の上になり、間に白い線を残します。軸の円とそのまわりの白い線のほかは、ふちはどれも、端から端まで引いた直線です。 | Eight arrows round a small hub, each a shaft with a vane to either side. A vane lies between the shaft and a ruled outer edge, its top end and its foot ruled across at 30 degrees, and two sets of three white stripes cross it at the same slant. The arrow at the top is built first, then the same arrow where it stands each eighth of a turn round, clockwise. Near the hub each arrow's left vane lies over the right vane of the arrow before it, with a white line between. Every edge is a ruled line, full length, but the hub's circle and its white line. |
 | `yatsu-yaguruma` source, place | 左頁、四段目、右から二列目「八ッ矢車」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, second cell from the right: 八ッ矢車 (measured, and drawn with compass and ruler) |

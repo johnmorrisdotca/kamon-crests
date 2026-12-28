@@ -10,6 +10,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `eiraku-sen` name | 永乐钱 | 永楽銭 (えいらくせん) | Yongle coin |
 | `ni-mon-sen` name | 二文钱 | 二文銭 (にもんせん) | Two coins |
 | `maru-ni-roku-mon-sen` name | 圆框内的六文钱 | 丸に六文銭 (まるにろくもんせん) | Six coins in a circle |
+| `omote-ichi-mon-sen` name | 一文钱正面 | 表一文銭 (おもていちもんせん) | Face of a one-mon coin |
 | `shi-mon-sen` name | 四文钱 | 四文銭 (しもんせん) | Four-mon coin |
+| `ura-ichi-mon-sen` name | 一文钱背面 | 裏一文銭 (うらいちもんせん) | Back of a one-mon coin |
 | `mitsu-bunsen` name | 三枚文钱 | 三つ文銭 (みつぶんせん) | Three bunsen coins |
 | `hasebe-zeni` name | 长谷部钱 | 長谷部銭 (はせべぜに) | Hasebe coins |

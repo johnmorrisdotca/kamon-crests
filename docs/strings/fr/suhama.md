@@ -12,3 +12,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oboro-suhama` name | Plateau en banc de sable adouci | 朧洲浜 (おぼろすはま) | Soft sandbar tray |
 | `tsuru-suhama` name | Banc de sable à vrilles | 蔓州浜 (つるすはま) | Vine sandbar |
 | `maru-ni-suhama` name | Plateau en banc de sable dans un cercle | 丸に州浜 (まるにすはま) | Sandbar tray in a circle |
+| `kokumochi-suhama` name | Plateau en banc de sable sur disque noir | 石持ち州浜 (こくもちすはま) | Sandbar tray on a black disc |

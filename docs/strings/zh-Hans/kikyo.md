@@ -22,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-kikyo` name | 花形桔梗 | 花桔梗 (はなききょう) | Flower balloon flower |
 | `yae-kikyo` name | 重瓣桔梗 | 八重桔梗 (やえききょう) | Double balloon flower |
 | `maru-ni-kikyo` name | 圆框内的桔梗 | 丸に桔梗 (まるにききょう) | Bellflower in a circle |
+| `ota-kikyo` name | 太田桔梗 | 太田桔梗 (おおたききょう) | Ōta bellflower |
 | `maru-ni-yae-kikyo` name | 圆框内的重瓣桔梗 | 丸に八重桔梗 (まるにやえききょう) | Double balloon flower in a circle |
 | `kikyo-bishi` name | 桔梗菱形 | 桔梗菱 (ききょうびし) | Balloon flower lozenge |
 | `ken-kikyo` name | 带剑的桔梗 | 剣桔梗 (けんききょう) | Sword balloon flower |

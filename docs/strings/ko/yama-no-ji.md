@@ -10,3 +10,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yama-moji` name | 「山」 자 | 山文字 (やまもじ) | Character mountain |
 | `yama-no-ji-bishi` name | 「山」 자 마름모 | 山の字菱 (やまのじびし) | Mountain character lozenge |
 | `atamaawase-korin-mitsu-yama-no-ji` name | 머리를 맞댄 고린 「山」 자 셋 | 頭合わせ光琳三つ山の字 (あたまあわせこうりんみつやまのじ) | Three Kōrin mountain characters, heads together |
+| `mitsuwari-yama-no-ji` name | 삼등분한 「山」 자 | 三つ割り山の字 (みつわりやまのじ) | Three-part mountain character |

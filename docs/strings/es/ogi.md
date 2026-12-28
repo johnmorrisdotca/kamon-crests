@@ -27,9 +27,11 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-ogi` name | Tres abanicos plegables | 三つ扇 (みつおうぎ) | Three folding fans |
 | `chigai-ogi` name | Dos abanicos plegables cruzados | 違い扇 (ちがいおうぎ) | Two crossed folding fans |
 | `maru-ni-chigai-ogi` name | Dos abanicos plegables cruzados en un círculo | 丸に違い扇 (まるにちがいおうぎ) | Two crossed folding fans in a circle |
+| `chigai-ogi-bishi` name | Rombo de abanicos plegables cruzados | 違い扇菱 (ちがいおうぎびし) | Crossed fan lozenge |
 | `kasane-ogi` name | Dos abanicos plegables superpuestos | 重ね扇 (かさねおうぎ) | Two overlapping folding fans |
-| `maru-ni-nihon-ogi` name | Dos abanicos plegables en un círculo | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
 | `nakahiraki-chigai-ogi` name | Dos abanicos plegables cruzados, medio abiertos | 中開き違い扇 (なかひらきちがいおうぎ) | Two crossed half-open folding fans |
+| `nihon-ogi` name | Dos abanicos plegables | 二本扇 (にほんおうぎ) | Two folding fans |
+| `maru-ni-nihon-ogi` name | Dos abanicos plegables en un círculo | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
 | `ogi-bishi` name | Rombo de abanico plegable | 扇菱 (おうぎびし) | Folding-fan lozenge |
 | `shimabara-ogi` name | Abanico de Shimabara | 島原扇 (しまばらおうぎ) | Shimabara fan |
 | `mitsu-suehiro` name | Tres abanicos suehiro | 三つ末広 (みつすえひろ) | Three suehiro fans |

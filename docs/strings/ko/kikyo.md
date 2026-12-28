@@ -22,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-kikyo` name | 도라지꽃 | 花桔梗 (はなききょう) | Flower balloon flower |
 | `yae-kikyo` name | 겹도라지 | 八重桔梗 (やえききょう) | Double balloon flower |
 | `maru-ni-kikyo` name | 원 안의 도라지 | 丸に桔梗 (まるにききょう) | Bellflower in a circle |
+| `ota-kikyo` name | 오타 도라지 | 太田桔梗 (おおたききょう) | Ōta bellflower |
 | `maru-ni-yae-kikyo` name | 원 안의 겹도라지 | 丸に八重桔梗 (まるにやえききょう) | Double balloon flower in a circle |
 | `kikyo-bishi` name | 도라지 마름모 | 桔梗菱 (ききょうびし) | Balloon flower lozenge |
 | `ken-kikyo` name | 검 도라지 | 剣桔梗 (けんききょう) | Sword balloon flower |

@@ -32,3 +32,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-suhama` name | 丸に州浜 (まるにすはま) | Sandbar tray in a circle |
 | `maru-ni-suhama` construction | 半径の約6分の1の太さの輪の中に州浜を収め、下の二つのふくらみを輪に触れさせます。円は三つ。中心の17.4上の点を中心にした半径53.7の円と、中心から左右に38.9、下に21.7の二点を中心にした半径36の円です。すき間の屋根は二本の直線です。 | The sandbar tray inside a ring about a sixth of the radius thick, its lower lobes touching the ring. Its three circles are 53.7 about a point 17.4 above the centre and 36 about the two points 38.9 either side and 21.7 below it; the roof of the slit is two ruled lines. |
 | `maru-ni-suhama` source, place | 左頁、一段目、右から三列目「丸にすはま」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, third column counted from the right: 丸にすはま (measured, and drawn with compass and ruler) |
+| `kokumochi-suhama` name | 石持ち州浜 (こくもちすはま) | Sandbar tray on a black disc |
+| `kokumochi-suhama` construction | 黒い円の中に州浜を白く抜きます。大きな丸いふくらみを上に一つ、小さなものを下に二つ置きます。下の二つの間には細いすき間が上へ伸び、先が小さくとがります。下のふくらみは円の縁に接します。 | A white sandbar tray fills a black disc. One large round lobe sits above two smaller ones. A narrow gap rises between the lower lobes to a little pointed roof. The lower lobes touch the edge of the disc. |
+| `kokumochi-suhama` source, place | 右頁、二段目、右から二列目「石持すはま」 | right page, second row, second column from the right: 石持すはま |

@@ -12,3 +12,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oboro-suhama` name | 흐릿한 스하마 | 朧洲浜 (おぼろすはま) | Soft sandbar tray |
 | `tsuru-suhama` name | 덩굴 스하마 | 蔓州浜 (つるすはま) | Vine sandbar |
 | `maru-ni-suhama` name | 원 안의 스하마 | 丸に州浜 (まるにすはま) | Sandbar tray in a circle |
+| `kokumochi-suhama` name | 검은 원 위의 스하마 | 石持ち州浜 (こくもちすはま) | Sandbar tray on a black disc |

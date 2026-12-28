@@ -9,6 +9,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `choban` name | 雲板 | 打板 (ちょうばん) | Temple gong plate |
 | `choban-bishi` name | 菱形雲板 | 打板菱 (ちょうばんびし) | Temple gong plate lozenge |
 | `dansen-choban` name | 團扇形雲板 | 団扇打板 (だんせんちょうばん) | Fan-shaped temple gong plate |
+| `dansen-choban-sukashi` name | 單孔團扇形雲板 | 団扇打板の透かし (だんせんちょうばんのすかし) | Fan-shaped gong plate with a single opening |
+| `fusen-choban` name | 鏤空雲板 | 浮線打板 (ふせんちょうばん) | Open-pattern temple gong plate |
 | `itowa-ni-choban-bishi` name | 極細圈內的菱形雲板 | 糸輪に打板菱 (いとわにちょうばんびし) | Temple gong plate lozenge in a thin ring |
 | `mitsu-choban` name | 三個雲板 | 三つ打板 (みつちょうばん) | Three temple gong plates |
 | `mitsu-wari-choban` name | 三分雲板 | 三つ割り打板 (みつわりちょうばん) | Temple gong plate in three parts |

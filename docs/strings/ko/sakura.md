@@ -16,6 +16,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `naka-biraki-eda-zakura` name | 반쯤 핀 가지 벚꽃 | 中開き枝桜 (なかびらきえだざくら) | Half-open cherry on a branch |
 | `sakura` name | 벚꽃 | 桜 (さくら) | Cherry blossom |
 | `sakurai-sakura` name | 사쿠라이 벚꽃 | 桜井桜 (さくらいざくら) | Sakurai cherry blossom |
+| `ura-zakura` name | 벚꽃 뒷면 | 裏桜 (うらざくら) | Back of a cherry blossom |
 | `warabi-zakura` name | 고사리 벚꽃 | 蕨桜 (わらびざくら) | Bracken cherry blossom |
 | `yae-sakura` name | 겹벚꽃 | 八重桜 (やえざくら) | Double cherry blossom |
 | `yae-ura-sakura` name | 뒷면에서 본 겹벚꽃 | 八重裏桜 (やえうらざくら) | Reverse double cherry blossom |

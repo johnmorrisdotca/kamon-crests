@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-kama` name | 兩把相對的鐮刀 | 二つ鎌 (ふたつかま) | Two opposed sickles |
 | `maru-ni-hitotsu-kama` name | 圓框內帶繩的一把鐮刀 | 丸に一つ鎌 (まるにひとつかま) | Single corded sickle in a circle |
 | `hitotsu-kama` name | 帶繩的一把鐮刀 | 一つ鎌 (ひとつがま) | Single corded sickle |
+| `jumonjigama` name | 十字鐮刀 | 十文字鎌 (じゅうもんじがま) | Cross of sickles |
 | `manjigama` name | 卍字鐮刀 | 卍鎌 (まんじがま) | Manji sickle |
 | `mutsu-kama` name | 圍繞中心旋轉的六把鐮刀 | 六つ鎌 (むつかま) | Six sickles turning around a hub |
 | `chigai-kama` name | 交叉的鐮刀 | 違い鎌 (ちがいかま) | Crossed sickles |

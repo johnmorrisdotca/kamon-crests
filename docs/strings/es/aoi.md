@@ -23,6 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanatsuki-futaba-aoi` name | Dos hojas de malvarrosa con flor | 花付き二葉葵 (はなつきふたばあおい) | Two-leaved hollyhock with a flower |
 | `hosowa-ni-hana-tachi-aoi` name | Malvarrosa erguida en flor en un aro fino | 細輪に花立ち葵 (ほそわにはなたちあおい) | Flowering standing hollyhock in a fine ring |
 | `matsuba-aoi` name | Malvarrosa con agujas de pino | 松葉葵 (まつばあおい) | Pine-needle hollyhock |
+| `wari-tachi-aoi` name | Malvarrosa erguida dividida | 割り立ち葵 (わりたちあおい) | Split standing hollyhock |
 | `maru-ni-hidari-hanare-aoi` name | Malvarrosa separada a la izquierda en un círculo | 丸に左離れ葵 (まるにひだりはなれあおい) | Left-parted hollyhock in a circle |
 | `tachi-aoi` name | Malvarrosa erguida | 立ち葵 (たちあおい) | Standing hollyhock |
 | `maru-ni-tachi-aoi` name | Malvarrosa erguida en un círculo | 丸に立ち葵 (まるにたちあおい) | Standing hollyhock in a circle |

@@ -11,3 +11,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chigai-kodo` name | Cuerpos de tambor cruzados | 違い鼓胴 (ちがいこどう) | Crossed drum bodies |
 | `chigai-tsuzumi` name | Tambores de mano cruzados | 違い鼓 (ちがいつづみ) | Crossed hand drums |
 | `narabi-kodo` name | Dos cuerpos de tambor lado a lado | 並び鼓胴 (ならびこどう) | Two drum bodies side by side |
+| `mitsu-narabi-kodo` name | Tres cuerpos de tambor lado a lado | 三つ並び鼓胴 (みつならびつづみどう) | Three drum bodies side by side |

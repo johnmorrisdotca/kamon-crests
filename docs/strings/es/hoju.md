@@ -9,5 +9,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-tama` name | Cinco joyas sagradas | 五つ玉 (いつつたま) | Five sacred jewels |
 | `kokumochi-hoju` name | Joya sagrada sobre disco negro | 石持ち宝珠 (こくもちほうじゅ) | Sacred jewel on a black disc |
 | `tama` name | Joya sagrada con tres llamas | 玉 (たま) | Sacred jewel with three flames |
+| `mitsuwari-tama` name | Joya sagrada en tres partes | 三つ割り玉 (みつわりたま) | Three-part sacred jewel |
 | `chuwa-ni-tama` name | Joya sagrada en un aro medio | 中輪に玉 (ちゅうわにたま) | Sacred jewel in a medium ring |
 | `chuwa-ni-mitsu-tama` name | Tres joyas sagradas en un aro medio | 中輪に三つ玉 (ちゅうわにみつたま) | Three sacred jewels in a medium ring |

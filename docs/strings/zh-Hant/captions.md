@@ -31,6 +31,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `ring-thin` | 細圓框 | 細輪 | Thin ring |
 | part `ring-medium` | 中粗圓框 | 中太輪 | Medium ring |
 | part `ring-thick` | 粗圓框 | 太輪 | Thick ring |
+| part `zigzag` | 鋸齒形邊框 | 山形の枠 | Zigzag frame |
 | part `hexagon` | 六角框 | 亀甲 | Hexagon |
 | part `iori` | 草庵框 | 庵 | Hut frame |
 | part `mokko` | 木瓜紋框 | 木瓜 | Lobed frame |

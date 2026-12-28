@@ -61,12 +61,18 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yotsume-hanabishi` name | 四つ目花菱 (よつめはなびし) | Four-eye flower lozenge |
 | `yotsume-hanabishi` construction | 細い斜めの十字をはさんで、とがった花びらを四枚置きます。それぞれの中の小さな白い目は、中心へ向かって細くなります。 | Four pointed petals meet around a narrow diagonal cross. A small white eye narrows toward the centre inside each petal. |
 | `yotsume-hanabishi` source, place | 左頁、三段目、右から四列目「四ッ目花びし」 | left page, third row, fourth column from the right: 四ッ目花びし |
+| `itowa-ni-mitsu-wari-hanabishi` name | 糸輪に三つ割り花菱 (いとわにみつわりはなびし) | Three-part flower lozenge in a thread ring |
+| `itowa-ni-mitsu-wari-hanabishi` construction | 糸輪の中に半分の花菱を三つ、内向きに置きます。それぞれに丸い花心、長い仕切り二本、短い白い筋三本があります。波打つ花びらの間に三方に広がる空きが残ります。 | A thread ring surrounds three inward-facing flower halves. Each has a round heart, two long divisions and three short white veins. The scalloped petals leave a three-way opening. |
+| `itowa-ni-mitsu-wari-hanabishi` source, place | 左頁、二段目、右から四列目「糸わに三ッわり花ひし」 | left page, second row, fourth column from the right: 糸わに三ッわり花ひし |
 | `chu-kage-hanabishi-kuzushi` name | 中陰花菱崩し (ちゅうかげはなびしくずし) | Freely drawn flower lozenge in medium shadow |
 | `chu-kage-hanabishi-kuzushi` construction | 大きな波形の花びらの前に、輪郭で描いた四方の花を置きます。四本のしべと花心は白く抜きます。 | An outlined four-way flower stands in front of a larger scalloped row. The four stamens and the heart are open. |
 | `chu-kage-hanabishi-kuzushi` source, place | 右頁、四段目、右から二列目「中かげ花びし崩」 | right page, fourth row, second column from the right: 中かげ花びし崩 |
 | `futokage-hanabishi` name | 太陰花菱 (ふとかげはなびし) | Flower lozenge in broad shadow outline |
 | `futokage-hanabishi` construction | 太い花形の輪郭の内側に、白く抜いた花びら四つと丸い花心を置きます。それぞれの花びらに小さな黒いしべが伸びます。 | A broad flower-shaped outline surrounds four white cut petals and an open round heart. A small dark stamen points into each cut petal. |
 | `futokage-hanabishi` source, place | 左頁、二段目、右から三列目「ふとかげ花びし」 | left page, second row, third column from the right: ふとかげ花びし |
+| `hanabishi-tomoe` name | 花菱巴 (はなびしともえ) | Swirling flower lozenges |
+| `hanabishi-tomoe` construction | 半分の花菱を三つ、中央の空きを囲んで渦を巻くように並べます。それぞれ縁に丸い花心を置き、白い曲線を一本入れ、内側に丸い山を三つ作ります。 | Three flower halves curl around an open centre. Each has a round heart on the rim, a curved white mark and three rounded lobes. |
+| `hanabishi-tomoe` source, place | 左頁、一段目、右から二列目「花菱ともへ」 | left page, first row, second column from the right: 花菱ともへ |
 | `mitsu-hanabishi` name | 三つ花菱 (みつはなびし) | Three flower lozenges |
 | `mitsu-hanabishi` construction | 中心のまわりを三等分し、各位置に花菱を一つずつ置きます。上の一つを正立させ、下の二つは割付線に合わせて外へ向けます。 | Set one full flower at each third of a turn, the first upright. The lower two face outward as the whole flower-lozenge unit turns with its spoke. |
 | `mitsu-hanabishi` source, place | 右頁、一段目、右から一列目「三ッ花びし」 | right page, first row, first column from the right: 三ッ花びし |
@@ -79,6 +85,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-yose-hanabishi` name | 三つ寄せ花菱 (みつよせはなびし) | Three gathered flower lozenges |
 | `mitsu-yose-hanabishi` construction | 丸い中心のまわりに扇形の花を三つ置きます。それぞれの花弁を細い線で分け、根元に先のとがった小さな萼を置きます。 | Three fans of petals share a round centre. Thin lines separate the petals of each fan, and a small pointed collar sits at its root. |
 | `mitsu-yose-hanabishi` source, place | 左頁、二段目、右から四列目「三ッよせ花びし」 | left page, second row, fourth column from the right: 三ッよせ花びし |
+| `rokkaku-mitsu-wari-hanabishi` name | 六角三つ割り花菱 (ろっかくみつわりはなびし) | Hexagonal three-part flower lozenge |
+| `rokkaku-mitsu-wari-hanabishi` construction | 六角形の角に一つおきに半分の花菱を三つ置きます。それぞれに丸い花心、短い白い筋三本、長い仕切り二本があります。波打つ縁が三方に広がる空きを囲みます。 | Three flower halves fill alternate corners of a hexagon, each with a round heart, three short white veins and two long divisions. Their scalloped edges surround a three-way opening. |
+| `rokkaku-mitsu-wari-hanabishi` source, place | 左頁、一段目、右から五列目「六角三ッ割花菱」 | left page, first row, fifth column from the right: 六角三ッ割花菱 |
 | `sumi-tate-wari-yotsu-hanabishi` name | 隅立て割り四花菱 (すみたてわりよつはなびし) | Corner-up four split flower lozenges |
 | `sumi-tate-wari-yotsu-hanabishi` construction | 菱形の四隅から広い花弁を内向きに置きます。花弁の丸い張り出しが直線の縁でつながり、中央のまわりに空きが残ります。 | A lozenge has a broad inward petal at each corner. The scalloped shoulders meet along the ruled rim and leave an opening around the centre. |
 | `sumi-tate-wari-yotsu-hanabishi` source, place | 右頁、三段目、右から一列目「角立ワリ四花びし」 | right page, third row, first column from the right: 角立ワリ四花びし |
@@ -102,6 +111,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-oni-hanabishi` name | 丸に鬼花菱 (まるにおにはなびし) | Demon flower lozenge in a circle |
 | `maru-ni-oni-hanabishi` construction | 輪の内側に四枚の角のある花びらを置き、しべを白く抜いて、丸い花心を囲みます。 | Four angular petals and their pointed white cuts sit around a round heart inside the enclosing ring. |
 | `maru-ni-oni-hanabishi` source, place | 左頁、四段目、右から一列目「丸ニ鬼花びし」 | left page, fourth row, first column from the right: 丸ニ鬼花びし |
+| `karahana-bishi-mukai-bana` name | 唐花菱（向かい花） (からはなびし（むかいばな）) | Chinese flower lozenge (facing flowers) |
+| `karahana-bishi-mukai-bana` construction | 横に広い菱の中に、半分の花を上下に一つずつ、向かい合わせに置きます。それぞれ角に花心を置き、短い白い筋を三本入れます。二つの花の間には、両側が波打つ細いすき間が左右の角まで続きます。 | Two half flowers face each other in a wide lozenge. Each has a heart at the corner and three short white veins. A narrow opening with scalloped sides runs from the left tip to the right tip. |
+| `karahana-bishi-mukai-bana` source, place | 右頁、一段目、右から二列目「唐花ひし」 | right page, first row, second column from the right: 唐花ひし |
 | `wari-hanabishi` name | 割り花菱 (わりはなびし) | Split flower lozenge |
 | `wari-hanabishi` construction | 菱の上下の角に半分の花を一つずつ置きます。内向きの花びらは丸い先どうしが近づきます。それぞれの花で、斜めの細いすき間が中央の花びらを左右の花びらと分けます。左右の花びらの内側は丸く波打ち、菱の左右の角まで届きます。紋帳では菱が約310×212ピクセルで、約2度傾いています。横192に合わせると、中央の花びらは花心から約63〜67伸び、両側は約28度ずつ開きます。先の丸みは幅約20、肩の分かれ目は中心から横へ約25〜30、縦へ約15〜21です。しべは花心から中央が約40〜43、左右が約27〜31伸びています。菱を横192、縦132で水平にし、上下の花を同じ形にしました。花心を中心とする半径55の円を引き、中央の花びらは角から65伸ばし、半径10の丸み三つ（中心は（0、11）と（±17、18））、両側に28度の直線を使います。左右の花びらの縁は、中心からの位置を横・縦の順に（25、20）、（55、10）、（75、3）にそろえ、半径31と23の弧を通し、最後は直線で角までつなぎます。図に合わせて花心の半径は11、しべは中央に41、左右は43度に開いて29とします。花びらの間としべの白いすき間は、このパッケージの細い白線の幅1.15にします。 | Set a half flower at each of the upright corners of the lozenge. The two inward petals nearly meet at their round tips. In each half, fine slanting gaps divide the middle petal from its two side petals. The side petals' scalloped edges run out to the lozenge's tips. We level the print's 192-by-132 lozenge and use the same flower at both ends. The body circle has radius 55 about the heart; the middle petal reaches 65 from its corner and uses three 10-unit scallops (centres (0, 11) and (±17, 18)) and 28° flanks. The side edge has arcs of radii 31 and 23 through the rounded book readings (25, 20), (55, 10) and (75, 3) from the centre. A line takes the last curl to the side corner. The heart radius is 11, and the stamens reach 41 on the axis and 29 at 43° either side, from the cell. We use the package's 1.15-unit paper width for the petal divisions and stamens. |
 | `wari-hanabishi` note | 水平にした菱と花は紋帳の図に合わせました。数値は作図の説明に書きました。 | The levelled lozenge and its flowers follow the cell; the figures are listed with the construction. |
@@ -135,3 +147,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-ken-hanabishi` name | 丸に剣花菱 (まるにけんはなびし) | Sword flower lozenge in a circle |
 | `maru-ni-ken-hanabishi` construction | 剣花菱を細輪の中に収めます。左右の幅広い花びらと輪の内側の間に細いすき間を空けます。 | The sword flower lozenge sits in a thin ring. The two broad side petals leave a narrow space to the inside of the ring. |
 | `maru-ni-ken-hanabishi` source, place | 左頁、一段目、右から二列目「丸にけん花菱」 | left page, first row, second column from the right: 丸にけん花菱 |
+| `mitsu-ken-hanabishi-kuzushi` name | 三つ剣花菱崩し (みつけんはなびしくずし) | Freely drawn flower lozenges with three swords |
+| `mitsu-ken-hanabishi-kuzushi` construction | 丸い縁に半分の花菱を三つ、内向きに並べます。それぞれに丸い花心と短い白線一本、丸い山三つがあります。花の間から剣の先が三つ、縁まで伸びます。 | Three flower halves face inwards from a round rim. Each has a round heart, a short white line and three lobes. Three sword points reach out to the rim between the flowers. |
+| `mitsu-ken-hanabishi-kuzushi` source, place | 左頁、一段目、右から三列目「三ッけん花菱くづし」 | left page, first row, third column from the right: 三ッけん花菱くづし |

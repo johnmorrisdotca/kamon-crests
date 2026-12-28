@@ -22,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-kikyo` name | Flor de campanilla china | 花桔梗 (はなききょう) | Flower balloon flower |
 | `yae-kikyo` name | Campanilla china doble | 八重桔梗 (やえききょう) | Double balloon flower |
 | `maru-ni-kikyo` name | Campanilla china en un círculo | 丸に桔梗 (まるにききょう) | Bellflower in a circle |
+| `ota-kikyo` name | Campanilla china de Ōta | 太田桔梗 (おおたききょう) | Ōta bellflower |
 | `maru-ni-yae-kikyo` name | Campanilla china doble en un círculo | 丸に八重桔梗 (まるにやえききょう) | Double balloon flower in a circle |
 | `kikyo-bishi` name | Rombo de campanilla china | 桔梗菱 (ききょうびし) | Balloon flower lozenge |
 | `ken-kikyo` name | Campanilla china con espada | 剣桔梗 (けんききょう) | Sword balloon flower |

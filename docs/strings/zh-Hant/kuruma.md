@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `genji-guruma` name | 源氏牛車輪 | 源氏車 (げんじぐるま) | Genji cart wheel |
 | `kazaguruma` name | 風車 | 風車 (かざぐるま) | Pinwheel |
 | `mutsu-wari-genji-guruma` name | 六等分的源氏車輪 | 六つ割り源氏車 (むつわりげんじぐるま) | Six-part Genji wheel |
+| `nanatsu-wari-genji-guruma` name | 七分源氏車輪 | 七つ割り源氏車 (ななつわりげんじぐるま) | Seven-part Genji wheel |
 | `mitsu-wari-genji-guruma` name | 三等分的源氏車輪 | 三つ割り源氏車 (みつわりげんじぐるま) | Three-part Genji wheel |
 | `maru-ni-genji-guruma` name | 圓框內的源氏牛車輪 | 丸に源氏車 (まるにげんじぐるま) | Genji cart wheel in a circle |
 | `hana-guruma` name | 輪緣如花瓣相疊的車輪 | 花車 (はなぐるま) | Overlapping flower-rimmed wheels |

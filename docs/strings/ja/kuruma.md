@@ -16,6 +16,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mutsu-wari-genji-guruma` name | 六つ割り源氏車 (むつわりげんじぐるま) | Six-part Genji wheel |
 | `mutsu-wari-genji-guruma` construction | 外輪と輪木をそれぞれ六つに分け、継ぎ目を互い違いにします。轂から外に向けて、幅の広がる輻を六本引きます。 | Divide the tyre and felloes into six pieces each, staggering their joins. Six widening spokes lead out from the hub. |
 | `mutsu-wari-genji-guruma` source, place | 右頁、二段目、右から二列目「六ッワリ源氏車」 | right page, second row, second column from the right: 六ッワリ源氏車 |
+| `nanatsu-wari-genji-guruma` name | 七つ割り源氏車 (ななつわりげんじぐるま) | Seven-part Genji wheel |
+| `nanatsu-wari-genji-guruma` construction | 丸い轂から七本の輻が外へ向かって広がり、七つの弧形の輪木につながります。まわりを幅広い外輪が囲み、輪木の一つ一つの真ん中に外輪の継ぎ目が来ます。上の輻はまっすぐ上を向きます。 | Seven spokes widen from a round hub to seven curved blocks. A broad rim runs round them, with one joint above the middle of each block. The top spoke points straight up. |
+| `nanatsu-wari-genji-guruma` source, place | 右頁、一段目、右から二列目「七ツ割源氏車」 | right page, first row, second column from the right: 七ツ割源氏車 |
 | `mitsu-wari-genji-guruma` name | 三つ割り源氏車 (みつわりげんじぐるま) | Three-part Genji wheel |
 | `mitsu-wari-genji-guruma` construction | 一つの円周に車輪の轂を三つ置きます。車輪を3分の1回転ずつ並べ、隣の車輪の外縁で切りそろえます。 | Place three cart-wheel hubs around one circle. Each wheel turns a third of the way around the layout and is cut back at its neighbour's outer edge. |
 | `mitsu-wari-genji-guruma` source, place | 右頁、一段目、右から三列目「三ッワリ源氏車」 | right page, first row, third column from the right: 三ッワリ源氏車 |

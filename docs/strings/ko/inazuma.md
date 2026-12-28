@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-inazuma` name | 번개 소용돌이 셋 | 三つ稲妻 (みついなづま) | Three lightning spirals |
 | `maru-ni-mitsu-inazuma` name | 원 안의 번개 소용돌이 셋 | 丸に三つ稲妻 (まるにみついなずま) | Three lightning spirals in a circle |
 | `itowa-ni-yotsu-inazumabishi` name | 실 고리 안의 번개 마름모 넷 | 糸輪に四つ稲妻菱 (いとわによついなづまびし) | Four lightning lozenges in a thread ring |
+| `hira-inazuma` name | 번개 소용돌이 | 稲妻 (いなづま) | Lightning spiral |
 | `inazumabishi` name | 번개 마름모 | 稲妻菱 (いなずまびし) | Lightning lozenge |
 | `maru-ni-inazumabishi` name | 원 안의 번개 마름모 | 丸に稲妻菱 (まるにいなずまびし) | Lightning lozenge in a circle |
 | `rokkaku-inazuma` name | 육각 번개 | 六角稲妻 (ろっかくいなずま) | Hexagonal lightning |

@@ -21,6 +21,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-fuji` name | 兩串紫藤 | 二つ藤 (ふたつふじ) | Two wisteria sprays |
 | `futatsu-fuji-domoe` name | 兩串紫藤巴紋 | 二つ藤巴 (ふたつふじどもえ) | Two wisteria tomoe |
 | `mukai-fuji` name | 相對藤 | 向かい藤 (むかいふじ) | Facing wisteria |
+| `futatsu-fuji-kuzushi` name | 變形的紫藤 | 二つ藤崩し (ふたつふじくずし) | Stylized wisteria |
+| `hatsuki-mitsu-fuji` name | 帶葉的三朵紫藤花 | 葉付き三つ藤 (はつきみつふじ) | Three wisteria flowers with leaves |
 | `yatsu-fuji` name | 八串紫藤 | 八つ藤 (やつふじ) | Eight wisteria sprays |
 | `ando-fuji` name | 安藤紫藤 | 安藤藤 (あんどうふじ) | Andō wisteria |
 | `naito-fuji` name | 內藤紫藤 | 内藤藤 (ないとうふじ) | Naitō wisteria |

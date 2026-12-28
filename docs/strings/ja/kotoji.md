@@ -8,6 +8,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kotoji` name | 琴柱 (ことじ) | Koto bridge |
 | `kotoji` construction | 一つの琴柱の頭を角形にし、肩を外に広げます。二本の足の間には上端が丸い長いすき間があります。 | A single koto bridge has a squared head, outward shoulders and two feet divided by a long rounded opening. |
 | `kotoji` source, place | 左頁、二段目、右から一列目「ことぢ」 | left page, second row, first column from the right: ことぢ |
+| `sue-kotoji` name | 据え琴柱 (すえことじ) | Set koto bridge |
+| `sue-kotoji` construction | 幅の広い曲がった帯で琴柱の足もとを作ります。上の両端はとがって内側に曲がり、足もとから伸びた三つ目の先は右を向きます。三つの先の後ろに弧を描く横木を置き、下に二つのすき間を残します。 | A broad curved band makes the foot of a koto bridge. Two pointed ends curl inward above it, and a third rises from the foot and turns to the right. A curved bar behind the three ends leaves two openings below. |
+| `sue-kotoji` source, place | 右頁、一段目、右から二列目「すへことじ」 | right page, first row, second column from the right: すへことじ |
 | `koto-no-tsume` name | 琴の爪 (ことのつめ) | Koto plectra |
 | `koto-no-tsume` construction | 短い琴の爪を三つ、三角形に並べます。細い軸を丸い頭の後ろから出し、縁を白く残します。 | Three short plectra form a triangle. Each narrow stem rises behind a rounded head with a pale rim. |
 | `koto-no-tsume` source, place | 右頁、三段目、右から四列目「琴の爪」 | right page, third row, fourth column from the right: 琴の爪 |

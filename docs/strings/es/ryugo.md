@@ -10,6 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mutsu-kasane-ryugo` name | Seis carretes de cuerda superpuestos en un hexágono | 六つ重ね輪鼓 (むつかさねりゅうご) | Six string-spun spools in a hexagon |
 | `maru-ni-ryugo` name | Carrete de cuerda en un círculo | 丸に輪鼓 (まるにりゅうご) | String-spun spool in a circle |
 | `futatsu-ryugo` name | Dos carretes de cuerda | 二つ輪鼓 (ふたつりゅうご) | Two string-spun spools |
+| `maru-ni-mitsu-ryugo` name | Tres carretes de cuerda en un círculo | 丸に三つ輪鼓 (まるにみつりゅうご) | Three string-spun spools in a ring |
 | `mitsu-ireko-ryugo` name | Tres carretes de cuerda encajados | 三つ入れ子輪鼓 (みついれこりゅうご) | Three nested string-spun spools |
 | `mitsu-narabi-ryugo` name | Tres carretes de cuerda en fila | 三つ並び輪鼓 (みつならびりゅうご) | Three string-spun spools in a row |
 | `mitsu-ryugo` name | Tres carretes de cuerda | 三つ輪鼓 (みつりゅうご) | Three string-spun spools |

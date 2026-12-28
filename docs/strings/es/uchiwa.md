@@ -9,8 +9,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `uchiwa` name | Abanico redondo | 団扇 (うちわ) | Round fan |
 | `ha-uchiwa` name | Abanico de plumas | 羽団扇 (はうちわ) | Feather fan |
 | `hitotsu-kara-uchiwa` name | Un abanico redondo chino | 一つ唐団扇 (ひとつからうちわ) | One Chinese round fan |
+| `kiku-uchiwa` name | Abanico de crisantemo | 菊団扇 (きくうちわ) | Chrysanthemum fan |
 | `kuwana-uchiwa` name | Abanico redondo de Kuwana | 桑名団扇 (くわなうちわ) | Kuwana round fan |
 | `takanoha-uchiwa` name | Abanico de plumas de halcón | 鷹の羽団扇 (たかのはうちわ) | Hawk-feather fan |
+| `takanoha-uchiwa-misuji` name | Abanico de plumas de halcón (tres franjas) | 鷹の羽団扇（三筋） (たかのはうちわ) | Hawk-feather fan (triple bars) |
 | `teasobi-uchiwa` name | Abanico redondo de juego | 手遊び団扇 (てあそびうちわ) | Hand-play round fan |
 | `tsuru-uchiwa` name | Abanico redondo con una enredadera de hojas | 蔓団扇 (つるうちわ) | Round fan with a leafy vine |
 | `hosowa-ni-nihon-uchiwa` name | Dos abanicos redondos en un aro fino | 細輪に二本団扇 (ほそわににほんうちわ) | Two round fans in a thin ring |

@@ -13,4 +13,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mitsu-ishi` name | 원 안의 돌 셋 | 丸に三つ石 (まるにみついし) | Three stones in a circle |
 | `mitsu-ishi` name | 돌 셋 | 三つ石 (みついし) | Three stones |
 | `maru-ni-sumitate-yotsume-ishi` name | 원 안에 모서리를 세운 돌 넷 | 丸に隅立て四つ目石 (まるにすみたてよつめいし) | Four stones on point in a circle |
+| `itowa-ni-mutsu-tsumi-ishi` name | 실 고리 안에 쌓은 돌 여섯 | 糸輪に六つ積み石 (いとわにむつつみいし) | Six stacked stones in a thread ring |
 | `sumitate-kokonotsu-ishidatami` name | 모서리를 세운 포석 아홉 | 隅立て九つ石畳 (すみたてここのついしだたみ) | Nine paving squares on point |
+| `jusan-ishi` name | 돌 열셋 | 十三石 (じゅうさんいし) | Thirteen stones |

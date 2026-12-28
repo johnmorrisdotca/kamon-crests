@@ -12,3 +12,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oboro-suhama` name | 朦朧的洲濱 | 朧洲浜 (おぼろすはま) | Soft sandbar tray |
 | `tsuru-suhama` name | 蔓洲濱 | 蔓州浜 (つるすはま) | Vine sandbar |
 | `maru-ni-suhama` name | 圓框內的洲濱 | 丸に州浜 (まるにすはま) | Sandbar tray in a circle |
+| `kokumochi-suhama` name | 黑圓底上的洲濱 | 石持ち州浜 (こくもちすはま) | Sandbar tray on a black disc |

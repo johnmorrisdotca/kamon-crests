@@ -15,6 +15,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chukage-tsuru-no-maru` name | 中陰鶴の丸 (ちゅうかげつるのまる) | Mid-shadow crane in a circle |
 | `chukage-tsuru-no-maru` construction | 鶴を、二本の輪郭にはさまれた帯で描きます。二枚の翼が輪になり、翼の先から内側へ羽が一枚ずつ下がります。長い羽はくちばしの下へ回り、短い羽は首につきます。その中で頭は左を向き、首は右側を下って輪につき、先のとがった尾は左へ返ります。 | Draw the crane as bands between its paired outlines. The two wings make the ring, and a feather hangs inside from each wing tip: a long one that curls under the bill, and a short one that meets the neck. The head looks left inside them, the neck runs down the right to the ring, and the pointed tail turns back to the left. |
 | `chukage-tsuru-no-maru` source, place | 左頁、四段目、右から四列目「中陰つるの丸」 | left page, fourth row, fourth column from the right: 中陰つるの丸 |
+| `chuwa-ni-tsukuri-zuru` name | 中輪に作り鶴 (ちゅうわにつくりづる) | Stylized crane in a medium ring |
+| `chuwa-ni-tsukuri-zuru` construction | 中輪の中に左を向いた鶴を描きます。とがったくちばしは丸い空きの縁に届きます。首に沿って白い線を弓形の外縁の平らな足もとまで引き、尾の脇に短い弧を添えます。小さな輪で目を表します。 | In a medium ring a crane faces left. Its pointed beak reaches the edge of a round opening. A white line follows the neck down to the flat foot of the arch, with a short curve beside the tail. A small ring marks the eye. |
+| `chuwa-ni-tsukuri-zuru` source, place | 左頁、二段目、右から二列目「中わつくりつる」 | left page, second row, second column from the right: 中わつくりつる |
 | `korin-zuru` name | 光琳鶴 (こうりんづる) | Kōrin crane |
 | `korin-zuru` construction | 鶴を一つの黒い丸い形にまとめた、光琳風の紋です。上に伸びる頭には輪で囲んだ目を入れます。右側の長い白い線が体と翼を分け、下の短い線が尾を示します。上には小さな菱形を置きます。 | A crane reduced to one round black shape in the Kōrin manner. The head reaches up with a ringed eye, a long white line down the right parts the body from the wing, and a short line at the foot marks the tail. A small lozenge stands at the top. |
 | `korin-zuru` source, place | 右頁、一段目、右から一列目「こうりんつる」 | right page, first row, first column from the right: こうりんつる |

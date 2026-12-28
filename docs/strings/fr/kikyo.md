@@ -22,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-kikyo` name | Platycodon fleuri | 花桔梗 (はなききょう) | Flower balloon flower |
 | `yae-kikyo` name | Platycodon double | 八重桔梗 (やえききょう) | Double balloon flower |
 | `maru-ni-kikyo` name | Platycodon dans un cercle | 丸に桔梗 (まるにききょう) | Bellflower in a circle |
+| `ota-kikyo` name | Platycodon d’Ōta | 太田桔梗 (おおたききょう) | Ōta bellflower |
 | `maru-ni-yae-kikyo` name | Platycodon double dans un cercle | 丸に八重桔梗 (まるにやえききょう) | Double balloon flower in a circle |
 | `kikyo-bishi` name | Losange de platycodon | 桔梗菱 (ききょうびし) | Balloon flower lozenge |
 | `ken-kikyo` name | Platycodon à épée | 剣桔梗 (けんききょう) | Sword balloon flower |

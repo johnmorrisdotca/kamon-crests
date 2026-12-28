@@ -27,10 +27,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mokko` name | Quittenblüte im Kreis | 丸に木瓜 (まるにもっこう) | Quince blossom in a circle |
 | `maru-ni-kara-mokko` name | Chinesische Quittenblüte im Kreis | 丸に唐木瓜 (まるにからもっこう) | Chinese quince blossom in a circle |
 | `maru-ni-ken-mokko` name | Quittenblüte mit Schwert im Kreis | 丸に剣木瓜 (まるにけんもっこう) | Sword quince blossom in a circle |
+| `ka-bishi` name | Raute mit zwei halben Melonenblüten | 窠菱 (かびし) | Melon-frame flower lozenge |
 | `itowa-ni-nozoki-mokko` name | Hervorlugende Quittenblüte im Fadenring | 糸輪に覗き木瓜 (いとわにのぞきもっこう) | Peeping quince blossom in a thread ring |
 | `mitsuwari-ka` name | Drei geteilte Melonenrahmen | 三つ割り窠 (みつわりか) | Three split melon frames |
 | `mitsuwari-mokko` name | Drei geteilte Quittenblüten | 三つ割り木瓜 (みつわりもっこう) | Three split quince blossoms |
 | `tsuru-mokko` name | Quittenblüte mit Ranken | 蔓木瓜 (つるもっこう) | Quince blossom with vines |
 | `uri-ni-chigai-takanoha` name | Gekreuzte Habichtsfedern in der Melone | 瓜に違い鷹の羽 (うりにちがいたかのは) | Crossed hawk feathers in a melon |
 | `ken-uri` name | Melone mit Schwert | 剣瓜 (けんうり) | Sword melon |
+| `ken-uri-nuki` name | Melone mit Schwertern (ohne äußere Lappen) | 剣瓜（外枠なし） (けんうり) | Sword melon without outer lobes |
 | `hotta-mokko` name | Hotta-Quittenblüte | 堀田木瓜 (ほったもっこう) | Hotta quince blossom |

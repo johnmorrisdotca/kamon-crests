@@ -15,12 +15,18 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hitotsu-kara-uchiwa` name | 一つ唐団扇 (ひとつからうちわ) | One Chinese round fan |
 | `hitotsu-kara-uchiwa` construction | 長い柄の上にとがった飾りを置きます。左右同じ形の地紙は、上と下が丸くふくらみ、中央が細くなります。それぞれに二つの巻きと九本の短い骨を白く抜きます。 | A long central handle ends in a pointed cap. The two matching halves of the fan have a rounded crown and foot with a narrow waist between them. Two curved scrolls and nine short ribs open in white on each half. |
 | `hitotsu-kara-uchiwa` source, place | 右頁、三段目、右から一列目「一ッ唐うちは」 | right page, third row, first column from the right: 一ッ唐うちは |
+| `kiku-uchiwa` name | 菊団扇 (きくうちわ) | Chrysanthemum fan |
+| `kiku-uchiwa` construction | 短い柄から先の丸い花びらを十一枚広げます。中央の一枚をまっすぐ立て、両脇に五対を並べます。柄に小さな巻きを二つ入れます。 | Eleven rounded petals spread from a short handle. The middle petal stands upright and five pairs open to either side. Two small scrolls curl into the handle. |
+| `kiku-uchiwa` source, place | 左頁、一段目、右から五列目「きくうちは」 | left page, first row, fifth column from the right: きくうちは |
 | `kuwana-uchiwa` name | 桑名団扇 (くわなうちわ) | Kuwana round fan |
 | `kuwana-uchiwa` construction | 白い内縁のある二つの面を打ち、その間に柄を引きます。一方から松葉のある松を五つ抜き、もう一方から一本の枝に付く細い葉の束を五つ抜きます。 | Strike two inked faces with pale inset rims and rule the handle between them. Cut out five needled pines and five veined sprays rooted in one branch. |
 | `kuwana-uchiwa` source, place | 左頁、二段目、右から四列目「桑名うちは」 | left page, second row, fourth column from the right: 桑名うちは |
 | `takanoha-uchiwa` name | 鷹の羽団扇 (たかのはうちわ) | Hawk-feather fan |
 | `takanoha-uchiwa` construction | 中央の羽を真上に置き、鷹の羽を左右に広げます。羽の先を丸くし、白い軸と三つのV字の模様を入れます。柄には小さな巻きを二つ置きます。 | Hawk feathers spread in pairs around the upright one. Each feather has a rounded tip, a white shaft and three V-shaped marks. The handle has two small scrolls. |
 | `takanoha-uchiwa` source, place | 右頁、一段目、右から二列目「鷹はうちハ」 | right page, first row, second column from the right: 鷹はうちハ |
+| `takanoha-uchiwa-misuji` name | 鷹の羽団扇（三筋） (たかのはうちわ) | Hawk-feather fan (triple bars) |
+| `takanoha-uchiwa-misuji` construction | 二つの巻きのある短い柄から先の丸い羽を十一枚広げます。各羽に白い軸を入れ、斜めの筋を三本ずつ並べます。中央の羽には三組の筋が見えます。 | Eleven rounded feathers spread from a short handle with two scrolls. Each feather has a white shaft and sloping bars in groups of three. Three groups show on the upright feather. |
+| `takanoha-uchiwa-misuji` source, place | 左頁、二段目、右から四列目「鷹羽うちは」 | left page, second row, fourth column from the right: 鷹羽うちは |
 | `teasobi-uchiwa` name | 手遊び団扇 (てあそびうちわ) | Hand-play round fan |
 | `teasobi-uchiwa` construction | まっすぐな骨のある丸い団扇に、くびれた柄と垂らした紐を付けます。二つの紐の端にそれぞれ小さな房を置きます。 | A round fan with ruled slats has a shaped handle and hanging cords. A small tassel ends each of the two cord paths. |
 | `teasobi-uchiwa` source, place | 右頁、二段目、右から三列目「手あそびうちは」 | right page, second row, third column from the right: 手あそびうちは |

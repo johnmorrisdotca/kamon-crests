@@ -23,6 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanatsuki-futaba-aoi` name | Deux feuilles de rose trémière avec fleur | 花付き二葉葵 (はなつきふたばあおい) | Two-leaved hollyhock with a flower |
 | `hosowa-ni-hana-tachi-aoi` name | Rose trémière dressée en fleurs dans un anneau fin | 細輪に花立ち葵 (ほそわにはなたちあおい) | Flowering standing hollyhock in a fine ring |
 | `matsuba-aoi` name | Rose trémière à aiguilles de pin | 松葉葵 (まつばあおい) | Pine-needle hollyhock |
+| `wari-tachi-aoi` name | Rose trémière dressée divisée | 割り立ち葵 (わりたちあおい) | Split standing hollyhock |
 | `maru-ni-hidari-hanare-aoi` name | Rose trémière détachée à gauche dans un cercle | 丸に左離れ葵 (まるにひだりはなれあおい) | Left-parted hollyhock in a circle |
 | `tachi-aoi` name | Rose trémière dressée | 立ち葵 (たちあおい) | Standing hollyhock |
 | `maru-ni-tachi-aoi` name | Rose trémière dressée dans un cercle | 丸に立ち葵 (まるにたちあおい) | Standing hollyhock in a circle |

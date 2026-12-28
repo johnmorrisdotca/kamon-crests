@@ -27,9 +27,11 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-ogi` name | Trois éventails pliants | 三つ扇 (みつおうぎ) | Three folding fans |
 | `chigai-ogi` name | Deux éventails pliants croisés | 違い扇 (ちがいおうぎ) | Two crossed folding fans |
 | `maru-ni-chigai-ogi` name | Deux éventails pliants croisés dans un cercle | 丸に違い扇 (まるにちがいおうぎ) | Two crossed folding fans in a circle |
+| `chigai-ogi-bishi` name | Losange d’éventails pliants croisés | 違い扇菱 (ちがいおうぎびし) | Crossed fan lozenge |
 | `kasane-ogi` name | Deux éventails pliants superposés | 重ね扇 (かさねおうぎ) | Two overlapping folding fans |
-| `maru-ni-nihon-ogi` name | Deux éventails pliants dans un cercle | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
 | `nakahiraki-chigai-ogi` name | Deux éventails pliants croisés à demi ouverts | 中開き違い扇 (なかひらきちがいおうぎ) | Two crossed half-open folding fans |
+| `nihon-ogi` name | Deux éventails pliants | 二本扇 (にほんおうぎ) | Two folding fans |
+| `maru-ni-nihon-ogi` name | Deux éventails pliants dans un cercle | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
 | `ogi-bishi` name | Losange d’éventail pliant | 扇菱 (おうぎびし) | Folding-fan lozenge |
 | `shimabara-ogi` name | Éventail de Shimabara | 島原扇 (しまばらおうぎ) | Shimabara fan |
 | `mitsu-suehiro` name | Trois éventails suehiro | 三つ末広 (みつすえひろ) | Three suehiro fans |

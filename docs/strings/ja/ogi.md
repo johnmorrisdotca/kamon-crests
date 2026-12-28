@@ -78,15 +78,21 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-chigai-ogi` construction | 「違い扇」を中輪の中に収めます。閉じた扇二本を交差させ、重なりには白いすき間を残します。紋帳の「丸に二本扇」（35コマ、左頁、四段目、右から二列目）は別の組み合わせです。 | A medium ring encloses the two crossed folding fans. The closed fans cross with a white gap at the overlap. The book's 丸に二本扇 (frame 35, left page, fourth row, second column from the right) shows a different pair of fans. |
 | `maru-ni-chigai-ogi` source, place | 右頁、四段目、右から一列目「ちがひあふぎ」 | right page, fourth row, first column from the right: ちがひあふぎ |
 | `maru-ni-chigai-ogi` variant source | 1892年の紋帳に、この紋そのものの図はありません。図柄は36コマ、右頁、四段目、右から一列目の「ちがひあふぎ」から描いた、このパッケージの「違い扇」です。輪のない絵で中心からいちばん遠いのは二本の扇の柄の丸い端で、その距離は図の単位で93です。図柄を75.7÷93倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。 | No cell of its own in the 1892 crest book: the motif is the package's 違い扇 (chigai-ogi), drawn from frame 36, right page, fourth row, first column from the right: ちがひあふぎ. In the plain drawing, the rounded ends of the two handles are farthest from the centre, at 93 page units. The motif is scaled by 75.7 / 93 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge. |
+| `chigai-ogi-bishi` name | 違い扇菱 (ちがいおうぎびし) | Crossed fan lozenge |
+| `chigai-ogi-bishi` construction | 開いた扇を二本、逆向きに置いて菱形を作ります。上の扇は右に、下の扇は左に開きます。扇の紙の縁はまっすぐで、中骨が五本ずつ見えます。斜めの親骨が横の親骨二本の上に重なります。 | Two open fans face opposite ways to make a lozenge. The upper fan opens to the right and the lower one to the left. Each has a straight edge to its paper and five exposed ribs. The slanting guards cross over the two level ones. |
+| `chigai-ogi-bishi` source, place | 右頁、一段目、右から五列目「ちかい扇びし」 | right page, first row, fifth column from the right: ちかい扇びし |
 | `kasane-ogi` name | 重ね扇 (かさねおうぎ) | Two overlapping folding fans |
 | `kasane-ogi` construction | 開いた扇を二つ重ねます。丸い地紙はそれぞれの要を中心とする円弧で作り、奥の要を高いところに置きます。手前の要から丸い骨尻のある七本の骨を広げ、右の親骨と地紙の間に細い白を残します。 | Two open fans overlap. The rounded paper faces follow concentric arcs about their pivots, with the rear pivot set higher. Seven ribs radiate from the front pivot, with rounded feet and a fine white gap beside the right guard. |
 | `kasane-ogi` source, place | 右頁、三段目、右から二列目「かさねあふぎ」 | right page, third row, second column from the right: かさねあふぎ |
-| `maru-ni-nihon-ogi` name | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
-| `maru-ni-nihon-ogi` construction | 輪の中に閉じた扇を二本並べます。それぞれの扇はまっすぐな親骨の両側に先の広い地紙を置き、親骨の下に小さな丸い穴をあけます。 | Two closed fans stand side by side in a ring. Each has tapered paper panels beside a straight spine and a small round rivet hole at the foot. |
-| `maru-ni-nihon-ogi` source, place | 左頁、四段目、右から二列目「丸ニ二本扇」 | left page, fourth row, second column from the right: 丸ニ二本扇 |
 | `nakahiraki-chigai-ogi` name | 中開き違い扇 (なかひらきちがいおうぎ) | Two crossed half-open folding fans |
 | `nakahiraki-chigai-ogi` construction | 中ほどまで開いた扇を二つ交差させ、右の地紙を手前に置きます。それぞれの地紙に段のある先と要の上の短い円弧を作り、まっすぐな親骨を置きます。折り目には二本の細い白を入れます。 | Two half-open fans cross, with the right-hand paper in front. Each paper has a ruled stepped tip, a short arc above the pivot and a straight guard. Two narrow ruled seams mark the folds. |
 | `nakahiraki-chigai-ogi` source, place | 左頁、三段目、右から三列目「中ひらきちがひ扇」 | left page, third row, third column from the right: 中ひらきちがひ扇 |
+| `nihon-ogi` name | 二本扇 (にほんおうぎ) | Two folding fans |
+| `nihon-ogi` construction | 畳んだ扇を二本、横に並べて立てます。中央のまっすぐな骨の両側に紙を置き、柄のほうへ細くします。丸い先のそばに要の穴を一つずつ白く抜きます。 | Two closed folding fans stand upright side by side. The paper narrows towards the handle on each side of a straight central rib. A white rivet hole shows near each rounded end. |
+| `nihon-ogi` source, place | 左頁、二段目、右から五列目「二本あふき」 | left page, second row, fifth column from the right: 二本あふき |
+| `maru-ni-nihon-ogi` name | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
+| `maru-ni-nihon-ogi` construction | 輪の中に閉じた扇を二本並べます。それぞれの扇はまっすぐな親骨の両側に先の広い地紙を置き、親骨の下に小さな丸い穴をあけます。 | Two closed fans stand side by side in a ring. Each has tapered paper panels beside a straight spine and a small round rivet hole at the foot. |
+| `maru-ni-nihon-ogi` source, place | 左頁、四段目、右から二列目「丸ニ二本扇」 | left page, fourth row, second column from the right: 丸ニ二本扇 |
 | `ogi-bishi` name | 扇菱 (おうぎびし) | Folding-fan lozenge |
 | `ogi-bishi` construction | 開いた扇の段のある紙のふちと長い親骨二本を引きます。要から紙へ中骨を引き、もう一つの扇を半回転させて長い対角線に合わせます。 | Rule the stepped paper edge and the two long guards of one open fan. Rule its ribs from the pivot towards the paper. Turn the other fan half a revolution across the long diagonal. |
 | `ogi-bishi` source, place | 左頁、三段目、右から一列目「あふぎひし」 | left page, third row, first column from the right: あふぎひし |

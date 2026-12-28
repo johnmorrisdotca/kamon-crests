@@ -20,3 +20,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `narabi-kodo` name | 並び鼓胴 (ならびこどう) | Two drum bodies side by side |
 | `narabi-kodo` construction | 皮を張らない鼓の胴を二つ並べて立て、平らな端の角を合わせます。どれも両端に椀形があり、その間のふくらんだ胴とは鋭いくびれでつながります。 | Two drum bodies without their heads stand side by side, the corners of their flat ends meeting. Each has a cup at either end and a waisted barrel between, joined at sharp necks. |
 | `narabi-kodo` source, place | 右頁、二段目、右から四列目「ならびつゞみどう」 | right page, second row, fourth column from the right: ならびつゞみどう |
+| `mitsu-narabi-kodo` name | 三つ並び鼓胴 (みつならびつづみどう) | Three drum bodies side by side |
+| `mitsu-narabi-kodo` construction | 鼓の胴を三つ、横に並べて立てます。どの胴も上下に杯の形を付け、真ん中をふくらませます。平らな端の角を合わせ、胴の間に細長いすき間を二つ残します。 | Three drum bodies stand upright side by side. Each has a cup at either end and a barrel that swells in the middle. Their flat ends meet at the corners, leaving two long spaces between the bodies. |
+| `mitsu-narabi-kodo` source, place | 左頁、二段目、右から五列目「三ツならびつゞみどう」 | left page, second row, fifth column from the right: 三ツならびつゞみどう |

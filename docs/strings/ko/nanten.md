@@ -11,7 +11,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-oi-nanten` name | 서로 뒤쫓는 남천 셋 | 三つ追い南天 (みつおいなんてん) | Three chasing nandina |
 | `mitsuwari-nanten` name | 삼등분한 남천 | 三つ割り南天 (みつわりなんてん) | Three-part nandina |
 | `eda-nanten` name | 남천 가지 | 枝南天 (えだなんてん) | Nandina spray |
+| `fusen-nanten` name | 부선(浮線) 남천 | 浮線南天 (ふせんなんてん) | Floating-line nandina |
 | `kikko-nanten` name | 귀갑 남천 | 亀甲南天 (きっこうなんてん) | Tortoise-shell nandina |
 | `muko-nanten` name | 정면에서 본 남천 | 向こう南天 (むこうなんてん) | Nandina seen from the front |
 | `daki-nanten` name | 감싸 안은 남천 | 抱き南天 (だきなんてん) | Embracing nandina |
 | `nanten-bishi` name | 남천 마름모 | 南天菱 (なんてんびし) | Nandina lozenge |
+| `nanten-bishi-hanare-fusa` name | 남천 마름모（떨어진 열매 송이） | 南天菱（離れ房） (なんてんびしはなれふさ) | Nandina lozenge (separate bunches) |

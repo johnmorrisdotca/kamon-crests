@@ -23,4 +23,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `janome-takanoha` name | 뱀눈 모양 매의 깃 | 蛇の目鷹の羽 (じゃのめたかのは) | Snake's eye of hawk feathers |
 | `maru-ni-sanmai-takanoha` name | 원 안의 매의 깃 셋 | 丸に三枚鷹の羽 (まるにさんまいたかのは) | Three hawk feathers in a circle |
 | `sanbon-narabi-takanoha` name | 나란한 매의 깃 셋 | 三本並び鷹の羽 (さんぼんならびたかのは) | Three hawk feathers side by side |
+| `maru-ni-itsutsu-takanoha` name | 원 안의 매의 깃 다섯 | 丸に五つ鷹の羽 (まるにいつつたかのは) | Five hawk feathers in a circle |
+| `mutsu-takanoha` name | 매의 깃 여섯 | 六つ鷹の羽 (むつたかのは) | Six hawk feathers |
 | `yatsu-takanoha` name | 매의 깃 여덟 | 八つ鷹の羽 (やつたかのは) | Eight hawk feathers |

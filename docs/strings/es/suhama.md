@@ -12,3 +12,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oboro-suhama` name | Bandeja de banco de arena brumosa | 朧洲浜 (おぼろすはま) | Soft sandbar tray |
 | `tsuru-suhama` name | Banco de arena con zarcillos | 蔓州浜 (つるすはま) | Vine sandbar |
 | `maru-ni-suhama` name | Bandeja de banco de arena en un círculo | 丸に州浜 (まるにすはま) | Sandbar tray in a circle |
+| `kokumochi-suhama` name | Bandeja en forma de banco de arena sobre disco negro | 石持ち州浜 (こくもちすはま) | Sandbar tray on a black disc |

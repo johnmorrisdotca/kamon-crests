@@ -12,3 +12,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-hana-warabi` name | 圓框內的花形蕨 | 丸に花蕨 (まるにはなわらび) | Bracken blossom in a circle |
 | `katate-warabi-maru` name | 圓形的單側蕨 | 片手蕨丸 (かたてわらびまる) | One-hand bracken roundel |
 | `mitsuwari-warabi` name | 三等分的蕨 | 三つ割り蕨 (みつわりわらび) | Three-part bracken |
+| `warabi-mokko` name | 蕨葉木瓜花 | 蕨木瓜 (わらびもっこう) | Bracken quince blossom |

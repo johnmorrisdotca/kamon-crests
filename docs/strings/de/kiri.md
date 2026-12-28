@@ -31,6 +31,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-gosan-no-kiri` name | Paulownia im Kreis | 丸に五三桐 (まるにごさんのきり) | Paulownia in a circle |
 | `maru-ni-gosan-oni-kiri` name | Gezackte Paulownia, drei-fünf-drei, im Kreis | 丸に五三鬼桐 (まるにごさんおにきり) | Demon paulownia, three-five-three, in a circle |
 | `maru-ni-goshichi-no-kiri` name | Paulownia, fünf-sieben-fünf, im Kreis | 丸に五七桐 (まるにごしちのきり) | Five-seven-five paulownia in a circle |
+| `choban-giri` name | Tempelgong-Paulownia | 打板桐 (ちょうばんぎり) | Gong-plate paulownia |
 | `kiri-bishi` name | Paulowniaraute | 桐菱 (きりびし) | Paulownia lozenge |
 | `rikyu-giri` name | Rikyū-Paulownie | 利休桐 (りきゅうぎり) | Rikyū paulownia |
 | `mukai-kiri-bishi` name | Einander zugewandte Paulownien in der Raute | 向かい桐菱 (むかいきりびし) | Facing paulownias in a lozenge |

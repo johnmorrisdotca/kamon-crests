@@ -15,6 +15,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tama` name | 玉 (たま) | Sacred jewel with three flames |
 | `tama` construction | 大きな宝珠の中に、小さな宝珠が三つ重なります。上には筋を重ねた高い炎が立ち、両肩からは、中が渦を巻いた炎が一つずつ上がります。 | A large sacred jewel with three smaller jewels nested inside it, one point above another. A tall flame of nested lines stands on its top, and a flame with a coiled middle rises from each shoulder. |
 | `tama` source, place | 左頁、一段目、右から二列目「た満」 | left page, first row, second column from the right: た満 |
+| `mitsuwari-tama` name | 三つ割り玉 (みつわりたま) | Three-part sacred jewel |
+| `mitsuwari-tama` construction | 丸い形を三つの玉で分け、三分の一回転ずつ回して並べます。外側の辺は円に沿います。細いほうの端は、となりの玉の丸い端に沿って伸び、円の縁で角になります。どの玉にも、弓形の白い線を三本、丸い端へ向かって間を広げながら入れます。真ん中には、辺の曲がった三角のすき間を空けておきます。 | Three jewels share a disc, a third of a turn apart. The outer edge of each lies on the disc. Its tail runs along the round end of the next jewel to a corner at the rim, and three curved white lines cross it, wider apart towards its own round end. A three-sided space with curved edges stays open in the middle. |
+| `mitsuwari-tama` source, place | 右頁、一段目、右から三列目「三ツわり玉」 | right page, first row, third column from the right: 三ツわり玉 |
 | `chuwa-ni-tama` name | 中輪に玉 (ちゅうわにたま) | Sacred jewel in a medium ring |
 | `chuwa-ni-tama` construction | 宝珠を一つ、輪いっぱいに置きます。下は丸く、上はとがります。中の三つの輪は先で閉じ、内側ほど小さく高くなります。 | One sacred jewel fills a ring, round below and rising to a point. Three loops inside it close on the point, each smaller and higher than the last. |
 | `chuwa-ni-tama` source, place | 左頁、三段目、右から二列目「中ワニ玉」 | left page, third row, second column from the right: 中ワニ玉 |

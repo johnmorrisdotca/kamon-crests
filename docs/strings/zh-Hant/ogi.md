@@ -27,9 +27,11 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-ogi` name | 三把摺扇 | 三つ扇 (みつおうぎ) | Three folding fans |
 | `chigai-ogi` name | 交叉的兩把摺扇 | 違い扇 (ちがいおうぎ) | Two crossed folding fans |
 | `maru-ni-chigai-ogi` name | 圓框內交叉的兩把摺扇 | 丸に違い扇 (まるにちがいおうぎ) | Two crossed folding fans in a circle |
+| `chigai-ogi-bishi` name | 交叉摺扇菱形 | 違い扇菱 (ちがいおうぎびし) | Crossed fan lozenge |
 | `kasane-ogi` name | 重疊的兩把摺扇 | 重ね扇 (かさねおうぎ) | Two overlapping folding fans |
-| `maru-ni-nihon-ogi` name | 圓框內的兩把摺扇 | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
 | `nakahiraki-chigai-ogi` name | 半開而交叉的兩把摺扇 | 中開き違い扇 (なかひらきちがいおうぎ) | Two crossed half-open folding fans |
+| `nihon-ogi` name | 兩把摺扇 | 二本扇 (にほんおうぎ) | Two folding fans |
+| `maru-ni-nihon-ogi` name | 圓框內的兩把摺扇 | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
 | `ogi-bishi` name | 摺扇菱形 | 扇菱 (おうぎびし) | Folding-fan lozenge |
 | `shimabara-ogi` name | 島原扇 | 島原扇 (しまばらおうぎ) | Shimabara fan |
 | `mitsu-suehiro` name | 三把末廣扇 | 三つ末広 (みつすえひろ) | Three suehiro fans |

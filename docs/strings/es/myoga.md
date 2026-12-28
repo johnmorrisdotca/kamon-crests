@@ -8,7 +8,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `myoga` description | La forma básica de esta familia es «Myoga abrazado». Temas: Frutas y verduras. | この系統の基本の紋は「抱き茗荷」です。題材は果物や野菜です。 | The base crest of this family is “Embracing myoga”. Motifs: Fruit and vegetable. |
 | `daki-myoga` name | Myoga abrazado | 抱き茗荷 (だきみょうが) | Embracing myoga |
 | `hitotsu-myoga-tomoe` name | Un remolino de myoga | 一つ茗荷巴 (ひとつみょうがどもえ) | Single myoga whirl |
+| `daki-myoga-kuzushi` name | Myogas estilizados entrelazados | 抱き茗荷崩し (だきみょうがくずし) | Stylized embracing myoga |
 | `hanadaki-myoga` name | Dos brotes de myoga en flor | 花抱き茗荷 (はなだきみょうが) | Two flowering ginger shoots |
+| `korin-daki-myoga` name | Myogas enlazados al estilo de Korin | 光琳抱き茗荷 (こうりんだきみょうが) | Korin embracing myoga |
 | `myoga-bishi` name | Rombo de myoga | 茗荷菱 (みょうがびし) | Myoga lozenge |
 | `maru-ni-daki-myoga` name | Myoga abrazado en un círculo | 丸に抱き茗荷 (まるにだきみょうが) | Embracing myoga in a circle |
 | `chigai-myoga` name | Myogas cruzados | 違い茗荷 (ちがいみょうが) | Crossed myoga |

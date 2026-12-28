@@ -8,6 +8,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hitotsu-bishi` name | 一つ菱 (ひとつびし) | Single lozenge |
 | `hitotsu-bishi` construction | 横の長い菱形を一つ置きます。左右の角は、中心を通る横の線が外円と交わる点、上下の角は、縦の線が半径の0.76の円と交わる点です。辺はどれも端から端まで引いた直線です。 | One lozenge wider than it is high. Its side corners are where the level line through the centre meets the outer circle, and its top and bottom corners are where the upright line meets a circle 0.76 of the radius; each side is a line ruled full length. |
 | `hitotsu-bishi` source, place | 左頁、一段目、右から一列目「ひし」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, first column counted from the right: ひし (measured, and drawn with compass and ruler) |
+| `chukage-bishi` name | 中陰菱 (ちゅうかげびし) | Outlined lozenge |
+| `chukage-bishi` construction | 幅の広い帯で菱を一つ作り、内側を菱形に白く抜きます。二つの菱の中心をそろえ、どちらも上下の角より左右の角を遠くに置きます。 | One broad band forms a lozenge around a white lozenge. The two share a centre, with their side corners farther out than their top and bottom corners. |
+| `chukage-bishi` source, place | 左頁、二段目、右から四列目「中蔭ひし」 | left page, second row, fourth column from the right: 中蔭ひし |
 | `dai-hishi` name | だい菱 (だいひし) | Notched lozenge |
 | `dai-hishi` construction | 中心をそろえた横長の菱を二つ引きます。内側を白く残し、外側の各辺に長方形の切れ込みを等間隔に三つ入れます。 | Rule two broad concentric lozenges. Leave the inner lozenge open. Mark three equally spaced rectangular notches along each outer side. |
 | `dai-hishi` source, place | 右頁、三段目、右から四列目「だいひし」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, fourth column from the right: だいひし (measured, and drawn with compass and ruler) |
@@ -59,6 +62,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-bishi` name | 二つ菱 (ふたつびし) | Two lozenges |
 | `futatsu-bishi` construction | 同じ大きさの菱を二つ、一つを少し下にずらして重ねます。下の菱は上の菱の手前にあってそのまま残り、上の菱は、下の菱の縁との間に細い白線を残します。菱は中心から左右に90、上下に52で、二つの中心は50離れ、先は外の円の内側にあります。 | Two lozenges of one size, one a little below the other so that the lower one lies over the upper: the lower is whole, and the upper is left with a narrow white line between it and the edge of the lower. The lozenges are 90 wide to each side and 52 high, their centres 50 apart, so the tips stand inside the layout circle. |
 | `futatsu-bishi` source, place | 左頁、二段目、右から一列目「二ッひし」（上の菱に下の菱が重なった二つの菱。寸法を測り、コンパスと定規で描いたもの） | left page, second row, first column counted from the right: 二ッひし (two lozenges, the lower over the upper; measured, and drawn with compass and ruler) |
+| `futatsu-kasane-bishi` name | 二つ重ね菱 (ふたつかさねびし) | Two overlapping lozenges |
+| `futatsu-kasane-bishi` construction | 同じ大きさの菱を二つ重ね、上の菱を手前に置きます。上の菱の下側の二辺が後ろの菱に重なるところに、細い白線を残します。 | Two equal lozenges overlap, the upper one in front. A narrow white line follows its two lower edges where they cross the lozenge behind it. |
+| `futatsu-kasane-bishi` source, place | 左頁、二段目、右から三列目「二ツ重ねひし」 | left page, second row, third column from the right: 二ツ重ねひし |
 | `komochi-bishi` name | 子持ち菱 (こもちびし) | Parent and child lozenges |
 | `komochi-bishi` construction | 太い菱形の枠の内側に、細い菱形の線を一本入れます。太い枠を親、細い線を子に見立てた形です。四つの輪郭は中心がそろい、どれも高さが幅の三分の二です。 | A broad lozenge band has a thin lozenge line inside it, the parent and its child. All four outlines share a centre and are two thirds as high as they are wide. |
 | `komochi-bishi` source, place | 右頁、一段目、右から一列目「子持いし」 | right page, first row, first column from the right: 子持いし |
@@ -86,6 +92,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sangai-bishi` family source | 岩田（藤原氏） — 『日本紋章学』（1926年）656コマ | Iwata (Fujiwara) — Japanese Heraldry (1926), frame 656 |
 | `sangai-bishi` family source | 矢野（菅原氏） — 『日本紋章学』（1926年）657コマ | Yano (Sugawara clan) — Japanese Heraldry (1926), frame 657 |
 | `sangai-bishi` family source | 秋山（清和源氏小笠原支流） — 『日本紋章学』（1926年）656コマ | Akiyama (Seiwa Genji, Ogasawara branch) — Japanese Heraldry (1926), frame 656 |
+| `itowa-ni-sangai-bishi` name | 糸輪に三階菱 (いとわにさんがいびし) | Three-tier lozenge in a thread ring |
+| `itowa-ni-sangai-bishi` construction | 糸輪の中で菱を三つ重ねます。いちばん小さい菱を上に、いちばん幅の広い菱を下に置きます。三つを一つに塗り、左右に二つずつ切れ込みを残します。 | Three lozenges overlap inside a thread ring. The smallest is at the top and the widest at the bottom. Together they make one solid shape with two notches on each side. |
+| `itowa-ni-sangai-bishi` source, place | 左頁、二段目、右から一列目「糸わ三かいひし」 | left page, second row, first column from the right: 糸わ三かいひし |
 | `kasane-sangai-bishi` name | 重ね三階菱 (かさねさんがいびし) | Stacked three-storey lozenge |
 | `kasane-sangai-bishi` construction | 三つの菱形を、中心を通る縦の線の上に、一つずつ下に重ねて置きます。下の菱ほど大きく、上の菱の下に隠れ、となり合う菱の間に細い白を残します。横の角は、上の菱から順に、中心を通る縦の線から左右に、半径の0.53、0.74、0.96の距離にあります。白は、上の菱を、その中心はそのままに少し大きく広げた形で、辺はもとの菱の辺と平行に、一定の間隔を置いて走ります。辺はどれも端から端まで引いた直線です。 | Three whole lozenges, one over another on the upright line through the centre, each larger than the one above and lying under it, with a narrow white between neighbours. Their side corners stand 0.53, 0.74 and 0.96 of the radius out, and the white is the lozenge above struck a little larger about its own centre, so that its sides run parallel to the lozenge's at that distance. Every side is a line ruled full length. |
 | `kasane-sangai-bishi` source, place | 左頁、一段目、右から二列目「重ね三がいひし」（ひし形三つの重なり。寸法を測り、コンパスと定規で描いたもの） | left page, first row, second column counted from the right: 重ね三がいひし (three lozenges one over another; measured, and drawn with compass and ruler) |
@@ -108,12 +117,21 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-wari-bishi` name | 丸に割菱 (まるにわりびし) | Split lozenge in a circle |
 | `maru-ni-wari-bishi` construction | 横5に対して縦4の菱形を、辺と平行な細い白い十字で、同じ形の四つの菱に分けます。これを、直径の約14分の1の太さの輪の内側に割り付けます。 | A lozenge five wide to four high, cut into four like lozenges by a narrow white cross that runs along its sides, laid out inside a ring about a fourteenth of the diameter thick. |
 | `maru-ni-wari-bishi` source, place | 右頁、四段目、右から二列目「丸に武田ひし」、輪の中の四つの菱（寸法を測り、コンパスと定規で描いたもの） | right page, fourth row, second column counted from the right: 丸に武田ひし, four lozenges in a ring (measured, and drawn with compass and ruler) |
+| `yotsu-ishi` name | 四つ石 (よついし) | Four stones |
+| `yotsu-ishi` construction | 同じ大きさの正方形を四つ、中央に同じ大きさの白い正方形を残して十字に並べます。上下の石は、中央の空きの四隅で左右の石と接します。 | Four upright squares form a cross around an empty square of the same size. The top and bottom stones meet the left and right stones at the four corners of the opening. |
+| `yotsu-ishi` source, place | 右頁、二段目、右から一列目「四ツ石」 | right page, second row, first column from the right: 四ツ石 |
 | `itsutsu-bishi` name | 五つ菱 (いつつびし) | Five lozenges |
 | `itsutsu-bishi` construction | 同じ大きさの菱を五つ置きます。一つは真ん中、あとは上、右、下、左です。となり合う菱どうしは細い白線一本分だけ離します。真ん中の菱が手前にあり、ほかの四つは、真ん中の菱の縁との間に細い白線を残します。菱は中心から左右に44、上下に30です。 | Five lozenges of one size: one in the middle, and one above, at the right, below and at the left, each a narrow white line from the next. The middle one lies over the other four, which are left with a narrow white line between them and its edges. The lozenges are 44 wide to each side and 30 high. |
 | `itsutsu-bishi` source, place | 右頁、一段目、右から四列目「五ッひし」（真ん中の菱がまわりの四つの上に重なった五つの菱。寸法を測り、コンパスと定規で描いたもの） | right page, first row, fourth column counted from the right: 五ッひし (five lozenges, the middle one over the four round it; measured, and drawn with compass and ruler) |
 | `itsutsu-ishi` name | 五つ石 (いつついし) | Five stones |
 | `itsutsu-ishi` construction | 同じ大きさの、角を上下左右に向けた正方形を五つ、角と角でつなぎます。一つは真ん中、あとは上、右、下、左で、どれも角で真ん中の正方形に触れます。正方形は中心から左右に32、上下に32で、左右の二つの角は外の円の上にあります。 | Five squares of one size, each with its corners up, down, left and right, joined corner to corner: one in the middle, and one above, at the right, below and at the left, each touching the middle one at a corner. The squares are 32 to each side and 32 up and down, so the two side corners stand on the layout circle. |
 | `itsutsu-ishi` source, place | 右頁、一段目、右から三列目「五ッ石」（角と角でつながった五つの正方形。寸法を測り、コンパスと定規で描いたもの） | right page, first row, third column counted from the right: 五ッ石 (five squares with their corners up, down, left and right, joined corner to corner; measured, and drawn with compass and ruler) |
+| `maru-ni-itsutsu-ishi` name | 丸に五つ石 (まるにいつついし) | Five stones in a circle |
+| `maru-ni-itsutsu-ishi` construction | 輪の中に、辺を縦横に向けた正方形を五つ置きます。外側の四つはそれぞれ中央の正方形の角に一つずつ接し、外側の角と輪との間には白いすき間を残します。 | Five squares sit inside a circle, their sides upright and level. The four outer squares each touch one corner of the middle square. A white gap runs between the outer corners and the ring. |
+| `maru-ni-itsutsu-ishi` source, place | 右頁、一段目、右から一列目「丸ニ五ツ石」 | right page, first row, first column from the right: 丸ニ五ツ石 |
+| `maru-ni-itsutsu-kaku-ishi` name | 丸に五つ角石 (まるにいつつかくいし) | Five corner stones in a circle |
+| `maru-ni-itsutsu-kaku-ishi` construction | 輪の中に菱形の石を五つ、円に沿って並べます。それぞれの石は左右の角で隣の石と接し、五つの石の間に五つの先を持つ白い星ができます。 | Five lozenges form a circle inside a ring. Each touches its two neighbours at the side corners. The space between the five stones makes a white star with five points. |
+| `maru-ni-itsutsu-kaku-ishi` source, place | 右頁、二段目、右から四列目「丸く五ツ角石」 | right page, second row, fourth column from the right: 丸く五ツ角石 |
 | `tsunagi-bishi` name | 繋ぎ菱 (つなぎびし) | Linked lozenges |
 | `tsunagi-bishi` construction | 同じ大きさの菱を五つ、先と先でつなぎます。一つは真ん中、あとは上、右、下、左で、どれも先で真ん中の菱に触れます。菱は中心から左右に32、上下に22で、左右の二つの先は外の円の上にあります。 | Five lozenges of one size joined tip to tip: one in the middle, and one above, at the right, below and at the left, each touching the middle one at a tip. The lozenges are 32 wide to each side and 22 high, so the two side tips stand on the layout circle. |
 | `tsunagi-bishi` source, place | 右頁、四段目、右から四列目「つなぎひし」（先と先でつながった五つの菱。寸法を測り、コンパスと定規で描いたもの） | right page, fourth row, fourth column counted from the right: つなぎひし (five lozenges joined tip to tip; measured, and drawn with compass and ruler) |
