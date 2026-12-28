@@ -18,6 +18,8 @@ All notable changes to this project are written here. The format follows
 
 - **七曜 (`shichiyo`).** Redrawn from its own cell, frame 10 of the 1891 crest book, with smaller discs; it is no longer marked a variant. 1891年の紋帳の10コマにある図から描き直し、丸を小さくしました。「紋帳にない紋」の印は外しました。
 
+- **平角 (`hira-kaku`).** Redrawn from its own cell, frame 22 of the 1891 crest book, with a much broader band; it is no longer marked a variant. 1891年の紋帳の22コマにある図から描き直し、枠をずっと太くしました。「紋帳にない紋」の印は外しました。
+
 ### Fixed
 
 - **角切り千切 (`kakugiri-chigiri`).** A short bar now joins each lower ring to the upper one, as both books draw it. 下の輪を、二冊の紋帳のとおり短い棒で上の輪につなぎました。

@@ -4,7 +4,7 @@ import type { Builder } from "../construct/builder.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { C0, CX, CY, Path, R, poly, turn } from "../construct/geo.ts";
 import type { Pt } from "../construct/geo.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import type { CrestDef } from "./types.ts";
 import { defineCrest } from "./util.ts";
 
@@ -58,7 +58,7 @@ export const sumitachiKaku = defineCrest({
 });
 
 /**
- * The flat square frame 平角: the frame of 隅立ち角 with its sides level and upright. The two lines through the centre at 45 degrees
+ * The flat square frame 平角, its sides level and upright. The two lines through the centre at 45 degrees
  * meet the outer circle and the inner one in the eight corners, and the eight sides are ruled full length through them.
  */
 const hiraKakuBuild = (c: Builder, outer: number, inner: number): void => {
@@ -73,22 +73,8 @@ const hiraKakuBuild = (c: Builder, outer: number, inner: number): void => {
 
 export const hiraKaku = defineCrest({
   id: "hira-kaku",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book prints the plain square frame only stood on its corner, すみたち角 (frame 19, right page, first row, third column from the right), the package's sumitachi-kaku. This is that cell's frame, the same size and the same band, set flat with its sides level and upright.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるただの四角い枠は、角を上下左右に向けた「すみたち角」（19コマ、右頁、一段目、右から三列目。このパッケージの「隅立ち角」）だけです。この紋は、その図の枠を、大きさも枠の太さもそのままに、辺を縦横にそろえて置いたものです。",
-  },
-  measured:
-    "The すみたち角 of the 1892 crest book (frame 19, right page, row 1, column 3 from the right), as the package's sumitachi-kaku reads it in the frame's own pixels: the outer square 300 across its corners and the inner one 219, so the inner is 0.72 of the outer and the band 0.14 of the outer side. Nothing else is measured: the frame is turned an eighth of a turn, the outer corners on the outer circle and the inner corners on a circle 26 inside it.",
-  source: {
-    ...SHINSEN_MONCHO,
-    frame: 19,
-    place: {
-      en: "right page, row 1, third column from the right: すみたち角, set flat (measured, and drawn with compass and ruler)",
-      ja: "右頁、一段目、右から三列目「すみたち角」を平らに置いたもの（寸法を測り、コンパスと定規で描いたもの）",
-    },
-    read: "2026-12-21",
-    measured: true,
-  },
+  measured: "Read from its own cell, at the middle of the printed lines: the outer square 238.5 wide and 252 high, the inner one 146 and 158. Drawn square (rule 16), the inner side is 0.62 of the outer and the band 0.19 of it, much broader than the frame of すみたち角 that the package's sumitachi-kaku is drawn from.",
+  source: { ...MEIJI_MONCHO, frame: 22, place: { en: "left page, first row, fifth column from the right: 平角", ja: "左頁、一段目、右から五列目「平角」" }, read: "2026-12-28", measured: true },
   name: { en: "Flat square", ja: "平角" },
   reading: "ひらかく",
   romaji: "hira kaku",
@@ -97,11 +83,11 @@ export const hiraKaku = defineCrest({
   families: [],
   aliases: ["hirakaku", "flat square frame", "square frame"],
   construction: {
-    en: "A square frame with its sides level and upright: the outer corners on the outer circle, the inner corners on a circle 26 inside it, the black between them. The two lines through the centre at 45 degrees meet the two circles in the eight corners, and the eight sides are ruled full length.",
-    ja: "辺を縦横にそろえた正方形の枠です。外側の角は外円の上、内側の角は外円より26内側の円の上に置き、その間を黒くします。中心を通る斜め45度の二本の直線が二つの円と交わる八つの点が角で、八つの辺は端から端まで引きます。",
+    en: "A square frame with its sides level and upright: the outer corners on the outer circle, the inner corners on a circle 0.62 of its radius, the black between them. The two lines through the centre at 45 degrees meet the two circles in the eight corners, and the eight sides are ruled full length.",
+    ja: "辺を縦横にそろえた正方形の枠です。外側の角は外円の上、内側の角は半径が外円の0.62の円の上に置き、その間を黒くします。中心を通る斜め45度の二本の直線が二つの円と交わる八つの点が角で、八つの辺は端から端まで引きます。",
   },
   build(c) {
-    hiraKakuBuild(c, 96, 70);
+    hiraKakuBuild(c, 96, 59.5);
   },
 });
 
