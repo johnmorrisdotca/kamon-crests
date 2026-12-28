@@ -93,14 +93,18 @@ const turn = (regions: Region[], degrees: number): Region[] => regions.map((regi
  */
 export const itowaMitsuwariIgetaBuild = (c: Builder, reach: number): void => {
   const innerRadius = Math.round(0.23 * reach * 2) / 2;
+  c.precision(3);
   c.stepRound(innerRadius);
   const at = (x: number, y: number): V => [x * reach, y * reach];
   const line = (a: V, b: V): Region => thickSeg(a, b, 2);
+  // Every slanted arm leans 30 degrees from level, so the turned copies fall on the same few parallel sets.
+  const slope = Math.tan(30 * DEG);
+  const fork = -0.69 + 0.23 * slope;
   const down = [
     line([0, -innerRadius], at(0, -0.69)),
-    ...[-0.23, 0.23].flatMap((x) => [line(at(x, -0.57), at(0, -0.69)), line(at(x, -0.57), at(x, -1.05))]),
+    ...[-0.23, 0.23].flatMap((x) => [line(at(x, fork), at(0, -0.69)), line(at(x, fork), at(x, -1.05))]),
   ];
-  const point = [-0.45, 0.45].map((x) => line(at(0, 0.7), at(x, 0.96)));
+  const point = [-0.45, 0.45].map((x) => line(at(0, 0.7), at(x, 0.7 + 0.45 * slope)));
   const hexagon: Region = [90, 30, 330, 270, 210, 150].map((angle, i, all) =>
     seg(onCircle([0, 0], innerRadius, angle * DEG), onCircle([0, 0], innerRadius, (all[(i + 1) % 6] as number) * DEG)));
   const cuts = [hexagon, ...[0, 120, 240].flatMap((angle) => turn([...down, ...point], angle))];
