@@ -1,6 +1,6 @@
 import { itsutsuOgiBuild } from "./drawn/itsutsu-ogi.ts";
 import { RING_GAP } from "../construct/builder.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { ogiChoBuild } from "./drawn/ogi-cho.ts";
 import { hakoOgiBuild } from "./drawn/hako-ogi.ts";
 import { mitsuKumiawaseOgiBuild, ogiGurumaBuild, sanbonChigaiOgiBuild, chigaiOgiBuild, kasaneOgiBuild, maruNiNihonOgiBuild, gangiOgiBuild, nakahirakiChigaiOgiBuild, hirakiSueOgiBuild, mutsuOgiBuild, nusaOgiBuild, niwaOgiBuild } from "./drawn/ogi.ts";
@@ -105,10 +105,7 @@ const CHIGAI_OGI_REACH = 93;
 
 export const maruNiChigaiOgi = defineCrest({
   id: "maru-ni-chigai-ogi",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the motif is the package's 違い扇 (chigai-ogi), drawn from frame 36, right page, fourth row, first column from the right: ちがひあふぎ. In the plain drawing, the rounded ends of the two handles are farthest from the centre, at 93 page units. The motif is scaled by 75.7 / 93 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は36コマ、右頁、四段目、右から一列目の「ちがひあふぎ」から描いた、このパッケージの「違い扇」です。輪のない絵で中心からいちばん遠いのは二本の扇の柄の丸い端で、その距離は図の単位で93です。図柄を75.7÷93倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。",
-  },
+  measured: "The 1891 crest book's cell (frame 37, left page, first row, fourth column from the right, 中わにちがひ扇) draws the two crossed closed fans in a ring, the one rising to the right on top. The fans are those of the package's 違い扇, measured from the 1892 book (frame 36, right page, fourth row, first column from the right), set in the package's medium ring (rule 6) with its usual white inside; the 1891 cell's ring is thinner, so its fans are a little larger.",
   name: { en: "Two crossed folding fans in a circle", ja: "丸に違い扇" },
   reading: "まるにちがいおうぎ",
   romaji: "maru ni chigai ōgi",
@@ -116,10 +113,10 @@ export const maruNiChigaiOgi = defineCrest({
   motifs: chigaiOgi.motifs,
   families: [],
   construction: {
-    en: "A medium ring encloses the two crossed folding fans. The closed fans cross with a white gap at the overlap. The book's 丸に二本扇 (frame 35, left page, fourth row, second column from the right) shows a different pair of fans.",
-    ja: "「違い扇」を中輪の中に収めます。閉じた扇二本を交差させ、重なりには白いすき間を残します。紋帳の「丸に二本扇」（35コマ、左頁、四段目、右から二列目）は別の組み合わせです。",
+    en: "A medium ring encloses the two crossed folding fans. The closed fans cross with a white gap at the overlap.",
+    ja: "「違い扇」を中輪の中に収めます。閉じた扇二本を交差させ、重なりには白いすき間を残します。",
   },
-  source: chigaiOgi.source,
+  source: { ...MEIJI_MONCHO, frame: 37, place: { en: "left page, first row, fourth column from the right: 中わにちがひ扇", ja: "左頁、一段目、右から四列目「中わにちがひ扇」" }, read: "2026-12-28", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
     c.zoom((inner - RING_GAP) / CHIGAI_OGI_REACH);

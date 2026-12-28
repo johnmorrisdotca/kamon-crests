@@ -1,6 +1,6 @@
 // Crests of made things: feathers, fans, wheels, a ship, the moon, and the patterns that became crests.
 import { RING_GAP } from "../construct/builder.ts";
-import { READ, SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, READ, SHINSEN_MONCHO } from "./books.ts";
 import { CX, Path, R, ngonPoints, poly } from "../construct/geo.ts";
 import { asanohaBuild, fanBuild, katabamiBuild, mikazukiBuild, wheelBuild as genjiWheel, yotsumeBuild } from "./drawn/plain.ts";
 import { funeBuild } from "./drawn/fune.ts";
@@ -200,11 +200,7 @@ export const gohonboneOgi = defineCrest({
 
 export const maruNiGohonboneOgi = defineCrest({
   id: "maru-ni-gohonbone-ogi",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book has no five-ribbed fan in a ring. Its fan is the package's 五本骨扇 gohonbone-ogi, measured from the fan of 五本骨日の丸扇 (frame 35, right page, third row, fourth column) without its sun disc, set in the package's medium ring (rule 6).",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。輪に入った五本骨の扇の図はありません。扇はこのパッケージの「五本骨扇」で、「五本骨日の丸扇」（35コマ、右頁、三段目、右から四列目）の扇を、日の丸をのぞいて測ったもので、このパッケージの中輪（ルール6）に入れています。",
-  },
-  measured: "The 1892 crest book has no cell for the five-bone fan in a ring. This is the plain five-bone fan, measured from the fan of the book's 五本骨日の丸扇 (frame 35, right page, third row, fourth column from the right) without its sun disc, set in the package's medium ring with the package's white inside it. No measure of the ring or of the fan's place in it comes from the book.",
+  measured: "The 1891 crest book's cell (frame 37, left page, second row, first column from the right, 丸にあふぎ) draws an open fan of five sticks in a ring. The fan is that of the package's 五本骨扇, measured from the fan of the 1892 book's 五本骨日の丸扇 (frame 35, right page, third row, fourth column from the right) without its sun disc, set in the package's medium ring (rule 6) with its usual white inside. The 1891 cell's ring is thinner and the ends of its sticks are drawn closer together.",
   name: { en: "Five-rib fan in a circle", ja: "丸に五本骨扇" },
   reading: "まるにごほんぼねおうぎ",
   romaji: "maru ni gohonbone ōgi",
@@ -216,7 +212,7 @@ export const maruNiGohonboneOgi = defineCrest({
     en: "The five-rib fan set in a ring about a tenth of the diameter thick, the smallest circle round the fan a narrow white line from the ring, so that its two paper corners stand that far from it.",
     ja: "直径の約10分の1の太さの輪の中に、五本骨扇を置きます。扇がちょうど収まる最小の円を、輪から細い白線一本分だけ離して置くので、地紙の両端の角もその分だけ輪から離れます。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 35, place: { en: "right page, third row, fourth column from the right: 五本骨日の丸扇 (the fan, without its sun disc; the ring is the package's)", ja: "右頁、三段目、右から四列目「五本骨日の丸扇」（日の丸を除いた扇。輪はこのパッケージのもの）" }, read: "2026-12-06", measured: true },
+  source: { ...MEIJI_MONCHO, frame: 37, place: { en: "left page, second row, first column from the right: 丸にあふぎ", ja: "左頁、二段目、右から一列目「丸にあふぎ」" }, read: "2026-12-28", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
     gohonOgiBuild(c, "fan", inner - RING_GAP);

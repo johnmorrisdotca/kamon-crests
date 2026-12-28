@@ -82,6 +82,8 @@ All notable changes to this project are written here. The format follows
 
 - **桔梗 and 丸に桔梗 (`kikyo`, `maru-ni-kikyo`).** Redrawn from their own cells, frame 40 of the 1891 crest book: each petal now runs out to a drawn-out tip and the stamens are longer. They are no longer variants. 1891年の紋帳の40コマの図から描き直し、花びらの先を細く引き、しべを長くしました。派生の扱いもやめました。
 
+- **丸に違い扇 and 丸に五本骨扇 (`maru-ni-chigai-ogi`, `maru-ni-gohonbone-ogi`).** Both have a cell of their own, frame 37 of the 1891 crest book, so they are no longer variants. The drawings are unchanged. どちらも1891年の紋帳の37コマに図があるので、派生の扱いをやめました。絵は変わりません。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。

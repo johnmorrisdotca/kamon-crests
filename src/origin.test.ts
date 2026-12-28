@@ -22,7 +22,7 @@ describe("a crest's origin", () => {
 
   it("marks the published crests that are not drawn from a cell of their own", () => {
     const marked = ["maru-ni-igeta", "kagome", "kikko-ni-katabami", "maru-ni-yamazakura", "maru-ni-mitsu-icho", "ogi", "hokake-bune", "mikazuki", "fuji-no-maru", "tonbo", "mukai-hashiai-karigane"];
-    marked.push("migi-futatsu-tomoe", "kumai-zasa", "gohonbone-ogi", "maru-ni-gohonbone-ogi", "maru-ni-daki-myoga", "maru-ni-mitsumori-kikko-ni-hanabishi");
+    marked.push("migi-futatsu-tomoe", "kumai-zasa", "gohonbone-ogi", "maru-ni-daki-myoga", "maru-ni-mitsumori-kikko-ni-hanabishi");
     marked.push("torii", "maru-ni-mitsuba-aoi", "maru-ni-tachi-aoi", "ichimonji", "maru-ni-yahazu", "maru-ni-shichiyo", "futatsu-hikiryo", "mitsu-hikiryo");
     marked.push("sangai-bishi", "maru-ni-kagome", "maru-ni-izutsu", "chidori", "maru-ni-kuyo");
     marked.push("itowa", "kokumochi");
