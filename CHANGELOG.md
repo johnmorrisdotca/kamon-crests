@@ -64,6 +64,8 @@ All notable changes to this project are written here. The format follows
 
 - **光琳桐 (`korin-kiri`).** The three veins the book draws from the joint are added, and the white slits inside the top buds are gone. 紋帳にある節から伸びる三本の葉脈を入れ、いちばん上のつぼみの中にあった白い筋をなくしました。
 
+- **花形井筒 (`hanagata-izutsu`).** The two well curbs now weave over and under each other as the 1892 cell prints them, and the rail ends are shorter. 紋帳の図のとおり、二つの井筒が上下交互に組み合わさる形にし、外に出る材の端を短くしました。
+
 ## [1.31.1] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。

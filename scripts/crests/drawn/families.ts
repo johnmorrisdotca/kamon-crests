@@ -5,7 +5,7 @@
 import { clockwiseOutline } from "../library/layers.ts";
 import type { Builder } from "../../construct/builder.ts";
 import { C0, CX, CY, Path, R } from "../../construct/geo.ts";
-import { DEG, carve, disc, lineLine, onPage, rotated, seg, toPath } from "../../construct/compass.ts";
+import { DEG, carve, carveWhere, disc, inside, lineLine, onPage, rotated, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Placing, Region, V } from "../../construct/compass.ts";
 
 /** The point at distance `r` from the centre at clock angle `deg` (0 straight up, clockwise). */
@@ -133,11 +133,44 @@ export const izutsuBuild = (c: Builder, part: string, reach: number, { turn = 0,
   c.fill(part, toPath(carve(izutsuRails(inner, outer, end), []), placing));
 };
 
-/** 花形井筒 (frame 6, right r1c2): two centres coincide, one set of well rails a half right angle from the other. */
+/**
+ * 花形井筒 (frame 6, right r1c2): two centres coincide, one well frame a half right angle from the other. Each frame's own
+ * corners are solid; where the two frames cross, the eight crossings go over and under in turn, the rail beneath parted from
+ * the one above by a white line down each of its sides. The rails are as wide as lets that line end on the corner it reaches.
+ * A quarter turn lays the weave on itself.
+ */
 export const hanagataIzutsuBuild = (c: Builder, part: string, reach: number): void => {
-  const [inner, outer, end] = [45, 65, 103];
-  const rails = izutsuRails(inner, outer, end);
-  const diagonal = rails.map((rail) => rail.map((piece) => rotated(piece, 45 * DEG)));
+  const [inner, gap, end] = [48, 2.4, 87];
+  const outer = inner * Math.SQRT2 - gap - 0.05;
+  const k = reach / Math.hypot(outer, end);
+  const way = (angle: number): V => [Math.cos(angle * DEG), Math.sin(angle * DEG)];
+  const bar = (angle: number): Region => {
+    const n = way(angle);
+    const middle: V = [(n[0] * (inner + outer)) / 2, (n[1] * (inner + outer)) / 2];
+    const half: V = [-n[1] * end, n[0] * end];
+
+    return thickSeg([middle[0] - half[0], middle[1] - half[1]], [middle[0] + half[0], middle[1] + half[1]], outer - inner);
+  };
+  const angles = [0, 45, 90, 135, 180, 225, 270, 315];
+  const bars = new Map(angles.map((angle) => [angle, bar(angle)]));
+  const crossings = [0, 90, 180, 270].flatMap((turn) =>
+    ([[90, 135], [45, 90]] as const).map(([over, under]) => ({ over: (over + turn) % 360, under: (under + turn) % 360 })),
+  );
+  /** Paper where a point of the rail beneath lies within the white line beside the rail above, clear of every other rail. */
+  const parted = (point: V): boolean =>
+    crossings.some(({ over, under }) => {
+      const out = point[0] * way(over)[0] + point[1] * way(over)[1];
+      if (!((out > inner - gap && out < inner) || (out > outer && out < outer + gap))) return false;
+
+      return angles.every((angle) => inside(bars.get(angle) as Region, point) === (angle === under));
+    });
+  // The two ruled sides of each white line.
+  const sides = crossings.flatMap(({ over }) => {
+    const n = way(over);
+
+    return [inner - gap, outer + gap].map((out) => seg([out * n[0] + end * n[1], out * n[1] - end * n[0]], [out * n[0] - end * n[1], out * n[1] + end * n[0]]));
+  });
+  const outlines = [...[...bars.values()].flat(), ...sides];
   c.guideCircle(C0, reach);
-  c.fill(part, toPath(carve([...rails, ...diagonal], []), { k: reach / Math.hypot(outer, end) }));
+  c.fill(part, toPath(carveWhere(outlines, (point) => [...bars.values()].some((rail) => inside(rail, point)) && !parted(point)), { k }), "evenodd");
 };
