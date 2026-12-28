@@ -14,6 +14,8 @@ All notable changes to this project are written here. The format follows
 
 - **変わり八重桜 (`kawari-yae-sakura`).** A double cherry blossom with sharply cleft front petals and rear petals cut in points, from frame 38 of the 1891 crest book. 手前の花びらを鋭く割り、奥の花びらをぎざぎざにした八重桜です。1891年の紋帳の38コマの図から描きました。
 
+- **八重花鉄線 (`hana-yae-tessen`).** A double clematis with a crown of stamens and a forked vein on each petal, from frame 36 of the 1891 crest book. 雄しべの冠と、花びらごとの二股の筋を持つ八重の鉄線です。1891年の紋帳の36コマの図から描きました。
+
 ### Changed
 
 - **丸に三つ引両 (`maru-ni-mitsu-hikiryo`).** Redrawn from its own cell, frame 42 of the 1891 crest book, as three broad bars, parted from each other and from the ring by narrow whites; it is no longer marked a variant. 1891年の紋帳の42コマにある図から描き直し、太い三本の棒を、互いにも輪とも細い白で分ける形にしました。「紋帳にない紋」の印は外しました。

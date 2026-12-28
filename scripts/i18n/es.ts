@@ -617,6 +617,7 @@ export default {
     "todo-tsuta": "Hiedra de los Tōdō",
     "tessen": "Clemátide",
     "yae-tessen": "Clemátide doble",
+    "hana-yae-tessen": "Flor de clemátide doble",
     "mitsu-tachi-tessen": "Tres clemátides erguidas",
     "mitsu-tessen": "Clemátide de tres pétalos",
     "goyo-tessen": "Clemátide de cinco pétalos",

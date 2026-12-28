@@ -1,6 +1,6 @@
 import { goyoTessenNakabanaBuild } from "./drawn/goyo-tessen-nakabana.ts";
 import { mitsuwariTessenBuild } from "./drawn/mitsuwari-tessen.ts";
-import { mitsuTachiTessenBuild, yaeTessenBuild } from "./drawn/tessen.ts";
+import { hanaYaeTessenBuild, mitsuTachiTessenBuild, yaeTessenBuild } from "./drawn/tessen.ts";
 import { tessenBuild } from "./drawn/tessen-plain.ts";
 import { kikuTessenBuild } from "./drawn/kiku-tessen.ts";
 import { mitsuTessenBuild } from "./drawn/mitsu-tessen.ts";
@@ -22,6 +22,23 @@ export const yaeTessen = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 34, place: { en: "left page, third row, third column from the right: 八重てつせん", ja: "左頁、三段目、右から三列目「八重てつせん」" }, read: "2026-11-26", measured: true },
   build(c) {
     yaeTessenBuild(c);
+  },
+});
+
+export const hanaYaeTessen = defineCrest({
+  id: "hana-yae-tessen",
+  name: { en: "Double-flowered clematis", ja: "八重花鉄線" },
+  reading: "やえはなてっせん",
+  romaji: "yae hana tessen",
+  frame: "none",
+  motifs: [{ motif: "clematis", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["八重花てつせん"],
+  construction: { en: "Six broad petals, each with a forked white vein, lie over six smaller points. A crown of twelve stamens stands at the middle with white round it.", ja: "二股の白い筋を入れた六枚の大きな花びらを、六つの小さな花びらの先に重ねます。中心には十二の先を持つ雄しべを置き、まわりに白を残します。" },
+  measured: "From its own cell, in the scan's pixels: the front petal tips 159 from the middle and the notches between them about 100; the rear points about as far out as the front ones; the stamen crown reaches about 60, with some thirteen points, drawn as twelve, two to a petal (rule 16).",
+  source: { ...MEIJI_MONCHO, frame: 36, place: { en: "left page, first row, first column from the right: 八重花てつせん", ja: "左頁、一段目、右から一列目「八重花てつせん」" }, read: "2026-12-28", measured: true },
+  build(c) {
+    hanaYaeTessenBuild(c);
   },
 });
 

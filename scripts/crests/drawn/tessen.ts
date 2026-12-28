@@ -70,3 +70,21 @@ export const mitsuTachiTessenBuild = (c: Builder): void => {
   }
   c.fill("clematis", toPath([disc([0, 0], 9.2)], { k: 1 }));
 };
+
+/** Six veined petals over six ruled rear points, with a twelve-pointed crown of stamens standing in white at the middle. */
+export const hanaYaeTessenBuild = (c: Builder): void => {
+  c.precision(3);
+  const angles = [0, 60, 120, 180, 240, 300];
+  const spoke = (r: number, turn: number): V => [r * Math.sin(turn * DEG), r * Math.cos(turn * DEG)];
+  const loop = (points: V[]): Region => points.map((p, i) => seg(p, points[(i + 1) % points.length] as V));
+  const star = (long: number, short: number): Region => loop(Array.from({ length: 24 }, (_, i) => spoke(i % 2 ? short : long, i * 15)));
+  const front = clematisOutline(95, 60);
+  const gap = clematisOutline(91, 63);
+  const rear = angles.map((turn) => loop([[0, 0], spoke(78, turn + 17), spoke(99, turn + 30), spoke(78, turn + 43)]));
+  const veins = angles.flatMap((turn) => [-6, 6].map((x) => rotateClematis(thickSeg([0, 82], [x, 46], 2.6), turn)));
+  c.guideCircle(C0, 96);
+  c.guideSpokes(12, 0, 96);
+  for (const point of rear) c.fill("clematis", toPath(carve([point], [gap]), { k: 1 }));
+  c.fill("clematis", toPath(carve([front], [...veins, star(39, 21)]), { k: 1 }));
+  c.fill("clematis", toPath([star(34, 17.5)], { k: 1 }));
+};

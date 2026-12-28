@@ -617,6 +617,7 @@ export default {
     "todo-tsuta": "Lierre des Tōdō",
     "tessen": "Clématite",
     "yae-tessen": "Clématite double",
+    "hana-yae-tessen": "Fleur de clématite double",
     "mitsu-tachi-tessen": "Trois clématites dressées",
     "mitsu-tessen": "Clématite à trois pétales",
     "goyo-tessen": "Clématite à cinq pétales",

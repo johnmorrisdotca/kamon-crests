@@ -617,6 +617,7 @@ export default {
     "todo-tsuta": "도도 담쟁이",
     "tessen": "클레마티스",
     "yae-tessen": "겹클레마티스",
+    "hana-yae-tessen": "겹꽃 철선",
     "mitsu-tachi-tessen": "세운 클레마티스 셋",
     "mitsu-tessen": "꽃잎 세 장의 클레마티스",
     "goyo-tessen": "꽃잎 다섯 장의 클레마티스",

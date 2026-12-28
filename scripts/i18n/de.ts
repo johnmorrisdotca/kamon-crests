@@ -617,6 +617,7 @@ export default {
     "todo-tsuta": "Tōdō-Efeu",
     "tessen": "Clematis",
     "yae-tessen": "Gefüllte Clematis",
+    "hana-yae-tessen": "Gefüllte Clematisblüte",
     "mitsu-tachi-tessen": "Drei aufrechte Clematis",
     "mitsu-tessen": "Dreiblättrige Clematis",
     "goyo-tessen": "Fünfblättrige Clematis",

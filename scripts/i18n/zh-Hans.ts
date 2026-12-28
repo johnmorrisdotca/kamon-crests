@@ -617,6 +617,7 @@ export default {
     "todo-tsuta": "藤堂常春藤",
     "tessen": "铁线莲",
     "yae-tessen": "重瓣铁线莲",
+    "hana-yae-tessen": "重瓣花铁线莲",
     "mitsu-tachi-tessen": "三朵直立的铁线莲",
     "mitsu-tessen": "三瓣铁线莲",
     "goyo-tessen": "五瓣铁线莲",
