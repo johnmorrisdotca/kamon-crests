@@ -10,6 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mutsu-kasane-ryugo` name | 육각 안에 겹친 류고 여섯 | 六つ重ね輪鼓 (むつかさねりゅうご) | Six string-spun spools in a hexagon |
 | `maru-ni-ryugo` name | 원 안의 류고 | 丸に輪鼓 (まるにりゅうご) | String-spun spool in a circle |
 | `futatsu-ryugo` name | 류고 둘 | 二つ輪鼓 (ふたつりゅうご) | Two string-spun spools |
+| `maru-ni-mitsu-ryugo` name | 원 안의 류고 셋 | 丸に三つ輪鼓 (まるにみつりゅうご) | Three string-spun spools in a circle |
 | `mitsu-ireko-ryugo` name | 겹쳐 끼운 류고 셋 | 三つ入れ子輪鼓 (みついれこりゅうご) | Three nested string-spun spools |
 | `mitsu-narabi-ryugo` name | 나란한 류고 셋 | 三つ並び輪鼓 (みつならびりゅうご) | Three string-spun spools in a row |
 | `mitsu-ryugo` name | 류고 셋 | 三つ輪鼓 (みつりゅうご) | Three string-spun spools |

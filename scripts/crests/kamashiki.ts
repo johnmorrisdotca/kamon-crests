@@ -1,5 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
-import { mutsuMusubiKamashikiBuild, tatamiKamashikiBuild, yatsuKamashikiBuild } from "./drawn/kamashiki.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { mutsuKamashikiBuild, mutsuMusubiKamashikiBuild, tatamiKamashikiBuild, yatsuKamashikiBuild } from "./drawn/kamashiki.ts";
 import { defineCrest } from "./util.ts";
 
 export const tatamiKamashiki = defineCrest({
@@ -54,4 +54,22 @@ export const yatsuKamashiki = defineCrest({
   measured: "Eight rings overlap their neighbours and cross an inner ring around a broad open space. The print uses nearly equal widths throughout the interlace.",
   source: { ...SHINSEN_MONCHO, frame: 18, place: { en: "left page, fourth row, third column from the right: 八ッかましき", ja: "左頁、四段目、右から三列目「八ッかましき」" }, read: "2026-11-27", measured: true },
   build: yatsuKamashikiBuild,
+});
+
+export const mutsuKamashiki = defineCrest({
+  id: "mutsu-kamashiki",
+  name: { en: "Six-loop pot stand", ja: "六つ釜敷" },
+  reading: "むつかましき",
+  romaji: "mutsu kamashiki",
+  frame: "none",
+  motifs: [{ motif: "pot-stand", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["六ツかましき"],
+  source: { ...MEIJI_MONCHO, frame: 22, place: { en: "right page, first row, third column from the right: 六ツかましき", ja: "右頁、一段目、右から三列目「六ツかましき」" }, read: "2026-12-26", measured: true },
+  measured: "In units of 1.6 print pixels: six rings about 43 across the radius to their outer line, 9 wide, with their centres 52 to 61 (mean 56.2) from the middle, and a seventh ring round the middle, 51 to its outer line. The six are made equal at sixths of the turn. At all six outer crossings the print lays each ring over the one before it, clockwise. At the inner crossings and where the rings meet the middle one its hand is not regular; ours goes over and under in turn throughout.",
+  construction: {
+    en: "Six equal rings stand round the middle, each crossing its two neighbours, with a seventh ring round the middle woven through them. Each ring lies over the one before it, clockwise, and a white gap at every crossing shows which is on top.",
+    ja: "中心のまわりに同じ大きさの輪を六つ、となりの輪と交わるように並べ、真ん中にもう一つの輪を通して組みます。どの輪も、時計回りで一つ手前の輪の上に重なります。交わるところに白いすき間を空けて、上下を見せます。",
+  },
+  build: mutsuKamashikiBuild,
 });

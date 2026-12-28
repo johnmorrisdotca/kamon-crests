@@ -11,3 +11,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `shinpo-gasa` name | 신보 삿갓 | 神宝笠 (しんぽうがさ) | Sacred-treasure hat |
 | `mitsu-kasa-no-maru` name | 삿갓 셋의 원형 | 三つ笠の丸 (みつかさのまる) | Three hats in a round |
 | `yagyu-gasa` name | 야규 삿갓 | 柳生笠 (やぎゅうがさ) | Yagyū hats |
+| `sangai-gasa` name | 삼단 삿갓 | 三蓋笠 (さんがいがさ) | Three-tier hat |

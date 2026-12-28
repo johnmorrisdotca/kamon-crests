@@ -118,6 +118,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mukai-fuji` name | 向かい藤 (むかいふじ) | Facing wisteria |
 | `mukai-fuji` construction | 向かい合う二房の藤を丸く並べます。それぞれの茎を編み合わせ、先端を短く巻きます。 | Two opposing wisteria sprays form a round shape. Their paired stalks interlace and end in short curls. |
 | `mukai-fuji` source, place | 右頁、四段目、右から四列目「むかひふぢ」 | right page, fourth row, fourth column from the right: むかひふぢ |
+| `futatsu-fuji-kuzushi` name | 二つ藤崩し (ふたつふじくずし) | Stylized wisteria |
+| `futatsu-fuji-kuzushi` construction | 藤の花を三つ、中心に向けて並べます。それぞれの丸い付け根を円の縁に置き、左右に葉を一枚ずつ添え、花の中央に短い白い筋を入れます。 | Three wisteria flowers point inwards. Each has a round cap on the rim, two leaves along the edge and a short white slit down the middle. |
+| `futatsu-fuji-kuzushi` source, place | 右頁、一段目、右から三列目「二ツふぢくづし」 | right page, first row, third column from the right: 二ツふぢくづし |
+| `hatsuki-mitsu-fuji` name | 葉付き三つ藤 (はつきみつふじ) | Three wisteria flowers with leaves |
+| `hatsuki-mitsu-fuji` construction | 小さな丸を囲んで、幅広い藤の花と葉を三つずつ交互に並べます。花の先は丸い山が三つあり、根元に短い白い筋を入れます。中心には白い点を一つ置きます。 | Three broad wisteria flowers alternate with three leaves around a small disc. Each flower has three rounded lobes and a short white slit. A white dot marks the centre. |
+| `hatsuki-mitsu-fuji` source, place | 右頁、一段目、右から五列目「葉つき三ツふぢ」 | right page, first row, fifth column from the right: 葉つき三ツふぢ |
 | `yatsu-fuji` name | 八つ藤 (やつふじ) | Eight wisteria sprays |
 | `yatsu-fuji` construction | 丸みのある小花をつけた、対になった八つの花房が、四弁の花を囲みます。丸い中心から細い筋を八本白く抜きます。 | Eight paired sprays with plump florets turn around the four-petalled flower. Eight fine rays are cut from its heart. |
 | `yatsu-fuji` source, place | 右頁、三段目、右から二列目「八ッ藤」 | right page, third row, second column from the right: 八ッ藤 |

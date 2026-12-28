@@ -8,7 +8,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `myoga` description | 这一类别的基本纹样是“相抱的蘘荷”。题材：水果和蔬菜。 | この系統の基本の紋は「抱き茗荷」です。題材は果物や野菜です。 | The base crest of this family is “Embracing myoga”. Motifs: Fruit and vegetable. |
 | `daki-myoga` name | 相抱的蘘荷 | 抱き茗荷 (だきみょうが) | Embracing myoga |
 | `hitotsu-myoga-tomoe` name | 单个蘘荷巴纹 | 一つ茗荷巴 (ひとつみょうがどもえ) | Single myoga whirl |
+| `daki-myoga-kuzushi` name | 变体相抱蘘荷 | 抱き茗荷崩し (だきみょうがくずし) | Stylized embracing myoga |
 | `hanadaki-myoga` name | 两枚带花的蘘荷 | 花抱き茗荷 (はなだきみょうが) | Two flowering ginger shoots |
+| `korin-daki-myoga` name | 光琳式相抱蘘荷 | 光琳抱き茗荷 (こうりんだきみょうが) | Korin embracing myoga |
 | `myoga-bishi` name | 蘘荷菱形 | 茗荷菱 (みょうがびし) | Myoga lozenge |
 | `maru-ni-daki-myoga` name | 圆框内相抱的蘘荷 | 丸に抱き茗荷 (まるにだきみょうが) | Embracing myoga in a circle |
 | `chigai-myoga` name | 交叉的蘘荷 | 違い茗荷 (ちがいみょうが) | Crossed myoga |

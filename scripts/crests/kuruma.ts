@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { nanatsuWariGenjiGurumaBuild } from "./drawn/nanatsu-wari-genji-guruma.ts";
 import { hanaGurumaBuild, kazagurumaBuild, kinoshitaGurumaBuild, mitsuWariGenjiGurumaBuild, mutsuWariGenjiGurumaBuild } from "./drawn/kuruma.ts";
 import { defineCrest } from "./util.ts";
 
@@ -90,4 +91,22 @@ export const hanaGuruma = defineCrest({
   measured: "Two similar wheels overlap on an upward diagonal. The front wheel shows a complete rim and spoke group. Only the upper and right rim and some joins of the back wheel remain visible.",
   source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "right page, third row, third column from the right: 花ぐるま", ja: "右頁、三段目、右から三列目「花ぐるま」" }, read: "2026-11-27", measured: true },
   build: hanaGurumaBuild,
+});
+
+export const nanatsuWariGenjiGuruma = defineCrest({
+  id: "nanatsu-wari-genji-guruma",
+  name: { en: "Seven-part Genji wheel", ja: "七つ割り源氏車" },
+  reading: "ななつわりげんじぐるま",
+  romaji: "nanatsu wari genji guruma",
+  frame: "none",
+  motifs: [{ motif: "wheel", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["七ツ割源氏車"],
+  source: { ...MEIJI_MONCHO, frame: 32, place: { en: "right page, first row, second column from the right: 七ツ割源氏車", ja: "右頁、一段目、右から二列目「七ツ割源氏車」" }, read: "2026-12-26", measured: true },
+  measured: "In the print the rim is about 171 pixels in radius, the outer and inner edges of the seven felloes about 123 and 94, and the hub about 20 across the radius and 25 high from its centre. On the 96 layout the radii are 96, 69, 53 and 13. The uneven spokes and felloe gaps are set to 19 and 17 degrees respectively. All seven places are spaced by a seventh of a turn. The rim joins are single white lines and the two lines at each felloe gap bound the white space between the blocks. The central mark is left out.",
+  construction: {
+    en: "Seven spokes widen from a round hub to seven curved blocks. A broad rim runs round them, with one joint above the middle of each block. The top spoke points straight up.",
+    ja: "丸い轂から七本の輻が外へ向かって広がり、七つの弧形の輪木につながります。まわりを幅広い外輪が囲み、輪木の一つ一つの真ん中に外輪の継ぎ目が来ます。上の輻はまっすぐ上を向きます。",
+  },
+  build: nanatsuWariGenjiGurumaBuild,
 });

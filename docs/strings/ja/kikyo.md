@@ -48,6 +48,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `musubi-kikyo` name | 結び桔梗 (むすびききょう) | Knotted balloon flower |
 | `musubi-kikyo` construction | 先のとがった帯を五本、中心のまわりに並べます。それぞれ次の帯の上を通り、花の中心に向かって巻きます。巻いた先と帯の間に白いすき間を残します。 | Five pointed bands turn around the centre. Each band passes over the next and rolls in towards the heart, with white left between the two ends of its curl. |
 | `musubi-kikyo` source, place | 右頁、四段目、右から三列目「むすびききやう」 | right page, fourth row, third column from the right: むすびききやう |
+| `ota-kikyo` name | 太田桔梗 (おおたききょう) | Ōta bellflower |
+| `ota-kikyo` construction | 中輪の中で、小さな丸い中心から先のとがった細い花びらを五枚広げます。花びらは互いに離れ、それぞれに中心から短い白いしべを一本伸ばします。 | Five narrow pointed petals spread from a small round centre inside a medium ring. A short white stamen runs along each petal from the centre. The five petals stand apart. |
+| `ota-kikyo` source, place | 右頁、一段目、右から四列目「太田きゝやう」 | right page, first row, fourth column from the right: 太田きゝやう |
 | `tsuru-kikyo` name | 蔓桔梗 (つるききょう) | Vine balloon flower |
 | `tsuru-kikyo` construction | 白いしべを入れた曲線の花びら五枚で、丸い中心を囲みます。となり合う花びらの間には細い蔓を通し、その先を二つに分けて円弧で巻きます。花びらと蔓は白いすき間で分けます。 | Five curved petals with a white ray in each surround a round heart. A narrow stem between each pair of petals forks at the rim into two compass curls. White gaps separate the vines from the petals. |
 | `tsuru-kikyo` source, place | 左頁、四段目、右から二列目「蔓桔梗」 | left page, fourth row, second column from the right: 蔓桔梗 |

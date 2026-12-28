@@ -1,7 +1,8 @@
+import { warabiMokkoBuild } from "./drawn/warabi-mokko.ts";
 import { hosowaNiHanaWarabiBuild } from "./drawn/hosowa-ni-hana-warabi.ts";
 import { mitsuTachiWarabiBuild, hanaWarabiBuild, mitsuwariWarabiBuild } from "./drawn/warabi.ts";
 import { RING_GAP } from "../construct/builder.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
 export const mitsuTachiWarabi = defineCrest({
@@ -112,4 +113,22 @@ export const hosowaNiHanaWarabi = defineCrest({
   measured: "Frame 15, in units of the page. The middle of the ring's outer printed line is 148.7 pixels from the centre (3167, 714.5), so a unit is 1.549 pixels; the middle of the inner line is at 86, drawn as a ring 9 wide, a white line from 87 to 85 and the field inside 85. The heart's printed circle has radius 13.9 (drawn 2 wide on the middle line of 花蕨's heart ring, 13.75: black to 12.75 and white to 14.75). Upper loop: outer edge 35.4 to each side at 39 above the centre and 67.8 at the top, inner edge 25.1 to the side, heads 10.8 wide hanging to 53; lower loop: 35.1 to each side at 45 below, 78.2 at the bottom, heads to 62.7. Drawn: outer edge a circle of radius 28.5 about (7, 44) mirrored, inner edge a circle of radius 27 about (2, 42.5) on the other side of the centre line, a head of radius 5.5 about (6.7, 63), a parting 2.4 wide. The fronds' feet are read at 13 and 41 degrees above the level in the upper loop and about 50 and 57 below it in the lower, drawn at 31 and 49. Upright bars: 9.8 wide at the heart, 17.5 to 19 across the shoulders at 27, tips at 33.5 and 35.1 (drawn 10.4, 17.6, 34). Side bars: 5 to 6 wide, shoulders 17.3 to 18.3 across at 32.7, tips at 39.2 and 40.2 (drawn 6.2, 17.4, 39.7). The four cut-backs are read between 14 and 20 and between 33 and 42 degrees from the level, their points at 22 to 30 degrees, 72.8 to 76 from the centre (drawn 16 to 38 degrees, the point at 27 degrees, 74.8 out).",
   source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "right page, second row, second column from the right: 細ワ花ワらび", ja: "右頁、二段目、右から二列目「細ワ花ワらび」" }, read: "2026-12-22", measured: true },
   build: hosowaNiHanaWarabiBuild,
+});
+
+export const warabiMokko = defineCrest({
+  id: "warabi-mokko",
+  name: { en: "Bracken quince blossom", ja: "蕨木瓜" },
+  reading: "わらびもっこう",
+  romaji: "warabi mokkō",
+  frame: "none",
+  motifs: [{ motif: "bracken", count: 4, arrangement: "radial" }],
+  families: [],
+  aliases: ["わらび木瓜"],
+  source: { ...MEIJI_MONCHO, frame: 16, place: { en: "left page, first row, third column from the right: わらび木瓜", ja: "左頁、一段目、右から三列目「わらび木瓜」" }, read: "2026-12-26", measured: true },
+  measured: "At 1.6 pixels a unit the four lobes reach 79 to 95 from the centre. The horizontal pair is wider than the upright pair. The upright lobes reach 79 and the horizontal lobes 94. The two halves of each lobe are mirrored and the opposite lobes are equal. Each pair of curls turns inward at the shoulder. The four white divisions end where the lobes meet. The heart is about 13 in radius and the short bars reach 29. The centre dot is read as a compass mark.",
+  construction: {
+    en: "Four pairs of curling bracken tips form a quince flower. Each pair bends out from the centre and turns inward at the end. A small round centre has a short bar pointing into each of the four openings.",
+    ja: "巻いた蕨の先を二つずつ四組にして木瓜の花を作ります。どの組も中心から外へ曲がり、先を内側に巻きます。小さな丸い中心から短い棒を四本出し、それぞれのすき間に向けます。",
+  },
+  build: warabiMokkoBuild,
 });

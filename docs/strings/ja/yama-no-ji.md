@@ -18,3 +18,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `atamaawase-korin-mitsu-yama-no-ji` name | 頭合わせ光琳三つ山の字 (あたまあわせこうりんみつやまのじ) | Three Kōrin mountain characters, heads together |
 | `atamaawase-korin-mitsu-yama-no-ji` construction | 丸みのある「山」の字を三つ、同じ中心へ向けます。それぞれの肩を弧で広げ、円の縁に向かって先を細くします。 | Three rounded 山 forms face a common centre. Each opens into broad curved shoulders and narrows to a point against the circular edge. |
 | `atamaawase-korin-mitsu-yama-no-ji` source, place | 右頁、四段目、右から二列目「こうりん三ッ山の字」 | right page, fourth row, second column from the right: こうりん三ッ山の字 |
+| `mitsuwari-yama-no-ji` name | 三つ割り山の字 (みつわりやまのじ) | Three-part mountain character |
+| `mitsuwari-yama-no-ji` construction | 丸い形を三本の白い線で分け、「山」の字を三つ並べます。どの字も、足もとを円の縁に沿わせ、足もとに白い穴を一つ空けます。先の広がった真ん中の画は、三つとも中心で合わさります。真ん中の画と左右の画の間は白く空き、となりの字の同じすき間とつながります。 | A disc is parted by three white lines into three characters for mountain. Each character stands with its foot along the rim and a white opening in the foot, and the flared tops of the three middle strokes meet in the middle. The space between a middle stroke and a side stroke is white and joins the same space of the next character. |
+| `mitsuwari-yama-no-ji` source, place | 右頁、二段目、右から二列目「三ツわり山の字」 | right page, second row, second column from the right: 三ツわり山の字 |

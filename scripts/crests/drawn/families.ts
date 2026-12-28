@@ -2,6 +2,7 @@
 // and the crest's outermost circle at 100. Each build takes its proportions from the crest that calls it: some are measured
 // from the crest's own cell in the crest book of 1892, some from a public picture (never traced). Which one is named in each
 // crest's own note and in docs/provenance.md; the defaults written here are the older, picture-measured ones.
+import { clockwiseOutline } from "../library/layers.ts";
 import type { Builder } from "../../construct/builder.ts";
 import { C0, CX, CY, Path, R } from "../../construct/geo.ts";
 import { DEG, carve, disc, lineLine, onPage, rotated, seg, toPath } from "../../construct/compass.ts";
@@ -16,14 +17,18 @@ const polygon = (points: V[]): Region => points.map((p, i) => seg(p, points[(i +
  * The circle of the centres is struck at `ring`; the compass is stepped round it from the top for three and for six, and the
  * diameters are ruled through the centres for the rest. Each disc is `r` across the radius, and the outermost of them reach 100.
  */
-export const discsBuild = (c: Builder, part: string, reach: number, o: { n: number; ring: number; r: number; centre?: number }): void => {
+export const discsBuild = (c: Builder, part: string, reach: number, o: { n: number; ring: number; r: number; centre?: number; clockwise?: boolean }): void => {
   const placing: Placing = { k: reach / 100 };
   const k = placing.k;
   if (o.n === 3 || o.n === 6) c.stepRound(o.ring * k);
   else c.guideCircle(C0, o.ring * k);
   c.guideSpokes(o.n % 2 === 0 ? o.n / 2 : o.n, 0, reach);
-  if (o.centre !== undefined) c.fill(part, toPath([disc([0, 0], o.centre)], placing));
-  for (let i = 0; i < o.n; i += 1) c.fill(part, toPath([disc(at(o.ring, (360 * i) / o.n), o.r)], placing));
+  const fill = (centre: V, radius: number): void => {
+    const circle = disc(centre, radius);
+    c.fill(part, toPath([o.clockwise ? clockwiseOutline(circle) : circle], placing));
+  };
+  if (o.centre !== undefined) fill([0, 0], o.centre);
+  for (let i = 0; i < o.n; i += 1) fill(at(o.ring, (360 * i) / o.n), o.r);
 };
 
 /**

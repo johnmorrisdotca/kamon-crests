@@ -15,11 +15,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kokumochi-tachibana` name | 검은 원 위의 다치바나 | 石持ち橘 (こくもちたちばな) | Tachibana in a filled roundel |
 | `korin-tachibana` name | 고린 다치바나 | 光琳橘 (こうりんたちばな) | Kōrin tachibana |
 | `korin-tachibana-left` name | 고린 다치바나 (왼쪽 면 도안) | 光琳橘（左頁） (こうりんたちばな) | Kōrin tachibana (left-page design) |
+| `mitsuba-tachibana` name | 잎이 세 장인 귤나무 | 三つ葉橘 (みつばたちばな) | Three-leaf tachibana |
 | `tachibana-kuzushi` name | 변형한 다치바나 | 橘崩し (たちばなくずし) | Stylized tachibana |
 | `ura-tachibana` name | 뒷면에서 본 다치바나 | 裏橘 (うらたちばな) | Reverse tachibana |
 | `yae-muko-tachibana` name | 정면에서 본 겹다치바나 | 八重向こう橘 (やえむこうたちばな) | Double tachibana from the front |
 | `mitsu-tachibana-kuzushi` name | 변형한 다치바나 셋 | 三つ橘崩し (みつたちばなくずし) | Three stylized tachibana |
 | `rokkaku-tachibana` name | 육각 다치바나 | 六角橘 (ろっかくたちばな) | Hexagonal tachibana |
+| `itsutsu-tachibana` name | 귤나무 열매 다섯 | 五つ橘 (いつつたちばな) | Five tachibanas |
 | `maru-ni-tachibana` name | 원 안의 다치바나 귤 | 丸に橘 (まるにたちばな) | Tachibana orange in a circle |
 | `itowa-ni-tachibana` name | 실 고리 안의 다치바나 | 糸輪に橘 (いとわにたちばな) | Tachibana in a thin ring |
 | `daki-tachibana` name | 감싸 안은 다치바나 | 抱き橘 (だきたちばな) | Embracing tachibana |

@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsuru-no-maru` name | 圆形的鹤 | 鶴の丸 (つるのまる) | Crane in a circle |
 | `cho-no-ji-tsuru` name | “长”字形的鹤 | 長の字鶴 (ちょうのじづる) | Crane in the character 長 |
 | `chukage-tsuru-no-maru` name | 中阴线的圆形鹤 | 中陰鶴の丸 (ちゅうかげつるのまる) | Mid-shadow crane in a circle |
+| `chuwa-ni-tsukuri-zuru` name | 中圈内的变形鹤 | 中輪に作り鶴 (ちゅうわにつくりづる) | Stylized crane in a medium ring |
 | `korin-zuru` name | 光琳鹤 | 光琳鶴 (こうりんづる) | Kōrin crane |
 | `mai-zuru` name | 舞鹤 | 舞鶴 (まいづる) | Dancing crane |
 | `mamuki-tsuru-no-maru` name | 圆形的正面鹤 | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |

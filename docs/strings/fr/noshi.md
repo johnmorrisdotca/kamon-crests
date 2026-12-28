@@ -13,6 +13,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `noshi-cho` name | Papillon en papier plié | 熨斗蝶 (のしちょう) | Butterfly of folded paper |
 | `ori-noshi-cho` name | Papillon en noshi plié | 折り熨斗蝶 (おりのしちょう) | Folded noshi butterfly |
 | `tabane-noshi` name | Noshi en gerbe | 束ね熨斗 (たばねのし) | Bundled noshi |
+| `chigai-noshi` name | Noshi croisés | 違い熨斗 (ちがいのし) | Crossed noshi |
+| `futatsu-mukai-noshi` name | Deux noshi face à face | 二つ向かい熨斗 (ふたつむかいのし) | Two facing noshi |
+| `noshi-bishi` name | Losange de noshi | 熨斗菱 (のしびし) | Noshi lozenge |
 | `katabami-noshi` name | Oxalide en noshi | 片喰熨斗 (かたばみのし) | Noshi wood sorrel |
 | `noshi-no-maru` name | Bandes noshi dans un anneau | 熨斗の丸 (のしのまる) | Noshi strips in a ring |
 | `yukiwa-ni-chigai-ori-noshi` name | Noshi pliés croisés dans un anneau de neige | 雪輪に違い折り熨斗 (ゆきわにちがいおりのし) | Crossed folded noshi in a snow ring |

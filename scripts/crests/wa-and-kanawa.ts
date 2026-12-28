@@ -3,6 +3,8 @@ import { carve, disc, thickArc, toPath, type Region, type V } from "../construct
 import { C0, R, circle } from "../construct/geo.ts";
 import { kikuWaBuild } from "./drawn/kiku.ts";
 import { wachigaiBuild } from "./drawn/plain.ts";
+import { maruNiWariKanawaBuild } from "./drawn/wari-kanawa.ts";
+import { MEIJI_MONCHO } from "./books.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
@@ -120,4 +122,22 @@ export const chigaiKanawa = defineCrest({
   build(c) {
     wachigaiBuild(c, "linked-rings", R, { half: 33.5, outer: 66.5, inner: 55.5, mirror: true });
   },
+});
+
+export const maruNiWariKanawa = defineCrest({
+  id: "maru-ni-wari-kanawa",
+  name: { en: "Split metal rings in a circle", ja: "丸に割り金輪" },
+  reading: "まるにわりかなわ",
+  romaji: "maru ni wari kanawa",
+  frame: "ring-medium",
+  motifs: [{ motif: "linked-rings", count: 2, arrangement: "crossed" }],
+  families: [],
+  aliases: ["丸ニわり金わ"],
+  source: { ...MEIJI_MONCHO, frame: 18, place: { en: "left page, first row, third column from the right: 丸ニわり金わ", ja: "左頁、一段目、右から三列目「丸ニわり金わ」" }, read: "2026-12-26", measured: true },
+  measured: "In units of 1.6 print pixels the ring is 91.5 to its outer line and 14 wide, a little oval in print. Each half ring is 14.6 wide on a circle of 88; in the middle the two stand back to back with one line between them, and they cross 43 above and 47 below it. Ours has both halves alike, as wide as the ring, 15 of the 96. At the top the right half lies over the left one, at the bottom the left over the right, as printed.",
+  construction: {
+    en: "Two half rings stand back to back inside a ring of the same width and cross above and below the middle. The right one is on top at the upper crossing and the left one at the lower, with a white line where one passes over the other. Both stop just short of the ring.",
+    ja: "輪の中に、輪と同じ太さの半分の輪を二つ、背中合わせに置き、中心の上と下で交わらせます。上の交わりでは右の輪が、下の交わりでは左の輪が上になり、重なるところに白い線を入れます。どちらも、外の輪の少し手前で止めます。",
+  },
+  build: maruNiWariKanawaBuild,
 });

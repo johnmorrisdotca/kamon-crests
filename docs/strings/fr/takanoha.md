@@ -23,4 +23,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `janome-takanoha` name | Plumes de faucon en œil de serpent | 蛇の目鷹の羽 (じゃのめたかのは) | Snake's eye of hawk feathers |
 | `maru-ni-sanmai-takanoha` name | Trois plumes de faucon dans un cercle | 丸に三枚鷹の羽 (まるにさんまいたかのは) | Three hawk feathers in a circle |
 | `sanbon-narabi-takanoha` name | Trois plumes de faucon côte à côte | 三本並び鷹の羽 (さんぼんならびたかのは) | Three hawk feathers side by side |
+| `maru-ni-itsutsu-takanoha` name | Cinq plumes de faucon dans un cercle | 丸に五つ鷹の羽 (まるにいつつたかのは) | Five hawk feathers in a circle |
+| `mutsu-takanoha` name | Six plumes de faucon | 六つ鷹の羽 (むつたかのは) | Six hawk feathers |
 | `yatsu-takanoha` name | Huit plumes de faucon | 八つ鷹の羽 (やつたかのは) | Eight hawk feathers |

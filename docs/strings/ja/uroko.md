@@ -13,6 +13,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-uroko` family | 上原 (うえはら) | Uehara |
 | `mitsu-uroko` family | 古賀 (こが) | Koga |
 | `mitsu-uroko` family source | 奥村（平氏）、上原（平氏）、古賀（劉氏） — 『日本紋章学』（1926年）701コマ | Okumura (Taira) · Uehara (Taira) · Koga (Ryū clan) — Japanese Heraldry (1926), frame 701 |
+| `kokumochi-uroko` name | 石持ち鱗 (こくもちうろこ) | Scales on a black disc |
+| `kokumochi-uroko` construction | 黒い円の中に白い三角形の鱗を上に一つ、下に二つ置きます。三つの鱗の間に、逆さの黒い三角形が残ります。鱗の角と角の間には細い黒いすき間を残します。 | Three white triangular scales on a black disc, one above two. Their sides leave an upside-down black triangle in the middle. A narrow black gap separates the scales at their corners. |
+| `kokumochi-uroko` source, place | 右頁、二段目、右から五列目「石持うろこ」 | right page, second row, fifth column from the right: 石持うろこ |
 | `maru-ni-mitsu-uroko` name | 丸に三つ鱗 (まるにみつうろこ) | Three scales in a circle |
 | `maru-ni-mitsu-uroko` construction | 直径の約10分の1の太さの輪の中に、三つ鱗を、角が輪に触れないよう少し離して収めます。 | The three scales set inside a ring of about a tenth of the diameter, the triangle's corners a finger's width off it. |
 | `maru-ni-mitsu-uroko` source, place | 左頁、三段目、右から二列目「丸に三ッ鱗」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, third row, second column counted from the right: 丸に三ッ鱗 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |

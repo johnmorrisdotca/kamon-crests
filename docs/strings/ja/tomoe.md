@@ -86,6 +86,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hidari-mitsu-tomoe` family source | 石原、平井（宇多源氏佐々木庶流）、本間（清和源氏）、中沢（清和源氏） — 『日本紋章学』（1926年）639コマ | Ishihara · Hirai (Uda Genji, Sasaki junior branch) · Honma (Seiwa Genji) · Nakazawa (Seiwa Genji) — Japanese Heraldry (1926), frame 639 |
 | `hidari-mitsu-tomoe` family source | 松浦（嵯峨源氏）、堀、鎌田（藤原氏）、高山（平氏）、小池（藤原氏） — 『日本紋章学』（1926年）640コマ | Matsuura (Saga Genji) · Hori · Kamata (Fujiwara) · Takayama (Taira) · Koike (Fujiwara) — Japanese Heraldry (1926), frame 640 |
 | `hidari-mitsu-tomoe` family source | 桑原（菅原氏）、八木（日下部氏） — 『日本紋章学』（1926年）642コマ | Kuwabara (Sugawara clan) · Yagi (Kusakabe clan) — Japanese Heraldry (1926), frame 642 |
+| `kasane-mitsu-domoe` name | 重ね三つ巴 (かさねみつどもえ) | Three overlapping tomoe |
+| `kasane-mitsu-domoe` construction | 円の中を三つの太い巴で埋め、それぞれを隣の巴に重ねます。三本の白線は中心で合わさり、巴の頭で向きを変えて円の縁まで伸びます。 | Three broad tomoe share a disc. Each curls around the next one. Three white lines meet at the centre, turn sharply at the head of each comma and run out to the rim. |
+| `kasane-mitsu-domoe` source, place | 右頁、二段目、右から二列目「かさね三ツ巴」 | right page, second row, second column from the right: かさね三ツ巴 |
 | `komochi-mitsu-domoe` name | 子持ち三つ巴 (こもちみつどもえ) | Three tomoe with children |
 | `komochi-mitsu-domoe` construction | 広く曲がる三つの頭が、小さな巴を一つずつ抱きます。幅広い親と細い子を一緒に回します。 | Three wide curling heads each cradle a small second comma. The broad parents and their slender children turn together. |
 | `komochi-mitsu-domoe` note | 上の一対から大小の巴を作ります。組を120度ずつ離し、その中の小さな白を残します。 | Build the large and small comma from the upper pair. Set the three pairs 120° apart and keep the small gaps within them. |
@@ -94,6 +97,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kumi-tomoe` construction | 一つの巴を輪の形に巻きます。外側は、尾の先から丸い頭まで一つの円で、頭はその円に内側から接します。帯は尾の先から頭へ向かって、だんだん太くなります。この巴を三つ、三分の一回転ずつ回して組み合わせます。重なるところでは、どの巴も次の巴の上を通り、三つの頭の間に小さなあきができます。 | Each tomoe is curled into a ring. Its outer edge is one circle, from the tip of the tail round to the round head, which touches that circle from inside, and its band widens all the way from the tip to the head. Three of them, a third of a turn apart, are linked through one another. Wherever two meet, each passes over the next one round, and the heads enclose a small opening in the middle. |
 | `kumi-tomoe` note | 一つの巴を120度ずつ回します。白い切れ目は、上を通る巴のふちに沿います。 | Turn a single tomoe by equal thirds. The white cuts follow the edge of the tomoe that passes over. |
 | `kumi-tomoe` source, place | 右頁、四段目、右から三列目「組ともゑ」 | right page, fourth row, third column from the right: 組ともゑ |
+| `tsuru-tomoe` name | 弦巴 (つるともえ) | Three tomoe in a split ring |
+| `tsuru-tomoe` construction | 太い輪の中で三つの巴が左に回ります。上下の短いつなぎで輪の内側の白い部分を左右二つの弧の形に分けます。巴とつなぎの間には細い白線を残します。 | Three commas turn to the left inside a broad ring. Two short links at the top and bottom divide the white space into two curved openings. A fine white line separates the commas from the links. |
+| `tsuru-tomoe` source, place | 右頁、一段目、右から五列目「つるともへ」 | right page, first row, fifth column from the right: つるともへ |
 | `migi-mitsu-tomoe` name | 右三つ巴 (みぎみつどもえ) | Right three-comma tomoe |
 | `migi-mitsu-tomoe` construction | 外円を三等分します。丸い頭を、頭に接する肩の弧で外円につなぎます。次の外円上の点から尾の内側の弧を頭まで引き、先のとがった白いすき間を残します。同じ巴を三分の一回転ずつ回して置きます。 | Divide the outer circle into three equal arcs. Join each round head to the rim with a tangent shoulder. Sweep the inner tail from the next rim point to the head, leaving a pointed paper channel. Repeat the same comma at each third turn. |
 | `migi-mitsu-tomoe` source, place | 右頁、三段目、右から二列目「右三ッともゑ」 | right page, third row, second column from the right: 右三ッともゑ |

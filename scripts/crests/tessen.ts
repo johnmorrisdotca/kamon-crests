@@ -1,9 +1,11 @@
+import { goyoTessenNakabanaBuild } from "./drawn/goyo-tessen-nakabana.ts";
+import { mitsuwariTessenBuild } from "./drawn/mitsuwari-tessen.ts";
 import { mitsuTachiTessenBuild, yaeTessenBuild } from "./drawn/tessen.ts";
 import { tessenBuild } from "./drawn/tessen-plain.ts";
 import { kikuTessenBuild } from "./drawn/kiku-tessen.ts";
 import { mitsuTessenBuild } from "./drawn/mitsu-tessen.ts";
 import { goyoTessenBuild } from "./drawn/goyo-tessen.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
 export const yaeTessen = defineCrest({
@@ -126,4 +128,40 @@ export const goyoTessen = defineCrest({
     "Frame 34, left page, row 2, column 3 from the right, in the frame's own pixels from the middle of the printed lines, x to the right and y up from the middle of the heart, for the petal that stands upright. The print's five petals were turned onto one another about the heart and one shape read from the five together; the print's petals are unequal (those on the right are larger than those on the left), and their outlines differ from the drawn petal by up to about 7 pixels. The heart is a circle of radius 22. The three lobes: a circle of radius 28.5 about (-57.5, 105.4), one of 37.5 about (-10, 127.5) and one of 28.5 about (40, 118); they meet in notches at (-47.2, 132.0) and (24.6, 142.0), and reach 148.6, 165.4 and 153.1 from the middle, where the mean of the print's five outlines reaches about 148, 165 and 153. The long edge is ruled through (43, 90) and (60.5, 110.5): it meets the last lobe at (68.4, 119.8), and from its bend at (25.9, 70) an arc of radius 82 touching it runs into the heart at (6.4, 21.0). The turned edge's under side is an arc of radius 93 from the same point of the heart to (75.1, 59.7), a point on the next petal's first lobe 33 degrees below the level of that lobe's middle. The long edge passes 3.3 from the next petal's first lobe; in the print the two lines run into one there. The top lobe's reach, 165.4, is set on the layout circle: 0.580 unit per pixel. The printed lines of the turned edge and the heart are opened as white lines 1.6 wide.",
   source: { ...SHINSEN_MONCHO, frame: 34, place: { en: "left page, second row, third column from the right: 五ようてつせん", ja: "左頁、二段目、右から三列目「五ようてつせん」" }, read: "2026-12-21", measured: true },
   build: goyoTessenBuild,
+});
+
+export const mitsuwariTessen = defineCrest({
+  id: "mitsuwari-tessen",
+  name: { en: "Three-part clematis", ja: "三つ割り鉄線" },
+  reading: "みつわりてっせん",
+  romaji: "mitsuwari tessen",
+  frame: "none",
+  motifs: [{ motif: "clematis", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツ割てつせん"],
+  source: { ...MEIJI_MONCHO, frame: 36, place: { en: "left page, first row, fourth column from the right: 三ツ割てつせん", ja: "左頁、一段目、右から四列目「三ツ割てつせん」" }, read: "2026-12-26", measured: true },
+  measured: "The circle is about 314 pixels across. With radius 96, the petal corners stand about 29 to either side and 48 to 54 from the middle. The three petals and the three cups are made equal at thirds. The middle curl reaches about 44 from the middle and the two side curls about 72. Each of the three sets repeats the top set, smoothing the short broken lines. The petals and curls are white in the disc.",
+  construction: {
+    en: "Three pointed petals meet in the middle of a disc. Each has two corners on its sides and a tip at the rim. Between the petals three small cups sit against the rim. Three curling stamens grow from each cup and bend to the same side.",
+    ja: "丸い形の中心で、先のとがった花びら三枚を合わせます。どの花びらも左右に角があり、先は縁に届きます。花びらの間に小さな杯の形を三つ、縁に沿って置きます。一つの杯から三本のしべが伸び、同じ向きに巻きます。",
+  },
+  build: mitsuwariTessenBuild,
+});
+
+export const goyoTessenNakabana = defineCrest({
+  id: "goyo-tessen-nakabana",
+  name: { en: "Five-petalled clematis with a flower at the centre", ja: "五葉鉄線（中花）" },
+  reading: "ごようてっせん",
+  romaji: "goyō tessen",
+  frame: "none",
+  motifs: [{ motif: "clematis", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["五ようてつせん"],
+  source: { ...MEIJI_MONCHO, frame: 36, place: { en: "left page, second row, fifth column from the right: 五ようてつせん", ja: "左頁、二段目、右から五列目「五ようてつせん」" }, read: "2026-12-26", measured: true },
+  measured: "The five tips lie 158 to 171 pixels from the middle. The shoulders reach about 65 units at radius 96 and the notches about 62. The five petals are made equal at fifths. The smaller flower is about 68 across, and its six points are made equal at sixths. The print has two curved marks inside it. This cell shares its label with the five whirling petals in frame 34 of the 1892 book.",
+  construction: {
+    en: "Five broad petals with pointed tips surround a smaller flower of six points. A forked white line runs along each of the five petals. Two short curved marks face each other in the middle.",
+    ja: "先のとがった幅広い花びら五枚で、六つの先を持つ小さな花を囲みます。五枚の花びらには、先が二つに分かれる白い筋を一本ずつ入れます。真ん中には短い弧を二本、向かい合わせに置きます。",
+  },
+  build: goyoTessenNakabanaBuild,
 });

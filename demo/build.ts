@@ -193,7 +193,8 @@ const renderName = async (mine: number) => {
   const names = { en: nameOf(spec(), { motifs: MOTIFS, turns: TURNS }, say, countName, "en"), ja: nameOf(spec(), { motifs: MOTIFS, turns: TURNS }, say, countName, "ja") };
   $("bld-name").textContent = ja() ? names.ja : names.en;
   $("bld-name-other").textContent = ja() ? names.en : names.ja;
-  const found = sameParts(MANIFEST, spec()).slice(0, 3);
+  const plain = (record: CrestRecord) => Number(record.variantKind === "base" || record.variantKind === "frame");
+  const found = [...sameParts(MANIFEST, spec())].sort((a, b) => plain(b) - plain(a)).slice(0, 3);
   // The same parts are the same crest only if they are drawn the same: the catalogue's own drawing is held against the composed one.
   const same = await Promise.all(found.map(async (record) => sameDrawing(built!.shapes, (await constructionOf(record.id))!.shapes)));
   if (mine !== token) return names;

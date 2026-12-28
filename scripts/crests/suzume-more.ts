@@ -1,3 +1,5 @@
+import { MEIJI_MONCHO } from "./books.ts";
+import { kokumochiSuhamaBuild } from "./drawn/kokumochi-suhama.ts";
 import { yotsuKanFukuraSuzumeBuild } from "./drawn/suzume-kan.ts";
 import { tsuruSuzumeBuild } from "./drawn/suzume-more.ts";
 import { cell } from "./kaku-meyui.ts";
@@ -37,4 +39,22 @@ export const yotsuKanFukuraSuzume = defineCrest({
     ja: "丸い雀を塗り、羽の間に細い白線を残します。円弧をつないで四つの環を塗ります。上下の環を浅く、左右の環を深くします。",
   },
   build: yotsuKanFukuraSuzumeBuild,
+});
+
+export const kokumochiSuhama = defineCrest({
+  id: "kokumochi-suhama",
+  name: { en: "Sandbar tray on a black disc", ja: "石持ち州浜" },
+  reading: "こくもちすはま",
+  romaji: "kokumochi suhama",
+  frame: "none",
+  motifs: [{ motif: "sandbar", count: 1, arrangement: "single" }, { motif: "black-disc", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["石持すはま"],
+  source: { ...MEIJI_MONCHO, frame: 45, place: { en: "right page, second row, second column from the right: 石持すはま", ja: "右頁、二段目、右から二列目「石持すはま」" }, read: "2026-12-26", measured: true },
+  measured: "The disc is about 300 pixels across. At radius 96 the upper lobe has radius 47 and stands 39 above the middle. The lower lobes have radii 41 and 43, and their centres lie about 48 to the side and 17 down. They are made equal and set to touch the disc, with the pointed roof centred. The upper lobe stops about 10 short of the rim. The small dots at the centres of the circles are read as compass marks.",
+  construction: {
+    en: "A white sandbar tray fills a black disc. One large round lobe sits above two smaller ones. A narrow gap rises between the lower lobes to a little pointed roof. The lower lobes touch the edge of the disc.",
+    ja: "黒い円の中に州浜を白く抜きます。大きな丸いふくらみを上に一つ、小さなものを下に二つ置きます。下の二つの間には細いすき間が上へ伸び、先が小さくとがります。下のふくらみは円の縁に接します。",
+  },
+  build: kokumochiSuhamaBuild,
 });

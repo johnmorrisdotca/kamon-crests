@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { fusenNantenBuild } from "./drawn/fusen-nanten.ts";
 import { edaNantenBuild } from "./drawn/eda-nanten.ts";
 import { mitsuNantenBuild } from "./drawn/nanten.ts";
 import { cell } from "./kaku-meyui.ts";
@@ -10,6 +11,7 @@ import { mitsuOiNantenBuild } from "./drawn/mitsu-oi-nanten.ts";
 import { mitsuwariNantenBuild } from "./drawn/mitsuwari-nanten.ts";
 import { musubiNantenBuild } from "./drawn/musubi-nanten.ts";
 import { nantenBishiBuild } from "./drawn/nanten-bishi.ts";
+import { nantenBishiHanareFusaBuild } from "./drawn/nanten-bishi-hanare-fusa.ts";
 
 export const mitsuNanten = defineCrest({
   id: "mitsu-nanten",
@@ -27,6 +29,23 @@ export const mitsuNanten = defineCrest({
     ja: "丸い中心のまわりに細い葉を三枚置きます。各葉に白い葉脈を引き、すき間に実の房を一つずつ入れます。",
   },
   build: mitsuNantenBuild,
+});
+
+export const nantenBishiHanareFusa = defineCrest({
+  id: "nanten-bishi-hanare-fusa",
+  name: { en: "Nandina lozenge (separate bunches)", ja: "南天菱（離れ房）" },
+  reading: "なんてんびしはなれふさ",
+  romaji: "nanten bishi hanare fusa",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 2, arrangement: "facing" }],
+  families: [],
+  source: { ...MEIJI_MONCHO, frame: 28, place: { en: "left page, second row, first column from the right: 南天びし", ja: "左頁、二段目、右から一列目「南天びし」" }, read: "2026-12-26", measured: true },
+  measured: "The lozenge is about 310 pixels wide and 255 high. The gap between the bunches is about 50 pixels, or 16 percent of the width. Each bunch has a single berry at the stalk and two rows of three below it. The upper bunch is about 50 pixels wide and the lower about 40. Both are drawn at the mean width, with their centres on the upright axis. The four leaves use the mean of the two sides. The family’s leaf construction and berry highlights come from frame 23 of the 1892 book.",
+  construction: {
+    en: "Four leaves form a lozenge with a node at the top and another at the bottom. Each node has a flared stalk and a bunch of seven berries. One berry sits at the stalk and six more form two rows of three. A wide gap separates the two bunches.",
+    ja: "葉を四枚並べて菱形にし、上下の角に節を一つずつ置きます。それぞれの節から先の広がった軸を出し、実を七つ付けます。軸の先に実を一つ置き、その先に三つずつ二列に並べます。二つの房の間を広く空けます。",
+  },
+  build: nantenBishiHanareFusaBuild,
 });
 
 export const edaNanten = defineCrest({
@@ -208,4 +227,22 @@ export const nantenBishi = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, third row, third column from the right: 南天びし", ja: "左頁、三段目、右から三列目「南天びし」" }, read: "2026-12-22", measured: true },
   placementBuild: { module: new URL("./drawn/nanten-bishi.ts", import.meta.url), export: "nantenBishiBuild" },
   build: nantenBishiBuild,
+});
+
+export const fusenNanten = defineCrest({
+  id: "fusen-nanten",
+  name: { en: "Floating-line nandina", ja: "浮線南天" },
+  reading: "ふせんなんてん",
+  romaji: "fusen nanten",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["布仙南天"],
+  source: { ...MEIJI_MONCHO, frame: 28, place: { en: "left page, second row, second column from the right: 布仙南天", ja: "左頁、二段目、右から二列目「布仙南天」" }, read: "2026-12-26", measured: true },
+  measured: "The circle is about 328 pixels across. The two upper berries are about 28 pixels across, the three behind the front one about 40 and the front one 49. The side berries sit 22 units either side of the centre so the right highlight clears the front berry. The side leaves are about 132 and 142 pixels long, made equal here at 81 units. The upright leaf is 78 long. The rim and stalks use the mean of the two sides. The three lower leaves and five highlights use the family parts from frame 23 of the 1892 book. The mark touching the front berry’s outline is read as a blemish. All white lines are 1.15 units wide.",
+  construction: {
+    en: "Two long leaves arch around a circle, with a small berry at each inner tip. Four berries sit below them, one in front of the other three. Three leaves spread down from the bunch, each with a white vein. The middle leaf lies in front.",
+    ja: "二枚の長い葉を円に沿って曲げ、内側の先に小さな実を一つずつ付けます。その下に実を四つ集め、一つを手前に置きます。房から下へ葉を三枚広げ、それぞれに白い葉脈を一本入れます。真ん中の葉を手前にします。",
+  },
+  build: fusenNantenBuild,
 });

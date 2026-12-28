@@ -10,6 +10,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kaji-no-ha` source, place | 左頁、二段目、右から二列目「梶の葉」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, second column counted from the right: 梶の葉 (measured, and drawn with compass and ruler) |
 | `kaji-no-ha` family | 小松 (こまつ) | Komatsu |
 | `kaji-no-ha` family source | 小松 — 『日本紋章学』（1926年）333コマ | Komatsu — Japanese Heraldry (1926), frame 333 |
+| `futokage-kaji-no-ha` name | 太陰梶の葉 (ふとかげかじのは) | Broad-shadow paper-mulberry leaf |
+| `futokage-kaji-no-ha` construction | 五つの裂片の縁が波打つ梶の葉を、太い黒の輪郭で描きます。黒い葉脈を中央に立てて左右の裂片に分けます。下ではもう一本の葉脈を弧にして、左右の下の裂片まで伸ばします。 | A paper-mulberry leaf with a broad black rim around five scalloped lobes. A black vein rises through the middle and forks into the two side lobes. Another curves across the foot and ends in the two lower lobes. |
+| `futokage-kaji-no-ha` source, place | 左頁、一段目、右から五列目「太かげかぢのは」 | left page, first row, fifth column from the right: 太かげかぢのは |
 | `hana-kaji` name | 花梶 (はなかじ) | Paper-mulberry flower |
 | `hana-kaji` construction | ふちが波打つ広い花びらが五枚の、梶の花です。奥に三枚が広がり、手前に二枚が垂れ、どれにも長いひだが白く入ります。中央に種が十二個並びます。 | A paper-mulberry flower has five broad, wavy-edged petals. Three spread behind and two hang in front, all with long white folds, and twelve seeds lie in the middle. |
 | `hana-kaji` source, place | 左頁、一段目、右から四列目「花かぢ」 | left page, first row, fourth column from the right: 花かぢ |
@@ -19,6 +22,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oni-kaji-no-ha-bishi` name | 鬼梶の葉菱 (おにかじのはびし) | Demon paper-mulberry leaf lozenge |
 | `oni-kaji-no-ha-bishi` construction | ぎざぎざの鋭い梶の葉が一枚、切れ込みのある葉先を広げて菱の形を作ります。中央の葉脈から、細い葉脈がすべての葉先へ白く分かれ、下に短い茎がつきます。 | One paper-mulberry leaf with sharp teeth spreads its lobes into a lozenge. White veins run from the middle rib into every lobe, and a short stem stands below. |
 | `oni-kaji-no-ha-bishi` source, place | 左頁、二段目、右から三列目「おにかぢのはびし」 | left page, second row, third column from the right: おにかぢのはびし |
+| `nimai-kaji-no-ha` name | 二枚梶の葉 (にまいかじのは) | Two paper-mulberry leaves |
+| `nimai-kaji-no-ha` construction | 梶の葉を上下に二枚並べ、上の葉は左、下の葉は右に向けます。葉はそれぞれ五つの裂片に分かれ、曲がる白い主脈から細い葉脈を出します。反対側の端に短い柄を付けます。 | Two paper-mulberry leaves lie one above the other. The upper leaf points left and the lower one points right. Each has five lobes, a curved white midrib with branching veins and a short stalk at the other end. |
+| `nimai-kaji-no-ha` source, place | 左頁、二段目、右から五列目「二枚かぢのは」 | left page, second row, fifth column from the right: 二枚かぢのは |
+| `mitsu-oi-kaji-no-ha` name | 三つ追い梶の葉 (みつおいかじのは) | Three chasing paper-mulberry leaves |
+| `mitsu-oi-kaji-no-ha` construction | 梶の葉を三枚、中央を空けて追いかけるように並べます。葉はそれぞれ五つの裂片に分かれ、短い丸い柄が付いています。長い白い葉脈を次の葉の柄のほうへ曲げ、左右の裂片に四本の太い枝を伸ばします。 | Three paper-mulberry leaves chase one another around an open middle. Each has five lobes and a short rounded stalk. A long white vein curves towards the next stalk, with four main branches spreading into the side lobes. |
+| `mitsu-oi-kaji-no-ha` source, place | 左頁、一段目、右から四列目「三ツおひかぢのは」 | left page, first row, fourth column from the right: 三ツおひかぢのは |
 | `mitsuba-kaji-no-ha` name | 三つ梶の葉 (みつかじのは) | Three paper-mulberry leaves |
 | `mitsuba-kaji-no-ha` construction | 縁の丸い切れ込みをもつ梶の葉を三方向に回し、同じ形の柄を順に交差させます。 | One scalloped mulberry leaf turns three times, and the identical stalks cross in a cycle. |
 | `mitsuba-kaji-no-ha` source, place | 左頁、一段目、右から三列目「三ッかぢのは」 | left page, first row, third column from the right: 三ッかぢのは |
@@ -32,6 +41,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-daki-kaji-no-ha` construction | 「抱き梶の葉」を中輪の中に収めます。左右対称の葉と交差する柄をそのまま収めます。「丸に梶の葉」（17コマ、左頁、三段目、右から二列目）に入る葉は一枚です。 | A medium ring encloses the embracing paper-mulberry leaves. The mirrored leaves keep the crossing of their stalks. 丸に梶の葉 (frame 17, left page, third row, second column from the right) encloses one leaf. |
 | `maru-ni-daki-kaji-no-ha` source, place | 左頁、三段目、右から三列目「抱きかぢのは」 | left page, third row, third column from the right: 抱きかぢのは |
 | `maru-ni-daki-kaji-no-ha` variant source | 1892年の紋帳に、この紋そのものの図はありません。図柄は17コマ、左頁、三段目、右から三列目の「抱きかぢのは」から描いた、このパッケージの「抱き梶の葉」です。輪のない絵で中心からいちばん遠いのは二枚の葉の外側の下寄りの丸みで、その距離は図の単位で87.84です。図柄を75.7÷87.84倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。 | No cell of its own in the 1892 crest book: the motif is the package's 抱き梶の葉 (daki-kaji-no-ha), drawn from frame 17, left page, third row, third column from the right: 抱きかぢのは. In the plain drawing, the lower outside curves of the two leaves are farthest from the centre, at 87.84 page units. The motif is scaled by 75.7 / 87.84 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge. |
+| `wari-kaji-no-ha` name | 割り梶の葉 (わりかじのは) | Split paper-mulberry leaves |
+| `wari-kaji-no-ha` construction | 梶の葉を二つに分けて向かい合わせます。それぞれに外側を回る長い裂片が一つ、中央へ伸びる小さい裂片が二つあります。白い葉脈を左右から枝分かれさせ、下のすき間に二つに割れた柄を置きます。 | Two halves of a paper-mulberry leaf face each other. Each has a long lobe round the outside and two smaller lobes reaching into the middle. The white veins branch from the sides. A split stalk fills the space at the foot. |
+| `wari-kaji-no-ha` source, place | 左頁、一段目、右から三列目「わりかぢのは」 | left page, first row, third column from the right: わりかぢのは |
 | `hosowa-ni-mitsu-kaji` name | 細輪に三つ梶 (ほそわにみつかじ) | Three paper-mulberry leaves in a thin ring |
 | `hosowa-ni-mitsu-kaji` construction | 細輪の内側に、正面を向く梶の葉を上に一枚、傾けた葉を左右に一枚ずつ置きます。中央の直線の茎に沿って、左右の弧を立ち上げます。 | One upright leaf stands above a pair of angled leaves. Two curved arms rise beside a straight support inside a thin ring. |
 | `hosowa-ni-mitsu-kaji` source, place | 左頁、四段目、右から二列目「細ワニ三ッかぢ」 | left page, fourth row, second column from the right: 細ワニ三ッかぢ |

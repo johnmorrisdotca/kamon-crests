@@ -21,6 +21,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-fuji` name | Zwei Glyzinenzweige | 二つ藤 (ふたつふじ) | Two wisteria sprays |
 | `futatsu-fuji-domoe` name | Zwei Glyzinen-Tomoe | 二つ藤巴 (ふたつふじどもえ) | Two wisteria tomoe |
 | `mukai-fuji` name | Einander zugewandte Glyzinen | 向かい藤 (むかいふじ) | Facing wisteria |
+| `futatsu-fuji-kuzushi` name | Stilisierte Glyzine | 二つ藤崩し (ふたつふじくずし) | Stylized wisteria |
+| `hatsuki-mitsu-fuji` name | Drei Glyzinienblüten mit Blättern | 葉付き三つ藤 (はつきみつふじ) | Three wisteria flowers with leaves |
 | `yatsu-fuji` name | Acht Glyzinenzweige | 八つ藤 (やつふじ) | Eight wisteria sprays |
 | `ando-fuji` name | Andō-Glyzine | 安藤藤 (あんどうふじ) | Andō wisteria |
 | `naito-fuji` name | Naitō-Glyzine | 内藤藤 (ないとうふじ) | Naitō wisteria |

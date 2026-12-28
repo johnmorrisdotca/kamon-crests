@@ -18,9 +18,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hizumi-kaku-ni-san` name | 歪み角に三 (ひずみかくにさん) | Three bars in a warped square |
 | `hizumi-kaku-ni-san` construction | 上下左右に丸い先が四つあり、先と先の間は内へへこむ曲線で結んだ枠を、半径の約0.1の同じ太さの帯で描きます。先は、中心を通る縦横の線の上、中心から0.58のところを中心とする半径0.41の円の弧です。へこむ曲線は、斜めの線の上、中心から0.91のところを中心とする半径0.55の円の弧で、近い二つの円に接します。帯の内側の縁は、同じ中心で半径を帯の太さだけ変えた円の弧です。枠の中には、幅0.65、高さ0.18の横の棒を三本、間に0.14の白を置いて入れます。 | A frame with four rounded points at top, bottom and both sides, and a concave curve between each pair, drawn as a band of equal width 0.1 of the radius. The points are arcs of four circles of radius 0.41 about centres 0.58 out on the two upright lines through the middle, and each concave curve is an arc of a circle of radius 0.55 about a centre 0.91 out on a diagonal, touching the two nearest circles. The band's inner edge uses the same centres with each radius changed by the band's width. Inside the frame stand three level bars, each 0.65 across and 0.18 high, a white of 0.14 between them. |
 | `hizumi-kaku-ni-san` source, place | 右頁、三段目、右から二列目「ひずみ角ニ三」（ゆがんだ角の枠に三本の棒。寸法を測り、コンパスと定規で描いたもの） | right page, third row, second column counted from the right: ひずみ角ニ三 (three bars in a warped square frame; measured, and drawn with compass and ruler) |
+| `kakudate-kaku` name | 角立て角 (かくだてかく) | Solid square on its corner |
+| `kakudate-kaku` construction | 正方形を一つ、角が上になるように置き、中を黒く塗ります。中心を通る縦横の線が外円と交わる四つの点を角にします。 | A single solid square stands on one corner. The four points lie on the outer circle where the upright and level lines through the middle meet it. |
+| `kakudate-kaku` source, place | 左頁、二段目、右から二列目「角立角」 | left page, second row, second column from the right: 角立角 |
 | `kakuiri-kaku` name | 角入り角 (かくいりかく) | Square with stepped corners |
 | `kakuiri-kaku` construction | 中心をそろえて大小の正方形を描きます。それぞれの角を、互いに直角な二本の短い直線で内側に入れ、肩を二つの円弧で丸くします。二つの輪郭の間を太い四角の帯にします。 | Rule two concentric squares, one large and one small. Each corner steps in, with two short perpendicular sides and two round shoulders. The space between the two outlines makes a broad square band. |
 | `kakuiri-kaku` source, place | 右頁、二段目、右から四列目「角入角」（寸法を測り、コンパスと定規で描いたもの） | right page, row 2, fourth column from the right: 角入角 (measured, and drawn with compass and ruler) |
+| `kore-kaku` name | これ角 (これかく) | Oblong frame |
+| `kore-kaku` construction | 長い辺が水平になるように四角い枠を置きます。横の長さは縦の一倍半です。中に四角い穴を空け、四辺の幅をそろえます。 | A rectangular frame lies with its long sides level. The width is one and a half times the height. A rectangular opening leaves a band of the same width on all four sides. |
+| `kore-kaku` source, place | 左頁、二段目、右から三列目「これ角」 | left page, second row, third column from the right: これ角 |
 | `oriiri-kaku` name | 折り入り角 (おりいりかく) | Folded-in square |
 | `oriiri-kaku` construction | 外円の上に角を置いた正方形の各辺に、中央近くでまっすぐな切れ込みを入れます。中央の白い菱形は、四つの角で小さな四角い白に触れます。輪郭はどれも端から端まで引いた直線で作ります。 | A square with its corners on the outer circle has a straight notch near the middle of each side. The central white diamond touches four little square openings, one at each corner. All outlines are set out by full-length ruled lines. |
 | `oriiri-kaku` source, place | 右頁、四段目、右から二列目「折入角」（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, second column from the right: 折入角 (measured, and drawn with compass and ruler) |
@@ -30,12 +36,21 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sumitachi-kaku` name | 隅立ち角 (すみたちかく) | Square on its corner |
 | `sumitachi-kaku` construction | 角を上下左右に向けた正方形の枠です。外側の角は外円の上、内側の角は外円より26内側の円の上に置き、その間を黒くします。中心を通る縦と横の直線が二つの円と交わる八つの点が角で、八つの辺は端から端まで引きます。 | A square frame stood on its corner: the outer corners on the outer circle, the inner corners on a circle 26 inside it, the black between them. The upright and level lines through the centre meet the two circles in the eight corners, and the eight sides are ruled full length. |
 | `sumitachi-kaku` source, place | 右頁、一段目、右から三列目「すみたち角」（寸法を測り、コンパスと定規で描いたもの） | right page, row 1, third column from the right: すみたち角 (measured, and drawn with compass and ruler) |
+| `sumitate-nade-kaku` name | 隅立て撫で角 (すみたてなでかく) | Rounded square on its corner |
+| `sumitate-nade-kaku` construction | 正方形の枠を角が上になるように置きます。四つの角を丸くし、内側の角にはそれぞれ小さな弧を使います。四本の直線で弧をつなぎます。 | A square frame stands on one corner. All four corners are rounded, with a smaller curve at each corner of the opening. Four straight sides join the curves. |
+| `sumitate-nade-kaku` source, place | 左頁、一段目、右から一列目「すミ立なで角」 | left page, first row, first column from the right: すミ立なで角 |
 | `taishi-kaku` name | 太史角 (たいしかく) | Taishi square |
 | `taishi-kaku` construction | 外円の上に角を置いて、横長の四角を引きます。四つの辺の内側に短い白い線を一本ずつ残します。上下の線は幅の半分、左右の線は高さの三分の一の長さです。 | Rule a wide rectangle with its corners on the layout circle. Leave a short white line inside each side: the level ones half as long as the width, the upright ones a third as long as the height. |
 | `taishi-kaku` source, place | 右頁、一段目、右から四列目「太史角」 | right page, first row, fourth column from the right: 太史角 |
+| `tayu-kaku` name | 太夫角 (たゆうかく) | Tayū frame |
+| `tayu-kaku` construction | 横長の太い四角い枠の中に、横長の白い穴を空けます。穴の四隅では短い弧を二本ずつ合わせて丸い段を作ります。外側の四隅は直角です。 | A broad rectangular frame surrounds a low opening. Two short curves meet at each corner of the opening, making a rounded step. The four outside corners are square. |
+| `tayu-kaku` source, place | 左頁、一段目、右から四列目「太夫角」 | left page, first row, fourth column from the right: 太夫角 |
 | `teppo-kaku` name | 鉄砲角 (てっぽうかく) | Square with a round opening |
 | `teppo-kaku` construction | 角を上下左右に向けた正方形の中心を丸く抜きます。白い円を四辺の中央近くまで広げ、四つの角は広く残します。 | A square stands on its corner around a concentric circular opening. The circle nearly reaches the middle of each ruled side and leaves the four corners broad. |
 | `teppo-kaku` source, place | 右頁、三段目、右から四列目「鉄炮角」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, fourth column from the right: 鉄炮角 (measured, and drawn with compass and ruler) |
+| `futatsu-kaku-chigai` name | 二つ角違い (ふたつかくちがい) | Two crossed frames |
+| `futatsu-kaku-chigai` construction | 横長の四角い枠と菱形の枠を四か所で交差させます。左上と右下では菱形が上を通ります。菱形の左右の先は、横長の枠の縦の辺のすぐ内側で止まります。 | A low rectangular frame crosses a lozenge at four places. The lozenge passes over the rectangle at the upper left and lower right. Its side points stop just inside the upright ends of the rectangle. |
+| `futatsu-kaku-chigai` source, place | 右頁、一段目、右から三列目「二ツ角ちがひ」 | right page, first row, third column from the right: 二ツ角ちがひ |
 | `kaku-chigai` name | 角違い (かくちがい) | Crossed square frames |
 | `kaku-chigai` construction | 角を外円の上に置いた四角い枠を二つ重ねます。一方は辺を上下左右に向け、もう一方は角を上下左右に向けます。帯の幅は12です。交差するたびに上下を交代させ、下の枠には細いすき間を残します。 | Two square frames have their corners on the outer circle. One stands upright and the other on its corner. Each band is 12 wide. They pass over and under at alternate crossings, with thin gaps cut from the lower frame. |
 | `kaku-chigai` source, place | 右頁、三段目、右から二列目「角ちがひ」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, second column from the right: 角ちがひ (measured, and drawn with compass and ruler) |
@@ -63,6 +78,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yatsu-ireko-kaku` name | 八つ入れ子角 (やついれこかく) | Eight nested square frames |
 | `yatsu-ireko-kaku` construction | 辺を上下左右に向けた四つの正方形の枠と、角を上下左右に向けた四つの枠を組み合わせます。角を向けた枠は上下左右に置き、先を外円に届かせます。四方とも、帯は交差するたび上下を交代します。 | Four level square frames nest with four square frames on their corners. The latter sit at the top, bottom and either side, with a tip reaching the layout circle. The bands alternate over and under in each quarter. |
 | `yatsu-ireko-kaku` source, place | 右頁、一段目、右から二列目「八入子角」（寸法を測り、コンパスと定規で描いたもの） | right page, row 1, second column from the right: 八入子角 (measured, and drawn with compass and ruler) |
+| `komochi-sumikiri-kaku` name | 子持ち隅切り角 (こもちすみきりかく) | Doubled cut-corner square |
+| `komochi-sumikiri-kaku` construction | 太い四角い枠の四隅を切り落とします。その内側に、白い筋を一本はさんで細い枠を重ねます。どちらの枠も辺は八つです。 | A broad square frame has all four corners cut away. A second, narrower frame follows its inner edge, with one white line between them. Each frame has eight sides. |
+| `komochi-sumikiri-kaku` source, place | 右頁、一段目、右から五列目「子持角切」 | right page, first row, fifth column from the right: 子持角切 |
 | `itowa-ni-itsutsu-kaku-chigai` name | 糸輪に五つ角違い (いとわにいつつかくちがい) | Five interlaced squares in a thread ring |
 | `itowa-ni-itsutsu-kaku-chigai` construction | 同じ大きさの四角い枠を、二つずつ二段に並べます。中央の四角い帯が、外側の枠と交差するたびに上下を交代します。並べた枠を隅立てにし、糸輪で囲みます。 | Rule four equal corner frames on one square grid. A central square band passes alternately over and under each corner frame. Turn the grid onto a corner inside a thread ring. |
 | `itowa-ni-itsutsu-kaku-chigai` source, place | 右頁、二段目、右から二列目「糸わに五ツ角違」（寸法を測り、コンパスと定規で描いたもの） | right page, row 2, second column from the right: 糸わに五ツ角違 (measured, and drawn with compass and ruler) |

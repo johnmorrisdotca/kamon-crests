@@ -2,7 +2,17 @@ import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
 import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { nioiUmeBuild } from "./drawn/nioi-ume.ts";
+import { kamashikiUmeBuild } from "./drawn/kamashiki-ume.ts";
+import { korinUraUmeBuild } from "./drawn/korin-ura-ume.ts";
+import { kasaneUmeBuild } from "./drawn/kasane-ume.ts";
+import { inyoUraUmeBuild } from "./drawn/inyo-ura-ume.ts";
+import { chuKageHoshiUmebachiBuild } from "./drawn/chu-kage-hoshi-umebachi.ts";
+import { umeNoHanaBuild } from "./drawn/ume-no-hana.ts";
+import { kamashikiUmebachiBuild } from "./drawn/kamashiki-umebachi.ts";
+import { uraUmebachiBuild } from "./drawn/ura-umebachi.ts";
+import { kokumochiUmebachiBuild } from "./drawn/kokumochi-umebachi.ts";
 import { yaeUmeBuild, utenaPlumBuild, nozokiPlumBuild, nejiPlumBuild, yaeMukoUmeBuild, mitsumoriUmeBuild, mitsuYoseUraUmeBuild, kageNejiUmeBuild, chuKageEbiraUmeBuild } from "./drawn/ume.ts";
 import { tsutsumiUmeBuild } from "./traced/tsutsumi-ume.ts";
 import { defineCrest, fam } from "./util.ts";
@@ -656,4 +666,184 @@ export const kozutsumiUme = defineCrest({
   measured: "Frame 25 R2 C3 supplies the four wrapping corners, the directions and stops of the folds, the six unequal flower silhouettes, two buds, and the branch crossings. The crop runs about 316 pixels high from the upper flower to the lower corner. The drawing takes 0.56 crest units per crop pixel, with about four crop pixels left white along the measured folds. The margins beside the organic shapes follow their measured crossings.",
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, second row, third column from the right: かうつゝみむめ", ja: "右頁、二段目、右から三列目「かうつゝみむめ」" }, read: "2026-12-09", vectorised: true },
   build: tsutsumiUmeBuild,
+});
+
+export const kokumochiUmebachi = defineCrest({
+  id: "kokumochi-umebachi",
+  name: { en: "Plum bowl on a black disc", ja: "石持ち梅鉢" },
+  reading: "こくもちうめばち",
+  romaji: "kokumochi umebachi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }, { motif: "black-disc", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["石持むめはち"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "right page, second row, fourth column from the right: 石持むめはち", ja: "右頁、二段目、右から四列目「石持むめはち」" }, read: "2026-12-27", measured: true },
+  measured: "The disc is about 316 pixels across. At radius 96 the five circles have radii of about 25 to 29 and centres 60 to 65 out. They are set to 27 on 63, with the five stems and points evenly spaced. The little dark marks in the petals are compass marks. The larger mark in the middle is kept as a dot.",
+  construction: {
+    en: "A white plum bowl is cut out of a black disc. Five round petals join a small round centre by five narrow spokes. Five short points stand between the spokes, and a black dot marks the centre.",
+    ja: "黒い円から梅鉢を白く抜きます。丸い花びら五枚を細い筋五本で小さな丸い中心につなぎます。筋の間に短いとがった形を五つ置き、中央に黒い点を一つ入れます。",
+  },
+  build: kokumochiUmebachiBuild,
+});
+
+export const uraUmebachi = defineCrest({
+  id: "ura-umebachi",
+  name: { en: "Reverse plum bowl", ja: "裏梅鉢" },
+  reading: "うらうめばち",
+  romaji: "ura umebachi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["うらむめはち"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, first row, second column from the right: うらむめはち", ja: "左頁、一段目、右から二列目「うらむめはち」" }, read: "2026-12-27", measured: true },
+  measured: "With the outer reach set to 96, each disc has a radius of about 33 to 35 and a centre 60 to 64 out. The five centres are set 72 degrees apart on radius 62 and the discs to radius 34. The adjacent discs that touch in print now have the same gap as the others.",
+  construction: {
+    en: "Five round petals stand in a circle around an open centre. A narrow gap separates each petal from the next.",
+    ja: "丸い花びら五枚を、中央を空けて円形に並べます。隣り合う花びらの間に細いすき間を残します。",
+  },
+  build: uraUmebachiBuild,
+});
+
+export const kamashikiUmebachi = defineCrest({
+  id: "kamashiki-umebachi",
+  name: { en: "Pot-stand plum bowl", ja: "釜敷梅鉢" },
+  reading: "かましきうめばち",
+  romaji: "kamashiki umebachi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["かましきむめはち"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, first row, third column from the right: かましきむめはち", ja: "左頁、一段目、右から三列目「かましきむめはち」" }, read: "2026-12-27", measured: true },
+  measured: "The print has six rings, with the outer five about 125 to 136 pixels across and their bands about 8 wide. On a reach of 96 the outer rings are set to radii 40 and 35.5, centred at 56 and spaced by 72 degrees. The clear left and lower crossings show the middle ring passing over the left side of the upper ring and under the right. Each outer pair also alternates over and under. The central band has a radius of 42 at its middle, slightly larger to keep the crossings clear.",
+  construction: {
+    en: "Five rings surround a sixth ring in the middle. Each outer ring passes over each neighbour once and under it once. The middle ring also passes over and under each of the five.",
+    ja: "五つの輪を円形に並べ、中央にもう一つの輪を通します。外側の輪は左右の隣の輪と二か所ずつ交わり、一度は上を、一度は下を通ります。中央の輪も外側の五つの輪のそれぞれの上と下を一度ずつ通ります。",
+  },
+  build: kamashikiUmebachiBuild,
+});
+
+export const umeNoHana = defineCrest({
+  id: "ume-no-hana",
+  name: { en: "Plum blossom", ja: "梅の花" },
+  reading: "うめのはな",
+  romaji: "ume no hana",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["むめのはな"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, first row, fifth column from the right: むめのはな", ja: "左頁、一段目、右から五列目「むめのはな」" }, read: "2026-12-27", measured: true },
+  measured: "At a reach of 96, the crowns have radii of about 36 to 40 and the middle disc is about 15 across the radius. The five front petals use the ruled divisions of the 1892 double plum blossom, frame 24. Their crowns are set to radius 41 on 55 to bring the petals up to the heart, with equal 72-degree spacing. The five heavy printed strokes are white and reach 47.",
+  construction: {
+    en: "Five rounded petals meet around a small round centre. Each has one short white stamen with a rounded end. Five fine white lines divide the petals.",
+    ja: "小さな丸い中心のまわりに丸い花びらを五枚並べます。それぞれに先の丸い短い白いしべを一本入れ、花びらを細い白線五本で分けます。",
+  },
+  build: umeNoHanaBuild,
+});
+
+export const chuKageHoshiUmebachi = defineCrest({
+  id: "chu-kage-hoshi-umebachi",
+  name: { en: "Mid-shadow star plum bowl", ja: "中陰星梅鉢" },
+  reading: "ちゅうかげほしうめばち",
+  romaji: "chū kage hoshi umebachi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["中蔭ほしむめはち"],
+  source: { ...MEIJI_MONCHO, frame: 29, place: { en: "left page, second row, fourth column from the right: 中蔭ほしむめはち", ja: "左頁、二段目、右から四列目「中蔭ほしむめはち」" }, read: "2026-12-27", measured: true },
+  measured: "At a reach of 96 the five outer circles have radii of about 32 to 34, their openings 18 to 20, and the middle pair 20 and 10. The five rings are set to 33 and 19 with centres 63 out and 72 degrees apart. The spots in the open centres are read as compass marks.",
+  construction: {
+    en: "Five equal rings surround a smaller ring. The middle of each ring is open, and a narrow white gap separates each from its neighbours.",
+    ja: "同じ大きさの輪五つで、小さな輪を一つ囲みます。どの輪も中を白く抜き、隣り合う輪の間に細い白いすき間を残します。",
+  },
+  build: chuKageHoshiUmebachiBuild,
+});
+
+export const inyoUraUme = defineCrest({
+  id: "inyo-ura-ume",
+  name: { en: "Yin-yang reverse plum", ja: "陰陽裏梅" },
+  reading: "いんよううらうめ",
+  romaji: "inyō ura ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 10, arrangement: "radial" }],
+  families: [],
+  aliases: ["いんやううら梅"],
+  source: { ...MEIJI_MONCHO, frame: 30, place: { en: "right page, first row, first column from the right: いんやううら梅", ja: "右頁、一段目、右から一列目「いんやううら梅」" }, read: "2026-12-27", measured: true },
+  measured: "At a reach of 96 the front lobes have radii about 38 to 42, the rear ones reach about 92 to 97. Both rows are regularised at intervals of 72 degrees and staggered by 36 degrees. The front lobes join without divisions. The single calyx spans 68 and retains the rightward bend of its stalk.",
+  construction: {
+    en: "Five rounded petals join in front, with five more peeking out behind them. A single five-pointed calyx lies over the middle. It has two curved white lines and a short stalk that bends to the right.",
+    ja: "手前の丸い花びら五枚が一つにつながり、奥からさらに五枚の花びらがのぞきます。中央に先が五つに分かれたがくを一つ重ねます。がくには白い曲線が二本あり、短い柄が右に曲がります。",
+  },
+  build: inyoUraUmeBuild,
+});
+
+export const kasaneUme = defineCrest({
+  id: "kasane-ume",
+  name: { en: "Layered plum", ja: "重ね梅" },
+  reading: "かさねうめ",
+  romaji: "kasane ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["かさねむめ"],
+  source: { ...MEIJI_MONCHO, frame: 30, place: { en: "right page, first row, third column from the right: かさねむめ", ja: "右頁、一段目、右から三列目「かさねむめ」" }, read: "2026-12-27", measured: true },
+  measured: "The five discs are about 150 to 158 pixels in diameter. Their centres lie about one radius from the meeting point, with the upper centre about 8 degrees right of upright. The discs are set to radius 48 on 48 and turned by equal steps of 72 degrees. Each overlap leaves one line of white.",
+  construction: {
+    en: "Five round petals turn around a single point. Each overlaps the one before it, leaving a curved white line from the middle to the edge.",
+    ja: "丸い花びら五枚を一点のまわりに回して並べます。それぞれ一つ前の花びらに重なり、中央から縁まで白い曲線が一本ずつ通ります。",
+  },
+  build: kasaneUmeBuild,
+});
+
+export const korinUraUme = defineCrest({
+  id: "korin-ura-ume",
+  name: { en: "Kōrin reverse plum", ja: "光琳裏梅" },
+  reading: "こうりんうらうめ",
+  romaji: "kōrin ura ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["光林うらむめ"],
+  source: { ...MEIJI_MONCHO, frame: 30, place: { en: "right page, second row, first column from the right: 光林うらむめ", ja: "右頁、二段目、右から一列目「光林うらむめ」" }, read: "2026-12-27", measured: true },
+  measured: "The single wavy outline measures about 306 by 244 pixels. It is read as one broad silhouette with a higher left shoulder and a low right lobe. The five rises are rounded, with the left and right widths brought to 94 and 95. The calyx and the bent stalk follow their own outline in the cell.",
+  construction: {
+    en: "One outline forms five soft lobes on a broad plum blossom. A single five-pointed calyx sits in the middle. It has two curved white lines and a short stalk that ends to the right.",
+    ja: "横に広い梅の花の輪郭に、丸いふくらみが五つあります。中央に先が五つに分かれたがくが一つあります。がくには白い曲線が二本あり、短い柄の先は右を向いています。",
+  },
+  build: korinUraUmeBuild,
+});
+
+export const kamashikiUme = defineCrest({
+  id: "kamashiki-ume",
+  name: { en: "Pot-stand plum blossom", ja: "釜敷梅" },
+  reading: "かましきうめ",
+  romaji: "kamashiki ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["かましき梅"],
+  source: { ...MEIJI_MONCHO, frame: 30, place: { en: "right page, second row, second column from the right: かましき梅", ja: "右頁、二段目、右から二列目「かましき梅」" }, read: "2026-12-27", measured: true },
+  measured: "At a reach of 96 the outer and inner radii are about 41 to 43 and 35 to 37. All five rings use radii 42 and 36 on a circle of radius 54. The turns are 72 degrees apart, with the upper ring about 3 degrees left of upright. Each overlap is cut at the outer edge of the next ring with a narrow white gap.",
+  construction: {
+    en: "Five rings turn around an open centre. Each ring passes over the one before it and disappears behind the next.",
+    ja: "五つの輪を中央を空けて回しながら並べます。どの輪も一つ前の輪の上を通り、次の輪の後ろに隠れます。",
+  },
+  build: kamashikiUmeBuild,
+});
+
+export const nioiUme = defineCrest({
+  id: "nioi-ume",
+  name: { en: "Fragrant plum", ja: "匂い梅" },
+  reading: "においうめ",
+  romaji: "nioi ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "single" }],
+  families: [],
+  aliases: ["匂ひむめ"],
+  source: { ...MEIJI_MONCHO, frame: 30, place: { en: "right page, second row, third column from the right: 匂ひむめ", ja: "右頁、二段目、右から三列目「匂ひむめ」" }, read: "2026-12-27", measured: true },
+  measured: "The flower spans about 320 by 265 pixels. The two upper shoulders and the two lower petals are mirrored from the unequal pairs. The print has six tips to the left of the highest and seven to its right. The fourteen stamens are set seven to each side of upright, at equal intervals of 112 degrees divided by 13. Their tips are 66 units from the foot and the dots are 6.8 across. The heavy printed marks are white.",
+  construction: {
+    en: "A plum blossom seen from the side has three rounded lobes above and two below. Fourteen white stamens with round tips fan out from where the lower pair meet.",
+    ja: "横から見た梅の花には、上に丸いふくらみが三つ、下に二つあります。下の二つが合うところから、先の丸い白いしべが十四本、扇形に広がります。",
+  },
+  build: nioiUmeBuild,
 });

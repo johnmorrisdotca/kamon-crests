@@ -10,7 +10,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-kutsuwa` name | Bocado de caballo floral | 花轡 (はなくつわ) | Flower horse bit |
 | `kaku-kutsuwa` name | Bocado de caballo cuadrado | 角轡 (かくくつわ) | Square horse bit |
 | `kutsuwa-bishi` name | Bocado de caballo sobre un rombo | 轡菱 (くつわびし) | Horse bit on a lozenge |
+| `manji-kutsuwa` name | Bocado de caballo en forma de manji | 万字轡 (まんじくつわ) | Manji horse bit |
 | `maru-ni-kutsuwa` name | Bocado de caballo en un círculo | 丸に轡 (まるにくつわ) | Horse bit in a circle |
+| `rokkaku-kutsuwa` name | Bocado de caballo hexagonal | 六角轡 (ろっかくくつわ) | Hexagonal horse bit |
 | `uchida-kutsuwa` name | Bocado de caballo de los Uchida | 内田轡 (うちだくつわ) | Uchida horse bit |
 | `kage-no-kutsuwa` name | Bocado de caballo en contorno | 陰の轡 (かげのくつわ) | Outlined horse bit |
+| `mitsu-bishi-kutsuwa` name | Tres bocados de caballo en forma de rombo | 三つ菱轡 (みつびしくつわ) | Three lozenge horse bits |
 | `neji-kutsuwa` name | Bocados de caballo retorcidos | 捻じ轡 (ねじくつわ) | Twisted horse bits |

@@ -15,6 +15,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-kikyo-gumi` name | 엮어 짠 도라지 꽃잎 다섯 | 五つ桔梗組み (いつつききょうぐみ) | Five interlocking bellflower petals |
 | `kotoji-kikyo` name | 고토 줄받침 도라지 | 琴柱桔梗 (ことじききょう) | Koto-bridge bellflower |
 | `musubi-kikyo` name | 매듭 도라지 | 結び桔梗 (むすびききょう) | Knotted balloon flower |
+| `ota-kikyo` name | 오타 도라지 | 太田桔梗 (おおたききょう) | Ōta bellflower |
 | `tsuru-kikyo` name | 덩굴 도라지 | 蔓桔梗 (つるききょう) | Vine balloon flower |
 | `yase-kikyo` name | 가는 도라지 | 痩せ桔梗 (やせききょう) | Thin balloon flower |
 | `kikyo-no-hana-zuru` name | 도라지꽃 학 | 桔梗の花鶴 (ききょうのはなづる) | Balloon-flower blossom crane |

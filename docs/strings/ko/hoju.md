@@ -9,5 +9,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-tama` name | 보주 다섯 | 五つ玉 (いつつたま) | Five sacred jewels |
 | `kokumochi-hoju` name | 검은 원 위의 보주 | 石持ち宝珠 (こくもちほうじゅ) | Sacred jewel on a black disc |
 | `tama` name | 불꽃이 셋인 보주 | 玉 (たま) | Sacred jewel with three flames |
+| `mitsuwari-tama` name | 삼등분한 보주 | 三つ割り玉 (みつわりたま) | Three-part sacred jewel |
 | `chuwa-ni-tama` name | 중간 고리 안의 보주 | 中輪に玉 (ちゅうわにたま) | Sacred jewel in a medium ring |
 | `chuwa-ni-mitsu-tama` name | 중간 고리 안의 보주 셋 | 中輪に三つ玉 (ちゅうわにみつたま) | Three sacred jewels in a medium ring |

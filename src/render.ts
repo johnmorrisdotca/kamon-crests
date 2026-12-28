@@ -18,6 +18,8 @@ export interface Guide {
   d: string;
   /** The part it is struck for: "frame", or a motif's id. Every guide of the package's crests has one; one written by hand may leave it out. */
   part?: string;
+  /** A second motif that takes an edge from this line when shown alone. */
+  sharedWith?: string;
   /** Guides are struck for the unit that is drawn, which is unit 0. */
   unit?: number;
   /** For a circle: its centre, where the compass point goes. */

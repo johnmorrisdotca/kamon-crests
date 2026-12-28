@@ -27,10 +27,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mokko` name | Flor de membrillo en un círculo | 丸に木瓜 (まるにもっこう) | Quince blossom in a circle |
 | `maru-ni-kara-mokko` name | Flor de membrillo china en un círculo | 丸に唐木瓜 (まるにからもっこう) | Chinese quince blossom in a circle |
 | `maru-ni-ken-mokko` name | Flor de membrillo con espada en un círculo | 丸に剣木瓜 (まるにけんもっこう) | Sword quince blossom in a circle |
+| `ka-bishi` name | Rombo con dos mitades de flor de melón | 窠菱 (かびし) | Melon-frame flower lozenge |
 | `itowa-ni-nozoki-mokko` name | Flor de membrillo asomada en un aro de hilo | 糸輪に覗き木瓜 (いとわにのぞきもっこう) | Peeping quince blossom in a thread ring |
 | `mitsuwari-ka` name | Tres marcos de melón divididos | 三つ割り窠 (みつわりか) | Three split melon frames |
 | `mitsuwari-mokko` name | Tres flores de membrillo divididas | 三つ割り木瓜 (みつわりもっこう) | Three split quince blossoms |
 | `tsuru-mokko` name | Flor de membrillo con zarcillos | 蔓木瓜 (つるもっこう) | Quince blossom with vines |
 | `uri-ni-chigai-takanoha` name | Plumas de halcón cruzadas en un melón | 瓜に違い鷹の羽 (うりにちがいたかのは) | Crossed hawk feathers in a melon |
 | `ken-uri` name | Melón con espada | 剣瓜 (けんうり) | Sword melon |
+| `ken-uri-nuki` name | Melón con espadas (sin lóbulos exteriores) | 剣瓜（外枠なし） (けんうり) | Sword melon without outer lobes |
 | `hotta-mokko` name | Flor de membrillo de los Hotta | 堀田木瓜 (ほったもっこう) | Hotta quince blossom |

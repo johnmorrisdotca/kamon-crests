@@ -1,5 +1,6 @@
 import { RING_GAP } from "../construct/builder.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { jumonjigamaBuild } from "./drawn/jumonjigama.ts";
 import { KAMA_TIP, chigaiKamaBuild, futatsuKamaBuild, manjigamaBuild, mutsuKamaBuild } from "./drawn/kama.ts";
 import { hitotsuKamaBuild } from "./drawn/hitotsu-kama.ts";
 import { maruNiHitotsuKamaBuild } from "./drawn/maru-ni-hitotsu-kama.ts";
@@ -136,4 +137,22 @@ export const maruNiChigaiKama = defineCrest({
     c.zoom((inner - RING_GAP) / Math.hypot(...KAMA_TIP));
     chigaiKamaBuild(c);
   },
+});
+
+export const jumonjigama = defineCrest({
+  id: "jumonjigama",
+  name: { en: "Cross of sickles", ja: "十文字鎌" },
+  reading: "じゅうもんじがま",
+  romaji: "jūmonjigama",
+  frame: "none",
+  motifs: [{ motif: "sickle", count: 4, arrangement: "radial" }],
+  families: [],
+  aliases: ["十文字かま"],
+  source: { ...MEIJI_MONCHO, frame: 22, place: { en: "right page, second row, fourth column from the right: 十文字かま", ja: "右頁、二段目、右から四列目「十文字かま」" }, read: "2026-12-26", measured: true },
+  measured: "The circle is about 155 pixels in radius. In units of 96 to that radius the cross is 30 to 32 wide. The four triangular openings reach 66 to 74 along the shorter side and meet the circle at the far end of the longer one. The arms are level and upright, 31 wide, with the four openings alike at quarter turns. The short sides end 70 from the axis. The blades and cross form one solid disc around the white triangles.",
+  construction: {
+    en: "Four sickle blades curve round the rim of a disc. Their handles form a straight cross. Between each pair of arms a white triangle reaches the rim at one corner, with its other two corners inside the disc.",
+    ja: "四枚の鎌の刃を円の縁に沿ってつなぎ、柄をまっすぐな十字にします。十字の腕と腕の間を三角形に白く抜きます。三角形の一つの角は円の縁に届き、あとの二つの角は円の内側にあります。",
+  },
+  build: jumonjigamaBuild,
 });

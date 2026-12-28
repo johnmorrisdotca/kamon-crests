@@ -15,6 +15,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-kikyo-gumi` name | 五片桔梗花瓣相扣 | 五つ桔梗組み (いつつききょうぐみ) | Five interlocking bellflower petals |
 | `kotoji-kikyo` name | 琴柱形桔梗 | 琴柱桔梗 (ことじききょう) | Koto-bridge bellflower |
 | `musubi-kikyo` name | 打结的桔梗 | 結び桔梗 (むすびききょう) | Knotted balloon flower |
+| `ota-kikyo` name | 太田桔梗 | 太田桔梗 (おおたききょう) | Ōta bellflower |
 | `tsuru-kikyo` name | 带蔓的桔梗 | 蔓桔梗 (つるききょう) | Vine balloon flower |
 | `yase-kikyo` name | 纤细的桔梗 | 痩せ桔梗 (やせききょう) | Thin balloon flower |
 | `kikyo-no-hana-zuru` name | 桔梗花鹤 | 桔梗の花鶴 (ききょうのはなづる) | Balloon-flower blossom crane |

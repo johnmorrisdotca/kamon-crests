@@ -14,6 +14,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-yotsu-inazumabishi` name | 糸輪に四つ稲妻菱 (いとわによついなづまびし) | Four lightning lozenges in a thread ring |
 | `itowa-ni-yotsu-inazumabishi` construction | 糸輪の中に菱形の区画を四つ置きます。各区画に四角く曲がる渦を入れ、すべての直線を菱形の辺と同じ二方向にそろえます。区画の間を細く白く残し、全体を横長の菱形にまとめます。 | Four lozenge cells sit inside a thread ring. Each holds a spiral where every straight run lies in one of the two directions of its edges. The cells are laid out in a low diamond with narrow spaces between them. |
 | `itowa-ni-yotsu-inazumabishi` source, place | 左頁、二段目、右から三列目「糸に四ッいなづま菱」（寸法を測り、コンパスと定規で描いたもの） | left page, row 2, third column from the right: 糸に四ッいなづま菱 (measured, and drawn with compass and ruler) |
+| `hira-inazuma` name | 稲妻 (いなづま) | Lightning spiral |
+| `hira-inazuma` construction | 左下の角から太い帯が直角に折れて内側へ巻き込みます。外側の辺は水平と垂直です。細い白いすき間は中央の短い鉤で終わります。 | A broad band winds inward in right angles from the lower left corner. The outer sides are level and upright. A narrow white channel ends in a short hook at the centre. |
+| `hira-inazuma` source, place | 右頁、一段目、右から五列目「いなづま」 | right page, first row, fifth column from the right: いなづま |
 | `inazumabishi` name | 稲妻菱 (いなずまびし) | Lightning lozenge |
 | `inazumabishi` construction | 高さが幅の0.73の横長の菱形で、太い帯を下から内へ巻き込みます。辺はどれも菱形の二つの方向にそろえます。巻いた帯の間には細い白いすき間を残し、中心近くは短いかぎ形で終えます。 | A broad band winds in from the bottom of a low lozenge, whose height is 0.73 of its width. All the sides run in the two directions of the lozenge. The band leaves a thin white gap between its turns and ends in a short hook. |
 | `inazumabishi` source, place | 左頁、三段目、右から二列目「稲妻菱」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, second column from the right: 稲妻菱 (measured, and drawn with compass and ruler) |

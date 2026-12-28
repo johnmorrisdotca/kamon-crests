@@ -12,3 +12,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-hana-warabi` name | Fleur de fougère aigle dans un cercle | 丸に花蕨 (まるにはなわらび) | Bracken blossom in a circle |
 | `katate-warabi-maru` name | Fougère aigle à une seule tige en rond | 片手蕨丸 (かたてわらびまる) | One-hand bracken roundel |
 | `mitsuwari-warabi` name | Fougère aigle divisée en trois | 三つ割り蕨 (みつわりわらび) | Three-part bracken |
+| `warabi-mokko` name | Fleur de coing en fougère | 蕨木瓜 (わらびもっこう) | Bracken quince blossom |

@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ken-karahana-kuzushi` name | 帶劍的變形唐花 | 剣唐花崩し (けんからはなくずし) | Stylized sword arabesque flower |
 | `mutsu-karahana` name | 六瓣唐花 | 六つ唐花 (むつからはな) | Six-petalled arabesque flower |
 | `tsuru-karahana` name | 帶蔓的唐花 | 蔓唐花 (つるからはな) | Vine arabesque flower |
+| `yae-karahana` name | 重瓣唐花 | 八重唐花 (やえからはな) | Double arabesque flower |
 | `yokomi-karahana` name | 側面唐花 | 横見唐花 (よこみからはな) | Arabesque flower seen from the side |
 | `maru-ni-karahana-fusen-ryo` name | 圓框內鑲浮線綾邊的唐花 | 丸に唐花浮線綾 (まるにからはなふせんりょう) | Arabesque flower with a floating figured border in a circle |
 | `mitsumori-karahana` name | 三朵簇擁的唐花 | 三つ盛り唐花 (みつもりからはな) | Three clustered arabesque flowers |
@@ -20,4 +21,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chuwa-ni-karahana` name | 中圈內的唐花 | 中輪に唐花 (ちゅうわにからはな) | Arabesque flower in a medium ring (chūwa) |
 | `itowa-ni-mutsu-karahana` name | 極細圈內的六瓣唐花 | 糸輪に六つ唐花 (いとわにむつからはな) | Six-petalled arabesque flower in a thread ring |
 | `mitsuwari-karahana` name | 三等分的唐花 | 三つ割り唐花 (みつわりからはな) | Three split arabesque flowers |
+| `itowa-ni-ken-mitsu-karahana` name | 極細圈內帶劍的三瓣唐花 | 糸輪に剣三つ唐花 (いとわにけんみつからはな) | Three-petalled sword arabesque flower in a thread ring |
 | `ken-karahana` name | 帶劍的唐花 | 剣唐花 (けんからはな) | Sword arabesque flower |
+| `ken-yotsu-karahana` name | 帶劍的四瓣唐花 | 剣四つ唐花 (けんよつからはな) | Four-petalled sword arabesque flower |

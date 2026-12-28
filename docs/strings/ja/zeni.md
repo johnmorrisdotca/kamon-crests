@@ -19,9 +19,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-roku-mon-sen` construction | 六文銭を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The six coins scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-roku-mon-sen` source, place | 右頁、三段目、右から二列目「六文銭」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, second column from the right: 六文銭 (measured, and drawn with compass and ruler) |
 | `maru-ni-roku-mon-sen` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の銭が並ぶ45コマには「六文銭」（右頁、三段目、右から二列目）がありますが、輪はなく、輪に入った銭の紋もありません。図柄は、紋帳の「六文銭」から測った、このパッケージの「六文銭」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。四すみの銭の外の縁（中心からいちばん遠いところ）は、輪の内側の白から0.4だけ内側にあります。どの円の大きさも100分の1単位の整数になるようにするためです。 | No cell of its own in the 1892 crest book: frame 45, where the book prints its coins, has 六文銭 (right page, third row, second column) with no ring, and none of its coin crests is in a ring. The motif is the package's 六文銭 roku-mon-sen, measured from that cell, unchanged but for its size, in the package's medium ring (rule 6), the white inside the ring kept. The outer edges of the four corner coins, the farthest points from the centre, stand at that white, 0.4 inside it, so that every circle is a whole number of hundredths. |
+| `omote-ichi-mon-sen` name | 表一文銭 (おもていちもんせん) | Face of a one-mon coin |
+| `omote-ichi-mon-sen` construction | 丸い銭の表に四角い穴があり、そのまわりに細い四角の枠を二重に置きます。筆で書いた「寛永通寶」の四文字を、上に寛、下に永、右に通、左に寶と並べます。 | The face of a round coin has a square hole surrounded by two fine square outlines. Four brush characters read 寛永通寶, with 寛 at the top, 永 below, 通 on the right and 寶 on the left. |
+| `omote-ichi-mon-sen` source, place | 左頁、一段目、右から一列目「おもて一文銭」 | left page, first row, first column from the right: おもて一文銭 |
 | `shi-mon-sen` name | 四文銭 (しもんせん) | Four-mon coin |
 | `shi-mon-sen` construction | 丸い縁の中央に四角い穴をあけます。そのまわりに弧を重ねた四つの区画を置き、一番下の区画は銭の幅いっぱいに広げます。 | A circular rim frames a central square hole. Four fields of curved bands meet around the hole, with the lower field spanning the width of the coin. |
 | `shi-mon-sen` source, place | 右頁、四段目、右から二列目「四文銭」 | right page, fourth row, second column from the right: 四文銭 |
+| `ura-ichi-mon-sen` name | 裏一文銭 (うらいちもんせん) | Back of a one-mon coin |
+| `ura-ichi-mon-sen` construction | 丸い銭を一枚描きます。縁は太く、中央の穴には細い四角の枠を二重に置きます。銭の裏には、四角い枠と縁の間に文字がありません。 | One round coin with a broad rim and two fine square outlines round its central hole. The back of the coin is blank between the squares and the rim. |
+| `ura-ichi-mon-sen` source, place | 左頁、二段目、右から一列目「うら一文銭」 | left page, second row, first column from the right: うら一文銭 |
 | `mitsu-bunsen` name | 三つ文銭 (みつぶんせん) | Three bunsen coins |
 | `mitsu-bunsen` construction | 同じ大きさの銭を、細いすき間をあけて、上に一枚、下に二枚並べます。どの銭も、中央に四角い穴をあけ、その上に筆で書いた「文」の字を入れます。 | Three equal coins stand one above two, a thin white line apart. Each has an upright square hole in the middle and the brush character 文 above it. |
 | `mitsu-bunsen` source, place | 左頁、一段目、右から二列目「文文銭」 | left page, first row, second column from the right: 文文銭 |

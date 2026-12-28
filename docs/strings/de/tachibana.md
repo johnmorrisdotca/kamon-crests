@@ -15,11 +15,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kokumochi-tachibana` name | Tachibana-Zitrus auf schwarzer Scheibe | 石持ち橘 (こくもちたちばな) | Tachibana in a filled roundel |
 | `korin-tachibana` name | Kōrin-Tachibana | 光琳橘 (こうりんたちばな) | Kōrin tachibana |
 | `korin-tachibana-left` name | Kōrin-Tachibana (Entwurf der linken Buchseite) | 光琳橘（左頁） (こうりんたちばな) | Kōrin tachibana (left-page design) |
+| `mitsuba-tachibana` name | Tachibana mit drei Blättern | 三つ葉橘 (みつばたちばな) | Three-leaf tachibana |
 | `tachibana-kuzushi` name | Stilisierter Tachibana-Zitrus | 橘崩し (たちばなくずし) | Stylized tachibana |
 | `ura-tachibana` name | Tachibana von hinten | 裏橘 (うらたちばな) | Reverse tachibana |
 | `yae-muko-tachibana` name | Gefüllte Tachibana, frontal | 八重向こう橘 (やえむこうたちばな) | Double tachibana from the front |
 | `mitsu-tachibana-kuzushi` name | Drei stilisierte Tachibanas | 三つ橘崩し (みつたちばなくずし) | Three stylized tachibana |
 | `rokkaku-tachibana` name | Sechseckige Tachibana | 六角橘 (ろっかくたちばな) | Hexagonal tachibana |
+| `itsutsu-tachibana` name | Fünf Tachibanas | 五つ橘 (いつつたちばな) | Five tachibanas |
 | `maru-ni-tachibana` name | Tachibana-Zitrus im Kreis | 丸に橘 (まるにたちばな) | Tachibana orange in a circle |
 | `itowa-ni-tachibana` name | Tachibana-Zitrus im Fadenring | 糸輪に橘 (いとわにたちばな) | Tachibana in a thin ring |
 | `daki-tachibana` name | Sich umarmende Tachibanas | 抱き橘 (だきたちばな) | Embracing tachibana |

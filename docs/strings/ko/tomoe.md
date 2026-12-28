@@ -16,8 +16,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `migi-futatsu-tomoe` name | 오른쪽 도모에 둘 | 右二つ巴 (みぎふたつどもえ) | Right two-comma tomoe |
 | `hanare-mitsu-domoe` name | 서로 떨어진 둥근 도모에 셋 | 離れ三つ巴 (はなれみつどもえ) | Three separated round tomoe |
 | `hidari-mitsu-tomoe` name | 왼쪽 도모에 셋 | 左三つ巴 (ひだりみつどもえ) | Left three-comma tomoe |
+| `kasane-mitsu-domoe` name | 겹친 도모에 셋 | 重ね三つ巴 (かさねみつどもえ) | Three overlapping tomoe |
 | `komochi-mitsu-domoe` name | 새끼를 둔 도모에 셋 | 子持ち三つ巴 (こもちみつどもえ) | Three tomoe with children |
 | `kumi-tomoe` name | 맞물린 도모에 | 組み巴 (くみともえ) | Interlaced tomoe |
+| `tsuru-tomoe` name | 위아래가 나뉜 고리 안의 도모에 셋 | 弦巴 (つるともえ) | Three tomoe in a split ring |
 | `migi-mitsu-tomoe` name | 오른쪽 도모에 셋 | 右三つ巴 (みぎみつどもえ) | Right three-comma tomoe |
 | `maru-ni-hidari-futatsu-tomoe` name | 원 안의 왼쪽 도모에 둘 | 丸に左二つ巴 (まるにひだりふたつどもえ) | Left two-comma tomoe in a circle |
 | `maru-ni-migi-futatsu-tomoe` name | 원 안의 오른쪽 도모에 둘 | 丸に右二つ巴 (まるにみぎふたつどもえ) | Right two-comma tomoe in a circle |

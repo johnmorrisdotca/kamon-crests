@@ -12,6 +12,8 @@ export interface Guide {
   d: string;
   /** The part it is struck for: the part of the first shape that takes an arc or an edge from it, or the motif it sets out. */
   part: string;
+  /** A second motif that takes an edge from this line when shown alone. */
+  sharedWith?: string;
   /** Guides are struck for the unit that is drawn, which is unit 0. */
   unit: number;
   /** For a circle: its centre, and the number of its compass width (the crest's widths numbered from 1, the smallest first). */
@@ -85,8 +87,8 @@ const lineSquare = (a: Pt, b: Pt): [Pt, Pt] => {
 
 /** The places a unit is turned to: every turn of a regular layout, nearest first, then the same mirrored. */
 const PLACES: { turn: number; flip: boolean }[] = [false, true].flatMap((flip) =>
-  [...new Set([2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20, 24, 32].flatMap((n) => Array.from({ length: n }, (_, i) => Math.round(((360 * i) / n) * 1e4) / 1e4)))]
-    .map((a) => (a > 180 ? a - 360 : a))
+  [...new Set([2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20, 24, 32].flatMap((n) => Array.from({ length: n }, (_, i) => Math.round(((360 * i) / n) * 1e3) / 1e3)))]
+    .map((a) => (a > 180 ? Math.round((a - 360) * 1e3) / 1e3 : a))
     .sort((a, b) => Math.abs(a) - Math.abs(b) || b - a)
     .map((a) => ({ turn: a, flip })),
 );
@@ -229,9 +231,10 @@ export class Builder {
     if (this.guides.length > before) this.guides[before].gap = true;
   }
 
-  guideLine(a: Pt, b: Pt): void {
+  guideLine(a: Pt, b: Pt, sharedWith?: string): void {
     const line = this.z(new Path().M(a).L(b)).points;
-    this.rule(line[0], line[1]);
+    const index = this.rule(line[0], line[1]);
+    if (sharedWith !== undefined) this.guides[index].sharedWith = sharedWith;
   }
 
   /** The lines a polygon's edges lie on, each ruled full length: the polygon is where they cross, and is never drawn as a polygon. */

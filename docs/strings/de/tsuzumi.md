@@ -11,3 +11,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chigai-kodo` name | Gekreuzte Trommelkörper | 違い鼓胴 (ちがいこどう) | Crossed drum bodies |
 | `chigai-tsuzumi` name | Gekreuzte Handtrommeln | 違い鼓 (ちがいつづみ) | Crossed hand drums |
 | `narabi-kodo` name | Zwei Trommelkörper nebeneinander | 並び鼓胴 (ならびこどう) | Two drum bodies side by side |
+| `mitsu-narabi-kodo` name | Drei Trommelkörper nebeneinander | 三つ並び鼓胴 (みつならびつづみどう) | Three drum bodies side by side |

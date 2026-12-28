@@ -16,8 +16,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `migi-futatsu-tomoe` name | Tomoe de dos comas a la derecha | 右二つ巴 (みぎふたつどもえ) | Right two-comma tomoe |
 | `hanare-mitsu-domoe` name | Tres tomoe redondos separados | 離れ三つ巴 (はなれみつどもえ) | Three separated round tomoe |
 | `hidari-mitsu-tomoe` name | Tomoe de tres comas a la izquierda | 左三つ巴 (ひだりみつどもえ) | Left three-comma tomoe |
+| `kasane-mitsu-domoe` name | Tres tomoe superpuestos | 重ね三つ巴 (かさねみつどもえ) | Three overlapping tomoe |
 | `komochi-mitsu-domoe` name | Tres tomoe acompañados de tomoe pequeños | 子持ち三つ巴 (こもちみつどもえ) | Three tomoe with children |
 | `kumi-tomoe` name | Tomoe entrelazados | 組み巴 (くみともえ) | Interlaced tomoe |
+| `tsuru-tomoe` name | Tres tomoe en un aro dividido | 弦巴 (つるともえ) | Three tomoe in a split ring |
 | `migi-mitsu-tomoe` name | Tomoe de tres comas a la derecha | 右三つ巴 (みぎみつどもえ) | Right three-comma tomoe |
 | `maru-ni-hidari-futatsu-tomoe` name | Tomoe de dos comas a la izquierda en un círculo | 丸に左二つ巴 (まるにひだりふたつどもえ) | Left two-comma tomoe in a circle |
 | `maru-ni-migi-futatsu-tomoe` name | Tomoe de dos comas a la derecha en un círculo | 丸に右二つ巴 (まるにみぎふたつどもえ) | Right two-comma tomoe in a circle |

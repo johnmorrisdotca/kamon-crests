@@ -16,6 +16,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `naka-biraki-eda-zakura` name | Cerezo a medio abrir en una rama | 中開き枝桜 (なかびらきえだざくら) | Half-open cherry on a branch |
 | `sakura` name | Flor de cerezo | 桜 (さくら) | Cherry blossom |
 | `sakurai-sakura` name | Flor de cerezo de los Sakurai | 桜井桜 (さくらいざくら) | Sakurai cherry blossom |
+| `ura-zakura` name | Reverso de una flor de cerezo | 裏桜 (うらざくら) | Back of a cherry blossom |
 | `warabi-zakura` name | Flor de cerezo con brotes de helecho | 蕨桜 (わらびざくら) | Bracken cherry blossom |
 | `yae-sakura` name | Flor de cerezo doble | 八重桜 (やえざくら) | Double cherry blossom |
 | `yae-ura-sakura` name | Flor de cerezo doble del revés | 八重裏桜 (やえうらざくら) | Reverse double cherry blossom |

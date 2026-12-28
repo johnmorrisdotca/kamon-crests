@@ -28,11 +28,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sangai-matsu` name | Pino de tres niveles | 三階松 (さんがいまつ) | Three-tiered pine |
 | `chichirin-matsuba-bishi` name | Rombo de agujas de pino y conos | ちちりん松葉菱 (ちちりんまつばびし) | Pine-cone and pine-needle diamond |
 | `daki-wakamatsu` name | Pinos jóvenes abrazados | 抱き若松 (だきわかまつ) | Embracing young pines |
+| `itowa-ni-matsu-bishi` name | Rombo de pinos en un aro de hilo | 糸輪に松菱 (いとわにまつびし) | Pine lozenge in a thread ring |
 | `matsuba-bishi` name | Rombo de agujas de pino | 松葉菱 (まつばびし) | Pine-needle lozenge |
 | `ori-matsuba-bishi` name | Rombo de agujas de pino plegadas | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
 | `wari-wakamatsu` name | Pino joven dividido | 割り若松 (わりわかまつ) | Split young pine |
 | `hosowa-mitsu-matsu` name | Tres pinos en un aro fino | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |
 | `chuwa-itsutsu-matsu` name | Cinco pinos en un aro medio | 中輪五つ松 (ちゅうわいつつまつ) | Five pines in a medium ring |
 | `matsuba-cho` name | Mariposa de agujas de pino | 松葉蝶 (まつばちょう) | Pine-needle butterfly |
+| `takewa-ni-nikai-matsu` name | Pino de dos niveles en un anillo de bambú | 竹輪に二蓋松 (たけわににかいまつ) | Two-tier pine in a bamboo ring |
 | `takewa-ni-sangai-matsu` name | Pino de tres niveles en un anillo de bambú | 竹輪に三階松 (たけわにさんがいまつ) | Tiered pine in a bamboo ring |
 | `matsuba-zuru` name | Grulla de agujas de pino | 松葉鶴 (まつばづる) | Pine-needle crane |

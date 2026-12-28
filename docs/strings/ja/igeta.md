@@ -18,6 +18,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futo-igeta` name | 太井桁 (ふといげた) | Thick well frame |
 | `futo-igeta` construction | 斜めの帯を二組交差させ、中央の菱のまわりで交互に上と下を通します。外側の各帯に短い折り返しを添えます。 | Cross two pairs of sloping bands. Let the bands alternate over and under around the central lozenge. Place a short folded return beside each outer run. |
 | `futo-igeta` source, place | 右頁、三段目、右から三列目「太いげた」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, third column from the right: 太いげた (measured, and drawn with compass and ruler) |
+| `kasane-izutsu` name | 重ね井筒 (かさねいづつ) | Overlapping well curb |
+| `kasane-izutsu` construction | 菱形の穴を囲んで、太い板を四枚、順に重ねます。板は一端だけが見え、外側に細く短い帯が一本ずつ添います。 | Four broad planks overlap in turn around a diamond-shaped opening. Each plank shows one end and a short narrow strip along its outer edge. |
+| `kasane-izutsu` source, place | 左頁、一段目、右から二列目「かさねいづつ」 | left page, first row, second column from the right: かさねいづつ |
 | `kokumochi-i` name | 石持ち井 (こくもちい) | Well frame on a black disc |
 | `kokumochi-i` construction | 黒い円を一つ描き、その縁を八か所、同じ間隔で丸く切り取ります。残った八つの出っ張りが、「井」の字の八つの端になります。 | Strike one black disc and cut eight round bites out of its rim at equal steps. The eight pieces of rim left between them are the eight ends of the character 井. |
 | `kokumochi-i` source, place | 右頁、一段目、右から三列目「こく持井」 | right page, first row, third column from the right: こく持井 |

@@ -1,3 +1,9 @@
+import { mitsuwariTsutaBuild } from "./drawn/mitsuwari-tsuta.ts";
+import { yukiwaTsutaBuild } from "./drawn/yukiwa-tsuta.ts";
+import { futatsuKumiawaseTsutaBuild } from "./drawn/futatsu-kumiawase-tsuta.ts";
+import { irichigaiWariTsutaBuild } from "./drawn/irichigai-wari-tsuta.ts";
+import { shakujoTsutaBuild } from "./drawn/shakujo-tsuta.ts";
+import { chukageOniTsutaBuild } from "./drawn/chukage-oni-tsuta.ts";
 import { chuwaNiOniTsutaBuild } from "./drawn/tsuta-arrangements.ts";
 import { oniTsutaBuild } from "./drawn/oni-tsuta.ts";
 import { chukageTsutaBuild } from "./drawn/chukage-tsuta.ts";
@@ -7,18 +13,18 @@ import { mitsuTsuruTsutaBuild } from "./drawn/mitsu-tsuru-tsuta.ts";
 import { chuMitsuTsuruTsutaBuild } from "./drawn/chu-mitsu-tsuru-tsuta.ts";
 import { DEG } from "../construct/compass.ts";
 import type { V } from "../construct/compass.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
 export const oniTsuta = defineCrest({
   id: "oni-tsuta",
-  name: { en: "Ogre ivy", ja: "鬼蔦" },
+  name: { en: "Demon ivy", ja: "鬼蔦" },
   reading: "おにつた",
   romaji: "oni tsuta",
   frame: "none",
   motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["鬼つた", "demon ivy"],
+  aliases: ["鬼つた", "ogre ivy"],
   construction: {
     en: "Five pointed lobes meet around a round joint. The paired upper and side lobes mirror across the downward lobe's midrib.",
     ja: "とがった五つの裂片を丸い節のまわりに集めます。上と横の裂片は、下の裂片の主脈を軸にして左右対称に置きます。",
@@ -195,4 +201,112 @@ export const chuwaNiOniTsuta = defineCrest({
   build(c) {
     chuwaNiOniTsutaBuild(c, c.ring("ring-medium"));
   },
+});
+
+export const chukageOniTsuta = defineCrest({
+  id: "chukage-oni-tsuta",
+  name: { en: "Mid-shadow demon ivy", ja: "中陰鬼蔦" },
+  reading: "ちゅうかげおにつた",
+  romaji: "chūkage oni tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["中陰おにつた"],
+  source: { ...MEIJI_MONCHO, frame: 27, place: { en: "right page, first row, fourth column from the right: 中陰おにつた", ja: "右頁、一段目、右から四列目「中陰おにつた」" }, read: "2026-12-26", measured: true },
+  measured: "The leaf spans about 326 print pixels. At 184 across the joint is about 17 above the middle, drawn round with a radius of 13.8 and 2.2 of white around it. The printed upper lobes have three teeth apiece, the side lobes four and the lower opening five. The outer edge has three upper and three side points on each side, then four smaller teeth and the bottom point. The leaf is made symmetrical, taking the mean of the two sides where the points differ, and the five openings and the line around the joint are white.",
+  construction: {
+    en: "Five pointed openings surround a round joint. The two upper openings have three teeth each, the two at the sides have four each and the one below has five. A broad, jagged edge follows the outside of the leaf.",
+    ja: "丸い節を囲むように、とがった白抜きを五つ置きます。上の二つには三つずつ、左右の二つには四つずつ、下の一つには五つの歯があります。葉の外側には、ぎざぎざのある太い縁を残します。",
+  },
+  build: chukageOniTsutaBuild,
+});
+
+export const shakujoTsuta = defineCrest({
+  id: "shakujo-tsuta",
+  name: { en: "Monk’s staff ivy", ja: "錫杖蔦" },
+  reading: "しゃくじょうつた",
+  romaji: "shakujō tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["しやくじゆうつた"],
+  source: { ...MEIJI_MONCHO, frame: 27, place: { en: "right page, first row, fifth column from the right: しやくじゆうつた", ja: "右頁、一段目、右から五列目「しやくじゆうつた」" }, read: "2026-12-26", measured: true },
+  measured: "The scalloped leaf spans about 320 pixels and is about 277 high. The width is set to 194, the height to 163. The print has a narrow pointed opening at the top of the central panel and two hooked slots either side of it, 25 across at their widest. The slots, the two upper openings and the two side openings are made alike in pairs. The gaps in the printed outlines are closed where the arcs continue on the other side. The scalloped border is ink and all seven openings are white.",
+  construction: {
+    en: "A scalloped ivy leaf has seven white openings. Two lie above and two at the sides. Between them are two narrow curved slots and a long opening with a pointed top and a flared foot. There is no round joint.",
+    ja: "丸い刻みのある蔦の葉に、七つの白抜きを入れます。上に二つ、左右に一つずつ置き、その間に細く曲がる白抜きを二つと、上がとがって下が広がる長い白抜きを一つ置きます。丸い節はありません。",
+  },
+  build: shakujoTsutaBuild,
+});
+
+export const irichigaiWariTsuta = defineCrest({
+  id: "irichigai-wari-tsuta",
+  name: { en: "Interlocked split ivy", ja: "入り違い割り蔦" },
+  reading: "いりちがいわりつた",
+  romaji: "irichigai wari tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 2, arrangement: "radial" }],
+  families: [],
+  aliases: ["入ちがひわりつた"],
+  source: { ...MEIJI_MONCHO, frame: 27, place: { en: "right page, second row, fifth column from the right: 入ちがひわりつた", ja: "右頁、二段目、右から五列目「入ちがひわりつた」" }, read: "2026-12-26", measured: true },
+  measured: "The disc is about 320 print pixels across. In a radius of 96 the two joints stand 86 to either side and 30 above or below the middle. Each is cut off by the circle. The two leaves are brought to the same size and turned half a turn apart. The scalloped inner edges and veins are read from the clearer left half and the upper right lobe. The white spaces between the leaves narrow to 2 at the top and bottom of the circle. The edges of the lobes and the veins are white lines of width 1.8.",
+  construction: {
+    en: "Two split ivy leaves fill a circle. The round joints sit at the lower left and upper right, cut off by the rim. The broad outer lobes follow the circle and the smaller lobes reach towards each other in the middle. Curved white veins spread from the joints.",
+    ja: "割り蔦を二枚、丸い形に収めます。丸い節は左下と右上にあり、外周で切れています。広い裂片は円周に沿い、小さい裂片は中央で互いに向かって伸びます。節から白い葉脈が弧を描いて広がります。",
+  },
+  build: irichigaiWariTsutaBuild,
+});
+
+export const futatsuKumiawaseTsuta = defineCrest({
+  id: "futatsu-kumiawase-tsuta",
+  name: { en: "Two interlaced ivy leaves", ja: "二つ組み合わせ蔦" },
+  reading: "ふたつくみあわせつた",
+  romaji: "futatsu kumiawase tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["二ツ組合つた"],
+  source: { ...MEIJI_MONCHO, frame: 27, place: { en: "left page, first row, first column from the right: 二ツ組合つた", ja: "左頁、一段目、右から一列目「二ツ組合つた」" }, read: "2026-12-26", measured: true },
+  measured: "Two leaves span about 295 print pixels and stand about 305 high. The two round joints are set 51 either side of the middle, with a radius of 9 and 2 of white around each. The printed left side is less curved than the right. The two sides are made alike, sharing the scalloped upright panel which narrows twice, at 36 above and 37 below the middle. The four lines running from the joints to that panel and the four outer seams are white.",
+  construction: {
+    en: "Two ivy leaves face each other, with a round joint at the left and another at the right. A scalloped strip runs down the middle. Four curved lines divide the lobes between the joints and the strip, and two lines on each side mark the outer lobes.",
+    ja: "二枚の蔦の葉を向かい合わせ、左右に丸い節を一つずつ置きます。中央には丸い刻みのある帯を縦に通します。節から帯まで四本の弧で裂片を分け、左右の外側の裂片をそれぞれ二本の線で区切ります。",
+  },
+  build: futatsuKumiawaseTsutaBuild,
+});
+
+export const yukiwaTsuta = defineCrest({
+  id: "yukiwa-tsuta",
+  name: { en: "Snow-ring ivy", ja: "雪輪蔦" },
+  reading: "ゆきわつた",
+  romaji: "yukiwa tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["雪わつた"],
+  source: { ...MEIJI_MONCHO, frame: 27, place: { en: "left page, first row, third column from the right: 雪わつた", ja: "左頁、一段目、右から三列目「雪わつた」" }, read: "2026-12-26", measured: true },
+  measured: "The leaf spans about 318 print pixels and is 275 high. The top notch is 70 above the middle, the side notches are 72 out and 33 up, and the lower ones 42 out and 56 down. The five small loops vary from 15 to 18 wide and 20 to 25 deep at a width of 192. They are all drawn 16 wide and 21 deep, the paired ones mirrored. Each loop is a white opening at the edge of the solid leaf. The middle has no line or joint.",
+  construction: {
+    en: "A single ivy leaf has a scalloped edge like a snow ring. Five white drops point outwards from the leaf, one at the top, one on each side and two below. Their tips meet the notches in the edge.",
+    ja: "一枚の蔦の葉の縁を雪輪のように丸く刻みます。白いしずくの形を上に一つ、左右に一つずつ、下に二つ置きます。しずくのとがった先は外を向き、縁のくぼみに接します。",
+  },
+  build: yukiwaTsutaBuild,
+});
+
+export const mitsuwariTsuta = defineCrest({
+  id: "mitsuwari-tsuta",
+  name: { en: "Three-part split ivy", ja: "三つ割り蔦" },
+  reading: "みつわりつた",
+  romaji: "mitsuwari tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツわりつた"],
+  source: { ...MEIJI_MONCHO, frame: 27, place: { en: "left page, first row, fourth column from the right: 三ツわりつた", ja: "左頁、一段目、右から四列目「三ツわりつた」" }, read: "2026-12-26", measured: true },
+  measured: "The circle is about 318 print pixels across. The upper joint sits about 10 units left of the upright at a radius of 96, and the inner lobes reach to about 12 from the middle. Each leaf is read from the upper one, with its small joint cut off by the rim and the long veins bending to the right. The print varies in the number and length of the short veins. The three leaves are made alike at exact thirds, with white lines of width 1.8 and a white three-armed opening between them.",
+  construction: {
+    en: "Three split ivy leaves fill a circle. Each has a small round joint cut off by the rim. The veins fan inwards and the scalloped edges leave a three-armed white space in the middle.",
+    ja: "割り蔦を三枚、丸い形に収めます。どの葉にも外周で切れた小さな丸い節があります。葉脈は内側に向かって扇形に広がり、丸く刻んだ縁の間に三方へ伸びる白いすき間を残します。",
+  },
+  build: mitsuwariTsutaBuild,
 });

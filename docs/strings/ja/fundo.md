@@ -14,6 +14,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-hana-fundo` name | 丸に花分銅 (まるにはなふんどう) | Flower scale weight in a circle |
 | `maru-ni-hana-fundo` construction | 上下に円弧の花弁を並べ、左右を円で欠き取った分銅を、丸い輪の中に収めます。 | A balance weight with circular scallops above and below and a rounded notch on either side sits inside a plain ring. |
 | `maru-ni-hana-fundo` source, place | 右頁、二段目、右から一列目「丸に花ふんどう」 | right page, second row, first column from the right: 丸に花ふんどう |
+| `tsukigata-fundo` name | 月形分銅 (つきがたふんどう) | Crescent scale weight |
+| `tsukigata-fundo` construction | 丸い分銅の左右に、三日月形の白い抜きを一つずつ入れます。二つの三日月は中心のほうへふくらみ、左右の縁には丸い黒い部分が残ります。 | A round scale weight with a white crescent cut into each side. The two crescents curve towards the middle, leaving a round lobe of ink at each edge. |
+| `tsukigata-fundo` source, place | 左頁、一段目、右から三列目「月がたぶん銅」 | left page, first row, third column from the right: 月がたぶん銅 |
 | `chukage-fundo` name | 中陰分銅 (ちゅうかげふんどう) | Outlined scale weight |
 | `chukage-fundo` construction | 円盤の左右を円で欠き取り、外周と二つの欠けに沿って内側を大きく白く抜き、太い輪郭を残します。 | Cut a round notch into each side of the disc. Leave a large white opening inside, following the outer circle and the two notches to form a broad black outline. |
 | `chukage-fundo` source, place | 右頁、一段目、右から一列目「中かげふん銅」 | right page, first row, first column from the right: 中かげふん銅 |
@@ -27,3 +30,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kokumochi-mitsu-fundo` name | 石持ち三つ分銅 (こくもちみつふんどう) | Three scale weights on a black disc |
 | `kokumochi-mitsu-fundo` construction | 黒い円を打ち、その中に同じ大きさの白い円を上に一つ、下に二つ抜きます。白い円の間と外周に細い黒地を残します。 | Strike a black disc. Open three equal white circles inside it, one above two, leaving narrow black joins between the circles and around the outside. |
 | `kokumochi-mitsu-fundo` source, place | 右頁、四段目、右から一列目「石持三ッふん銅」 | right page, fourth row, first column from the right: 石持三ッふん銅 |
+| `kokumochi-mitsu-fundo-ryokake` name | 石持ち三つ分銅（両欠け） (こくもちみつふんどうりょうかけ) | Three notched scale weights on a black disc |
+| `kokumochi-mitsu-fundo-ryokake` construction | 黒い円の中に白い分銅を上に一つ、下に二つ置きます。どの分銅も左右を丸く欠き取ります。下の二つは、片方の欠けが互いに向き合うように回します。 | Three white scale weights on a black disc, one above two. Each has a round notch on each side. The lower two turn so that a notch of each faces the other. |
+| `kokumochi-mitsu-fundo-ryokake` source, place | 左頁、一段目、右から四列目「石持三ツふん銅」 | left page, first row, fourth column from the right: 石持三ツふん銅 |

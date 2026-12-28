@@ -28,11 +28,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sangai-matsu` name | 三层松 | 三階松 (さんがいまつ) | Three-tiered pine |
 | `chichirin-matsuba-bishi` name | 松果松针菱形 | ちちりん松葉菱 (ちちりんまつばびし) | Pine-cone and pine-needle diamond |
 | `daki-wakamatsu` name | 相抱的嫩松 | 抱き若松 (だきわかまつ) | Embracing young pines |
+| `itowa-ni-matsu-bishi` name | 极细圈内的松菱 | 糸輪に松菱 (いとわにまつびし) | Pine lozenge in a thread ring |
 | `matsuba-bishi` name | 松针菱形 | 松葉菱 (まつばびし) | Pine-needle lozenge |
 | `ori-matsuba-bishi` name | 折叠的松针菱形 | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
 | `wari-wakamatsu` name | 对分的嫩松 | 割り若松 (わりわかまつ) | Split young pine |
 | `hosowa-mitsu-matsu` name | 细圈内的三株松 | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |
 | `chuwa-itsutsu-matsu` name | 中圈内的五株松 | 中輪五つ松 (ちゅうわいつつまつ) | Five pines in a medium ring |
 | `matsuba-cho` name | 松针蝴蝶 | 松葉蝶 (まつばちょう) | Pine-needle butterfly |
+| `takewa-ni-nikai-matsu` name | 竹环内的二层松 | 竹輪に二蓋松 (たけわににかいまつ) | Two-tier pine in a bamboo ring |
 | `takewa-ni-sangai-matsu` name | 竹环内的三层松 | 竹輪に三階松 (たけわにさんがいまつ) | Tiered pine in a bamboo ring |
 | `matsuba-zuru` name | 松针鹤 | 松葉鶴 (まつばづる) | Pine-needle crane |

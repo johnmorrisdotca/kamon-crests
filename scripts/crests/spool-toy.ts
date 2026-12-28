@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { maruNiMitsuRyugoBuild } from "./drawn/maru-ni-mitsu-ryugo.ts";
 import * as drawn from "./drawn/spool-toy.ts";
 import { defineCrest } from "./util.ts";
 
@@ -126,4 +127,22 @@ export const mutsuKasaneRyugo = defineCrest({
   measured: "The book's crest, in its pixels from the middle: the large hexagon's corners 148.5 out; the small hexagon's corners 43.8 above and below and 35.4 to either side, so it is a little taller than regular, as the book's is. The side spools' waists stand 55 out and are 20 across. The four slanting spools' waists are drawn towards the upright, from 16.3 out at 54.3 up to 35.3 out at 49.5 up, the averages of the book's four, which differ by up to 10.",
   source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "left page, third row, fourth column from the right: 六ッ重ねりんこ", ja: "左頁、三段目、右から四列目「六ッ重ねりんこ」" }, read: "2026-11-28", measured: true },
   build: drawn.mutsuKasaneRyugoBuild,
+});
+
+export const maruNiMitsuRyugo = defineCrest({
+  id: "maru-ni-mitsu-ryugo",
+  name: { en: "Three string-spun spools in a circle", ja: "丸に三つ輪鼓" },
+  reading: "まるにみつりゅうご",
+  romaji: "maru ni mitsu ryūgo",
+  frame: "ring-medium",
+  motifs: [{ motif: "spool-toy", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["丸に三ツりうご"],
+  source: { ...MEIJI_MONCHO, frame: 14, place: { en: "left page, second row, fifth column from the right: 丸に三ツりうご", ja: "左頁、二段目、右から五列目「丸に三ツりうご」" }, read: "2026-12-26", measured: true },
+  measured: "The circle measures about 149 pixels in radius and the six tips lie 123 to 132 pixels out. Their mean reach in the print is about 85 percent of the radius. The six tips and the six inward corners are equally spaced, on the same lines as the star of three spools in frame 13 of the 1892 book. The central hexagon is ink, with a white line on each edge. The print has no crossing bars. The package's medium ring and its gap put the tips at radius 75.7, slightly nearer the middle than in the print.",
+  construction: {
+    en: "Three spools cross inside a ring. Their six ends form the points of a star, with a point on either side and two above and below. Six white lines outline the hexagon where the spools cross.",
+    ja: "輪の中で三つの輪鼓を交差させます。六つの端が星の先になり、左右に一つずつ、上下に二つずつ出ます。輪鼓が交わる中央の六角形を、六本の白い線で囲みます。",
+  },
+  build: maruNiMitsuRyugoBuild,
 });

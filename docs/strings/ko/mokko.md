@@ -27,10 +27,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mokko` name | 원 안의 모과 | 丸に木瓜 (まるにもっこう) | Quince blossom in a circle |
 | `maru-ni-kara-mokko` name | 원 안의 당모과 | 丸に唐木瓜 (まるにからもっこう) | Chinese quince blossom in a circle |
 | `maru-ni-ken-mokko` name | 원 안의 검 모과 | 丸に剣木瓜 (まるにけんもっこう) | Sword quince blossom in a circle |
+| `ka-bishi` name | 반쪽 참외꽃 둘로 이룬 마름모 | 窠菱 (かびし) | Melon-frame flower lozenge |
 | `itowa-ni-nozoki-mokko` name | 실 고리 안의 들여다보는 모과 | 糸輪に覗き木瓜 (いとわにのぞきもっこう) | Peeping quince blossom in a thread ring |
 | `mitsuwari-ka` name | 삼등분한 참외 틀 | 三つ割り窠 (みつわりか) | Three split melon frames |
 | `mitsuwari-mokko` name | 삼등분한 모과 | 三つ割り木瓜 (みつわりもっこう) | Three split quince blossoms |
 | `tsuru-mokko` name | 덩굴 모과 | 蔓木瓜 (つるもっこう) | Quince blossom with vines |
 | `uri-ni-chigai-takanoha` name | 참외 안의 엇갈린 매의 깃 | 瓜に違い鷹の羽 (うりにちがいたかのは) | Crossed hawk feathers in a melon |
 | `ken-uri` name | 검 참외 | 剣瓜 (けんうり) | Sword melon |
+| `ken-uri-nuki` name | 검 참외(바깥 갈래 없음) | 剣瓜（外枠なし） (けんうり) | Sword melon without outer lobes |
 | `hotta-mokko` name | 홋타 모과 | 堀田木瓜 (ほったもっこう) | Hotta quince blossom |

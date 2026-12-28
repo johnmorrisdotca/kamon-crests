@@ -19,6 +19,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-gashiwa` family source | 杉山（藤原支流）、高橋（橘氏）、竹内（度会氏）、村上（藤原支流）、吉田（藤原支流） — 沼田頼輔『日本紋章学』347コマ | Sugiyama (Fujiwara branch) · Takahashi (Tachibana clan) · Takeuchi (Watarai clan) · Murakami (Fujiwara branch) · Yoshida (Fujiwara branch) — Numata, Japanese Heraldry, frame 347 |
 | `mitsu-gashiwa` used by | 三菱 | Mitsubishi |
 | `mitsu-gashiwa` used by, note | 三菱電機は、三菱のスリーダイヤのマークを、岩崎弥太郎の最初の主君であった土佐藩の三つ葉の家紋と、岩崎家の三階菱の家紋を思わせるものと説明しています。 | Mitsubishi's three-diamond mark is described by Mitsubishi Electric as suggestive of the three-leaf crest of the Tosa Clan, Yataro Iwasaki's first employer, and of the three stacked rhombuses of the Iwasaki family crest. |
+| `gotoku-gashiwa` name | 五徳柏 (ごとくがしわ) | Trivet oak |
+| `gotoku-gashiwa` construction | 幅広い柏の葉を三枚、中央の丸い形に寄せます。葉の後ろに弧を描く帯を通し、葉と葉の間に太い巻きを一つずつ出して、五徳のような三本の足を作ります。 | Three broad oak leaves meet at a round centre. A band curves behind the leaves. Between each pair it carries one thick curl, making three feet like those of a trivet. |
+| `gotoku-gashiwa` source, place | 右頁、二段目、右から一列目「五とくかしは」 | right page, second row, first column from the right: 五とくかしは |
 | `imo-kashiwa` name | いも柏 (いもかしわ) | Three small-scaled oak leaves |
 | `imo-kashiwa` construction | ふくらみのある細い三枚の柏を、小さな丸い中心に合わせます。 | Three narrow, rounded oak leaves meet in a small round joint. |
 | `imo-kashiwa` source, place | 左頁、一段目、右から三列目「いもかしワ」 | left page, first row, third column from the right: いもかしワ |
@@ -34,6 +37,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-demitsu-kashiwa` construction | 17コマの図では、輪の太さは作図で約14単位になり、葉先はその内側の縁を越えます。一枚の葉を主脈で左右対称にして三等分の角度で回し、葉先の後ろで輪を抜きます。 | Frame 17 gives a ring about 14 units thick and leaf tips that cross its inner edge. One measured blade is mirrored across its rib and turned in exact thirds, with the ring cut behind each tip. |
 | `maru-ni-demitsu-kashiwa` note | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |
 | `maru-ni-demitsu-kashiwa` source, place | 右頁、一段目、右から二列目「丸ニ出三ッかしワ」 | right page, first row, second column from the right: 丸ニ出三ッかしワ |
+| `mitsuwari-tsuru-gashiwa` name | 三つ割り蔓柏 (みつわりつるがしわ) | Three-part vine oak |
+| `mitsuwari-tsuru-gashiwa` construction | 円の縁に丸い根元を三つ置き、それぞれの左右に柏の葉を一枚ずつ、内側に蔓を一本伸ばします。蔓の先は二つに分かれて巻きます。六枚の葉は円に沿い、それぞれに弧を描く白い葉脈が四本あります。 | Three round bases on the rim carry an oak leaf on either side and a vine reaching inward. Each vine forks into two curls. The six leaves follow the circle, with four curved white veins apiece. |
+| `mitsuwari-tsuru-gashiwa` source, place | 右頁、二段目、右から五列目「三ツわりつる柏」 | right page, second row, fifth column from the right: 三ツわりつる柏 |
 | `musubi-gashiwa` name | 結び柏 (むすびがしわ) | Knotted oak leaves |
 | `musubi-gashiwa` construction | 17コマの図から帯の内外の波形を測り、三つの先端を中心から約168画素の位置にそろえます。帯を三等分の角度で回し、下を通るところに細い白いすき間を残します。 | The scalloped outer and inner edges of each strand come from frame 17, with the three tips about 168 pixels from the centre. The strands turn in even thirds and leave a narrow white break where one runs under another. |
 | `musubi-gashiwa` note | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
@@ -50,9 +56,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsuyo-itowa-tosa-gashiwa` construction | 17コマの図では輪の太さは約5画素で、小さな中心から三枚のとがった葉が約129〜145画素の位置まで伸びます。葉の長さは137画素にそろえ、3.2単位の糸輪の中で三等分の角度に回します。 | Frame 17 gives a ring roughly 5 pixels thick, a small joint and three pointed leaves reaching about 129–145 pixels. The blades are made equal at 137 pixels and turned in thirds inside a 3.2-unit ring. |
 | `tsuyo-itowa-tosa-gashiwa` note | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |
 | `tsuyo-itowa-tosa-gashiwa` source, place | 右頁、一段目、右から三列目「通用糸ワ土佐かしワ」 | right page, first row, third column from the right: 通用糸ワ土佐かしワ |
+| `hitotsu-tsuru-gashiwa` name | 一つ蔓柏 (ひとつつるがしわ) | One vine oak |
+| `hitotsu-tsuru-gashiwa` construction | 折り返した柏の葉を一枚、自分の蔓の中に下げます。蔓は根元から葉のまわりをめぐり、上で二つの丸い巻きになります。葉先は葉脈のある裏に重なって左下に向きます。 | A single folded oak leaf hangs inside its own vine. The vine runs round the leaf from the foot and ends in two rounded curls at the top. The point of the leaf turns down to the left across the veined back. |
+| `hitotsu-tsuru-gashiwa` source, place | 左頁、一段目、右から五列目「一ツつるかしは」 | left page, first row, fifth column from the right: 一ツつるかしは |
 | `maru-ni-ichimai-gashiwa` name | 丸に一枚柏 (まるにいちまいかしわ) | One oak leaf in a circle |
 | `maru-ni-ichimai-gashiwa` construction | 直径の約10分の1の太さの輪の内側に、柏の葉を一枚まっすぐに立てて収め、輪とのあいだに細い白線を残します。葉の縁は、先から足まで、くぼみで出会う片側七つの弧でできていて、左の縁は右の縁を左右反転したものです。白い中肋を通し、左右四本ずつの白い葉脈を弧で通します。葉柄は葉の下の短い棒です。 | One oak leaf standing upright inside a ring about a tenth of the diameter thick, a narrow white line between them. The leaf's edge is seven arcs a side that meet in notches, from the tip down to the foot, the left edge the mirror of the right; a white midrib runs up it with four white veins each side, each an arc; its stalk is a short bar under it. |
 | `maru-ni-ichimai-gashiwa` source, place | 左頁、一段目、右から四列目（いちばん左）「丸ニ一枚かしは」（輪に入った一枚の葉。寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth column counted from the right (the leftmost): 丸ニ一枚かしは (one leaf in a ring; measured, and drawn with compass and ruler) |
+| `ore-gashiwa` name | 折れ柏 (おれがしわ) | Folded oak leaf |
+| `ore-gashiwa` construction | 一枚の柏の葉を折り返します。先のとがった半分が左の手前に重なり、裏の部分は右下で細くなって、斜めに出た短い柄につながります。 | One oak leaf folds across itself. The pointed half lies in front at the left, and the back narrows to a short slanting stalk at the lower right. |
+| `ore-gashiwa` source, place | 左頁、二段目、右から五列目「折かしは」 | left page, second row, fifth column from the right: 折かしは |
 | `yotsu-tsuru-gashiwa` name | 四つ蔓柏 (よつつるがしわ) | Four trailing oak leaves |
 | `yotsu-tsuru-gashiwa` construction | 16コマの図から、中心から約151画素の葉と半径約15画素の巻きを測ります。一枚の葉と左右対称の二つの巻きを四等分の角度で回し、葉と蔓の間を白く残します。 | Frame 16 gives one blade about 151 pixels long from the centre and curls about 15 pixels in radius. One blade and two mirrored curls repeat in exact quarters, with white between the leaves and stems. |
 | `yotsu-tsuru-gashiwa` note | 四枚の柏が丸い中心に集まります。斜めのすき間には巻いた蔓を二本ずつ置きます。 | Four oak leaves meet at a round joint. Two curled stems fill each diagonal space. |
@@ -96,6 +108,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-daki-gashiwa` construction | 抱き柏を縮めて、「丸に一枚柏」の葉と同じように、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The embracing oak leaves scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it, as 丸に一枚柏 sets its leaf. |
 | `maru-ni-daki-gashiwa` source, place | 右頁、一段目、右から一列目「抱かしは」（向かい合う二枚の葉。寸法を測り、コンパスと定規で描いたもの） | right page, first row, first column counted from the right: 抱かしは (two leaves face to face; measured, and drawn with compass and ruler) |
 | `maru-ni-daki-gashiwa` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の柏が並ぶ16コマと17コマには、輪に入った一枚の柏（「丸に一枚かしは」、16コマ）と三つ柏（「丸に三ッ柏」、17コマ）はありますが、輪に入った抱き柏はありません。図柄は、紋帳の17コマ、右頁、一段目、右から一列目の「抱かしは」から測った、このパッケージの「抱き柏」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。 | No cell of its own in the 1892 crest book: frame 17, where the book prints its oak leaves, has one leaf and three leaves in a ring (丸に一枚かしは, frame 16, and 丸に三ッ柏, frame 17) but not two leaves embracing. The motif is the package's 抱き柏 daki-gashiwa, measured from its cell, frame 17, right page, first row, first column from the right (抱かしは), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). |
+| `kashiwa-bishi` name | 柏菱 (かしわびし) | Oak-leaf lozenge |
+| `kashiwa-bishi` construction | 柏の葉を二枚折り返し、中央の空いた菱形に並べます。葉先はそれぞれ相手の短い柄に向きます。折り返した縁が葉の裏の葉脈を横切ります。 | Two folded oak leaves form a lozenge with an open middle. Each leaf points towards the other leaf’s short stalk. The turned edge crosses the veins on the back of the leaf. |
+| `kashiwa-bishi` source, place | 左頁、二段目、右から五列目「かしはひし」 | left page, second row, fifth column from the right: かしはひし |
 | `mitsuba-gashiwa` name | 三つ葉柏 (みつばがしわ) | Three notched oak leaves |
 | `mitsuba-gashiwa` construction | 浅い切れ込みの柏の葉を三枚置き、中央を大きくします。左右四本ずつの葉脈は同じ太さにそろえます。 | One shallow-notched oak leaf is placed three times, with the upright leaf larger. Four paired veins keep the same physical width. |
 | `mitsuba-gashiwa` source, place | 左頁、四段目、右から四列目「三ッ葉かしは」 | left page, fourth row, fourth column from the right: 三ッ葉かしは |
@@ -103,3 +118,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sanmai-gashiwa` construction | 幅の広い二枚の柏の葉が、まん中の立った葉を包みます。紋帳では左右の葉先が中央の葉先より約20ピクセル高く、中央の葉の幅は約90で、全体の幅は約308ピクセルです。中央の葉には波形の縁、まっすぐな主脈、左右四対の葉脈があります。外側の葉は曲がる主脈に沿って中央の葉を包み、交差する柄の先が下の反対側にのぞきます。右の葉を測って図の x = 176 を軸に外の二枚を左右対称にし、中央の柄の下端を y = 315 で水平にしました。1ピクセルを作図の0.61とし、葉脈の白い幅は3.5ピクセルにそろえました。 | Two broad oak leaves curve around an upright one. Their tips flank the axis at the crown, about 20 pixels above the tip of the central leaf. The central blade is about 90 pixels wide in the print, against about 308 for the whole bouquet. It has its own scalloped edge, a straight midrib and four paired veins. The side leaves bend around it on bowed ribs and their curled stalk ends emerge on opposite sides below. We measure the right outer leaf and mirror it about x = 176, set the central stalk foot level at y = 315, scale each pixel to 0.61 page units and cut the veins 3.5 pixels wide. |
 | `sanmai-gashiwa` note | 中央の葉と外側の葉は別々に測りました。外側の二枚は左右対称です。 | The upright and side leaves are measured separately. The outer pair are exact mirrors. |
 | `sanmai-gashiwa` source, place | 左頁、二段目、右から四列目「三枚かしは」 | left page, second row, fourth column from the right: 三枚かしは |
+| `sanmai-gashiwa-narabi` name | 三枚柏（並び） (さんまいがしわ) | Three oak leaves (in a row) |
+| `sanmai-gashiwa-narabi` construction | 柏の葉を三枚、横一列に立てます。どの葉にも短く四角い柄があり、まっすぐな主脈から白い葉脈が左右四組、上へ曲がって伸びます。 | Three upright oak leaves stand in a row. Each has a short square-cut stalk and four pairs of white veins curving up from a straight midrib. |
+| `sanmai-gashiwa-narabi` source, place | 右頁、一段目、右から一列目「三まいかしは」 | right page, first row, first column from the right: 三まいかしは |
+| `maru-ni-ken-mitsu-gashiwa` name | 丸に剣三つ柏 (まるにけんみつがしわ) | Three oak leaves with swords in a circle |
+| `maru-ni-ken-mitsu-gashiwa` construction | 中輪の中で、三枚の柏の葉を小さな円に寄せます。葉と葉の間に剣を一本ずつ置き、両肩を広げて先を輪のほうへ向けます。 | Three oak leaves meet at a small disc inside a medium ring. A sword between each pair opens out to two shoulders and a point at the rim. |
+| `maru-ni-ken-mitsu-gashiwa` source, place | 右頁、二段目、右から四列目「丸ニけん三ツ柏」 | right page, second row, fourth column from the right: 丸ニけん三ツ柏 |

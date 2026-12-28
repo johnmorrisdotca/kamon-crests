@@ -27,9 +27,11 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-ogi` name | Drei Faltfächer | 三つ扇 (みつおうぎ) | Three folding fans |
 | `chigai-ogi` name | Zwei gekreuzte Faltfächer | 違い扇 (ちがいおうぎ) | Two crossed folding fans |
 | `maru-ni-chigai-ogi` name | Zwei gekreuzte Faltfächer im Kreis | 丸に違い扇 (まるにちがいおうぎ) | Two crossed folding fans in a circle |
+| `chigai-ogi-bishi` name | Raute aus gekreuzten Faltfächern | 違い扇菱 (ちがいおうぎびし) | Crossed fan lozenge |
 | `kasane-ogi` name | Zwei übereinanderliegende Faltfächer | 重ね扇 (かさねおうぎ) | Two overlapping folding fans |
-| `maru-ni-nihon-ogi` name | Zwei Faltfächer im Kreis | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
 | `nakahiraki-chigai-ogi` name | Zwei gekreuzte, halb geöffnete Faltfächer | 中開き違い扇 (なかひらきちがいおうぎ) | Two crossed half-open folding fans |
+| `nihon-ogi` name | Zwei Faltfächer | 二本扇 (にほんおうぎ) | Two folding fans |
+| `maru-ni-nihon-ogi` name | Zwei Faltfächer im Kreis | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
 | `ogi-bishi` name | Faltfächerraute | 扇菱 (おうぎびし) | Folding-fan lozenge |
 | `shimabara-ogi` name | Shimabara-Fächer | 島原扇 (しまばらおうぎ) | Shimabara fan |
 | `mitsu-suehiro` name | Drei Suehiro-Fächer | 三つ末広 (みつすえひろ) | Three suehiro fans |

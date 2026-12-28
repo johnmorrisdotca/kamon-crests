@@ -7,6 +7,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `manji` | 卍字 | 卍 (まんじ) | Manji |
 | family `manji` description | 這一類別的基本紋樣是「左旋卍字」。題材：紋樣、幾何圖形、宗教或吉祥紋樣。 | この系統の基本の紋は「左万字」です。題材は模様、図形、信仰や縁起です。 | The base crest of this family is “Left manji”. Motifs: Pattern, Geometric shape, Religious or lucky motif. |
 | `hidari-manji` name | 左旋卍字 | 左万字 (ひだりまんじ) | Left manji |
+| `chuwa-ni-yase-manji` name | 中等粗細圓框內的細卍字 | 中輪に痩せ万字 (ちゅうわにやせまんじ) | Slender manji in a medium ring |
 | `itowa-ni-musubi-manji` name | 極細圈內打結的卍字 | 糸輪に結び万字 (いとわにむすびまんじ) | Knotted manji in a thread ring |
 | `manji-bishi` name | 卍字菱形 | 卍菱 (まんじびし) | Manji lozenge |
 | `manji-kuzushi` name | 變形的卍字 | 万字崩し (まんじくずし) | Loose manji |

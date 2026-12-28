@@ -14,3 +14,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-chigai-kanawa` name | 糸輪に違い金輪 (いとわにちがいかなわ) | Crossed metal rings in a thin ring |
 | `itowa-ni-chigai-kanawa` construction | 糸輪の中の水平軸に、同じ太さの二つの輪を打ちます。右の輪は上の交差で手前を通り、下の交差で奥を通ります。 | Strike two equal bands on a horizontal axis inside the thread ring. The right band passes over at the upper crossing and under at the lower crossing. |
 | `itowa-ni-chigai-kanawa` source, place | 左頁、一段目、右から二列目「糸ワニちがひ金輪」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, second column from the right: 糸ワニちがひ金輪 (measured, and drawn with compass and ruler) |
+| `maru-ni-wari-kanawa` name | 丸に割り金輪 (まるにわりかなわ) | Split metal rings in a circle |
+| `maru-ni-wari-kanawa` construction | 輪の中に、輪と同じ太さの半分の輪を二つ、背中合わせに置き、中心の上と下で交わらせます。上の交わりでは右の輪が、下の交わりでは左の輪が上になり、重なるところに白い線を入れます。どちらも、外の輪の少し手前で止めます。 | Two half rings stand back to back inside a ring of the same width and cross above and below the middle. The right one is on top at the upper crossing and the left one at the lower, with a white line where one passes over the other. Both stop just short of the ring. |
+| `maru-ni-wari-kanawa` source, place | 左頁、一段目、右から三列目「丸ニわり金わ」 | left page, first row, third column from the right: 丸ニわり金わ |

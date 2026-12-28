@@ -111,13 +111,13 @@ export const kiriCho = defineCrest({
 
 export const chukageOniKiri = defineCrest({
   id: "chukage-oni-kiri",
-  name: { en: "Mid-shadow serrated paulownia", ja: "中陰鬼桐" },
+  name: { en: "Mid-shadow demon paulownia", ja: "中陰鬼桐" },
   reading: "ちゅうかげおにきり",
   romaji: "chukage oni kiri",
   frame: "none",
   motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
   families: [],
-  aliases: ["中陰おに桐"],
+  aliases: ["中陰おに桐", "mid-shadow serrated paulownia"],
   construction: { en: "Three toothed leaves surround the joint. Each has a large hollow interior with a jagged edge. Above the leaves, upright stems divide the three jagged spikes.", ja: "鋭く刻んだ葉を三枚、節のまわりに広げます。それぞれの葉の内側をとがった形に白く抜きます。葉の上では、三本の花穂に立ち上がる茎を通します。" },
   measured: "The toothed borders and the three white leaf interiors are visible in the page. The middle flower spike stands taller. Its dividing ribs remain separate from the wide white leaf cuts.",
   source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "right page, fourth row, first column from the right: 中陰おに桐", ja: "右頁、四段目、右から一列目「中陰おに桐」" }, read: "2026-11-26", measured: true },
@@ -145,13 +145,13 @@ export const chukageKiri = defineCrest({
 
 export const goshichiOniKiri = defineCrest({
   id: "goshichi-oni-kiri",
-  name: { en: "Serrated paulownia, five-seven-five", ja: "五七鬼桐" },
+  name: { en: "Demon paulownia, five-seven-five", ja: "五七鬼桐" },
   reading: "ごしちおにきり",
   romaji: "goshichi oni kiri",
   frame: "none",
   motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
   families: [],
-  aliases: ["五七おに桐"],
+  aliases: ["五七おに桐", "serrated paulownia, five-seven"],
   construction: { en: "Three sharp-toothed leaves spread below three jagged flower spikes. The centre spike is taller and more deeply divided, and the leaves have fine bowed veins.", ja: "鋭く刻んだ葉を三枚広げ、その上に先のとがった花穂を三本立てます。中央の花穂を高くして段を増やし、葉には細い弧の葉脈を入れます。" },
   measured: "The outline of the paper is sharply toothed through both the leaves and the flower spikes. The side spikes are shorter and less divided than the middle one. The vein cuts stop before the tips.",
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, second row, third column from the right: 五七おに桐", ja: "左頁、二段目、右から三列目「五七おに桐」" }, read: "2026-11-26", measured: true },
@@ -203,10 +203,10 @@ const GOSAN_ONI_PARTS = {
 export const gosanOniKiri = defineCrest({
   id: "gosan-oni-kiri",
   variantSource: {
-    en: `No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the serrated paulownia plain only as the five-seven (五七おに桐), and as the five-three only in mid-shadow (中陰おに桐). ${GOSAN_ONI_PARTS.en}`,
+    en: `No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the demon paulownia plain only as the five-seven (五七おに桐), and as the five-three only in mid-shadow (中陰おに桐). ${GOSAN_ONI_PARTS.en}`,
     ja: `1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマで、鬼桐は、ふつうの形では五七（「五七おに桐」）しかなく、五三の花穂の鬼桐は中陰の形（「中陰おに桐」）だけです。${GOSAN_ONI_PARTS.ja}`,
   },
-  name: { en: "Serrated paulownia, three-five-three", ja: "五三鬼桐" },
+  name: { en: "Demon paulownia, three-five-three", ja: "五三鬼桐" },
   reading: "ごさんおにきり",
   romaji: "gosan oni kiri",
   frame: "none",
@@ -214,7 +214,7 @@ export const gosanOniKiri = defineCrest({
   families: [],
   aliases: ["五三おに桐", "serrated paulownia, five-three", "oni kiri"],
   construction: {
-    en: "The five-seven serrated paulownia's three sharp-toothed leaves, with fewer florets on its jagged spikes: on the middle spike two pairs below the top one, five in all, and on each side spike one pair below the top one, three in all. The side spikes are shorter than the five-seven's.",
+    en: "The five-seven demon paulownia's three sharp-toothed leaves, with fewer florets on its jagged spikes: on the middle spike two pairs below the top one, five in all, and on each side spike one pair below the top one, three in all. The side spikes are shorter than the five-seven's.",
     ja: "五七鬼桐の、鋭く刻んだ三枚の葉はそのままで、ぎざぎざの花穂の花を減らします。中央の花穂は、いちばん上の花の下に二対で五つ、左右の花穂は、いちばん上の花の下に一対で三つずつです。左右の花穂は、五七鬼桐より短くなります。",
   },
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, second row, third column from the right: 五七おに桐 (its leaves, and the shape of its spikes)", ja: "左頁、二段目、右から三列目「五七おに桐」（葉と、花穂の形）" }, read: "2026-12-07", measured: true },
@@ -226,17 +226,17 @@ export const gosanOniKiri = defineCrest({
 export const maruNiGosanOniKiri = defineCrest({
   id: "maru-ni-gosan-oni-kiri",
   variantSource: {
-    en: `No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, ring only the plain five-three paulownia (丸に五三きり) and the mid-shadow one (丸ニ中かげきり), never a serrated one. It is the package's 五三鬼桐 gosan-oni-kiri, unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the package's 丸に五三桐 is. ${GOSAN_ONI_PARTS.en}`,
+    en: `No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, ring only the plain five-three paulownia (丸に五三きり) and the mid-shadow one (丸ニ中かげきり), never a demon one. It is the package's 五三鬼桐 gosan-oni-kiri, unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the package's 丸に五三桐 is. ${GOSAN_ONI_PARTS.en}`,
     ja: `1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマで、輪に入っているのは、ふつうの五三桐（「丸に五三きり」）と中陰桐（「丸ニ中かげきり」）だけで、鬼桐はありません。このパッケージの「五三鬼桐」を、このパッケージの「丸に五三桐」と同じように、大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。${GOSAN_ONI_PARTS.ja}`,
   },
-  name: { en: "Serrated paulownia, three-five-three, in a circle", ja: "丸に五三鬼桐" },
+  name: { en: "Demon paulownia, three-five-three, in a circle", ja: "丸に五三鬼桐" },
   reading: "まるにごさんおにきり",
   romaji: "maru ni gosan oni kiri",
   frame: "ring-medium",
   motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
   families: [],
-  aliases: ["丸に五三おに桐", "maru ni oni kiri"],
-  construction: { en: "The five-three serrated paulownia scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.", ja: "五三鬼桐を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。" },
+  aliases: ["丸に五三おに桐", "maru ni oni kiri", "serrated paulownia in a circle"],
+  construction: { en: "The five-three demon paulownia scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.", ja: "五三鬼桐を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。" },
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, second row, third column from the right: 五七おに桐 (its leaves, and the shape of its spikes)", ja: "左頁、二段目、右から三列目「五七おに桐」（葉と、花穂の形）" }, read: "2026-12-07", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
@@ -246,15 +246,15 @@ export const maruNiGosanOniKiri = defineCrest({
 
 export const mitsuOniKiri = defineCrest({
   id: "mitsu-oni-kiri",
-  name: { en: "Three serrated paulownias", ja: "三つ鬼桐" },
+  name: { en: "Three demon paulownias", ja: "三つ鬼桐" },
   reading: "みつおにきり",
   romaji: "mitsu oni kiri",
   frame: "none",
   motifs: [{ motif: "paulownia", count: 3, arrangement: "radial" }],
   families: [],
-  aliases: ["三ツ鬼桐", "三つおに桐"],
+  aliases: ["三ツ鬼桐", "三つおに桐", "three serrated paulownias"],
   construction: {
-    en: "Three serrated paulownias stand round the centre, turned by equal thirds, each with its joint, a small white ring, the same way out from the centre. From each joint a broad middle leaf with a white midrib and veins points outward, two long side leaves reach sideways until their tips come close to the neighbouring paulownias' leaves, and three spikes point in to the centre: a toothed middle spike with a white middle line, and a cluster of florets on each side: two florets in one black toothed shape at the print's size, parted by a thin black stalk with a fine white line on either side, the stalk running up across the white of the side leaf's edge into the leaf. Leaves and spikes are black on the paper, and every printed line inside a leaf or the middle spike is a white line 2 wide. One sixth is drawn, the right half of the upper paulownia, and the rest is that sixth mirrored and turned.",
+    en: "Three demon paulownias stand round the centre, turned by equal thirds, each with its joint, a small white ring, the same way out from the centre. From each joint a broad middle leaf with a white midrib and veins points outward, two long side leaves reach sideways until their tips come close to the neighbouring paulownias' leaves, and three spikes point in to the centre: a toothed middle spike with a white middle line, and a cluster of florets on each side: two florets in one black toothed shape at the print's size, parted by a thin black stalk with a fine white line on either side, the stalk running up across the white of the side leaf's edge into the leaf. Leaves and spikes are black on the paper, and every printed line inside a leaf or the middle spike is a white line 2 wide. One sixth is drawn, the right half of the upper paulownia, and the rest is that sixth mirrored and turned.",
     ja: "三つの鬼桐を、中心のまわりに三等分の角度で回して置きます。どの桐も、付け根の小さな白い輪を、中心から同じ距離に置きます。付け根から、白い主脈と葉脈のある広い葉を外へ向け、細長い左右の葉を横へ伸ばして、先をとなりの桐の葉のすぐ近くまで届かせます。花穂は三本で、中心へ向けます。中央の花穂はぎざぎざで、まん中に白い線があります。左右の花穂は小さな花の房です。紋帳の図と同じ大きさの、ぎざぎざした黒い形ひとつにします。房の二つの花のあいだには細い黒い茎を通し、その両側に細い白い線を引きます。茎は、横の葉のふちの白い線をこえて葉につなげます。葉と花穂は黒く塗り、葉と中央の花穂の中の印刷された線はどれも、幅2の白い線にします。上の桐の右半分（全体の六分の一）を作図し、ほかは、それを左右反転させたものと、回したものです。",
   },
   measured:

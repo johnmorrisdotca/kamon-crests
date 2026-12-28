@@ -1,5 +1,6 @@
 // Standing water plantains set out from an individually measured 1892 plate.
 import type { Builder } from "../../construct/builder.ts";
+import { clockwiseOutline } from "../library/layers.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { DEG, carve, circleThrough, disc, mirrored, onCircle, reversedRun, shortArc, thickArc, thickSeg, toPath, vadd, vmul, vsub } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
@@ -24,6 +25,7 @@ interface Flower {
 }
 
 export interface OmodakaPlate {
+  clockwise?: boolean;
   hub: V;
   top: number;
   shoulder: V;
@@ -42,7 +44,7 @@ export interface OmodakaPlate {
 }
 
 export const standingOmodakaBuild = (builder: Builder, part: string, plate: OmodakaPlate): void => {
-  const draw = (outlines: Region[]): void => builder.fill(part, toPath(outlines, { k: 1, at: plate.hub }), "evenodd");
+  const draw = (outlines: Region[]): void => builder.fill(part, toPath(plate.clockwise ? outlines.map(clockwiseOutline) : outlines, { k: 1, at: plate.hub }), "evenodd");
   const [uprightRadius, wingRadius, footRadius] = plate.outlineRadii;
   const wing = bend(plate.shoulder, plate.sideTip, wingRadius, 1);
   const underside = bend(plate.sideTip, [0, plate.cleft], footRadius, 1);

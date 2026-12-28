@@ -3,6 +3,8 @@ import { R } from "../construct/geo.ts";
 import { cornerUpLightning, diamondLightning, hexagonalLightning, ringedThreeLightning } from "./drawn/inazuma.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
+import { MEIJI_MONCHO } from "./books.ts";
+import { hiraInazumaBuild } from "./drawn/hira-inazuma.ts";
 
 export const inazumabishi = defineCrest({
   id: "inazumabishi",
@@ -124,4 +126,22 @@ export const maruNiMitsuInazuma = defineCrest({
     ja: "細い輪の中に菱形の面を三つ収め、上に一面、下に二面を置きます。どの面にも直線で太い渦を作り、巻いた帯の間と面どうしの間に白いすき間を残します。下の二面は上の面から3分の1回転と3分の2回転した位置に置きます。",
   },
   build: ringedThreeLightning,
+});
+
+export const hiraInazuma = defineCrest({
+  id: "hira-inazuma",
+  name: { en: "Lightning spiral", ja: "稲妻" },
+  reading: "いなづま",
+  romaji: "inazuma",
+  frame: "none",
+  motifs: [{ motif: "lightning", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: [],
+  source: { ...MEIJI_MONCHO, frame: 7, place: { en: "right page, first row, fifth column from the right: いなづま", ja: "右頁、一段目、右から五列目「いなづま」" }, read: "2026-12-26", measured: true },
+  measured: "The cell is about 270 pixels wide and 254 high. Its sides lean about three degrees and are set level and upright here. The outline is 140 by 132 on the drawing grid. The white channel is 5 units wide throughout. The first turn rises on the right, then crosses the top. The short end of the hook is just left of the centre.",
+  construction: {
+    en: "A broad band winds inward in right angles from the lower left corner. The outer sides are level and upright. A narrow white channel ends in a short hook at the centre.",
+    ja: "左下の角から太い帯が直角に折れて内側へ巻き込みます。外側の辺は水平と垂直です。細い白いすき間は中央の短い鉤で終わります。",
+  },
+  build: hiraInazumaBuild,
 });

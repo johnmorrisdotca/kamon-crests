@@ -1,6 +1,8 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { maruNiItsutsuTakanohaBuild } from "./drawn/maru-ni-itsutsu-takanoha.ts";
+import { mutsuTakanohaBuild } from "./drawn/mutsu-takanoha.ts";
 import { bookUprightTakanohaBuild, radialHawkFeathersBuild, threeCrossedHawkFeathersBuild } from "./drawn/takanoha.ts";
 import { defineCrest } from "./util.ts";
 
@@ -82,4 +84,40 @@ export const sanbonNarabiTakanoha = defineCrest({
   build(c) {
     bookUprightTakanohaBuild(c, R, 3);
   },
+});
+
+export const mutsuTakanoha = defineCrest({
+  id: "mutsu-takanoha",
+  name: { en: "Six hawk feathers", ja: "六つ鷹の羽" },
+  reading: "むつたかのは",
+  romaji: "mutsu taka no ha",
+  frame: "none",
+  motifs: [{ motif: "hawk-feather", count: 6, arrangement: "radial" }],
+  families: [],
+  aliases: ["六ツたかの羽"],
+  source: { ...MEIJI_MONCHO, frame: 25, place: { en: "left page, first row, fourth column from the right: 六ツたかの羽", ja: "左頁、一段目、右から四列目「六ツたかの羽」" }, read: "2026-12-26", measured: true },
+  measured: "The six tips stand about 155 to 171 pixels from the middle, roughly 1.65 pixels per unit on a reach of 100. The outline is ink, with the shaft and bar lines left white. The broadest part is 52 to 59 wide, drawn 56 wide at 60 from the middle, with bowed sides and a rounded tip. The six feathers are alike, 60 degrees apart, the upper one upright. The three sets of three chevrons start at 19, 45 and 72 along the shaft, 6 apart. The lowest set curves on circles of radius 60.2 and the others rise 0.56 for each unit out. The middle is a disc of radius 14 with a white dot of radius 2.5.",
+  construction: {
+    en: "Six rounded hawk feathers spread out from a small round centre with a white dot. Each feather narrows towards the centre. Two white lines mark the shaft and three sets of three white chevrons point towards the centre.",
+    ja: "白い点のある小さな丸い中心から、先の丸い鷹の羽を六枚、放射状に広げます。羽は中心に向かって細くなります。羽軸を二本の白線で表し、中心に向かってとがる白い山形を三本ずつ三か所に入れます。",
+  },
+  build: mutsuTakanohaBuild,
+});
+
+export const maruNiItsutsuTakanoha = defineCrest({
+  id: "maru-ni-itsutsu-takanoha",
+  name: { en: "Five hawk feathers in a circle", ja: "丸に五つ鷹の羽" },
+  reading: "まるにいつつたかのは",
+  romaji: "maru ni itsutsu takanoha",
+  frame: "ring-medium",
+  motifs: [{ motif: "hawk-feather", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["丸に五ツ鷹"],
+  source: { ...MEIJI_MONCHO, frame: 25, place: { en: "left page, second row, fifth column from the right: 丸に五ツ鷹", ja: "左頁、二段目、右から五列目「丸に五ツ鷹」" }, read: "2026-12-26", measured: true },
+  measured: "The ring has radii of about 153 and 130 print pixels. The five feather tips touch the inner line in print. The medium ring leaves 3.5 units of white inside it and the tips reach 75.7 on the page. At 100 to the tips, the feathers are 55 to 61 wide, made alike at 58, broadest from 57 to 72 along the shaft, narrowing to 20 wide at 20. They are turned by equal fifths with one upright. The two shaft lines are 6 apart. The three groups of three lines run from 22, 47 and 73, spaced 7 apart, rising 0.52 for each unit out. The small disc is 17 in radius with a white dot of radius 3.5. The printed outlines are read as solid feathers with white lines.",
+  construction: {
+    en: "Five short hawk feathers spread from a round centre with a white dot. Each has a pair of white lines along its shaft and three groups of three angled lines across it. A medium ring surrounds them.",
+    ja: "白い点のある丸い中心から、短い鷹の羽を五枚広げます。羽軸には白い線を二本通し、斜めの白い筋を三本ずつ三か所に入れます。まわりを中輪で囲みます。",
+  },
+  build: maruNiItsutsuTakanohaBuild,
 });

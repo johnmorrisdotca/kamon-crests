@@ -11,3 +11,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `shinpo-gasa` name | Hut der heiligen Schätze | 神宝笠 (しんぽうがさ) | Sacred-treasure hat |
 | `mitsu-kasa-no-maru` name | Drei Hüte im Kreis | 三つ笠の丸 (みつかさのまる) | Three hats in a round |
 | `yagyu-gasa` name | Yagyū-Hüte | 柳生笠 (やぎゅうがさ) | Yagyū hats |
+| `sangai-gasa` name | Drei übereinanderliegende Hüte | 三蓋笠 (さんがいがさ) | Three-tier hat |

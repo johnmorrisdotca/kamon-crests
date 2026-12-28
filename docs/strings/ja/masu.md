@@ -11,6 +11,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chuwa-ni-masu` name | 中輪に枡 (ちゅうわにます) | Measuring box in a medium ring |
 | `chuwa-ni-masu` construction | 上の横木の下に正方形の枡と隅の斜めの帯を置き、全体を中輪で囲みます。全体を中輪で囲みます。 | Set a square measuring box and its corner brace below the upper crosspiece, then enclose them in a ring. |
 | `chuwa-ni-masu` source, place | 左頁、一段目、右から三列目「中ワニ升」 | left page, first row, third column from the right: 中ワニ升 |
+| `maru-ni-masu` name | 丸に枡 (まるにます) | Measuring box in a circle |
+| `maru-ni-masu` construction | 輪の中に枡をまっすぐ置きます。太い四角の縁で、正方形の穴を一つ囲みます。 | A measuring box stands upright inside a circle. A broad square rim surrounds a single square opening. |
+| `maru-ni-masu` source, place | 左頁、二段目、右から四列目「丸ニます」 | left page, second row, fourth column from the right: 丸ニます |
 | `chuwa-ni-mitsu-masu` name | 中三つ枡 (ちゅうみつます) | Three measuring boxes in a ring |
 | `chuwa-ni-mitsu-masu` construction | 細い輪を打ち、中心から三方向、三分の一回転ごとに向きを取ります。枡の角を中心に合わせ、向かい合う角をその向きに立てて置きます。枡は、四角い穴のまわりの帯で、穴には、横の角から横の角へ細い棒を渡します。同じ枡を三分の一回転ずつ二度回して置きます。 | Strike a thin ring and mark three points on its inside a third of a turn apart. Stand a square box on its corner with that corner at the middle and the opposite corner toward each point, its wall a band round a smaller square opening, with a narrow bar across the opening from side corner to side corner. Turn it a third of the way round twice. |
 | `chuwa-ni-mitsu-masu` source, place | 左頁、四段目、右から二列目「中三ッ升」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, second column from the right: 中三ッ升 (measured, and drawn with compass and ruler) |

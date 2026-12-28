@@ -15,11 +15,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kokumochi-tachibana` name | 黑圓底上的橘 | 石持ち橘 (こくもちたちばな) | Tachibana in a filled roundel |
 | `korin-tachibana` name | 光琳橘 | 光琳橘 (こうりんたちばな) | Kōrin tachibana |
 | `korin-tachibana-left` name | 光琳橘（左頁圖案） | 光琳橘（左頁） (こうりんたちばな) | Kōrin tachibana (left-page design) |
+| `mitsuba-tachibana` name | 三葉橘 | 三つ葉橘 (みつばたちばな) | Three-leaf tachibana |
 | `tachibana-kuzushi` name | 變形的橘 | 橘崩し (たちばなくずし) | Stylized tachibana |
 | `ura-tachibana` name | 背面橘 | 裏橘 (うらたちばな) | Reverse tachibana |
 | `yae-muko-tachibana` name | 正面重瓣橘 | 八重向こう橘 (やえむこうたちばな) | Double tachibana from the front |
 | `mitsu-tachibana-kuzushi` name | 三個變形的橘 | 三つ橘崩し (みつたちばなくずし) | Three stylized tachibana |
 | `rokkaku-tachibana` name | 六角形的橘 | 六角橘 (ろっかくたちばな) | Hexagonal tachibana |
+| `itsutsu-tachibana` name | 五個橘 | 五つ橘 (いつつたちばな) | Five tachibanas |
 | `maru-ni-tachibana` name | 圓框內的橘 | 丸に橘 (まるにたちばな) | Tachibana orange in a circle |
 | `itowa-ni-tachibana` name | 極細圈內的橘 | 糸輪に橘 (いとわにたちばな) | Tachibana in a thin ring |
 | `daki-tachibana` name | 相抱的橘 | 抱き橘 (だきたちばな) | Embracing tachibana |

@@ -21,6 +21,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-fuji` name | Dos racimos de glicina | 二つ藤 (ふたつふじ) | Two wisteria sprays |
 | `futatsu-fuji-domoe` name | Dos tomoe de glicina | 二つ藤巴 (ふたつふじどもえ) | Two wisteria tomoe |
 | `mukai-fuji` name | Glicinas enfrentadas | 向かい藤 (むかいふじ) | Facing wisteria |
+| `futatsu-fuji-kuzushi` name | Glicina estilizada | 二つ藤崩し (ふたつふじくずし) | Stylized wisteria |
+| `hatsuki-mitsu-fuji` name | Tres flores de glicina con hojas | 葉付き三つ藤 (はつきみつふじ) | Three wisteria flowers with leaves |
 | `yatsu-fuji` name | Ocho racimos de glicina | 八つ藤 (やつふじ) | Eight wisteria sprays |
 | `ando-fuji` name | Glicina de los Andō | 安藤藤 (あんどうふじ) | Andō wisteria |
 | `naito-fuji` name | Glicina de los Naitō | 内藤藤 (ないとうふじ) | Naitō wisteria |

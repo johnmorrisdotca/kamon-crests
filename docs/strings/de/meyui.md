@@ -8,10 +8,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `meyui` description | Die Grundform dieser Familie ist „Vier Knotenaugen“. Motive: Muster, Geometrische Form. | この系統の基本の紋は「四つ目結」です。題材は模様、図形です。 | The base crest of this family is “Four eyes”. Motifs: Pattern, Geometric shape. |
 | `yotsume-yui` name | Vier Knotenaugen | 四つ目結 (よつめゆい) | Four eyes |
 | `mitsume` name | Drei Knotenaugen | 三つ目 (みつめ) | Three eyes |
+| `mitsumori-mitsume` name | Drei aufgetürmte Knotenaugen | 三つ盛り三つ目 (みつもりみつめ) | Three eyes heaped |
 | `hishi-yotsume` name | Vier Knotenaugen in Rautenform | 菱四つ目 (ひしよつめ) | Lozenge four eyes |
 | `kake-yotsume` name | Vier ineinandergeschachtelte Knotenaugen | 掛け四つ目 (かけよつめ) | Four nested eyes |
 | `kase-yotsume-bishi` name | Vier Rautenaugen mit gekreuztem Rahmen | 桛四つ目菱 (かせよつめびし) | Four lozenge eyes with a crossed frame |
 | `ken-yotsume` name | Vier Knotenaugen mit Schwertern | 剣四つ目 (けんよつめ) | Four eyes with swords |
+| `kuruma-yotsume-kuzushi` name | Rad aus vier aufgelösten Knotenaugen | 車四つ目崩し (くるまよつめくずし) | Wheel of broken four eyes |
 | `musubi-yotsume` name | Vier geknüpfte Knotenaugen | 結び四つ目 (むすびよつめ) | Knotted four eyes |
 | `neji-yotsume` name | Vier gedrehte Knotenaugen | 捻じ四つ目 (ねじよつめ) | Twisted four eyes |
 | `tsunagi-yotsume` name | Vier verbundene Knotenaugen | 繋ぎ四つ目 (つなぎよつめ) | Linked four eyes |
@@ -24,6 +26,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `juroku-me` name | Sechzehn Knotenaugen | 十六目 (じゅうろくめ) | Sixteen eyes |
 | `maru-ni-sumitate-yotsume` name | Vier Knotenaugen über Eck im Kreis | 丸に隅立て四つ目 (まるにすみたてよつめ) | Four eyes on their corners in a circle |
 | `maru-ni-mitsume` name | Drei Knotenaugen im Kreis | 丸に三つ目 (まるにみつめ) | Three eyes in a circle |
+| `hosowa-ni-hishi-yotsume` name | Vier Knotenaugen in Rautenform im dünnen Ring | 細輪に菱四つ目 (ほそわにひしよつめ) | Lozenge four eyes in a thin ring |
 | `hosowa-ni-musubi-yotsume` name | Vier geknüpfte Knotenaugen im dünnen Ring | 細輪に結び四つ目 (ほそわにむすびよつめ) | Knotted four eyes in a thin ring |
 | `maru-ni-yotsume` name | Vier Knotenaugen im Kreis | 丸に四つ目 (まるによつめ) | Four eyes in a circle |
 | `hira-yotsume` name | Vier flache Knotenaugen | 平四つ目 (ひらよつめ) | Flat four eyes |

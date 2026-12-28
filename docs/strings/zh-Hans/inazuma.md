@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-inazuma` name | 三道螺旋闪电 | 三つ稲妻 (みついなづま) | Three lightning spirals |
 | `maru-ni-mitsu-inazuma` name | 圆框内的三道螺旋闪电 | 丸に三つ稲妻 (まるにみついなずま) | Three lightning spirals in a circle |
 | `itowa-ni-yotsu-inazumabishi` name | 极细圈内的四个闪电菱形 | 糸輪に四つ稲妻菱 (いとわによついなづまびし) | Four lightning lozenges in a thread ring |
+| `hira-inazuma` name | 闪电螺旋 | 稲妻 (いなづま) | Lightning spiral |
 | `inazumabishi` name | 闪电菱形 | 稲妻菱 (いなずまびし) | Lightning lozenge |
 | `maru-ni-inazumabishi` name | 圆框内的闪电菱形 | 丸に稲妻菱 (まるにいなずまびし) | Lightning lozenge in a circle |
 | `rokkaku-inazuma` name | 六角形闪电 | 六角稲妻 (ろっかくいなずま) | Hexagonal lightning |

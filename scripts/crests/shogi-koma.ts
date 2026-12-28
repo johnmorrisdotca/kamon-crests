@@ -1,5 +1,6 @@
 import { RING_GAP } from "../construct/builder.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { itsutsuKomaBuild, mitsuTachiKomaBuild } from "./drawn/koma-1891.ts";
 import { shogiKomaBuild } from "./drawn/shogi-koma.ts";
 import { defineCrest } from "./util.ts";
 
@@ -46,4 +47,40 @@ export const maruNiShogiKoma = defineCrest({
     c.zoom((inner - RING_GAP) / SHOGI_KOMA_REACH);
     shogiKoma.build(c);
   },
+});
+
+export const itsutsuKoma = defineCrest({
+  id: "itsutsu-koma",
+  name: { en: "Five shogi pieces", ja: "五つ駒" },
+  reading: "いつつごま",
+  romaji: "itsutsu goma",
+  frame: "none",
+  motifs: [{ motif: "shogi-piece", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["五ツこま"],
+  source: { ...MEIJI_MONCHO, frame: 36, place: { en: "right page, second row, second column from the right: 五ツこま", ja: "右頁、二段目、右から二列目「五ツこま」" }, read: "2026-12-26", measured: true },
+  measured: "In units of 1.6 print pixels, from the middle of the five: the outer corners stand 92 to 103 out (mean 98.2) and 23 degrees to either side of each piece's line, the shoulders 41 to 46 (43.3), where two pieces meet, and the points 18 to 23 (20.2). The five are made equal at fifths of the turn. In print neighbours touch at the shoulders; here a white line parts them.",
+  construction: {
+    en: "Five blank shogi pieces stand in a ring at equal fifths, their points to the middle and their feet outwards. Every line is ruled. Neighbours stand shoulder to shoulder with a white line between them, and their points leave a white star in the middle.",
+    ja: "字のない将棋の駒を五枚、先を中心に向け、底を外に向けて、円周を五等分した位置に並べます。線はすべて定規で引きます。となりの駒とは肩を寄せ、間に白い線を一本入れます。駒の先に囲まれた真ん中は、白い星の形に空きます。",
+  },
+  build: itsutsuKomaBuild,
+});
+
+export const mitsuTachiKoma = defineCrest({
+  id: "mitsu-tachi-koma",
+  name: { en: "Three standing shogi pieces", ja: "三つ立ち駒" },
+  reading: "みつたちごま",
+  romaji: "mitsu tachi goma",
+  frame: "none",
+  motifs: [{ motif: "shogi-piece", count: 3, arrangement: "upright" }],
+  families: [],
+  aliases: ["三ツ立こま"],
+  source: { ...MEIJI_MONCHO, frame: 36, place: { en: "right page, second row, third column from the right: 三ツ立こま", ja: "右頁、二段目、右から三列目「三ツ立こま」" }, read: "2026-12-26", measured: true },
+  measured: "In units of 1.6 print pixels: each piece is 64 to 66 wide at the foot and 38 to 39 at the shoulders, its shoulders 64 to 69 and its point 77 to 82 above the foot. The three are made equal, 65, 38.6, 67.2 and 79.5, and level. In print the three share one foot line and touch at the corners; here a white line parts them.",
+  construction: {
+    en: "Three blank shogi pieces of one shape stand side by side on one line, their points up. Every line is ruled, and a narrow white gap parts them at the foot.",
+    ja: "字のない将棋の駒を三枚、先を上に向けて、同じ線の上に横に並べて立てます。三枚は同じ形で、線はすべて定規で引きます。底の角と角の間は、細く白く空けます。",
+  },
+  build: mitsuTachiKomaBuild,
 });

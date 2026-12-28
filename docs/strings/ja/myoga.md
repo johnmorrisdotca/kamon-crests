@@ -18,9 +18,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hitotsu-myoga-tomoe` construction | 丸い紋の下で、幅広い茗荷一つが内側へ巻きます。外側の弧に、大きさの違う葉とひだのある小さな先が続きます。 | One broad ginger shoot curls inward near the bottom of the round design. Unequal scales and a small frilled tail follow the outer arc. |
 | `hitotsu-myoga-tomoe` note | 丸い足と、大きさの違う葉の並びを紋帳のまま残します。巻いた茎の内側はあけます。 | Keep the rounded foot and the uneven order of the printed scales. The opening inside the curl stays clear. |
 | `hitotsu-myoga-tomoe` source, place | 右頁、二段目、右から四列目「一ッめうがともゑ」 | right page, second row, fourth column from the right: 一ッめうがともゑ |
+| `daki-myoga-kuzushi` name | 抱き茗荷崩し (だきみょうがくずし) | Stylized embracing myoga |
+| `daki-myoga-kuzushi` construction | 茗荷のつぼみを二つ向かい合わせにします。それぞれ二枚の葉を重ね、その上に波形の弧を伸ばして先を巻きます。外側の葉は根元で内側に巻きます。 | Two myoga buds face each other. Each has a scalloped arch with a curled tip above two overlapping scales. The outer scales curl inward at the base. |
+| `daki-myoga-kuzushi` source, place | 右頁、一段目、右から五列目「だきめうがくづし」 | right page, first row, fifth column from the right: だきめうがくづし |
 | `hanadaki-myoga` name | 花抱き茗荷 (はなだきみょうが) | Two flowering ginger shoots |
 | `hanadaki-myoga` construction | 弧を描く二本の茗荷で中央のあきを囲み、両側の低い位置に丸い花をつけます。 | Two arched ginger shoots frame an opening and carry round flowers low on either side. |
 | `hanadaki-myoga` source, place | 右頁、三段目、右から三列目「花抱めうが」 | right page, third row, third column from the right: 花抱めうが |
+| `korin-daki-myoga` name | 光琳抱き茗荷 (こうりんだきみょうが) | Korin embracing myoga |
+| `korin-daki-myoga` construction | 茗荷のつぼみを二つ、根元で寄せます。それぞれの先には小さな丸い山があり、幅広く白く抜いた葉が重なります。外側の長い葉は下で内側へ巻きます。 | Two myoga buds meet at the foot. Each has a small lobed tip, overlapping scales with broad openings and a long outer scale that curls inward at the bottom. |
+| `korin-daki-myoga` source, place | 左頁、一段目、右から一列目「光林だきめうが」 | left page, first row, first column from the right: 光林だきめうが |
 | `myoga-bishi` name | 茗荷菱 (みょうがびし) | Myoga lozenge |
 | `myoga-bishi` construction | 曲がった茗荷二本が菱の左右の先へ広がります。細い葉と白い葉脈は上の角に集まります。 | Two curved sprays spread out to the tips of a lozenge. Their narrow leaves and white veins gather toward the top point. |
 | `myoga-bishi` note | 左右の葉をそろえ、下の二つの足を残します。菱の軸を整え、葉の重なりは紋帳に従います。 | Reflect the leaves and keep the paired feet below. Straighten the lozenge axis while preserving the tiers of bracts. |

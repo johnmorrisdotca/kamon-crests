@@ -235,6 +235,7 @@ const FAMILY_OF: Record<string, string> = {
   "mitsu-narabi-kanawa": "kanawa",
   "chigai-kanawa": "kanawa",
   "itowa-ni-chigai-kanawa": "kanawa",
+  "maru-ni-wari-kanawa": "kanawa",
   "yotsume-i": "izutsu",
   "kara-izutsu": "izutsu",
   "wachigai-i": "izutsu",
@@ -501,6 +502,27 @@ export function tagsForCrest(def: CrestDef, family: string): TagId[] {
  * that the plain 梅鉢's has not. 三つ割り菊 is drawn in its cell's thin ring, so 丸に三つ割り菊 has no plain twin without a frame.
  */
 const KIND_OF: Record<string, VariantKind> = {
+  "itowa-ni-mitsu-wari-hanabishi": "form",
+  "itowa-ni-sangai-bishi": "form",
+  "inome-katabami": "form",
+  "ota-kikyo": "form",
+  "futowa-ni-kage-yahazu": "form",
+  "maru-ni-de-futatsu-hiki": "form",
+  "maru-ni-wari-kanawa": "arrangement",
+  "maru-ni-itsutsu-ishi": "arrangement",
+  "maru-ni-heishi": "arrangement",
+  "maru-ni-mitsu-ho": "arrangement",
+  "maru-ni-itsutsu-kaku-ishi": "arrangement",
+  "futowa-ni-heishi": "arrangement",
+  "maru-ni-mitsu-ryugo": "arrangement",
+  "maru-ni-mukai-omodaka": "arrangement",
+  "maru-ni-ichimai-gashiwa": "count",
+  "maru-ni-ore-choji": "form",
+  "maru-ni-masu": "form",
+  "maru-ni-mitsu-cha-no-mi": "form",
+  "mamuki-kakitsubata": "form",
+  // The ringed irises point inwards. The three unframed flowers point outwards.
+  "hosowa-ni-mitsu-kakitsubata": "arrangement",
   "mitsu-hi-ogi": "form",
   "maru-ni-tsue-bato": "arrangement",
   "nozoki-umebachi": "arrangement",
@@ -573,6 +595,7 @@ const KIND_OF: Record<string, VariantKind> = {
   "chuwa-ni-futatsu-uroko": "arrangement",
   "hosowa-ni-itsutsu-uroko": "arrangement",
   "hosowa-mitsu-matsu": "arrangement",
+  "itowa-ni-matsu-bishi": "arrangement",
   "kage-no-kutsuwa": "tone",
   "chuwa-ni-mitsu-tama": "arrangement",
   "chuwa-ni-hitotsu-zukin": "arrangement",
@@ -591,6 +614,7 @@ const KIND_OF: Record<string, VariantKind> = {
   "hosowa-ni-asa-no-ha": "arrangement",
   "futatsu-tsuru-kohone": "arrangement",
   "chuwa-ni-nanbu-zuru": "arrangement",
+  "chuwa-ni-tsukuri-zuru": "form",
   "daki-kohone": "arrangement",
   "maru-ni-wari-hiiragi": "arrangement",
   "maru-ni-hitotsu-kohone": "arrangement",
@@ -616,6 +640,7 @@ const KIND_OF: Record<string, VariantKind> = {
   "maru-ni-kiku": "form",
   "maru-ni-mitsu-inazuma": "form",
   "maru-ni-sumitate-manji": "form",
+  "chuwa-ni-yase-manji": "form",
   "itowa-ni-yotsu-inazumabishi": "form",
   "itowa-ni-itsutsu-kaku-chigai": "arrangement",
   "mitsu-wari-giku": "form",
@@ -661,10 +686,15 @@ const KIND_OF: Record<string, VariantKind> = {
 
 /** A frame variant's plain twin, where the parts name two crests: the left and the right manji, the 五三桐 and the 五七桐, the fan and the five-rib fan, and the plain and the Kaga plum bowl have the same parts. */
 const TWIN_OF: Record<string, string> = {
+  "hosowa-ni-hishi-yotsume": "hishi-yotsume",
   "mitsu-ogi": "mitsu-shiri-awase-ogi",
   "chuwa-ni-tama": "kokumochi-hoju",
   "futowa-ni-tsuru-katabami": "tsuru-katabami",
+  "maru-ni-ken-katabami": "ken-katabami",
+  "maru-ni-jakushu-katabami": "ken-katabami",
   "maru-ni-kaji-no-ha": "kaji-no-ha",
+  "maru-ni-daki-kaji-no-ha": "daki-kaji-no-ha",
+  "chuwa-ni-hitotsu-itayagai": "itayagai",
   "itowa-ni-takara-musubi": "kaku-takara-musubi",
   "chuwa-ni-mitsu-karigane": "kumiawase-mitsu-karigane",
   "maru-ni-igeta": "igeta",
@@ -700,7 +730,7 @@ const TWIN_OF: Record<string, string> = {
 const ORDER_HINT: Record<string, number> = { "hyojun-hosowa": 0.9, hosowa: 1, chuwa: 2, "hyojun-futowa": 2.4, futowa: 2.5, kokumochi: 3, "sangai-bishi": 1, "kasane-sangai-bishi": 2, "inari-bato": 1, "horai-kame": 1, "eda-maru-no-hisago": 1 };
 
 /** The order of the frames among those of one crest: the thin ring, the medium ring, then the shaped frames. */
-const FRAME_ORDER = ["none", "ring-thread", "ring-thin", "ring-medium", "ring-thick", "hexagon", "mokko"];
+const FRAME_ORDER = ["none", "ring-thread", "ring-thin", "ring-medium", "ring-thick", "zigzag", "hexagon", "mokko"];
 
 /** An arrangement that is only the count's way of being set out: one alone, or turned about the centre. */
 const NEUTRAL = new Set(["single", "radial"]);

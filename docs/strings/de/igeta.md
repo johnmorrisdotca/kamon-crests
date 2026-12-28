@@ -8,6 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `igeta` description | Die Grundform dieser Familie ist „Brunnenrahmen“. Motive: Bauwerk. | この系統の基本の紋は「井桁」です。題材は建物です。 | The base crest of this family is “Well frame”. Motifs: Building. |
 | `igeta` name | Brunnenrahmen | 井桁 (いげた) | Well frame |
 | `futo-igeta` name | Dicker Brunnenrahmen | 太井桁 (ふといげた) | Thick well frame |
+| `kasane-izutsu` name | Überlappende Brunneneinfassung | 重ね井筒 (かさねいづつ) | Overlapping well curb |
 | `kokumochi-i` name | Brunnenrahmen auf schwarzer Scheibe | 石持ち井 (こくもちい) | Well frame on a black disc |
 | `musubi-igeta` name | Geknoteter Brunnenrahmen | 結び井桁 (むすびいげた) | Knotted well frame |
 | `mitsu-igeta` name | Drei Brunnenrahmen | 三つ井桁 (みついげた) | Three well frames |

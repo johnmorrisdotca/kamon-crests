@@ -8,6 +8,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-heishi` name | 二つ瓶子 (ふたつへいし) | Two sake flasks |
 | `futatsu-heishi` construction | 布をかぶせた瓶子を二つ並べます。丸い肩から平らな底へ向かって細くし、結んだ紐を両脇に垂らします。 | Two covered offering flasks stand side by side. Their round shoulders narrow to flat bases and the tied cords hang down at both sides. |
 | `futatsu-heishi` source, place | 左頁、三段目、右から三列目「二ッ瓶子」 | left page, third row, third column from the right: 二ッ瓶子 |
+| `futowa-ni-heishi` name | 太輪に瓶子 (ふとわにへいし) | Sake flask in a thick ring |
+| `futowa-ni-heishi` construction | とても太い輪の中に、くびれのある小さな瓶子を立てます。口には折った紙をかぶせます。上は丸く、左右に一枚ずつ広がり、真ん中には白い点のある舌の形が垂れます。紙は帯で結び、左右に紐の輪を一つずつ作って、短い端を太い輪のほうへ伸ばします。 | A very broad ring with a small gourd-shaped sake bottle inside. Folded paper covers the mouth of the bottle: a round top above, a flap spread to each side and a tongue with a white dot hanging in the middle. A band ties the paper, and its cord makes a loop on each side with a short end that runs out to the ring. |
+| `futowa-ni-heishi` source, place | 左頁、一段目、右から三列目「大わニへいし」 | left page, first row, third column from the right: 大わニへいし |
+| `hitotsu-heishi` name | 一つ瓶子 (ひとつへいし) | One sake flask |
+| `hitotsu-heishi` construction | 肩が丸く、足もとの細い瓶子を一つ立てます。胴には白い筋を三本入れます。口には布をかぶせ、上と左右の三つに広げて、それぞれに白い筋を入れます。布は二重の帯で結び、左右の紐は布の後ろで輪になって、その先に房を下げます。 | One tall sake bottle with a round shoulder and a narrower foot, three white lines down its side. A cap of folded cloth spreads over the mouth in three lobes, each with a white line. A double band ties it, and on each side the cord loops up behind the cap and hangs down to a tassel. |
+| `hitotsu-heishi` source, place | 左頁、二段目、右から二列目「一ツへいし」 | left page, second row, second column from the right: 一ツへいし |
 | `maru-ni-heishi` name | 丸に瓶子 (まるにへいし) | Sake flask in a circle |
 | `maru-ni-heishi` construction | 絹の口覆いを紐で結び、両側に房を垂らした瓶子を一つ、輪の中に立てます。 | One sake flask, its cap of folded silk tied with a cord that hangs to a tassel on either side, stands in a ring. |
 | `maru-ni-heishi` source, place | 左頁、一段目、右から三列目「丸に瓶子」 | left page, first row, third column from the right: 丸に瓶子 |

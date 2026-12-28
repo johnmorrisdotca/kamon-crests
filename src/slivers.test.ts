@@ -21,9 +21,11 @@ const inkOf = (paths: string[]): Uint8Array => {
     for (const edge of edgesOf(d, 0)) {
       const length = edge.c === undefined ? (edge.via === undefined ? Math.hypot(edge.b[0] - edge.a[0], edge.b[1] - edge.a[1]) : 60) : edge.r! * Math.abs(edge.da!);
       const n = Math.max(1, Math.ceil(length / 0.3));
-      let last = pointAt(edge, 0);
+      // Use the shared endpoints exactly. Recomputing them on two circles can put a join
+      // on opposite sides of a scan row and leave an unpaired crossing.
+      let last = edge.a;
       for (let i = 1; i <= n; i += 1) {
-        const next = pointAt(edge, i / n);
+        const next = i === n ? edge.b : pointAt(edge, i / n);
         const [y0, y1] = last[1] < next[1] ? [last[1], next[1]] : [next[1], last[1]];
         const from = Math.max(0, Math.ceil(y0 / PIXEL - 0.5));
         const to = Math.min(SIDE - 1, Math.ceil(y1 / PIXEL - 0.5) - 1);
@@ -142,20 +144,15 @@ const ALLOWED: Record<string, number> = {
   "mitsu-wari-aoi": 4,
   "tachi-aoi": 2,
   "awa-no-maru": 3,
-  "itsutsu-icho": 1,
   "hosowa-ni-mitsu-kaji": 4,
-  "kotoji-kikyo": 1,
   "kiku-eda-maru": 2,
   "kiku-no-maru": 1,
   "kiku-no-orieda": 2,
   "sanmai-kuma-zasa": 2,
   "yukimochi-kuma-zasa": 2,
-  "itowa-ni-sugi": 2,
   "migi-mitsu-choji-tomoe": 2,
-  "itsutsu-togarashi": 1,
   "neji-botan": 3,
   "ura-botan": 4,
-  "mitsu-tsuru-makuwa": 1,
   "matsuba-bishi": 4,
   "ran-no-maru": 1,
   "nobori-kame-no-maru": 1,
@@ -170,8 +167,6 @@ const ALLOWED: Record<string, number> = {
   "mitsu-wari-genji-guruma": 3,
   "chuwa-ni-tachi-fukuro": 4,
   "hiraki-bumi": 1,
-  "mitsu-yuiwata": 1,
-  "neji-tomoe": 1,
   "hidari-futatsu-tomoe": 2,
   "migi-futatsu-tomoe": 2,
   "mitsu-hana-wachigai": 8,

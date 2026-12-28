@@ -14,6 +14,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hitotsu-kama` name | 一つ鎌 (ひとつがま) | Single corded sickle |
 | `hitotsu-kama` construction | 鎌を立て、巻きのある柄の上から刃を左へ大きく反らせます。紐は柄の右で一度、左で二度輪をつくり、一方の端は垂らし、もう一方は柄の下の穴に通します。 | An upright sickle, its blade sweeping out to the left from the top of the bound handle. A cord loops once to the right of the handle and twice to the left of it; one end hangs loose and the other runs through the eye at the foot. |
 | `hitotsu-kama` source, place | 左頁、二段目、右から四列目「一ッかま」 | left page, second row, fourth column from the right: 一ッかま |
+| `jumonjigama` name | 十文字鎌 (じゅうもんじがま) | Cross of sickles |
+| `jumonjigama` construction | 四枚の鎌の刃を円の縁に沿ってつなぎ、柄をまっすぐな十字にします。十字の腕と腕の間を三角形に白く抜きます。三角形の一つの角は円の縁に届き、あとの二つの角は円の内側にあります。 | Four sickle blades curve round the rim of a disc. Their handles form a straight cross. Between each pair of arms a white triangle reaches the rim at one corner, with its other two corners inside the disc. |
+| `jumonjigama` source, place | 右頁、二段目、右から四列目「十文字かま」 | right page, second row, fourth column from the right: 十文字かま |
 | `manjigama` name | 卍鎌 (まんじがま) | Manji sickle |
 | `manjigama` construction | 円周に沿って四枚の鎌の刃をつなぎます。定規で十字に四本の柄を作り、各つなぎ目に二本の細いすき間を残します。刃の内側にも細い弧を残します。 | Join four curved sickle blades around the edge of a circle. A ruled cross forms their four handles. Leave two narrow gaps at each collar and a fine curve inside each blade. |
 | `manjigama` note | 卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。 | The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. |

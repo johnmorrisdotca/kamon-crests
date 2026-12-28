@@ -7,8 +7,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ya` | 箭 | 矢 (や) | Arrow |
 | family `ya` description | 這一類別的基本紋樣是「交叉的箭」。題材：武器。 | この系統の基本の紋は「違い矢」です。題材は武器です。 | The base crest of this family is “Crossed arrows”. Motifs: Weapon. |
 | `chigai-ya` name | 交叉的箭 | 違い矢 (ちがいや) | Crossed arrows |
+| `futowa-ni-kage-yahazu` name | 粗圈內的空心箭尾 | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
 | `yahazu` name | 箭尾槽 | 矢筈 (やはず) | Arrow nock |
 | `chigai-yahazu` name | 交叉的箭尾槽 | 違い矢筈 (ちがいやはず) | Crossed arrow nocks |
+| `futatsu-yahazu` name | 兩個箭尾 | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
 | `wari-ya` name | 分割的箭 | 割り矢 (わりや) | Split arrows |
 | `chuwa-ni-mitsu-yahazu` name | 中圈內的三個箭尾槽 | 中輪に三つ矢筈 (ちゅうわにみつやはず) | Three arrow nocks in a medium ring |
 | `mitsu-ya-chigai` name | 三支交叉的箭 | 三つ矢違い (みつやちがい) | Three crossed arrows |
@@ -24,6 +26,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mitsu-ya` name | 圓框內的三支箭 | 丸に三つ矢 (まるにみつや) | Three arrows in a circle |
 | `sanbon-narabi-ya` name | 並排的三支箭 | 三本並び矢 (さんぼんならびや) | Three arrows side by side |
 | `chigai-yajiri` name | 交叉的箭頭 | 違い矢尻 (ちがいやじり) | Crossed arrowheads |
+| `yaguruma` name | 箭輪 | 矢車 (やぐるま) | Arrow wheel |
 | `yatsu-yaguruma` name | 八支箭組成的車輪 | 八つ矢車 (やつやぐるま) | Eight-arrow wheel |
 | `maru-ni-yatsu-yaguruma` name | 圓框內八支箭組成的車輪 | 丸に八つ矢車 (まるにやつやぐるま) | Eight-arrow wheel in a circle |
 | `mitsu-ken-ya` name | 三支帶劍的箭 | 三つ剣矢 (みつけんや) | Three sword arrows |

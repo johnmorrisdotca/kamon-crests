@@ -27,9 +27,11 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-ogi` name | 쥘부채 셋 | 三つ扇 (みつおうぎ) | Three folding fans |
 | `chigai-ogi` name | 엇갈린 쥘부채 둘 | 違い扇 (ちがいおうぎ) | Two crossed folding fans |
 | `maru-ni-chigai-ogi` name | 원 안의 엇갈린 쥘부채 둘 | 丸に違い扇 (まるにちがいおうぎ) | Two crossed folding fans in a circle |
+| `chigai-ogi-bishi` name | 엇갈린 쥘부채 마름모 | 違い扇菱 (ちがいおうぎびし) | Crossed fan lozenge |
 | `kasane-ogi` name | 겹친 쥘부채 둘 | 重ね扇 (かさねおうぎ) | Two overlapping folding fans |
-| `maru-ni-nihon-ogi` name | 원 안의 쥘부채 둘 | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
 | `nakahiraki-chigai-ogi` name | 반쯤 펼친 엇갈린 쥘부채 둘 | 中開き違い扇 (なかひらきちがいおうぎ) | Two crossed half-open folding fans |
+| `nihon-ogi` name | 쥘부채 둘 | 二本扇 (にほんおうぎ) | Two folding fans |
+| `maru-ni-nihon-ogi` name | 원 안의 쥘부채 둘 | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
 | `ogi-bishi` name | 쥘부채 마름모 | 扇菱 (おうぎびし) | Folding-fan lozenge |
 | `shimabara-ogi` name | 시마바라 부채 | 島原扇 (しまばらおうぎ) | Shimabara fan |
 | `mitsu-suehiro` name | 스에히로 부채 셋 | 三つ末広 (みつすえひろ) | Three suehiro fans |

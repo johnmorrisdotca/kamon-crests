@@ -1,4 +1,5 @@
-import { SHINSEN_MONCHO } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
+import { mitsuwariYamaNoJiBuild } from "./drawn/mitsuwari-yama-no-ji.ts";
 import { hosowaNiYamaNoJiBuild, maruNiHonNoJiBuild, maruNiINoJiBuild, atamaawaseKorinMitsuYamaNoJiBuild, yamaMojiBuild } from "./drawn/ringed-characters.ts";
 import { defineCrest } from "./util.ts";
 
@@ -95,4 +96,22 @@ export const atamaawaseKorinMitsuYamaNoJi = defineCrest({
   build(c) {
     atamaawaseKorinMitsuYamaNoJiBuild(c);
   },
+});
+
+export const mitsuwariYamaNoJi = defineCrest({
+  id: "mitsuwari-yama-no-ji",
+  name: { en: "Three-part mountain character", ja: "三つ割り山の字" },
+  reading: "みつわりやまのじ",
+  romaji: "mitsuwari yama no ji",
+  frame: "none",
+  motifs: [{ motif: "yama-no-ji", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツわり山の字"],
+  source: { ...MEIJI_MONCHO, frame: 33, place: { en: "right page, second row, second column from the right: 三ツわり山の字", ja: "右頁、二段目、右から二列目「三ツわり山の字」" }, read: "2026-12-26", measured: true },
+  measured: "In units of 1.65 print pixels, the disc 96 across the radius: the openings in the feet are 70 to 78 long and 22 to 26 high, the notches of the openings between the characters stand 37 to 42 and 59 to 64 from the middle, and their tips 21 to 27 and 20 to 26 from the lines. Each opening is the mean of the three, a third of a turn apart and alike on both sides. The disc is ink and the openings and the three lines are white.",
+  construction: {
+    en: "A disc is parted by three white lines into three characters for mountain. Each character stands with its foot along the rim and a white opening in the foot, and the flared tops of the three middle strokes meet in the middle. The space between a middle stroke and a side stroke is white and joins the same space of the next character.",
+    ja: "丸い形を三本の白い線で分け、「山」の字を三つ並べます。どの字も、足もとを円の縁に沿わせ、足もとに白い穴を一つ空けます。先の広がった真ん中の画は、三つとも中心で合わさります。真ん中の画と左右の画の間は白く空き、となりの字の同じすき間とつながります。",
+  },
+  build: mitsuwariYamaNoJiBuild,
 });

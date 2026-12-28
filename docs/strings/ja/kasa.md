@@ -20,3 +20,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yagyu-gasa` name | 柳生笠 (やぎゅうがさ) | Yagyū hats |
 | `yagyu-gasa` construction | 広い笠を二つ、右の笠を左の笠の手前に重ねます。どちらも上の平らな頂にふちと三本の折り目があり、その下に三日月形のつばがあります。つばの前の縁の下に笠の裏の内側が開いて見え、中に紐が輪になってかかり、紐が下がります。 | Two broad hats, the right one in front of the left. Each is a crescent of brim under a flat-topped crown with a rim and three pleats; under the brim's front edge the hollow of the hat shows open, with cords looped in it, and ties hang from it. |
 | `yagyu-gasa` source, place | 右頁、二段目、右から四列目「柳生笠」 | right page, second row, fourth column from the right: 柳生笠 |
+| `sangai-gasa` name | 三蓋笠 (さんがいがさ) | Three-tier hat |
+| `sangai-gasa` construction | 笠を三つ、上下に重ねます。どの笠も、広く曲がったつばの上に丸い頭があります。笠の内側には紐が二本ずつ下がります。下の笠にはつばの下に交わる紐がさらに二本あり、左右に端が出ています。 | Three hats stand one above another. Each has a rounded crown over a broad curved brim. Two hanging cords show inside each hat. The lower hat has two more cords crossing under the brim, with a loose end on each side. |
+| `sangai-gasa` source, place | 右頁、一段目、右から五列目「三かいがさ」 | right page, first row, fifth column from the right: 三かいがさ |

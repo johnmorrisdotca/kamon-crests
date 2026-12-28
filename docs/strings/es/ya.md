@@ -7,8 +7,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ya` | Flecha | 矢 (や) | Arrow |
 | family `ya` description | La forma básica de esta familia es «Flechas cruzadas». Temas: Arma. | この系統の基本の紋は「違い矢」です。題材は武器です。 | The base crest of this family is “Crossed arrows”. Motifs: Weapon. |
 | `chigai-ya` name | Flechas cruzadas | 違い矢 (ちがいや) | Crossed arrows |
+| `futowa-ni-kage-yahazu` name | Culatín de flecha en contorno dentro de un aro grueso | 太輪に陰矢筈 (ふとわにかげやはず) | Outlined arrow nock in a thick ring |
 | `yahazu` name | Muesca de flecha | 矢筈 (やはず) | Arrow nock |
 | `chigai-yahazu` name | Muescas de flecha cruzadas | 違い矢筈 (ちがいやはず) | Crossed arrow nocks |
+| `futatsu-yahazu` name | Dos culatines de flecha | 二つ矢筈 (ふたつやはず) | Two arrow nocks |
 | `wari-ya` name | Flechas divididas | 割り矢 (わりや) | Split arrows |
 | `chuwa-ni-mitsu-yahazu` name | Tres muescas de flecha en un aro medio | 中輪に三つ矢筈 (ちゅうわにみつやはず) | Three arrow nocks in a medium ring |
 | `mitsu-ya-chigai` name | Tres flechas cruzadas | 三つ矢違い (みつやちがい) | Three crossed arrows |
@@ -24,6 +26,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mitsu-ya` name | Tres flechas en un círculo | 丸に三つ矢 (まるにみつや) | Three arrows in a circle |
 | `sanbon-narabi-ya` name | Tres flechas lado a lado | 三本並び矢 (さんぼんならびや) | Three arrows side by side |
 | `chigai-yajiri` name | Puntas de flecha cruzadas | 違い矢尻 (ちがいやじり) | Crossed arrowheads |
+| `yaguruma` name | Rueda de flechas | 矢車 (やぐるま) | Arrow wheel |
 | `yatsu-yaguruma` name | Rueda de ocho flechas | 八つ矢車 (やつやぐるま) | Eight-arrow wheel |
 | `maru-ni-yatsu-yaguruma` name | Rueda de ocho flechas en un círculo | 丸に八つ矢車 (まるにやつやぐるま) | Eight-arrow wheel in a circle |
 | `mitsu-ken-ya` name | Tres flechas con espadas | 三つ剣矢 (みつけんや) | Three sword arrows |

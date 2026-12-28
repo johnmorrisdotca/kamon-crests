@@ -16,6 +16,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `naka-biraki-eda-zakura` name | Halb geöffnete Kirschblüte am Zweig | 中開き枝桜 (なかびらきえだざくら) | Half-open cherry on a branch |
 | `sakura` name | Kirschblüte | 桜 (さくら) | Cherry blossom |
 | `sakurai-sakura` name | Sakurai-Kirschblüte | 桜井桜 (さくらいざくら) | Sakurai cherry blossom |
+| `ura-zakura` name | Rückseite einer Kirschblüte | 裏桜 (うらざくら) | Back of a cherry blossom |
 | `warabi-zakura` name | Kirschblüte mit Adlerfarnrollen | 蕨桜 (わらびざくら) | Bracken cherry blossom |
 | `yae-sakura` name | Gefüllte Kirschblüte | 八重桜 (やえざくら) | Double cherry blossom |
 | `yae-ura-sakura` name | Rückseitige gefüllte Kirschblüte | 八重裏桜 (やえうらざくら) | Reverse double cherry blossom |

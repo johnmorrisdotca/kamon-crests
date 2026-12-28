@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsuru-no-maru` name | Grulla en un círculo | 鶴の丸 (つるのまる) | Crane in a circle |
 | `cho-no-ji-tsuru` name | Grulla en el carácter 長 | 長の字鶴 (ちょうのじづる) | Crane in the character 長 |
 | `chukage-tsuru-no-maru` name | Grulla en un círculo, en contorno medio | 中陰鶴の丸 (ちゅうかげつるのまる) | Mid-shadow crane in a circle |
+| `chuwa-ni-tsukuri-zuru` name | Grulla estilizada en un aro medio | 中輪に作り鶴 (ちゅうわにつくりづる) | Stylized crane in a medium ring |
 | `korin-zuru` name | Grulla de Kōrin | 光琳鶴 (こうりんづる) | Kōrin crane |
 | `mai-zuru` name | Grulla danzante | 舞鶴 (まいづる) | Dancing crane |
 | `mamuki-tsuru-no-maru` name | Grulla de frente en un círculo | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |

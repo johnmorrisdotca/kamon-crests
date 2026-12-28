@@ -11,3 +11,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `shinpo-gasa` name | Sombrero de los tesoros sagrados | 神宝笠 (しんぽうがさ) | Sacred-treasure hat |
 | `mitsu-kasa-no-maru` name | Tres sombreros en círculo | 三つ笠の丸 (みつかさのまる) | Three hats in a round |
 | `yagyu-gasa` name | Sombreros de los Yagyū | 柳生笠 (やぎゅうがさ) | Yagyū hats |
+| `sangai-gasa` name | Tres sombreros superpuestos | 三蓋笠 (さんがいがさ) | Three-tier hat |

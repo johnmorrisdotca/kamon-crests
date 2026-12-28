@@ -1,5 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
-import { arcTo, carveWhere, circleCircle, DEG, nearest, onCircle, onPage, seg, shortArc, toPath, touch, vadd, vmul, vsub } from "../../construct/compass.ts";
+import { clockwiseOutline } from "../library/layers.ts";
+import { arcTo, carveWhere, circleCircle, DEG, nearest, onCircle, onPage, reversedRun, seg, shortArc, toPath, touch, vadd, vmul, vsub } from "../../construct/compass.ts";
 import type { Circle, Placing, Region, V } from "../../construct/compass.ts";
 import { C0, CX, CY, R } from "../../construct/geo.ts";
 
@@ -44,7 +45,7 @@ function shoulderAt(crown: V, head: Circle): Circle {
 }
 
 /** Build one measured comma and turn it in place, keeping the rim and both sides of the taper tangent. */
-export function tomoeRimBuild(c: Builder, profile: TomoeRimProfile, mirror: boolean, reach = R, at?: V): void {
+export function tomoeRimBuild(c: Builder, profile: TomoeRimProfile, mirror: boolean, reach = R, at?: V, clockwise = false): void {
   const turn = 360 / profile.count;
   const crown = onCircle(rim.c, rim.r, (90 - profile.rimAngle) * DEG);
   const tailTip = onCircle(rim.c, rim.r, (90 - profile.rimAngle - turn) * DEG);
@@ -78,7 +79,7 @@ export function tomoeRimBuild(c: Builder, profile: TomoeRimProfile, mirror: bool
       const centre: V = [Math.round(x * 100) / 100, Math.round(y * 100) / 100];
       c.guideCircle(centre, profile.head.r * place.k);
     }
-    c.fill("tomoe", toPath([outline], placing));
+    c.fill("tomoe", toPath([clockwise ? reversedRun(clockwiseOutline(outline)) : outline], placing));
   }
 }
 

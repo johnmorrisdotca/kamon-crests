@@ -16,6 +16,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `naka-biraki-eda-zakura` name | Cerisier à demi épanoui sur son rameau | 中開き枝桜 (なかびらきえだざくら) | Half-open cherry on a branch |
 | `sakura` name | Fleur de cerisier | 桜 (さくら) | Cherry blossom |
 | `sakurai-sakura` name | Fleur de cerisier des Sakurai | 桜井桜 (さくらいざくら) | Sakurai cherry blossom |
+| `ura-zakura` name | Revers d’une fleur de cerisier | 裏桜 (うらざくら) | Back of a cherry blossom |
 | `warabi-zakura` name | Fleur de cerisier à crosses de fougère | 蕨桜 (わらびざくら) | Bracken cherry blossom |
 | `yae-sakura` name | Fleur de cerisier double | 八重桜 (やえざくら) | Double cherry blossom |
 | `yae-ura-sakura` name | Fleur de cerisier double vue de revers | 八重裏桜 (やえうらざくら) | Reverse double cherry blossom |

@@ -10,7 +10,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-kutsuwa` name | 花形馬銜 | 花轡 (はなくつわ) | Flower horse bit |
 | `kaku-kutsuwa` name | 方形馬銜 | 角轡 (かくくつわ) | Square horse bit |
 | `kutsuwa-bishi` name | 菱形上的馬銜 | 轡菱 (くつわびし) | Horse bit on a lozenge |
+| `manji-kutsuwa` name | 萬字形馬銜 | 万字轡 (まんじくつわ) | Manji horse bit |
 | `maru-ni-kutsuwa` name | 圓框內的馬銜 | 丸に轡 (まるにくつわ) | Horse bit in a circle |
+| `rokkaku-kutsuwa` name | 六角馬銜 | 六角轡 (ろっかくくつわ) | Hexagonal horse bit |
 | `uchida-kutsuwa` name | 內田馬銜 | 内田轡 (うちだくつわ) | Uchida horse bit |
 | `kage-no-kutsuwa` name | 陰線馬銜 | 陰の轡 (かげのくつわ) | Outlined horse bit |
+| `mitsu-bishi-kutsuwa` name | 三枚菱形馬銜 | 三つ菱轡 (みつびしくつわ) | Three lozenge horse bits |
 | `neji-kutsuwa` name | 扭轉的馬銜 | 捻じ轡 (ねじくつわ) | Twisted horse bits |

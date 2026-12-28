@@ -20,3 +20,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsuwari-ran` name | 三つ割り蘭 (みつわりらん) | Three-part orchid |
 | `mitsuwari-ran` construction | 円の上、左下、右下の三か所から、蘭の葉が広がります。それぞれ、長い葉がふちに沿って左右へ伸び、短い葉が中央へ向きます。三組の葉の形はそろっていません。 | Three sprays of orchid leaves start from three points on a circle, at the top and at the lower left and lower right. In each, long leaves run along the rim both ways and shorter ones point to the middle. The three sprays are not alike. |
 | `mitsuwari-ran` source, place | 右頁、四段目、右から四列目「三ッわり蘭」 | right page, fourth row, fourth column from the right: 三ッわり蘭 |
+| `ran-bishi` name | 蘭菱 (らんびし) | Orchid lozenge |
+| `ran-bishi` construction | 菱の中で蘭の葉の房を二つ向かい合わせます。上から五枚が垂れ、下から五枚が立ち上がります。下の房の内側には小さく巻いた葉があります。左右では、二つの曲がった先が短い横棒に合わさります。 | Two sprays of orchid leaves face each other in a lozenge. Five leaves hang from the top and five rise from the foot, with a small curled leaf inside the lower spray. At each side two curved points meet a short horizontal bar. |
+| `ran-bishi` source, place | 右頁、一段目、右から三列目「蘭ひし」 | right page, first row, third column from the right: 蘭ひし |

@@ -31,6 +31,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `ring-thin` | Anneau fin | 細輪 | Thin ring |
 | part `ring-medium` | Anneau moyen | 中太輪 | Medium ring |
 | part `ring-thick` | Anneau épais | 太輪 | Thick ring |
+| part `zigzag` | Cadre en zigzag | 山形の枠 | Zigzag frame |
 | part `hexagon` | Hexagone | 亀甲 | Hexagon |
 | part `iori` | Cadre en forme de hutte | 庵 | Hut frame |
 | part `mokko` | Cadre lobé | 木瓜 | Lobed frame |

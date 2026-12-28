@@ -11,6 +11,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `amaryo-no-maru` construction | 紋帳の図は幅約302ピクセルです。丸く巻いた胴、頭、たてがみの細い筋の輪郭を整えて小さな汚れを取り、原図の153ピクセルを94単位として、200単位の枠の中央に置きます。 | The printed coil spans about 302 pixels. Smooth the uneven edges of the coil, the head and its narrow mane ribs, clean isolated ink flecks, then centre the drawing on the 200-unit page at 94 units per 153 scan pixels. |
 | `amaryo-no-maru` note | 竜が丸く巻きます。紋帳の図から輪郭を起こして小さな汚れを取りましたが、線は紋帳より少し太めです。 | The dragon coils into a circle, its outline taken from the book's cell with the flecks cleaned. The line is slightly bolder than the print. |
 | `amaryo-no-maru` source, place | 右頁二段目右から一列目「雨りやう丸」 | right page, second row, first column from the right: 雨りやう丸 |
+| `kaku-amaryo` name | 角雨竜 (かくあまりょう) | Square rain dragon |
+| `kaku-amaryo` construction | 雨竜が角の丸い四角形に巻きます。左上の角に筋のあるたてがみが広がり、その下に顔が垂れます。顔には丸い目が一つあり、鼻先が鉤の形に曲がります。胴は四辺に沿って続き、細い白い筋が入り、小さな鉤が中央の空きへ伸びます。 | A rain dragon curls into a rounded square. Its striped mane fills the upper left corner and its head hangs down, with one round eye and a hooked snout. The body follows the four sides, with narrow white lines and little hooks reaching into the open middle. |
+| `kaku-amaryo` source, place | 右頁、一段目、右から四列目「角雨りう」 | right page, first row, fourth column from the right: 角雨りう |
 | `ryu-no-maru` name | 竜の丸 (りょうのまる) | Dragon in a circle |
 | `ryu-no-maru` search alias | りゅうのまる | ryu no maru |
 | `ryu-no-maru` construction | 紋帳の図は幅約300ピクセルです。横向きの顔、胴の上側から内へ出る爪、胴に並ぶ鱗を残します。小さな汚れを取り、原図から測った160ピクセルを94単位として割付の円に収めます。 | The printed coil spans about 300 pixels. Retain the head in profile, the clawed foot inside the upper arc and the broken field of scales. Clean speckling and set a 160-pixel length read from the print to 94 units on the layout circle. |

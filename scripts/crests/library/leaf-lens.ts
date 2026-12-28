@@ -1,6 +1,6 @@
 import { arcA, carve, disc, shortArc, thickSeg } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
-import { fillPart } from "./layers.ts";
+import { clockwiseOutline, fillPart } from "./layers.ts";
 import { PAPER, definePart } from "./part.ts";
 import type { PartOptions } from "./part.ts";
 
@@ -11,6 +11,8 @@ interface LeafOptions extends PartOptions {
   roundedBase?: boolean;
   /** True stops short of the tips, "full" reaches both tips, and false leaves the blade solid. */
   midrib?: boolean | "full";
+  /** Trace the finished blade clockwise, retaining the midrib's white line. */
+  clockwise?: boolean;
 }
 
 /** The two-arc leaf outline, also used when the leaf is cut from a filled field. */
@@ -58,7 +60,7 @@ export const leafLens = definePart<LeafOptions>({
   stock: true,
   sampleSize: 156,
   sampleOptions: { motif: "nanten" },
-  build(c, centre, turn, size, { motif, keyline, width = .34, roundedBase = false, midrib = true, paper = PAPER }) {
+  build(c, centre, turn, size, { motif, keyline, width = .34, roundedBase = false, midrib = true, paper = PAPER, clockwise = false }) {
     if (!Number.isFinite(width) || width <= 0 || width >= 1) throw new Error("leaf-lens: width must be between zero and one");
     const edge = roundedBase ? roundedBaseOutline(width) : leafLensOutline(width);
     const line = paper / size;
@@ -68,7 +70,7 @@ export const leafLens = definePart<LeafOptions>({
       : [thickSeg(lower, upper, line), disc(lower, line / 2), disc(upper, line / 2)];
     const ink = midrib ? carve([edge], cut) : [edge];
 
-    fillPart(c, motif, ink, { k: size, at: centre, turn }, keyline);
+    fillPart(c, motif, clockwise ? ink.map(clockwiseOutline) : ink, { k: size, at: centre, turn }, keyline);
   },
 });
 

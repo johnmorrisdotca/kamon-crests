@@ -8,7 +8,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `myoga` description | 이 계통의 기본 무늬는 ‘감싸 안은 양하’입니다. 소재는 과일과 채소입니다. | この系統の基本の紋は「抱き茗荷」です。題材は果物や野菜です。 | The base crest of this family is “Embracing myoga”. Motifs: Fruit and vegetable. |
 | `daki-myoga` name | 감싸 안은 양하 | 抱き茗荷 (だきみょうが) | Embracing myoga |
 | `hitotsu-myoga-tomoe` name | 양하 도모에 하나 | 一つ茗荷巴 (ひとつみょうがどもえ) | Single myoga whirl |
+| `daki-myoga-kuzushi` name | 양하를 변형한 포옹 무늬 | 抱き茗荷崩し (だきみょうがくずし) | Stylized embracing myoga |
 | `hanadaki-myoga` name | 꽃이 핀 양하 싹 둘 | 花抱き茗荷 (はなだきみょうが) | Two flowering ginger shoots |
+| `korin-daki-myoga` name | 고린 양식으로 감싸 안은 양하 | 光琳抱き茗荷 (こうりんだきみょうが) | Korin embracing myoga |
 | `myoga-bishi` name | 양하 마름모 | 茗荷菱 (みょうがびし) | Myoga lozenge |
 | `maru-ni-daki-myoga` name | 원 안에 감싸 안은 양하 | 丸に抱き茗荷 (まるにだきみょうが) | Embracing myoga in a circle |
 | `chigai-myoga` name | 엇갈린 양하 | 違い茗荷 (ちがいみょうが) | Crossed myoga |

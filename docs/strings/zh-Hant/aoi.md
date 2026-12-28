@@ -23,6 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanatsuki-futaba-aoi` name | 帶花的兩片葵葉 | 花付き二葉葵 (はなつきふたばあおい) | Two-leaved hollyhock with a flower |
 | `hosowa-ni-hana-tachi-aoi` name | 細圈內開花的直立葵葉 | 細輪に花立ち葵 (ほそわにはなたちあおい) | Flowering standing hollyhock in a fine ring |
 | `matsuba-aoi` name | 松針形葵葉 | 松葉葵 (まつばあおい) | Pine-needle hollyhock |
+| `wari-tachi-aoi` name | 分開的直立葵葉 | 割り立ち葵 (わりたちあおい) | Split standing hollyhock |
 | `maru-ni-hidari-hanare-aoi` name | 圓框內左側分離的葵葉 | 丸に左離れ葵 (まるにひだりはなれあおい) | Left-parted hollyhock in a circle |
 | `tachi-aoi` name | 直立的葵葉 | 立ち葵 (たちあおい) | Standing hollyhock |
 | `maru-ni-tachi-aoi` name | 圓框內直立的葵葉 | 丸に立ち葵 (まるにたちあおい) | Standing hollyhock in a circle |

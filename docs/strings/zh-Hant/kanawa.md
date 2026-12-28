@@ -9,3 +9,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-narabi-kanawa` name | 並排的三個金屬環 | 三つ並び金輪 (みつならびかなわ) | Three metal rings in a row |
 | `chigai-kanawa` name | 交叉的金屬環 | 違い金輪 (ちがいかなわ) | Crossed metal rings |
 | `itowa-ni-chigai-kanawa` name | 極細圈內交叉的金屬環 | 糸輪に違い金輪 (いとわにちがいかなわ) | Crossed metal rings in a thin ring |
+| `maru-ni-wari-kanawa` name | 圓框內的半剖金屬環 | 丸に割り金輪 (まるにわりかなわ) | Split metal rings in a circle |

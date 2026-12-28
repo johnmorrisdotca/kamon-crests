@@ -9,12 +9,21 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hitotsu-choji` construction | しずくの形のつぼみです。丸い頭から、下のとがった先へ細くなります。頭の上に丸い花びらを三枚のせ、まん中の一枚をほかの二枚の上に重ねます。花びらには、頭の中心から花びらの中心へ向かう白いしべを一本ずつ入れます。つぼみは花びらの上に重ね、まわりに白い線を残します。つぼみの両わきは、頭のいちばん広いところに接する長い弧一本ずつです。まん中の花びら、右の花びら、つぼみを作図し、左の花びらはその場で作図します。 | A drop-shaped bud, a round head that narrows to a point at the foot, with three round petals standing on the head, the middle one over the other two. A white stamen lies along each petal, on the line from the head's centre through the petal's, and the bud lies over the petals with a white line round it. Each side of the bud is one long arc that touches the head at its widest. The middle petal, the right petal and the bud are built in full, then the left petal where it stands. |
 | `hitotsu-choji` source, place | 右頁、一段目、右から一列目「丸に一ッ丁子」の輪を除いたもの（寸法を測り、コンパスと定規で描いたもの） | right page, first row, first column counted from the right: 丸に一ッ丁子, without its ring (measured, and drawn with compass and ruler) |
 | `hitotsu-choji` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の一つ丁子は、輪に入った「丸に一ッ丁子」（12コマ、右頁、一段目、右から一列目。このパッケージの「丸に一つ丁子」）だけです。この紋は、その図の丁子を輪なしで描いたものです。 | No cell of its own in the 1892 crest book: the book prints the single clove only in a ring, 丸に一ッ丁子 (frame 12, right page, first row, first column from the right), the package's maru-ni-hitotsu-choji. This is that cell's clove without the ring. |
+| `maru-ni-ore-choji` name | 丸に折れ丁子 (まるにおれちょうじ) | Bent clove in a circle |
+| `maru-ni-ore-choji` construction | 中輪の中に丁子を一つ横に置きます。つぼみの左と下に花びらを三枚開きます。柄は右で下に折れ、先に向かって細くとがります。 | One clove lies across a medium ring. Three petals open to the left and below the bud. The stalk bends down on the right and narrows to a point. |
+| `maru-ni-ore-choji` source, place | 左頁、二段目、右から四列目「丸ニ折丁字」 | left page, second row, fourth column from the right: 丸ニ折丁字 |
 | `futowa-ni-tsuru-choji` name | 太輪に蔓丁子 (ふとわにつるちょうじ) | Vine cloves in a thick ring |
 | `futowa-ni-tsuru-choji` construction | 太い輪の中で、丸い軸のまわりに短い丁子を三つ回します。その間に細い蔓を三本のばし、先を二つに分けて、それぞれ内側へ巻きます。 | Three short cloves turn about a round hub inside a broad ring. Between them three thin vines leave the hub, and each parts into two tendrils that curl back. |
 | `futowa-ni-tsuru-choji` source, place | 右頁、一段目、右から四列目「太ワニつる丁子」 | right page, first row, fourth column from the right: 太ワニつる丁子 |
 | `mitsu-choji` name | 三つ丁子 (みつちょうじ) | Three cloves |
 | `mitsu-choji` construction | とがった丁子を細い先で三つ合わせ、花びらを外へ向けます。 | Three pointed buds meet at their narrow ends and turn the petals outward. |
 | `mitsu-choji` source, place | 右頁、三段目、右から三列目「三ッちやうじ」 | right page, third row, third column from the right: 三ッちやうじ |
+| `mitsu-hanagata-choji` name | 三つ花形丁子 (みつはながたちょうじ) | Three flower-shaped cloves |
+| `mitsu-hanagata-choji` construction | 丸みのある幅広い丁子を三つ、小さな円のまわりに並べます。それぞれのつぼみから波形の縁の花びらを三枚開き、一枚ずつ短い白い筋を入れます。 | Three broad, rounded cloves surround a small disc. Three scalloped petals open from each bud, each petal bearing a short white line. |
+| `mitsu-hanagata-choji` source, place | 左頁、一段目、右から一列目「三ツ花かたちやうじ」 | left page, first row, first column from the right: 三ツ花かたちやうじ |
+| `mitsuwari-choji` name | 三つ割り丁子 (みつわりちょうじ) | Three-part split cloves |
+| `mitsuwari-choji` construction | 円の中に丁子を三つ並べます。丸いつぼみを内側に向け、円の縁に幅広い花びらを一枚、左右に短い白い筋のある花びらを一枚ずつ置きます。つぼみの間に小さな空きを残します。 | Three cloves fill a circle. Each has a rounded bud pointing inward, a broad cap along the rim and two side petals with a short white line apiece. A small opening separates the buds. |
+| `mitsuwari-choji` source, place | 左頁、二段目、右から二列目「三ツわり丁字」 | left page, second row, second column from the right: 三ツわり丁字 |
 | `oikake-choji` name | 追いかけ丁子 (おいかけちょうじ) | Chasing cloves |
 | `oikake-choji` construction | 丁子を一つ描きます。丸い頭から曲がりながら細く尖る形に、丸い花びらを三つ付け、中央の花びらを手前に大きく置きます。花びらには短い白い線を一本ずつ入れます。これを三分の一回転ずつ三つ並べ、先を次の丁子の背に向けます。 | Draw one clove: a round head that bends and narrows to a point, and three round lobes round the head, the middle one largest and in front. Cut a short white line into each lobe. Turn the clove by thirds so that each point runs to the back of the next. |
 | `oikake-choji` source, place | 右頁、二段目、右から三列目「おひかけちやうじ」 | right page, second row, third column from the right: おひかけちやうじ |
@@ -67,12 +76,18 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hidari-hitotsu-choji-tomoe` name | 左一つ丁子巴 (ひだりひとつちょうじともえ) | Left single clove comma |
 | `hidari-hitotsu-choji-tomoe` construction | 左へ回る巴が丸い丁子の花びら三枚を巻きます。花びらと巴の間の両側に、白いすき間を残します。 | A left-turning comma wraps around three rounded clove petals. A white seam separates the petals from both sides of the horn. |
 | `hidari-hitotsu-choji-tomoe` source, place | 右頁、二段目、右から一列目「左り一ッ丁子ともへ」 | right page, second row, first column from the right: 左り一ッ丁子ともへ |
+| `migi-hitotsu-choji-tomoe` name | 右一つ丁子巴 (みぎひとつちょうじともえ) | Right single clove comma |
+| `migi-hitotsu-choji-tomoe` construction | 右へ回る一つの巴が、丸い丁子の花びら三枚を巻きます。花びらには短い白い筋が一本ずつあり、白いすき間はその下で細くなって一点に集まります。 | One right-turning comma wraps around three rounded clove petals. Each petal has a short white cut. A white channel narrows to a point below them. |
+| `migi-hitotsu-choji-tomoe` source, place | 右頁、二段目、右から二列目「右一ツ丁子巴」 | right page, second row, second column from the right: 右一ツ丁子巴 |
 | `hidari-futatsu-choji-tomoe` name | 左二つ丁子巴 (ひだりふたつちょうじともえ) | Left pair of clove commas |
 | `hidari-futatsu-choji-tomoe` construction | 左へ回る二つの巴で円を埋めます。巴の間の白いすき間に、それぞれの頭から丸い丁子の花びらを三枚開きます。 | Two left-turning commas fill the circle. Three rounded clove petals open from each head into the white channel between them. |
 | `hidari-futatsu-choji-tomoe` source, place | 右頁、三段目、右から二列目「左り二ッ丁子巴」 | right page, third row, second column from the right: 左り二ッ丁子巴 |
 | `kumiawase-futatsu-choji` name | 組合せ二つ丁子 (くみあわせふたつちょうじ) | Two joined cloves |
 | `kumiawase-futatsu-choji` construction | 巴の形をした丁子二つを組み合わせて円を埋め、それぞれの尾を相手の頭の後ろへ回します。それぞれの頭から、ふちが波の形の花びらを三枚、相手の上に開きます。 | Two comma-shaped cloves lock together and fill the circle, each tail running round behind the other's head. Three petals with wavy edges open from each head over the other clove. |
 | `kumiawase-futatsu-choji` source, place | 右頁、二段目、右から二列目「組合二ッちやうじ」 | right page, second row, second column from the right: 組合二ッちやうじ |
+| `migi-futatsu-choji-tomoe` name | 右二つ丁子巴 (みぎふたつちょうじともえ) | Right pair of clove commas |
+| `migi-futatsu-choji-tomoe` construction | 右へ回る二つの巴で円を埋めます。巴の間の白いすき間に、それぞれの頭から丸い丁子の花びらを三枚開きます。花びらには短い白い筋が一本ずつあります。 | Two right-turning commas fill the circle. Three rounded clove petals open from each head into the white channel between them. Each petal has a short white cut. |
+| `migi-futatsu-choji-tomoe` source, place | 右頁、一段目、右から五列目「右二ツ丁子巴」 | right page, first row, fifth column from the right: 右二ツ丁子巴 |
 | `ken-ni-mitsu-choji` name | 剣に三つ丁子 (けんにみつちょうじ) | Three cloves and swords |
 | `ken-ni-mitsu-choji` construction | 丁子三つと先の広がった剣三本を、小さな節のまわりに交互に置きます。 | Three cloves and three flared blades alternate round a small joint. |
 | `ken-ni-mitsu-choji` source, place | 右頁、一段目、右から三列目「釼ニ三ッ丁子」 | right page, first row, third column from the right: 釼ニ三ッ丁子 |
