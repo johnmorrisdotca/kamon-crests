@@ -8,7 +8,7 @@ import { carve, carveWhere, disc, onPage as framePoint, seg, toPath } from "../c
 import type { Placing, Region } from "../construct/compass.ts";
 import { C0, CX, CY, R, circle, poly } from "../construct/geo.ts";
 import type { Pt } from "../construct/geo.ts";
-import { SHINSEN_MONCHO, READ } from "./books.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO, READ } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
 /** The note every manji carries, in both languages: what it is, and that it has nothing to do with the swastika of the Nazis. */
@@ -110,11 +110,8 @@ export const hyojunHosowa = defineCrest({
 
 export const chuwa = defineCrest({
   id: "chuwa",
-  measured: "The package's measured medium ring, 0.087 of the diameter at the median of fifteen ringed crests (16.8 of the 192), as docs/provenance.md says under Rings. The 1892 crest book's 中わ三ツ厂金 (中輪に三つ雁金, three wild geese in a medium ring; frame 18, right page, third row, second column from the right) draws its ring as two lines 14.5 apart on a ring 300.5 across, 0.048 of its diameter: narrower than the black ring of the crests as they are drawn today, and 1.6 times the thin ring of its 細ワニ二羽かりがね.",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: it is compared with 細輪 and 太輪 (frame 15, right page, second and fourth rows, fourth column from the right), two of the book's rings drawn alone; the same page's 源氏輪, 陰輪 and 蛇の目輪 are rings alone too, but of other shapes, and its medium ring is drawn only round a motif (中わ三ツ厂金, 中輪に三つ雁金; frame 18, right page, third row, second column from the right). It is a plain geometric construction, the package's medium ring (rule 6).",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。比べたのは、紋帳で輪だけを描いた図のうち、細輪と太輪です（15コマ、右頁、二段目と四段目、右から四列目）。同じ頁の源氏輪、陰輪、蛇の目輪も輪だけの図ですが、形のちがう輪です。中くらいの輪は、紋を囲む形でしか描かれていません（「中わ三ツ厂金」。現在の表記は中輪に三つ雁金。18コマ、右頁、三段目、右から二列目）。同じ中心の円二つで作る簡単な作図で、このパッケージの中輪（ルール6）です。",
-  },
+  measured: "Read from its own cell, a medium ring drawn alone: two printed circles about 295 and 245 pixels across at the middle of their lines, so the ring is 0.085 of its diameter. The package's measured medium ring (rule 6), 0.087 of the diameter (16.8 of the 192), is drawn.",
+  source: { ...MEIJI_MONCHO, frame: 17, place: { en: "right page, second row, third column from the right: 丸已", ja: "右頁、二段目、右から三列目「丸已」" }, read: "2026-12-28", measured: true },
   name: { en: "Medium ring", ja: "中輪" },
   reading: "ちゅうわ",
   romaji: "chūwa",

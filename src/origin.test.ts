@@ -25,7 +25,7 @@ describe("a crest's origin", () => {
     marked.push("migi-futatsu-tomoe", "kumai-zasa", "gohonbone-ogi", "maru-ni-gohonbone-ogi", "maru-ni-daki-myoga", "maru-ni-mitsumori-kikko-ni-hanabishi");
     marked.push("torii", "maru-ni-mitsuba-aoi", "maru-ni-tachi-aoi", "ichimonji", "maru-ni-yahazu", "maru-ni-shichiyo", "futatsu-hikiryo", "mitsu-hikiryo");
     marked.push("sangai-bishi", "maru-ni-kagome", "maru-ni-izutsu", "chidori", "maru-ni-kuyo", "migi-hitotsu-tomoe");
-    marked.push("itowa", "chuwa", "kokumochi", "kikyo");
+    marked.push("itowa", "kokumochi", "kikyo");
     marked.push("takeda-bishi", "wari-bishi", "wachigai", "jumonji", "hitotsu-choji", "gosan-no-kiri", "uchiwa", "kikko");
     for (const id of marked) {
       expect(manifest(id)?.origin, id).toBe("variant");

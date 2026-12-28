@@ -1355,6 +1355,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 矢筈 (`yahazu`) was measured from [frame 33](https://dl.ndl.go.jp/pid/780551/1/33), left page, second row, fourth column from the right (矢はづ). Read 2026-12-28. / 2026年12月28日に33コマ左頁、二段目、右から四列目「矢はづ」を確認しました。
 - 州浜 (`suhama`) was measured from [frame 45](https://dl.ndl.go.jp/pid/780551/1/45), right page, second row, first column from the right (須濱). Read 2026-12-28. / 2026年12月28日に45コマ右頁、二段目、右から一列目「須濱」を確認しました。
 - 繋ぎ十三目 (`tsunagi-jusanme`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), right page, second row, third column from the right (つなぎ九ッ目). Read 2026-12-28. / 2026年12月28日に24コマ右頁、二段目、右から三列目「つなぎ九ッ目」を確認しました。
+- 中輪 (`chuwa`) was measured from [frame 17](https://dl.ndl.go.jp/pid/780551/1/17), right page, second row, third column from the right (丸已). Read 2026-12-28. / 2026年12月28日に17コマ右頁、二段目、右から三列目「丸已」を確認しました。
 
 ## Names, readings and houses
 
