@@ -22,8 +22,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-cha-no-mi` source, place | 左頁、三段目、右から三列目「三ッ茶のみ」 | left page, third row, third column from the right: 三ッ茶のみ |
 | `mitsu-rindo-cha-no-mi` name | 三つ竜胆茶の実 (みつりんどうちゃのみ) | Three tea fruits set like gentian |
 | `mitsu-rindo-cha-no-mi` construction | 丸い中心に短い茎を三本集め、その先に茶の実を置きます。実と実の間には、とがった大きめの葉を一枚ずつ添え、葉脈を白く抜きます。葉の一部は実の下に隠れます。 | Three tea fruits gather round a round hub on short stalks, and one broad pointed leaf with a white vein lies between each pair, partly under the fruit heads. |
-| `mitsu-rindo-cha-no-mi` note | 紋帳の図の名は、かなで「三ッりんとう茶のミ」と書かれています。「りんとう」は竜胆（りんどう）のことです。 | The book writes this cell's name in kana, 三ッりんとう茶のミ. りんとう means gentian (竜胆, rindō). |
-| `mitsu-rindo-cha-no-mi` source, place | 右頁、一段目、右から三列目「三ッりんどう茶のみ」 | right page, first row, third column from the right: 三ッりんどう茶のみ |
+| `mitsu-rindo-cha-no-mi` note | 紋帳の図の名は「三ッりんとう茶のミ」です。「りんとう」は竜胆（りんどう）のことです。 | The book writes this cell's name as 三ッりんとう茶のミ. りんとう means gentian (竜胆, rindō). |
+| `mitsu-rindo-cha-no-mi` source, place | 右頁、一段目、右から三列目「三ッりんとう茶のミ」 | right page, first row, third column from the right: 三ッりんとう茶のミ |
 | `mitsu-yase-cha-no-mi` name | 三つ痩せ茶の実 (みつやせちゃのみ) | Thin three tea fruits |
 | `mitsu-yase-cha-no-mi` construction | 丸い中心から長い茎を三本伸ばし、小さな実を外へ向けます。隣り合う実の間には、筋のあるとがった葉を一枚ずつ置きます。 | Three small fruits turn outwards on long stems from a round centre. A pointed veined leaf stands in each space between neighbouring fruits. |
 | `mitsu-yase-cha-no-mi` source, place | 左頁、四段目、右から四列目「三ッやせ茶のみ」 | left page, fourth row, fourth column from the right: 三ッやせ茶のみ |

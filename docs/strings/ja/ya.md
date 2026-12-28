@@ -13,7 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futowa-ni-kage-yahazu` source, place | 左頁、一段目、右から四列目「太わかけ矢はづ」 | left page, first row, fourth column from the right: 太わかけ矢はづ |
 | `yahazu` name | 矢筈 (やはず) | Arrow nock |
 | `yahazu` construction | 弓の弦にかける矢の端を、六本の直線で描きます。左右の辺は上へ行くほど外へ開き、上には切れ込み、下にはとがった先を作ります。切れ込みの線と先の線は、外へ向かって同じ傾きで上がります。 | The end of an arrow that takes the bowstring, as six ruled lines: two sides that lean out towards the top, a notch cut into the top and a point at the foot, the notch's lines and the point's rising outwards at one slope. |
-| `yahazu` source, place | 左頁、二段目、右から四列目「矢はづ」 | left page, second row, fourth column from the right: 矢はづ |
+| `yahazu` source, place | 左頁、二段目、右から四列目「矢はつ」 | left page, second row, fourth column from the right: 矢はつ |
 | `chigai-yahazu` name | 違い矢筈 (ちがいやはず) | Crossed arrow nocks |
 | `chigai-yahazu` construction | 幅の広い矢筈を二つ斜めにして交差させ、輪は付けません。右上がりの矢筈を手前に置き、重なりに細い白を残します。 | Two broad, notched pieces cross on diagonals with no ring. The piece that rises to the right passes over the other with a narrow line of white between them. |
 | `chigai-yahazu` source, place | 左頁、三段目、右から三列目「違ひ矢筈」 | left page, third row, third column from the right: 違ひ矢筈 |

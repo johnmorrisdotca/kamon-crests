@@ -96,7 +96,7 @@ export const maruNiNarabiYa = defineCrest({
 export const yahazu = defineCrest({
   id: "yahazu",
   measured: "Read from its own cell in the scan's pixels: the tips of the two prongs 181 apart and 282 above the point, the notch 53 deep, the sides closing to 129 at the foot and the point 33 below that. The two sides are drawn alike (rule 16). The print's right side runs on a little below the foot, and that overrun is left out.",
-  source: { ...MEIJI_MONCHO, frame: 33, place: { en: "left page, second row, fourth column from the right: 矢はづ", ja: "左頁、二段目、右から四列目「矢はづ」" }, read: "2026-12-28", measured: true },
+  source: { ...MEIJI_MONCHO, frame: 33, place: { en: "left page, second row, fourth column from the right: 矢はつ", ja: "左頁、二段目、右から四列目「矢はつ」" }, read: "2026-12-28", measured: true },
   name: { en: "Arrow nock", ja: "矢筈" },
   reading: "やはず",
   romaji: "yahazu",

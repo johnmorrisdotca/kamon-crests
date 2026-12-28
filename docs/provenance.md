@@ -1482,7 +1482,7 @@ Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake mon
 
 Two arrowhead leaves close a round about an upright flowering stem. Each leaf's outer edge lies on the round. Its long upper lobe narrows to a tip at the top, where the two leaves' tips touch; below, one barb turns in toward the stem and the other runs on down the round, with a notch between them. Three white ribs run from a small white round near the outer edge: a long curved one to the tip, and one ruled to each barb's point. A stalk is ruled from each notch down to the foot of the stem. On the stem are a bud of three circles at the top, two pairs of small blossoms of four circles on short branches, and one broad flower lying across the stem, built of overlapping circles with a curved white stroke in each half and a small half round below it on each side. The left leaf is struck and the right leaf is its mirror.
 
-二枚の沢瀉の葉で、まっすぐ立つ花の茎を丸く囲みます。それぞれの葉の外側の縁は、一つの円の上にあります。葉の長い上の裂片は、上へ行くほど細くなり、いちばん上で二枚の葉先が合います。下では、二つの裂片のうち一方の先が茎の方へ曲がり、もう一方は円に沿って下へ伸びます。二つの間は切れ込みにします。外側の縁の近くに小さな白い丸を置き、そこから白い葉脈を三本引きます。長い一本は弧を描いて葉先まで、残りの二本は定規でそれぞれの裂片の先まで引きます。切れ込みから茎の根元へ、定規で葉の柄を引きます。茎には、先に三つの円でできたつぼみを一つ、短い枝の先に四つの円でできた小さな花を二対、下のほうには、重なる円でできた横長の大きな花を一つ、茎にかぶせて置きます。花の左右の半分に弧の白い線を一本ずつ入れ、花の下の両わきに小さな半円を付けます。左の葉を作図し、右の葉はその鏡写しにします。
+二枚の沢瀉の葉で、まっすぐ立つ花の茎を丸く囲みます。それぞれの葉の外側の縁は、一つの円の上にあります。葉の長い上の裂片は、上へ行くほど細くなり、いちばん上で二枚の葉先が合います。下では、二つの裂片のうち一方の先が茎の方へ曲がり、もう一方は円に沿って下へ伸びます。二つの間は切れ込みにします。外側の縁の近くに小さな白い丸を置き、そこから白い葉脈を三本引きます。長い一本は弧を描いて葉先まで、残りの二本は定規でそれぞれの裂片の先まで引きます。切れ込みから茎の根元へ、定規で葉の柄を引きます。茎には、いちばん上に三つの円でできたつぼみを一つ、短い枝の先に四つの円でできた小さな花を二対、下のほうには、重なる円でできた横長の大きな花を一つ、茎にかぶせて置きます。花の左右の半分に弧の白い線を一本ずつ入れ、花の下の両わきに小さな半円を付けます。左の葉を作図し、右の葉はその鏡写しにします。
 
 Measured: The 1892 crest book's だき沢瀉 (frame 14, right page, row 4, second column from the right), printed in outline; here the leaves, stem and blossoms are solid ink and the ribs printed on each leaf are white lines 2 wide. Scale: 1.57 pixels of the full-size scan to the unit, with the stem upright through the centre; in the print the stem stands about 2.5 units left of the middle of the round. The two leaves' outer edges lie on one round, 92 to 97 from the centre in the print and 94 here; the print's round has a small dent at mid-height on each side, left out here. Circles were fitted to the middle of the printed lines of the left leaf and rounded to whole numbers: the inner edge of the long upper lobe has radius 102 about (46, 3), which meets the round on the stem's line at the top, so the two leaves' tips touch there as they do in the print; in the print that edge wanders up to 5 units from the circle about halfway down; the upper edge of the barb that turns inward has radius 86 about (-93, -68), and the two meet in a corner at about (-56, 10). That barb's point is 58 from the centre, about (-8, -58); its lower edge is ruled to the notch at (-48, -45), and the other barb's inner edge is ruled from the notch through (-41, -85) to the round. In the print those two edges bend a unit or two. The right leaf is the mirror of the left; in the print it differs by 2 to 4 units. Each leaf has three ribs meeting in a small circle at about (-68, -5): the long one follows a circle of radius 93 about (25, 7) to the leaf's tip, and one is ruled to each barb's point; in the print the one to the lower barb is slightly bowed. In the print that is a small outlined circle about 4 in radius; here it is a plain white round of radius 3. The stem is about 5 wide in the print and here, and a stalk 4 wide runs from each notch to the stem at (0, -80); the print has a few more short strokes about the foot of the stem, left out here. The blossoms are drawn by hand in the print and each is a little different: a bud of three lobes on top of the stem, about 21 across; two pairs of small blossoms of four lobes, about 14 across, about (-15, 60), (21, 61), (-19, 40) and (23, 40) on short branches; and one broad flower of rounded lobes lying across the stem, about 65 wide and 29 tall, with a short curved stroke in each half and a small shape below it on each side. Here circles stand in for those hand-drawn outlines: their count, place and overall size are the print's, and the lobes' own shapes are not. The bud is three circles of radius 6 about (-5, 77), (5, 77) and (0, 83), 22 across, on a stem that ends at 72. A small blossom is a middle circle of radius 4 with four more of radius 4 in a ring 4 out from it, the first at 45 degrees, 16 across, at (18, 60) and (21, 40) and their mirrors, each on a branch 2 wide ruled from the stem at 50 and at 28. The broad flower is the union of circles of radius 10 about (13, 9) and (0, 3), of radius 9 about (24, 4) and (15, -1), and their mirrors; its strokes are arcs 2 wide of radius 16 about (13, 19) and its mirror; the shape below on each side is the lower half of a circle of radius 7 about (9, -12.5). No other drawing was looked at for this crest.
 
@@ -1502,7 +1502,7 @@ The embracing arrowheads scaled to fit a ring about a tenth of the diameter thic
 
 Measured: The 1891 crest book's cell (frame 15, left page, second row, second column from the right) sets the embracing arrowheads in a ring. The motif is the one measured from the 1892 book's cell for 抱き沢瀉 (daki-omodaka), with one broad flower across the stem as both books print it, scaled into the package's medium ring with the package's white inside it (rule 6).
 
-Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 15, left page, second row, second column from the right: the ringed だきおもだか (左頁、二段目、右から二列目の輪に入った「だきおもだか」); public domain (保護期間満了); read 2026-12-28.
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 15, left page, second row, second column from the right: 中わにだきおもたか (左頁、二段目、右から二列目「中わにだきおもたか」); public domain (保護期間満了); read 2026-12-28.
 
 70 guides, 4 shapes, 106 steps.
 
@@ -1930,7 +1930,7 @@ A paper-mulberry flower with three broad, wavy-edged petals spread behind and tw
 
 Measured: From its own cell, in the scan's pixels: the outline is read at its scallops on both sides, the two halves averaged and made an exact mirror pair. The folds are compass arcs from their read ends, and the stalk is made symmetric. White lines 2.4 units wide stand for the printed lines.
 
-Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 20, left page, second row, fourth column from the right: 花かぢ (左頁、二段目、右から四列目「花かぢ」); public domain (保護期間満了); read 2026-12-28.
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 20, left page, second row, fourth column from the right: 花かち (左頁、二段目、右から四列目「花かち」); public domain (保護期間満了); read 2026-12-28.
 
 203 guides, 1 shapes, 308 steps.
 
@@ -5707,11 +5707,11 @@ Three tea fruits gather round a round hub on short stalks, and one broad pointed
 
 丸い中心に短い茎を三本集め、その先に茶の実を置きます。実と実の間には、とがった大きめの葉を一枚ずつ添え、葉脈を白く抜きます。葉の一部は実の下に隠れます。
 
-Note: The book writes this cell's name in kana, 三ッりんとう茶のミ. りんとう means gentian (竜胆, rindō). (紋帳の図の名は、かなで「三ッりんとう茶のミ」と書かれています。「りんとう」は竜胆（りんどう）のことです。)
+Note: The book writes this cell's name as 三ッりんとう茶のミ. りんとう means gentian (竜胆, rindō). (紋帳の図の名は「三ッりんとう茶のミ」です。「りんとう」は竜胆（りんどう）のことです。)
 
 Measured: From its own cell, in the scan's pixels: the hub 24 in radius, the leaf tips and the top of each fruit about 153 from the middle, each fruit about 141 wide, one leaf in each interval. Drawn alike, at exact thirds (rule 16).
 
-Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 14, right page, first row, third column from the right: 三ッりんどう茶のみ (右頁、一段目、右から三列目「三ッりんどう茶のみ」); public domain (保護期間満了); read 2026-12-28.
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 14, right page, first row, third column from the right: 三ッりんとう茶のミ (右頁、一段目、右から三列目「三ッりんとう茶のミ」); public domain (保護期間満了); read 2026-12-28.
 
 92 guides, 13 shapes, 166 steps.
 
@@ -11313,7 +11313,7 @@ Variant: No cell of its own in the 1892 crest book: the book has 九曜 (frame 1
 
 Nine discs of one size in three rows of three. A circle of the spacing of the centres is struck about the middle, and the upright and level lines through its crossings with the two axes are ruled full length; a disc of radius 0.44 of the spacing is struck on each of the nine crossings, so a white lies between neighbours. The outermost points of the four corner discs stand on the outer circle.
 
-同じ大きさの円を、三段に三つずつ、九つ並べます。中央に、円の中心どうしの間隔を半径とする円を描き、その円と縦横の中心線との交点を通る縦と横の直線を端から端まで引きます。九つの交点にそれぞれ、半径が間隔の0.44の円を置き、となり合う円の間に白を残します。四隅の円のいちばん外の点は、外円の上に置きます。
+同じ大きさの円を、三段に三つずつ、九つ並べます。中央に、円の中心どうしの間隔を半径とする円を描き、その円と縦横の中心線との交点を通る縦と横の直線を端から端まで引きます。九つの交点にそれぞれ、半径が間隔の0.44倍の円を置き、となり合う円の間に白を残します。四隅の円のいちばん外の点は、外円の上に置きます。
 
 Measured: Read from its own cell, at the middle of the printed lines: nine round discs 40.2 across the radius, their centres 91.5 apart, so the radius is 0.44 of the spacing and the white between neighbours 0.12 of it.
 
@@ -12853,9 +12853,9 @@ The five-rib fan set in a ring about a tenth of the diameter thick, the smallest
 
 直径の約10分の1の太さの輪の中に、五本骨扇を置きます。扇がちょうど収まる最小の円を、輪から細い白線一本分だけ離して置くので、地紙の両端の角もその分だけ輪から離れます。
 
-Measured: The 1891 crest book's cell (frame 37, left page, second row, first column from the right, 丸にあふぎ) draws an open fan of five sticks in a ring. The fan is that of the package's 五本骨扇, measured from the fan of the 1892 book's 五本骨日の丸扇 (frame 35, right page, third row, fourth column from the right) without its sun disc, set in the package's medium ring (rule 6) with its usual white inside. The 1891 cell's ring is thinner and the ends of its sticks are drawn closer together.
+Measured: The 1891 crest book's cell (frame 37, left page, second row, first column from the right, 丸にあふき) draws an open fan of five sticks in a ring. The fan is that of the package's 五本骨扇, measured from the fan of the 1892 book's 五本骨日の丸扇 (frame 35, right page, third row, fourth column from the right) without its sun disc, set in the package's medium ring (rule 6) with its usual white inside. The 1891 cell's ring is thinner and the ends of its sticks are drawn closer together.
 
-Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 37, left page, second row, first column from the right: 丸にあふぎ (左頁、二段目、右から一列目「丸にあふぎ」); public domain (保護期間満了); read 2026-12-28.
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 37, left page, second row, first column from the right: 丸にあふき (左頁、二段目、右から一列目「丸にあふき」); public domain (保護期間満了); read 2026-12-28.
 
 31 guides, 4 shapes, 50 steps.
 
@@ -15436,7 +15436,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 A shuttlecock seen from the side: four curved vanes spring from the top of its stem, two arching over to the sides and two drooping, each with its quill left white, and a round bead weights its foot.
 
-横から見た羽根です。柄の上から四枚の曲がった羽が出て、二枚は左右に弓なりに、二枚は垂れ下がります。どの羽にも羽軸を白く残し、柄の下には丸い玉がつきます。
+横から見た羽根です。柄の上から四枚の曲がった羽が出て、二枚は左右に弓なりに張り出し、二枚は垂れ下がります。どの羽にも羽軸を白く残し、柄の下には丸い玉がつきます。
 
 Measured: The book's shuttlecock, in its pixels from the joint of the vanes, x to the right and y up: the upper vanes' tips at (-134, 61) and (176, -12), the lower ones' at (-119, -150) and (118, -153), every edge an arc through a third point read from the cell; the top of the stem leans to (20, 37) between the upper two; a quill left white in each vane; the stem 12.5 wide; the bead a disc of 23, its centre 173 down.
 
@@ -16348,7 +16348,7 @@ The end of an arrow that takes the bowstring, as six ruled lines: two sides that
 
 Measured: Read from its own cell in the scan's pixels: the tips of the two prongs 181 apart and 282 above the point, the notch 53 deep, the sides closing to 129 at the foot and the point 33 below that. The two sides are drawn alike (rule 16). The print's right side runs on a little below the foot, and that overrun is left out.
 
-Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 33, left page, second row, fourth column from the right: 矢はづ (左頁、二段目、右から四列目「矢はづ」); public domain (保護期間満了); read 2026-12-28.
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 33, left page, second row, fourth column from the right: 矢はつ (左頁、二段目、右から四列目「矢はつ」); public domain (保護期間満了); read 2026-12-28.
 
 8 guides, 1 shapes, 13 steps.
 
@@ -18369,7 +18369,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 One comma fills the outer circle: its round head lies below the middle and its tail runs under it to the lower left, thinning to a point on the outer circle. The white is one horn. Its outer edge is a circle and then a flatter arc down the tail. Its inner edge is a ruled line from the left point touching the head's circle, then the head, then the wider back, and two last arcs that narrow the white to the tip, where the back touches the outer circle.
 
-巴一つで外円をいっぱいに使います。丸い頭は真ん中より下にあり、尾は頭の下を回って左下で細くなり、外円の上で尖ります。白い部分は角の形が一本だけです。外側の縁は、一つの円と、そこから尾へ下るゆるい弧でできています。内側の縁は、左の先から頭の円に接する直線を引き、次に頭の円と大きい円に沿い、最後は二つの弧で白い部分を先まで細くします。大きい円は、尾の先で外円に接します。
+巴一つで外円をいっぱいに使います。丸い頭は真ん中より下にあり、尾は頭の下を回って左下で細くなり、外円の上で尖ります。白い部分は角の形が一本だけです。外側の縁は、一つの円と、そこから尾へ下るゆるい弧でできています。内側の縁は、左の先から頭の円に接する直線を引き、次に頭の円と、それより大きい円に沿い、最後は二つの弧で白い部分を先まで細くします。この大きい円は、尾の先で外円に接します。
 
 Measured: The 1891 crest book's cell (frame 11, 右一ッどもへ), read as circles through the edges of its white horn, in hundredths of the outer circle's radius, the centre at (0, 0), x to the right and y up. The outer edge is a circle of 54.3 on (6.1, -20.8) and, from the lower right, a flatter one that runs down onto the back. The inner edge is a ruled tangent from the left point to the head, the head 42 on (3, -25.4), and then the back on (-19.3, -29.4), which touches the outer circle where the tail ends, about 213 degrees clockwise from the top. Toward the tip the inner edge leaves the back in two arcs, 2.4 inside it at the narrowest, and meets it again at the tip. The book's two lines run as one for the last stretch, so the white narrows there to nothing on the outer circle. The 1892 book has only the left-turning comma.
 
@@ -20142,9 +20142,9 @@ Thirteen squares stood on their corners, in rows of three, two, three, two and t
 
 角を上下左右に向けた正方形を十三、上から三つ、二つ、三つ、二つ、三つと並べます。隣り合う正方形は辺を共にし、その境を細い白い線で分けます。いちばん外側の八つの角は外円の上に置きます。どの正方形にも、小さな四角い目を一つずつ白く抜きます。
 
-Measured: Read from its own cell: thirteen squares stood on their corners, in rows of three, two, three, two and three, sharing their sides. The whole is about 280 across and 295 high in the scan's pixels, each square about 47 from its centre to a corner and each opening about 12. The cell is labelled つなぎ九ッ目 (linked nine eyes) but draws thirteen squares, so the crest is named by what it shows. Drawn square (rule 16): the furthest corners on the outer circle, a white 2.5 wide where two squares share a side, and openings 7 units from centre to corner.
+Measured: Read from its own cell: thirteen squares stood on their corners, in rows of three, two, three, two and three, sharing their sides. The whole is about 280 across and 295 high in the scan's pixels, each square about 47 from its centre to a corner and each opening about 12. The cell is labelled つなき九ッ目 (linked nine eyes) but draws thirteen squares, so the crest is named by what it shows. Drawn square (rule 16): the furthest corners on the outer circle, a white 2.5 wide where two squares share a side, and openings 7 units from centre to corner.
 
-Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 24, right page, second row, third column from the right: つなぎ九ッ目 (右頁、二段目、右から三列目「つなぎ九ッ目」); public domain (保護期間満了); read 2026-12-28.
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 24, right page, second row, third column from the right: つなき九ッ目 (右頁、二段目、右から三列目「つなき九ッ目」); public domain (保護期間満了); read 2026-12-28.
 
 51 guides, 13 shapes, 80 steps.
 

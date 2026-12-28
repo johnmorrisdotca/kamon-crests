@@ -161,7 +161,7 @@ export const kakuKuyo = defineCrest({
   aliases: ["nine discs", "square kuyo", "nine stars in a square", "kaku kuyou"],
   construction: {
     en: "Nine discs of one size in three rows of three. A circle of the spacing of the centres is struck about the middle, and the upright and level lines through its crossings with the two axes are ruled full length; a disc of radius 0.44 of the spacing is struck on each of the nine crossings, so a white lies between neighbours. The outermost points of the four corner discs stand on the outer circle.",
-    ja: "同じ大きさの円を、三段に三つずつ、九つ並べます。中央に、円の中心どうしの間隔を半径とする円を描き、その円と縦横の中心線との交点を通る縦と横の直線を端から端まで引きます。九つの交点にそれぞれ、半径が間隔の0.44の円を置き、となり合う円の間に白を残します。四隅の円のいちばん外の点は、外円の上に置きます。",
+    ja: "同じ大きさの円を、三段に三つずつ、九つ並べます。中央に、円の中心どうしの間隔を半径とする円を描き、その円と縦横の中心線との交点を通る縦と横の直線を端から端まで引きます。九つの交点にそれぞれ、半径が間隔の0.44倍の円を置き、となり合う円の間に白を残します。四隅の円のいちばん外の点は、外円の上に置きます。",
   },
   build(c) {
     const placing: Placing = { k: R / 100 };

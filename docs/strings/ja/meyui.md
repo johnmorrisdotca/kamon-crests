@@ -70,7 +70,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsunagi-kokonotsume` source, place | 右頁、三段目、右から三列目「つなぎ九ッ目」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, third column from the right: つなぎ九ッ目 (measured, and drawn with compass and ruler) |
 | `tsunagi-jusanme` name | 繋ぎ十三目 (つなぎじゅうさんめ) | Linked thirteen eyes |
 | `tsunagi-jusanme` construction | 角を上下左右に向けた正方形を十三、上から三つ、二つ、三つ、二つ、三つと並べます。隣り合う正方形は辺を共にし、その境を細い白い線で分けます。いちばん外側の八つの角は外円の上に置きます。どの正方形にも、小さな四角い目を一つずつ白く抜きます。 | Thirteen squares stood on their corners, in rows of three, two, three, two and three. Neighbours share their sides, parted by one narrow white line. The eight furthest tips lie on the layout circle, and every square has a small square opening. |
-| `tsunagi-jusanme` source, place | 右頁、二段目、右から三列目「つなぎ九ッ目」 | right page, second row, third column from the right: つなぎ九ッ目 |
+| `tsunagi-jusanme` source, place | 右頁、二段目、右から三列目「つなき九ッ目」 | right page, second row, third column from the right: つなき九ッ目 |
 | `juroku-me` name | 十六目 (じゅうろくめ) | Sixteen eyes |
 | `juroku-me` construction | 角を上下左右に向けた正方形を、角を外円の上に置いて、縦横四つずつの同じ大きさの正方形に分けます。分け目は直線を三本ずつ引いて細い白線にし、どの正方形にもごく小さな四角い目を白く抜きます。中心を通る縦と横の直線が角と交わり、直線はどれも端から端まで引きます。 | A square stood on its corner, its corners on the layout circle, cut into four by four equal squares by three ruled lines each way, a narrow white line between neighbours, and a tiny square eye in each. The upright and level lines through the centre meet its corners, and every line is ruled full length. |
 | `juroku-me` source, place | 右頁、三段目、右から二列目「十六目」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, second column from the right: 十六目 (measured, and drawn with compass and ruler) |

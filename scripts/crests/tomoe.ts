@@ -353,7 +353,7 @@ export const migiHitotsuTomoe = defineCrest({
   aliases: ["hitotsudomoe", "hitotsu tomoe", "one tomoe", "一つ巴", "丸に右一つ巴", "maru ni migi hitotsu tomoe"],
   construction: {
     en: "One comma fills the outer circle: its round head lies below the middle and its tail runs under it to the lower left, thinning to a point on the outer circle. The white is one horn. Its outer edge is a circle and then a flatter arc down the tail. Its inner edge is a ruled line from the left point touching the head's circle, then the head, then the wider back, and two last arcs that narrow the white to the tip, where the back touches the outer circle.",
-    ja: "巴一つで外円をいっぱいに使います。丸い頭は真ん中より下にあり、尾は頭の下を回って左下で細くなり、外円の上で尖ります。白い部分は角の形が一本だけです。外側の縁は、一つの円と、そこから尾へ下るゆるい弧でできています。内側の縁は、左の先から頭の円に接する直線を引き、次に頭の円と大きい円に沿い、最後は二つの弧で白い部分を先まで細くします。大きい円は、尾の先で外円に接します。",
+    ja: "巴一つで外円をいっぱいに使います。丸い頭は真ん中より下にあり、尾は頭の下を回って左下で細くなり、外円の上で尖ります。白い部分は角の形が一本だけです。外側の縁は、一つの円と、そこから尾へ下るゆるい弧でできています。内側の縁は、左の先から頭の円に接する直線を引き、次に頭の円と、それより大きい円に沿い、最後は二つの弧で白い部分を先まで細くします。この大きい円は、尾の先で外円に接します。",
   },
   build(c) {
     migiHitotsuBuild(c);

@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"A shuttlecock seen from the side: four curved vanes spring from the top of its stem, two arching over to the sides and two drooping, each with its quill left white, and a round bead weights its foot.","ja":"横から見た羽根です。柄の上から四枚の曲がった羽が出て、二枚は左右に弓なりに、二枚は垂れ下がります。どの羽にも羽軸を白く残し、柄の下には丸い玉がつきます。"};
+const description: { en: string; ja: string } = {"en":"A shuttlecock seen from the side: four curved vanes spring from the top of its stem, two arching over to the sides and two drooping, each with its quill left white, and a round bead weights its foot.","ja":"横から見た羽根です。柄の上から四枚の曲がった羽が出て、二枚は左右に弓なりに張り出し、二枚は垂れ下がります。どの羽にも羽軸を白く残し、柄の下には丸い玉がつきます。"};
 
 export default construction;
 export { construction, description };

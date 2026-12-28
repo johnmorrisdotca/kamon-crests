@@ -200,7 +200,7 @@ export const gohonboneOgi = defineCrest({
 
 export const maruNiGohonboneOgi = defineCrest({
   id: "maru-ni-gohonbone-ogi",
-  measured: "The 1891 crest book's cell (frame 37, left page, second row, first column from the right, 丸にあふぎ) draws an open fan of five sticks in a ring. The fan is that of the package's 五本骨扇, measured from the fan of the 1892 book's 五本骨日の丸扇 (frame 35, right page, third row, fourth column from the right) without its sun disc, set in the package's medium ring (rule 6) with its usual white inside. The 1891 cell's ring is thinner and the ends of its sticks are drawn closer together.",
+  measured: "The 1891 crest book's cell (frame 37, left page, second row, first column from the right, 丸にあふき) draws an open fan of five sticks in a ring. The fan is that of the package's 五本骨扇, measured from the fan of the 1892 book's 五本骨日の丸扇 (frame 35, right page, third row, fourth column from the right) without its sun disc, set in the package's medium ring (rule 6) with its usual white inside. The 1891 cell's ring is thinner and the ends of its sticks are drawn closer together.",
   name: { en: "Five-rib fan in a circle", ja: "丸に五本骨扇" },
   reading: "まるにごほんぼねおうぎ",
   romaji: "maru ni gohonbone ōgi",
@@ -212,7 +212,7 @@ export const maruNiGohonboneOgi = defineCrest({
     en: "The five-rib fan set in a ring about a tenth of the diameter thick, the smallest circle round the fan a narrow white line from the ring, so that its two paper corners stand that far from it.",
     ja: "直径の約10分の1の太さの輪の中に、五本骨扇を置きます。扇がちょうど収まる最小の円を、輪から細い白線一本分だけ離して置くので、地紙の両端の角もその分だけ輪から離れます。",
   },
-  source: { ...MEIJI_MONCHO, frame: 37, place: { en: "left page, second row, first column from the right: 丸にあふぎ", ja: "左頁、二段目、右から一列目「丸にあふぎ」" }, read: "2026-12-28", measured: true },
+  source: { ...MEIJI_MONCHO, frame: 37, place: { en: "left page, second row, first column from the right: 丸にあふき", ja: "左頁、二段目、右から一列目「丸にあふき」" }, read: "2026-12-28", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
     gohonOgiBuild(c, "fan", inner - RING_GAP);
