@@ -286,7 +286,7 @@ describe("composing", () => {
   });
 
   it("turns a left tomoe into a right one when it is mirrored", async () => {
-    const mirrored = compose({ unit: unitConstructions.get("hidari-futatsu-tomoe"), mirror: true }, TOOLS);
+    const mirrored = compose({ unit: await construction("hidari-futatsu-tomoe"), mirror: true }, TOOLS);
     expect(sameDrawing(mirrored.shapes, (await construction("migi-futatsu-tomoe")).shapes, 0.1)).toBe(true);
   });
 
