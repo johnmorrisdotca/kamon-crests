@@ -18,9 +18,41 @@ const openBands = (c: Builder, count: number, distance: number, face: Region[], 
   }
 };
 
+/**
+ * Three bands turned by thirds, measured from the upper band in the scan's pixels about its outer circle's centre: the outer circle
+ * 90.5, the inner one 65.5 and 4.5 lower. Each end is a disc as wide as the band, its centre on the line 5.7 degrees above level and
+ * touching the outer circle inside, and cut underneath by a circle of radius 37. One printed line of paper parts the outer circles.
+ */
 export const mitsuKanBuild = (c: Builder): void => {
-  const band = curledBand({ c: centre, r: 47 }, { c: centre, r: 38 }, { c: [39, -2], r: 9.7 }, 4.8, 1.7);
-  openBands(c, 3, 64, band, true);
+  const outer = { c: centre, r: 90.5 };
+  const inner = { c: [0, -4.5] as V, r: 65.5 };
+  const tipR = 24.5;
+  const out: V = [-Math.cos(5.7 * DEG), Math.sin(5.7 * DEG)];
+  const tip = { c: [out[0] * (outer.r - tipR), out[1] * (outer.r - tipR)] as V, r: tipR };
+  const under = { c: [-71.5, 28] as V, r: 37 };
+  const mirror = ([x, y]: V): V => [-x, y];
+  const within = (o: { c: V; r: number }, p: V): boolean => Math.hypot(p[0] - o.c[0], p[1] - o.c[1]) < o.r;
+  const inked = (point: V): boolean => {
+    const p: V = [-Math.abs(point[0]), point[1]];
+    const ring = within(outer, p) && !within(inner, p) && p[1] * out[0] - p[0] * out[1] > 0;
+
+    return ring || (within(tip, p) && within(under, p));
+  };
+  const far = 200;
+  const ruled = seg([-out[0] * far, -out[1] * far], [out[0] * far, out[1] * far]);
+  const circles = [tip, under].flatMap((o) => [disc(o.c, o.r), disc(mirror(o.c), o.r)]);
+  const band = carveWhere([...disc(outer.c, outer.r), ...disc(inner.c, inner.r), ...circles.flat(), ruled, mirrored(ruled)], inked);
+  const gap = 4;
+  const distance = (2 * outer.r + gap) / Math.sqrt(3);
+  // Units on the page to a pixel of the scan.
+  const k = 0.555;
+
+  c.precision(3);
+  c.guideCircle(C0, R);
+  for (const angle of [0, 120, 240]) {
+    const at: V = [k * distance * Math.sin(angle * DEG), k * distance * Math.cos(angle * DEG)];
+    c.fill("curled-band", toPath(band, { k, at, turn: angle }), "evenodd");
+  }
 };
 
 export const itsutsuKanBuild = (c: Builder): void => {

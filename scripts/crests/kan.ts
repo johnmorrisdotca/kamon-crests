@@ -13,10 +13,10 @@ export const mitsuKan = defineCrest({
   families: [],
   aliases: ["三ッくワん"],
   source: cell(27, "left page, row 2, first column from the right: 三ッくワん", "左頁、二段目、右から一列目「三ッくワん」"),
-  measured: "Three curved bands sit around a small triangular space. The upper band spans about 165 pixels, and its broad rounded ends curl inward. The open ends face away from the centre. The drawing gives the three bands equal angles and keeps a narrow gap between them.",
+  measured: "Read from the upper band of its own cell, in the scan's pixels about the centre of its outer circle: the outer circle 90.5, the inner circle 65.5 with its centre 4.5 lower, so the band is 25 wide at the sides and 20 at the foot. Each end is a disc of radius 24.5 whose centre stands 5.7 degrees above level, touching the outer circle inside, and cut underneath by a circle of radius 37. The three bands stand about 107 from the middle with their open ends outwards, and meet: where their printed lines run together, a white one line wide (4 pixels) parts them. Drawn exact (rule 16): all three are the upper band turned by thirds.",
   construction: {
-    en: "Three open compass bands stand one third of a turn apart. The opening in each band turns outwards from the middle of the crest. Its two ends widen into rounded curls.",
-    ja: "コンパスで描いた開いた帯を、3分の1回転ずつ回して三つ置きます。どの帯も開いた方を外へ向け、両端を丸く太くして内へ巻きます。",
+    en: "Three open compass bands stand one third of a turn apart and meet round a small space, only a printed line apart. The opening in each band turns outwards from the middle of the crest. Each end is a round curl as wide as the band, cut underneath by one more arc.",
+    ja: "コンパスで描いた開いた帯を、3分の1回転ずつ回して三つ置きます。三つは小さなすき間を囲んで接し、間は紋帳の線一本の幅だけあけます。どの帯も開いた方を外へ向け、両端を帯の幅の丸い巻きにして、下側をもう一つの弧で切ります。",
   },
   build: mitsuKanBuild,
 });
