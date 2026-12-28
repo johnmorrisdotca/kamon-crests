@@ -234,7 +234,7 @@ export const kawariTachibana = defineCrest({
   aliases: ["立花"],
   construction: {
     en: "A round fruit with a leaf standing above it, a leaf to each side, two leaves below and a stem with a twig to each of them. Three long arches stand in the fruit, a small pointed bud sits in the dip of its shoulders, and three white drops stand at its foot.",
-    ja: "丸い実の上に葉を一枚立て、左右に一枚ずつ、下にも二枚の葉を置きます。茎からは、下の葉へ短い枝を一本ずつ出します。実の中には長い弓形の房が三つ並び、肩の間のくぼみに小さな尖ったつぼみがのります。実の下のほうには、白いしずく形を三つ入れます。",
+    ja: "丸い実の上に葉を一枚立て、左右に一枚ずつ、下にも二枚の葉を置きます。茎からは、下の葉へ短い枝を一本ずつ出します。実の中には長い弓形の房が三つ並び、肩の間のくぼみに小さなとがったつぼみがのります。実の下のほうには、白いしずく形を三つ入れます。",
   },
   measured: "From its own cell, in the scan's pixels, on the scale of its top leaf tip and stem foot: the fruit, the top leaf and the stem fall on the circles already measured for this crest's plain form, and are drawn with them. The narrower side and lower leaves, the three arches and the bud are compass arcs read from the cell, the two halves averaged.",
   source: { ...MEIJI_MONCHO, frame: 24, place: { en: "left page, first row, fifth column from the right: 立花", ja: "左頁、一段目、右から五列目「立花」" }, read: "2026-12-28", measured: true },

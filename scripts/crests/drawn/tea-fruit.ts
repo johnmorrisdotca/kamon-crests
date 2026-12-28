@@ -302,7 +302,7 @@ export function itsutsuChaNoMiBuild(c: Builder): void {
 }
 
 /** Three fruits drawn round the hub with one broad pointed leaf in each interval, the heads lying over the leaves. */
-export function mitsuMantoTeaFruitBuild(c: Builder): void {
+export function mitsuRindoTeaFruitBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0, R);
   c.guideSpokes(6);

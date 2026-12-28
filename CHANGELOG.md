@@ -8,27 +8,27 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **繋ぎ十三目 (`tsunagi-jusanme`).** Thirteen eyed squares in five rows share their sides. The book labels the cell つなぎ九ッ目 (linked nine eyes) but draws thirteen. Measured from frame 24 of the 1891 crest book. 目のある正方形を十三、五段に並べて辺を共にした紋です。紋帳の図の名は「つなぎ九ッ目」ですが、描かれているのは十三です。1891年の紋帳の24コマの図から寸法を取りました。
+- **繋ぎ十三目 (`tsunagi-jusanme`).** Thirteen eyed squares in five rows share their sides. The book labels the cell つなぎ九ッ目 (linked nine eyes) but draws thirteen. Measured from frame 24 of the 1891 crest book. 目のある正方形十三個を五段に並べ、辺どうしをつないだ紋です。紋帳の図の名は「つなぎ九ッ目」ですが、描かれているのは十三です。1891年の紋帳の24コマの図から寸法を取りました。
 
-- **三つまんとう茶の実 (`mitsu-manto-cha-no-mi`).** Three tea fruits with one broad leaf between each pair, from frame 14 of the 1891 crest book. 茶の実三つの間に大きめの葉を一枚ずつ添えた紋です。1891年の紋帳の14コマの図から描きました。
+- **三つ竜胆茶の実 (`mitsu-rindo-cha-no-mi`).** Three tea fruits set like gentian, with one broad leaf between each pair, from frame 14 of the 1891 crest book. 茶の実三つの間に大きめの葉を一枚ずつ添えた紋です。1891年の紋帳の14コマの図から描きました。
 
 - **変わり八重桜 (`kawari-yae-sakura`).** A double cherry blossom with sharply cleft front petals and rear petals cut in points, from frame 38 of the 1891 crest book. 手前の花びらを鋭く割り、奥の花びらをぎざぎざにした八重桜です。1891年の紋帳の38コマの図から描きました。
 
-- **八重花鉄線 (`hana-yae-tessen`).** A double clematis with a crown of stamens and a forked vein on each petal, from frame 36 of the 1891 crest book. 雄しべの冠と、花びらごとの二股の筋を持つ八重の鉄線です。1891年の紋帳の36コマの図から描きました。
+- **八重花鉄線 (`hana-yae-tessen`).** A double clematis with a crown of stamens and a forked vein on each petal, from frame 36 of the 1891 crest book. 雄しべを冠のように描き、花びら一枚ずつに二股の筋を入れた八重の鉄線です。1891年の紋帳の36コマの図から描きました。
 
-- **手蔓柏 (`tezuru-gashiwa`).** Three oak leaves with a coiled tendril between each pair, from frame 19 of the 1891 crest book. 柏の葉三枚の間から、巻いた蔓を一本ずつ伸ばした紋です。1891年の紋帳の19コマの図から描きました。
+- **変わり蔓柏 (`kawari-tsuru-gashiwa`).** Three oak leaves with a coiled tendril between each pair, from frame 19 of the 1891 crest book. 柏の葉三枚の間から、巻いた蔓を一本ずつ伸ばした紋です。1891年の紋帳の19コマの図から描きました。
 
-Variant paper-mulberry flower, 変わり花梶 (`kawari-hana-kaji`), from the 1891 book: a stalk comes out between the front petals.
+- **変わり花梶 (`kawari-hana-kaji`).** A variant paper-mulberry flower with a stalk between the two front petals, from frame 20 of the 1891 crest book. 手前の二枚の花びらの間から軸が出た梶の花です。1891年の紋帳の20コマの図から描きました。
 
-Variant tachibana orange, 変わり橘 (`kawari-tachibana`), from the 1891 book: three long arches in the fruit and narrower leaves.
+- **変わり橘 (`kawari-tachibana`).** A variant tachibana orange with three long arches in the fruit and narrower leaves, from frame 24 of the 1891 crest book. 実の中に長い弓形の房を三つ描き、葉を細くした橘です。1891年の紋帳の24コマの図から描きました。
 
 ### Changed
 
-- **丸に三つ引両 (`maru-ni-mitsu-hikiryo`).** Redrawn from its own cell, frame 42 of the 1891 crest book, as three broad bars, parted from each other and from the ring by narrow whites; it is no longer marked a variant. 1891年の紋帳の42コマにある図から描き直し、太い三本の棒を、互いにも輪とも細い白で分ける形にしました。「紋帳にない紋」の印は外しました。
+- **丸に三つ引両 (`maru-ni-mitsu-hikiryo`).** Redrawn from its own cell, frame 42 of the 1891 crest book, as three broad bars, parted from each other and from the ring by narrow whites; it is no longer marked a variant. 1891年の紋帳の42コマにある図から描き直し、太い三本の棒の間と、棒と輪の間に、細い白を入れました。「紋帳にない紋」の印は外しました。
 
 - **丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`).** Redrawn from its own cell, frame 43 of the 1891 crest book, with broader bars that stop just short of the ring; it is no longer marked a variant. 1891年の紋帳の43コマにある図から描き直し、棒を太くして、輪との間に細い白を残しました。「紋帳にない紋」の印は外しました。
 
-- **丸に一つ菱 (`maru-ni-hitotsu-bishi`).** Now drawn from its own cell, frame 42 of the 1891 crest book, with a lozenge a hair taller; it is no longer marked a variant. 1891年の紋帳の42コマにある図から描くようにしました。菱がわずかに高くなります。「紋帳にない紋」の印は外しました。
+- **丸に一つ菱 (`maru-ni-hitotsu-bishi`).** Now drawn from its own cell, frame 42 of the 1891 crest book, with a lozenge a hair taller; it is no longer marked a variant. 1891年の紋帳の42コマにある図から描くようにしました。菱がわずかに高くなりました。「紋帳にない紋」の印は外しました。
 
 - **角九曜 (`kaku-kuyo`).** Redrawn from its own cell, frame 10 of the 1891 crest book, with smaller discs and more white between them; it is no longer marked a variant. 1891年の紋帳の10コマにある図から描き直し、丸を小さくして間の白を広げました。「紋帳にない紋」の印は外しました。
 
@@ -38,7 +38,7 @@ Variant tachibana orange, 変わり橘 (`kawari-tachibana`), from the 1891 book:
 
 - **矢筈 (`yahazu`).** Redrawn from its own cell, frame 33 of the 1891 crest book, as a wider nock; it is no longer marked a variant. 1891年の紋帳の33コマにある図から描き直し、矢筈の幅を広くしました。「紋帳にない紋」の印は外しました。
 
-- **州浜 (`suhama`).** Now drawn from its own cell, frame 45 of the 1891 crest book, with smaller lower lobes and a wider roof over the slit; it is no longer marked a variant. 1891年の紋帳の45コマにある図から描くようにしました。下の二つの丸が少し小さくなり、すき間の屋根が広くなります。「紋帳にない紋」の印は外しました。
+- **州浜 (`suhama`).** Now drawn from its own cell, frame 45 of the 1891 crest book, with smaller lower lobes and a wider roof over the slit; it is no longer marked a variant. 1891年の紋帳の45コマにある図から描くようにしました。下の二つの丸が少し小さくなり、すき間の屋根が広くなりました。「紋帳にない紋」の印は外しました。
 
 - **中輪 (`chuwa`).** Its source is now its own cell, frame 17 of the 1891 crest book, and it is no longer marked a variant; the drawing is unchanged. 出典を1891年の紋帳の17コマにある図にし、「紋帳にない紋」の印を外しました。形は変わりません。
 
@@ -46,7 +46,7 @@ Variant tachibana orange, 変わり橘 (`kawari-tachibana`), from the 1891 book:
 
 - **角切り千切 (`kakugiri-chigiri`).** A short bar now joins each lower ring to the upper one, as both books draw it. 下の輪を、二冊の紋帳のとおり短い棒で上の輪につなぎました。
 
-- **三つ環 (`mitsu-kan`).** The three bands now meet round the middle as the book draws them, and their ends curl the same way. 三つの帯を紋帳のとおり中央で接するようにし、両端の巻きも紋帳の形にしました。
+- **三つ環 (`mitsu-kan`).** The three bands now meet round the middle as the book draws them, and their ends curl the same way. 三つの帯が紋帳のとおり中央で寄り合うようにし、両端の巻きも紋帳の形にしました。
 
 - **三つ割り梔子 (`mitsuwari-kuchinashi`).** The three diamonds now run out to the rim, as both books draw them, and the rim cuts take the book's size. 三つの菱を二冊の紋帳のとおり縁まで届かせ、縁の抜きも紋帳の大きさにしました。
 
@@ -56,9 +56,9 @@ Variant tachibana orange, 変わり橘 (`kawari-tachibana`), from the 1891 book:
 
 - **三つ柏瓢箪 (`mitsu-gashiwa-hyotan`).** Redrawn: the necks curve smoothly into three straight stems of one width, which meet in a clean Y. 首をなめらかに曲げ、同じ太さのまっすぐな三本の茎が中心できれいに合わさる形に描き直しました。
 
-- **三つ花輪違い (`mitsu-hana-wachigai`).** The lenses the circles share are now solid like the others, with no white slivers. 円どうしが分け合う形も、ほかと同じように黒くし、細い白の欠けをなくしました。
+- **三つ花輪違い (`mitsu-hana-wachigai`).** The lenses the circles share are now solid like the others, with no white slivers. 円が重なる部分もほかと同じように黒くし、細い白が残らないようにしました。
 
-The three-part well frame in a thread ring (`itowa-ni-mitsuwari-igeta`) has its three seams alike and even on both sides, as the 1892 and 1891 books print them; one had bent to one side.
+- **糸輪に三つ割り井桁 (`itowa-ni-mitsuwari-igeta`).** The three seams are alike and even on both sides, as the 1892 and 1891 books print them; one had bent to one side. 三本の合わせ目を、1892年と1891年の紋帳のとおり左右そろえました。一本が片側に曲がっていました。
 
 ## [1.31.1] - 2026-12-28
 

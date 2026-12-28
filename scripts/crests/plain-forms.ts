@@ -111,7 +111,7 @@ export const hyojunHosowa = defineCrest({
 export const chuwa = defineCrest({
   id: "chuwa",
   measured: "Read from its own cell, a medium ring drawn alone: two printed circles about 295 and 245 pixels across at the middle of their lines, so the ring is 0.085 of its diameter. The package's measured medium ring (rule 6), 0.087 of the diameter (16.8 of the 192), is drawn.",
-  source: { ...MEIJI_MONCHO, frame: 17, place: { en: "right page, second row, third column from the right: 丸已", ja: "右頁、二段目、右から三列目「丸已」" }, read: "2026-12-28", measured: true },
+  source: { ...MEIJI_MONCHO, frame: 17, place: { en: "right page, second row, third column from the right: 丸わ", ja: "右頁、二段目、右から三列目「丸わ」" }, read: "2026-12-28", measured: true },
   name: { en: "Medium ring", ja: "中輪" },
   reading: "ちゅうわ",
   romaji: "chūwa",

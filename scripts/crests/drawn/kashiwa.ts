@@ -87,7 +87,7 @@ export const hosowaNiImoKashiwaBuild = (c: Builder, inner: number): void => {
 };
 
 /** Three veined leaves alternate with single tendrils, each a long arc winding into two turns that get smaller. */
-export const tezuruGashiwaBuild = (c: Builder): void => {
+export const kawariTsuruGashiwaBuild = (c: Builder): void => {
   c.precision(3);
   const tendril = [
     bowOak([0, 8], [8.3, 75], 250, [200, 10], 4.6),

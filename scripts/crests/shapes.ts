@@ -213,7 +213,7 @@ export const maruNiTateFutatsuHikiryo = defineCrest({
   aliases: ["tate futatsu hikiryo", "two upright lines", "two vertical bars", "丸に立二つ引両", "丸に縦二つ引両"],
   construction: {
     en: "Two upright bars inside a ring about a tenth of the diameter thick, each bar as wide as the white between them. The bars end on a smaller circle, with a narrow white between them and the ring.",
-    ja: "直径の約10分の1の太さの輪の内側に、縦棒を二本入れます。棒の幅は二本の間の白と同じです。棒は少し小さい円で切り、輪との間に細い白を残します。",
+    ja: "直径の約10分の1の太さの輪の内側に、縦棒を二本入れます。棒の幅は二本の間の白と同じです。棒は輪の内側よりひと回り小さい円で切り、輪との間に細い白を残します。",
   },
   build(c) {
     tateHikiryoBuild(c, "line", [-42.5, 42.5], 42.3, undefined, RING_GAP);

@@ -172,7 +172,7 @@ export const suhama = defineCrest({
   aliases: ["suhama", "sandbar", "sandbank tray", "洲浜"],
   construction: {
     en: "A round lobe above two round lobes side by side, as a sandbar is drawn. Three circles are struck: 69.7 about a point 26.3 above the centre, and 43.9 about the two points 46.7 either side of the centre and 23.1 below it; the top of the big lobe and the outsides of the lower lobes stand on the outer circle. The outline runs over the big lobe to where the lower circles cross it, round the outside of each lower lobe, and in along two ruled lines to a little roof over the narrow slit between them.",
-    ja: "砂州（すなす）のように、上に丸いふくらみを一つ、その下に丸いふくらみを二つ並べます。円は三つ。中心の26.3上の点を中心にした半径69.7の円と、中心から左右に46.7、下に23.1の二点を中心にした半径43.9の円です。上のふくらみの頂と、下のふくらみの外側は外円の上に置きます。輪郭は、上のふくらみを回り、下の二つの円と交わる点から、それぞれの下のふくらみの外側を回って、二本の直線で、二つの間のせまいすき間の小さな屋根へ入ります。",
+    ja: "砂州（さす）のように、上に丸いふくらみを一つ、その下に丸いふくらみを二つ並べます。円は三つ。中心から26.3上の点を中心にした半径69.7の円と、中心から左右に46.7、下に23.1の二点を中心にした半径43.9の円です。上のふくらみの頂と、下のふくらみの外側は外円の上に置きます。輪郭は、上のふくらみを回り、下の二つの円と交わる点から、それぞれの下のふくらみの外側を回って、二本の直線で内側へ入り、二つの間のせまいすき間の上で小さな屋根の形になります。",
   },
   build(c) {
     suhamaBuild(c, { top: { c: [0, 26.3], r: 69.7 }, low: { x: 46.7, y: -23.1, r: 43.9 }, apex: [0, 12.2], roof: [12.6, 2.6] });

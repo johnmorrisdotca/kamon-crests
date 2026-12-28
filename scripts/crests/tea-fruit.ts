@@ -170,26 +170,26 @@ export const mitsuYoseChaNoMi = defineCrest({
   build: drawn.mitsuYoseChaNoMiBuild,
 });
 
-export const mitsuMantoChaNoMi = defineCrest({
-  id: "mitsu-manto-cha-no-mi",
-  name: { en: "Three tea fruits with a leaf between each", ja: "三つまんとう茶の実" },
-  reading: "みつまんとうちゃのみ",
-  romaji: "mitsu mantō cha no mi",
+export const mitsuRindoChaNoMi = defineCrest({
+  id: "mitsu-rindo-cha-no-mi",
+  name: { en: "Three tea fruits set like gentian", ja: "三つ竜胆茶の実" },
+  reading: "みつりんどうちゃのみ",
+  romaji: "mitsu rindō cha no mi",
   frame: "none",
   motifs: [{ motif: "tea-fruit", count: 3, arrangement: "radial" }],
   families: [],
-  aliases: ["三ッまんとう茶のみ"],
+  aliases: ["三ッりんどう茶のみ"],
   construction: {
     en: "Three tea fruits gather round a round hub on short stalks, and one broad pointed leaf with a white vein lies between each pair, partly under the fruit heads.",
-    ja: "丸い中心に短い茎を三本集め、先に茶の実を置きます。実と実の間には、とがった大きめの葉を一枚ずつ添え、葉脈を白く抜きます。葉の一部は実の下に隠れます。",
+    ja: "丸い中心に短い茎を三本集め、その先に茶の実を置きます。実と実の間には、とがった大きめの葉を一枚ずつ添え、葉脈を白く抜きます。葉の一部は実の下に隠れます。",
   },
   measured: "From its own cell, in the scan's pixels: the hub 24 in radius, the leaf tips and the top of each fruit about 153 from the middle, each fruit about 141 wide, one leaf in each interval. Drawn alike, at exact thirds (rule 16).",
-  source: { ...MEIJI_MONCHO, frame: 14, place: { en: "right page, first row, third column from the right: 三ッまんとう茶のみ", ja: "右頁、一段目、右から三列目「三ッまんとう茶のみ」" }, read: "2026-12-28", measured: true },
+  source: { ...MEIJI_MONCHO, frame: 14, place: { en: "right page, first row, third column from the right: 三ッりんどう茶のみ", ja: "右頁、一段目、右から三列目「三ッりんどう茶のみ」" }, read: "2026-12-28", measured: true },
   note: {
-    en: "The book names this cell 三ッまんとう茶のみ in cursive script. We read まんとう but are not sure of it, and the book gives no characters for the word.",
-    ja: "紋帳の図の名は、くずし字の「三ッまんとう茶のみ」です。「まんとう」と読みましたが、確かではありません。漢字は紋帳に書かれていません。",
+    en: "The book writes this cell's name in kana, 三ッりんとう茶のミ. りんとう means gentian (竜胆, rindō).",
+    ja: "紋帳の図の名は、かなで「三ッりんとう茶のミ」と書かれています。「りんとう」は竜胆（りんどう）のことです。",
   },
-  build: drawn.mitsuMantoTeaFruitBuild,
+  build: drawn.mitsuRindoTeaFruitBuild,
 });
 
 export const futowaNiKatamomiChaNoMi = defineCrest({
