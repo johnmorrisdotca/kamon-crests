@@ -45,10 +45,10 @@ export const mitsuHanaWachigai = defineCrest({
   motifs: [{ motif: "linked-rings", count: 3, arrangement: "triangle" }, { motif: "karahana", count: 3, arrangement: "triangle" }],
   families: [],
   source: cell(15, "right page, row 3, first column from the right: 三ッ花わちがひ", "右頁、三段目、右から一列目「三ッ花わちがひ」"),
-  measured: "Three equal circles overlap, one above and two below. Each circle is about 170 pixels across, and the two lower centres are about 167 pixels apart. A four-petalled flower stands in the middle of each circle, inside a diamond edged with four arcs. The drawing keeps the three flowers apart.",
+  measured: "Three equal circles overlap, one above and two below. Each circle is about 170 pixels across, and the two lower centres are about 167 pixels apart. A four-petalled flower stands in the middle of each circle, inside a diamond edged with four arcs. The drawing sets the circles so that each pair that overlaps shares one lens, drawn solid like the others (the 1891 book's cell has the same plan).",
   construction: {
-    en: "Three circles stand one above two. Four curved panels surround the flower in each circle. The black panels alternate with white where they overlap, and all three flowers stand upright.",
-    ja: "円を上に一つ、下に二つ置きます。それぞれ花のまわりを弧で囲んだ四つの形に分けます。形が重なるところでは黒と白を交互にし、三つの花はいずれも上に向けます。",
+    en: "Three circles stand one above two. Four curved panels surround the flower in each circle. Where two circles overlap they share one black panel, and all three flowers stand upright.",
+    ja: "円を上に一つ、下に二つ置きます。それぞれ花のまわりを弧で囲んだ四つの形に分けます。円が重なるところは二つの円で一つの黒い形を分け合い、三つの花はいずれも上に向けます。",
   },
   build: mitsuHanaWachigaiBuild,
 });
