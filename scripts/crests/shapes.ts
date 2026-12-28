@@ -183,23 +183,26 @@ export const kakuKuyo = defineCrest({
 
 /**
  * Upright bars across a ring 竪引両: each bar is the space between two upright lines ruled the full height of the layout circle,
- * and it ends on that circle, under the ring. `offsets` are the bars' centres from the middle, `w` the width of one.
+ * and it ends on that circle, under the ring. `offsets` are the bars' centres from the middle, `w` the width of one; with `gap`,
+ * each bar ends that far short of the ring instead.
  */
-const tateHikiryoBuild = (c: Builder, part: string, offsets: number[], w: number, ring?: number): void => {
-  c.ring("ring-medium", R, ring);
-  // Half of the chord the layout circle cuts from an upright line at `x`.
-  const half = (x: number): number => Math.sqrt(R * R - (x - CX) ** 2);
+const tateHikiryoBuild = (c: Builder, part: string, offsets: number[], w: number, ring?: number, gap = 0): void => {
+  const inner = c.ring("ring-medium", R, ring);
+  const end = gap ? inner - gap : R;
+  if (gap) c.guideCircle([CX, CY], end);
+  // Half of the chord the end circle cuts from an upright line at `x`.
+  const half = (x: number): number => Math.sqrt(end * end - (x - CX) ** 2);
   for (const dx of offsets) {
     const [left, right] = [CX + dx - w / 2, CX + dx + w / 2];
     c.guideLine([left, CY - R], [left, CY + R]);
     c.guideLine([right, CY - R], [right, CY + R]);
-    c.fill(part, new Path().M([left, CY - half(left)]).A(R, 0, 1, [right, CY - half(right)]).L([right, CY + half(right)]).A(R, 0, 1, [left, CY + half(left)]).L([left, CY - half(left)]).Z());
+    c.fill(part, new Path().M([left, CY - half(left)]).A(end, 0, 1, [right, CY - half(right)]).L([right, CY + half(right)]).A(end, 0, 1, [left, CY + half(left)]).L([left, CY - half(left)]).Z());
   }
 };
 
 export const maruNiTateFutatsuHikiryo = defineCrest({
   id: "maru-ni-tate-futatsu-hikiryo",
-  measured: "Read from its own cell in the scan's pixels: the ring's inner line 124.5 out, the sides of the bars 100 and 36 left of the middle and 31 and 100 right of it. The two bars are drawn alike (rule 16), 66.5 across with 67 of white between them, in the package's medium ring (rule 6). They run into the ring at the top and bottom and stand clear of its sides.",
+  measured: "Read from its own cell in the scan's pixels: the ring's inner line 124.5 out, the sides of the bars 100 and 36 left of the middle and 31 and 100 right of it. The two bars are drawn alike (rule 16), 66.5 across with 67 of white between them, in the package's medium ring (rule 6). The cell draws the ring's inner line unbroken past the ends of the bars, so ring and bars are separate: the bars end on a smaller circle, the package's ring white (3.5) inside the ring.",
   source: { ...MEIJI_MONCHO, frame: 43, place: { en: "right page, second row, second column from the right: 丸ニ立二ッ引", ja: "右頁、二段目、右から二列目「丸ニ立二ッ引」" }, read: "2026-12-28", measured: true },
   name: { en: "Two upright bars in a circle", ja: "丸に竪二つ引両" },
   reading: "まるにたてふたつひきりょう",
@@ -209,11 +212,11 @@ export const maruNiTateFutatsuHikiryo = defineCrest({
   families: [],
   aliases: ["tate futatsu hikiryo", "two upright lines", "two vertical bars", "丸に立二つ引両", "丸に縦二つ引両"],
   construction: {
-    en: "Two upright bars across a ring about a tenth of the diameter thick, each bar as wide as the white between them. The bars run into the ring at the top and the bottom.",
-    ja: "直径の約10分の1の太さの輪に、縦棒を二本渡します。棒の幅は二本の間の白と同じです。棒は上と下で輪につながります。",
+    en: "Two upright bars inside a ring about a tenth of the diameter thick, each bar as wide as the white between them. The bars end on a smaller circle, with a narrow white between them and the ring.",
+    ja: "直径の約10分の1の太さの輪の内側に、縦棒を二本入れます。棒の幅は二本の間の白と同じです。棒は少し小さい円で切り、輪との間に細い白を残します。",
   },
   build(c) {
-    tateHikiryoBuild(c, "line", [-42.5, 42.5], 42.3);
+    tateHikiryoBuild(c, "line", [-42.5, 42.5], 42.3, undefined, RING_GAP);
   },
 });
 

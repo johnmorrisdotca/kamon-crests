@@ -14,7 +14,7 @@ All notable changes to this project are written here. The format follows
 
 - **丸に三つ引両 (`maru-ni-mitsu-hikiryo`).** Redrawn from its own cell, frame 42 of the 1891 crest book, as three broad bars, parted from each other and from the ring by narrow whites; it is no longer marked a variant. 1891年の紋帳の42コマにある図から描き直し、太い三本の棒を、互いにも輪とも細い白で分ける形にしました。「紋帳にない紋」の印は外しました。
 
-- **丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`).** Redrawn from its own cell, frame 43 of the 1891 crest book, with broader bars; it is no longer marked a variant. 1891年の紋帳の43コマにある図から描き直し、棒を太くしました。「紋帳にない紋」の印は外しました。
+- **丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`).** Redrawn from its own cell, frame 43 of the 1891 crest book, with broader bars that stop just short of the ring; it is no longer marked a variant. 1891年の紋帳の43コマにある図から描き直し、棒を太くして、輪との間に細い白を残しました。「紋帳にない紋」の印は外しました。
 
 - **丸に一つ菱 (`maru-ni-hitotsu-bishi`).** Now drawn from its own cell, frame 42 of the 1891 crest book, with a lozenge a hair taller; it is no longer marked a variant. 1891年の紋帳の42コマにある図から描くようにしました。菱がわずかに高くなります。「紋帳にない紋」の印は外しました。
 
