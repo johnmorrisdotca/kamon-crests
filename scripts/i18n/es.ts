@@ -267,6 +267,7 @@ export default {
     "katate-warabi-maru": "Helecho de una mano en un círculo",
     "kyo-yamabuki": "Kerria de Kioto",
     "hana-kaji": "Flor de morera de papel",
+    "kawari-hana-kaji": "Variante de la flor de morera de papel",
     "oni-kaji-no-ha-bishi": "Rombo de hoja dentada de morera de papel",
     "oni-kaji-no-ha": "Hoja dentada de morera de papel",
     "hosowa-ni-mitsu-kakitsubata": "Tres iris en un aro fino",

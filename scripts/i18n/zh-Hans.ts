@@ -267,6 +267,7 @@ export default {
     "katate-warabi-maru": "圆形的单侧蕨",
     "kyo-yamabuki": "京棣棠",
     "hana-kaji": "构树花",
+    "kawari-hana-kaji": "变形构树花",
     "oni-kaji-no-ha-bishi": "鬼构树叶菱形",
     "oni-kaji-no-ha": "鬼构树叶",
     "hosowa-ni-mitsu-kakitsubata": "细圈内的三朵燕子花",

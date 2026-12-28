@@ -267,6 +267,7 @@ export default {
     "katate-warabi-maru": "Einhand-Adlerfarn im Kreis",
     "kyo-yamabuki": "Kyoto-Kerrie",
     "hana-kaji": "Papiermaulbeerblüte",
+    "kawari-hana-kaji": "Abgewandelte Papiermaulbeerblüte",
     "oni-kaji-no-ha-bishi": "Dämonen-Papiermaulbeerblatt in Rautenform",
     "oni-kaji-no-ha": "Dämonen-Papiermaulbeerblatt",
     "hosowa-ni-mitsu-kakitsubata": "Drei Iris im dünnen Ring",

@@ -267,6 +267,7 @@ export default {
     "katate-warabi-maru": "한 손 모양 고사리의 원형",
     "kyo-yamabuki": "교토 황매화",
     "hana-kaji": "닥나무 꽃",
+    "kawari-hana-kaji": "변형 닥나무 꽃",
     "oni-kaji-no-ha-bishi": "도깨비 닥나무 잎 마름모",
     "oni-kaji-no-ha": "도깨비 닥나무 잎",
     "hosowa-ni-mitsu-kakitsubata": "가는 고리 안의 제비붓꽃 셋",

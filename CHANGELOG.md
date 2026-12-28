@@ -18,6 +18,8 @@ All notable changes to this project are written here. The format follows
 
 - **手蔓柏 (`tezuru-gashiwa`).** Three oak leaves with a coiled tendril between each pair, from frame 19 of the 1891 crest book. 柏の葉三枚の間から、巻いた蔓を一本ずつ伸ばした紋です。1891年の紋帳の19コマの図から描きました。
 
+Variant paper-mulberry flower, 変わり花梶 (`kawari-hana-kaji`), from the 1891 book: a stalk comes out between the front petals.
+
 ### Changed
 
 - **丸に三つ引両 (`maru-ni-mitsu-hikiryo`).** Redrawn from its own cell, frame 42 of the 1891 crest book, as three broad bars, parted from each other and from the ring by narrow whites; it is no longer marked a variant. 1891年の紋帳の42コマにある図から描き直し、太い三本の棒を、互いにも輪とも細い白で分ける形にしました。「紋帳にない紋」の印は外しました。

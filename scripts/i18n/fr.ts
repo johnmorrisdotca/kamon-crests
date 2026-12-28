@@ -267,6 +267,7 @@ export default {
     "katate-warabi-maru": "Fougère aigle à une seule tige en rond",
     "kyo-yamabuki": "Kerria de Kyoto",
     "hana-kaji": "Fleur de mûrier à papier",
+    "kawari-hana-kaji": "Variante de la fleur de mûrier à papier",
     "oni-kaji-no-ha-bishi": "Losange de feuille dentée de mûrier à papier",
     "oni-kaji-no-ha": "Feuille dentée de mûrier à papier",
     "hosowa-ni-mitsu-kakitsubata": "Trois iris dans un anneau fin",
