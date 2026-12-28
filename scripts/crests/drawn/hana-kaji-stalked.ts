@@ -31,10 +31,11 @@ export const hanaKajiStalkedBuild = (c: Builder): void => {
     ...scallops([[13, -68], [27, -62], [39, -54], [44, -42]], -2.5),
     ...scallops([[44, -42], [63, -37], [79, -29], [89, -16], [91, -2], [85, 11], [74, 22]], -3),
     ...scallops([[74, 22], [70, 35], [63, 45], [52, 53], [37, 57], [23, 54], [12, 47]], -2.5),
-    seg([12, 47], [0, 40]),
+    seg([12, 47], [7, 46]),
+    bowedArc([7, 46], [12, 69], -1.5),
+    seg([12, 69], [0, 69]),
   ];
   const body: Region = [...crown, ...half, ...reversedRun(half.map(mirrored))];
-  const stalk: Region = [seg([-6, 38], [6, 38]), bowedArc([6, 38], [12, 69], -2), seg([12, 69], [-12, 69]), bowedArc([-12, 69], [-6, 38], -2)];
 
   const right: Region[] = [
     ...([
@@ -52,5 +53,5 @@ export const hanaKajiStalkedBuild = (c: Builder): void => {
   const left = right.map((region) => region.map(mirrored));
   const axis = [thickSeg([0, 14], [0, -61], WHITE), thickSeg([0, 21], [0, 64], WHITE)];
 
-  c.fill("paper-mulberry", toPath(carve([body, stalk].map(upright), [...right, ...left, ...axis].map(upright)), { k: 1 }), "evenodd");
+  c.fill("paper-mulberry", toPath(carve([body].map(upright), [...right, ...left, ...axis].map(upright)), { k: 1 }), "evenodd");
 };
