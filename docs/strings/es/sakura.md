@@ -13,6 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `edo-sakura` name | Flor de cerezo de Edo | 江戸桜 (えどざくら) | Edo cherry blossom |
 | `hashiki-sakura` name | Flor de cerezo sobre hojas | 葉敷き桜 (はしきざくら) | Cherry blossom with leaves beneath |
 | `kasane-sakura` name | Flor de cerezo en capas | 重ね桜 (かさねざくら) | Layered cherry blossom |
+| `kawari-yae-sakura` name | Variante de la flor de cerezo doble | 変わり八重桜 (かわりやえざくら) | Variant double cherry blossom |
 | `naka-biraki-eda-zakura` name | Cerezo a medio abrir en una rama | 中開き枝桜 (なかびらきえだざくら) | Half-open cherry on a branch |
 | `sakura` name | Flor de cerezo | 桜 (さくら) | Cherry blossom |
 | `sakurai-sakura` name | Flor de cerezo de los Sakurai | 桜井桜 (さくらいざくら) | Sakurai cherry blossom |

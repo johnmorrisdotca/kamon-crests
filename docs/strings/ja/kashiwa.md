@@ -47,6 +47,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oni-gashiwa` name | 鬼柏 (おにがしわ) | Demon oak leaves |
 | `oni-gashiwa` construction | 丸い中心から、縁がぎざぎざの柏を三枚、外へ向けて開きます。 | Three jagged oak leaves turn away from a round heart. |
 | `oni-gashiwa` source, place | 右頁、四段目、右から二列目「おにかしわ」 | right page, fourth row, second column from the right: おにかしわ |
+| `tezuru-gashiwa` name | 手蔓柏 (てづるがしわ) | Tendril oak leaves |
+| `tezuru-gashiwa` construction | 丸い中心のまわりに葉脈のある柏の葉を三枚置き、葉と葉の間から蔓を一本ずつ伸ばして、同じ向きに巻きます。 | Three veined oak leaves turn about a round hub, and between each pair a tendril runs out and winds into a coil, all three the same way. |
+| `tezuru-gashiwa` note | 紋帳の図の名の最初の字は、くずし字で読みにくくなっています。「手」と読み、「手蔓柏」としましたが、確かではありません。 | The first character of the label is in a cursive hand and is hard to read. We read it as 手, making 手蔓 (tezuru, tendril), but are not sure of it. |
+| `tezuru-gashiwa` source, place | 右頁、一段目、右から一列目「手つるかしは」 | right page, first row, first column from the right: 手つるかしは |
 | `tsuru-gashiwa` name | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuru-gashiwa` construction | 丸い中心を三枚の柏で囲み、その間から二股に巻く蔓を三つ伸ばします。 | Three oak leaves surround a round heart. Three paired curls spring from the spaces between them. |
 | `tsuru-gashiwa` source, place | 右頁、二段目、右から二列目「蔓かしは」 | right page, second row, second column from the right: 蔓かしは |

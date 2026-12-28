@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kaji-no-ha` name | Papiermaulbeerblatt | 梶の葉 (かじのは) | Paper-mulberry leaf |
 | `futokage-kaji-no-ha` name | Papiermaulbeerblatt in breiter Umrissform | 太陰梶の葉 (ふとかげかじのは) | Broad-shadow paper-mulberry leaf |
 | `hana-kaji` name | Papiermaulbeerblüte | 花梶 (はなかじ) | Paper-mulberry flower |
+| `kawari-hana-kaji` name | Abgewandelte Papiermaulbeerblüte | 変わり花梶 (かわりはなかじ) | Variant paper-mulberry flower |
 | `oni-kaji-no-ha` name | Dämonen-Papiermaulbeerblatt | 鬼梶の葉 (おにかじのは) | Demon paper-mulberry leaf |
 | `oni-kaji-no-ha-bishi` name | Dämonen-Papiermaulbeerblatt in Rautenform | 鬼梶の葉菱 (おにかじのはびし) | Demon paper-mulberry leaf lozenge |
 | `nimai-kaji-no-ha` name | Zwei Papiermaulbeerblätter | 二枚梶の葉 (にまいかじのは) | Two paper-mulberry leaves |

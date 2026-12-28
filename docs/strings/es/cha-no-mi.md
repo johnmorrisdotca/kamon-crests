@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-mitsu-cha-no-mi` name | Tres frutos del té en un círculo | 丸に三つ茶の実 (まるにみつちゃのみ) | Three tea fruits in a circle |
 | `kikko-cha-no-mi` name | Frutos del té en caparazón de tortuga | 亀甲茶の実 (きっこうちゃのみ) | Tortoiseshell tea fruits |
 | `mitsu-cha-no-mi` name | Tres frutos del té | 三つ茶の実 (みつちゃのみ) | Three tea fruits |
+| `mitsu-manto-cha-no-mi` name | Tres frutos del té con una hoja entre cada dos | 三つまんとう茶の実 (みつまんとうちゃのみ) | Three tea fruits with a leaf between each |
 | `mitsu-yase-cha-no-mi` name | Tres frutos del té delgados | 三つ痩せ茶の実 (みつやせちゃのみ) | Thin three tea fruits |
 | `mitsu-yose-cha-no-mi` name | Tres frutos del té juntos | 三つ寄せ茶の実 (みつよせちゃのみ) | Three tea fruits drawn together |
 | `itsutsu-cha-no-mi` name | Cinco frutos del té | 五つ茶の実 (いつつちゃのみ) | Five tea fruits |

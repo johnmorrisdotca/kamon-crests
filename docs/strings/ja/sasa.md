@@ -40,7 +40,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yukimochi-kuma-zasa` construction | 葉脈を抜いた幅広い葉の房に、丸く刻んだ雪を載せます。下へ数本の平行な茎を出します。 | A scalloped snow cap rests above a broad fan of ribbed leaves. Several parallel stalks extend below it. |
 | `yukimochi-kuma-zasa` source, place | 右頁、一段目、右から一列目「ゆきもちくまささ」 | right page, first row, first column from the right: ゆきもちくまささ |
 | `yukimochi-ne-zasa` name | 雪持ち根笹 (ゆきもちねざさ) | Snow-laden root bamboo grass |
-| `yukimochi-ne-zasa` construction | 丸い刻みのある雪を、斜めに長く伸びる笹の葉の後ろに置きます。下には細い茎を出します。 | A scalloped snow cap rises behind long diagonal leaves. Narrow exposed stalks extend below them. |
+| `yukimochi-ne-zasa` construction | 丸い刻みのある雪を、斜めに長く伸びる笹の葉の後ろに置きます。下には細い茎を三本出します。 | A scalloped snow cap rises behind long diagonal leaves. Three narrow stalks extend below them. |
 | `yukimochi-ne-zasa` source, place | 右頁、四段目、右から一列目「ゆきもち根さゝ」 | right page, fourth row, first column from the right: ゆきもち根さゝ |
 | `maru-ni-yukimochi-ne-zasa` name | 丸に雪持ち根笹 (まるにゆきもちねざさ) | Snow-laden root bamboo grass in a circle |
 | `maru-ni-yukimochi-ne-zasa` construction | 「雪持ち根笹」を中輪の中に収めます。雪の丸い縁、斜めの葉、下に出る根は、輪のない絵と同じ位置関係です。 | The snow-laden root bamboo grass is placed inside a medium ring. The scalloped snow, diagonal leaves and exposed roots keep their placement from the plain drawing. |

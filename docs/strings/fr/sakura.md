@@ -13,6 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `edo-sakura` name | Fleur de cerisier d’Edo | 江戸桜 (えどざくら) | Edo cherry blossom |
 | `hashiki-sakura` name | Fleur de cerisier à feuilles dessous | 葉敷き桜 (はしきざくら) | Cherry blossom with leaves beneath |
 | `kasane-sakura` name | Fleur de cerisier à pétales superposés | 重ね桜 (かさねざくら) | Layered cherry blossom |
+| `kawari-yae-sakura` name | Variante de la fleur de cerisier double | 変わり八重桜 (かわりやえざくら) | Variant double cherry blossom |
 | `naka-biraki-eda-zakura` name | Cerisier à demi épanoui sur son rameau | 中開き枝桜 (なかびらきえだざくら) | Half-open cherry on a branch |
 | `sakura` name | Fleur de cerisier | 桜 (さくら) | Cherry blossom |
 | `sakurai-sakura` name | Fleur de cerisier des Sakurai | 桜井桜 (さくらいざくら) | Sakurai cherry blossom |

@@ -284,7 +284,7 @@
   {"ja":"五つ橘","reading":"いつつたちばな","match":{"id":"itsutsu-tachibana","by":"name","quality":"exact"}},
   {"ja":"裏橘","reading":"うらたちばな","match":{"id":"ura-tachibana","by":"name","quality":"exact"}},
   {"ja":"枝橘","reading":"えだたちばな","match":{"id":"eda-tachibana","by":"name","quality":"exact"}},
-  {"ja":"変わり橘","reading":"かわりたちばな","match":null},
+  {"ja":"変わり橘","reading":"かわりたちばな","match":{"id":"kawari-tachibana","by":"name","quality":"exact"}},
   {"ja":"菊座橘","reading":"きくざたちばな","match":null},
   {"ja":"根上り橘","reading":"ねあがりたちばな","match":null},
   {"ja":"花橘","reading":"はなたちばな","match":{"id":"hana-tachibana","by":"name","quality":"exact"}},

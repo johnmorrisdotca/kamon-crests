@@ -2,7 +2,7 @@
 
 /**
  * The crest 丸に三つ引両 (Three bars in a circle), `maru-ni-mitsu-hikiryo`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 4 shapes, 502 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 4 shapes, 539 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z\"/><path d=\"M35 29.35h130a96 96 0 0 1 26.9 42.9h-183.8a96 96 0 0 1 26.9-42.9z\"/><path d=\"M6.43 78.55h187.14a96 96 0 0 1 0 42.9h-187.14a96 96 0 0 1 0-42.9z\"/><path d=\"M8.1 127.75h183.8a96 96 0 0 1-26.9 42.9h-130a96 96 0 0 1-26.9-42.9z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z\"/><path d=\"M72.81 29.35h54.38a75.7 75.7 0 0 1 43.24 42.9h-140.86a75.7 75.7 0 0 1 43.24-42.9z\"/><path d=\"M27.4 78.55h145.2a75.7 75.7 0 0 1 0 42.9h-145.2a75.7 75.7 0 0 1 0-42.9z\"/><path d=\"M29.57 127.75h140.86a75.7 75.7 0 0 1-43.24 42.9h-54.38a75.7 75.7 0 0 1-43.24-42.9z\"/></svg>";
 
 export default svg;
 export { svg };

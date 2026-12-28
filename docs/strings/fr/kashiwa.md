@@ -19,6 +19,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `musubi-gashiwa` name | Feuilles de chêne nouées | 結び柏 (むすびがしわ) | Knotted oak leaves |
 | `musubi-gashiwa` description | Trois bandes festonnées forment un nœud de feuilles de chêne. Une coupure blanche indique quelle bande passe dessous. | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
 | `oni-gashiwa` name | Feuilles de chêne du démon | 鬼柏 (おにがしわ) | Demon oak leaves |
+| `tezuru-gashiwa` name | Feuilles de chêne à vrilles | 手蔓柏 (てづるがしわ) | Tendril oak leaves |
 | `tsuru-gashiwa` name | Feuilles de chêne à vrilles | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuyo-itowa-tosa-gashiwa` name | Feuilles de chêne de Tosa dans un anneau filiforme | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
 | `tsuyo-itowa-tosa-gashiwa` description | Un anneau filiforme entoure trois feuilles de chêne pointues. Elles se rejoignent en une petite jonction ronde. | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |

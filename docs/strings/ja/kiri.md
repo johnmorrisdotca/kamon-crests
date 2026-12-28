@@ -102,7 +102,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `korin-kiri` construction | 小さな丸い節を中心に、なめらかな葉を三枚広げ、一枚ずつ内側を白く抜きます。その上に花穂を三本立て、中央に五つ、左右に三つずつ丸いつぼみをつけます。 | Three smooth wings curve around a small round joint, with a white opening inside each. Above them stand three branches with five round buds in the middle and three on each side. |
 | `korin-kiri` source, place | 左頁、四段目、右から二列目「こうりんきり」 | left page, fourth row, second column from the right: こうりんきり |
 | `maru-ni-chukage-kiri` name | 丸に中陰桐 (まるにちゅうかげぎり) | Mid-shadow paulownia in a circle |
-| `maru-ni-chukage-kiri` construction | 白く抜いた葉を三枚、小さな節のまわりに広げます。節のわきに短いすき間を置き、その上に花穂を三本立てます。全体を丸い輪に収めます。 | Three hollow scalloped leaves spread around a small joint. Short channels sit beside the joint and three flower spikes rise above it. A round frame encloses the plant. |
+| `maru-ni-chukage-kiri` construction | 白く抜いた葉を三枚、小さな節のまわりに広げます。抜いたところは節までのばし、それぞれに葉脈を一本ずつ置きます。上には花穂を三本立てます。全体を丸い輪に収めます。 | Three hollow scalloped leaves spread around a small joint. Each opening reaches the joint and holds one centre vein. Three flower spikes rise above. A round frame encloses the plant. |
 | `maru-ni-chukage-kiri` source, place | 右頁、三段目、右から一列目「丸ニ中かげきり」 | right page, third row, first column from the right: 丸ニ中かげきり |
 | `midare-kiri` name | 乱れ桐 (みだれぎり) | Spreading paulownia |
 | `midare-kiri` construction | 幅の広い手前の葉は左右の葉に重なります。最も高い花穂は中心より少し左に立ち、先の丸いつぼみの下に花が八対並びます。 | The broad front leaf passes over a leaf on each side. The largest spike rises just left of the centre, with eight pairs of florets below its round terminal bud. |

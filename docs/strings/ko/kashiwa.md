@@ -19,6 +19,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `musubi-gashiwa` name | 매듭 떡갈나무 잎 | 結び柏 (むすびがしわ) | Knotted oak leaves |
 | `musubi-gashiwa` description | 물결 모양 띠 세 개가 떡갈잎 매듭을 이룹니다. 흰 틈은 어느 띠가 아래로 지나가는지 보여 줍니다. | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
 | `oni-gashiwa` name | 도깨비 떡갈나무 잎 | 鬼柏 (おにがしわ) | Demon oak leaves |
+| `tezuru-gashiwa` name | 덩굴손 떡갈나무 잎 | 手蔓柏 (てづるがしわ) | Tendril oak leaves |
 | `tsuru-gashiwa` name | 덩굴 떡갈나무 잎 | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuyo-itowa-tosa-gashiwa` name | 실 고리 안의 도사 떡갈나무 잎 | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
 | `tsuyo-itowa-tosa-gashiwa` description | 실처럼 가는 테두리가 뾰족한 떡갈잎 세 장을 감쌉니다. 잎은 작고 둥근 중심에서 만납니다. | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |

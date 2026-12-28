@@ -19,6 +19,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `musubi-gashiwa` name | Geknotete Eichenblätter | 結び柏 (むすびがしわ) | Knotted oak leaves |
 | `musubi-gashiwa` description | Drei gewellte Bänder bilden einen Eichenblattknoten. Eine weiße Unterbrechung zeigt, welches Band unten verläuft. | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
 | `oni-gashiwa` name | Dämonen-Eichenblätter | 鬼柏 (おにがしわ) | Demon oak leaves |
+| `tezuru-gashiwa` name | Eichenblätter mit Ranken | 手蔓柏 (てづるがしわ) | Tendril oak leaves |
 | `tsuru-gashiwa` name | Rankende Eichenblätter | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuyo-itowa-tosa-gashiwa` name | Tosa-Eichenblätter im Fadenring | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
 | `tsuyo-itowa-tosa-gashiwa` description | Ein fadenfeiner Ring umgibt drei spitze Eichenblätter. Sie treffen an einem kleinen runden Knotenpunkt zusammen. | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |

@@ -19,6 +19,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `musubi-gashiwa` name | Hojas de roble anudadas | 結び柏 (むすびがしわ) | Knotted oak leaves |
 | `musubi-gashiwa` description | Tres cintas onduladas forman un nudo de hojas de roble. Una interrupción blanca indica qué cinta pasa por debajo. | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
 | `oni-gashiwa` name | Hojas de roble de demonio | 鬼柏 (おにがしわ) | Demon oak leaves |
+| `tezuru-gashiwa` name | Hojas de roble con zarcillos | 手蔓柏 (てづるがしわ) | Tendril oak leaves |
 | `tsuru-gashiwa` name | Hojas de roble trepadoras | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuyo-itowa-tosa-gashiwa` name | Hojas de roble de Tosa en un aro de hilo | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
 | `tsuyo-itowa-tosa-gashiwa` description | Un aro de hilo rodea tres hojas puntiagudas de roble. Las hojas se unen en un punto redondo. | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |

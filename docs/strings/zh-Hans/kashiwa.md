@@ -19,6 +19,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `musubi-gashiwa` name | 打结的槲叶 | 結び柏 (むすびがしわ) | Knotted oak leaves |
 | `musubi-gashiwa` description | 三条波浪边的带子交织成槲叶形的结。白色断口表示哪条带子从下方穿过。 | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
 | `oni-gashiwa` name | 鬼槲叶 | 鬼柏 (おにがしわ) | Demon oak leaves |
+| `tezuru-gashiwa` name | 卷须柏叶 | 手蔓柏 (てづるがしわ) | Tendril oak leaves |
 | `tsuru-gashiwa` name | 带蔓的槲叶 | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuyo-itowa-tosa-gashiwa` name | 极细圈内的土佐槲叶 | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
 | `tsuyo-itowa-tosa-gashiwa` description | 极细圈围住三片尖头槲叶，叶片汇于一个小圆心。 | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |

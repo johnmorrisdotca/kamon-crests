@@ -9,6 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kaji-no-ha` name | 닥나무 잎 | 梶の葉 (かじのは) | Paper-mulberry leaf |
 | `futokage-kaji-no-ha` name | 굵은 윤곽선 닥나무 잎 | 太陰梶の葉 (ふとかげかじのは) | Broad-shadow paper-mulberry leaf |
 | `hana-kaji` name | 닥나무 꽃 | 花梶 (はなかじ) | Paper-mulberry flower |
+| `kawari-hana-kaji` name | 변형 닥나무 꽃 | 変わり花梶 (かわりはなかじ) | Variant paper-mulberry flower |
 | `oni-kaji-no-ha` name | 도깨비 닥나무 잎 | 鬼梶の葉 (おにかじのは) | Demon paper-mulberry leaf |
 | `oni-kaji-no-ha-bishi` name | 도깨비 닥나무 잎 마름모 | 鬼梶の葉菱 (おにかじのはびし) | Demon paper-mulberry leaf lozenge |
 | `nimai-kaji-no-ha` name | 닥나무 잎 둘 | 二枚梶の葉 (にまいかじのは) | Two paper-mulberry leaves |

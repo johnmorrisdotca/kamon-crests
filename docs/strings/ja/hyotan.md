@@ -13,7 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hyotan` source, place | 右頁、四段目、右から三列目「丸にひようたん」の輪を除いたもの（寸法を測り、コンパスと定規で描いたもの） | right page, fourth row, third column from the right: 丸にひようたん, without its ring (measured, and drawn with compass and ruler) |
 | `hyotan` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳にある一つの瓢箪は、輪に入った「丸にひようたん」（44コマ、右頁、四段目、右から三列目。このパッケージの「丸に瓢箪」）だけです。この紋は、その図の瓢箪を輪なしで描いたもので、寸法は図から測り直しました。 | No cell of its own in the 1892 crest book: the book prints the single gourd only in a ring, 丸にひようたん (frame 44, right page, fourth row, third column from the right), the package's maru-ni-hyotan. This is that cell's gourd without the ring, measured again from the cell. |
 | `mitsu-gashiwa-hyotan` name | 三つ柏瓢箪 (みつがしわひょうたん) | Three gourds set like oak leaves |
-| `mitsu-gashiwa-hyotan` construction | 幅広の瓢箪を三つ並べ、細い茎を同じ中心へ向けます。 | Three broad bottle gourds turn their narrow stems in toward the same point. |
+| `mitsu-gashiwa-hyotan` construction | 幅広の瓢箪を三つ並べ、細い茎を中心で一つにつなぎます。茎と茎の間には浅い切れ込みを入れます。 | Three broad bottle gourds turn their narrow stems in and join them in the middle, with a shallow notch between each pair. |
 | `mitsu-gashiwa-hyotan` note | 紋帳の「がしは」は、最後の字が読みにくくなっています。三つの瓢箪が三つ柏の葉と同じように並ぶので、「三つ柏」と読みました。 | The last letter of がしは in the label is hard to read. As the three gourds are set like the three leaves of 三つ柏 (mitsugashiwa, three oak leaves), we read it as that word. |
 | `mitsu-gashiwa-hyotan` source, place | 右頁、二段目、右から三列目「三ッがしはひようたん」 | right page, second row, third column from the right: 三ッがしはひようたん |
 | `mutsu-hyotan` name | 六つ瓢箪 (むつひょうたん) | Six gourds |
