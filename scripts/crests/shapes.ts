@@ -319,9 +319,9 @@ export const sangaiBishi = defineCrest({
  * `reach`, and its top and bottom corners on the upright line, 0.76 of that out (the book's 菱 is 330 pixels across and 252 high at the
  * outer edge of its outline). Each side is a line ruled full length.
  */
-const hitotsuBishiBuild = (c: Builder, part: string, reach: number): void => {
+const hitotsuBishiBuild = (c: Builder, part: string, reach: number, high = 76): void => {
   const placing: Placing = { k: reach / 100 };
-  const [a, b] = [100, 76];
+  const [a, b] = [100, high];
   c.guideCircle(C0, reach);
   c.guideCircle(C0, b * placing.k);
   c.guideLine(onPage([-a, 0], placing), onPage([a, 0], placing));
@@ -355,11 +355,8 @@ export const hitotsuBishi = defineCrest({
 
 export const maruNiHitotsuBishi = defineCrest({
   id: "maru-ni-hitotsu-bishi",
-  variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book prints no single lozenge in a ring. Its lozenge is measured from the book's ひし (frame 43, left page, first row, first column), set in the package's medium ring (rule 6).",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。輪に入った菱一つの図はありません。菱は、紋帳の「ひし」（43コマ、左頁、一段目、右から一列目）から測ったもので、このパッケージの中輪（ルール6）に入れています。",
-  },
-  measured: "The lozenge is the book's 菱 (frame 43, left page, first row, first column from the right), 330 pixels across and 252 high at the outer edge of its outline, so 0.76; the book prints no ringed one, so the ring is the package's medium ring and the white between ring and lozenge the package's.",
+  measured: "Read from its own cell: the lozenge 243 across and 187.5 high at the middle of its printed lines, so 0.77 as high as it is wide. The book's ring is thinner than the package's and its lozenge reaches 0.90 of the ring's inner circle; the drawing keeps the package's medium ring and white (rule 6).",
+  source: { ...MEIJI_MONCHO, frame: 42, place: { en: "left page, second row, second column from the right: 丸ニひし", ja: "左頁、二段目、右から二列目「丸ニひし」" }, read: "2026-12-28", measured: true },
   name: { en: "Single lozenge in a circle", ja: "丸に一つ菱" },
   reading: "まるにひとつびし",
   romaji: "maru ni hitotsu-bishi",
@@ -371,10 +368,9 @@ export const maruNiHitotsuBishi = defineCrest({
     en: "The single lozenge laid out inside a ring about a tenth of the diameter thick, its side corners a narrow white from the ring.",
     ja: "直径の約10分の1の太さの輪の内側に、左右の角が輪に触れないよう細い白を残して、一つ菱を割り付けます。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "the lozenge only, left page, first row, first column counted from the right: ひし (measured, and drawn with compass and ruler)", ja: "菱の形だけ。左頁、一段目、右から一列目「ひし」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
-    hitotsuBishiBuild(c, "diamond", inner - RING_GAP);
+    hitotsuBishiBuild(c, "diamond", inner - RING_GAP, 77);
   },
 });
 

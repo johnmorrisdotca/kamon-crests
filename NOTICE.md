@@ -1348,6 +1348,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 打板桐 (`choban-giri`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), left page, second row, fifth column from the right (ちやうはんきり). Read 2026-12-27. / 2026年12月27日に12コマ左頁、二段目、右から五列目「ちやうはんきり」を確認しました。
 - 丸に三つ引両 (`maru-ni-mitsu-hikiryo`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), left page, first row, fifth column from the right (丸ニ三ッ引). Read 2026-12-28. / 2026年12月28日に42コマ左頁、一段目、右から五列目「丸ニ三ッ引」を確認しました。
 - 丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`) was measured from [frame 43](https://dl.ndl.go.jp/pid/780551/1/43), right page, second row, second column from the right (丸ニ立二ッ引). Read 2026-12-28. / 2026年12月28日に43コマ右頁、二段目、右から二列目「丸ニ立二ッ引」を確認しました。
+- 丸に一つ菱 (`maru-ni-hitotsu-bishi`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), left page, second row, second column from the right (丸ニひし). Read 2026-12-28. / 2026年12月28日に42コマ左頁、二段目、右から二列目「丸ニひし」を確認しました。
 
 ## Names, readings and houses
 
@@ -1600,7 +1601,6 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 丸に向かい茶の実 (`maru-ni-mukai-cha-no-mi`) was measured from frame 12 of the 1892 crest book (left page, first row, fourth column from the right).
 飛び鶴 (`tobi-zuru`) was measured from frame 22 of the 1892 crest book (right page, third row, second column from the right).
 一つ菱 (`hitotsu-bishi`) was measured from frame 43 of the 1892 crest book (left page, first row, first column from the right). It was redrawn from that cell.
-丸に一つ菱 (`maru-ni-hitotsu-bishi`) was measured from frame 43 of the 1892 crest book (left page, first row, first column from the right, the lozenge only; the book prints no ringed one). It was redrawn from that cell.
 十文字 (`jumonji`) was measured from frame 42 of the 1892 crest book (left page, fourth row, second column from the right). It was redrawn from that cell.
 丸に十文字 (`maru-ni-jumonji`) was measured from frame 42 of the 1892 crest book (left page, fourth row, second column from the right). It was redrawn from that cell.
 
