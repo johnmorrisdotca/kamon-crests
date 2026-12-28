@@ -2,9 +2,30 @@ import { sanmaiGashiwaBuild } from "./drawn/sanmai-gashiwa.ts";
 import { itowaNiMusubiGashiwaBuild, musubiGashiwaBuild } from "./drawn/kashiwa-knots.ts";
 import { chudakiGashiwaBuild, kashiwaTomoeBuild, maruNiDemitsuKashiwaBuild, tsuyoItowaTosaGashiwaBuild, yotsuTsuruGashiwaBuild } from "./drawn/kashiwa-depth.ts";
 import { RING_GAP } from "../construct/builder.ts";
-import { TSURU_GASHIWA_REACH, tsuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { TSURU_GASHIWA_REACH, tsuruGashiwaBuild, tezuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
+
+export const tezuruGashiwa = defineCrest({
+  id: "tezuru-gashiwa",
+  name: { en: "Tendril oak leaves", ja: "手蔓柏" },
+  reading: "てづるがしわ",
+  romaji: "tezuru gashiwa",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["手つるかしは"],
+  construction: { en: "Three veined oak leaves turn about a round hub, and between each pair a tendril runs out and winds into a coil, all three the same way.", ja: "丸い中心のまわりに葉脈のある柏の葉を三枚置き、葉と葉の間から蔓を一本ずつ伸ばして、同じ向きに巻きます。" },
+  measured: "From its own cell, in the scan's pixels, half 172 to the layout circle's 96: the leaves reach about 84 of 96, each tendril runs out and winds counter-clockwise, its coil reaching the outer circle. Drawn alike, at exact thirds (rule 16).",
+  source: { ...MEIJI_MONCHO, frame: 19, place: { en: "right page, first row, first column from the right: 手つるかしは", ja: "右頁、一段目、右から一列目「手つるかしは」" }, read: "2026-12-28", measured: true },
+  note: {
+    en: "The first character of the label is in a cursive hand and is hard to read. We read it as 手, making 手蔓 (tezuru, tendril), but are not sure of it.",
+    ja: "紋帳の図の名の最初の字は、くずし字で読みにくくなっています。「手」と読み、「手蔓柏」としましたが、確かではありません。",
+  },
+  build(c) {
+    tezuruGashiwaBuild(c);
+  },
+});
 
 export const tsuruGashiwa = defineCrest({
   id: "tsuru-gashiwa",

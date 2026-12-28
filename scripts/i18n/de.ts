@@ -294,6 +294,7 @@ export default {
     "maru-ni-demitsu-kashiwa": "Drei ausgebreitete Eichenblätter im Kreis",
     "musubi-gashiwa": "Geknotete Eichenblätter",
     "tsuru-gashiwa": "Rankende Eichenblätter",
+    "tezuru-gashiwa": "Eichenblätter mit Ranken",
     "hitotsu-tsuru-gashiwa": "Ein Eichenblatt mit Ranke",
     "mitsuwari-tsuru-gashiwa": "Dreigeteilte Eichenblätter mit Ranken",
     "gotoku-gashiwa": "Eichenblätter als Dreifuß",
