@@ -485,6 +485,7 @@ export default {
     "sakurai-sakura": "Sakurai-Kirschblüte",
     "warabi-zakura": "Kirschblüte mit Adlerfarnrollen",
     "yae-sakura": "Gefüllte Kirschblüte",
+    "kawari-yae-sakura": "Abgewandelte gefüllte Kirschblüte",
     "yae-ura-sakura": "Rückseitige gefüllte Kirschblüte",
     "mitsu-wari-yamazakura": "Drei geteilte Bergkirschblüten",
     "tabane-zakura": "Gebündelte Kirschzweige",

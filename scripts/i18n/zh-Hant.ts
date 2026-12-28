@@ -485,6 +485,7 @@ export default {
     "sakurai-sakura": "櫻井櫻",
     "warabi-zakura": "蕨芽櫻花",
     "yae-sakura": "重瓣櫻花",
+    "kawari-yae-sakura": "變形八重櫻",
     "yae-ura-sakura": "重瓣背面櫻花",
     "mitsu-wari-yamazakura": "三等分的山櫻",
     "tabane-zakura": "束起的櫻枝",

@@ -442,3 +442,28 @@ export const fusenZakuraBuild = (c: Builder): void => {
   for (const turn of TURNS) c.fill(PART, toPath(middle, { k: 1, turn }));
   c.fill(PART, toPath([disc(ORIGIN, FUSEN_HEART[0])], { k: 1 }));
 };
+
+/** A front petal with a sharp cleft between two rounded tips, `grow` wider all round for the white about it. */
+const cleftPetal = (grow: number): Region => {
+  const foot: V = [0, 9];
+  const shoulder: V = [-28 - grow, 71];
+  const peak: V = [-14.5 - grow * 0.5, 90.5 + grow];
+  const cleft: V = [0, 82 + grow];
+  const left = [struck(foot, shoulder, 92, [50, 80]), struck(shoulder, peak, 19, [-10, 72]), seg(peak, cleft)];
+  return [...left, ...reversedRun(left.map(mirrored))];
+};
+
+/** Five cleft petals with round-tipped stamens over five rear petals whose tips are cut in ruled points. */
+export const kawariYaeSakuraBuild = (c: Builder): void => {
+  c.precision(3);
+  const k = 1.04;
+  const face = carve(frontPetal(cleftPetal(0), 1, 14), [thickSeg([0, 12], [0, 34], 2), disc([0, 34], 3.4)]);
+  const faceGap = frontPetal(cleftPetal(1.8), -1.05, 12);
+  const rear = [polygon([[0, 14], [-25, 74], [-10, 89], [0, 79], [10, 89], [25, 74]])];
+  const back = carve(rear, [...turned(faceGap, 36), ...turned(faceGap, -36), disc(ORIGIN, 12)]);
+  c.guideCircle(C0, 96);
+  c.guideSpokes(10, 0, 96);
+  for (const turn of TURNS) c.fill(PART, toPath(back, { k, turn: turn + 36 }));
+  for (const turn of TURNS) c.fill(PART, toPath(face, { k, turn }));
+  c.fill(PART, toPath([disc(ORIGIN, 11.7)], { k }));
+};

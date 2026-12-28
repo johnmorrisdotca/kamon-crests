@@ -485,6 +485,7 @@ export default {
     "sakurai-sakura": "사쿠라이 벚꽃",
     "warabi-zakura": "고사리 벚꽃",
     "yae-sakura": "겹벚꽃",
+    "kawari-yae-sakura": "변형 겹벚꽃",
     "yae-ura-sakura": "뒷면에서 본 겹벚꽃",
     "mitsu-wari-yamazakura": "삼등분한 산벚꽃",
     "tabane-zakura": "묶은 벚꽃 가지",

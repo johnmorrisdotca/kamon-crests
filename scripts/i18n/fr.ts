@@ -485,6 +485,7 @@ export default {
     "sakurai-sakura": "Fleur de cerisier des Sakurai",
     "warabi-zakura": "Fleur de cerisier à crosses de fougère",
     "yae-sakura": "Fleur de cerisier double",
+    "kawari-yae-sakura": "Variante de la fleur de cerisier double",
     "yae-ura-sakura": "Fleur de cerisier double vue de revers",
     "mitsu-wari-yamazakura": "Trois fleurs de cerisier de montagne divisées",
     "tabane-zakura": "Rameaux de cerisier en gerbe",

@@ -485,6 +485,7 @@ export default {
     "sakurai-sakura": "Flor de cerezo de los Sakurai",
     "warabi-zakura": "Flor de cerezo con brotes de helecho",
     "yae-sakura": "Flor de cerezo doble",
+    "kawari-yae-sakura": "Variante de la flor de cerezo doble",
     "yae-ura-sakura": "Flor de cerezo doble del revés",
     "mitsu-wari-yamazakura": "Tres flores de cerezo de montaña divididas",
     "tabane-zakura": "Ramitas de cerezo atadas",
