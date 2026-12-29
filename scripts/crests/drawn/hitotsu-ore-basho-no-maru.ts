@@ -1,12 +1,16 @@
 // 一ッばせを丸, frame 8, right page.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carve, disc, onCircle, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { DEG, arcTo, carve, circleThrough, disc, onCircle, pieceEnd, pieceStart, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Circle, Region, V } from "../../construct/compass.ts";
 
 const R = 96;
 const LINE = 2;
 const MIDRIB: Circle & { w: number } = { c: [10, 5], r: 61, w: 5 };
-const STALK: Circle & { w: number; from: number; to: number } = { c: [-35, -9.3], r: 109.4, w: 5, from: -47, to: 30 };
+const STALK: Circle & { w: number; from: number; to: number } = { c: [-35, -9.3], r: 109.4, w: 5, from: -50, to: 30 };
+/** The stalk narrows toward the foot: where its inner edge starts to close in, how wide it still is at the end, and the circle of that edge. */
+const TAPER = { from: 0, end: 1.8, r: 97 };
+/** A piece of ink smaller than this, in square units, is a chip between two ribs and is left out. */
+const CHIP = 5;
 const PITCH = { outer: 6.2, inner: 5.3 };
 const OPENING: V[] = [
   [-4, 36.5], [11, 45.5], [26, 48.5], [29, 45.5], [41, 31.5], [47, 15.5], [51, 0.5], [51, -16.5], [48, -24.5], [36, -21.5], [23, -24.5],
@@ -18,11 +22,10 @@ const TOP_LEFT: [V, V] = [[-4, 36], [-17, 58]];
 const SHELF: [V, V] = [[-14, 36.5], [-46, 35]];
 const SILL: [V, V] = [[-19, 9], [-48, 9]];
 const KEEL: [V, V] = [[9, -27], [3, -53]];
-const HEEL: [V, V] = [[46, -22], [56, -38]];
+const HEEL: [V, V] = [[46, -22], [56, -37.5]];
 /** Seams of the outer blade: where on the midrib each starts, and which way it runs. */
 const FOLD = { right: { at: 38, way: 38 }, left: { at: 183, way: 132 }, low: { at: 222, way: 190 } };
 const STEP: [V, V] = [[-8, -54], [-12, -92]];
-const FOOT = -92;
 /** Which way the ribs run, by where on the midrib they start. */
 const UPPER: [number, number][] = [[40, 25], [90, 72], [135, 122], [160, 127], [175, 130]];
 const SIDE: [number, number][] = [[187, 165], [222, 188]];
@@ -32,7 +35,7 @@ const FAN: [number, number][] = [[0, 157], [5, 149], [10, 141]];
 /** The nick in the outline where the left fold ends: how far in along the fold, and how far round the outline. */
 const NOTCH = { deep: 5, round: 7 };
 /** The same for the ribs that start along the stalk, by the turn about the stalk's centre. */
-const BESIDE: [number, number][] = [[-45, -70], [-10, -55], [5, -32]];
+const BESIDE: [number, number][] = [[-36, -66], [-10, -55], [5, -32]];
 const BEHIND = { way: 40, pitch: 5.5 };
 const PARALLEL = { right: -32, low: 200, top: -75, shelf: 3, left: -10, lowLeft: 58, lowRight: -20, inRight: 8 };
 
@@ -96,6 +99,8 @@ const read = (table: [number, number][], at: number): number => {
 };
 const turnOf = (a: V, b: V): number => Math.atan2(b[1] - a[1], b[0] - a[0]) / DEG;
 
+const area = (loop: Region): number => Math.abs(loop.reduce((sum, piece) => sum + cross(pieceStart(piece), pieceEnd(piece)), 0)) / 2;
+
 /** One banana leaf curled into a roundel: ribbed blade outside and inside a white midrib that runs once round and out at the foot. */
 export function hitotsuOreBashoNoMaruBuild(c: Builder): void {
   c.precision(3);
@@ -105,7 +110,10 @@ export function hitotsuOreBashoNoMaruBuild(c: Builder): void {
   const polygon = (points: V[]): Region => points.map((point, i) => seg(point, points[(i + 1) % points.length]));
   const start = (turn: number): V => onCircle(outside.c, outside.r, turn * DEG);
   const stalkOut = { c: STALK.c, r: STALK.r + STALK.w / 2 - 1 };
-  const stalkIn = { c: STALK.c, r: STALK.r - STALK.w / 2 + 1 };
+  const inner0 = onCircle(STALK.c, STALK.r - STALK.w / 2, TAPER.from * DEG);
+  const inner1 = onCircle(STALK.c, STALK.r + STALK.w / 2 - TAPER.end, STALK.from * DEG);
+  const closing = circleThrough(inner0, inner1, TAPER.r, STALK.c);
+  const stalkIn = { c: closing.c, r: closing.r + 1.6 };
   const reach = (at: number, way: number): [V, V] => [start(at), [start(at)[0] + 10 * unit(way)[0], start(at)[1] + 10 * unit(way)[1]]];
   /** Ribs that start along a circle, a pitch apart where they leave it. */
   const sprung = (table: [number, number][], tests: Test[], from: Circle = outside): Region[] => {
@@ -150,17 +158,19 @@ export function hitotsuOreBashoNoMaruBuild(c: Builder): void {
     ...ruled(MIDRIB.c, PARALLEL.inRight, PITCH.inner, [band, leftOf(...HEEL), leftOf(TOP_RIGHT[1], TOP_RIGHT[0])]),
     ...[TOP_RIGHT, TOP_LEFT, SHELF, SILL, KEEL, HEEL].flatMap(seam),
   ];
+  const tip = onCircle(STALK.c, STALK.r + STALK.w / 2, STALK.from * DEG);
+  const wide = onCircle(STALK.c, STALK.r + STALK.w / 2, TAPER.from * DEG);
   const cuts: Region[] = [
     thickArc(MIDRIB.c, MIDRIB.r, MIDRIB.w, 0, 2 * Math.PI),
-    thickArc(STALK.c, STALK.r, STALK.w, STALK.from * DEG, STALK.to * DEG),
+    thickArc(STALK.c, STALK.r, STALK.w, TAPER.from * DEG, STALK.to * DEG),
+    [arcTo({ c: STALK.c, r: STALK.r + STALK.w / 2 }, tip, wide, true), seg(wide, inner0), arcTo(closing, inner0, inner1, false), seg(inner1, tip)],
     polygon(OPENING),
     polygon([along(sill, BEHIND.way, 3), along(sill, BEHIND.way, 15), [75, 0], [70, 0]]),
     polygon([corner, along(corner, FOLD.left.way, 2 * NOTCH.deep), [corner[0] + 2 * (R * tucked[0] - corner[0]), corner[1] + 2 * (R * tucked[1] - corner[1])]]),
     polygon([[-9, -79], [-12, -100], [-40, -100], [-34, -85.5]]),
-    polygon([[-13, FOOT], [32, FOOT], [32, -100], [-13, -100]]),
   ];
 
   c.guideCircle([100, 100], R);
   c.guideCircle([100 + MIDRIB.c[0], 100 - MIDRIB.c[1]], MIDRIB.r);
-  c.fill("basho-leaf", toPath(carve([disc([0, 0], R)], [...cuts, ...outer, ...inner]), { k: 1 }), "evenodd");
+  c.fill("basho-leaf", toPath(carve([disc([0, 0], R)], [...cuts, ...outer, ...inner]).filter((loop) => area(loop) > CHIP), { k: 1 }), "evenodd");
 }

@@ -25,6 +25,8 @@ Measured: The leaf's veins only, from the 三ツあふひ of the 1892 crest book
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, first row, first column from the right: 三ツあふひ (the leaf's veins only: measured, and drawn with compass and ruler; the book draws its three leaves with their tips outwards) (右頁、一段目、右から一列目「三ツあふひ」（葉脈だけ。寸法を測り、コンパスと定規で描いたもの。本の図は、三枚の葉先が外を向きます）); public domain (保護期間満了); read 2026-11-25.
 
+Variant: No cell of its own in the 1892 crest book: the book's 三ッあふひ (frame 37, right page, first row, first column from the right) sets the three leaves with their tips outward, and that is the package's shiri-awase-mitsuba-aoi. This is the familiar form, with the tips at the centre. Its veins follow the leaves of that cell; its proportions were measured from present-day pictures (NOTICE.md), not from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の「三ッあふひ」（37コマ、右頁、一段目、右から一列目）は葉先が外を向いた形で、このパッケージの「尻合わせ三つ葉葵」です。この紋は、葉先を中心に集めた、よく知られた形です。葉脈はその図の葉にならい、寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。)
+
 63 guides, 9 shapes, 219 steps.
 
 ## Three vining hollyhocks · 三つ蔓葵 (`mitsu-tsuru-aoi`)
@@ -76,6 +78,20 @@ Measured: Measured from the book's cell at the frame's full size, in grid units 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, second row, fourth column from the right: 三ッワリ立葵 (measured, and drawn with compass and ruler) (左頁、二段目、右から四列目「三ッワリ立葵」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-08.
 
 96 guides, 73 shapes, 190 steps.
+
+## Three hollyhock leaves, stems together · 尻合わせ三つ葉葵 (`shiri-awase-mitsuba-aoi`)
+
+Three heart-shaped hollyhock leaves a third of a turn apart, their tips outward and their notches toward a round black middle, as the 1892 book sets them. A leaf is two round lobes with a side bowed from the tip to touch each, a bud on its middle line, a curl each side of its foot and seven pointed blades fanned from each curl toward the edge, a white line round each. Each curl has a round head, and from it a band runs out along the leaf's foot to the lobe's edge. Between the middle and the leaves the space is black, parted by six white lines from the middle: to each leaf's notch and to each meeting of two leaves. The round middle and that black space come first, then the top leaf, and then the lower right and the lower left leaves are turned from it.
+
+ハート形の葵の葉を三枚、120度ずつ離して置きます。1892年の紋帳の並べ方にならい、葉先は外に、葉の切れ込みは中心の黒い丸に向けます。葉は丸い二つの裂片からなり、葉先からそれぞれの裂片に接する、少しふくらんだ弧を引きます。中央の線の上につぼみ形を置き、葉の根元の両わきに渦を一つずつ描き、それぞれの渦から縁へ向けて、先のとがった葉脈を七本ずつ扇のように並べ、それぞれを細い白線で囲みます。渦には丸い頭があり、そこから帯が葉の根元にそって裂片の縁までのびます。中心の丸と葉のあいだは黒く塗り、中心から出る六本の白い線で分けます。線は、それぞれの葉の切れ込みと、となり合う二枚の葉が合わさるところに向かいます。先に中心の丸とそのまわりの黒い部分を描き、次に上の葉を作図して、それを回して右下と左下の葉にします。
+
+Note: Drawn from its own cell in the 1892 crest book (frame 37), which sets the three leaves with their tips outward. The Tokugawa crest is usually drawn today with the tips toward the middle; this drawing follows the book. The cell's three leaves differ a little in size and spacing: they are drawn alike, a third of a turn apart, at the mean of the three. Each side of a leaf bows on the mean of the upright leaf's two sides. The seven blades a side stand at the angles read on the upright leaf; their width, 0.22 of their length, is taken from 三ッつるあふひ in frame 36. The curl heads, the bands along the leaves' feet and the black space round the middle, parted by six white lines, follow the cell; the heads' size and the bands' bow were set by laying the drawing over the cell. (1892年の紋帳にあるこの紋の図（37コマ）から描きました。紋帳では、三枚の葉の葉先が外を向いています。徳川家の葵の紋は、今は葉先を中心に向けて描くことが多いですが、この絵は紋帳にならっています。図の三枚の葉は、大きさと間隔が少しずつちがうので、三枚の平均をとって同じ形にし、120度ずつ離して置いています。葉の両側のふくらみは、上の葉の左右の辺の平均です。片側七本の葉脈は、上の葉で測った角度に置いています。葉脈の幅（長さの0.22倍）は、36コマの「三ッつるあふひ」から取りました。渦の頭、葉の根元にそった帯、中心のまわりの黒い部分とそれを分ける六本の白い線は、図にならっています。頭の大きさと帯の曲がり方は、図に重ねて合わせました。)
+
+Measured: Measured from the 三ッあふひ of the 1892 crest book (frame 37, right page, first row, first column from the right), at the frame's full size, on the middle of each printed line; the unit here is a hundredth of the tips' reach from the middle, 1.64 pixels of the frame. Three leaves stand a third of a turn apart, their tips outward and their notches toward a round middle. The cell is drawn by hand: its tips stand 155, 171 and 165 pixels from the middle of its three curl pairs, 123, 119 and 118 degrees apart, and its three leaves differ in size. Taking the mean of the three as the intent, the leaves are drawn alike and a third of a turn apart, the first upright. The point between a leaf's curls stands 57, 62 and 64 pixels from the middle: drawn 37 units, their mean. Each tip is 99, 109 and 105 pixels from its own curls, a mean of 63.6 units: drawn 63, so that the curls' 37 and the tip's 63 make the 100 of the reach. The lobes, sides, curls, bud and blades are read on the upright leaf, the one the cell prints most clearly. Each lobe is a circle of radius 27 about a point 21 to the side and 7 toward the tip (read as 43 to 46 pixels in radius, about points 33 and 35 to either side and 8 to 14 up). Each side bows a little from the tip down to touch its lobe: the left side fits a circle of 109 and the right one a circle of 161, each within 1.2; both are drawn as arcs of 135, their mean. The curl is a circle of radius 5 about a point 12 to the side, drawn as the family's small struck arc with a hook. The book draws each curl as the head of a scroll whose tail runs out along the leaf's foot; here a white line of radius 7.6 rounds the curl from 150 degrees above its level line to 50 below it and runs on as the upper edge of that band, an arc of a circle of 60, to the lobe's edge 22 degrees below the lobe's level line. The head's size, the band's bow and its two ends were set by laying the drawing over the cell, not read off it as numbers. The bud, the long blade on the middle line, runs from 7 to 51 above the curls and is 6 wide each side. From each curl seven pointed blades fan toward the edge, their tips 1, 16, 32, 52, 70, 85 and 101 degrees round from the middle line as seen from the curl, as read on the upright leaf; the print spaces them unevenly, by 15 to 20 degrees, and they are kept as read rather than spread evenly. Each is drawn as the hollyhock family's blade, the lens between two equal arcs on its line, 0.22 as wide as it is long: that proportion is the one read from the blades of 三ッつるあふひ (frame 36, left page, fourth row, second column from the right) as a fifth to a quarter, not read again on this cell. A blade starts 6.5 beyond the curl's circle, clear of the head's white line, and has a white line round it that ends a white line short of the edge. The book's blades are of several lengths and fill the leaf more closely. The round middle is printed as a circle about 25 pixels in radius: drawn as a black disc of radius 15 inside a white line. The book fills the space between the middle and the leaves' feet and parts it with single lines from the middle, to each leaf's notch and to each meeting of two leaves; here that space is black out to 40 from the middle, where the leaves meet, cut back a white line from the middle and from each lobe and parted by six white lines on those six directions. No stalk is drawn: the book draws none apart from those lines. Every white line is the package's hair weight, 1.6 on the page. Earlier drawings of this crest set the leaves the other way, tips at the middle, measured from a present-day picture; nothing of them is used here, and no Wikimedia Commons picture is used.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, first row, first column from the right: 三ッあふひ (measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「三ッあふひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-08.
+
+68 guides, 53 shapes, 147 steps.
 
 ## Hollyhock in a sword guard of vines · 蔓鍔に葵 (`tsuru-tsuba-ni-aoi`)
 
@@ -2401,15 +2417,15 @@ Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake mon
 
 ## Three notched oak leaves · 三つ葉柏 (`mitsuba-gashiwa`)
 
-One shallow-notched oak leaf is placed three times, with the upright leaf larger. Four paired veins keep the same physical width.
+Three wavy-edged oak leaves, the upright one the largest, stand apart on a short stalk that opens into three arms, one under each leaf. Each leaf has a midrib and five bowed veins on each side. The left leaf is mirrored for the right.
 
-浅い切れ込みの柏の葉を三枚置き、中央を大きくします。左右四本ずつの葉脈は同じ太さにそろえます。
+縁が波打つ柏の葉を三枚、中央を一番大きくして、間をあけて置きます。葉の下には短い茎があり、上が三つに分かれて、それぞれの葉を受けます。どの葉にも、真ん中の筋と、左右に五本ずつの曲がった葉脈があります。右の葉は左の葉を裏返した形です。
 
-Measured: The printed three-leaf fan has a larger upright blade, pointed tips, shallow edge notches, curved veins and a common foot. The two side leaves are exact mirrors. Every vein is 1.15 units wide at its final size.
+Measured: Read at the middle of the printed lines, at the frame's full size, about (405, 1379); 1 unit is 1.6 pixels. The upright leaf runs from -37.5 to 84 on the middle line and is 23 out at its broadest; the left leaf runs from about (-20, -48) to (-96, 6); the stalk is cut flat at -83, 9 either side of the middle. The print's two side leaves differ a little: the left one is drawn, with the right its exact mirror. Midribs are 2 units wide and side veins 1.6. The short marks near the side leaves' tips are read as the fifth pair of veins.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, fourth row, fourth column from the right: 三ッ葉かしは (左頁、四段目、右から四列目「三ッ葉かしは」); public domain (保護期間満了); read 2026-11-27.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, fourth row, fourth column from the right: 三ッ葉かしは (左頁、四段目、右から四列目「三ッ葉かしは」); public domain (保護期間満了); read 2026-12-29.
 
-86 guides, 4 shapes, 117 steps.
+143 guides, 1 shapes, 234 steps.
 
 ## Three oak leaves, one upright · 三枚柏 (`sanmai-gashiwa`)
 
@@ -6954,17 +6970,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## One folded banana leaf roundel · 一つ折れ芭蕉の丸 (`hitotsu-ore-basho-no-maru`)
 
-One leaf is coiled once round. Its midrib is a white band on a circle of radius 61 about (10, 5), and the stalk is a second white band on a wider arc that leaves it on the right and runs out at the lower right. The blade outside the midrib is folded into blocks: from the upper right round to the left the ribs spring from the midrib and lean back toward the stalk, on the left they lie almost level, at the lower left they are ruled parallel, and below a step in the outline they stand upright. The blade inside the midrib is six blocks of parallel ribs round an open centre. Every rib and seam is a white line 2 wide.
+One leaf is coiled once round. Its midrib is a white band on a circle of radius 61 about (10, 5), and the stalk is a second white band on a wider arc that leaves it on the right and narrows as it runs out at the lower right. The blade outside the midrib is folded into blocks: from the upper right round to the left the ribs spring from the midrib and lean back toward the stalk, on the left they lie almost level, at the lower left they are ruled parallel, and below a step in the outline they stand upright. The blade inside the midrib is six blocks of parallel ribs round an open centre. Every rib and seam is a white line 2 wide.
 
-一枚の葉を一回り巻きます。葉の中心の筋は、(10, 5) を中心とする半径61の円にのる白い帯です。葉柄はもう少し大きな円弧の白い帯で、右で筋から離れて右下へ出ます。筋の外側の葉身は折れていくつかの面に分かれます。右上から左までは葉脈が筋から出て葉柄の側へ傾き、左ではほぼ水平に、左下では平行に引き、輪郭の段の下ではまっすぐ立てます。筋の内側の葉身は、開いた中央のまわりに、平行な葉脈の面を六つ並べます。葉脈と折り目はすべて幅2の白い線です。
+一枚の葉を一回り巻きます。葉の中心の筋は、(10, 5) を中心とする半径61の円にのる白い帯です。葉柄はもう少し大きな円弧の白い帯で、右で筋から離れ、細くなりながら右下へ出ます。筋の外側の葉身は折れていくつかの面に分かれます。右上から左までは葉脈が筋から出て葉柄の側へ傾き、左ではほぼ水平に、左下では平行に引き、輪郭の段の下ではまっすぐ立てます。筋の内側の葉身は、開いた中央のまわりに、平行な葉脈の面を六つ並べます。葉脈と折り目はすべて幅2の白い線です。
 
 Note: A single banana leaf bent round into a roundel, with its stalk out at the lower right. The book's label, 一ッばせを丸, says one banana leaf roundel; the fold shows in the picture as the step in the outline at the foot and as the change of rib direction on the left. The print's ribs waver and are unevenly spaced; here each block's ribs are ruled at equal steps and their directions are set to the whole degree. The thin dark sliver between the stalk and the midrib at the upper right and the three specks in the open centre are left out. (一枚の芭蕉の葉を丸く曲げ、葉柄を右下へ出した紋です。紋帳の札は「一ッばせを丸」で、折れは下の輪郭の段と、左で葉脈の向きが変わるところに見えます。図の葉脈は揺れていて間隔もそろっていませんが、ここでは面ごとに等しい間隔で引き、向きは1度単位にそろえました。右上の葉柄と筋のあいだの細い黒いすき間と、中央の三つの小さな点は描いていません。)
 
-Measured: Frame 8, at the middle of the printed lines. The silhouette's centre is at (3221.3, 476.8) of the full-size frame and its radius is 164.1 pixels, drawn 96, so 1 unit is 1.709 pixels. The print is outline work and is read as a solid blade with its lines white, 2 wide. The midrib's ribbon is about 5 wide and lies within about 3 of a circle of radius 61 about (10, 5). On the right the print's ribbon bulges to 73.5 and runs out at the lower right through (70, -40) and (42, -87), drawn as a second arc of radius 109.4 about (-35, -9.3). Rib directions are read block by block from the print, counter-clockwise from the right: outside, 25° at the upper right turning to 130° beside the left fold, which runs at 132°, 165° to 188° down the left, 200° at the lower left, -93° to -118° below the step, 40° in the wedge behind the stalk and -32° to -70° beside it; inside, -75°, 3°, -10°, 58°, -20° and 8° round from the top. The print's ribs waver and are spaced unevenly, about 5 apart inside and 6 to 7 outside; here they are 5.3 and 6.2 apart. The open centre is the print's, read at 22 corners. The small notch in the outline where the left fold ends is drawn 5 deep, and the three ribs under that fold start on the fold itself, as printed. The print's thin dark sliver between the stalk and the midrib at the upper right and the three specks in the centre are left out. The top of the print's outline is hidden by the cell's border and is drawn on the circle.
+Measured: Frame 8, at the middle of the printed lines. The silhouette's centre is at (3221.3, 476.8) of the full-size frame and its radius is 164.1 pixels, drawn 96, so 1 unit is 1.709 pixels. The print is outline work and is read as a solid blade with its lines white, 2 wide. The midrib's ribbon is about 5 wide and lies within about 3 of a circle of radius 61 about (10, 5). On the right the print's ribbon bulges to 73.5 and runs out at the lower right through (70, -40) and (42, -87), drawn as a second arc of radius 109.4 about (-35, -9.3). Rib directions are read block by block from the print, counter-clockwise from the right: outside, 25° at the upper right turning to 130° beside the left fold, which runs at 132°, 165° to 188° down the left, 200° at the lower left, -93° to -118° below the step, 40° in the wedge behind the stalk and -32° to -66° beside it; inside, -75°, 3°, -10°, 58°, -20° and 8° round from the top. The print's ribs waver and are spaced unevenly, about 5 apart inside and 6 to 7 outside; here they are 5.3 and 6.2 apart. The open centre is the print's, read at 22 corners. The small notch in the outline where the left fold ends is drawn 5 deep, and the three ribs under that fold start on the fold itself, as printed. The print's thin dark sliver between the stalk and the midrib at the upper right and the three specks in the centre are left out. The top of the print's outline is hidden by the cell's border and is drawn on the circle.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, first row, second column from the right: 一ッばせを丸 (右頁、一段目、右から二列目「一ッばせを丸」); public domain (保護期間満了); read 2026-12-22.
 
-330 guides, 1 shapes, 491 steps.
+318 guides, 1 shapes, 479 steps.
 
 ## Three swirling plantain leaves · 三つ巴芭蕉 (`mitsu-domoe-basho`)
 
@@ -7718,6 +7734,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 86 guides, 9 shapes, 169 steps.
 
+## Double twisted peony · 八重捻じ牡丹 (`yae-neji-botan`)
+
+Five broad petals turn the same way round a plain disc, each lapping over the next. Their outer edges are soft scallops, and six curved white lines run along each petal. Behind them five back petals show in the gaps, each with five short white lines. One front petal and one back petal are drawn and turned by a fifth of a turn.
+
+丸い花芯のまわりに、幅の広い花びらを五枚、同じ向きに重ねて回します。花びらの縁はゆるやかに波打ち、一枚ごとに曲がった白い線が六本通ります。その後ろの五枚は花びらの間からのぞき、短い白い線が五本ずつ入ります。手前と奥の花びらを一枚ずつ描き、5分の1回転ずつ回して並べます。
+
+Note: The book labels this cell simply 牡丹, peony. The name here says how it differs from the package's other peonies: the petals turn, as in 捻じ牡丹, and a second layer shows behind them. (紋帳の図の名は、ただ「牡丹」です。ほかの牡丹の紋と区別できるように、花びらが「捻じ牡丹」のように回り、後ろにもう一重あることがわかる名前にしました。)
+
+Measured: Read at the middle of the printed lines, at the frame's full size, about (3471, 803); 1 unit is 1.65 pixels. The disc in the middle is 14.5 across the radius with a white line round it; the front petals reach about 85 and the back ones about 95. The print is drawn by hand and its petals differ in size and spacing: the upper front petal and the upper left back petal were read, and each is repeated five times. White lines between petals are 2 units wide, the lines on the petals 1.6. The short marks at the ends of the back petals run into their outlines, so the five clearest are drawn.
+
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 10, right page, first row, second column from the right: 牡丹 (右頁、一段目、右から二列目「牡丹」); public domain (保護期間満了); read 2026-12-29.
+
+385 guides, 1 shapes, 536 steps.
+
 ## Peony leaves in a round · 葉牡丹 (`ha-botan`)
 
 Three cut stems stand at equal thirds, each with its cut end toward the open middle. Two arms leave each stem and curl to rounded ends, and a three-pointed leaf with three white veins grows on either side. Going round clockwise, each stem lies over the one before it: one of its two arms passes over that stem's arm, and the other passes under the next stem's. Where two arms cross, their ends curl round and almost meet.
@@ -8235,6 +8265,18 @@ Measured: The two buds together span about 312 pixels. The two sides have matchi
 Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 41, left page, first row, first column from the right: 光林だきめうが (左頁、一段目、右から一列目「光林だきめうが」); public domain (保護期間満了); read 2026-12-26.
 
 147 guides, 16 shapes, 366 steps.
+
+## Eight-part split myoga in a circle · 丸に八つ割り茗荷 (`maru-ni-yatsu-wari-myoga`)
+
+Two myoga shoots face each other and fill the round inside a medium ring. At the foot each rolls into a curl, and the two curls touch at the middle line. A pointed lens stands above them. Three tiers of scales rise from there, two scales on each side of a tier, with a small upright point in the middle of each. The right half is drawn and mirrored.
+
+二つの茗荷を向かい合わせ、中輪の内側いっぱいに丸く収めます。根元はそれぞれ渦のように巻き、中央の線で触れ合います。その上に、両端のとがった細長い形を立てます。そこから上へ、うろこのような皮が三段重なり、一段ごとに左右に二枚ずつ、真ん中に小さな芽先が立ちます。右半分を描き、左はそれを裏返した形です。
+
+Measured: Read at the middle of the printed lines, at the frame's full size, about (2689, 1322); 1 unit is 1.28 pixels, and the shoots fill a circle of 100. The two curls have a radius of 16 and touch 76 below the centre. The lens runs from -73 to 5 on the middle line; the three arches above the foot cross it at 5, 44 and 75. The cell leans a little to the left: the right half was read and mirrored. Every white line is 2 units wide, the small points' sides 1.6. The ring and the white inside it are the package's own.
+
+Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891), [NDL 780551](https://dl.ndl.go.jp/pid/780551), frame 41, right page, second row, fourth column from the right: 丸に八ッわりめうが (右頁、二段目、右から四列目「丸に八ッわりめうが」); public domain (保護期間満了); read 2026-12-29.
+
+62 guides, 2 shapes, 123 steps.
 
 ## Myoga lozenge · 茗荷菱 (`myoga-bishi`)
 
@@ -20487,9 +20529,9 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Linked rings · 輪違い (`wachigai`)
 
-Two equal rings whose centres are a little over a third of the diameter apart; each passes over the other at one crossing and under it at the other.
+Two equal rings whose centres are a little over a third of the diameter apart; the right ring passes over at the upper crossing and under at the lower one, as in the book.
 
-同じ大きさの輪を二つ、中心を直径の3分の1強だけ離して重ね、二か所の交点で、一方は上、もう一方は下を通します。
+同じ大きさの輪を二つ、中心を直径の3分の1強だけ離して重ねます。紋帳の図と同じように、右の輪は、上の交点では手前を、下の交点では奥を通ります。
 
 Compared: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the two rings' outer left and right edges (261.8 px = 186 units, our width): the centres are 45.9 apart (ours 55.7), the outer radius 68.3 (65.3), the inner radius 47.1 (51.8) and the band 21.2 (13.4). Over the working line of 3 units or 10%: a redraw candidate.
 
@@ -20515,9 +20557,9 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Linked rings in a circle · 丸に輪違い (`maru-ni-wachigai`)
 
-The linked rings inside a ring about a tenth of the diameter thick, the two rings a narrow white line from it at the sides.
+The linked rings inside a ring about a tenth of the diameter thick, the two rings a narrow white line from it at the sides. The right ring passes over at the upper crossing and under at the lower one.
 
-直径の約10分の1の太さの輪の中に輪違いを収め、二つの輪の左右の端を、外の輪から細い白線一本分だけ離します。
+直径の約10分の1の太さの輪の中に輪違いを収め、二つの輪の左右の端を、外の輪から細い白線一本分だけ離します。右の輪は、上の交点では手前を、下の交点では奥を通ります。
 
 Measured: The ringed linked rings of the 1892 crest book (frame 15, 丸に輪ちがひ), read along the level line through the centre: the two rings stand side by side on it and reach a narrow white line from the ring at each side; of the room inside the ring, their centres are 0.36 either side of the middle, their outer edges 0.64 across the radius and their bands 0.13 wide. The book draws them in outline with a thin ring; the ring here is the package's measured one.
 

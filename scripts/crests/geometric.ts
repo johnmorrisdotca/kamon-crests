@@ -400,13 +400,13 @@ export const wachigai = defineCrest({
   ],
   aliases: ["interlocked rings", "two rings"],
   construction: {
-    en: "Two equal rings whose centres are a little over a third of the diameter apart; each passes over the other at one crossing and under it at the other.",
-    ja: "同じ大きさの輪を二つ、中心を直径の3分の1強だけ離して重ね、二か所の交点で、一方は上、もう一方は下を通します。",
+    en: "Two equal rings whose centres are a little over a third of the diameter apart; the right ring passes over at the upper crossing and under at the lower one, as in the book.",
+    ja: "同じ大きさの輪を二つ、中心を直径の3分の1強だけ離して重ねます。紋帳の図と同じように、右の輪は、上の交点では手前を、下の交点では奥を通ります。",
   },
   measured: "The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the two rings' outer left and right edges (261.8 px = 186 units, our width): the centres are 45.9 apart (ours 55.7), the outer radius 68.3 (65.3), the inner radius 47.1 (51.8) and the band 21.2 (13.4). Over the working line of 3 units or 10%: a redraw candidate.",
   source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "right page, second row, first column counted from the right: 丸に輪ちがひ (the two rings without the outer ring; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "右頁、二段目、右から一列目「丸に輪ちがひ」（外の輪を除いた二つの輪。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）" }, read: "2026-12-06", compared: true },
   build(c) {
-    wachigaiBuild(c, "linked-rings", R);
+    wachigaiBuild(c, "linked-rings", R, { half: 29, outer: 68, inner: 54, mirror: true });
   },
 });
 
@@ -447,13 +447,13 @@ export const maruNiWachigai = defineCrest({
   families: [],
   aliases: ["linked rings in ring", "two rings in a circle"],
   construction: {
-    en: "The linked rings inside a ring about a tenth of the diameter thick, the two rings a narrow white line from it at the sides.",
-    ja: "直径の約10分の1の太さの輪の中に輪違いを収め、二つの輪の左右の端を、外の輪から細い白線一本分だけ離します。",
+    en: "The linked rings inside a ring about a tenth of the diameter thick, the two rings a narrow white line from it at the sides. The right ring passes over at the upper crossing and under at the lower one.",
+    ja: "直径の約10分の1の太さの輪の中に輪違いを収め、二つの輪の左右の端を、外の輪から細い白線一本分だけ離します。右の輪は、上の交点では手前を、下の交点では奥を通ります。",
   },
   build(c) {
     const inner = c.ring("ring-medium");
     // The book's ringed crest sets the rings further apart than the crest with no ring: of the room inside the ring, their centres 0.36 either side of the middle and their outer edges 0.64 across the radius.
-    wachigaiBuild(c, "linked-rings", inner - RING_GAP, { half: 36, outer: 64, inner: 51 });
+    wachigaiBuild(c, "linked-rings", inner - RING_GAP, { half: 36, outer: 64, inner: 51, mirror: true });
   },
 });
 

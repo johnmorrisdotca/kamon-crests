@@ -22,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sakari-no-botan` name | Pfingstrose in voller Blüte | 盛りの牡丹 (さかりのぼたん) | Peony in full bloom |
 | `sendai-botan` name | Sendai-Pfingstrose | 仙台牡丹 (せんだいぼたん) | Sendai peony |
 | `ura-botan` name | Pfingstrose von hinten | 裏牡丹 (うらぼたん) | Back-view peony |
+| `yae-neji-botan` name | Gefüllte gedrehte Pfingstrose | 八重捻じ牡丹 (やえねじぼたん) | Double twisted peony |
 | `ha-botan` name | Pfingstrosenblätter im Rund | 葉牡丹 (はぼたん) | Peony leaves in a round |
 | `yo-botan` name | Yō-Pfingstrose | ようぼたん (ようぼたん) | Yō peony |
 | `mukai-botan` name | Einander zugewandte Pfingstrosen | 向かい牡丹 (むかいぼたん) | Facing peonies |

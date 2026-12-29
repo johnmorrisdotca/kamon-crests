@@ -22,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sakari-no-botan` name | 활짝 핀 모란 | 盛りの牡丹 (さかりのぼたん) | Peony in full bloom |
 | `sendai-botan` name | 센다이 모란 | 仙台牡丹 (せんだいぼたん) | Sendai peony |
 | `ura-botan` name | 뒷면에서 본 모란 | 裏牡丹 (うらぼたん) | Back-view peony |
+| `yae-neji-botan` name | 비틀린 겹모란 | 八重捻じ牡丹 (やえねじぼたん) | Double twisted peony |
 | `ha-botan` name | 둥글게 놓은 모란 잎 | 葉牡丹 (はぼたん) | Peony leaves in a round |
 | `yo-botan` name | 요 모란 | ようぼたん (ようぼたん) | Yō peony |
 | `mukai-botan` name | 마주 보는 모란 | 向かい牡丹 (むかいぼたん) | Facing peonies |

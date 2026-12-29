@@ -22,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sakari-no-botan` name | Pivoine en pleine floraison | 盛りの牡丹 (さかりのぼたん) | Peony in full bloom |
 | `sendai-botan` name | Pivoine de Sendai | 仙台牡丹 (せんだいぼたん) | Sendai peony |
 | `ura-botan` name | Pivoine vue de dos | 裏牡丹 (うらぼたん) | Back-view peony |
+| `yae-neji-botan` name | Pivoine torsadée double | 八重捻じ牡丹 (やえねじぼたん) | Double twisted peony |
 | `ha-botan` name | Feuilles de pivoine en rond | 葉牡丹 (はぼたん) | Peony leaves in a round |
 | `yo-botan` name | Pivoine yō | ようぼたん (ようぼたん) | Yō peony |
 | `mukai-botan` name | Pivoines face à face | 向かい牡丹 (むかいぼたん) | Facing peonies |

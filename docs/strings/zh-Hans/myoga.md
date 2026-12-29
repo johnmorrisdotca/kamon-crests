@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `daki-myoga-kuzushi` name | 变体相抱蘘荷 | 抱き茗荷崩し (だきみょうがくずし) | Stylized embracing myoga |
 | `hanadaki-myoga` name | 两枚带花的蘘荷 | 花抱き茗荷 (はなだきみょうが) | Two flowering ginger shoots |
 | `korin-daki-myoga` name | 光琳式相抱蘘荷 | 光琳抱き茗荷 (こうりんだきみょうが) | Korin embracing myoga |
+| `maru-ni-yatsu-wari-myoga` name | 圆框内八分蘘荷 | 丸に八つ割り茗荷 (まるにやつわりみょうが) | Eight-part split myoga in a circle |
 | `myoga-bishi` name | 蘘荷菱形 | 茗荷菱 (みょうがびし) | Myoga lozenge |
 | `maru-ni-daki-myoga` name | 圆框内相抱的蘘荷 | 丸に抱き茗荷 (まるにだきみょうが) | Embracing myoga in a circle |
 | `chigai-myoga` name | 交叉的蘘荷 | 違い茗荷 (ちがいみょうが) | Crossed myoga |

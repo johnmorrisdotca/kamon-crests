@@ -30,10 +30,10 @@ export const mitsubaGashiwa = defineCrest({
   families: [],
   aliases: ["三ッ葉かしは"],
   construction: {
-    en: "One shallow-notched oak leaf is placed three times, with the upright leaf larger. Four paired veins keep the same physical width.",
-    ja: "浅い切れ込みの柏の葉を三枚置き、中央を大きくします。左右四本ずつの葉脈は同じ太さにそろえます。",
+    en: "Three wavy-edged oak leaves, the upright one the largest, stand apart on a short stalk that opens into three arms, one under each leaf. Each leaf has a midrib and five bowed veins on each side. The left leaf is mirrored for the right.",
+    ja: "縁が波打つ柏の葉を三枚、中央を一番大きくして、間をあけて置きます。葉の下には短い茎があり、上が三つに分かれて、それぞれの葉を受けます。どの葉にも、真ん中の筋と、左右に五本ずつの曲がった葉脈があります。右の葉は左の葉を裏返した形です。",
   },
-  measured: "The printed three-leaf fan has a larger upright blade, pointed tips, shallow edge notches, curved veins and a common foot. The two side leaves are exact mirrors. Every vein is 1.15 units wide at its final size.",
-  source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, fourth row, fourth column from the right: 三ッ葉かしは", ja: "左頁、四段目、右から四列目「三ッ葉かしは」" }, read: "2026-11-27", measured: true },
+  measured: "Read at the middle of the printed lines, at the frame's full size, about (405, 1379); 1 unit is 1.6 pixels. The upright leaf runs from -37.5 to 84 on the middle line and is 23 out at its broadest; the left leaf runs from about (-20, -48) to (-96, 6); the stalk is cut flat at -83, 9 either side of the middle. The print's two side leaves differ a little: the left one is drawn, with the right its exact mirror. Midribs are 2 units wide and side veins 1.6. The short marks near the side leaves' tips are read as the fifth pair of veins.",
+  source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, fourth row, fourth column from the right: 三ッ葉かしは", ja: "左頁、四段目、右から四列目「三ッ葉かしは」" }, read: "2026-12-29", measured: true },
   build: mitsubaGashiwaBuild,
 });

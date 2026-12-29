@@ -27,6 +27,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `korin-daki-myoga` name | 光琳抱き茗荷 (こうりんだきみょうが) | Korin embracing myoga |
 | `korin-daki-myoga` construction | 茗荷のつぼみを二つ、根元で寄せます。それぞれの先には小さな丸い山があり、幅広く白く抜いた葉が重なります。外側の長い葉は下で内側へ巻きます。 | Two myoga buds meet at the foot. Each has a small lobed tip, overlapping scales with broad openings and a long outer scale that curls inward at the bottom. |
 | `korin-daki-myoga` source, place | 左頁、一段目、右から一列目「光林だきめうが」 | left page, first row, first column from the right: 光林だきめうが |
+| `maru-ni-yatsu-wari-myoga` name | 丸に八つ割り茗荷 (まるにやつわりみょうが) | Eight-part split myoga in a circle |
+| `maru-ni-yatsu-wari-myoga` search alias | 丸に八ッわりめうが | Eight-part split myoga in a circle |
+| `maru-ni-yatsu-wari-myoga` construction | 二つの茗荷を向かい合わせ、中輪の内側いっぱいに丸く収めます。根元はそれぞれ渦のように巻き、中央の線で触れ合います。その上に、両端のとがった細長い形を立てます。そこから上へ、うろこのような皮が三段重なり、一段ごとに左右に二枚ずつ、真ん中に小さな芽先が立ちます。右半分を描き、左はそれを裏返した形です。 | Two myoga shoots face each other and fill the round inside a medium ring. At the foot each rolls into a curl, and the two curls touch at the middle line. A pointed lens stands above them. Three tiers of scales rise from there, two scales on each side of a tier, with a small upright point in the middle of each. The right half is drawn and mirrored. |
+| `maru-ni-yatsu-wari-myoga` source, place | 右頁、二段目、右から四列目「丸に八ッわりめうが」 | right page, second row, fourth column from the right: 丸に八ッわりめうが |
 | `myoga-bishi` name | 茗荷菱 (みょうがびし) | Myoga lozenge |
 | `myoga-bishi` construction | 曲がった茗荷二本が菱の左右の先へ広がります。細い葉と白い葉脈は上の角に集まります。 | Two curved sprays spread out to the tips of a lozenge. Their narrow leaves and white veins gather toward the top point. |
 | `myoga-bishi` note | 左右の葉をそろえ、下の二つの足を残します。菱の軸を整え、葉の重なりは紋帳に従います。 | Reflect the leaves and keep the paired feet below. Straighten the lozenge axis while preserving the tiers of bracts. |
