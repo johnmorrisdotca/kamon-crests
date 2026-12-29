@@ -9,8 +9,9 @@
 .bld-name { margin: 0; display: grid; gap: 2px; font-size: 1.15rem; line-height: 1.25; overflow-wrap: anywhere; }
 .bld-name small { color: var(--muted); font-size: .8rem; font-weight: 600; }
 .bld-controls { grid-area: controls; display: grid; gap: 10px; min-width: 0; align-content: start; }
-/* The tabs: the five choices in order, each with what is chosen under its name. */
-.bld-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; padding: 4px; }
+/* The tabs: the six choices in order, each with what is chosen under its name. */
+.bld-tabs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; padding: 4px; }
+@media (max-width: 900px) { .bld-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .bld-tabs button { min-height: 52px; min-width: 0; display: grid; gap: 1px; align-content: center; padding: 4px 2px; text-align: center; }
 .bld-tabs button span { font-size: .72rem; font-weight: 700; letter-spacing: .04em; }
 .bld-tabs button small { color: var(--ink); font-size: .78rem; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -22,6 +23,7 @@
 /* The motifs of one kind: a grid of small crests that scrolls inside its own box, not the page. */
 .bld-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 6px; grid-auto-rows: max-content; align-content: start; max-height: 14rem; overflow-y: auto; padding: 2px; }
 .bld-motif-chip { display: grid; justify-items: center; gap: 2px; padding: 4px 2px; min-height: 44px; }
+.bld-motif-chip .pic svg { width: 44px; height: 44px; }
 .bld-motif-chip .name { font-size: .68rem; line-height: 1.2; text-align: center; overflow-wrap: anywhere; }
 .bld-about, .bld-how { margin: 0; color: var(--muted); font-size: .85rem; line-height: 1.45; }
 .bld-about:empty { display: none; }
@@ -34,3 +36,9 @@
 .bld-stage .player .fam-button { min-width: 44px; }
 .bld-stage .player input { flex: 1 1 4rem; min-width: 4rem; }
 .bld-caption { min-height: 1.3em; margin: 0; font-size: .85rem; font-weight: 600; line-height: 1.3; font-variant-numeric: tabular-nums; }
+
+.bld-chips > .choices { width: 100%; }
+.bld-embed code { white-space: pre-wrap; overflow-wrap: anywhere; }
+.bld-embedded header, .bld-embedded footer, .bld-embedded .bld-embed, .bld-embedded .blurb { display: none; }
+.bld-embedded main { padding: 0; }
+.bld-embedded .fam-panel { margin: 0; }

@@ -144,15 +144,13 @@ test("names every swatch and field in the page's language", async ({ page }) => 
   }
 });
 
-test("colours the crest on the Build page from under its Options fold, never drawing it again, and keeps the colours for the next crest, closed fold or not", async ({ page }) => {
+test("colours the crest on the Build page without drawing it again, and keeps the colours for the next crest", async ({ page }) => {
   await page.goto("/build/?frame=ring-medium&motif=plum&count=1&arr=single");
   await expect(page.locator('main[data-ready="true"]')).toBeAttached();
   const pic = page.getByTestId("bld-pic");
   const drawn = async () => Number(await pic.getAttribute("data-drawn"));
   const before = await drawn();
-  // The colours are under the page's Options fold, closed to begin with.
-  await expect(page.getByTestId("bld-colours")).toBeHidden();
-  await page.getByTestId("bld-options").click();
+  await expect(page.getByTestId("bld-colours")).toBeVisible();
   await page.getByTestId("bld-ink-1d3a6b").click();
   expect(await colour(pic, "color")).toBe("rgb(29, 58, 107)");
   await page.getByTestId("bld-paper-f3efe4").click();
@@ -168,12 +166,9 @@ test("colours the crest on the Build page from under its Options fold, never dra
   const file = await saved(page, "bld-download");
   expect(file).toContain("rgb(29, 58, 107)");
   expect(file).toContain('<rect width="200" height="200" fill="#102030"/>');
-  // Closing the fold keeps the colours.
-  await page.getByTestId("bld-options").click();
-  await expect(page.getByTestId("bld-colours")).toBeHidden();
+  await expect(page.getByTestId("bld-colours")).toBeVisible();
   expect(await colour(pic, "color")).toBe("rgb(29, 58, 107)");
   expect(await saved(page, "bld-download")).toContain('<rect width="200" height="200" fill="#102030"/>');
-  await page.getByTestId("bld-options").click();
   await page.getByTestId("bld-colours-reset").click();
   expect(await saved(page, "bld-download")).not.toMatch(/<rect width="200" height="200"/);
   await expect(page.getByTestId("bld-colours-reset")).toBeDisabled();
@@ -191,9 +186,7 @@ test("keeps the colour rows clear of the controls and inside the screen, on the 
   await inside("options-panel");
   await page.goto("/build/");
   await expect(page.locator('main[data-ready="true"]')).toBeAttached();
-  await page.getByTestId("bld-options").click();
   await inside("bld-colours");
-  await inside("bld-options-panel");
   expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
 });
 
