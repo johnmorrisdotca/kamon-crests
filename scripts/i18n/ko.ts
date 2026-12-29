@@ -119,6 +119,7 @@ export default {
     "hoo-no-maru": "원 안의 봉황",
     "kiri-ni-hoo": "오동나무와 봉황",
     "mitsuba-aoi": "세 잎 접시꽃",
+    "shiri-awase-mitsuba-aoi": "꼭지를 맞댄 세 잎 접시꽃",
     "mitsu-tsuru-aoi": "덩굴 접시꽃 셋",
     "mitsu-tsuru-aoi-maru": "덩굴 접시꽃 셋의 원형",
     "mitsu-wari-aoi": "삼등분한 접시꽃",

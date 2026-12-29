@@ -119,6 +119,7 @@ export default {
     "hoo-no-maru": "Phénix en rond",
     "kiri-ni-hoo": "Phénix et paulownia",
     "mitsuba-aoi": "Trois feuilles de rose trémière",
+    "shiri-awase-mitsuba-aoi": "Trois feuilles de rose trémière, tiges au centre",
     "mitsu-tsuru-aoi": "Trois roses trémières à vrilles",
     "mitsu-tsuru-aoi-maru": "Trois roses trémières à vrilles en rond",
     "mitsu-wari-aoi": "Rose trémière divisée en trois",

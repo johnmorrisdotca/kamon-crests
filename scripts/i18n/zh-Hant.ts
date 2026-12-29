@@ -119,6 +119,7 @@ export default {
     "hoo-no-maru": "圓形的鳳凰",
     "kiri-ni-hoo": "桐與鳳凰",
     "mitsuba-aoi": "三片葵葉",
+    "shiri-awase-mitsuba-aoi": "蒂相對的三片葵葉",
     "mitsu-tsuru-aoi": "三片帶蔓的葵葉",
     "mitsu-tsuru-aoi-maru": "三片帶蔓葵葉圍成的圓",
     "mitsu-wari-aoi": "三等分的葵葉",

@@ -119,6 +119,7 @@ export default {
     "hoo-no-maru": "Fénix en un círculo",
     "kiri-ni-hoo": "Fénix y paulownia",
     "mitsuba-aoi": "Tres hojas de malvarrosa",
+    "shiri-awase-mitsuba-aoi": "Tres hojas de malvarrosa, tallos al centro",
     "mitsu-tsuru-aoi": "Tres malvarrosas con tallo",
     "mitsu-tsuru-aoi-maru": "Círculo de tres malvarrosas con tallo",
     "mitsu-wari-aoi": "Malvarrosa dividida en tres partes",

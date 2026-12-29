@@ -119,6 +119,7 @@ export default {
     "hoo-no-maru": "Phönix im Kreis",
     "kiri-ni-hoo": "Phönix und Paulownia",
     "mitsuba-aoi": "Drei Stockrosenblätter",
+    "shiri-awase-mitsuba-aoi": "Drei Stockrosenblätter, Stiele zur Mitte",
     "mitsu-tsuru-aoi": "Drei rankende Stockrosen",
     "mitsu-tsuru-aoi-maru": "Drei rankende Stockrosen im Kreis",
     "mitsu-wari-aoi": "Dreifach geteilte Stockrose",

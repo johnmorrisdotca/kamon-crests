@@ -6,6 +6,15 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **尻合わせ三つ葉葵 (`shiri-awase-mitsuba-aoi`).** Three hollyhock leaves with their stems together and their tips outward, measured from frame 37 of the 1892 crest book. The familiar 三つ葉葵, with its tips at the centre, stays as it is. 葉の付け根を中心に集め、葉先を外に向けた三枚の葵の葉です。1892年の紋帳の37コマの図から寸法を取りました。葉先を中心に集めた、よく知られた「三つ葉葵」はそのままです。
+
+### Fixed
+
+- **輪違い (`wachigai`) and 丸に輪違い (`maru-ni-wachigai`).** The right ring now passes over at the upper crossing and under at the lower one, as frame 15 of the 1892 crest book draws it; it was the other way round. 1892年の紋帳の15コマの図のとおり、右の輪が上の交差で手前を、下の交差で奥を通るように直しました。これまでは逆でした。
+- **一つ折れ芭蕉の丸 (`hitotsu-ore-basho-no-maru`).** The foot now follows the round edge instead of a flat cut, the stalk narrows to its end, and loose chips between the ribs are gone. 下の端を平らに切らず、丸い輪郭にそわせました。葉柄は先へ行くほど細くし、葉脈のあいだに残っていた小さなかけらをなくしました。
+
 ## [1.32.0] - 2026-12-28
 
 ### Added
