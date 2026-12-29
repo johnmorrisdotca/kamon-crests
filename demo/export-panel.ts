@@ -1,6 +1,6 @@
 import type { Say } from "../scripts/demo-words.js";
 import { byId } from "./dom.js";
-import { type CrestExportOptions, exportCrestPng, exportCrestSvg } from "../src/export.js";
+import { type CrestExportOptions, crestWorksheet, exportCrestPng, exportCrestSvg } from "../src/export.js";
 
 export const saveFile = (name: string, blob: Blob) => {
   const href = URL.createObjectURL(blob);
@@ -84,6 +84,13 @@ export function mountExportPanel({ prefix, say, selection, onChange }: ExportPan
       const format = button.dataset.export;
       void run(async () => {
         const { id, options } = selection();
+        if (format === "pdf") {
+          const paper = byId<HTMLSelectElement>("worksheet-paper").value === "letter" ? "letter" : "a4";
+          const result = await crestWorksheet(id, { paper, lang: options.language });
+          if (result === null) throw new Error();
+          saveFile(result.filename, new Blob([result.data], { type: "application/pdf" }));
+          return;
+        }
         const artwork = { ...settings(), ...options };
         if (format === "png") {
           const result = await exportCrestPng(id, Number(input("png-size").value), artwork);

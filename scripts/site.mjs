@@ -132,6 +132,13 @@ const exportPanel = (prefix, print = "") => `<section class="export-panel" id="$
         <button type="button" class="fam-button" id="${prefix}download-svg" data-testid="${prefix}download-svg" data-export="svg" data-say="download_svg"></button>
         <button type="button" class="fam-button" id="${prefix}download-png" data-testid="${prefix}download-png" data-export="png" data-say="download_png"></button>
       </div>
+      ${prefix === "" ? `<div class="fam-actions">
+        <select class="fam-field" id="worksheet-paper" data-say-label="worksheet_paper">
+          <option value="a4">A4</option>
+          <option value="letter" data-say="worksheet_letter"></option>
+        </select>
+        <button type="button" class="fam-button" id="download-pdf" data-testid="download-pdf" data-export="pdf" data-say="download_pdf"></button>
+      </div>` : ""}
       <p class="export-status fam-fine" id="${prefix}export-status" role="status"></p>
       ${prefix === "" ? "" : `<div class="export-all">
         <button type="button" class="fam-button" id="shortlist-download-all" data-say="shortlist_download"></button>

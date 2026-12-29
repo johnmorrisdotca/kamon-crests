@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **Drawing worksheets.** Download a PDF from any crest card or make a booklet with `crestBooklet`. Choose English or Japanese and A4 or US Letter. Print at 100% to set your compass from the marks. 各家紋のカードから描き方のPDFを保存できます。`crestBooklet` で冊子にもできます。英語と日本語、A4と米国レターから選べます。100%で印刷し、目盛りにコンパスを合わせてください。
+
 ## [1.32.0] - 2026-12-28
 
 ### Added
