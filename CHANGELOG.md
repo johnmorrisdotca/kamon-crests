@@ -6,12 +6,13 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
-## [1.33.0] - 2026-12-28
+## [1.33.0] - 2026-12-29
 
 ### Added
 
 - **Drawing worksheets.** Download a PDF from any crest card or make a booklet with `crestBooklet`. Choose English or Japanese and A4 or US Letter. Print at 100% to set your compass from the marks. 各家紋のカードから描き方のPDFを保存できます。`crestBooklet` で冊子にもできます。英語と日本語、A4とUSレターから選べます。100%で印刷し、目盛りにコンパスを合わせてください。
 - **Build your own crest.** Choose more frames and arrangements, turn the motif, or draw it in outline or peeping out. Use a matching catalogue drawing, save the SVG or embed the builder on your page. 家紋づくりで選べる枠や並べ方が増えました。図柄を回したり、陰や中陰、覗きにしたりできます。家紋一覧の図を使って描くことも、SVGで保存することも、自分のページに家紋づくりを埋め込むこともできます。
+- The [parts inventory](./docs/parts-inventory.md) names 208 basic parts across 726 crests in English and Japanese. The [contact sheet](./docs/parts-inventory.png) shows an example of each part. [部品一覧](./docs/parts-inventory.md)に家紋726点の基本部品208種類の名前を英語と日本語で載せました。[見本一覧](./docs/parts-inventory.png)で各部品の形を見られます。
 
 ## [1.32.0] - 2026-12-28
 
