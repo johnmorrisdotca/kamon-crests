@@ -239,12 +239,17 @@ export const boxOf = (piece: Piece): [number, number, number, number] => {
 export const boxesMeet = (a: number[], b: number[], gap = 1e-3): boolean =>
   a[0] <= b[1] + gap && b[0] <= a[1] + gap && a[2] <= b[3] + gap && b[2] <= a[3] + gap;
 
-/** For each box, the numbers of the boxes that share a square of a grid with it. */
+/** For each box, the numbers of the boxes that share a square of a grid with it. A box over hundreds of squares is near every other. */
 const neighbours = (boxes: number[][]): ((i: number) => Set<number>) => {
   const size = 4;
   const squares = new Map<string, number[]>();
-  const keys = boxes.map(([left, right, bottom, top]) => {
+  const wide = new Set<number>();
+  const keys = boxes.map(([left, right, bottom, top], i) => {
     const own: string[] = [];
+    if (((right - left) / size + 1) * ((top - bottom) / size + 1) > 400) {
+      wide.add(i);
+      return own;
+    }
     for (let x = Math.floor((left - 1e-3) / size); x <= Math.floor((right + 1e-3) / size); x += 1) {
       for (let y = Math.floor((bottom - 1e-3) / size); y <= Math.floor((top + 1e-3) / size); y += 1) own.push(`${x},${y}`);
     }
@@ -259,7 +264,9 @@ const neighbours = (boxes: number[][]): ((i: number) => Set<number>) => {
     }
   });
 
-  return (i) => new Set(keys[i].flatMap((key) => squares.get(key) ?? []));
+  const all = boxes.map((_, i) => i);
+
+  return (i) => new Set(wide.has(i) ? all : [...keys[i].flatMap((key) => squares.get(key) ?? []), ...wide]);
 };
 
 /** Whether a point is inside a closed outline (a ray is cast to the right and its crossings counted). */
