@@ -1,8 +1,10 @@
 // The documents: the guides in both languages, the family's community files, the notice, and nothing in the repository
 // that names a tool. A guide has a Japanese twin with the same front matter shape; every relative link points at a file.
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { describe, expect, it } from "vitest";
+import { manifest } from "./manifest";
 
 const guides = readdirSync("docs/guides").filter((file) => file.endsWith(".md"));
 const front = (text) => Object.fromEntries((/^---\n([\s\S]*?)\n---\n/.exec(text)?.[1] ?? "").split("\n").map((line) => [line.slice(0, line.indexOf(":")), line.slice(line.indexOf(":") + 1).trim()]));
@@ -36,6 +38,34 @@ describe("the guides", () => {
         expect(existsSync(resolve(dirname(place), link[1])), `${place} links to ${link[1]}`).toBe(true);
       }
     }
+  });
+});
+
+describe("the parts inventory", () => {
+  it("names each of the 208 parts in both languages in contact sheet order", () => {
+    const inventory = readFileSync("docs/parts-inventory.md", "utf8");
+    const rows = inventory.split("\n").filter((line) => /^\| \d+ \|/.test(line));
+    expect(rows).toHaveLength(208);
+    const parts = [];
+    for (const [index, row] of rows.entries()) {
+      const fields = row.split("|");
+      expect(fields[1].trim()).toBe(String(index + 1));
+      const [id, en, ja] = fields[2].trim().split(" · ");
+      expect(id).toMatch(/^`[a-z0-9-]+`$/);
+      expect(en, id).toMatch(/[a-z]/i);
+      expect(ja, id).toMatch(/[぀-ヿ㐀-鿿]/);
+      parts.push(id);
+      expect(fields[6]).toMatch(/`[a-z0-9-]+` · /);
+      for (const [, crest] of [fields[6], fields[7], fields[9]].join(" ").matchAll(/`([^`]+)`/g)) {
+        expect(manifest(crest), crest).not.toBeNull();
+      }
+    }
+    expect(new Set(parts).size).toBe(rows.length);
+    const order = createHash("sha256").update(parts.join("\n")).digest("hex");
+    expect(order, "Part IDs in contact sheet order").toBe("e36ddd99c8ce5c5d55f561145b312264897e3e928adb758aeb5833421a8236d2");
+    expect(inventory).toContain("](./parts-inventory.png)");
+    const sheet = readFileSync("docs/parts-inventory.png");
+    expect(createHash("sha256").update(sheet).digest("hex")).toBe("876fb7be10ee806d32aaf083e73edad9fc323c38a099728816a2ae0058b15f49");
   });
 });
 

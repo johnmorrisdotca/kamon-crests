@@ -222,6 +222,53 @@ const crossings = (p: Piece, q: Piece): V[] => {
   return points.filter((x) => paramOn(p, x) !== null && paramOn(q, x) !== null);
 };
 
+/** The upright box round a piece: left, right, bottom, top. An arc's holds the extremes its sweep passes. */
+export const boxOf = (piece: Piece): [number, number, number, number] => {
+  const points = [pieceStart(piece), pieceEnd(piece)];
+  if (piece.t === "A") {
+    const last = Math.max(piece.a0, piece.a1);
+    for (let i = Math.ceil(Math.min(piece.a0, piece.a1) / (Math.PI / 2)); (i * Math.PI) / 2 < last; i += 1) points.push(onCircle(piece.c, piece.r, (i * Math.PI) / 2));
+  }
+  const xs = points.map(([x]) => x);
+  const ys = points.map(([, y]) => y);
+
+  return [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+};
+
+/** Whether two boxes meet, or come within `gap` of it. */
+export const boxesMeet = (a: number[], b: number[], gap = 1e-3): boolean =>
+  a[0] <= b[1] + gap && b[0] <= a[1] + gap && a[2] <= b[3] + gap && b[2] <= a[3] + gap;
+
+/** For each box, the numbers of the boxes that share a square of a grid with it. A box over hundreds of squares is near every other. */
+const neighbours = (boxes: number[][]): ((i: number) => Set<number>) => {
+  const size = 4;
+  const squares = new Map<string, number[]>();
+  const wide = new Set<number>();
+  const keys = boxes.map(([left, right, bottom, top], i) => {
+    const own: string[] = [];
+    if (((right - left) / size + 1) * ((top - bottom) / size + 1) > 400) {
+      wide.add(i);
+      return own;
+    }
+    for (let x = Math.floor((left - 1e-3) / size); x <= Math.floor((right + 1e-3) / size); x += 1) {
+      for (let y = Math.floor((bottom - 1e-3) / size); y <= Math.floor((top + 1e-3) / size); y += 1) own.push(`${x},${y}`);
+    }
+
+    return own;
+  });
+  keys.forEach((own, i) => {
+    for (const key of own) {
+      const square = squares.get(key);
+      if (square === undefined) squares.set(key, [i]);
+      else square.push(i);
+    }
+  });
+
+  const all = boxes.map((_, i) => i);
+
+  return (i) => new Set(wide.has(i) ? all : [...keys[i].flatMap((key) => squares.get(key) ?? []), ...wide]);
+};
+
 /** Whether a point is inside a closed outline (a ray is cast to the right and its crossings counted). */
 export const inside = (region: Region, point: V): boolean => {
   let n = 0;
@@ -326,16 +373,19 @@ const joined = (loop: Region): Region => {
 
 /**
  * The closed outlines of the ink, where `inked` says whether a point is ink, made only of pieces of the circles and lines given:
- * each is cut where it crosses another, and the cuts that part ink from paper are kept and joined.
+ * each is cut where it crosses another, and the cuts that part ink from paper are kept and joined. With `open`, an outline left open
+ * where edges only just touch goes on from the nearest piece, by a straight line, instead of stopping the drawing.
  */
-export const carveWhere = (outlines: Piece[], inked: (point: V) => boolean): Region[] => {
+export const carveWhere = (outlines: Piece[], inked: (point: V) => boolean, open = false): Region[] => {
   const kept: Piece[] = [];
+  const boxes = outlines.map(boxOf);
+  const near = neighbours(boxes);
   outlines.forEach((p, i) => {
     const cuts = [0, 1];
-    outlines.forEach((q, j) => {
-      if (j === i) return;
-      for (const x of crossings(p, q)) cuts.push(paramOn(p, x) ?? 0);
-    });
+    for (const j of near(i)) {
+      if (j === i || !boxesMeet(boxes[i], boxes[j])) continue;
+      for (const x of crossings(p, outlines[j])) cuts.push(paramOn(p, x) ?? 0);
+    }
     cuts.sort((a, b) => a - b);
     for (let k = 0; k + 1 < cuts.length; k += 1) {
       if (cuts[k + 1] - cuts[k] < 1e-9) continue;
@@ -359,6 +409,14 @@ export const carveWhere = (outlines: Piece[], inked: (point: V) => boolean): Reg
   }
   const loops: Region[] = [];
   const used = unique.map(() => false);
+  // The starts by thousandths of a unit, so that the next piece is looked for only beside the end of the last.
+  const starts = new Map<string, number[]>();
+  unique.forEach((s, i) => {
+    const [x, y] = pieceStart(s);
+    const cell = `${Math.floor(x * 1e3)},${Math.floor(y * 1e3)}`;
+    starts.set(cell, [...(starts.get(cell) ?? []), i]);
+  });
+  const beside = ([x, y]: V): number[] => [-1, 0, 1].flatMap((dx) => [-1, 0, 1].flatMap((dy) => starts.get(`${Math.floor(x * 1e3) + dx},${Math.floor(y * 1e3) + dy}`) ?? []));
   for (let i = 0; i < unique.length; i += 1) {
     if (used[i]) continue;
     const loop = [unique[i]];
@@ -368,13 +426,25 @@ export const carveWhere = (outlines: Piece[], inked: (point: V) => boolean): Reg
     while (vdist(end, start) > 1e-4) {
       let best = -1;
       let bestDistance = 1e-4;
-      for (let j = 0; j < unique.length; j += 1) {
+      for (const j of beside(end)) {
         if (used[j]) continue;
         const d = vdist(pieceStart(unique[j]), end);
         if (d < bestDistance) {
           bestDistance = d;
           best = j;
         }
+      }
+      if (best < 0 && open) {
+        bestDistance = vdist(start, end);
+        unique.forEach((next, j) => {
+          const d = used[j] ? Infinity : vdist(pieceStart(next), end);
+          if (d < bestDistance) {
+            bestDistance = d;
+            best = j;
+          }
+        });
+        loop.push(seg(end, best < 0 ? start : pieceStart(unique[best])));
+        if (best < 0) break;
       }
       if (best < 0) throw new Error(`compass: an outline does not close near ${end.map((v) => v.toFixed(3)).join(", ")}`);
       used[best] = true;

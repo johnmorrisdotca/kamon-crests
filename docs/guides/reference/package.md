@@ -8,7 +8,7 @@
 | `@johnmorrisdotca/kamon-crests/crests/<id>` | One crest's SVG, as the default export.<br>家紋一つ分の SVG をデフォルトでエクスポートします。 |
 | `@johnmorrisdotca/kamon-crests/steps/<id>` | One crest's construction: guides, shapes and steps; and `description`, its line of text about how it is set out, in English and Japanese.<br>家紋一つ分の作図データです。補助線・図形・手順と、作図を英語と日本語で一行にまとめた `description` が入っています。 |
 | `@johnmorrisdotca/kamon-crests/load` | `crest`, `crestDataUri`, `crestSteps`, `crestConstruction` and `animatedCrest`: a crest by its id, fetched when wanted.<br>`crest`、`crestDataUri`、`crestSteps`、`crestConstruction`、`animatedCrest` で、必要な家紋だけを ID で読み込みます。 |
-| `@johnmorrisdotca/kamon-crests/export` | `exportCrestSvg` and `exportCrestPng` prepare artwork with a versioned filename.<br>`exportCrestSvg` と `exportCrestPng` で図を書き出します。ファイル名にはバージョンが入ります。 |
+| `@johnmorrisdotca/kamon-crests/export` | Export artwork with `exportCrestSvg` and `exportCrestPng`, or make a PDF with `crestWorksheet` and `crestBooklet`.<br>`exportCrestSvg` と `exportCrestPng` で図を、`crestWorksheet` と `crestBooklet` でPDFを書き出します。 |
 | `@johnmorrisdotca/kamon-crests/manifest` | Every crest's record: names, readings, parts, houses, present-day users, size, catalogue number, revision and family; the families and chapters, `variantsOf`, `RENAMED_IDS` (old ids that still work), and `WARRIOR_HOUSES` (bilingual house descriptions and sources for confirmed crest links), with functions to look them up: `warriorHouse` and `houseCrests` take a house id, which a record's `families` entry carries as `house`, and `crestHouses` takes a crest id.<br>全家紋のレコード（名前、読み、部品、家、現在の使用者、サイズ、通し番号、改訂番号、系統）、系統と分類、`variantsOf`、`RENAMED_IDS`（今も使える以前の ID）が入っています。武家の一覧 `WARRIOR_HOUSES` には、各家の紹介（英語と日本語）と、確認できた家紋の出典があります。調べるための関数もあります。`warriorHouse` と `houseCrests` には武家の ID を、`crestHouses` には家紋の ID を渡します。武家の ID は、家紋のレコードの `families` に `house` として入っています。 |
 | `@johnmorrisdotca/kamon-crests/i18n/<lang>` | Names and descriptions in one language: `fr`, `de`, `es`, `ko`, `zh-Hans` or `zh-Hant`.<br>一つの言語の名前と説明です。`fr`、`de`、`es`、`ko`、`zh-Hans`、`zh-Hant` があります。 |
 | `@johnmorrisdotca/kamon-crests/parts` | The vocabulary: frames, motifs, arrangements, turns, and counts. `term` finds a part by its id, and `termName(id, lang)` gives its name in one of the eight languages.<br>枠・図柄・配置・回転・数の用語集です。`term` で部品を ID から探し、`termName(id, lang)` で八つの言語のいずれかの名前を取得できます。 |
@@ -38,6 +38,23 @@ In the demo, open a crest and select **Add to shortlist**. The **Shortlist** tab
 
 デモで家紋を開き、**比較リストに追加**を選びます。**比較リスト**では家紋を最大12件見比べられ、選んだ家紋と図の改訂番号をURLで共有できます。指定の改訂を表示できない場合は、実際に表示している改訂番号がカードに出ます。プレビューを選ぶと、SVGのコピーや、SVGまたはPNGでの保存ができます。すべてのSVGを、家紋名・改訂番号・出典を記したJSONと一緒にまとめて保存することもできます。
 
+## Drawing worksheets / 家紋の描き方
+
+```ts
+import { crestWorksheet, crestBooklet } from "@johnmorrisdotca/kamon-crests/export";
+
+const sheet = await crestWorksheet("katabami", { paper: "letter", lang: "ja" });
+const book = await crestBooklet({ paper: "a4", lang: "en" }, ["katabami", "janome"]);
+```
+
+Both return PDF bytes in `data` and a suggested `filename`. The default is English on A4. Leave out the list to make a booklet of the whole catalogue in book order. An unknown ID gives `null` for a single sheet and an error for a booklet. On a crest card, choose the paper under **Use** and select **Download PDF worksheet**.
+
+どちらも `data` にPDFのデータ、`filename` にファイル名が入ります。既定は英語のA4です。IDの一覧を省くと、すべての家紋を紋帳の順にまとめた冊子になります。存在しないIDを指定すると、`crestWorksheet` は `null` を返し、`crestBooklet` はエラーになります。家紋のカードでは「使い方」で用紙を選び、「描き方のPDFを保存」を押します。
+
+Print at 100% on the chosen paper. Check that the line at the foot of the page measures 100 mm between its ticks. Set the compass between the ticks of the numbered width and put the point on a dot with that number. Positions in the steps give the distance right and down from the cross, in millimetres. The two drawings with only outlines have tracing steps.
+
+選んだ用紙に実際のサイズ（100%）で印刷します。ページの下にある線を定規で測り、両端の目盛りの間が100ミリになることを確かめます。番号のついた線の両端にコンパスを合わせ、同じ番号の点に針を置きます。手順にある位置は、十字から右と下への距離をミリで示します。輪郭だけの二つの家紋は、輪郭をなぞる手順を載せています。
+
 ## API / API リファレンス
 
 Every export has a summary, its parameters and what it returns, and an example, and a test holds that to the build. The full reference, made from the source, is at [the API reference](https://johnmorrisdotca.github.io/kamon-crests/api.html). The main calls:
@@ -52,6 +69,8 @@ Every export has a summary, its parameters and what it returns, and an example, 
 | `animatedCrest(id, options?)` | `/load` | Its animated SVG.<br>アニメーション付きの SVG を返します。 |
 | `exportCrestSvg(id, options?)` | `/export` | Bilingual SVG artwork and its filename.<br>日英両方の情報を収録した SVG とファイル名を返します。 |
 | `exportCrestPng(id, pixels, options?)` | `/export` | A browser-rendered PNG and its filename.<br>ブラウザーで書き出す PNG とファイル名を返します。 |
+| `crestWorksheet(id, options?)` | `/export` | A printable PDF for one crest.<br>家紋一つ分の印刷用PDFを返します。 |
+| `crestBooklet(options?, ids?)` | `/export` | A combined PDF of the worksheets.<br>描き方を一冊にまとめたPDFを返します。 |
 | `findCrests(query)` | `/search` | Crests by name, description or parts, ranked by relevance. Filters also cover houses, users and construction counts.<br>名前・説明・部品で家紋を探し、関連度順に返します。家・使用者・作図に使う要素の数でも絞り込めます。 |
 | `findBookCells(cells, text)` | `/search` | Entries in a supplied book index, ranked by printed label, modern name, reading or family.<br>渡された紋帳の索引から、紋帳の表記・現代の名前・読み・系統で探し、関連度順に返します。 |
 | `searchKamon(text, limit?)` | `/search` | Ranked groups with total counts, top items and link targets across the catalogue and the site.<br>家紋一覧とサイト全体を検索し、結果のグループを順位順に返します。各グループに件数、上位の項目、リンク先が入ります。 |

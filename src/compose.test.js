@@ -5,10 +5,12 @@
 import { describe, expect, it } from "vitest";
 
 import { RING_GAP as BUILDER_GAP, RING_WEIGHT as BUILDER_WEIGHT } from "../scripts/construct/builder.ts";
+import { inside, pieceStart } from "../scripts/construct/compass.ts";
 import { Path } from "../scripts/construct/geo.ts";
+import { behind, edgesOf, halfOf } from "../scripts/construct/playground.ts";
 import { offGuides, unstruck } from "../scripts/test-helpers";
 import { WORDS } from "../scripts/demo-words.ts";
-import { ARRANGEMENT_COUNTS, COUNTS, FRAME_IDS, RING_GAP, RING_WEIGHT, canBuild, compose, layOut, nameOf, parsePath, placePath, placings, reachOf, ringOf, roomOf, sameDrawing, sameParts, unitFor, unitsOf, writePath } from "../demo/compose.ts";
+import { ARRANGEMENT_COUNTS, COUNTS, FRAME_IDS, RING_GAP, RING_WEIGHT, bareUnit, canBuild, clusterOf, compose, layOut, nameOf, parsePath, placePath, placings, reachOf, ringOf, roomOf, sameDrawing, sameParts, unitFor, unitsOf, writePath } from "../demo/compose.ts";
 import { STEP_LOADERS } from "./data/loaders.data";
 import { MANIFEST } from "./manifest";
 import { MOTIFS, TURNS, countName } from "./parts";
@@ -68,12 +70,55 @@ describe("path data", () => {
   });
 });
 
+describe("cutting one copy by another", () => {
+  const grid = Array.from({ length: 48 * 48 }, (_, i) => [(i % 48) * 4 - 93.7183, Math.floor(i / 48) * 4 - 93.3142]);
+  // A point right on an edge may fall to either side: it is wrong only where the points beside it are too.
+  const wrongAt = (wrong) => grid.filter(([x, y]) => [-0.05, 0, 0.05].every((d) => wrong([x + d, y + 0.6 * d]) && wrong([x - 0.6 * d, y + d])));
+  const inkOf = (shapes) => {
+    const outlines = shapes.map((shape) => edgesOf(parsePath(shape.d)));
+    return (p) => outlines.some((edges) => inside(edges, p));
+  };
+  const shapesOf = async (motif) => fullBuilt(bareUnit(units.get(motif), unitConstructions.get(units.get(motif).id), TOOLS, motif)).shapes.filter((shape) => shape.kind === "fill");
+
+  it("reads an arc along the way it is drawn, short or long, to either side", () => {
+    for (const [large, sweep, x, y] of [[0, 0, 107.071, 92.929], [0, 1, 102.929, 97.071], [1, 0, 117.071, 82.929], [1, 1, 92.929, 107.071]]) {
+      const [arc] = edgesOf(parsePath(`M110 100A10 10 0 ${large} ${sweep} 100 90`));
+      expect(Math.abs(arc.a1 - arc.a0) * arc.r).toBeCloseTo((large ? 15 : 5) * Math.PI, 6);
+      const middle = (arc.a0 + arc.a1) / 2;
+      expect(Math.hypot(arc.c[0] + arc.r * Math.cos(middle) + 100 - x, 100 - arc.c[1] - arc.r * Math.sin(middle) - y)).toBeLessThan(0.001);
+    }
+  });
+
+  it("keeps exactly the upper half of a motif, also where its edges only just touch the cut", async () => {
+    for (const motif of ["butterfly", "tomoe", "fire-bell", "war-fan", "dharma-wheel"]) {
+      const shapes = await shapesOf(motif);
+      const whole = inkOf(shapes);
+      const half = inkOf(halfOf(shapes, "top", parsePath));
+      expect(wrongAt((p) => half(p) !== (p[1] > 0 && whole(p))), motif).toEqual([]);
+    }
+  });
+
+  it("cuts the front copy and a narrow gap out of the back one, and nothing else", async () => {
+    for (const motif of ["crane", "spatterdock", "ginger-whirl"]) {
+      const shapes = await shapesOf(motif);
+      const turned = shapes.map((shape) => ({ ...shape, d: placePath(shape.d, { k: 1, spin: 90 }) }));
+      const front = inkOf(shapes);
+      const back = inkOf(turned);
+      const cut = inkOf(behind(turned, shapes, parsePath));
+      const corners = shapes.flatMap((shape) => edgesOf(parsePath(shape.d)).map(pieceStart));
+      const around = (p) => corners.some((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < 1.4) || [0.5, 0.9, 1.3, 1.6].some((r) => Array.from({ length: 24 }, (_, i) => (i * Math.PI) / 12).some((a) => front([p[0] + r * Math.cos(a), p[1] + r * Math.sin(a)])));
+      expect(wrongAt((p) => cut(p) && (front(p) || !back(p))), motif).toEqual([]);
+      expect(wrongAt((p) => back(p) && !cut(p) && !front(p) && !around(p)), motif).toEqual([]);
+    }
+  }, 30000);
+});
+
 describe("the frames", () => {
   it("are the weights and the white gap the builder's rings are made with", () => {
     expect(RING_WEIGHT["ring-thin"]).toBe(BUILDER_WEIGHT["ring-thin"]);
     expect(RING_WEIGHT["ring-medium"]).toBe(BUILDER_WEIGHT["ring-medium"]);
     expect(RING_GAP).toBe(BUILDER_GAP);
-    expect(FRAME_IDS).toEqual(["none", "ring-thin", "ring-medium"]);
+    expect(FRAME_IDS).toEqual(["none", "ring-thread", "ring-thin", "ring-medium", "ring-thick", "lozenge", "hexagon", "iori", "mokko"]);
   });
 
   it("are drawn as the catalogue draws them: the same shape, the same two circles, for each ring", async () => {
@@ -95,10 +140,10 @@ describe("the frames", () => {
 
 describe("what can be built", () => {
   it("is the counts each arrangement can really be set out at, and no others", () => {
-    expect(Object.keys(ARRANGEMENT_COUNTS)).toEqual(["single", "radial", "ring", "rows", "facing"]);
+    expect(Object.keys(ARRANGEMENT_COUNTS)).toEqual(["single", "radial", "ring", "rows", "facing", "triangle", "head-in", "tail-in", "crossed", "opposed", "apart", "chasing", "split", "stacked"]);
     for (const [arrangement, counts] of Object.entries(ARRANGEMENT_COUNTS)) for (const n of COUNTS) expect(canBuild(arrangement, n)).toBe(counts.includes(n));
     expect(() => compose({ unit: unitConstructions.get("janome"), arrangement: "facing", count: 3 }, TOOLS)).toThrow(RangeError);
-    expect(() => compose({ unit: unitConstructions.get("janome"), frame: "hexagon" }, TOOLS)).toThrow(RangeError);
+    expect(() => compose({ unit: unitConstructions.get("janome"), frame: "unknown" }, TOOLS)).toThrow(RangeError);
   });
 
   it("sets copies out in circles that touch one another and the room, and a row across its diameter", () => {
@@ -199,7 +244,7 @@ describe("composing", () => {
   ];
 
   // A vectorised book contour has curves no circle struck, so it is composed as drawn and has no struck guides to check.
-  const struckUnits = [...units].filter(([, one]) => !unitConstructions.get(one.id).shapes.some(({ d }) => /c/i.test(d)));
+  const struckUnits = [...units].filter(([, one]) => one.frame === "none" && one.motifs.length === 1 && !unitConstructions.get(one.id).shapes.some(({ d }) => /c/i.test(d)));
 
   it.each(struckUnits)("draws %s in the page with struck guides in six arrangements", (motif, one) => {
     const unit = unitConstructions.get(one.id);
@@ -258,8 +303,9 @@ describe("composing", () => {
 
   it("keeps white lines before the fills across them for every motif, frame and arrangement", () => {
     for (const [motif, one] of units) {
+      const unit = bareUnit(one, unitConstructions.get(one.id), TOOLS, motif);
       for (const combo of COMBOS) {
-        const made = compose({ unit: unitConstructions.get(one.id), ...combo }, TOOLS);
+        const made = compose({ unit, ...combo }, TOOLS);
         expect([...lateWhiteLines(made.shapes, made.steps)], `${motif} ${JSON.stringify(combo)}`).toEqual([]);
       }
     }
@@ -317,19 +363,34 @@ describe("composing", () => {
 });
 
 describe("the motifs", () => {
-  it("each stand for a crest of one motif with no frame, the plain one of one when there is one", () => {
+  it("prefer an unframed drawing of one motif and include the parts of other crests", () => {
     for (const [motif, one] of units) {
-      expect(one.frame).toBe("none");
-      expect(one.motifs).toHaveLength(1);
-      expect(one.motifs[0].motif).toBe(motif);
+      expect(one.motifs.some((part) => part.motif === motif)).toBe(true);
       expect(one.redrawing).not.toBe(true);
+      const unit = bareUnit(one, unitConstructions.get(one.id), TOOLS, motif);
+      expect(unit.shapes.length, motif).toBeGreaterThan(0);
+      expect(unit.shapes.some((s) => s.part === "frame"), motif).toBe(false);
+      if (one.motifs.length > 1) expect(unit.shapes.every((s) => s.part === motif), motif).toBe(true);
     }
     expect(unitFor(MANIFEST, "tomoe").id).toBe("hidari-hitotsu-tomoe");
     expect(unitFor(MANIFEST, "plum").id).toBe("ume-bachi");
     expect(unitFor(MANIFEST, "karahana").id).toBe("karahana");
     expect(unitFor(MANIFEST, "wisteria").id).toBe("sagari-fuji");
-    const available = MANIFEST.filter((entry) => entry.frame === "none" && entry.motifs.length === 1 && entry.redrawing !== true);
-    expect(new Set(units.keys())).toEqual(new Set(available.map((entry) => entry.motifs[0].motif)));
+    const available = MANIFEST.filter((entry) => (entry.frame === "none" || entry.frame in RING_WEIGHT) && entry.redrawing !== true);
+    expect(new Set(units.keys())).toEqual(new Set(available.flatMap((entry) => entry.motifs.map((part) => part.motif))));
+  });
+
+  it("takes the mountain path out of its ring and the swallow out of the waves", () => {
+    const mountain = units.get("mountain-path");
+    expect(mountain.id).toBe("maru-ni-yamamichi");
+    const bare = bareUnit(mountain, unitConstructions.get(mountain.id), TOOLS);
+    expect(reachOf(bare.shapes)).toBeCloseTo(96, 1);
+    expect(bare.guides.some((g) => g.part === "frame")).toBe(false);
+    const swallow = units.get("swallow");
+    expect(swallow.id).toBe("nami-ni-tsubame");
+    const birds = bareUnit(swallow, unitConstructions.get(swallow.id), TOOLS, "swallow");
+    expect(birds.shapes.every((s) => s.part === "swallow")).toBe(true);
+    expect(nameIn(specOf(swallow.id, { motif: "swallow" }), "ja")).toBe("燕");
   });
 });
 
@@ -343,6 +404,11 @@ describe("what the catalogue says of it", () => {
     expect(found("hidari-hitotsu-tomoe", { frame: "ring-medium", arrangement: "radial", count: 3, mirror: true })).toEqual(["maru-ni-migi-mitsu-tomoe"]);
     expect(found("hidari-hitotsu-tomoe", { arrangement: "ring", count: 3 })).toEqual(["mitsumori-hitotsu-tomoe"]);
     expect(found("hidari-hitotsu-tomoe", { arrangement: "ring", count: 7 })).toEqual(["tomoe-shichiyo"]);
+  });
+
+  it("recognises the source drawing and a circle turned in place", () => {
+    expect(found("kage-no-masu", { form: "solid" })).toEqual(["kage-no-masu"]);
+    expect(found("janome", { angle: 90 })).toEqual(["janome"]);
   });
 
   it("finds nothing where the parts are not a crest's: a count that is not the motif's, an upright cluster of a turned motif, a mirror the catalogue does not name", () => {
@@ -361,6 +427,12 @@ describe("what the catalogue says of it", () => {
 });
 
 describe("the names", () => {
+  it("names only the chosen frame when the source has a ring", () => {
+    const spec = specOf("futowa-ni-hitotsu-koma");
+    expect(nameIn(spec, "en")).toBe("One shogi piece");
+    expect(nameIn({ ...spec, frame: "ring-medium" }, "en")).toBe("One shogi piece in a medium ring");
+  });
+
   it("uses the rabbit motif name in combinations while keeping the published crest name", () => {
     const three = specOf("usagi", { arrangement: "ring", count: 3 });
     const five = specOf("usagi", { arrangement: "radial", count: 5 });
@@ -417,5 +489,118 @@ describe("the names", () => {
     expect(nameIn(specOf("hidari-manji", { frame: "ring-medium" }), "ja")).toBe("丸に左万字");
     expect(nameIn(specOf("karigane", { mirror: true }), "ja")).toBe("雁金（左右反転）");
     expect(nameIn(specOf("karigane", { mirror: true }), "en")).toBe("Wild goose (mirrored)");
+  });
+});
+
+describe("the additional choices", () => {
+  const unit = unitConstructions.get("janome");
+
+  it("uses the package's weights and leaves space inside every frame", () => {
+    expect(RING_WEIGHT).toEqual(BUILDER_WEIGHT);
+    for (const frame of FRAME_IDS.slice(1)) {
+      const made = compose({ unit, frame }, TOOLS);
+      const border = made.shapes.filter((s) => s.part === "frame");
+      expect(border.length, frame).toBeGreaterThan(0);
+      expect(reachOf(border), frame).toBeLessThan(99);
+      expect(made.guides.some((g) => g.part === "frame"), frame).toBe(true);
+      expect(made.steps.some((s) => s.op === "draw" && s.part === "frame"), frame).toBe(true);
+      if (frame === "hexagon") expect(made.guides.find((g) => g.marks)?.marks).toHaveLength(6);
+    }
+  });
+
+  it("turns the motif before moving it, leaving the frame fixed", () => {
+    expect(parsePath(placePath("M100 20", { k: 0.5, spin: 90, dx: -30 }))[0].p).toEqual([110, 100]);
+    const options = { unit: unitConstructions.get("kikyo"), frame: "ring-thin" };
+    const plain = compose(options, TOOLS);
+    const turned = compose({ ...options, angle: 90 }, TOOLS);
+    expect(turned.shapes[0]).toEqual(plain.shapes[0]);
+    expect(turned.shapes[1].d).not.toBe(plain.shapes[1].d);
+    expect(sameParts(MANIFEST, specOf("kikyo", { frame: "ring-medium", angle: 90 }))).toEqual([]);
+  });
+
+  it("points the first copy in, out or along the circle, then turns it round the centre", () => {
+    const arrow = { guides: [], shapes: [{ part: "arrow", kind: "fill", group: 1, d: "M100 4l10 96h-20z" }], steps: [] };
+    for (const [arrangement, tip] of [["head-in", [100, 100]], ["tail-in", [100, 4]], ["chasing", [148, 52]]]) {
+      const made = compose({ unit: arrow, arrangement, count: 2 }, TOOLS);
+      expect(parsePath(made.shapes[0].d)[0].p).toEqual(tip);
+      expect(made.shapes[1].turn).toBe(180);
+    }
+    const pair = compose({ unit: arrow, arrangement: "opposed", count: 2 }, TOOLS);
+    expect(pair.shapes.map((s) => parsePath(s.d)[0].p)).toEqual([[100, 100], [100, 100]]);
+    expect(placings("apart", 3, 96, 96, false)[0].k).toBeLessThan(placings("ring", 3, 96, 96, false)[0].k);
+  });
+
+  it("splits the motif with a gap and keeps only the upper half for a peeping crest", () => {
+    const split = compose({ unit, arrangement: "split", count: 2, angle: 90 }, TOOLS);
+    const coordinates = (made, axis) => made.shapes.flatMap((s) => parsePath(s.d).filter((p) => p.c !== "Z").map((p) => p.p[axis]));
+    const x = coordinates(split, 0);
+    expect(x.some((v) => v < 94)).toBe(true);
+    expect(x.some((v) => v > 106)).toBe(true);
+    expect(x.every((v) => v <= 94 || v >= 106)).toBe(true);
+    const peek = compose({ unit, form: "peek" }, TOOLS);
+    expect(Math.max(...coordinates(peek, 1))).toBeCloseTo(100);
+    expect(staticSvg(peek)).toContain("<path");
+  });
+
+  it("leaves the ring solid with both weights of outline", () => {
+    for (const [form, width] of [["kage", 1.6], ["chukage", 4.8]]) {
+      const made = compose({ unit, frame: "ring-medium", form }, TOOLS);
+      expect(made.shapes[0].kind).toBe("fill");
+      expect(made.shapes[1].width).toBe(width);
+      expect(staticSvg(made)).toContain(`stroke-width="${width}"`);
+      expect(animatedSvg(made)).toContain("@keyframes");
+    }
+  });
+
+  it("cuts the back copy where two motifs overlap", () => {
+    const bar = { guides: [], shapes: [{ part: "bar", kind: "fill", group: 1, d: "M90 20h20v160h-20z" }], steps: [] };
+    for (const arrangement of ["crossed", "stacked"]) {
+      const made = compose({ unit: bar, arrangement, count: 2 }, TOOLS);
+      expect(made.shapes).toHaveLength(2);
+      expect(made.shapes[0].rule).toBe("evenodd");
+      const [back, front] = made.shapes.map((shape) => edgesOf(parsePath(shape.d)));
+      expect(inside(front, [0, 0])).toBe(true);
+      expect(inside(back, [0, 0])).toBe(false);
+      // Walk along the back bar from the centre, across the front edge and its paper gap.
+      const crossed = arrangement === "crossed";
+      const scale = 96 / Math.hypot(10, 80);
+      const edge = crossed ? 10 * scale : 80 * 0.7 * scale - 0.3 * 96;
+      const point = (distance) => crossed ? [distance * Math.SQRT1_2, -distance * Math.SQRT1_2] : [0, distance];
+      expect(inside(front, point(edge + 0.5))).toBe(false);
+      expect(inside(back, point(edge + 0.5))).toBe(false);
+      expect(inside(back, point(edge + 2))).toBe(true);
+      expect(made.steps.filter((s) => s.op === "draw")).toHaveLength(2);
+    }
+  });
+
+  it("uses the book's three blossoms and names the cluster in both languages", async () => {
+    const spec = specOf("ume-bachi", { arrangement: "triangle", count: 3, frame: "ring-medium", cluster: clusterOf(MANIFEST, "plum") });
+    expect(clusterOf(MANIFEST, "plum").id).toBe("mitsumori-ume");
+    expect(clusterOf(MANIFEST, "karahana").id).toBe("mitsumori-karahana");
+    expect(nameIn(spec, "ja")).toBe("丸に三つ盛り梅");
+    expect(nameIn(spec, "en")).toBe("Three plum blossoms stacked in a ring");
+    const cluster = await construction("mitsumori-ume");
+    const plain = { ...spec, frame: "none" };
+    const made = compose({ ...plain, unit: unitConstructions.get("ume-bachi"), cluster }, TOOLS);
+    expect(sameDrawing(made.shapes, cluster.shapes)).toBe(true);
+    expect(sameParts(MANIFEST, plain).map((one) => one.id)).toEqual(["mitsumori-ume"]);
+  });
+
+  it("counts the leaves in each gathered copy and the divisions in a split", () => {
+    for (const arrangement of ["head-in", "tail-in"]) {
+      const spec = specOf("mitsu-icho", { arrangement, count: 3 });
+      expect(sameParts(MANIFEST, spec)).toEqual([]);
+      const leaves = specOf("omodaka", { arrangement, count: 3 });
+      expect(sameParts(MANIFEST, leaves).map((one) => one.id)).toContain("mitsu-yose-omodaka");
+    }
+    const split = { arrangement: "split", count: 2 };
+    expect(sameParts(MANIFEST, specOf("mitsu-icho", split))).toEqual([]);
+    expect(sameParts(MANIFEST, specOf("kiri-bishi", split)).map((one) => one.id)).toContain("wari-giri");
+  });
+
+  it("distinguishes arc directions and curve controls with the same endpoints", () => {
+    const shape = (d) => [{ part: "flower", kind: "fill", group: 1, d }];
+    expect(sameDrawing(shape("M50 100a50 50 0 0 1 100 0"), shape("M50 100a50 50 0 0 0 100 0"))).toBe(false);
+    expect(sameDrawing(shape("M50 100c10 5 20 5 30 0"), shape("M50 100c10 6 20 5 30 0"))).toBe(false);
   });
 });

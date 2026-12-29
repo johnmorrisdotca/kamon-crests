@@ -10,7 +10,7 @@ const curve = (from: V, to: V, radius: number, centreSide: V) => shortArc(circle
 const centre: V = [0, 0];
 const fifths = [0, 72, 144, 216, 288];
 
-const lobedFrame = (c: Builder): void => {
+export const lobedFrame = (c: Builder): void => {
   const left: V = [-42, 75];
   const right: V = [42, 75];
   const rightRoot: V = [39, 65];

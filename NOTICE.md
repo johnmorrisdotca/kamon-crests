@@ -1368,6 +1368,8 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 変わり蔓柏 (`kawari-tsuru-gashiwa`) was measured from [frame 19](https://dl.ndl.go.jp/pid/780551/1/19), right page, first row, fifth column from the right (□てつるかしは). Read 2026-12-28. / 2026年12月28日に19コマ右頁、一段目、右から五列目「□てつるかしは」を確認しました。
 - 変わり花梶 (`kawari-hana-kaji`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), left page, second row, fourth column from the right (花かち). Read 2026-12-28. / 2026年12月28日に20コマ左頁、二段目、右から四列目「花かち」を確認しました。
 - 変わり橘 (`kawari-tachibana`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, first row, fifth column from the right (立花). Read 2026-12-28. / 2026年12月28日に24コマ左頁、一段目、右から五列目「立花」を確認しました。
+- 八重捻じ牡丹 (`yae-neji-botan`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), right page, first row, second column from the right (牡丹). Read 2026-12-29. / 2026年12月29日に10コマ右頁、一段目、右から二列目「牡丹」を確認しました。
+- 丸に八つ割り茗荷 (`maru-ni-yatsu-wari-myoga`) was measured from [frame 41](https://dl.ndl.go.jp/pid/780551/1/41), right page, second row, fourth column from the right (丸に八ッわりめうが). Read 2026-12-29. / 2026年12月29日に41コマ右頁、二段目、右から四列目「丸に八ッわりめうが」を確認しました。
 
 ## Names, readings and houses
 
@@ -1784,6 +1786,8 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 細輪に花蕨 (`hosowa-ni-hana-warabi`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (right page, second row, second column from the right, 細ワ花ワらび), read on 2026-12-22. 1892年の紋帳15コマ（右頁、二段目、右から二列目「細ワ花ワらび」）を2026年12月22日に読み、寸法を測りました。
 
 一つ折れ芭蕉の丸 (`hitotsu-ore-basho-no-maru`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, first row, second column from the right, 一ッばせを丸), read on 2026-12-22. 1892年の紋帳8コマ（右頁、一段目、右から二列目「一ッばせを丸」）を2026年12月22日に読み、寸法を測りました。
+
+尻合わせ三つ葉葵 (`shiri-awase-mitsuba-aoi`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (right page, first row, first column from the right, 三ッあふひ), read on 2026-12-08. 1892年の紋帳37コマ（右頁、一段目、右から一列目「三ッあふひ」）を2026年12月8日に読み、寸法を測りました。
 抱き竹の丸 (`daki-take-no-maru`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, second row, second column from the right, だき竹の丸), read on 2026-12-22. 1892年の紋帳37コマ（左頁、二段目、右から二列目「だき竹の丸」）を2026年12月22日に読み、寸法を測りました。
 
 丸に切竹笹 (`maru-ni-kiri-take-zasa`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, first row, second column from the right, 丸に切竹笹), read on 2026-12-22. 1892年の紋帳37コマ（左頁、一段目、右から二列目「丸に切竹笹」）を2026年12月22日に読み、寸法を測りました。

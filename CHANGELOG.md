@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.34.0] - 2026-12-29
+
 ### Added
 
 - **尻合わせ三つ葉葵 (`shiri-awase-mitsuba-aoi`).** Three hollyhock leaves with their stems together and their tips outward, measured from frame 37 of the 1892 crest book. The familiar 三つ葉葵, with its tips at the centre, stays as it is. 葉の付け根を中心に集め、葉先を外に向けた三枚の葵の葉です。1892年の紋帳の37コマの図から寸法を取りました。葉先を中心に集めた、よく知られた「三つ葉葵」はそのままです。
@@ -17,6 +19,14 @@ All notable changes to this project are written here. The format follows
 - **輪違い (`wachigai`) and 丸に輪違い (`maru-ni-wachigai`).** The right ring now passes over at the upper crossing and under at the lower one, as frame 15 of the 1892 crest book draws it; it was the other way round. 1892年の紋帳の15コマの図のとおり、右の輪が、上の交点では手前を、下の交点では奥を通るように直しました。これまでは逆でした。
 - **三つ葉柏 (`mitsuba-gashiwa`).** Redrawn from its cell, frame 16 of the 1892 crest book: three separate leaves with wavy edges on a stalk with three arms. 1892年の紋帳の16コマの図から描き直し、縁が波打つ三枚の葉を離して、三つに分かれた茎の上に置きました。
 - **一つ折れ芭蕉の丸 (`hitotsu-ore-basho-no-maru`).** The foot now follows the round edge instead of a flat cut, the stalk narrows to its end, and loose chips between the ribs are gone. 下の端を平らに切らず、丸い輪郭にそわせました。葉柄は先へ行くほど細くし、葉脈のあいだに残っていた小さなかけらをなくしました。
+
+## [1.33.0] - 2026-12-29
+
+### Added
+
+- **Drawing worksheets.** Download a PDF from any crest card or make a booklet with `crestBooklet`. Choose English or Japanese and A4 or US Letter. Print at 100% to set your compass from the marks. 各家紋のカードから描き方のPDFを保存できます。`crestBooklet` で冊子にもできます。英語と日本語、A4とUSレターから選べます。100%で印刷し、目盛りにコンパスを合わせてください。
+- **Build your own crest.** Choose more frames and arrangements, turn the motif, or draw it in outline or peeping out. Use a matching catalogue drawing, save the SVG or embed the builder on your page. 家紋づくりで選べる枠や並べ方が増えました。図柄を回したり、陰や中陰、覗きにしたりできます。家紋一覧の図を使って描くことも、SVGで保存することも、自分のページに家紋づくりを埋め込むこともできます。
+- The [parts inventory](./docs/parts-inventory.md) names 208 basic parts across 726 crests in English and Japanese. The [contact sheet](./docs/parts-inventory.png) shows an example of each part. [部品一覧](./docs/parts-inventory.md)に家紋726点の基本部品208種類の名前を英語と日本語で載せました。[見本一覧](./docs/parts-inventory.png)で各部品の形を見られます。
 
 ## [1.32.0] - 2026-12-28
 
@@ -3042,7 +3052,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.32.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.33.0...HEAD
+[1.33.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.32.0...v1.33.0
 [1.32.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.31.1...v1.32.0
 [1.31.1]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.31.0...v1.31.1
 [1.31.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.30.0...v1.31.0
