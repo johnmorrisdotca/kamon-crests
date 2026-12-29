@@ -90,7 +90,9 @@ const catalogue = `<section class="fam-panels" id="catalogue-panel" aria-labelle
           </div>
           <p class="fam-empty" id="empty" data-testid="empty" hidden></p>
           </div></div>
+          <div class="place" id="place" data-testid="place" hidden></div>
           <div id="grid" data-testid="grid"></div>
+          <button type="button" class="fam-button grid-more" id="grid-more" data-testid="grid-more" hidden></button>
           <section class="search-book" id="search-book" aria-labelledby="search-book-title" hidden>
             <h3 id="search-book-title" data-say="search_book_title"></h3>
             <ul id="search-book-results"></ul>

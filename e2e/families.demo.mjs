@@ -2,15 +2,15 @@
 // groups the frame variants and nothing else; the card's row of variants; a family's name finds the family first; the Coverage page's order.
 import { expect, test } from "@playwright/test";
 
-import { closeButton, settleCard, showTab } from "./card-ready.mjs";
+import { closeButton, listedIds, settleCard, showAll, showTab } from "./card-ready.mjs";
 
-import { MANIFEST } from "../dist/manifest.js";
+import { CHAPTERS, MANIFEST, MOTIF_FAMILIES } from "../dist/manifest.js";
 
 const ids = (page) => page.getByTestId("grid").locator("li button").evaluateAll((tiles) => tiles.map((tile) => tile.dataset.id));
 
-test("shows every crest on its own tile, in the books' order: the plain crest before its crest in a circle", async ({ page }) => {
+test("keeps every crest in the books' order: the plain crest before its crest in a circle", async ({ page }) => {
   await page.goto("/");
-  const shown = await ids(page);
+  const shown = await listedIds(page);
   expect(shown).toEqual(MANIFEST.map((record) => record.id));
   const at = (id) => shown.indexOf(id);
   // The id sort put 丸に… first: the bug the order fixes.
@@ -19,24 +19,117 @@ test("shows every crest on its own tile, in the books' order: the plain crest be
   // A family's other forms stand before its ringed twin: the plain crest leads, and the two need not be neighbours.
   await expect(page.getByTestId("count")).toHaveText(`${shown.length} of ${shown.length} crests`);
   // Each tile carries its catalogue number.
+  await page.goto("/?q=aoi");
   await expect(page.getByTestId("tile-mitsuba-aoi")).toContainText("No. 1");
+  await page.goto("/?fam=fuji");
   await expect(page.getByTestId("tile-sagari-fuji")).toContainText(`No. ${MANIFEST.find((record) => record.id === "sagari-fuji").no}`);
 });
 
-test("puts each family under a light header: its name in both languages, its reading and how many crests; nothing folds", async ({ page }) => {
-  await page.goto("/");
+test("opens on the types, then a type's families, then a family's crests, each with its address, and Back returns", async ({ page }) => {
+  await page.goto("/?lang=en");
+  const grid = page.getByTestId("grid");
+  const size = (family) => MANIFEST.filter((record) => record.family === family).length;
+  const crests = (n) => (n === 1 ? "1 crest" : `${n} crests`);
+  await expect(page.getByTestId("place")).toBeHidden();
+  await expect(grid.locator(".type-card")).toHaveCount(CHAPTERS.length);
+  for (const { id } of CHAPTERS) {
+    const families = MOTIF_FAMILIES.filter((family) => family.chapter === id);
+    await expect(page.getByTestId(`type-${id}`)).toContainText(`${families.length} families · ${families.reduce((sum, family) => sum + size(family.id), 0)} crests`);
+  }
+  // Far fewer crests are drawn than the catalogue has.
+  expect(await grid.locator("kamon-crest").count()).toBeLessThan(80);
+
+  await page.getByTestId("type-animals").click();
+  await expect(page).toHaveURL(/type=animals/);
+  const animals = MOTIF_FAMILIES.filter((family) => family.chapter === "animals");
+  await expect(grid.locator(".family-card strong")).toHaveText(animals.map((family) => family.en));
+  await expect(grid.locator(".family-size")).toHaveText(animals.map((family) => crests(size(family.id))));
+  const types = page.getByTestId("type-row");
+  await expect(types.getByRole("button", { name: /^Animals/ })).toHaveAttribute("aria-pressed", "true");
+  await expect(types.getByRole("button", { name: /^Animals/ })).toBeFocused();
+
+  const [first, second] = animals;
+  await page.getByTestId(`family-card-${first.id}`).click();
+  await expect(page).toHaveURL(new RegExp(`fam=${first.id}`));
+  await expect(page.getByTestId("place-name")).toContainText(first.en);
+  await expect(page.getByTestId("place-name")).toBeFocused();
+  expect(await ids(page)).toEqual(MANIFEST.filter((record) => record.family === first.id).map((record) => record.id));
+  // The family beside it, and the last of the type before the first.
+  await page.getByTestId("family_after").click();
+  await expect(page.getByTestId("place-name")).toContainText(second.en);
+  await page.getByTestId("family_before").click();
+  await page.getByTestId("family_before").click();
+  await expect(page.getByTestId("place-name")).toContainText(animals.at(-1).en);
+  await page.reload();
+  await expect(page.getByTestId("place-name")).toContainText(animals.at(-1).en);
+  await page.getByTestId("family-back").click();
+  await expect(grid.locator(".family-card")).toHaveCount(animals.length);
+
+  await page.goBack();
+  await expect(page.getByTestId("place-name")).toContainText(animals.at(-1).en);
+  await page.goForward();
+  await expect(grid.locator(".family-card")).toHaveCount(animals.length);
+  await types.getByRole("button", { name: "All types" }).click();
+  await expect(grid.locator(".type-card")).toHaveCount(CHAPTERS.length);
+  await expect(page).not.toHaveURL(/type=/);
+});
+
+test("a crest opened from a family closes back to that family, and a search inside a type stays in it", async ({ page }) => {
+  await page.goto("/?lang=en");
+  await page.getByTestId("type-plants").click();
+  await page.getByTestId("family-card-fuji").click();
+  await page.getByTestId("tile-sagari-fuji").click();
+  await settleCard(page);
+  await closeButton(page).click();
+  await expect(page.getByTestId("detail")).toBeHidden();
+  await expect(page.getByTestId("place-name")).toContainText("Wisteria");
+  await expect(page).toHaveURL(/fam=fuji/);
+
+  await page.getByTestId("family-back").click();
+  await page.getByTestId("search").fill("ring");
+  const chapter = new Map(MOTIF_FAMILIES.map((family) => [family.id, family.chapter]));
+  const inPlants = await listedIds(page);
+  expect(inPlants.length).toBeGreaterThan(5);
+  for (const id of inPlants) expect(chapter.get(MANIFEST.find((record) => record.id === id).family), id).toBe("plants");
+  // Each type says how many of the crests found it has.
+  await expect(page.getByTestId("type-row").getByRole("button", { name: /^Plants/ }).locator(".n")).toHaveText(String(inPlants.length));
+  await page.getByTestId("type-row").getByRole("button", { name: "All types" }).click();
+  expect((await listedIds(page)).length).toBeGreaterThan(inPlants.length);
+  // Back brings the type, and its search with it.
+  await page.goBack();
+  await expect(page.getByTestId("search")).toHaveValue("ring");
+  expect(await listedIds(page)).toEqual(inPlants);
+});
+
+test("shows a long list a part at a time, and goes on from the first new crest", async ({ page }) => {
+  await page.goto("/?frame=ring&lang=en");
+  const total = (await listedIds(page)).length;
+  expect(total).toBeGreaterThan(240);
+  const tiles = page.getByTestId("grid").locator(".tile");
+  await expect(tiles).toHaveCount(120);
+  await expect(page.getByTestId("grid-more")).toHaveText(`Show 120 more (${total - 120} left)`);
+  await page.getByTestId("grid-more").click();
+  await expect(tiles).toHaveCount(240);
+  await expect(tiles.nth(120)).toBeFocused();
+  await showAll(page);
+  await expect(tiles).toHaveCount(total);
+  // Another list starts from its beginning.
+  await page.getByTestId("active-filters").getByRole("button", { name: "Remove filter Ring" }).click();
+  await expect(page.getByTestId("grid-more")).toBeHidden();
+  await expect(page.getByTestId("grid").locator(".type-card")).toHaveCount(CHAPTERS.length);
+});
+
+test("puts each family of a list under a light header: its name in both languages, its reading and how many crests; nothing folds", async ({ page }) => {
+  await page.goto("/?origin=book");
+  await showAll(page);
   const fuji = page.getByTestId("family-fuji");
   await expect(fuji.locator("header")).toContainText("Wisteria");
   await expect(fuji.locator("header")).toContainText("藤（ふじ）");
   // The family grows as crests land: the header counts what the manifest holds.
   const wisteria = MANIFEST.filter((record) => record.family === "fuji").length;
-  await expect(fuji.locator("header")).toContainText(`${wisteria} crests`);
-  await expect(fuji.locator("li")).toHaveCount(wisteria);
-  // Whichever family has one crest today says "1 crest": families grow as crests land.
-  const sizes = new Map();
-  for (const record of MANIFEST) sizes.set(record.family, (sizes.get(record.family) ?? 0) + 1);
-  const alone = [...sizes].find(([, size]) => size === 1)[0];
-  await expect(page.getByTestId(`family-${alone}`).locator("header")).toContainText("1 crest");
+  const fromBook = MANIFEST.filter((record) => record.family === "fuji" && record.origin === "book").length;
+  await expect(fuji.locator("header")).toContainText(fromBook === wisteria ? `${wisteria} crests` : `${fromBook} of ${wisteria} crests`);
+  await expect(fuji.locator("li")).toHaveCount(fromBook);
   // The chapters stand in the books' order, and the families in each by reading.
   const heads = await page.locator(".chapter-head").allTextContents();
   expect(heads.map((text) => text.split(" · ")[0])).toEqual(["Plants", "Animals", "Nature and sky", "Objects and tools", "Buildings", "Patterns and shapes", "Characters and writing"]);
@@ -47,9 +140,11 @@ test("puts each family under a light header: its name in both languages, its rea
   expect(families.indexOf("Balloon flower")).toBeLessThan(families.indexOf("Chrysanthemum"));
   await expect(page.locator("details")).toHaveCount(0);
   // In Japanese the header names the family in Japanese first.
-  await page.goto("/?lang=ja");
-  await expect(page.getByTestId("family-fuji").locator("header")).toContainText("藤（ふじ）");
-  await expect(page.getByTestId("family-fuji").locator("header")).toContainText(`${MANIFEST.filter((record) => record.family === "fuji").length}件`);
+  await page.goto("/?lang=ja&fam=fuji");
+  await expect(page.getByTestId("place-name")).toContainText("藤");
+  await expect(page.getByTestId("place-name")).toContainText("Wisteria");
+  await expect(page.getByTestId("place-name")).toContainText(`${MANIFEST.filter((record) => record.family === "fuji").length}件`);
+  await page.goto("/?lang=ja&fam=aoi");
   await expect(page.getByTestId("tile-mitsuba-aoi")).toContainText("No.1");
 });
 
@@ -58,10 +153,11 @@ test("Group by motif is off to begin with, kept in the address, and groups only 
   await page.getByTestId("filters-toggle").click();
   const group = page.getByTestId("grouped-row").getByRole("button", { name: "Group by motif" });
   await expect(group).toHaveAttribute("aria-pressed", "false");
-  const all = await ids(page);
+  const all = await listedIds(page);
   await group.click();
   await expect(page).toHaveURL(/grouped=1/);
   await expect(group).toHaveAttribute("aria-pressed", "true");
+  await showAll(page);
   const shown = await ids(page);
   const hidden = all.filter((id) => !shown.includes(id));
   // Exactly the frame variants whose plain crest is shown are folded in, each into the tile of its base; nothing else is left out.
@@ -83,14 +179,15 @@ test("Group by motif is off to begin with, kept in the address, and groups only 
   // Kept: the address brings it back, and a press ungroups.
   await page.reload();
   await expect(page.getByTestId("grouped-row").getByRole("button", { name: "Group by motif" })).toHaveAttribute("aria-pressed", "true");
-  expect(await ids(page)).toEqual(shown);
+  expect(await ids(page)).toEqual(shown.slice(0, 120));
   await page.getByTestId("grouped-row").getByRole("button", { name: "Group by motif" }).click();
-  expect(await ids(page)).toEqual(all);
+  await expect(page.getByTestId("grid").locator(".type-card")).toHaveCount(CHAPTERS.length);
   await expect(page).not.toHaveURL(/grouped/);
 });
 
 test("never hides a crest under a plain crest that is not in the list: narrowed to rings, the ringed crests keep their tiles", async ({ page }) => {
   await page.goto("/?grouped=1&frame=ring");
+  await showAll(page);
   const shown = await ids(page);
   expect(shown).toContain("maru-ni-sagari-fuji");
   expect(shown).toContain("maru-ni-tachibana");

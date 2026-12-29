@@ -26,16 +26,16 @@ Take a crest from the <a href="https://github.com/johnmorrisdotca/kamon-crests/i
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/kamon-crests/main/docs/images/hero-desk-dark.webp">
-<img src="https://raw.githubusercontent.com/johnmorrisdotca/kamon-crests/main/docs/images/hero-desk-light.webp" alt="The catalogue on a desk: the family header with its language chooser, the Docs and API links, the Catalogue and Parts tabs, filters for frame, kind and motif on the left, and the first crests of the plant family on the right with their names and readings." width="600">
+<img src="https://raw.githubusercontent.com/johnmorrisdotca/kamon-crests/main/docs/images/hero-desk-light.webp" alt="The catalogue on a desk: the family header with its language chooser, the search, and the types of crest as cards, each with a few of its crests and how many families and crests it has." width="600">
 </picture>
-<br><em>The catalogue on a desk: the filters on the left, the crests that match on the right.</em>
-<br><em lang="ja">デスクトップでの家紋一覧です。左に絞り込み条件、右に条件に合う家紋が並びます。</em>
+<br><em>The catalogue on a desk: the types of crest, each with its families inside.</em>
+<br><em lang="ja">デスクトップでの家紋一覧です。家紋の分類が並び、選ぶとその中の系統が出ます。</em>
 </p>
 
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/kamon-crests/main/docs/images/hero-phone-dark.webp">
-<img src="https://raw.githubusercontent.com/johnmorrisdotca/kamon-crests/main/docs/images/hero-phone-light.webp" alt="The catalogue on a phone, in Japanese: the header and the tabs, then the filter rows for frame, kind, motif, count and arrangement, ready to narrow the crests below." width="190">
+<img src="https://raw.githubusercontent.com/johnmorrisdotca/kamon-crests/main/docs/images/hero-phone-light.webp" alt="The catalogue on a phone, in Japanese: the header and the tabs, then the search and the types of crest as cards." width="190">
 </picture>
 <br><em>The catalogue on a phone, in Japanese.</em>
 <br><em lang="ja">スマートフォンで表示した日本語の家紋一覧です。</em>
@@ -190,10 +190,10 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/kamon-crests/main/docs/images/catalogue-desk-dark.webp">
-<img src="https://raw.githubusercontent.com/johnmorrisdotca/kamon-crests/main/docs/images/catalogue-desk-light.webp" alt="The start of the catalogue's plant crests, each family a box of tiles with the crest, its name and its Japanese reading: hollyhock, hemp, millet, ginkgo, rice, plum blossom, water plantain and maple." width="760">
+<img src="https://raw.githubusercontent.com/johnmorrisdotca/kamon-crests/main/docs/images/catalogue-desk-light.webp" alt="The first families of the plant crests, each a card with its plain crest, its name, its Japanese name and how many crests it has: hollyhock, hemp, millet, ginkgo, rice, plum and more." width="760">
 </picture>
-<br><em>The first of the plant crests, as the demo shows them; the rest of the catalogue is left off to keep the picture small.</em>
-<br><em lang="ja">デモの家紋一覧から、植物の紋の最初の部分を載せています。図を小さく収めるため、ほかの紋は省いています。</em>
+<br><em>The first families of plant crests, as the demo shows them; the others are left off to keep the picture small.</em>
+<br><em lang="ja">デモの家紋一覧から、植物紋の最初の系統を載せています。図を小さく収めるため、ほかの系統は省いています。</em>
 </p>
 
 ## Use it in your project / プロジェクトで使う

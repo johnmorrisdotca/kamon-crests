@@ -1,18 +1,19 @@
 // The Complexity tab: every crest ranked by what there is to draw, with its counts under it.
 import { expect, test } from "@playwright/test";
 
-import { settleDraw, showTab } from "./card-ready.mjs";
+import { listedIds, settleDraw, showAll, showTab } from "./card-ready.mjs";
 
 const scores = (page) => page.getByTestId("grid").locator(".tile:not(.redrawing) .counts").evaluateAll((lines) => lines.map((line) => Number(/\d+/.exec(line.textContent)[0])));
 
 test("ranks every crest from the simplest, each with its counts under it, without hiding any ranked crests", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByTestId("grid").locator(".counts")).toHaveCount(0);
-  const all = await page.getByTestId("grid").locator("li").count();
+  const all = (await listedIds(page)).length;
   await page.locator("#view-complexity").and(page.getByRole("button", { name: "Complexity", exact: true })).click();
   await expect(page).toHaveURL(/tab=complexity/);
   await expect(page.locator("#view-complexity").and(page.getByRole("button", { name: "Complexity", exact: true }))).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByTestId("blurb")).toContainText("from the simplest to the most complex");
+  await showAll(page);
   await expect(page.getByTestId("grid").locator("li")).toHaveCount(all);
   // The crests still being redrawn show no counts: theirs would be of a traced drawing.
   const waiting = await page.getByTestId("grid").locator("li button.redrawing").count();
@@ -48,17 +49,17 @@ test("ranks by any count, either way, and narrows by the parts chips", async ({ 
   expect(circles).toEqual([...circles].sort((a, b) => b - a));
   await page.getByTestId("frame-row").getByRole("button", { name: /^Ring/ }).click();
   await page.getByTestId("count-row").getByRole("button", { name: /^3/ }).click();
-  const ids = await page.getByTestId("grid").locator("li button").evaluateAll((tiles) => tiles.map((tile) => tile.dataset.id));
+  const ids = await listedIds(page);
   expect(ids.length).toBeGreaterThan(3);
-  expect(ids.length).toBeLessThan(circles.length);
+  expect(ids.length).toBeLessThanOrEqual(circles.length);
   // Most ringed crests are named 丸に…, but a ring can be part of the picture under another name (覗き梅鉢).
   expect(ids.filter((id) => /^maru-ni-/.test(id)).length).toBeGreaterThan(3);
   expect(ids).toContain("nozoki-umebachi");
   // The choices stay when the view changes, and come back from the address.
   await page.locator("#view-catalogue").and(page.getByRole("button", { name: "Catalogue", exact: true })).click();
-  await expect(page.getByTestId("grid").locator("li")).toHaveCount(ids.length);
+  expect(await listedIds(page)).toHaveLength(ids.length);
   await expect(page.getByTestId("sort-row")).toBeHidden();
-  await page.goto("/?tab=complexity&by=steps&order=desc&lang=ja");
+  await page.goto("/?tab=complexity&by=steps&order=desc&lang=ja&q=janome");
   const complexity = page.locator("#view-complexity");
   await expect(complexity).toHaveAccessibleName("複雑さ");
   await expect(complexity).toHaveAttribute("aria-pressed", "true");
@@ -67,7 +68,7 @@ test("ranks by any count, either way, and narrows by the parts chips", async ({ 
 });
 
 test("opens a ranked crest's card and draws it", async ({ page }) => {
-  await page.goto("/?tab=complexity");
+  await page.goto("/?tab=complexity&q=mikazuki");
   await page.getByTestId("tile-mikazuki").click();
   await expect(page.getByTestId("detail")).toBeVisible();
   await expect(page.getByTestId("stats").locator(".fact").filter({ has: page.getByText("Circles", { exact: true }) }).locator("dd")).toHaveText("2");

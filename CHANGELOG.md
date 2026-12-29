@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **The site's Browse page is no longer one long page.** It opens on the seven types of crest (plants, animals, nature and sky, objects, buildings, patterns, characters). A type opens its families, and a family opens its crests, with the families beside it one press away. Every place has its own address, and Back returns to it. A search or a filter still lists every crest that matches, 120 at a time, with how many are in each type. サイトの「一覧」は、すべての家紋を一度に並べるのをやめました。最初に七つの分類（植物・動物・自然と天文・器物・建造物・文様・文字）が並び、分類を選ぶとその系統が、系統を選ぶとその家紋が出ます。検索や絞り込みの結果は、120件ずつ表示します。
+
 ## [1.34.0] - 2026-12-29
 
 ### Added

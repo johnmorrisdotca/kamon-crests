@@ -58,6 +58,61 @@ button.tile:hover, a.tile:hover { border-color: var(--ink); }
 .tile.redrawing .pic, .tile.redrawing .counts { opacity: .4; }
 .label .note { font-style: italic; }
 
+/* The catalogue's three levels: the types as large cards, a type's families as small ones, and a family's crests. */
+#grid { margin-top: 14px; }
+.type-grid, .family-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.type-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.type-grid .wide { grid-column: span 2; }
+.type-card, .family-card { width: 100%; height: 100%; border: 1px solid var(--rule); border-radius: 14px; background: var(--surface); color: inherit; font: inherit; text-align: start; cursor: pointer; }
+.type-card:hover, .family-card:hover { border-color: var(--ink); }
+.type-card:focus-visible, .family-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.type-card { display: grid; grid-template-rows: 1fr auto auto; gap: 4px; padding: 14px; }
+.type-pics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 10px; padding: 12px; border-radius: 10px; background: color-mix(in srgb, var(--ink) 5%, transparent); }
+.wide .type-pics { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.type-pics .pic { display: block; max-width: 64px; width: 100%; margin-inline: auto; }
+.type-pics kamon-crest { display: block; width: 100%; height: auto; aspect-ratio: 1; }
+.type-pics kamon-crest svg, .family-card kamon-crest svg { display: block; width: 100%; height: 100%; }
+.type-name { display: grid; }
+.type-name strong { font-size: 1.1rem; line-height: 1.3; }
+.type-name small, .type-holds { color: var(--muted); font-size: .82rem; }
+.type-holds { font-variant-numeric: tabular-nums; text-wrap: balance; }
+.family-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 8px; }
+.family-card kamon-crest { width: 56px; height: 56px; }
+.family-card { display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: center; gap: 10px; padding: 8px 10px; }
+.family-text { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1px; min-width: 0; overflow-wrap: break-word; }
+.family-text strong { font-size: .9rem; line-height: 1.25; }
+.family-text small { color: var(--muted); font-size: .74rem; line-height: 1.35; }
+.family-size { font-variant-numeric: tabular-nums; }
+@media (max-width: 800px) { .type-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) {
+  /* One frame is enough on a phone: the tab's own. */
+  #catalogue-panel, #parts-panel { border: 0; border-radius: 0; overflow: visible; }
+  #catalogue-panel > .fam-panel, #parts-panel > .fam-panel { padding: 0; }
+  .type-grid { gap: 8px; }
+  .type-card { padding: 8px; }
+  .type-pics { gap: 6px; padding: 8px; margin-bottom: 6px; }
+  .type-name strong { font-size: 1rem; }
+  .family-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .family-card { grid-template-columns: 40px minmax(0, 1fr); gap: 8px; padding: 6px 8px; }
+  .family-card kamon-crest { width: 40px; height: 40px; }
+  .family-text strong { font-size: .77rem; }
+  .family-reading { display: none; }
+  /* The types stay on one line, moved by a finger, so the families start on the first screen. */
+  .place .choices { flex-wrap: nowrap; overflow-x: auto; padding: 2px 2px 6px; }
+  .place .choices button { flex: none; }
+}
+/* Where the reader is: the types in a row, and in a family its name between the way back and the families beside it. */
+.place { display: grid; gap: 12px; margin-top: 14px; }
+.place[hidden] { display: none; }
+.place-family { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.place .place-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; flex: 1 1 12rem; margin: 0; font-size: 1.25rem; }
+.place-name small { color: var(--muted); font-size: .85rem; font-weight: 400; }
+.place-name:focus { outline: none; }
+.place-steps { display: flex; gap: 6px; }
+.place-steps .fam-button { min-width: 44px; }
+.grid-more { display: block; margin: 16px auto 0; }
+.grid-more[hidden] { display: none; }
+
 /* The glossary. */
 .parts-grid { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 10px; }
 .part-card { display: flex; flex-direction: column; gap: 6px; padding: 12px; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); min-width: 0; }

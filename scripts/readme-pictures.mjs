@@ -70,20 +70,16 @@ await takePictures({
         await page.evaluate(() => window.scrollTo(0, 0));
       },
     },
-    // Preview the first eight plant families, up to six crests each, to keep the picture within its budget as the catalogue grows.
+    // One type's families, the second level of the catalogue: the first twenty-four, to keep the picture within its budget as families are added.
     {
       subject: "catalogue",
       views: ["desk"],
-      url: "/?lang=en&help=off",
+      url: "/?type=plants&lang=en&help=off",
       ready: READY,
       target: "#grid",
       async prepare(page) {
         await page.evaluate(() => {
-          [...document.querySelectorAll("#grid .chapter-head")].slice(1).forEach((head) => (head.nextElementSibling?.remove(), head.remove()));
-          [...document.querySelectorAll("#grid .family-list > .family")].slice(8).forEach((family) => family.remove());
-          for (const grid of document.querySelectorAll("#grid .family > .grid")) {
-            [...grid.children].slice(6).forEach((tile) => tile.remove());
-          }
+          [...document.querySelectorAll("#grid .family-grid > li")].slice(24).forEach((card) => card.remove());
         });
       },
     },
