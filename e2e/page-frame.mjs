@@ -16,7 +16,7 @@ export function expectFamilyFrame(name) {
   if (name === "index.html") {
     expect(header, name).toMatch(/<nav>\s*<a href="\.\/" data-say="pageBack" aria-current="page">/);
   }
-  if (["search.html", "build/index.html", "coverage/index.html"].includes(name)) {
+  if (["search/index.html", "build/index.html", "coverage/index.html"].includes(name)) {
     expect(header, name).toMatch(/<kazoku-page-header [^>]*what="\S[^"]*"/);
   }
   const footer = html.match(/<footer class="fam-foot">[\s\S]*?<\/footer>/)?.[0];

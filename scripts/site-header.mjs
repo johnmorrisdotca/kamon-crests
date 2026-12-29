@@ -16,7 +16,7 @@ export const siteFooter = familyFooter({
 /** The pages, in the order every page shows them. `at` is where the page lives; `say` is its word; `group` puts it in the Resources menu. */
 export const PAGES = [
   { page: "demo", at: "", say: "pageBack" },
-  { page: "search", at: "search.html", say: "search" },
+  { page: "search", at: "search/", say: "search" },
   { page: "build", at: "build/", say: "pageBuild" },
   { page: "coverage", at: "coverage/", say: "pageCoverage" },
   { page: "docs", at: "docs/", say: "pageDocs", group: "resources" },

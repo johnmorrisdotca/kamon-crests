@@ -8,27 +8,26 @@ test("opens grouped search from the catalogue and follows a motif family filter"
   const search = page.getByTestId("search");
   await search.fill("paulownia");
   await search.press("Enter");
-  await expect(page).toHaveURL(/search\.html\?q=paulownia&lang=en/);
+  await expect(page).toHaveURL(/\/search\/\?q=paulownia&lang=en/);
   const family = page.locator('[data-group="motifs"] a').first();
-  await expect(family).toHaveAttribute("href", /motifFamily=kiri/);
+  await expect(family).toHaveAttribute("href", /\/plants\/kiri\//);
   await family.click();
-  await expect(page.getByTestId("family-kiri")).toBeVisible();
-  await expect(page.locator("#grid .family")).toHaveCount(1);
+  await expect(page.getByTestId("place-name")).toContainText("Paulownia");
 });
 
 test("opens an undrawn book cell from the Japanese grouped search", async ({ page }) => {
   const query = new URLSearchParams({ q: "三ッワリ陰合丁子", lang: "ja" });
-  await page.goto(`/search.html?${query}`);
+  await page.goto(`/search/?${query}`);
   await expect(page.getByRole("heading", { name: /^紋帳のページと図柄/ })).toBeVisible();
   await page.locator('[data-group="book"] a').first().click();
-  await expect(page).toHaveURL(/tab=book.*#cell-12-R-3-4/);
+  await expect(page).toHaveURL(/\/book\/12-r\/.*#cell-12-R-3-4/);
   await expect(page.locator("#cell-12-R-3-4")).toBeFocused();
 });
 
 test("takes an exact person result to the Samurai card even when its crest is undrawn", async ({ page }) => {
-  await page.goto("/search.html?q=Uesugi+Kenshin&lang=en");
+  await page.goto("/search/?q=Uesugi+Kenshin&lang=en");
   await page.getByRole("link", { name: "Uesugi Kenshin" }).click();
-  await expect(page).toHaveURL(/tab=samurai#sam-uesugi-kenshin/);
+  await expect(page).toHaveURL(/\/samurai\/.*#sam-uesugi-kenshin/);
   await expect(page.getByTestId("sam-uesugi-kenshin")).toBeFocused();
 });
 
@@ -37,7 +36,7 @@ test("opens the Search page from the top of the demo, groups what it finds with 
   const search = await headerLink(page, 'a[data-say="search"]');
   await expect(search).toHaveAccessibleName("Search");
   await search.click();
-  await expect(page).toHaveURL(/search\.html/);
+  await expect(page).toHaveURL(/\/search\//);
   const box = page.getByTestId("group-search");
   await expect(box).toBeFocused();
   await box.fill("aoi");
@@ -66,7 +65,7 @@ test("opens the Search page from the top of the demo, groups what it finds with 
 });
 
 test("starts the Search page with examples to try, and says everything on it in Japanese", async ({ page }) => {
-  await page.goto("/search.html?lang=ja");
+  await page.goto("/search/?lang=ja");
   const examples = page.locator("#search-try");
   await expect(examples).toContainText("例：");
   await examples.getByRole("link", { name: "葵", exact: true }).click();
@@ -78,7 +77,7 @@ test("starts the Search page with examples to try, and says everything on it in 
 });
 
 test("says so when nothing is found", async ({ page }) => {
-  await page.goto("/search.html?q=zzzzqqq&lang=en");
+  await page.goto("/search/?q=zzzzqqq&lang=en");
   await expect(page.getByTestId("search-status")).toHaveText("No results found.");
   await expect(page.getByTestId("search-groups").getByRole("button")).toHaveCount(0);
   await expect(page.locator("#search-results > *")).toHaveCount(0);
@@ -91,7 +90,7 @@ const slowIndex = (page, wait) => page.route(/group-search\.data\.js(\?|$)/, asy
 
 test("keeps the box, the status and the row of groups in place while a direct link's first search loads", async ({ page }) => {
   await slowIndex(page, 800);
-  await page.goto("/search.html?q=kiri&lang=en", { waitUntil: "commit" });
+  await page.goto("/search/?q=kiri&lang=en", { waitUntil: "commit" });
   const status = page.getByTestId("search-status");
   await expect(status).toHaveText("Searching…");
   const place = async () => Promise.all([page.getByTestId("group-search"), status, page.getByTestId("search-groups")].map(async (one) => (await one.boundingBox()).y));
@@ -104,7 +103,7 @@ test("keeps the box, the status and the row of groups in place while a direct li
 
 test("never shows an older query's results once a newer one is typed", async ({ page }) => {
   await slowIndex(page, 1200);
-  await page.goto("/search.html?lang=en");
+  await page.goto("/search/?lang=en");
   const box = page.getByTestId("group-search");
   await box.fill("kiri");
   await page.waitForTimeout(400);
@@ -118,7 +117,7 @@ test("never shows an older query's results once a newer one is typed", async ({ 
 });
 
 test("keeps keyboard focus on a chosen group, takes it to the group's heading from Show all, and keeps it in the box after an example", async ({ page }) => {
-  await page.goto("/search.html?lang=en");
+  await page.goto("/search/?lang=en");
   await page.locator("#search-try").getByRole("link", { name: "kiri", exact: true }).click();
   await expect(page.getByTestId("group-search")).toBeFocused();
   const bar = page.getByTestId("search-groups");
@@ -138,7 +137,7 @@ test("keeps keyboard focus on a chosen group, takes it to the group's heading fr
 });
 
 test("goes back to All, in the address too, when the group asked for found nothing", async ({ page }) => {
-  await page.goto("/search.html?q=Tokugawa&group=docs&lang=en");
+  await page.goto("/search/?q=Tokugawa&group=docs&lang=en");
   await expect(page.getByTestId("search-groups").getByRole("button", { name: "All", exact: true })).toHaveAttribute("aria-pressed", "true");
   await expect(page).not.toHaveURL(/group=docs/);
 });

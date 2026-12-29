@@ -13,7 +13,7 @@ for (const [name, viewport] of SIZES) {
   for (const id of ["gosan-no-kiri", "hoya"]) {
     test(`has the drawing whole on the first screen and the largest thing in it (${name}, ${id})`, async ({ page }) => {
       await page.setViewportSize(viewport);
-      await page.goto(`/?lang=en&open=${id}`, { waitUntil: "domcontentloaded" });
+      await page.goto(`/crest/${id}/?lang=en`, { waitUntil: "domcontentloaded" });
       await settleCard(page);
       const crest = page.getByTestId("detail-crest");
       const box = await crest.boundingBox();
@@ -50,7 +50,7 @@ for (const [name, viewport] of SIZES) {
 
 test("opens finished and clean, and Play draws that same crest", async ({ page }) => {
   await page.setViewportSize(SIZES[0][1]);
-  await page.goto("/?lang=en&open=gosan-no-kiri", { waitUntil: "domcontentloaded" });
+  await page.goto("/crest/gosan-no-kiri/?lang=en", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   const crest = page.getByTestId("detail-crest");
   await expect(page.getByTestId("caption")).toHaveText("Finished");
@@ -64,7 +64,7 @@ test("opens finished and clean, and Play draws that same crest", async ({ page }
 
 test("names the crest with its reading over the Japanese name, the romaji on its own line and the number, and marks a variant", async ({ page }) => {
   await page.setViewportSize(SIZES[0][1]);
-  await page.goto("/?lang=en&open=gosan-no-kiri", { waitUntil: "domcontentloaded" });
+  await page.goto("/crest/gosan-no-kiri/?lang=en", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   await expect(page.getByTestId("detail-title")).toHaveText("Paulownia, three-five-three");
   const other = page.getByTestId("detail-other");
@@ -72,10 +72,10 @@ test("names the crest with its reading over the Japanese name, the romaji on its
   await expect(other.locator("ruby rt")).toHaveText("ごさんのきり");
   await expect(other.locator(".detail-romaji")).toHaveText("gosan no kiri · No. 20");
   await expect(page.getByTestId("detail-badge")).toHaveText("Variant");
-  await page.goto("/?lang=en&open=janome", { waitUntil: "domcontentloaded" });
+  await page.goto("/crest/janome/?lang=en", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   await expect(page.getByTestId("detail-badge")).toBeHidden();
-  await page.goto("/?lang=ja&open=gosan-no-kiri", { waitUntil: "domcontentloaded" });
+  await page.goto("/crest/gosan-no-kiri/?lang=ja", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   await expect(page.getByTestId("detail-title").locator("ruby rt")).toHaveText("ごさんのきり");
   await expect(page.getByTestId("detail-other")).toContainText("Paulownia, three-five-three");
@@ -83,7 +83,7 @@ test("names the crest with its reading over the Japanese name, the romaji on its
 
 test("keeps the rest in tabs: About, Draw, Variants, Similar crests and Use, each with what it held", async ({ page }) => {
   await page.setViewportSize(SIZES[0][1]);
-  await page.goto("/?lang=en&open=gosan-no-kiri", { waitUntil: "domcontentloaded" });
+  await page.goto("/crest/gosan-no-kiri/?lang=en", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   const tabs = page.getByTestId("detail").getByRole("tab");
   await expect(tabs).toHaveText(["About", "Draw", /^Variants · \d+$/, "Similar crests", "Use"]);
@@ -98,14 +98,14 @@ test("keeps the rest in tabs: About, Draw, Variants, Similar crests and Use, eac
   await expect(page.getByTestId("card-parts")).toBeVisible();
   await expect(page.getByTestId("stats").locator(".fact")).toHaveCount(8);
   await page.getByTestId("detail").getByRole("tab", { name: /^Variants/ }).click();
-  await expect(page.getByTestId("variants").getByRole("button")).toHaveCount(variantCount);
+  await expect(page.getByTestId("variants").getByRole("link")).toHaveCount(variantCount);
   await page.getByTestId("detail").getByRole("tab", { name: "Similar crests" }).click();
   await expect(page.getByTestId("similar-list").getByRole("link")).toHaveCount(12);
   await page.getByTestId("detail").getByRole("tab", { name: "Use", exact: true }).click();
   await expect(page.getByTestId("embed")).toBeVisible();
   await expect(page.getByTestId("download-svg")).toBeVisible();
   // A crest with no variants has no Variants tab.
-  await page.goto("/?lang=en&open=hoya", { waitUntil: "domcontentloaded" });
+  await page.goto("/crest/hoya/?lang=en", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   await expect(tabs).toHaveText(["About", "Draw", "Similar crests", "Use"]);
 });
@@ -116,7 +116,7 @@ test("← and → step to the neighbouring crest, a variant swaps in place, Back
   const first = page.locator(".grid .tile").first();
   const firstId = await page.locator("#grid").evaluate((grid) => grid.dataset.ids.split(",")[0]);
   await first.click();
-  await expect(page).toHaveURL(/[?&]open=/);
+  await expect(page).toHaveURL(/\/crest\//);
   const crest = page.getByTestId("detail-crest");
   await expect(crest).toHaveAttribute("crest", firstId);
   const opened = firstId;
@@ -126,13 +126,13 @@ test("← and → step to the neighbouring crest, a variant swaps in place, Back
   await expect.poll(() => crest.getAttribute("crest")).not.toBe(opened);
   const second = await page.locator("#grid").evaluate((grid) => grid.dataset.ids.split(",")[1]);
   await expect(crest).toHaveAttribute("crest", second);
-  await expect(page).toHaveURL(new RegExp(`[?&]open=${second}\\b`));
+  await expect(page).toHaveURL(new RegExp(`/crest/${second}/`));
   await page.keyboard.press("ArrowLeft");
   await expect.poll(() => crest.getAttribute("crest")).toBe(opened);
   await page.goBack();
   await expect.poll(() => crest.getAttribute("crest")).toBe(second);
   await page.getByTestId("detail").getByRole("button", { name: "Close" }).click();
   await expect(page.getByTestId("detail")).toBeHidden();
-  await expect(page).not.toHaveURL(/[?&]open=/);
+  await expect(page).not.toHaveURL(/\/crest\//);
   await expect(page.locator(".grid .tile").first()).toBeVisible();
 });

@@ -21,6 +21,7 @@ import { keepOpen, mountFold, wasOpen } from "./fold.js";
 import { japanese as LATEST_JAPANESE, releases as LATEST_RELEASES } from "./latest-data.js";
 import { PAGE_DATA } from "./page-data.js";
 import { mountSamurai } from "./samurai.js";
+import { bookPath, crestPath, familyPath, placeAt, root, typePath } from "./routes.js";
 import { mountShortlist } from "./shortlist.js";
 import { type DemoLanguage, type Say, WORDS } from "../scripts/demo-words.js";
 
@@ -51,7 +52,6 @@ const complexityText = (stats: CrestStats) => `${say("complexity")} ${stats.mete
 const KINDS: MotifTerm["kind"][] = ["plant", "animal", "object", "shape", "sky"];
 const FRAME_CHOICES = ["all", "none", "ring", "hexagon", "mokko"];
 const VIEWS = ["catalogue", "latest", "complexity", "parts", "shortlist"];
-const TABS = [...VIEWS, "samurai", "book"];
 const familyTab = (view: string) => VIEWS.includes(view) ? "browse" : view;
 const BROWSE_TABS = ["catalogue", "samurai", "latest", "complexity"];
 const FILTERS_KEY = "kamon-catalogue-filters";
@@ -60,73 +60,80 @@ const ORIGIN_CHOICES: (typeof FILTER_DEFAULTS.origin)[] = ["all", "book", "varia
 const TYPES: string[] = CHAPTERS.map(({ id }) => id);
 // How many crests a list shows before it asks.
 const PAGE = 120;
-const FILTER_PARAMS = ["type", "fam", "by", "order", "q", "frame", "kind", "motif", "count", "arr", "used", "origin", "grouped", "kana", "motifFamily", "turn"];
+const FILTER_PARAMS = ["by", "order", "q", "frame", "kind", "motif", "count", "arr", "used", "origin", "grouped", "kana", "motifFamily", "turn"];
 const KANA = [...new Set(MANIFEST.map(({ name }) => name.reading[0]).filter((kana) => /^[ぁ-ゖ]$/u.test(kana)))].sort((a, b) => a.localeCompare(b, "ja"));
 const LATEST_IDS = new Set(LATEST_RELEASES.flatMap(({ entries }) => entries.map(({ id }) => id)));
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 
+// The address of what lies under an open crest is kept in the history entry; with no crest open it is the page's own.
+const beneath = () => new URL(history.state?.under ?? location.href, location.href);
 const asked = new URLSearchParams(location.search);
 const pick = <T extends string, F>(value: string | null, allowed: readonly T[], fallback: F): T | F => (value !== null && allowed.includes(value as T) ? value as T : fallback);
-// The old catalogue links name a view in the query, a tab or panel in the fragment, or a book cell or clan.
-const addressView = (params: URLSearchParams) => {
-  const hash = location.hash.slice(1);
-  if (hash.startsWith("cell-")) return "book";
-  if (hash.startsWith("sam-")) return "samurai";
-  const name = hash.replace(/^tab-/, "").replace(/-panel$/, "");
-  if (name === "more" || name === "use") return name;
-  const query = pick(params.get("tab"), TABS, "catalogue");
-  return pick(name, TABS, name === "browse" && !VIEWS.includes(query) ? "catalogue" : query);
+const here = placeAt(location.href);
+const linked = manifest(here.crest ?? "");
+// A crest opened by its own address has its family beneath it.
+const placeBeneath = () => {
+  const place = placeAt(beneath());
+  const family = motifFamily(manifest(place.crest ?? "")?.family ?? "");
+  return family === null ? place : { ...place, type: family.chapter, fam: family.id };
 };
-const initialTab = addressView(asked);
-let browseView = VIEWS.includes(initialTab) ? initialTab : "catalogue";
-if (initialTab === "book") {
-  asked.set("tab", "book");
-  const cell = /^#cell-(\d+)-([LR])-/.exec(location.hash);
-  if (cell) {
-    asked.set("frame", cell[1]);
-    asked.set("page", cell[2]);
-  }
-}
-const browse = BROWSE_TABS.includes(initialTab) ? asked : new URLSearchParams();
-// What is asked for of the catalogue: the search, the filters, and the place (a type of crest, and a family in it).
-const choicesOf = (from: URLSearchParams) => {
-  const family = motifFamily(from.get("fam") ?? "");
-  return {
-    query: (from.get("q") ?? "").slice(0, 80),
-    frame: pick(from.get("frame"), [...FRAME_CHOICES, ...FRAMES.map(({ id }) => id)], FILTER_DEFAULTS.frame),
-    kind: pick(from.get("kind"), ["all", ...KINDS] as const, FILTER_DEFAULTS.kind),
-    motif: from.get("motif") ?? FILTER_DEFAULTS.motif,
-    count: from.get("count") ?? FILTER_DEFAULTS.count,
-    arrangement: from.get("arr") ?? FILTER_DEFAULTS.arrangement,
-    used: from.get("used") === "1",
-    origin: pick(from.get("origin"), ORIGIN_CHOICES, FILTER_DEFAULTS.origin),
-    grouped: from.get("grouped") === "1",
-    kana: pick(from.get("kana"), KANA, FILTER_DEFAULTS.kana),
-    motifFamily: motifFamily(from.get("motifFamily") ?? "")?.id ?? FILTER_DEFAULTS.motifFamily,
-    turn: pick(from.get("turn"), TURNS.map(({ id }) => id as "left" | "right"), FILTER_DEFAULTS.turn),
-    type: family?.chapter ?? pick(from.get("type"), TYPES, ""),
-    fam: family?.id ?? "",
-  };
-};
-const linkedSimilar = manifest(asked.get("similar") ?? "");
+const start = placeBeneath();
+let browseView = VIEWS.includes(start.tab) ? start.tab : "catalogue";
+const browse = BROWSE_TABS.includes(start.tab) ? beneath().searchParams : new URLSearchParams();
+// What is asked for of the catalogue: the search and the filters.
+const choicesOf = (from: URLSearchParams) => ({
+  query: (from.get("q") ?? "").slice(0, 80),
+  frame: pick(from.get("frame"), [...FRAME_CHOICES, ...FRAMES.map(({ id }) => id)], FILTER_DEFAULTS.frame),
+  kind: pick(from.get("kind"), ["all", ...KINDS] as const, FILTER_DEFAULTS.kind),
+  motif: from.get("motif") ?? FILTER_DEFAULTS.motif,
+  count: from.get("count") ?? FILTER_DEFAULTS.count,
+  arrangement: from.get("arr") ?? FILTER_DEFAULTS.arrangement,
+  used: from.get("used") === "1",
+  origin: pick(from.get("origin"), ORIGIN_CHOICES, FILTER_DEFAULTS.origin),
+  grouped: from.get("grouped") === "1",
+  kana: pick(from.get("kana"), KANA, FILTER_DEFAULTS.kana),
+  motifFamily: motifFamily(from.get("motifFamily") ?? "")?.id ?? FILTER_DEFAULTS.motifFamily,
+  turn: pick(from.get("turn"), TURNS.map(({ id }) => id as "left" | "right"), FILTER_DEFAULTS.turn),
+});
 const state = {
-  tab: initialTab,
+  tab: start.tab,
+  type: start.type,
+  fam: start.fam,
   by: pick(browse.get("by"), ["score", ...COUNTS], "score" as const),
   order: pick(browse.get("order"), ["asc", "desc"] as const, "asc" as const),
   ...choicesOf(browse),
-  group: pick(asked.get("group"), ["frame", ...KINDS, "arrangement", "turn"], "plant"),
-  release: pick(asked.get("release"), LATEST_RELEASES.map(({ version }) => version), null),
-  open: linkedSimilar?.id ?? asked.get("open"),
-  similar: linkedSimilar !== null,
+  group: pick(start.group, ["frame", ...KINDS, "arrangement", "turn"], "plant"),
+  release: pick(start.release, LATEST_RELEASES.map(({ version }) => version), null),
+  open: linked?.id ?? null,
+  similar: linked !== null && asked.get("similar") === "1",
 };
 let urlPart = state.similar ? null : asked.get("part");
+// The path of the page the choices make; an open crest has its own, over it.
+const placePath = () => {
+  if (state.tab === "catalogue") return state.fam !== "" ? familyPath(state.fam) : state.type !== "" ? typePath(state.type) : "";
+  if (state.tab === "book") return bookPanel.path;
+  if (state.tab === "parts" && state.group !== "plant") return `parts/${state.group}/`;
+  if (state.tab === "latest" && state.release !== null && state.release !== LATEST_RELEASES[0]?.version) return `latest/${state.release}/`;
+  return `${state.tab}/`;
+};
+// The page's title names the crest, the family, the type or the view it shows; the front page says what the site is.
+const paintTitle = () => {
+  const open = manifest(state.open ?? "");
+  const name = open !== null ? nameOf(open)
+    : state.tab !== "catalogue" ? (VIEWS.includes(state.tab) ? say(`tab_${state.tab}`) : $(`tab-${state.tab}`).querySelector(".fam-long")?.textContent ?? $(`tab-${state.tab}`).textContent)
+      : state.fam !== "" ? termName(motifFamily(state.fam)!) : state.type !== "" ? say(`cov_ch_${state.type}`) : "";
+  document.title = name === "" ? `Kamon Crests 家紋${ja() ? "：" : " — "}${say("home_title")}` : `${name} · Kamon Crests 家紋`;
+};
 const remember = (push = false, depth = (history.state?.kcDepth ?? 0) + 1) => {
-  const url = new URL(location.href);
-  const query = url.searchParams;
-  const put = (key: string, value: string | boolean | null, plain: string | boolean | null | undefined) => (value === plain || value === "" || value === null || value === false ? query.delete(key) : query.set(key, value === true ? "1" : value));
-  for (const key of [...BOOK_PARAMS, ...FILTER_PARAMS, "group", "release"]) query.delete(key);
-  const page = familyTab(state.tab);
-  put("tab", TABS.includes(state.tab) ? state.tab : null, "catalogue");
+  const url = new URL(placePath(), root());
+  // What belongs to the visit and not to a page stays: the language, the shortlist.
+  const kept = new URLSearchParams(location.search);
+  for (const key of [...BOOK_PARAMS, ...FILTER_PARAMS, "part", "similar"]) kept.delete(key);
+  shortlist.writeUrl(kept);
+  const query = new URLSearchParams(kept);
+  const put = (key: string, value: string | boolean, plain: string | boolean) => {
+    if (value !== plain && value !== "" && value !== false) query.set(key, value === true ? "1" : String(value));
+  };
   if (BROWSE_TABS.includes(state.tab)) {
     if (state.tab === "complexity") {
       put("by", state.by, "score");
@@ -143,37 +150,46 @@ const remember = (push = false, depth = (history.state?.kcDepth ?? 0) + 1) => {
     put("kana", state.kana, FILTER_DEFAULTS.kana);
     put("motifFamily", state.motifFamily, FILTER_DEFAULTS.motifFamily);
     put("turn", state.turn, FILTER_DEFAULTS.turn);
-    if (state.tab === "catalogue") {
-      put("grouped", state.grouped, FILTER_DEFAULTS.grouped);
-      put("type", state.fam === "" ? state.type : "", "");
-      put("fam", state.fam, "");
-    }
+    if (state.tab === "catalogue") put("grouped", state.grouped, FILTER_DEFAULTS.grouped);
   }
-  if (state.tab === "latest") put("release", state.release, LATEST_RELEASES[0]?.version);
-  if (state.tab === "parts") put("group", state.group, "plant");
   if (state.tab === "book") {
     bookPanel.writeUrl(query);
-    url.hash = bookPanel.hash || "book";
-  } else if (page !== "browse") {
-    if (page !== "samurai" || !url.hash.startsWith("#sam-")) url.hash = page;
-  } else if (url.hash !== "#browse") {
-    url.hash = "";
+    url.hash = bookPanel.hash;
+  } else if (state.tab === "samurai" && beneath().hash.startsWith("#sam-")) url.hash = beneath().hash;
+  url.search = String(query);
+  const entry: { kcDepth?: number; under?: string } = { ...history.state, ...(push ? { kcDepth: depth } : {}) };
+  delete entry.under;
+  let address = url;
+  if (state.open !== null) {
+    entry.under = url.pathname + url.search + url.hash;
+    address = new URL(crestPath(state.open), root());
+    if (state.similar) {
+      kept.set("similar", "1");
+      kept.set("lang", language.lang);
+    } else if (urlPart !== null) kept.set("part", urlPart);
+    address.search = String(kept);
   }
-  put("open", state.similar ? null : state.open, null);
-  put("similar", state.similar ? state.open : null, null);
-  if (state.similar) {
-    query.delete("part");
-    query.set("lang", language.lang);
-  }
-  shortlist.writeUrl(query);
-  if (push) history.pushState({ kcDepth: depth }, "", url);
-  else history.replaceState(history.state, "", url);
+  if (push) history.pushState(entry, "", address);
+  else history.replaceState(entry, "", address);
+  paintTitle();
 };
 
 const button = (label: string | null, pressed: boolean, onClick: () => void, extra: Partial<HTMLButtonElement> = {}) => {
   const node = make("button", { type: "button", className: "fam-chip", textContent: label, ...extra });
   node.setAttribute("aria-pressed", String(pressed));
   node.addEventListener("click", onClick);
+  return node;
+};
+
+// A link to a page of the site that is shown without loading it again; a new tab or window still gets the page itself.
+const localClick = (event: MouseEvent) => event.button === 0 && !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey;
+const pageLink = (path: string, className: string, onClick: () => void, ...children: (Node | string)[]) => {
+  const node = make("a", { href: new URL(path, root()).href, className }, ...children);
+  node.addEventListener("click", (event) => {
+    if (!localClick(event)) return;
+    event.preventDefault();
+    onClick();
+  });
   return node;
 };
 
@@ -381,7 +397,7 @@ const previewTile = (tile: HTMLElement, picture: KamonCrestElement, tab: string)
 // One crest's tile: its drawing and name, its catalogue number in the corner, and, where the frame variants are grouped under it, how many.
 const crestTile = (record: CrestRecord, ranked: boolean, inFrames = 0) => {
   const redrawing = ranked && record.redrawing === true;
-  const tile = make("button", { type: "button", className: redrawing ? "tile redrawing" : "tile" });
+  const tile = pageLink(crestPath(record.id), redrawing ? "tile redrawing" : "tile", () => void openCrest(record.id));
   tile.dataset.testid = `tile-${record.id}`;
   tile.dataset.id = record.id;
   const picture = crestPicture(record, 88, nameOf(record));
@@ -398,7 +414,6 @@ const crestTile = (record: CrestRecord, ranked: boolean, inFrames = 0) => {
   if (ranked && !redrawing) tile.querySelector(".label")!.append(make("small", { className: "counts", textContent: statsText(record.stats, [...new Set<CrestCount>(["score", state.by, "circles", "lines", "arcs", "steps"])]) }));
   if (redrawing) tile.querySelector(".label")!.append(make("small", { className: "note", textContent: say("being_redrawn") }));
   if (!ranked && record.redrawing !== true) previewTile(tile, picture, "catalogue");
-  tile.addEventListener("click", () => openCrest(record.id));
 
   return make("li", {}, tile);
 };
@@ -440,7 +455,7 @@ const goTo = (type: string, fam = "") => {
   refresh(false);
   const bar = $("place");
   if (bar.getBoundingClientRect().top < 0) $("browse-views").scrollIntoView();
-  ((bar.hidden ? null : bar.querySelector<HTMLElement>("[data-focus]")) ?? $("grid").querySelector<HTMLElement>("button"))?.focus({ preventScroll: true });
+  ((bar.hidden ? null : bar.querySelector<HTMLElement>("[data-focus]")) ?? $("grid").querySelector<HTMLElement>("a"))?.focus({ preventScroll: true });
 };
 
 // A type's card: some of its crests, one from each of its largest families, with its name and what it holds.
@@ -458,12 +473,11 @@ const typeCard = (type: string, wide: boolean) => {
   }));
   pictures.setAttribute("aria-hidden", "true");
   const other = ja() ? WORDS.en[`cov_ch_${type}`] : WORDS.ja[`cov_ch_${type}`];
-  const card = make("button", { type: "button", className: "type-card" },
+  const card = pageLink(typePath(type), "type-card", () => goTo(type),
     pictures,
     make("span", { className: "type-name" }, make("strong", { textContent: say(`cov_ch_${type}`) }), make("small", { lang: ja() ? "en" : "ja", textContent: other })),
     make("span", { className: "type-holds", textContent: say("type_holds", { families: families.length, crests: size }) }));
   card.dataset.testid = `type-${type}`;
-  card.addEventListener("click", () => goTo(type));
   return make("li", wide ? { className: "wide" } : {}, card);
 };
 
@@ -474,14 +488,13 @@ const familyCard = (family: MotifFamily) => {
   picture.setAttribute("loading", "eager");
   const pic = make("span", { className: "pic" }, picture);
   pic.setAttribute("aria-hidden", "true");
-  const card = make("button", { type: "button", className: "family-card" },
+  const card = pageLink(familyPath(family.id), "family-card", () => goTo(family.chapter, family.id),
     pic,
     make("span", { className: "family-text" },
       make("strong", { textContent: termName(family) }),
       make("small", { lang: ja() ? "en" : "ja" }, ...(ja() ? [family.en] : [family.ja, make("span", { className: "family-reading", textContent: `（${family.reading}）` })])),
       make("small", { className: "family-size", textContent: crestsCount(FAMILY_SIZE.get(family.id)!) })));
   card.dataset.testid = `family-card-${family.id}`;
-  card.addEventListener("click", () => goTo(family.chapter, family.id));
   return make("li", {}, card);
 };
 
@@ -512,15 +525,14 @@ const paintPlace = (list: boolean, inType: (type: string) => number) => {
     const family = beside[at];
     const step = (to: number, key: string, mark: string) => {
       const next = beside[(to + beside.length) % beside.length];
-      const node = make("button", { type: "button", className: "fam-button", textContent: mark, title: termName(next) });
+      const node = pageLink(familyPath(next.id), "fam-button", () => goTo(state.type, next.id), mark);
+      node.title = termName(next);
       node.setAttribute("aria-label", say(key, { family: termName(next) }));
       node.dataset.testid = key;
-      node.addEventListener("click", () => goTo(state.type, next.id));
       return node;
     };
-    const back = make("button", { type: "button", className: "fam-button", textContent: `‹ ${say(`cov_ch_${state.type}`)}` });
+    const back = pageLink(typePath(state.type), "fam-button", () => goTo(state.type), `‹ ${say(`cov_ch_${state.type}`)}`);
     back.dataset.testid = "family-back";
-    back.addEventListener("click", () => goTo(state.type));
     const title = make("h3", { className: "place-name", tabIndex: -1 }, make("span", { textContent: termName(family) }), make("small", { lang: ja() ? "en" : "ja", textContent: ja() ? family.en : `${family.ja}（${family.reading}）` }), make("small", { className: "family-count", textContent: crestsCount(FAMILY_SIZE.get(family.id)!) }));
     title.dataset.focus = "";
     title.dataset.testid = "place-name";
@@ -633,10 +645,9 @@ const latestRow = ({ id, status, note }: (typeof LATEST_RELEASES)[number]["entri
   );
   const description = ja() ? LATEST_JAPANESE[id] : note;
   if (description) label.append(make("span", { className: "latest-note", lang: language.lang, textContent: description }));
-  const row = make("button", { className: "tile latest-row", type: "button" }, picture, label);
+  const row = pageLink(crestPath(id), "tile latest-row", () => void openCrest(id), picture, label);
   row.dataset.id = id;
   row.dataset.status = status;
-  row.addEventListener("click", () => openCrest(id));
   return make("li", {}, row);
 };
 
@@ -719,16 +730,14 @@ const refresh = (writeAddress = true) => {
     for (const panel of ["catalogue", "latest", "parts", "shortlist"]) $(`${panel}-panel`).hidden = panel !== view;
   }
   if (writeAddress) remember();
+  else paintTitle();
   const page = familyTab(state.tab);
   if (view === "parts") renderParts();
   else if (view === "book") bookPanel.show();
   else if (view === "shortlist") shortlist.render();
   else if (page === "browse" || page === "samurai") renderBrowse(view);
-  // The family tabs follow the hash. Render linked cells and clans before asking them to follow it.
-  if ($(`tab-${page}`).getAttribute("aria-selected") !== "true") {
-    if (page === "browse" || !writeAddress) history.replaceState(history.state, "", `#${page}`);
-    window.dispatchEvent(new Event("hashchange"));
-  }
+  // The family tabs follow the address. Render linked cells and clans before asking them to follow it.
+  if ($(`tab-${page}`).getAttribute("aria-selected") !== "true") window.dispatchEvent(new Event("hashchange"));
   familyHelp?.refresh?.();
   markReady($(page === "more" || page === "use" ? page : `${view}-panel`));
 };
@@ -745,7 +754,6 @@ const markReady = (panel: HTMLElement) => {
 };
 let colours: ReturnType<typeof mountColours> | null = null;
 const render = () => {
-  document.title = `Kamon Crests 家紋${language.lang === "ja" ? "：" : " — "}${say("home_title")}`;
   sayAll();
   colours?.refresh();
   refresh();
@@ -828,7 +836,7 @@ const paintPart = () => {
       : `${termName(picked)} ${ja() ? `（${picked.reading}）` : `(${picked.reading})`}: ${ja() ? picked.about.ja : picked.about.en}${kind === "part_arrangement" ? ` ${say(turned ? "about_axes" : "about_no_axes")}` : ""}`;
   $<HTMLButtonElement>("draw-part").disabled = partShapes.length === 0;
   const names: Record<string, string> = { frame: "frame", kind: "kind", motif: "motif", count: "count", arrangement: "arr", query: "q" };
-  $<HTMLAnchorElement>("more-part").href = `?${new URLSearchParams(Object.entries(filterOf(chip.dataset)).map(([key, value]) => [names[key], String(value)]))}`;
+  $<HTMLAnchorElement>("more-part").href = `./?${new URLSearchParams(Object.entries(filterOf(chip.dataset)).map(([key, value]) => [names[key], String(value)]))}`;
 };
 // Shows the pressed chip's part alone in the crest, or the whole crest when none is pressed.
 const rest = async () => {
@@ -936,15 +944,7 @@ const playDetail = async () => {
   await element.play();
 };
 
-const similarUrl = (id: string) => {
-  const url = new URL(location.href);
-  url.searchParams.delete("open");
-  url.searchParams.delete("part");
-  url.searchParams.set("similar", id);
-  url.searchParams.set("lang", language.lang);
-  return url.href;
-};
-const localClick = (event: MouseEvent) => event.button === 0 && !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey;
+const similarUrl = (id: string) => new URL(`${crestPath(id)}?similar=1&lang=${language.lang}`, root()).href;
 let detailRequest = 0;
 let similarRequest = 0;
 // The crests most like this one, as a row of tiles under the variants; a tile steps to that crest, and Back steps back.
@@ -1033,12 +1033,11 @@ const fillDetail = async (id: string, { play = false, similar = false, push = fa
   const book = BOOK_LINKS[id] ?? [];
   const second = SECOND_BOOK[id];
   $("detail-book").hidden = book.length === 0 && second === undefined;
-  $("detail-book").replaceChildren(...book.map(({ href, frame, page, row, col }) => {
+  $("detail-book").replaceChildren(...book.map(({ hash, frame, page, row, col }) => {
     const [one, place] = record.origin === "variant" ? ["book_parts", "book_parts_place"] : ["book_card", "book_card_place"];
     const name = book.length === 1 ? say(one) : say(place, { frame, page: say(`book_page_${page}`), row, col });
-    const query = new URL(href, location.href);
-    query.searchParams.set("lang", language.lang);
-    return make("a", { href: query.href, className: "fam-button", textContent: name });
+    const cell = new URL(`${bookPath({ frame, page })}?lang=${language.lang}#${hash}`, root());
+    return make("a", { href: cell.href, className: "fam-button", textContent: name });
   }));
   if (second !== undefined) $("detail-book").append(make("a", { href: `https://dl.ndl.go.jp/pid/780551/1/${second}`, className: "fam-button", textContent: say("book_second_card", { frame: second }) }));
   // Who contributed it, for a crest drawn by someone outside the maintainer (scripts/contributors.mjs), linked to their GitHub.
@@ -1061,15 +1060,13 @@ const fillDetail = async (id: string, { play = false, similar = false, push = fa
   const showName = (one: CrestRecord | null) => () => ($("variants-name").textContent = one === null ? say("variants_hint") : nameOf(one));
   $("variants").replaceChildren(
     ...kin.map((one) => {
-      const tile = make("button", { type: "button", className: "vtile" });
+      const tile = pageLink(crestPath(one.id), "vtile", () => void (one.id === detail.id ? null : fillDetail(one.id, { push: true })));
       tile.dataset.testid = `variant-${one.id}`;
       tile.dataset.id = one.id;
-      tile.setAttribute("aria-pressed", String(one.id === id));
       if (one.id === id) tile.setAttribute("aria-current", "true");
       const picture = document.createElement("kamon-crest");
       for (const [name, value] of [["crest", one.id], ["size", "52"], ["loading", "eager"], ["label", nameOf(one)]]) picture.setAttribute(name, value);
       tile.append(make("span", { className: "pic" }, picture), make("span", { className: "name", textContent: nameOf(one) }));
-      tile.addEventListener("click", () => void (one.id === detail.id ? null : fillDetail(one.id, { push: true })));
       for (const type of ["pointerenter", "focus"]) tile.addEventListener(type, showName(one));
       for (const type of ["pointerleave", "blur"]) tile.addEventListener(type, showName(null));
 
@@ -1153,7 +1150,7 @@ const openFromTab = (event: MouseEvent, id: string) => {
   event.preventDefault();
   void openCrest(id);
 };
-const bookPanel = mountBook({ language, say, asked, onOpen: openFromTab, onChange: remember });
+const bookPanel = mountBook({ language, say, asked: start.tab === "book" ? beneath() : null, onOpen: openFromTab, onChange: remember });
 const samurai = mountSamurai({
   say, ja, onOpen: openFromTab, preview: (tile, picture) => previewTile(tile, picture, "samurai"),
 });
@@ -1273,13 +1270,11 @@ const init = () => {
     refresh();
   });
   const followAddress = () => {
-    const params = new URLSearchParams(location.search);
-    const view = addressView(params);
+    const place = placeBeneath();
     // Back to an earlier place in the catalogue: its search and filters come back with it.
-    const choices = view === "catalogue" ? choicesOf(params) : {};
-    const same = Object.entries(choices).every(([key, value]) => state[key as keyof typeof state] === value);
-    if (view === state.tab && same) return;
-    Object.assign(state, choices, { tab: view });
+    const choices = { ...(place.tab === "catalogue" ? { ...choicesOf(beneath().searchParams), type: place.type, fam: place.fam } : {}), tab: place.tab };
+    if (Object.entries(choices).every(([key, value]) => state[key as keyof typeof state] === value)) return;
+    Object.assign(state, choices);
     refresh(false);
   };
   // Read the history entry before the shared tabs announce a change.
@@ -1323,11 +1318,11 @@ const init = () => {
   }
   window.addEventListener("popstate", () => {
     const params = new URLSearchParams(location.search);
-    const similar = manifest(params.get("similar") ?? "");
-    const record = similar ?? manifest(params.get("open") ?? "");
-    urlPart = similar === null ? params.get("part") : null;
+    const record = manifest(placeAt(location.href).crest ?? "");
+    const similar = params.get("similar") === "1";
+    urlPart = similar ? null : params.get("part");
     if (record === null) $<DetailViewElement>("detail").open = false;
-    else void openCrest(record.id, { play: false, similar: similar !== null, focus: true });
+    else void openCrest(record.id, { play: false, similar, focus: true });
   });
   $<DetailViewElement>("detail").addEventListener("kazoku-detailstep", (event) => {
     const next = neighbours(detail.id!)[(event as CustomEvent<DetailStepDetail>).detail.step < 0 ? 0 : 1];
@@ -1517,8 +1512,8 @@ const init = () => {
   }
   render();
   if (state.tab === "book" && state.open === null) bookPanel.focusCell();
-  if (state.tab === "samurai" && location.hash.startsWith("#sam-")) {
-    const card = document.getElementById(location.hash.slice(1));
+  if (state.tab === "samurai" && beneath().hash.startsWith("#sam-")) {
+    const card = document.getElementById(beneath().hash.slice(1));
     card?.scrollIntoView({ block: "nearest" });
     card?.focus({ preventScroll: true });
   }

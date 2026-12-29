@@ -9,7 +9,7 @@ export type BookCell = BookSearchCell & {
   status: "drawn" | "missing" | "held";
 };
 
-export type BookLinks = Record<string, { href: string; frame: number; page: "L" | "R"; row: number; col: number }[]>;
+export type BookLinks = Record<string, { hash: string; frame: number; page: "L" | "R"; row: number; col: number }[]>;
 
 type BookCounts = Record<BookCell["status"] | "cells", number>;
 export type BookData = {

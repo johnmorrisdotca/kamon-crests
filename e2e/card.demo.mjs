@@ -19,7 +19,7 @@ const overlaps = (page) =>
 for (const [name, viewport] of SIZES) {
   test(`keeps every control on the card clear of the others, on each tab (${name})`, async ({ page }) => {
     await page.setViewportSize(viewport);
-    await page.goto("/?open=maru-ni-mitsuba-aoi");
+    await page.goto("/crest/maru-ni-mitsuba-aoi/");
     await settleCard(page);
     expect(await overlaps(page), "About").toEqual([]);
     await showTab(page, "Draw");
@@ -44,7 +44,7 @@ for (const [name, viewport] of SIZES) {
   for (const id of ["izutsu", "maru-ni-mitsuba-aoi"]) {
     test(`keeps the widths key below the drawing and clear of the controls (${name}, ${id})`, async ({ page }) => {
       await page.setViewportSize(viewport);
-      await page.goto(`/?open=${id}`, { waitUntil: "domcontentloaded" });
+      await page.goto(`/crest/${id}/`, { waitUntil: "domcontentloaded" });
       const card = page.getByTestId("detail");
       const crest = page.getByTestId("detail-crest");
       await settleCard(page);
@@ -97,7 +97,7 @@ for (const [name, viewport] of SIZES) {
 
 test("stacks the window on a phone in one column: the drawing first, then its player, then the name, with no sideways scroll", async ({ page }) => {
   await page.setViewportSize(SIZES[1][1]);
-  await page.goto("/?open=mitsuba-aoi", { waitUntil: "domcontentloaded" });
+  await page.goto("/crest/mitsuba-aoi/", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   const order = [];
   for (const id of ["detail-crest", "caption", "player", "speed", "detail-title"]) {
@@ -111,20 +111,20 @@ test("stacks the window on a phone in one column: the drawing first, then its pl
 });
 
 test("says a crest's note on its card, in the page's language, and shows none for a crest that has none", async ({ page }) => {
-  await page.goto("/?open=maru-ni-hidari-manji", { waitUntil: "domcontentloaded" });
+  await page.goto("/crest/maru-ni-hidari-manji/", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   const note = page.getByTestId("crest-note");
   await expect(note).toHaveText("The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika.");
-  await page.goto("/?open=maru-ni-hidari-manji&lang=ja", { waitUntil: "domcontentloaded" });
+  await page.goto("/crest/maru-ni-hidari-manji/?lang=ja", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   await expect(note).toHaveText("卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。");
-  await page.goto("/?open=janome", { waitUntil: "domcontentloaded" });
+  await page.goto("/crest/janome/", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   await expect(page.getByTestId("detail")).toBeVisible();
   await expect(note).toBeHidden();
 });
 
 test("a quick second tap on a button presses it again and never zooms the page on a phone", async ({ page }) => {
-  await page.goto("/?open=kikyo");
+  await page.goto("/crest/kikyo/");
   expect(await page.evaluate(() => getComputedStyle(document.documentElement).touchAction)).toBe("manipulation");
 });

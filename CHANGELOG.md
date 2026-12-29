@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **Every place on the site has a page and an address of its own.** A type of crest is at `plants/`, a family at `plants/fuji/`, a crest at `crest/sagari-fuji/` and a page of the 1892 book at `book/39-r/`; the views, the releases, the groups of parts and the tabs have theirs too, and Search is at `search/`. Each page has its own title and description, so a shared link or a search result says which crest it is. The cards and crests are links, which also open in a new tab. What you search for, filter and sort by stays after the `?`. Links of the earlier form (`?open=`, `?tab=`) no longer open their crest or tab. サイトのどの場所にも、それぞれのページとアドレスができました。紋の分類は `plants/`、系統は `plants/fuji/`、家紋は `crest/sagari-fuji/`、1892年の紋帳のページは `book/39-r/` です。表示の種類、リリース、部品の種類、タブにもそれぞれのアドレスがあり、検索は `search/` に移りました。ページごとに題名と説明があるので、送ったリンクや検索結果から、どの家紋のページかが分かります。カードと家紋はリンクになり、新しいタブでも開けます。検索の言葉、絞り込み、並べ替えは、これまでどおり `?` の後に付きます。以前の形のリンク（`?open=`、`?tab=`）では、その家紋やタブは開かなくなりました。
+
 ## [1.35.0] - 2026-12-29
 
 ### Changed

@@ -8,7 +8,7 @@ import { headerLink } from "./header.mjs";
 
 const PAGES = [
   ["/", "demo"],
-  ["/search.html", "search"],
+  ["/search/", "search"],
   ["/coverage/", "coverage"],
   ["/build/", "build"],
   ["/api.html", "api"],
@@ -44,7 +44,7 @@ for (const [path, here] of PAGES) {
     await expect(current).toHaveAttribute("data-say", SAY[here]);
     // The same links go to the same places from every page.
     const origin = new URL(page.url()).origin;
-    const destinations = [`${origin}/`, `${origin}/search.html`, `${origin}/build/`, `${origin}/coverage/`, `${origin}/docs/`, `${origin}/api.html`, `${REPO}/blob/main/docs/guides/draw-a-crest.md`];
+    const destinations = [`${origin}/`, `${origin}/search/`, `${origin}/build/`, `${origin}/coverage/`, `${origin}/docs/`, `${origin}/api.html`, `${REPO}/blob/main/docs/guides/draw-a-crest.md`];
     for (const links of [pageLinks(page), menuLinks(page)]) {
       expect(await links.evaluateAll((nodes) => nodes.map((node) => node.href))).toEqual(destinations);
     }

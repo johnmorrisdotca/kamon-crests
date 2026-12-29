@@ -4,7 +4,7 @@ import { expect, test } from "@playwright/test";
 import { listedIds } from "./card-ready.mjs";
 
 test("lists the parts of a kind with their Japanese, reading and what they are, and finds their crests", async ({ page }) => {
-  await page.goto("/?tab=parts&group=object");
+  await page.goto("/parts/object/");
   const tomoe = page.getByTestId("part-tomoe");
   await expect(tomoe).toContainText("巴");
   await expect(tomoe).toContainText("ともえ");

@@ -9,8 +9,8 @@ export const settleCard = async (page, minimum = 1) => {
   await expect.poll(async () => {
     settled = await card.evaluate(async (dialog, { minimum }) => {
       const crest = dialog.querySelector("#detail-crest[crest]");
-      const requested = new URL(window.location.href).searchParams.get("open");
-      if (requested === null || crest?.getAttribute("crest") !== requested) return null;
+      const requested = /\/crest\/([^/]+)\/$/.exec(window.location.pathname)?.[1];
+      if (requested === undefined || crest?.getAttribute("crest") !== requested) return null;
 
       const ready = crest.ready;
       if (!(await ready)) return null;

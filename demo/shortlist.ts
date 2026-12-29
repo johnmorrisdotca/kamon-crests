@@ -1,3 +1,4 @@
+import { root } from "./routes.js";
 import { byId as $, make } from "./dom.js";
 import type { BookLinks } from "./site-data.js";
 import type { DemoLanguage, Say } from "../scripts/demo-words.js";
@@ -48,8 +49,7 @@ export function mountShortlist({ asked, say, lang, show, onChange, bookLinks }: 
   });
   const artwork = (id: string, revision = pins.get(id)) => drawings.get(keyOf(id, revision)) ?? undefined;
   const url = () => {
-    const address = new URL(location.pathname, location.origin);
-    address.searchParams.set("tab", "shortlist");
+    const address = new URL("shortlist/", root());
     address.searchParams.set("lang", lang());
     writeUrl(address.searchParams);
 

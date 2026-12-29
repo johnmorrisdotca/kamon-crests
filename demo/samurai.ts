@@ -1,4 +1,5 @@
 // The Samurai tab uses its own cards and the same crest dialog as the catalogue.
+import { crestPath } from "./routes.js";
 import { byId as $, make } from "./dom.js";
 import type { KamonCrestElement } from "../src/element.js";
 import type { Say } from "../scripts/demo-words.js";
@@ -24,8 +25,7 @@ export function mountSamurai({ say, ja, onOpen, preview }: SamuraiOptions) {
     picture.setAttribute("size", "88");
     picture.setAttribute("loading", "eager");
     const label = make("span", { className: "label" }, make("span", { className: "name", textContent: name }));
-    const address = new URLSearchParams({ tab: "samurai", open: id, lang: ja() ? "ja" : "en" });
-    const link = make("a", { className: "tile sam-crest", href: `?${address}`, title: say("sam_open") },
+    const link = make("a", { className: "tile sam-crest", href: `${crestPath(id)}?lang=${ja() ? "ja" : "en"}`, title: say("sam_open") },
       make("span", { className: "pic" }, picture), label);
     link.dataset.testid = `sam-crest-${id}`;
     link.addEventListener("click", (event) => onOpen(event, id));

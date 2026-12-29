@@ -10,13 +10,13 @@ test("ranks every crest from the simplest, each with its counts under it, withou
   await expect(page.getByTestId("grid").locator(".counts")).toHaveCount(0);
   const all = (await listedIds(page)).length;
   await page.locator("#view-complexity").and(page.getByRole("button", { name: "Complexity", exact: true })).click();
-  await expect(page).toHaveURL(/tab=complexity/);
+  await expect(page).toHaveURL(/\/complexity\//);
   await expect(page.locator("#view-complexity").and(page.getByRole("button", { name: "Complexity", exact: true }))).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByTestId("blurb")).toContainText("from the simplest to the most complex");
   await showAll(page);
   await expect(page.getByTestId("grid").locator("li")).toHaveCount(all);
   // The crests still being redrawn show no counts: theirs would be of a traced drawing.
-  const waiting = await page.getByTestId("grid").locator("li button.redrawing").count();
+  const waiting = await page.getByTestId("grid").locator("li a.redrawing").count();
   expect(waiting, "some crests are still being redrawn").toBeGreaterThan(0);
   await expect(page.getByTestId("grid").locator(".counts")).toHaveCount(all - waiting);
   await expect(page.getByTestId("tile-janome").locator(".counts")).toHaveText("Score 15 · Circles 2 · Ruled lines 0 · Arcs 2 · Steps 8");
@@ -28,7 +28,7 @@ test("ranks every crest from the simplest, each with its counts under it, withou
   const ranked = await scores(page);
   expect(ranked).toEqual([...ranked].sort((a, b) => a - b));
   // The crests still traced from the book are greyed, say so, and come last.
-  const redrawing = await page.getByTestId("grid").locator("li button").evaluateAll((tiles) => tiles.map((tile) => tile.classList.contains("redrawing")));
+  const redrawing = await page.getByTestId("grid").locator("li a").evaluateAll((tiles) => tiles.map((tile) => tile.classList.contains("redrawing")));
   expect(redrawing.filter(Boolean)).toHaveLength(waiting);
   expect(redrawing.slice(-waiting).every(Boolean)).toBe(true);
   await expect(page.getByTestId("tile-fuji-no-maru").locator(".note")).toHaveText("Being redrawn");
@@ -38,7 +38,7 @@ test("ranks every crest from the simplest, each with its counts under it, withou
 });
 
 test("ranks by any count, either way, and narrows by the parts chips", async ({ page }) => {
-  await page.goto("/?tab=complexity");
+  await page.goto("/complexity/");
   await page.getByTestId("filters-toggle").click();
   await page.getByTestId("sort-row").getByRole("button", { name: "Circles" }).click();
   await page.getByTestId("order-row").getByRole("button", { name: "Most complex first" }).click();
@@ -59,7 +59,7 @@ test("ranks by any count, either way, and narrows by the parts chips", async ({ 
   await page.locator("#view-catalogue").and(page.getByRole("button", { name: "Catalogue", exact: true })).click();
   expect(await listedIds(page)).toHaveLength(ids.length);
   await expect(page.getByTestId("sort-row")).toBeHidden();
-  await page.goto("/?tab=complexity&by=steps&order=desc&lang=ja&q=janome");
+  await page.goto("/complexity/?by=steps&order=desc&lang=ja&q=janome");
   const complexity = page.locator("#view-complexity");
   await expect(complexity).toHaveAccessibleName("複雑さ");
   await expect(complexity).toHaveAttribute("aria-pressed", "true");
@@ -68,7 +68,7 @@ test("ranks by any count, either way, and narrows by the parts chips", async ({ 
 });
 
 test("opens a ranked crest's card and draws it", async ({ page }) => {
-  await page.goto("/?tab=complexity&q=mikazuki");
+  await page.goto("/complexity/?q=mikazuki");
   await page.getByTestId("tile-mikazuki").click();
   await expect(page.getByTestId("detail")).toBeVisible();
   await expect(page.getByTestId("stats").locator(".fact").filter({ has: page.getByText("Circles", { exact: true }) }).locator("dd")).toHaveText("2");
@@ -79,7 +79,7 @@ test("opens a ranked crest's card and draws it", async ({ page }) => {
 });
 
 test("shows a crest still being redrawn finished, with a note and nothing to play", async ({ page }) => {
-  await page.goto("/?open=fuji-no-maru", { waitUntil: "domcontentloaded" });
+  await page.goto("/crest/fuji-no-maru/", { waitUntil: "domcontentloaded" });
   await settleDraw(page);
   await expect(page.getByTestId("detail")).toBeVisible();
   await expect(page.getByTestId("caption")).toHaveText("Being redrawn as a compass construction");
@@ -91,7 +91,7 @@ test("shows a crest still being redrawn finished, with a note and nothing to pla
   await expect(crest.locator("svg style")).toHaveCount(0);
   expect(await crest.locator("svg").evaluate((svg) => svg.getAnimations({ subtree: true }).length)).toBe(0);
   // A crest that has its construction keeps its player.
-  await page.goto("/?open=katabami", { waitUntil: "domcontentloaded" });
+  await page.goto("/crest/katabami/", { waitUntil: "domcontentloaded" });
   await settleDraw(page);
   await expect(page.getByTestId("player")).toBeVisible();
   await expect(page.getByTestId("stats")).toContainText("Circles");

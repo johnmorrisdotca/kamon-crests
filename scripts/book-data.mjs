@@ -145,11 +145,10 @@ export function bookData(index, manifest, familyLabels, states, coverage = []) {
     const { status, crestIds = [] } = states.cells[key];
     const record = status === "drawn" ? byId.get(crestIds[0]) : undefined;
     if (crestIds.length > 0) {
-      const query = new URLSearchParams({ tab: "book", frame: String(frame), page });
-      const href = "?" + query.toString() + "#cell-" + bookCellKey(location);
+      const hash = "cell-" + bookCellKey(location);
       for (const id of crestIds) {
         if (!links.has(id)) links.set(id, []);
-        links.get(id).push({ href, ...location });
+        links.get(id).push({ hash, ...location });
       }
     }
     return {

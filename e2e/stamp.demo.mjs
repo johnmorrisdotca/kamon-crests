@@ -42,7 +42,7 @@ test("asks for no script or stylesheet without its stamp, on the page and in a c
     const url = new URL(request.url());
     if (url.origin === new URL(baseURL).origin && /\.(js|css)$/.test(url.pathname)) asked.push(url);
   });
-  await page.goto("/?fam=icho");
+  await page.goto("/plants/icho/");
   await page.getByTestId("tile-mitsu-icho").click();
   await settleCard(page);
   await expect(page.getByTestId("detail")).toBeVisible();

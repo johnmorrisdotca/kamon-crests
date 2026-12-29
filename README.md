@@ -156,8 +156,8 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
   <br>家紋ごとにモジュールがあり、ID から読み込めます。名前・読み・家・現在の使用者を収めた一覧データもあります。
 - Search by name, reading, house, user, motif family or a description such as "three hollyhock leaves in a ring". Exact names come first.
   <br>名前・読み・家・使用者・図柄の系統や、「丸に三つ葵」のような説明から探せます。名前が完全に一致する紋が最初に出ます。
-- Similar crest rankings by motif, frame, arrangement and silhouette. Follow **Similar crests** from any crest in the demo, or open a link with `?similar=<id>`.
-  <br>図柄・枠・配置・シルエットをもとに、似ている家紋を順に表示します。デモで家紋を開き、**似ている家紋**を選ぶか、`?similar=<id>` を付けたリンクを開いてください。
+- Similar crest rankings by motif, frame, arrangement and silhouette. Follow **Similar crests** from any crest in the demo, or open a link such as `crest/<id>/?similar=1`.
+  <br>図柄・枠・配置・シルエットをもとに、似ている家紋を順に表示します。デモで家紋を開き、**似ている家紋**を選ぶか、`crest/<id>/?similar=1` のようなリンクを開いてください。
 - The order of the crest books: every crest has a family (the motif it is a version of), a plain form it is a variant of, a kind of variant and a catalogue number, and the catalogue and the manifest follow them ([families](./docs/guides/parts-and-search.md#families-and-the-books-order)).
   <br>紋帳の順に並べます。どの家紋にも、系統（どの図柄の仲間か）、基本形、変わり紋の種類、通し番号があり、家紋一覧と一覧データはこの順に従います。[家紋帳の順と「種類」](./docs/guides/ja/parts-and-search.md#家紋帳の順と種類)をご覧ください。
 - A `<kamon-crest>` custom element, with colour, size, animation, speed, loop (with a choice of ways for the finished crest to leave) and replay, and `controls` to pause, step and scrub the drawing.

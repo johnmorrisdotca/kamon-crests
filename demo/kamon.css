@@ -63,7 +63,7 @@ button.tile:hover, a.tile:hover { border-color: var(--ink); }
 .type-grid, .family-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .type-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .type-grid .wide { grid-column: span 2; }
-.type-card, .family-card { width: 100%; height: 100%; border: 1px solid var(--rule); border-radius: 14px; background: var(--surface); color: inherit; font: inherit; text-align: start; cursor: pointer; }
+.type-card, .family-card { width: 100%; height: 100%; border: 1px solid var(--rule); border-radius: 14px; background: var(--surface); color: inherit; font: inherit; text-align: start; text-decoration: none; cursor: pointer; }
 .type-card:hover, .family-card:hover { border-color: var(--ink); }
 .type-card:focus-visible, .family-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .type-card { display: grid; grid-template-rows: 1fr auto auto; gap: 4px; padding: 14px; }

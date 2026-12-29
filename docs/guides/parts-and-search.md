@@ -65,7 +65,7 @@ Fluent readers are welcome to review the [Japanese and English search terms](../
 
 ## Similar crests
 
-Under the Variants row of a crest card, a row of similar crests is always shown. A link such as `?similar=maru-ni-mitsuba-aoi` opens a crest with that row in view. Each result steps to that crest and its own row. In code, pass a result's id back to `similarTo` to take the same step.
+Under the Variants row of a crest card, a row of similar crests is always shown. A link such as `crest/maru-ni-mitsuba-aoi/?similar=1` opens a crest with that row in view. Each result steps to that crest and its own row. In code, pass a result's id back to `similarTo` to take the same step.
 
 ```ts
 import { similarTo, similarityBetween } from "@johnmorrisdotca/kamon-crests/similar";

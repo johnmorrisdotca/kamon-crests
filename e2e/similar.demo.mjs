@@ -5,7 +5,7 @@ import { closeButton, settleCard, showTab } from "./card-ready.mjs";
 test("shows a crest's most similar crests under its variants, steps from one to the next, and Back steps back", async ({ page }) => {
   const requests = [];
   page.on("request", (request) => requests.push(request.url()));
-  await page.goto("/?open=maru-ni-mitsuba-aoi&lang=en");
+  await page.goto("/crest/maru-ni-mitsuba-aoi/?lang=en");
   await settleCard(page);
   await showTab(page, "Similar crests");
   const dialog = page.getByTestId("detail");
@@ -14,13 +14,13 @@ test("shows a crest's most similar crests under its variants, steps from one to 
   await expect(tiles).toHaveCount(12);
   await expect(tiles.first()).toContainText("Three hollyhock leaves");
   await expect(tiles.first()).toContainText("Framed and unframed pair");
-  await expect(tiles.first()).toHaveAttribute("href", /[?&]similar=mitsuba-aoi\b/);
+  await expect(tiles.first()).toHaveAttribute("href", /\/crest\/mitsuba-aoi\/\?.*similar=1/);
   await tiles.first().click();
-  await expect(page).toHaveURL(/[?&]similar=mitsuba-aoi\b/);
+  await expect(page).toHaveURL(/\/crest\/mitsuba-aoi\/\?.*similar=1/);
   await expect(dialog.getByTestId("detail-crest")).toHaveAttribute("crest", "mitsuba-aoi");
-  await expect(tiles.first()).toHaveAttribute("href", /[?&]similar=maru-ni-mitsuba-aoi\b/);
+  await expect(tiles.first()).toHaveAttribute("href", /\/crest\/maru-ni-mitsuba-aoi\/\?.*similar=1/);
   await page.goBack();
-  await expect(page).toHaveURL(/[?&]open=maru-ni-mitsuba-aoi\b/);
+  await expect(page).toHaveURL(/\/crest\/maru-ni-mitsuba-aoi\//);
   await expect(dialog.getByTestId("detail-crest")).toHaveAttribute("crest", "maru-ni-mitsuba-aoi");
   await dialog.getByRole("group", { name: "Similar by" }).getByRole("button", { name: "Shape" }).click();
   await expect(dialog.getByRole("button", { name: "Shape" })).toHaveAttribute("aria-pressed", "true");
@@ -32,7 +32,7 @@ test("shows a crest's most similar crests under its variants, steps from one to 
 });
 
 test("a Japanese direct link opens the crest with its similar crests in view", async ({ page }) => {
-  await page.goto("/?similar=maru-ni-mitsuba-aoi&lang=ja");
+  await page.goto("/crest/maru-ni-mitsuba-aoi/?similar=1&lang=ja");
   const dialog = page.getByTestId("detail");
   await expect(dialog.getByRole("heading", { name: "似ている家紋" })).toBeFocused();
   const first = dialog.getByTestId("similar-list").getByRole("link").first();
@@ -52,7 +52,7 @@ for (const [lang, loading] of [["en", "Loading similar crests"], ["ja", "似て�
     // Phone, a width where the heading's controls wrap, and a desk.
     for (const width of [390, 500, 1280]) {
       await page.setViewportSize({ width, height: 900 });
-      await page.goto(`/?similar=mitsuba-aoi&lang=${lang}&w=${width}`);
+      await page.goto(`/crest/mitsuba-aoi/?similar=1&lang=${lang}&w=${width}`);
       const dialog = page.getByTestId("detail");
       await expect(dialog.getByRole("status").filter({ hasText: loading })).toBeVisible();
       const head = await dialog.locator(".similar-head").boundingBox();
@@ -65,7 +65,7 @@ for (const [lang, loading] of [["en", "Loading similar crests"], ["ja", "似て�
 }
 
 test("keeps keyboard focus in the card when a similar crest is opened from the keyboard, then goes on to the next control", async ({ page, browserName }) => {
-  await page.goto("/?open=maru-ni-mitsuba-aoi&lang=en");
+  await page.goto("/crest/maru-ni-mitsuba-aoi/?lang=en");
   await settleCard(page);
   await showTab(page, "Similar crests");
   const dialog = page.getByTestId("detail");
@@ -75,7 +75,7 @@ test("keeps keyboard focus in the card when a similar crest is opened from the k
   await page.keyboard.press("Enter");
   await expect(dialog.getByTestId("detail-crest")).toHaveAttribute("crest", "mitsuba-aoi");
   await expect(dialog.getByRole("heading", { name: "Similar crests" })).toBeFocused();
-  await expect(tiles.first()).toHaveAttribute("href", /[?&]similar=maru-ni-mitsuba-aoi\b/);
+  await expect(tiles.first()).toHaveAttribute("href", /\/crest\/maru-ni-mitsuba-aoi\/\?.*similar=1/);
   // Safari's Tab skips buttons by default.
   if (browserName === "webkit") return;
   await page.keyboard.press("Tab");

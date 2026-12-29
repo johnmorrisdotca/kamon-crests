@@ -12,7 +12,7 @@ test("opens Latest with the keyboard and keeps the chosen release in the URL", a
   for (let step = 0; step < steps; step += 1) await page.keyboard.press("ArrowRight");
   await expect(tab).toBeFocused();
   await expect(tab).toHaveAttribute("aria-pressed", "true");
-  await expect(page).toHaveURL(/tab=latest/);
+  await expect(page).toHaveURL(/\/latest\/$/);
   await expect(page.getByTestId("catalogue-panel")).toBeHidden();
 
   const releases = page.getByTestId("latest-panel").locator(".latest-release");
@@ -25,7 +25,7 @@ test("opens Latest with the keyboard and keeps the chosen release in the URL", a
   await choices.nth(1).click();
   await expect(releases).toHaveCount(1);
   await expect(releases).toHaveAttribute("data-version", listed[1]);
-  await expect(page).toHaveURL((url) => url.searchParams.get("release") === listed[1]);
+  await expect(page).toHaveURL((url) => url.pathname === `/latest/${listed[1]}/`);
   await expect(releases.getByRole("heading")).toBeFocused();
   await page.reload();
   await expect(tab).toHaveAttribute("aria-pressed", "true");
@@ -33,7 +33,7 @@ test("opens Latest with the keyboard and keeps the chosen release in the URL", a
 });
 
 test("opens the regular crest card from a Latest row", async ({ page }) => {
-  await page.goto("/?tab=latest");
+  await page.goto("/latest/");
   const first = page.getByTestId("latest-panel").locator(".latest-row").first();
   const id = await first.getAttribute("data-id");
   const name = await first.locator(".latest-name").textContent();
@@ -43,7 +43,7 @@ test("opens the regular crest card from a Latest row", async ({ page }) => {
   await settleCard(page);
   await expect(page.getByTestId("detail")).toBeVisible();
   await expect(page.getByTestId("detail-title")).toHaveText(name);
-  await expect(page).toHaveURL(new RegExp(`tab=latest&open=${id}$`));
+  await expect(page).toHaveURL(new RegExp(`/crest/${id}/$`));
   await closeButton(page).click();
   await expect(first).toBeFocused();
   await expect(page.getByTestId("latest-panel")).toBeVisible();
@@ -52,7 +52,7 @@ test("opens the regular crest card from a Latest row", async ({ page }) => {
 test("localizes the release list in Japanese and fits each cloth without horizontal scrolling", async ({ page }) => {
   const panel = page.getByTestId("latest-panel");
   for (const cloth of ["green", "blue", "red", "black", "wood"]) {
-    await page.goto(`/?tab=latest&lang=ja&cloth=${cloth}`);
+    await page.goto(`/latest/?lang=ja&cloth=${cloth}`);
     await expect(page.getByRole("button", { name: "最新" })).toHaveAttribute("aria-pressed", "true");
     const root = page.locator("html");
     await expect(root).toHaveAttribute("data-cloth", cloth);
@@ -70,7 +70,7 @@ test("localizes the release list in Japanese and fits each cloth without horizon
 });
 
 test("uses the shared Latest search, keeps the entry order and clears the filters", async ({ page }) => {
-  await page.goto("/?tab=latest&lang=en");
+  await page.goto("/latest/?lang=en");
   const panel = page.getByTestId("latest-panel");
   const { totals, entries, picked } = await page.evaluate(async () => {
     const { releases } = await import("/latest-data.js");
