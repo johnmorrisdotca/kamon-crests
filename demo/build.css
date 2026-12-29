@@ -5,7 +5,7 @@
 .bld-colours { grid-area: colours; min-width: 0; }
 .bld-pic { display: flex; justify-content: center; padding: 10px; border-radius: 12px; background: color-mix(in srgb, var(--ink) 5%, transparent); color: var(--crest-ink, var(--ink)); }
 .bld-pic svg { display: block; background: var(--crest-paper, transparent); width: min(100%, 340px); height: auto; aspect-ratio: 1; }
-@media (max-width: 760px) { .bld-pic { padding: 6px; } .bld-pic svg { width: min(100%, 230px); } }
+@media (max-width: 760px) { .bld-pic { padding: 6px; } .bld-pic svg { width: min(100%, 190px); } }
 .bld-name { margin: 0; display: grid; gap: 2px; font-size: 1.15rem; line-height: 1.25; overflow-wrap: anywhere; }
 .bld-name small { color: var(--muted); font-size: .8rem; font-weight: 600; }
 .bld-controls { grid-area: controls; display: grid; gap: 10px; min-width: 0; align-content: start; }
@@ -14,6 +14,7 @@
 @media (max-width: 900px) { .bld-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .bld-tabs button { min-height: 52px; min-width: 0; display: grid; gap: 1px; align-content: center; padding: 4px 2px; text-align: center; }
 .bld-tabs button span { font-size: .72rem; font-weight: 700; letter-spacing: .04em; }
+@media (max-width: 760px) { .bld-tabs button { min-height: 44px; } }
 .bld-tabs button small { color: var(--ink); font-size: .78rem; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .bld-tabs button[aria-selected="true"] small { color: inherit; }
 .bld-chips { min-height: 3rem; align-content: start; }

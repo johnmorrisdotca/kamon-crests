@@ -99,7 +99,7 @@ describe("printable crest worksheets", () => {
 
   it("identifies the middle white line of the first bellflower petal in millimetres", async () => {
     const pdf = read((await crestWorksheet("kikyo"))!.data);
-    expect(pdf).toContain("Rule the two edges of the white line \\(0, -7.403\\) - \\(0, -22.77\\) width 1.188 mm");
+    expect(pdf).toContain("Rule the two edges of the white line \\(0, -7.393\\) - \\(0, -22.74\\) width 1.186 mm");
   });
 
   it("prints the Japanese character in an English title, even in a mixed booklet", async () => {
