@@ -59,7 +59,7 @@ await takePictures({
     {
       subject: "hero",
       views: ["desk", "phone"],
-      url: "/?lang=en&help=off&kind=plant",
+      url: "/?lang=en&help=off",
       ready: READY,
       height: 900,
       async prepare(page, { view }) {
