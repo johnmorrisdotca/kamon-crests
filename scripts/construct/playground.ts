@@ -1,7 +1,7 @@
 import type { Shape } from "../../src/render.js";
 import { lobedFrame } from "../crests/drawn/mokko-variants.ts";
 import { Builder, RING_GAP, WEIGHT } from "./builder.ts";
-import { arcTo, carveWhere, disc, inside, onCircle, pieceEnd, pieceStart, type Region, seg, thickArc, thickSeg, toPath, type V } from "./compass.ts";
+import { arcTo, boxesMeet, boxOf, carveWhere, disc, inside, pieceStart, type Region, seg, thickArc, thickSeg, toPath, type V } from "./compass.ts";
 import { C0, ngonPoints, poly, R } from "./geo.ts";
 import type { PathSegment } from "./path-writer.ts";
 
@@ -82,22 +82,10 @@ export const edgesOf = (path: PathSegment[]): Region => {
 
 type ReadPath = (d: string) => PathSegment[];
 
-// Include the four extrema of an arc only when they lie on its sweep.
 const bounds = (edges: Region) => {
-  const points = edges.flatMap((edge) => {
-    const ends = [pieceStart(edge), pieceEnd(edge)];
-    if (edge.t === "L") return ends;
-    const first = Math.min(edge.a0, edge.a1);
-    const last = Math.max(edge.a0, edge.a1);
-    const quarter = Math.PI / 2;
-    for (let i = Math.ceil(first / quarter); i * quarter < last; i += 1) {
-      ends.push(onCircle(edge.c, edge.r, i * quarter));
-    }
-    return ends;
-  });
-  const xs = points.map(([x]) => x);
-  const ys = points.map(([, y]) => y);
-  return { left: Math.min(...xs), right: Math.max(...xs), bottom: Math.min(...ys), top: Math.max(...ys) };
+  const boxes = edges.map(boxOf);
+  const ends = (side: number) => boxes.map((box) => box[side]);
+  return { left: Math.min(...ends(0)), right: Math.max(...ends(1)), bottom: Math.min(...ends(2)), top: Math.max(...ends(3)) };
 };
 
 export const centrePart = (shapes: Shape[], read: ReadPath) => {
@@ -142,13 +130,18 @@ export const behind = (back: Shape[], front: Shape[], read: ReadPath) => {
     );
     if (!nearby.length) return [shape];
     const covers = nearby.map((one) => one.edges);
-    const margins = covers.flat().flatMap((edge) => {
+    const own: [number, number, number, number] = [box.left, box.right, box.bottom, box.top];
+    const margins = covers.flat().filter((edge) => boxesMeet(boxOf(edge), own, 2 * gap)).flatMap((edge) => {
       const cap = disc(pieceStart(edge), gap);
       if (edge.t === "L") return [cap, thickSeg(edge.a, edge.b, 2 * gap)];
       if (edge.r <= gap) return [cap, disc(edge.c, edge.r + gap)];
       return [cap, thickArc(edge.c, edge.r, 2 * gap, edge.a0, edge.a1)];
     });
-    const cut = (regions: Region[]) => clipped(shape, edges, regions.flat(), (p) => !regions.some((region) => inside(region, p)));
+    const cut = (regions: Region[]) => {
+      const held = regions.map((region) => ({ region, box: bounds(region) }));
+      return clipped(shape, edges, regions.flat(), (p) => !held.some(({ region, box: at }) =>
+        p[0] >= at.left && p[0] <= at.right && p[1] >= at.bottom && p[1] <= at.top && inside(region, p)));
+    };
     try {
       return cut([...covers, ...margins]);
     } catch {

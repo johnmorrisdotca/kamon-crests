@@ -222,6 +222,23 @@ const crossings = (p: Piece, q: Piece): V[] => {
   return points.filter((x) => paramOn(p, x) !== null && paramOn(q, x) !== null);
 };
 
+/** The upright box round a piece: left, right, bottom, top. An arc's holds the extremes its sweep passes. */
+export const boxOf = (piece: Piece): [number, number, number, number] => {
+  const points = [pieceStart(piece), pieceEnd(piece)];
+  if (piece.t === "A") {
+    const last = Math.max(piece.a0, piece.a1);
+    for (let i = Math.ceil(Math.min(piece.a0, piece.a1) / (Math.PI / 2)); (i * Math.PI) / 2 < last; i += 1) points.push(onCircle(piece.c, piece.r, (i * Math.PI) / 2));
+  }
+  const xs = points.map(([x]) => x);
+  const ys = points.map(([, y]) => y);
+
+  return [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+};
+
+/** Whether two boxes meet, or come within `gap` of it. */
+export const boxesMeet = (a: number[], b: number[], gap = 1e-3): boolean =>
+  a[0] <= b[1] + gap && b[0] <= a[1] + gap && a[2] <= b[3] + gap && b[2] <= a[3] + gap;
+
 /** Whether a point is inside a closed outline (a ray is cast to the right and its crossings counted). */
 export const inside = (region: Region, point: V): boolean => {
   let n = 0;
@@ -330,10 +347,11 @@ const joined = (loop: Region): Region => {
  */
 export const carveWhere = (outlines: Piece[], inked: (point: V) => boolean): Region[] => {
   const kept: Piece[] = [];
+  const boxes = outlines.map(boxOf);
   outlines.forEach((p, i) => {
     const cuts = [0, 1];
     outlines.forEach((q, j) => {
-      if (j === i) return;
+      if (j === i || !boxesMeet(boxes[i], boxes[j])) return;
       for (const x of crossings(p, q)) cuts.push(paramOn(p, x) ?? 0);
     });
     cuts.sort((a, b) => a - b);
