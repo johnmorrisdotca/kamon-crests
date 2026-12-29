@@ -2,9 +2,9 @@
 // without the one-module-per-crest entries, so this puts back the addresses the old one-page reference had.
 import { readFileSync, writeFileSync } from "node:fs";
 
-import { FAMILY_SCRIPT, familyUnreviewed } from "@johnmorrisdotca/kazoku-ui/family-template";
+import { familyUnreviewed } from "@johnmorrisdotca/kazoku-ui/family-template";
 import { WORDS } from "./demo-words.ts";
-import { partsScript, siteFooter, siteHeader } from "./site-header.mjs";
+import { siteFooter, siteHeader } from "./site-header.mjs";
 import { MANIFEST } from "../dist/manifest.js";
 
 const { exports } = JSON.parse(readFileSync("package.json", "utf8"));
@@ -30,8 +30,10 @@ const first = '<section class="api-entry"';
 const entry = '<section class="api-entry" lang="en"';
 if (!html.includes(first)) throw new Error("api-anchors: site/api.html has no entry to put the crests' own before");
 
-// The one-page reference has its own HTML shell. Use the same frame and language switch as the demo.
+// The one-page reference comes with the docs' header and footer. Use the demo's frame and language switch instead.
 html = html
+  .replace(/<header>[\s\S]*?<\/header>/, "")
+  .replace(/<footer class="fam-foot"[\s\S]*?<\/footer>/, "")
   .replace('<div class="docs-page">', `<div class="docs-page">\n      ${siteHeader({ id, page: "api", base: "" })}`)
   .replace('<a class="docs-skip"', '<a class="docs-skip" data-say="api_skip"')
   .replace('<a href="docs/index.html">', '<a href="docs/index.html" data-say="api_docs">')
@@ -41,8 +43,6 @@ html = html
   .replaceAll(first, entry)
   .replace(entry, `${crests}\n      ${entry}`)
   .replace('</main>', `</main>\n      ${familyUnreviewed({ id })}\n      ${siteFooter}`)
-  .replace('</body>', `<script>${FAMILY_SCRIPT}</script>
-    ${partsScript("")}
-    <script>familyLanguage({ id: "${id}", words: ${JSON.stringify(words).replaceAll("<", "\\u003c")} });</script>
+  .replace('</body>', `<script>familyLanguage({ id: "${id}", words: ${JSON.stringify(words).replaceAll("<", "\\u003c")} });</script>
   </body>`);
 writeFileSync("site/api.html", html);
