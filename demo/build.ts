@@ -15,7 +15,7 @@ import { builderUrl } from "./builder-element.js";
 import { ComposedHost } from "./composed.js";
 import { wirePlayer } from "./player.js";
 import { type DemoLanguage, type Say, WORDS } from "../scripts/demo-words.js";
-import { ANGLES, ARRANGEMENT_COUNTS, COUNTS, FORMS, FRAME_IDS, bareUnit, canBuild, clusterOf, compose, isChiral, nameOf, sameDrawing, sameParts, unitsOf } from "./compose.js";
+import { ANGLES, ARRANGEMENT_COUNTS, COUNTS, FORMS, FRAME_IDS, bareUnit, canBuild, clusterOf, compose, drawingAngle, isChiral, nameOf, sameDrawing, sameParts, unitsOf } from "./compose.js";
 
 const language = familyLanguage({ id: "kamon-crests", words: WORDS, onChange: () => render() });
 const say = (key: Parameters<Say>[0], values?: Parameters<Say>[1], lang: DemoLanguage = language.lang) => {
@@ -211,7 +211,8 @@ const paintColours = ({ ink, paper }: Colours) => {
 };
 let built: Construction | null = null;
 let shownKey: string | null = null;
-const keyOf = () => [state.frame, state.motif, state.count, state.arrangement, state.mirror, state.angle, state.form, state.drawing].join("|");
+const designKey = () => [state.frame, state.motif, state.count, state.arrangement, state.mirror, drawingAngle(unitOf(), state.arrangement, state.angle), state.form].join("|");
+const keyOf = () => `${designKey()}|${state.drawing}`;
 // Reduced motion shows the finished crest, as it always did.
 const moves = () => animateOn && !reduced.matches;
 const markFinished = () => $("bld-finished").setAttribute("aria-pressed", String(host.at === host.steps - 1 && !host.playing));
@@ -223,7 +224,7 @@ const housesText = (record: CrestRecord) => (record.families.length === 0 ? say(
 const spec = () => ({
   cluster: state.arrangement === "triangle" ? clusterOf(MANIFEST, state.motif) : undefined,
   unit: unitOf(), motif: state.motif, frame: state.frame, arrangement: state.arrangement,
-  count: state.count, mirror: state.mirror, angle: state.angle, form: state.form,
+  count: state.count, mirror: state.mirror, angle: drawingAngle(unitOf(), state.arrangement, state.angle), form: state.form,
 });
 const renderName = (found: CrestRecord[], same: boolean[]) => {
   const chosen = found.find((record) => record.id === state.drawing);
@@ -307,9 +308,10 @@ const render = () => {
 const change = (choice: Partial<typeof state>) => {
   const { kind, ...rest } = choice;
   if (kind !== undefined) state.kind = kind;
-  if (Object.keys(rest).some((key) => key !== "drawing")) state.drawing = "";
+  const before = designKey();
   Object.assign(state, rest);
   settle(Object.keys(rest)[0]);
+  if (designKey() !== before) state.drawing = "";
   if (rest.motif !== undefined) state.kind = MOTIFS.find((one) => one.id === state.motif)!.kind;
   void refresh();
 };

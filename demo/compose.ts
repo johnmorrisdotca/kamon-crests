@@ -423,7 +423,7 @@ export const compose = ({ unit, frame = "none", arrangement = "single", count = 
   if (!FRAME_IDS.includes(frame)) throw new RangeError(`no frame ${frame}`);
   if (!canBuild(arrangement, count)) throw new RangeError(`${arrangement} cannot be built at ${count}`);
   if (!FORMS.includes(form) || !ANGLES.includes(angle)) throw new RangeError("unknown form or angle");
-  if (arrangement === "triangle" && cluster) {
+  if (arrangement === "triangle" && cluster && !angle) {
     unit = cluster;
     arrangement = "single";
     count = 1;
@@ -598,6 +598,10 @@ export const unitsOf = (records: readonly CrestRecord[]) => {
 /** Whether the unit is turned one way or the other (a tomoe): its mirror is another crest. */
 export const isChiral = (record: CrestRecord) => record.stats.symmetry.mirror === false;
 
+// A whole circle has no preferred heading. A part taken from a larger drawing can have a heading of its own.
+export const drawingAngle = (unit: CrestRecord, arrangement: string, angle: number) =>
+  arrangement === "single" && unit.motifs.length === 1 && unit.stats.symmetry.turns === 0 ? 0 : angle;
+
 /** The way the composed motif turns: the unit's, or the other when it is mirrored; undefined where the catalogue names none. */
 export const turnOf = (record: CrestRecord, mirror: boolean, motif = record.motifs[0].motif) => {
   const own = record.motifs.find((one) => one.motif === motif)?.turn;
@@ -613,7 +617,7 @@ export const turnOf = (record: CrestRecord, mirror: boolean, motif = record.moti
  */
 export const sameParts = (records: readonly CrestRecord[], { unit, motif = unit.motifs[0].motif, frame, arrangement, count, mirror = false, form = "solid", angle = 0 }: BuildSpec) => {
   const use = unit.motifs.find((one) => one.motif === motif)!;
-  if (angle) return [];
+  if (drawingAngle(unit, arrangement, angle)) return [];
   const cluster = arrangement === "triangle" && clusterOf(records, use.motif);
   if (cluster && !mirror && form === "solid") {
     return records.filter((record) => record.frame === frame && (record.id === cluster.id || record.base === cluster.id) && !record.redrawing);
@@ -626,14 +630,16 @@ export const sameParts = (records: readonly CrestRecord[], { unit, motif = unit.
   };
   if (isChiral(unit) && mirror && use.turn === undefined) return [];
   const gathered = arrangement === "head-in" || arrangement === "tail-in";
-  if (!gathered && arrangement !== "single" && arrangement !== "split" && (use.count !== 1 || use.arrangement !== "single")) return [];
-  const total = gathered ? count : arrangement === "split" ? use.count : use.count * count;
+  if (arrangement !== "single" && arrangement !== "split" && (use.count !== 1 || use.arrangement !== "single")) return [];
+  const total = arrangement === "split" ? count : use.count * count;
   const wanted = arrangement === "single" ? [use.arrangement] : arrangement === "ring" ? (isChiral(unit) ? ["ring", "triangle"] : ["ring", "triangle", "radial"]) : [arrangement];
   const turn = turnOf(unit, mirror, motif);
 
   const markers: Record<string, string> = { opposed: "対い", apart: "離れ", chasing: "追い", split: "割り", crossed: "違い", stacked: "重ね" };
   return records.filter((record) => {
-    if (record.frame !== frame || record.redrawing || record.motifs.length !== 1 || tone(record) !== form) return false;
+    if (record.frame !== frame || record.redrawing || record.motifs.length !== 1) return false;
+    const asDrawn = arrangement === "single" && !mirror && record.id === unit.id;
+    if (form !== (asDrawn ? "solid" : tone(record))) return false;
     const one = record.motifs[0];
     if (one.motif !== use.motif || one.count !== total || one.turn !== turn) return false;
     if (arrangement in markers) return record.name.ja.includes(markers[arrangement]);
@@ -662,18 +668,19 @@ export const nameOf = (spec: BuildSpec, terms: { motifs: readonly Term[]; turns:
   if (turn !== undefined && plain) name = lang === "ja" ? `${turn.ja}${motif.ja}` : `${turn.en} ${motif.en.toLowerCase()}`;
   else if (mirror && isChiral(unit)) name = swapped(name) === name ? say("bn_mirrored", { name }, lang) : swapped(name);
   if (arrangement === "triangle" && use.motif === "plum") name = motif[lang];
-  if (unit.frame !== "none" && unit.motifs.length === 1) name = lang === "ja" ? name.replace(/^[^に]*に/, "") : name.replace(/ in a (?:medium |thin )?(?:circle|ring)$/, "");
-  if (spec.angle) name = say("bn_angle", { name, angle: spec.angle }, lang);
-  if (arrangement === "triangle" && spec.cluster && !spec.angle && !mirror) {
+  if (unit.frame !== "none" && unit.motifs.length === 1) name = lang === "ja" ? name.replace(/^[^に]*に/, "") : name.replace(/ in a (?:medium |thin |thick |thread )?(?:circle|ring)$/, "");
+  const angle = drawingAngle(unit, arrangement, spec.angle ?? 0);
+  if (lang === "en" && arrangement === "triangle") {
+    name = name.toLowerCase();
+    if (name.endsWith("leaf")) name = name.replace(/leaf$/, "leaves");
+    else if (!name.endsWith("s") && !name.endsWith("tomoe")) name += "s";
+  }
+  if (angle) name = say("bn_angle", { name, angle }, lang);
+  if (arrangement === "triangle" && spec.cluster && !angle && !mirror) {
     name = spec.cluster.name[lang];
     if (lang === "en") name = name.replace(/^Three (?:clustered|upright|gathered) (.+)$/, "Three $1 stacked");
-  } else if (lang === "ja" && !spec.angle && turn !== undefined && plain && (arrangement === "single" || arrangement === "radial")) name = `${turn.ja}${countName(count, lang)}つ${motif.ja}`;
+  } else if (lang === "ja" && !angle && turn !== undefined && plain && (arrangement === "single" || arrangement === "radial")) name = `${turn.ja}${countName(count, lang)}つ${motif.ja}`;
   else if (arrangement !== "single") {
-    if (lang === "en" && arrangement === "triangle") {
-      name = name.toLowerCase();
-      if (name.endsWith("leaf")) name = name.replace(/leaf$/, "leaves");
-      else if (!name.endsWith("s") && !name.endsWith("tomoe")) name += "s";
-    }
     name = say(`bn_${arrangement}`, { name, n: countName(count, lang) }, lang);
   }
 

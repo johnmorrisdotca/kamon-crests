@@ -5,7 +5,9 @@
 import { describe, expect, it } from "vitest";
 
 import { RING_GAP as BUILDER_GAP, RING_WEIGHT as BUILDER_WEIGHT } from "../scripts/construct/builder.ts";
+import { inside } from "../scripts/construct/compass.ts";
 import { Path } from "../scripts/construct/geo.ts";
+import { edgesOf } from "../scripts/construct/playground.ts";
 import { offGuides, unstruck } from "../scripts/test-helpers";
 import { WORDS } from "../scripts/demo-words.ts";
 import { ARRANGEMENT_COUNTS, COUNTS, FRAME_IDS, RING_GAP, RING_WEIGHT, bareUnit, canBuild, clusterOf, compose, layOut, nameOf, parsePath, placePath, placings, reachOf, ringOf, roomOf, sameDrawing, sameParts, unitFor, unitsOf, writePath } from "../demo/compose.ts";
@@ -361,6 +363,11 @@ describe("what the catalogue says of it", () => {
     expect(found("hidari-hitotsu-tomoe", { arrangement: "ring", count: 7 })).toEqual(["tomoe-shichiyo"]);
   });
 
+  it("recognises the source drawing and a circle turned in place", () => {
+    expect(found("kage-no-masu", { form: "solid" })).toEqual(["kage-no-masu"]);
+    expect(found("janome", { angle: 90 })).toEqual(["janome"]);
+  });
+
   it("finds nothing where the parts are not a crest's: a count that is not the motif's, an upright cluster of a turned motif, a mirror the catalogue does not name", () => {
     expect(found("ume-bachi", { arrangement: "ring", count: 3 })).toEqual([]);
     expect(found("hidari-hitotsu-tomoe", { arrangement: "ring", count: 3, mirror: true })).toEqual([]);
@@ -377,6 +384,12 @@ describe("what the catalogue says of it", () => {
 });
 
 describe("the names", () => {
+  it("names only the chosen frame when the source has a ring", () => {
+    const spec = specOf("futowa-ni-hitotsu-koma");
+    expect(nameIn(spec, "en")).toBe("One shogi piece");
+    expect(nameIn({ ...spec, frame: "ring-medium" }, "en")).toBe("One shogi piece in a medium ring");
+  });
+
   it("uses the rabbit motif name in combinations while keeping the published crest name", () => {
     const three = specOf("usagi", { arrangement: "ring", count: 3 });
     const five = specOf("usagi", { arrangement: "radial", count: 5 });
@@ -502,16 +515,25 @@ describe("the additional choices", () => {
       const made = compose({ unit: bar, arrangement, count: 2 }, TOOLS);
       expect(made.shapes).toHaveLength(2);
       expect(made.shapes[0].rule).toBe("evenodd");
-      expect(made.shapes[0].d).not.toBe(made.shapes[1].d);
+      const [back, front] = made.shapes.map((shape) => edgesOf(parsePath(shape.d)));
+      expect(inside(front, [0, 0])).toBe(true);
+      expect(inside(back, [0, 0])).toBe(false);
+      // Walk along the back bar from the centre, across the front edge and its paper gap.
+      const crossed = arrangement === "crossed";
+      const scale = 96 / Math.hypot(10, 80);
+      const edge = crossed ? 10 * scale : 80 * 0.7 * scale - 0.3 * 96;
+      const point = (distance) => crossed ? [distance * Math.SQRT1_2, -distance * Math.SQRT1_2] : [0, -distance];
+      expect(inside(front, point(edge + 0.5))).toBe(false);
+      expect(inside(back, point(edge + 0.5))).toBe(false);
+      expect(inside(back, point(edge + 2))).toBe(true);
       expect(made.steps.filter((s) => s.op === "draw")).toHaveLength(2);
     }
   });
 
   it("uses the book's three blossoms and names the cluster in both languages", async () => {
-    const spec = specOf("ume-bachi", { arrangement: "triangle", count: 3, frame: "ring-medium" });
+    const spec = specOf("ume-bachi", { arrangement: "triangle", count: 3, frame: "ring-medium", cluster: clusterOf(MANIFEST, "plum") });
     expect(clusterOf(MANIFEST, "plum").id).toBe("mitsumori-ume");
     expect(clusterOf(MANIFEST, "karahana").id).toBe("mitsumori-karahana");
-    expect(nameIn({ ...spec, cluster: clusterOf(MANIFEST, "plum") }, "en")).toBe("Three plum blossoms stacked in a ring");
     expect(nameIn(spec, "ja")).toBe("丸に三つ盛り梅");
     expect(nameIn(spec, "en")).toBe("Three plum blossoms stacked in a ring");
     const cluster = await construction("mitsumori-ume");
@@ -521,12 +543,16 @@ describe("the additional choices", () => {
     expect(sameParts(MANIFEST, plain).map((one) => one.id)).toEqual(["mitsumori-ume"]);
   });
 
-  it("offers gathered drawings with the same motif and count in either direction", () => {
+  it("counts the leaves in each gathered copy and the divisions in a split", () => {
     for (const arrangement of ["head-in", "tail-in"]) {
       const spec = specOf("mitsu-icho", { arrangement, count: 3 });
-      expect(sameParts(MANIFEST, spec).map((one) => one.id)).toContain("mitsu-yose-icho");
-      expect(sameParts(MANIFEST, { ...spec, count: 5 })).toEqual([]);
+      expect(sameParts(MANIFEST, spec)).toEqual([]);
+      const leaves = specOf("omodaka", { arrangement, count: 3 });
+      expect(sameParts(MANIFEST, leaves).map((one) => one.id)).toContain("mitsu-yose-omodaka");
     }
+    const split = { arrangement: "split", count: 2 };
+    expect(sameParts(MANIFEST, specOf("mitsu-icho", split))).toEqual([]);
+    expect(sameParts(MANIFEST, specOf("kiri-bishi", split)).map((one) => one.id)).toContain("wari-giri");
   });
 
   it("distinguishes arc directions and curve controls with the same endpoints", () => {

@@ -281,7 +281,24 @@ test("sets three plum blossoms in a ring, turns them and keeps the outlined desi
   await chip(page, "90").click();
   await tab(page, "form").click();
   await chip(page, "chukage").click();
+  const title = "Three plum blossoms turned 90° stacked in thick outline in a hexagon";
+  await expect(page.getByTestId("bld-name")).toHaveText(title);
   await expect(page.getByTestId("bld-name-other")).toHaveText("亀甲に中陰三つ盛り90度回した梅");
+  await page.getByTestId("bld-finished").click();
+  const paths = page.getByTestId("bld-pic").locator('svg path[stroke-width="4.8"]');
+  // Each blossom has five petals followed by its centre.
+  await expect(paths).toHaveCount(18);
+  const centres = await paths.evaluateAll((all) => all.filter((_, i) => i % 6 === 5).map((path) => {
+    const box = path.getBBox();
+    return [box.x + box.width / 2, box.y + box.height / 2];
+  }));
+  const [top, right, left] = centres;
+  expect(top[0]).toBeCloseTo(100, 1);
+  expect(top[1]).toBeLessThan(100);
+  expect(right[0]).toBeGreaterThan(100);
+  expect(left[0]).toBeLessThan(100);
+  expect(right[1]).toBeGreaterThan(100);
+  expect(left[1]).toBeCloseTo(right[1], 1);
   await page.reload();
   await expect(page.locator('main[data-ready="true"]')).toBeAttached();
   await expect(chip(page, "chukage")).toHaveAttribute("aria-pressed", "true");
@@ -290,6 +307,7 @@ test("sets three plum blossoms in a ring, turns them and keeps the outlined desi
   expect(download.suggestedFilename()).toBe("kamon-hexagon-plum-triangle-3-90-chukage.svg");
   const svg = fs.readFileSync(await download.path(), "utf8");
   expect(svg).toContain('stroke-width="4.8"');
+  expect(svg).toContain(title);
   expect(svg).toContain("亀甲に中陰三つ盛り90度回した梅");
 });
 
@@ -332,6 +350,9 @@ test("uses the catalogue cluster, keeps it on reload and returns to the reader's
   await use.click();
   await expect(match).toHaveAttribute("data-same", "true");
   await tab(page, "count").click();
+  await chip(page, "3").click();
+  await expect(page).toHaveURL(/drawing=mitsumori-karahana/);
+  await expect(match).toHaveAttribute("data-same", "true");
   await chip(page, "2").click();
   await expect(page).not.toHaveURL(/drawing=/);
   await expect(page.getByTestId("bld-name-other")).toHaveText("二つ盛り唐花");

@@ -41,7 +41,7 @@ export const drawnFrame = (frame: string) => {
 const local = ([x, y]: V): V => [x - 100, 100 - y];
 
 // The compass works with y up. Only a book contour's cubic needs subdivision.
-const edgesOf = (path: PathSegment[]): Region => {
+export const edgesOf = (path: PathSegment[]): Region => {
   const edges: Region = [];
   let start: V = [0, 0];
   let at = start;
