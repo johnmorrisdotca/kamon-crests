@@ -1,9 +1,7 @@
 // The Build page's own logic, with nothing of the page in it: a crest composed from the package's own drawings. A unit is a whole
 // crest the package already draws (its construction: guides, shapes, steps). Composing places it, scaled, turned or mirrored, once
 // or several times, inside a ring or none, and gives back a construction of the same kind, which the animation plays as it plays any
-// crest. No shape is drawn here that the package has not drawn: a placing moves, scales, turns and mirrors a drawing, and a
-// similarity keeps a circle a circle and a line a line, so a composed crest is still compass circles, arcs of them, and ruled lines.
-//
+// crest. The frame and cuts use the same construction tools as the catalogue.
 // Every function is pure and takes what it needs, so a test runs it on the built package and the page runs it on the same files.
 
 import type { Construction, Guide, Shape, fullBuilt, stepsOf } from "../src/animate.js";
@@ -12,10 +10,11 @@ import type { CrestRecord } from "../src/manifest.js";
 import type { Term, countName as packageCountName } from "../src/parts.js";
 import type { DemoLanguage, Say } from "../scripts/demo-words.js";
 import { type PathSegment, writePath } from "../scripts/construct/path-writer.js";
+import { behind, centrePart, drawnFrame, halfOf, RING_GAP, RING_WEIGHT as weights } from "../scripts/construct/playground.js";
 export { writePath };
 
 type Point = [number, number];
-type Placing = { k: number; dx?: number; dy?: number; flip?: boolean; turn?: number };
+type Placing = { k: number; dx?: number; dy?: number; flip?: boolean; turn?: number; spin?: number };
 type Tools = { fullBuilt: typeof fullBuilt; orderFills: typeof orderFills; stepsOf: typeof stepsOf };
 type ComposeOptions = {
   unit: Construction;
@@ -23,8 +22,11 @@ type ComposeOptions = {
   arrangement?: string;
   count?: number;
   mirror?: boolean;
+  angle?: number;
+  form?: string;
+  cluster?: Construction;
 };
-type BuildSpec = { unit: CrestRecord; frame: string; arrangement: string; count: number; mirror?: boolean };
+type BuildSpec = { unit: CrestRecord; motif?: string; cluster?: CrestRecord; frame: string; arrangement: string; count: number; mirror?: boolean; angle?: number; form?: string };
 type CircleGuide = Guide & { type: "circle"; at: Point; r: number };
 type LineGuide = Guide & { type: "line"; a: Point; b: Point };
 type LineSegment = Extract<PathSegment, { c: "M" | "L" }>;
@@ -33,8 +35,8 @@ const C = 100;
 /** The radius of the layout circle every crest is set out in. */
 export const R = 96;
 /** The weights of the rings the package draws (`RING_WEIGHT` in scripts/construct/builder.ts), and the white between a ring and what is inside it. */
-export const RING_WEIGHT: Readonly<Record<string, number>> = { "ring-thin": 6.4, "ring-medium": 16.8 };
-export const RING_GAP = 3.5;
+export const RING_WEIGHT: Readonly<Record<string, number>> = weights;
+export { RING_GAP };
 /** Which counts each arrangement can really be built at: the ones a unit turned about the centre, set round a circle, in a row or mirrored makes. */
 export const ARRANGEMENT_COUNTS: Readonly<Record<string, readonly number[]>> = {
   single: [1],
@@ -42,8 +44,24 @@ export const ARRANGEMENT_COUNTS: Readonly<Record<string, readonly number[]>> = {
   ring: [2, 3, 4, 5, 6, 7, 8],
   rows: [2, 3, 4, 5],
   facing: [2],
+  triangle: [3],
+  "head-in": [2, 3, 4, 5, 6, 7, 8],
+  "tail-in": [2, 3, 4, 5, 6, 7, 8],
+  crossed: [2],
+  opposed: [2],
+  apart: [2, 3, 4, 5, 6, 7, 8],
+  chasing: [2, 3, 4, 5, 6, 7, 8],
+  split: [2],
+  stacked: [2],
 };
-export const FRAME_IDS = ["none", ...Object.keys(RING_WEIGHT)];
+export const FRAME_IDS = ["none", ...Object.keys(RING_WEIGHT), "lozenge", "hexagon", "iori", "mokko"];
+export const FORMS = ["solid", "kage", "chukage", "peek"];
+export const ANGLES = [0, 30, 45, 60, 90, 120, 135, 150, 180, 210, 225, 240, 270, 300, 315, 330];
+export const clusterOf = (records: readonly CrestRecord[], motif: string) => records.find((record) =>
+  record.frame === "none" && !record.redrawing && record.motifs.length === 1 && record.motifs[0].motif === motif &&
+  record.motifs[0].count === 3 && record.name.ja.startsWith("三つ盛り")
+);
+const spins: Readonly<Record<string, number>> = { radial: 0, "head-in": 180, "tail-in": 0, chasing: 90 };
 export const COUNTS = [1, 2, 3, 4, 5, 6, 7, 8];
 
 const DEG = Math.PI / 180;
@@ -121,8 +139,11 @@ export const parsePath = (d: string): PathSegment[] => {
 
 /** Where a point of a drawing stands once placed. */
 export const placePoint = (p: Point, m: Placing): Point => {
-  const x = ((m.flip === true ? 2 * C - p[0] : p[0]) - C) * m.k + (m.dx ?? 0);
-  const y = (p[1] - C) * m.k + (m.dy ?? 0);
+  const u = ((m.flip === true ? 2 * C - p[0] : p[0]) - C) * m.k;
+  const v = (p[1] - C) * m.k;
+  const spin = (m.spin ?? 0) * DEG;
+  const x = u * Math.cos(spin) - v * Math.sin(spin) + (m.dx ?? 0);
+  const y = u * Math.sin(spin) + v * Math.cos(spin) + (m.dy ?? 0);
   const a = (m.turn ?? 0) * DEG;
 
   return [C + x * Math.cos(a) - y * Math.sin(a), C + x * Math.sin(a) + y * Math.cos(a)];
@@ -132,7 +153,7 @@ export const placePoint = (p: Point, m: Placing): Point => {
 const decimalsOf = (d: string) => Math.max(2, ...(d.match(/\.\d+/g) ?? []).map((n) => n.length - 1));
 
 /** Whether a placing leaves a drawing where it stands. */
-const isHome = (m: Placing) => m.k === 1 && m.flip !== true && !m.dx && !m.dy && !m.turn;
+const isHome = (m: Placing) => m.k === 1 && m.flip !== true && !m.dx && !m.dy && !m.turn && !m.spin;
 
 /** The decimals a drawing is written to once placed: its own where it stays, three at least where it is moved or scaled. */
 const digitsOf = (d: string, m: Placing) => (isHome(m) ? decimalsOf(d) : Math.max(3, decimalsOf(d)));
@@ -150,6 +171,15 @@ export const placePath = (d: string, m: Placing, decimals = 3) =>
     decimals,
     !isHome(m),
   );
+
+const placeShape = (shape: Shape, m: Placing): Shape => {
+  const path = (d: string) => placePath(d, m, digitsOf(d, m));
+  const placed = { ...shape, d: path(shape.d) };
+  if (shape.outline) placed.outline = path(shape.outline);
+  if (shape.white) placed.white = shape.white.map(([d, w]) => [path(d), Math.round(w * m.k * 1000) / 1000]);
+  if (shape.kind === "stroke") placed.width = round2((shape.width ?? 0) * m.k);
+  return placed;
+};
 
 /**
  * How far from the page's centre the drawing reaches: the farthest point of any of its shapes, found exactly (an arc's farthest
@@ -260,7 +290,7 @@ const placeGuide = (guide: Guide, m: Placing, centred: boolean, layoutUsed: bool
     return { type, part, unit: 0, at, d: circleD(at, r), ...(gap === true ? { gap } : {}), ...(g.marks === undefined ? {} : { marks: g.marks.map((p) => roundPoint(placePoint(p, m))) }) };
   }
   let [a, b] = [placePoint(g.a, m), placePoint(g.b, m)];
-  if (centred && m.k !== 1) [a, b] = meetCircle(a, b, R) ?? [a, b];
+  if (centred && (m.k !== 1 || m.dy)) [a, b] = meetCircle(a, b, R) ?? [a, b];
 
   return { type, part, unit: 0, d: lineD(a, b) };
 };
@@ -339,8 +369,14 @@ export const ringOf = (frame: string): { guides: Guide[]; shape: Shape; room: nu
   };
 };
 
-/** The room a ring leaves for what is inside: the layout radius with no ring. */
-export const roomOf = (frame: string) => (frame === "none" ? R : ringOf(frame).room);
+const frameOf = (frame: string): { guides: Guide[]; shapes: Shape[]; room: number; dy: number } => {
+  if (frame === "none") return { guides: [], shapes: [], room: R, dy: 0 };
+  if (!(frame in RING_WEIGHT)) return drawnFrame(frame);
+  const ring = ringOf(frame);
+  return { ...ring, shapes: [ring.shape], dy: 0 };
+};
+
+export const roomOf = (frame: string) => frameOf(frame).room;
 
 /** Whether an arrangement can be built at a count. */
 export const canBuild = (arrangement: string, count: number) => (ARRANGEMENT_COUNTS[arrangement] ?? []).includes(count);
@@ -352,13 +388,24 @@ export const canBuild = (arrangement: string, count: number) => (ARRANGEMENT_COU
  */
 export const placings = (arrangement: string, count: number, room: number, reach: number, framed: boolean): (Placing & { centred: boolean; pitch?: number })[] => {
   if (arrangement === "single") return [{ k: framed ? room / reach : 1, dx: 0, dy: 0, centred: true }];
-  if (arrangement === "rows" || arrangement === "facing") {
+  if (arrangement === "split") {
+    const gap = room / 16;
+    return [-gap, gap].map((dx) => ({ k: (room - gap) / reach, dx, dy: 0, centred: false }));
+  }
+  if (arrangement === "crossed") {
+    return [-45, 45].map((spin) => ({ k: room / reach, spin, centred: false }));
+  }
+  if (arrangement === "stacked") {
+    return [-0.3, 0.3].map((offset) => ({ k: 0.7 * room / reach, dy: offset * room, centred: false }));
+  }
+  if (arrangement === "rows" || arrangement === "facing" || arrangement === "opposed") {
     const r = room / count;
 
-    return Array.from({ length: count }, (_, i) => ({ k: r / R, dx: (2 * i - (count - 1)) * r, dy: 0, centred: false }));
+    return Array.from({ length: count }, (_, i) => ({ k: r / R, dx: (2 * i - (count - 1)) * r, dy: 0, spin: arrangement === "opposed" ? 90 - 180 * i : 0, centred: false }));
   }
   const s = Math.sin(Math.PI / count);
-  const r = (room * s) / (1 + s);
+  const touching = (room * s) / (1 + s);
+  const r = arrangement === "apart" ? 0.8 * touching : touching;
   const pitch = room - r;
 
   return Array.from({ length: count }, (_, i) => ({ k: r / R, dx: pitch * Math.sin((360 * i * DEG) / count), dy: -pitch * Math.cos((360 * i * DEG) / count), centred: false, pitch }));
@@ -367,29 +414,30 @@ export const placings = (arrangement: string, count: number, room: number, reach
 /**
  * A crest composed from a unit.
  *
- * @param options - `unit`: the construction of a crest with no frame; `frame`: "none", "ring-thin" or "ring-medium"; `arrangement` and `count`
- *   (see `ARRANGEMENT_COUNTS`); `mirror`: the unit mirrored left to right.
+ * @param options - An unframed drawing, its frame, arrangement and count, and any turn, mirror or form.
+ * A catalogue cluster can stand for the three copies when the book sets them out together.
  * @param tools - `fullBuilt` and `stepsOf`, from the package's `/animate`, and `orderFills`, from `src/white-order.ts`.
  * @returns A construction: guides, shapes and the steps that draw them, as any crest has.
  */
-export const compose = ({ unit, frame = "none", arrangement = "single", count = 1, mirror = false }: ComposeOptions, tools: Tools): Construction => {
+export const compose = ({ unit, frame = "none", arrangement = "single", count = 1, mirror = false, angle = 0, form = "solid", cluster }: ComposeOptions, tools: Tools): Construction => {
   if (!FRAME_IDS.includes(frame)) throw new RangeError(`no frame ${frame}`);
   if (!canBuild(arrangement, count)) throw new RangeError(`${arrangement} cannot be built at ${count}`);
-  const centred = arrangement === "single" && !mirror;
+  if (!FORMS.includes(form) || !ANGLES.includes(angle)) throw new RangeError("unknown form or angle");
+  if (arrangement === "triangle" && cluster) {
+    unit = cluster;
+    arrangement = "single";
+    count = 1;
+  }
+  const centred = arrangement === "single" && !mirror && !angle && form !== "peek" && frame !== "iori";
   // One copy at the centre is the unit itself, scaled about the centre: a turn about the centre commutes with that, so the unit keeps its turns.
   const flat = centred ? { guides: unit.guides.map((g) => ({ ...readGuide(g), unit: g.unit ?? 0 })), shapes: unit.shapes } : flatten(unit, tools);
   const motif = flat.shapes.find((shape) => shape.part !== "frame")?.part ?? "frame";
-  const ring = frame === "none" ? null : ringOf(frame);
-  const room = ring === null ? R : ring.room;
-  const places = placings(arrangement, count, room, reachOf(flat.shapes), ring !== null);
-  const guides: Guide[] = [];
-  const shapes: Shape[] = [];
-  let group = 0;
-  if (ring !== null) {
-    guides.push(...ring.guides);
-    shapes.push({ ...ring.shape });
-    group = ring.shape.group;
-  }
+  const { room, guides, shapes, dy } = frameOf(frame);
+  const places = placings(arrangement, count, room, reachOf(flat.shapes), frame !== "none");
+  const turned = arrangement in spins && !dy;
+  let group = Math.max(0, ...shapes.map((shape) => shape.group));
+  const frameGroups = shapes.length;
+  const frameGuides = guides.length;
   // What sets the copies out: the layout circle the lines run to, the circle their centres stand on, and a line through each centre (or the row's, or the mirror's).
   const about = (r: number): Guide => ({ type: "circle", part: motif, unit: 0, at: [C, C], d: circleD([C, C], r) });
   const line = (a: Point, b: Point): Guide => ({ type: "line", part: motif, unit: 0, d: lineD(a, b) });
@@ -399,45 +447,89 @@ export const compose = ({ unit, frame = "none", arrangement = "single", count = 
     return line(a, b);
   };
   if (arrangement !== "single") guides.push(about(R));
-  if (arrangement === "radial" || arrangement === "ring") {
-    guides.push(about(room), about(places[0].pitch!));
+  if (places[0].pitch !== undefined) {
+    guides.push(about(room), about(places[0].pitch));
     for (let i = 0; i < count; i += 1) guides.push(through((360 * i) / count));
   } else if (arrangement === "rows") guides.push(through(90));
-  else if (arrangement === "facing") guides.push(through(0));
+  else if (arrangement === "facing" || arrangement === "opposed") guides.push(through(0));
+  else if (arrangement === "crossed") guides.push(through(angle - 45), through(angle + 45));
+  else if (arrangement === "stacked") guides.push(through(0));
+  if (angle) guides.push(through(angle));
 
   // The unit's own layout circle is the ring's outer circle, unless a shape of the unit takes an arc from it.
   const layoutUsed = arcCircles(flat.shapes).some((one) => Math.abs(one.r - R) < 0.05 && Math.hypot(one.c[0] - C, one.c[1] - C) < 0.05);
   const unitGroups = Math.max(0, ...flat.shapes.map((shape) => shape.group));
   // Set round a circle or in a row, each copy is the unit moved, so each is built in full where it stands. Turned about the centre, or in a
   // mirrored pair, the unit is built once and the other places are it turned or mirrored: the unit, then the turn.
-  const copies = arrangement === "radial" || arrangement === "facing" ? 1 : count;
+  const copies = turned || (arrangement === "facing" && !dy) ? 1 : count;
   const built: Shape[] = [];
   let firstBase = group;
   for (let i = 0; i < copies; i += 1) {
-    const m = { flip: mirror, k: places[i].k, dx: places[i].dx, dy: places[i].dy };
+    const place = places[i];
+    const spin = (place.spin ?? spins[arrangement] ?? 0) + angle + (dy && arrangement in spins ? 360 * i / count : 0);
+    const flip = arrangement === "facing" && i === 1 ? !mirror : mirror;
+    const m = { flip, k: place.k, dx: place.dx, dy: place.dy, spin: arrangement === "facing" && i === 1 ? -spin : spin };
+    const cut = arrangement === "split" ? (i === 0 ? "left" : "right") : null;
+    const source = cut ? halfOf(flat.shapes.map((shape) => placeShape(shape, { k: 1, flip, spin })), cut, parsePath) : flat.shapes;
+    if (cut) {
+      const x = C + (place.dx ?? 0);
+      guides.push(line([x, C - room], [x, C + room]));
+    }
     for (const g of flat.guides) {
-      const placed = placeGuide(g, m, places[i].centred && ring !== null, layoutUsed);
+      const placed = placeGuide(g, m, place.centred && frame !== "none", layoutUsed);
       if (placed !== null) guides.push(placed);
     }
     const base = group;
     if (i === 0) firstBase = base;
-    for (const s of flat.shapes) {
-      const path = (d: string) => placePath(d, m, digitsOf(d, m));
-      const placed: Shape = { ...s, d: path(s.d), ...(s.outline === undefined ? {} : { outline: path(s.outline) }), ...(s.white === undefined ? {} : { white: s.white.map(([d, w]) => [path(d), Math.round(w * m.k * 1000) / 1000]) }), ...(s.kind === "stroke" ? { width: round2((s.width ?? 0) * m.k) } : {}), group: base + s.group, unit: s.unit ?? 0 };
+    for (const s of source) {
+      const placed = placeShape(s, cut ? { k: place.k, dx: place.dx } : m);
+      placed.group += base;
+      placed.unit ??= 0;
       shapes.push(placed);
       if (i === 0) built.push(placed);
     }
     group = base + unitGroups;
   }
   // Turned about the centre, or mirrored, the first copy's shapes are the unit's, taken to each other place.
-  const others: { turn: number; n: number; flip?: boolean }[] = arrangement === "radial" ? Array.from({ length: count - 1 }, (_, i) => ({ turn: (360 * (i + 1)) / count, n: i + 1 })) : arrangement === "facing" ? [{ turn: 0, flip: true, n: 1 }] : [];
+  const others: { turn: number; n: number; flip?: boolean }[] = turned ? Array.from({ length: count - 1 }, (_, i) => ({ turn: (360 * (i + 1)) / count, n: i + 1 })) : arrangement === "facing" && !dy ? [{ turn: 0, flip: true, n: 1 }] : [];
   for (const place of others) {
     for (const s of built) {
       const turned = place.turn > 180 ? place.turn - 360 : place.turn;
-      const path = (d: string) => placePath(d, { k: 1, turn: place.turn, flip: place.flip === true }, Math.max(3, decimalsOf(d)));
-      shapes.push({ ...s, d: path(s.d), ...(s.outline === undefined ? {} : { outline: path(s.outline) }), ...(s.white === undefined ? {} : { white: s.white.map(([d, w]) => [path(d), w]) }), group: s.group - firstBase + group, unit: place.n, turn: turned, ...(place.flip === true ? { flip: true } : {}) });
+      const placed = placeShape(s, { k: 1, turn: place.turn, flip: place.flip });
+      shapes.push({ ...placed, group: s.group - firstBase + group, unit: place.n, turn: turned, ...(place.flip === true ? { flip: true } : {}) });
     }
     group += unitGroups;
+  }
+  if (arrangement === "crossed" || arrangement === "stacked") {
+    const front = shapes.slice(frameGroups + built.length);
+    shapes.splice(frameGroups, built.length, ...behind(built, front, parsePath));
+  }
+  if (form === "peek") {
+    const half = halfOf(shapes.slice(frameGroups), "top", parsePath);
+    // The cut breaks the symmetry of a turned copy.
+    for (const shape of half) {
+      delete shape.turn;
+      delete shape.flip;
+      shape.unit = 0;
+    }
+    shapes.splice(frameGroups, shapes.length - frameGroups, ...half);
+    guides.push(through(90));
+  }
+  if (form === "kage" || form === "chukage") {
+    for (let i = frameGroups; i < shapes.length; i += 1) {
+      shapes[i] = { ...shapes[i], kind: "stroke", width: form === "kage" ? 1.6 : 4.8 };
+      delete shapes[i].outline;
+      delete shapes[i].white;
+    }
+  }
+  if (dy) {
+    const move = { k: 1, dy };
+    for (let i = frameGroups; i < shapes.length; i += 1) {
+      shapes[i] = placeShape(shapes[i], move);
+    }
+    for (let i = frameGuides; i < guides.length; i += 1) {
+      guides[i] = placeGuide(guides[i], move, true, true)!;
+    }
   }
   const laid = layOut(guides);
 
@@ -450,9 +542,11 @@ export const sameDrawing = (a: readonly Shape[], b: readonly Shape[], within = 0
   a.every((shape, i) => {
     const [x, y] = [parsePath(shape.d), parsePath(b[i].d)];
 
-    return shape.part === b[i].part && x.length === y.length && x.every((s, k) => {
+    return shape.part === b[i].part && shape.kind === b[i].kind && shape.width === b[i].width && shape.rule === b[i].rule && x.length === y.length && x.every((s, k) => {
       const other = y[k];
       if (s.c !== other.c) return false;
+      if (s.c === "A" && other.c === "A" && (s.large !== other.large || s.sweep !== other.sweep)) return false;
+      if (s.c === "C" && other.c === "C" && [s.a, s.b].some((p, j) => Math.hypot(p[0] - [other.a, other.b][j][0], p[1] - [other.a, other.b][j][1]) > within)) return false;
       const pointsMatch = s.c === "Z" || (other.c !== "Z" && Math.hypot(s.p[0] - other.p[0], s.p[1] - other.p[1]) <= within);
       return pointsMatch && Math.abs((s.c === "A" ? s.r : 0) - (other.c === "A" ? other.r : 0)) <= within;
     });
@@ -460,23 +554,44 @@ export const sameDrawing = (a: readonly Shape[], b: readonly Shape[], within = 0
 
 // ---- What the page offers, from the catalogue's records.
 
-/** Whether a record is a unit: one motif, no frame, a drawing the package has finished (not one still being redrawn). */
-const isUnit = (record: CrestRecord) => record.frame === "none" && record.motifs.length === 1 && record.redrawing !== true;
+// Prefer a whole drawing. A motif found only in a combination still has its own named shapes.
+const isUnit = (record: CrestRecord) => !record.redrawing && (record.frame === "none" || record.frame in RING_WEIGHT);
 
-/**
- * The crest that stands for a motif: of the crests that are only that motif with no frame, the plain one of one (count 1, single), else
- * the family's plain form, else the first in the books' order.
- */
-export const unitFor = (records: readonly CrestRecord[], motif: string) =>
-  records
-    .filter((record) => isUnit(record) && record.motifs[0].motif === motif)
-    .sort((a, b) => Number(!(a.motifs[0].count === 1 && a.motifs[0].arrangement === "single")) - Number(!(b.motifs[0].count === 1 && b.motifs[0].arrangement === "single")) || Number(a.variantKind !== "base") - Number(b.variantKind !== "base") || a.no - b.no)[0] ?? null;
+export const unitFor = (records: readonly CrestRecord[], motif: string) => {
+  const candidates = records.filter((record) => isUnit(record) && record.motifs.some((use) => use.motif === motif));
+  const rank = (record: CrestRecord) => {
+    const use = record.motifs.find((one) => one.motif === motif)!;
+    return 8 * Number(record.motifs.length > 1) + 4 * Number(record.frame !== "none") +
+      2 * Number(use.count !== 1 || use.arrangement !== "single") + Number(record.variantKind !== "base");
+  };
+  return candidates.sort((a, b) => rank(a) - rank(b) || a.no - b.no)[0] ?? null;
+};
 
-/** Every motif that has a unit, with it. */
+/** Keep the named part and its guides, and restore the scale of a drawing taken from a frame. */
+export const bareUnit = (record: CrestRecord, unit: Construction, tools: Tools, motif = record.motifs[0].motif): Construction => {
+  const part = record.motifs.length > 1;
+  if (!part && record.frame === "none") return unit;
+  const flat = flatten(unit, tools);
+  const guides = flat.guides.filter((g) => part ? g.part === motif || g.sharedWith === motif : g.part !== "frame");
+  const shapes = flat.shapes.filter((s) => part ? s.part === motif : s.part !== "frame");
+  const offset = part ? centrePart(shapes, parsePath) : { dx: 0, dy: 0 };
+  const centred = part ? shapes.map((shape) => placeShape(shape, { ...offset, k: 1 })) : shapes;
+  const k = R / reachOf(centred);
+  const placing = { k, dx: offset.dx * k, dy: offset.dy * k };
+  const scaled = shapes.map((shape) => placeShape(shape, placing));
+  const layout = layOut(guides.map((g) => placeGuide(g, placing, true, true)!));
+  return { guides: layout, shapes: scaled, steps: tools.orderFills(scaled, tools.stepsOf(layout, scaled)) };
+};
+
+/** Every motif that has a drawing, with the record it comes from. */
 export const unitsOf = (records: readonly CrestRecord[]) => {
   const units = new Map<string, CrestRecord>();
-  for (const record of records) if (isUnit(record) && !units.has(record.motifs[0].motif)) units.set(record.motifs[0].motif, unitFor(records, record.motifs[0].motif)!);
-
+  for (const record of records) {
+    if (!isUnit(record)) continue;
+    for (const { motif } of record.motifs) {
+      if (!units.has(motif)) units.set(motif, unitFor(records, motif)!);
+    }
+  }
   return units;
 };
 
@@ -484,8 +599,8 @@ export const unitsOf = (records: readonly CrestRecord[]) => {
 export const isChiral = (record: CrestRecord) => record.stats.symmetry.mirror === false;
 
 /** The way the composed motif turns: the unit's, or the other when it is mirrored; undefined where the catalogue names none. */
-export const turnOf = (record: CrestRecord, mirror: boolean) => {
-  const own = record.motifs[0].turn;
+export const turnOf = (record: CrestRecord, mirror: boolean, motif = record.motifs[0].motif) => {
+  const own = record.motifs.find((one) => one.motif === motif)?.turn;
 
   return own === undefined ? undefined : mirror ? (own === "left" ? "right" : "left") : own;
 };
@@ -496,15 +611,36 @@ export const turnOf = (record: CrestRecord, mirror: boolean) => {
  * or `triangle` there (and `radial` for a symmetric motif, as 三つ盛り唐花 is written), copies turned about the centre are `radial`.
  * Only a unit that is one of its motif can be counted up; a mirrored unit with no left or right in the catalogue is not matched.
  */
-export const sameParts = (records: readonly CrestRecord[], { unit, frame, arrangement, count, mirror = false }: BuildSpec) => {
-  const use = unit.motifs[0];
+export const sameParts = (records: readonly CrestRecord[], { unit, motif = unit.motifs[0].motif, frame, arrangement, count, mirror = false, form = "solid", angle = 0 }: BuildSpec) => {
+  const use = unit.motifs.find((one) => one.motif === motif)!;
+  if (angle) return [];
+  const cluster = arrangement === "triangle" && clusterOf(records, use.motif);
+  if (cluster && !mirror && form === "solid") {
+    return records.filter((record) => record.frame === frame && (record.id === cluster.id || record.base === cluster.id) && !record.redrawing);
+  }
+  const tone = (record: CrestRecord) => {
+    const name = record.name.ja;
+    if (name.includes("覗き")) return "peek";
+    if (name.includes("中陰")) return "chukage";
+    return name.includes("陰") ? "kage" : "solid";
+  };
   if (isChiral(unit) && mirror && use.turn === undefined) return [];
-  if (arrangement !== "single" && (use.count !== 1 || use.arrangement !== "single")) return [];
-  const total = use.count * count;
+  const gathered = arrangement === "head-in" || arrangement === "tail-in";
+  if (!gathered && arrangement !== "single" && arrangement !== "split" && (use.count !== 1 || use.arrangement !== "single")) return [];
+  const total = gathered ? count : arrangement === "split" ? use.count : use.count * count;
   const wanted = arrangement === "single" ? [use.arrangement] : arrangement === "ring" ? (isChiral(unit) ? ["ring", "triangle"] : ["ring", "triangle", "radial"]) : [arrangement];
-  const turn = turnOf(unit, mirror);
+  const turn = turnOf(unit, mirror, motif);
 
-  return records.filter((record) => record.frame === frame && record.motifs.length === 1 && record.motifs[0].motif === use.motif && record.motifs[0].count === total && wanted.includes(record.motifs[0].arrangement) && record.motifs[0].turn === turn && record.redrawing !== true);
+  const markers: Record<string, string> = { opposed: "対い", apart: "離れ", chasing: "追い", split: "割り", crossed: "違い", stacked: "重ね" };
+  return records.filter((record) => {
+    if (record.frame !== frame || record.redrawing || record.motifs.length !== 1 || tone(record) !== form) return false;
+    const one = record.motifs[0];
+    if (one.motif !== use.motif || one.count !== total || one.turn !== turn) return false;
+    if (arrangement in markers) return record.name.ja.includes(markers[arrangement]);
+    // 寄せ names the gathering. The drawing itself tells which ends meet.
+    if (gathered) return record.name.ja.includes("寄せ");
+    return wanted.includes(one.arrangement);
+  });
 };
 
 /**
@@ -517,16 +653,31 @@ export const sameParts = (records: readonly CrestRecord[], { unit, frame, arrang
  */
 export const nameOf = (spec: BuildSpec, terms: { motifs: readonly Term[]; turns: readonly Term[] }, say: (key: Parameters<Say>[0], values: Parameters<Say>[1], lang: DemoLanguage) => string, countName: typeof packageCountName, lang: DemoLanguage) => {
   const { unit, frame, arrangement, count, mirror = false } = spec;
-  const use = unit.motifs[0];
+  const use = unit.motifs.find((one) => one.motif === (spec.motif ?? unit.motifs[0].motif))!;
   const motif = terms.motifs.find((one) => one.id === use.motif)!;
-  const turn = terms.turns.find((one) => one.id === turnOf(unit, mirror));
+  const turn = terms.turns.find((one) => one.id === turnOf(unit, mirror, use.motif));
   const plain = use.count === 1 && use.arrangement === "single";
   const swapped = (text: string) => text.replace(/^(左|右)/, (side) => (side === "左" ? "右" : "左")).replace(/^(Left|Right)\b/, (side) => (side === "Left" ? "Right" : "Left"));
-  let name = plain && !(isChiral(unit) && turn === undefined) ? motif[lang] : unit.name[lang];
+  let name = unit.motifs.length > 1 || (plain && !(isChiral(unit) && turn === undefined)) ? motif[lang] : unit.name[lang];
   if (turn !== undefined && plain) name = lang === "ja" ? `${turn.ja}${motif.ja}` : `${turn.en} ${motif.en.toLowerCase()}`;
   else if (mirror && isChiral(unit)) name = swapped(name) === name ? say("bn_mirrored", { name }, lang) : swapped(name);
-  if (lang === "ja" && turn !== undefined && plain && (arrangement === "single" || arrangement === "radial")) name = `${turn.ja}${countName(count, lang)}つ${motif.ja}`;
-  else if (arrangement !== "single") name = say(`bn_${arrangement}`, { name, n: countName(count, lang) }, lang);
+  if (arrangement === "triangle" && use.motif === "plum") name = motif[lang];
+  if (unit.frame !== "none" && unit.motifs.length === 1) name = lang === "ja" ? name.replace(/^[^に]*に/, "") : name.replace(/ in a (?:medium |thin )?(?:circle|ring)$/, "");
+  if (spec.angle) name = say("bn_angle", { name, angle: spec.angle }, lang);
+  if (arrangement === "triangle" && spec.cluster && !spec.angle && !mirror) {
+    name = spec.cluster.name[lang];
+    if (lang === "en") name = name.replace(/^Three (?:clustered|upright|gathered) (.+)$/, "Three $1 stacked");
+  } else if (lang === "ja" && !spec.angle && turn !== undefined && plain && (arrangement === "single" || arrangement === "radial")) name = `${turn.ja}${countName(count, lang)}つ${motif.ja}`;
+  else if (arrangement !== "single") {
+    if (lang === "en" && arrangement === "triangle") {
+      name = name.toLowerCase();
+      if (name.endsWith("leaf")) name = name.replace(/leaf$/, "leaves");
+      else if (!name.endsWith("s") && !name.endsWith("tomoe")) name += "s";
+    }
+    name = say(`bn_${arrangement}`, { name, n: countName(count, lang) }, lang);
+  }
 
+  if (spec.form && spec.form !== "solid") name = say(`bn_${spec.form}`, { name }, lang);
+  if (arrangement === "triangle" && frame === "ring-medium") return say("bn_frame_ring", { name }, lang);
   return say(`bn_frame_${frame}`, { name }, lang);
 };

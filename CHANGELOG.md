@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **Build your own crest.** Choose more frames and arrangements, turn the motif, or draw it in outline or peeping out. Use a matching catalogue drawing, save the SVG or embed the builder on your page. 家紋づくりで枠や並べ方を選び、図柄を回したり、陰や中陰、覗きにしたりできます。家紋一覧の図で描き、SVGで保存したり、自分のページに家紋づくりを埋め込んだりできます。
+
 ## [1.32.0] - 2026-12-28
 
 ### Added

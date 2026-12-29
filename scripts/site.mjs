@@ -388,7 +388,7 @@ const searchPage = `<!doctype html>
 // nothing of it is in the package, and nothing runs on a server.
 const BUILD_PLAYER = { player: "bld-player", restart: "bld-restart", back: "bld-back", toggle: "bld-toggle", forward: "bld-forward", scrub: "bld-scrub", speed: "bld-speed", caption: "bld-caption" };
 const buildPage = () => {
-  const tab = (name) => `<button type="button" role="tab" id="bld-tab-${name}" aria-controls="bld-chips" data-testid="bld-tab-${name}"><span data-say="${name === "turn" ? "bld_turn" : name}"></span><small id="bld-val-${name}" data-testid="bld-val-${name}"></small></button>`;
+  const tab = (name) => `<button type="button" role="tab" id="bld-tab-${name}" aria-controls="bld-chips" data-testid="bld-tab-${name}"><span data-say="${name === "turn" || name === "form" ? `bld_${name}` : name}"></span><small id="bld-val-${name}" data-testid="bld-val-${name}"></small></button>`;
 
   return `<!doctype html>
 <html lang="en">
@@ -430,20 +430,19 @@ const buildPage = () => {
               <p class="caption bld-caption" id="bld-caption" data-testid="bld-caption" aria-live="polite"></p>
             </div>
             <div class="bld-controls">
-              <div class="fam-tabs bld-tabs" role="tablist" data-testid="bld-tabs">${["frame", "motif", "count", "arrangement", "turn"].map(tab).join("")}</div>
+              <div class="fam-tabs bld-tabs" role="tablist" data-testid="bld-tabs">${["frame", "motif", "count", "arrangement", "turn", "form"].map(tab).join("")}</div>
               <div class="choices bld-chips" id="bld-chips" data-testid="bld-chips" role="tabpanel"></div>
               <p class="bld-about" id="bld-about" data-testid="bld-about" aria-live="polite"></p>
               <p class="bld-how" id="bld-how" data-testid="bld-how"></p>
               <div id="bld-match" data-testid="bld-match" aria-live="polite"></div>
             </div>
-            <div class="bld-colours card-folds" data-testid="bld-options-fold">
-              <div class="fold-buttons">
-                <button type="button" class="fam-button" id="bld-options" data-testid="bld-options" aria-expanded="false" aria-controls="bld-options-panel"><span data-say="options"></span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></button>
-              </div>
-              <div class="fold-panel" id="bld-options-panel" data-testid="bld-options-panel" role="group" data-say-label="options" hidden>
-                <div id="bld-colours" data-testid="bld-colours-host"></div>
-              </div>
+            <div class="bld-colours">
+              <div id="bld-colours" data-testid="bld-colours-host"></div>
             </div>
+          </div>
+          <div class="bld-embed">
+            <p data-say="bld_embed"></p>
+            <code id="bld-embed-code"></code>
           </div>
         </div>
       </section>
@@ -499,6 +498,7 @@ for (const file of kazokuFiles) {
 cpSync("dist", "site/dist", { recursive: true, filter: (source) => !/\.d\.ts$/.test(source) });
 // The Build page puts its fills after the white lines that cross them with the builder's own code, which is not in the package.
 await build({ entryPoints: ["src/white-order.ts"], outfile: "site/white-order.js", bundle: true, format: "esm", target: "es2022", charset: "utf8", logLevel: "error" });
+await build({ entryPoints: ["scripts/construct/playground.ts"], outfile: "site/playground.js", bundle: true, format: "esm", target: "es2022", charset: "utf8", logLevel: "error" });
 writeFileSync("site/index.html", page(shortlistArchive(revisionHistory, "site/archive")));
 writeFileSync("site/search.html", searchPage);
 // The Coverage page, from docs/coverage/kamon.json and the built package: demo only, nothing of it is in the package.
@@ -523,6 +523,7 @@ for (const name of readdirSync("site", { recursive: true })) {
       if (isDemo) {
         if (target === "../src/white-order.js") address = "./white-order.js";
         else if (target.startsWith("../src/")) address = target.replace("../src/", "./dist/");
+        else if (target === "../scripts/construct/playground.js") address = "./playground.js";
         else if (target === "../scripts/construct/path-writer.js") address = "./path-writer.js";
         else if (target === "../scripts/demo-words.js") address = "./words.js";
         else if (target.startsWith("@johnmorrisdotca/kazoku-ui/")) address = `./kazoku-ui/${target.split("/")[2]}/${target.split("/")[3] ?? "index"}.js`;

@@ -11,11 +11,11 @@ import { type MotifTerm, type Term, ARRANGEMENTS, FRAMES, MOTIFS, TURNS, countNa
 import { type Construction, fullBuilt, staticSvg, stepsOf } from "../src/animate.js";
 import { orderFills } from "../src/white-order.js";
 import { type Colours, mountColours } from "./colours.js";
-import { mountFold } from "./fold.js";
+import { builderUrl } from "./builder-element.js";
 import { ComposedHost } from "./composed.js";
 import { wirePlayer } from "./player.js";
 import { type DemoLanguage, type Say, WORDS } from "../scripts/demo-words.js";
-import { ARRANGEMENT_COUNTS, COUNTS, FRAME_IDS, canBuild, compose, isChiral, nameOf, sameDrawing, sameParts, unitsOf } from "./compose.js";
+import { ANGLES, ARRANGEMENT_COUNTS, COUNTS, FORMS, FRAME_IDS, bareUnit, canBuild, clusterOf, compose, isChiral, nameOf, sameDrawing, sameParts, unitsOf } from "./compose.js";
 
 const language = familyLanguage({ id: "kamon-crests", words: WORDS, onChange: () => render() });
 const say = (key: Parameters<Say>[0], values?: Parameters<Say>[1], lang: DemoLanguage = language.lang) => {
@@ -33,11 +33,19 @@ const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const UNITS = unitsOf(MANIFEST);
 const KINDS = ["plant", "animal", "object", "shape", "sky"];
 const MOTIF_LIST = MOTIFS.filter((one) => UNITS.has(one.id));
-const ARRANGEMENT_LIST = ARRANGEMENTS.filter((one) => one.id in ARRANGEMENT_COUNTS);
-const TABS = ["frame", "motif", "count", "arrangement", "turn"] as const;
+const ARRANGEMENT_LIST = Object.keys(ARRANGEMENT_COUNTS);
+const labelOf = (id: string, terms: readonly Term[]) => {
+  if (id === "triangle") return say("bld_triangle");
+  const term = terms.find((one) => one.id === id);
+  return term ? termName(term) : say(`bld_${id}`);
+};
+const aboutOf = (id: string, terms: readonly Term[]) => terms.find((one) => one.id === id)?.about[language.lang] ?? "";
+const TABS = ["frame", "motif", "count", "arrangement", "turn", "form"] as const;
 const TOOLS = { fullBuilt, orderFills, stepsOf };
 
 const asked = new URLSearchParams(location.search);
+const embedded = asked.get("embed") === "1";
+document.body.classList.toggle("bld-embedded", embedded);
 const pick = <T,>(value: T | null, allowed: readonly T[], fallback: T) => (value !== null && allowed.includes(value) ? value : fallback);
 const state = {
   tab: pick(asked.get("tab"), TABS, "frame"),
@@ -46,6 +54,9 @@ const state = {
   count: pick(Number(asked.get("count")), COUNTS, 3),
   arrangement: pick(asked.get("arr"), Object.keys(ARRANGEMENT_COUNTS), "ring"),
   mirror: asked.get("turn") === "mirror",
+  angle: pick(Number(asked.get("angle")), ANGLES, 0),
+  form: pick(asked.get("form"), FORMS, "solid"),
+  drawing: asked.get("drawing") ?? "",
   kind: "plant",
 };
 const unitOf = () => UNITS.get(state.motif)!;
@@ -64,12 +75,19 @@ state.kind = MOTIFS.find((one) => one.id === state.motif)!.kind;
 const remember = () => {
   const query = new URLSearchParams();
   const put = (key: string, value: string | number, plain: string | number) => value !== plain && query.set(key, String(value));
+  if (embedded) {
+    query.set("embed", "1");
+    put("lang", language.lang, "");
+  }
   put("tab", state.tab, "frame");
   put("frame", state.frame, "ring-medium");
   put("motif", state.motif, "plum");
   put("count", state.count, 3);
   put("arr", state.arrangement, "ring");
   put("turn", state.mirror ? "mirror" : "plain", "plain");
+  put("angle", state.angle, 0);
+  put("form", state.form, "solid");
+  put("drawing", state.drawing, "");
   const text = query.toString();
   history.replaceState(null, "", `${location.pathname}${text === "" ? "" : `?${text}`}`);
 };
@@ -91,17 +109,18 @@ const chip = (label: string | null, pressed: boolean, onClick: () => void, { dat
 const countLabel = (n: number) => (ja() ? countName(n, "ja") : String(n));
 const turnTerms = (): [boolean, string, Term | null][] => {
   const unit = unitOf();
-  const own = unit.motifs[0].turn;
+  const own = unit.motifs.find((one) => one.motif === state.motif)?.turn;
   // A tomoe is named for the way it turns; any other motif that is not the same mirrored is "as drawn" or "mirrored".
   return own === undefined ? [[false, say("bld_turn_plain"), null], [true, say("bld_turn_mirror"), null]] : [[false, termName(TURNS.find((one) => one.id === own)!), TURNS.find((one) => one.id === own)!], [true, termName(TURNS.find((one) => one.id !== own)!), TURNS.find((one) => one.id !== own)!]];
 };
 
 const values = () => ({
-  frame: termName(FRAMES.find((one) => one.id === state.frame)!),
+  frame: labelOf(state.frame, FRAMES),
   motif: termName(MOTIFS.find((one) => one.id === state.motif)!),
   count: countLabel(state.count),
-  arrangement: termName(ARRANGEMENTS.find((one) => one.id === state.arrangement)!),
-  turn: isChiral(unitOf()) ? turnTerms().find(([mirror]) => mirror === state.mirror)![1] : "—",
+  arrangement: labelOf(state.arrangement, ARRANGEMENTS),
+  form: say(`bld_${state.form}`),
+  turn: state.angle ? `${state.angle}°` : isChiral(unitOf()) ? turnTerms().find(([mirror]) => mirror === state.mirror)![1] : "—",
 });
 
 // The tabs, and under them the chips of the one that is open.
@@ -113,12 +132,13 @@ const renderControls = () => {
     $(`bld-val-${name}`).textContent = shown[name];
   }
   const host = $("bld-chips");
+  host.setAttribute("aria-labelledby", `bld-tab-${state.tab}`);
   host.className = state.tab === "motif" ? "bld-chips bld-motif" : "choices bld-chips";
   const about = $("bld-about");
   about.textContent = "";
   if (state.tab === "frame") {
-    host.replaceChildren(...FRAME_IDS.map((id) => chip(termName(FRAMES.find((one) => one.id === id)!), state.frame === id, () => change({ frame: id }), { dataset: { value: id } })));
-    about.textContent = ja() ? FRAMES.find((one) => one.id === state.frame)!.about.ja : FRAMES.find((one) => one.id === state.frame)!.about.en;
+    host.replaceChildren(...FRAME_IDS.map((id) => chip(labelOf(id, FRAMES), state.frame === id, () => change({ frame: id }), { dataset: { value: id } })));
+    about.textContent = aboutOf(state.frame, FRAMES) || say("bld_lozenge_about");
   } else if (state.tab === "motif") {
     const kinds = make("div", { className: "choices", role: "group" }, ...KINDS.filter((kind) => MOTIF_LIST.some((one) => one.kind === kind)).map((kind) => chip(say(`kind_${kind}`), state.kind === kind, () => change({ kind }), { dataset: { value: kind } })));
     kinds.setAttribute("aria-label", say("kind"));
@@ -128,22 +148,34 @@ const renderControls = () => {
   } else if (state.tab === "count") {
     host.replaceChildren(...COUNTS.map((n) => chip(countLabel(n), state.count === n, () => change({ count: n }), { dataset: { value: String(n) } })));
   } else if (state.tab === "arrangement") {
-    host.replaceChildren(...ARRANGEMENT_LIST.map((one) => chip(termName(one), state.arrangement === one.id, () => change({ arrangement: one.id }), { dataset: { value: one.id } })));
-    const one = ARRANGEMENTS.find((item) => item.id === state.arrangement)!;
-    about.textContent = ja() ? one.about.ja : one.about.en;
+    host.replaceChildren(...ARRANGEMENT_LIST.map((id) => chip(labelOf(id, ARRANGEMENTS), state.arrangement === id, () => change({ arrangement: id }), { dataset: { value: id } })));
+    about.textContent = aboutOf(state.arrangement, ARRANGEMENTS);
+  } else if (state.tab === "form") {
+    host.replaceChildren(...FORMS.map((form) => chip(say(`bld_${form}`), state.form === form, () => change({ form }), { dataset: { value: form } })));
+    about.textContent = say(`bld_about_${state.form}`);
   } else {
     const chiral = isChiral(unitOf());
     host.replaceChildren(...turnTerms().map(([mirror, label]) => chip(label, state.mirror === mirror, () => change({ mirror }), { disabled: !chiral && mirror, dataset: { value: mirror ? "mirror" : "plain" } })));
+    const turns = make("div", { className: "choices", role: "group" }, ...ANGLES.map((angle) => chip(`${angle}°`, state.angle === angle, () => change({ angle }), { dataset: { value: String(angle) } })));
+    turns.setAttribute("aria-label", say("bld_angle"));
+    host.append(turns);
     about.textContent = chiral ? "" : say("bld_turn_same");
   }
   $("bld-how").textContent = say(`bld_how_${state.arrangement}`, { n: countLabel(state.count) });
 };
 
-// One motif: the crest that stands for it, small, with its name.
+// A part taken from a larger crest needs its own thumbnail so two parts of the same crest look different.
 const motifChip = (one: MotifTerm) => {
+  const record = UNITS.get(one.id)!;
   const picture = make("kamon-crest");
-  for (const [name, value] of [["crest", UNITS.get(one.id)!.id], ["size", "44"], ["loading", "eager"], ["label", termName(one)]]) picture.setAttribute(name, value);
-  const node = make("button", { type: "button", className: "fam-chip bld-motif-chip" }, make("span", { className: "pic" }, picture), make("span", { className: "name", textContent: termName(one) }));
+  for (const [name, value] of [["crest", record.id], ["size", "44"], ["loading", "eager"], ["label", termName(one)]]) picture.setAttribute(name, value);
+  const preview = make("span", { className: "pic" }, picture);
+  if (record.frame !== "none" || record.motifs.length > 1) {
+    void constructionOf(record.id).then((unit) => {
+      if (unit && preview.isConnected) preview.innerHTML = staticSvg(bareUnit(record, unit, TOOLS, one.id));
+    });
+  }
+  const node = make("button", { type: "button", className: "fam-chip bld-motif-chip" }, preview, make("span", { className: "name", textContent: termName(one) }));
   node.dataset.value = one.id;
   node.setAttribute("aria-pressed", String(state.motif === one.id));
   node.addEventListener("click", () => change({ motif: one.id }));
@@ -179,30 +211,41 @@ const paintColours = ({ ink, paper }: Colours) => {
 };
 let built: Construction | null = null;
 let shownKey: string | null = null;
-const keyOf = () => [state.frame, state.motif, state.count, state.arrangement, state.mirror].join("|");
+const keyOf = () => [state.frame, state.motif, state.count, state.arrangement, state.mirror, state.angle, state.form, state.drawing].join("|");
 // Reduced motion shows the finished crest, as it always did.
 const moves = () => animateOn && !reduced.matches;
 const markFinished = () => $("bld-finished").setAttribute("aria-pressed", String(host.at === host.steps - 1 && !host.playing));
 for (const name of ["kamon-play", "kamon-pause", "kamon-step", "kamon-end"]) host.addEventListener(name, markFinished);
 
-const housesText = (record: CrestRecord) => (record.families.length === 0 ? say("bld_no_houses") : say("bld_houses", { houses: record.families.slice(0, 8).map((one) => (ja() ? one.ja : one.en)).join(ja() ? "、" : ", ") + (record.families.length > 8 ? "…" : "") }));
+const housesText = (record: CrestRecord) => (record.families.length === 0 ? say("bld_no_houses") : say("bld_houses", { houses: record.families.map((one) => (ja() ? one.ja : one.en)).join(ja() ? "、" : ", ") }));
 
 // The name, in both languages, and the crests of the catalogue that have the same parts.
-const spec = () => ({ unit: unitOf(), frame: state.frame, arrangement: state.arrangement, count: state.count, mirror: state.mirror });
-const renderName = async (mine: number) => {
-  const names = { en: nameOf(spec(), { motifs: MOTIFS, turns: TURNS }, say, countName, "en"), ja: nameOf(spec(), { motifs: MOTIFS, turns: TURNS }, say, countName, "ja") };
+const spec = () => ({
+  cluster: state.arrangement === "triangle" ? clusterOf(MANIFEST, state.motif) : undefined,
+  unit: unitOf(), motif: state.motif, frame: state.frame, arrangement: state.arrangement,
+  count: state.count, mirror: state.mirror, angle: state.angle, form: state.form,
+});
+const renderName = (found: CrestRecord[], same: boolean[]) => {
+  const chosen = found.find((record) => record.id === state.drawing);
+  const name = (lang: DemoLanguage) => chosen?.name[lang] ?? nameOf(spec(), { motifs: MOTIFS, turns: TURNS }, say, countName, lang);
+  const names = { en: name("en"), ja: name("ja") };
   $("bld-name").textContent = ja() ? names.ja : names.en;
   $("bld-name-other").textContent = ja() ? names.en : names.ja;
-  const plain = (record: CrestRecord) => Number(record.variantKind === "base" || record.variantKind === "frame");
-  const found = [...sameParts(MANIFEST, spec())].sort((a, b) => plain(b) - plain(a)).slice(0, 3);
-  // The same parts are the same crest only if they are drawn the same: the catalogue's own drawing is held against the composed one.
-  const same = await Promise.all(found.map(async (record) => sameDrawing(built!.shapes, (await constructionOf(record.id))!.shapes)));
-  if (mine !== token) return names;
+  $("bld-name-other").lang = ja() ? "en" : "ja";
+  const gathered = state.arrangement === "head-in" || state.arrangement === "tail-in";
   const lines = found.map((record, i) => {
     const exact = same[i];
     const link = make("a", { className: "fam-button", href: `../?open=${encodeURIComponent(record.id)}`, textContent: say("bld_match_open") });
     link.dataset.testid = `bld-match-${record.id}`;
-    return make("div", { className: "bld-match-one" }, make("p", { textContent: say(exact ? "bld_match_exact" : "bld_match_parts", { name: ja() ? record.name.ja : record.name.en }) }), make("p", { className: "fam-fine", textContent: housesText(record) }), link);
+    if (embedded) link.target = "_blank";
+    const actions = make("div", { className: "fam-actions" }, link);
+    if (!exact || state.drawing === record.id) {
+      const use = make("button", { type: "button", className: "fam-button", textContent: say(exact ? "bld_use_own" : "bld_use_drawing") });
+      use.dataset.testid = `bld-use-${record.id}`;
+      use.addEventListener("click", () => change({ drawing: exact ? "" : record.id }));
+      actions.append(use);
+    }
+    return make("div", { className: "bld-match-one" }, make("p", { textContent: say(exact ? "bld_match_exact" : gathered ? "bld_match_gathered" : "bld_match_parts", { name: ja() ? record.name.ja : record.name.en }) }), make("p", { className: "fam-fine", textContent: housesText(record) }), actions);
   });
   $("bld-match").dataset.found = found.map((record) => record.id).join(",");
   $("bld-match").dataset.same = same.join(",");
@@ -216,18 +259,40 @@ const refresh = async () => {
   token += 1;
   const mine = token;
   renderControls();
+  const plain = (record: CrestRecord) => Number(record.variantKind === "base" || record.variantKind === "frame");
+  const found = sameParts(MANIFEST, spec()).sort((a, b) => plain(b) - plain(a));
+  const chosen = found.find((record) => record.id === state.drawing);
+  if (!chosen) state.drawing = "";
   remember();
   const key = keyOf();
-  const construction = await constructionOf(unitOf().id);
-  if (mine !== token) return;
   const changed = key !== shownKey;
-  if (changed) built = compose({ unit: construction!, frame: state.frame, arrangement: state.arrangement, count: state.count, mirror: state.mirror }, TOOLS);
-  names = await renderName(mine);
+  const clusterId = spec().cluster?.id;
+  const [unit, cluster, drawings] = await Promise.all([
+    constructionOf(unitOf().id),
+    clusterId ? constructionOf(clusterId) : undefined,
+    Promise.all(found.map((one) => constructionOf(one.id))),
+  ]);
   if (mine !== token) return;
+  const save = $<HTMLButtonElement>("bld-download");
   if (changed) {
+    const drawing = chosen ? drawings[found.indexOf(chosen)] : null;
+    try {
+      built = drawing ?? compose({ ...spec(), unit: bareUnit(unitOf(), unit!, TOOLS, state.motif), cluster: cluster ?? undefined }, TOOLS);
+    } catch {
+      // A cut can fail where several arcs meet. Keep the last drawing and let the reader change the cut.
+      save.disabled = true;
+      const match = $("bld-match");
+      match.dataset.found = "";
+      match.dataset.same = "";
+      match.textContent = say("bld_cut_error");
+      document.querySelector("main")!.dataset.ready = "true";
+      return;
+    }
     shownKey = key;
-    host.set(built!, { animate: moves() });
+    host.set(built, { animate: moves() });
   }
+  save.disabled = false;
+  names = renderName(found, drawings.map((drawing) => sameDrawing(built!.shapes, drawing!.shapes)));
   document.querySelector("main")!.dataset.ready = "true";
 };
 let sayPlayer: () => void = () => undefined;
@@ -242,6 +307,7 @@ const render = () => {
 const change = (choice: Partial<typeof state>) => {
   const { kind, ...rest } = choice;
   if (kind !== undefined) state.kind = kind;
+  if (Object.keys(rest).some((key) => key !== "drawing")) state.drawing = "";
   Object.assign(state, rest);
   settle(Object.keys(rest)[0]);
   if (rest.motif !== undefined) state.kind = MOTIFS.find((one) => one.id === state.motif)!.kind;
@@ -263,8 +329,8 @@ const init = () => {
     renderControls();
     remember();
   });
-  // The colours sit under an Options fold, closed to begin with and kept as it was left (its own key, apart from the card's).
-  mountFold($("bld-options"), $("bld-options-panel"), "kamon-build-options");
+  $("bld-embed-code").textContent = `<script type="module" src="${builderUrl}"></script>
+<kamon-builder></kamon-builder>`;
   colours = mountColours({ container: $("bld-colours"), idPrefix: "bld-", say, onChange: paintColours });
   const again = wirePlayer({ host, ids: { restart: "bld-restart", back: "bld-back", toggle: "bld-toggle", forward: "bld-forward", scrub: "bld-scrub", speed: "bld-speed", caption: "bld-caption" }, say, lang: () => language.lang });
   sayPlayer = again;
@@ -281,11 +347,11 @@ const init = () => {
     }
   });
   $("bld-download").addEventListener("click", () => {
-    if (built === null) return;
+    if (built === null || shownKey !== keyOf()) return;
     // A file for drawing programs: the colour on screen written in, not currentColor, and a printed size of 100 mm.
     const color = getComputedStyle($("bld-pic")).color || "#000000";
     const svg = paint(staticSvg(built), { title: `${names.en} / ${names.ja}`, color, ...(colours!.paper === "" ? {} : { background: colours!.paper }) }).replace("<svg ", '<svg width="100mm" height="100mm" ');
-    download(`kamon-${[state.frame, state.motif, state.arrangement, state.count, state.mirror ? "mirrored" : ""].filter(Boolean).join("-")}.svg`, new Blob([svg], { type: "image/svg+xml" }));
+    download(`kamon-${[state.frame, state.motif, state.arrangement, state.count, state.mirror ? "mirrored" : "", state.angle, state.form === "solid" ? "" : state.form, state.drawing].filter(Boolean).join("-")}.svg`, new Blob([svg], { type: "image/svg+xml" }));
   });
   render();
 };

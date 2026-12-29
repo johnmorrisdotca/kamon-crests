@@ -18,13 +18,13 @@ const open = async (page, query = "") => {
 const tab = (page, name) => page.getByTestId(`bld-tab-${name}`);
 const chip = (page, value) => page.locator(`#bld-chips [data-value="${value}"]`);
 
-test("shows the crest drawing itself, named in both languages, with the five choices in a row", async ({ page }) => {
+test("shows the crest drawing itself, named in both languages, with six tabs", async ({ page }) => {
   await open(page);
   await expect(page.getByTestId("bld-name")).toHaveText("Plum bowl, three clustered in a medium ring");
   await expect(page.getByTestId("bld-name-other")).toHaveText("丸に三つ盛り梅鉢");
   // It draws itself with the construction animation every crest uses: styles and keyframes, and the guides rubbed out at the end.
   await expect(page.getByTestId("bld-pic").locator("svg style")).toContainText("@keyframes");
-  await expect(page.getByTestId("bld-tabs").locator("[role=tab]")).toHaveCount(5);
+  await expect(page.getByTestId("bld-tabs").locator("[role=tab]")).toHaveCount(6);
   await expect(tab(page, "frame")).toContainText("Medium ring");
   await expect(tab(page, "motif")).toContainText("Plum blossom");
   await expect(tab(page, "count")).toContainText("3");
@@ -183,7 +183,7 @@ test("says it is a combination of your own under every name that is not a crest 
   }
 });
 
-test("offers a turn only where the motif is not the same mirrored", async ({ page }) => {
+test("offers a mirror only where the motif changes", async ({ page }) => {
   await open(page, "?frame=none&motif=tomoe&count=3&arr=radial&tab=turn");
   await expect(page.getByTestId("bld-name-other")).toHaveText("左三つ巴");
   await expect(chip(page, "mirror")).toBeEnabled();
@@ -208,7 +208,7 @@ test("keeps the crest as an SVG file named in both languages", async ({ page }) 
 
 test("has the crest, its name and its choices on one screen, and nothing spills past it", async ({ page }) => {
   await open(page);
-  for (const name of ["frame", "motif", "count", "arrangement", "turn"]) {
+  for (const name of ["frame", "motif", "count", "arrangement", "turn", "form"]) {
     await tab(page, name).click();
     await page.locator(".fam-panel").evaluate((node) => window.scrollTo(0, node.getBoundingClientRect().top + window.scrollY - 8));
     const box = async (selector) => page.locator(selector).boundingBox();
@@ -242,7 +242,7 @@ for (const lang of ["en", "ja"]) {
     page.on("pageerror", (error) => errors.push(String(error)));
     await open(page, `?lang=${lang}`);
     const texts = [];
-    for (const name of ["frame", "motif", "count", "arrangement", "turn"]) {
+    for (const name of ["frame", "motif", "count", "arrangement", "turn", "form"]) {
       await tab(page, name).click();
       texts.push(...(await page.evaluate(() => {
         const found = [];
@@ -258,35 +258,99 @@ for (const lang of ["en", "ja"]) {
   });
 }
 
-test("keeps the colours under an Options fold, closed to begin with, with the player, Animate, Draw again, Show finished and Download in sight", async ({ page }) => {
+test("keeps the colours and player in sight without a fold", async ({ page }) => {
   await open(page);
-  const fold = page.getByTestId("bld-options");
-  await expect(fold).toHaveText(WORDS.en.options);
-  await expect(fold).toHaveAttribute("aria-expanded", "false");
-  await expect(fold).toHaveAttribute("aria-controls", "bld-options-panel");
-  for (const name of ["bld-colours", "bld-colours-reset", "bld-ink-8a1c1c", "bld-paper-ffffff"]) await expect(page.getByTestId(name)).toBeHidden();
-  for (const name of ["bld-draw", "bld-finished", "bld-download", "bld-animate", "bld-toggle", "bld-scrub", "bld-options"]) await expect(page.getByTestId(name)).toBeVisible();
-  // The keyboard opens it, and the focus shows.
-  await fold.focus();
-  expect(await fold.evaluate((node) => getComputedStyle(node).outlineStyle)).not.toBe("none");
-  await page.keyboard.press("Enter");
-  await expect(fold).toHaveAttribute("aria-expanded", "true");
-  for (const name of ["bld-colours", "bld-colours-reset", "bld-ink-8a1c1c", "bld-paper-ffffff"]) await expect(page.getByTestId(name)).toBeVisible();
-  // Kept as it was left, on this device, and apart from the card's own Options.
-  await open(page);
-  await expect(page.getByTestId("bld-options")).toHaveAttribute("aria-expanded", "true");
+  await expect(page.getByTestId("bld-options")).toHaveCount(0);
+  for (const name of ["bld-colours", "bld-colours-reset", "bld-ink-8a1c1c", "bld-paper-ffffff", "bld-draw", "bld-finished", "bld-download", "bld-animate", "bld-toggle", "bld-scrub"]) await expect(page.getByTestId(name)).toBeVisible();
   await page.goto("/?open=maru-ni-mitsuba-aoi");
   await expect(page.getByTestId("options")).toHaveAttribute("aria-expanded", "false");
-  await open(page);
-  await page.getByTestId("bld-options").click();
-  await open(page);
-  await expect(page.getByTestId("bld-options")).toHaveAttribute("aria-expanded", "false");
+  await open(page, "?lang=ja");
+  await expect(page.getByTestId("bld-ink-8a1c1c")).toHaveAccessibleName(WORDS.ja.colour_red);
 });
 
-test("says Options in Japanese on the Build page", async ({ page }) => {
-  await open(page, "?lang=ja");
-  await expect(page.getByTestId("bld-options")).toHaveText(WORDS.ja.options);
-  await page.getByTestId("bld-options").click();
-  await expect(page.getByTestId("bld-colours")).toBeVisible();
-  await expect(page.getByTestId("bld-ink-8a1c1c")).toHaveAccessibleName(WORDS.ja.colour_red);
+test("sets three plum blossoms in a ring, turns them and keeps the outlined design", async ({ page }) => {
+  await open(page);
+  await tab(page, "arrangement").click();
+  await expect(chip(page, "triangle")).toHaveText("Three stacked");
+  await chip(page, "triangle").click();
+  await expect(page.getByTestId("bld-name")).toHaveText("Three plum blossoms stacked in a ring");
+  await expect(page.getByTestId("bld-name-other")).toHaveText("丸に三つ盛り梅");
+  await tab(page, "frame").click();
+  await chip(page, "hexagon").click();
+  await tab(page, "turn").click();
+  await chip(page, "90").click();
+  await tab(page, "form").click();
+  await chip(page, "chukage").click();
+  await expect(page.getByTestId("bld-name-other")).toHaveText("亀甲に中陰三つ盛り90度回した梅");
+  await page.reload();
+  await expect(page.locator('main[data-ready="true"]')).toBeAttached();
+  await expect(chip(page, "chukage")).toHaveAttribute("aria-pressed", "true");
+  await expect(tab(page, "turn")).toContainText("90°");
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByTestId("bld-download").click()]);
+  expect(download.suggestedFilename()).toBe("kamon-hexagon-plum-triangle-3-90-chukage.svg");
+  const svg = fs.readFileSync(await download.path(), "utf8");
+  expect(svg).toContain('stroke-width="4.8"');
+  expect(svg).toContain("亀甲に中陰三つ盛り90度回した梅");
+});
+
+test("offers the new arrangements and frames in Japanese and keeps the form when the motif changes", async ({ page }) => {
+  await open(page, "?lang=ja&motif=snake-eye&frame=none&arr=single&count=1");
+  await tab(page, "arrangement").click();
+  for (const [id, label] of [["head-in", "頭寄せ"], ["tail-in", "尾寄せ"], ["crossed", "違い"], ["opposed", "対い"], ["apart", "離れ"], ["chasing", "追い"], ["split", "割り"], ["stacked", "重ね"]]) {
+    await expect(chip(page, id)).toHaveText(label);
+  }
+  await chip(page, "split").click();
+  await expect(page.getByTestId("bld-name")).toHaveText("割り蛇の目");
+  await tab(page, "frame").click();
+  for (const id of ["ring-thread", "ring-thick", "lozenge", "hexagon", "iori", "mokko"]) await expect(chip(page, id)).toBeVisible();
+  await chip(page, "mokko").click();
+  await expect(page.getByTestId("bld-name")).toHaveText("木瓜に割り蛇の目");
+  await tab(page, "form").click();
+  await chip(page, "peek").click();
+  await expect(page.getByTestId("bld-name")).toHaveText("木瓜に覗き割り蛇の目");
+  await tab(page, "arrangement").click();
+  await chip(page, "single").click();
+  await tab(page, "motif").click();
+  await chip(page, "animal").click();
+  await expect(chip(page, "swallow").locator(".pic > svg")).toHaveCount(1);
+  await chip(page, "swallow").click();
+  await expect(page.getByTestId("bld-name")).toHaveText("木瓜に覗き燕");
+});
+
+test("uses the catalogue cluster, keeps it on reload and returns to the reader's drawing", async ({ page }) => {
+  await open(page, "?frame=none&motif=karahana&count=3&arr=ring");
+  const match = page.getByTestId("bld-match");
+  const use = page.getByTestId("bld-use-mitsumori-karahana");
+  await expect(match).toHaveAttribute("data-same", "false");
+  await use.click();
+  await expect(match).toHaveAttribute("data-same", "true");
+  await expect(page).toHaveURL(/drawing=mitsumori-karahana/);
+  await page.reload();
+  await expect(match).toHaveAttribute("data-same", "true");
+  await use.click();
+  await expect(match).toHaveAttribute("data-same", "false");
+  await use.click();
+  await expect(match).toHaveAttribute("data-same", "true");
+  await tab(page, "count").click();
+  await chip(page, "2").click();
+  await expect(page).not.toHaveURL(/drawing=/);
+  await expect(page.getByTestId("bld-name-other")).toHaveText("二つ盛り唐花");
+});
+
+test("embeds a working builder with its own choices and language", async ({ page }) => {
+  await open(page);
+  await expect(page.locator("#bld-embed-code")).toContainText("<kamon-builder>");
+  await page.evaluate(() => {
+    const builder = document.createElement("kamon-builder");
+    builder.setAttribute("query", "frame=none&motif=karahana&count=3&arr=triangle");
+    builder.lang = "ja";
+    document.body.prepend(builder);
+  });
+  const frame = page.frameLocator("kamon-builder iframe");
+  await expect(frame.getByTestId("bld-name")).toHaveText("三つ盛り唐花");
+  await expect(frame.getByTestId("bld-match")).toHaveAttribute("data-same", "true");
+  await frame.getByTestId("bld-tab-form").click();
+  await frame.locator('#bld-chips [data-value="kage"]').click();
+  await expect(frame.getByTestId("bld-name")).toHaveText("陰三つ盛り唐花");
+  await expect(page.getByTestId("bld-name-other")).toHaveText("丸に三つ盛り梅鉢");
 });
