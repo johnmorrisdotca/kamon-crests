@@ -10,7 +10,7 @@ import type { KamonCrestElement } from "../src/element.js";
 import type { SimilarityMode } from "../src/similar.js";
 import type { BookLinks } from "./site-data.js";
 import { crestConstruction, crestSteps } from "../src/load.js";
-import { type CrestName, type CrestRecord, type CrestStats, type MotifFamily, MANIFEST, manifest, motifFamily, variantsOf } from "../src/manifest.js";
+import { type CrestName, type CrestRecord, type CrestStats, type MotifFamily, CHAPTERS, MANIFEST, MOTIF_FAMILIES, manifest, motifFamily, variantsOf } from "../src/manifest.js";
 import { type MotifTerm, type Term, ARRANGEMENTS, FRAMES, MOTIFS, TURNS, countName, term } from "../src/parts.js";
 import { type Construction, type Shape, fullBuilt, isolated, stepCaption, stepSvg, withoutGuides } from "../src/animate.js";
 import { type CrestCount, type CrestQuery, GRADES, facets, findCrests, rankCrests } from "../src/search.js";
@@ -59,7 +59,10 @@ const BROWSE_TABS = ["catalogue", "samurai", "latest", "complexity"];
 const FILTERS_KEY = "kamon-catalogue-filters";
 const FILTER_DEFAULTS: { frame: string; kind: MotifTerm["kind"] | "all"; motif: string; count: string; arrangement: string; used: boolean; origin: CrestRecord["origin"] | "all"; grouped: boolean; kana: string; motifFamily: string; turn: "" | "left" | "right" } = { frame: "all", kind: "all", motif: "all", count: "any", arrangement: "any", used: false, origin: "all", grouped: false, kana: "", motifFamily: "", turn: "" };
 const ORIGIN_CHOICES: (typeof FILTER_DEFAULTS.origin)[] = ["all", "book", "variant"];
-const FILTER_PARAMS = ["by", "order", "q", "frame", "kind", "motif", "count", "arr", "used", "origin", "grouped", "kana", "motifFamily", "turn"];
+const TYPES: string[] = CHAPTERS.map(({ id }) => id);
+// How many crests a list shows before it asks.
+const PAGE = 120;
+const FILTER_PARAMS = ["type", "fam", "by", "order", "q", "frame", "kind", "motif", "count", "arr", "used", "origin", "grouped", "kana", "motifFamily", "turn"];
 const KANA = [...new Set(MANIFEST.map(({ name }) => name.reading[0]).filter((kana) => /^[ぁ-ゖ]$/u.test(kana)))].sort((a, b) => a.localeCompare(b, "ja"));
 const LATEST_IDS = new Set(LATEST_RELEASES.flatMap(({ entries }) => entries.map(({ id }) => id)));
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
@@ -87,30 +90,39 @@ if (initialTab === "book") {
   }
 }
 const browse = BROWSE_TABS.includes(initialTab) ? asked : new URLSearchParams();
+// What is asked for of the catalogue: the search, the filters, and the place (a type of crest, and a family in it).
+const choicesOf = (from: URLSearchParams) => {
+  const family = motifFamily(from.get("fam") ?? "");
+  return {
+    query: (from.get("q") ?? "").slice(0, 80),
+    frame: pick(from.get("frame"), [...FRAME_CHOICES, ...FRAMES.map(({ id }) => id)], FILTER_DEFAULTS.frame),
+    kind: pick(from.get("kind"), ["all", ...KINDS] as const, FILTER_DEFAULTS.kind),
+    motif: from.get("motif") ?? FILTER_DEFAULTS.motif,
+    count: from.get("count") ?? FILTER_DEFAULTS.count,
+    arrangement: from.get("arr") ?? FILTER_DEFAULTS.arrangement,
+    used: from.get("used") === "1",
+    origin: pick(from.get("origin"), ORIGIN_CHOICES, FILTER_DEFAULTS.origin),
+    grouped: from.get("grouped") === "1",
+    kana: pick(from.get("kana"), KANA, FILTER_DEFAULTS.kana),
+    motifFamily: motifFamily(from.get("motifFamily") ?? "")?.id ?? FILTER_DEFAULTS.motifFamily,
+    turn: pick(from.get("turn"), TURNS.map(({ id }) => id as "left" | "right"), FILTER_DEFAULTS.turn),
+    type: family?.chapter ?? pick(from.get("type"), TYPES, ""),
+    fam: family?.id ?? "",
+  };
+};
 const linkedSimilar = manifest(asked.get("similar") ?? "");
 const state = {
   tab: initialTab,
   by: pick(browse.get("by"), ["score", ...COUNTS], "score" as const),
   order: pick(browse.get("order"), ["asc", "desc"] as const, "asc" as const),
-  query: (browse.get("q") ?? "").slice(0, 80),
-  frame: pick(browse.get("frame"), [...FRAME_CHOICES, ...FRAMES.map(({ id }) => id)], FILTER_DEFAULTS.frame),
-  kind: pick(browse.get("kind"), ["all", ...KINDS] as const, FILTER_DEFAULTS.kind),
-  motif: browse.get("motif") ?? FILTER_DEFAULTS.motif,
-  count: browse.get("count") ?? FILTER_DEFAULTS.count,
-  arrangement: browse.get("arr") ?? FILTER_DEFAULTS.arrangement,
-  used: browse.get("used") === "1",
-  origin: pick(browse.get("origin"), ORIGIN_CHOICES, FILTER_DEFAULTS.origin),
-  grouped: browse.get("grouped") === "1",
-  kana: pick(browse.get("kana"), KANA, FILTER_DEFAULTS.kana),
-  motifFamily: motifFamily(browse.get("motifFamily") ?? "")?.id ?? FILTER_DEFAULTS.motifFamily,
-  turn: pick(browse.get("turn"), TURNS.map(({ id }) => id as "left" | "right"), FILTER_DEFAULTS.turn),
+  ...choicesOf(browse),
   group: pick(asked.get("group"), ["frame", ...KINDS, "arrangement", "turn"], "plant"),
   release: pick(asked.get("release"), LATEST_RELEASES.map(({ version }) => version), null),
   open: linkedSimilar?.id ?? asked.get("open"),
   similar: linkedSimilar !== null,
 };
 let urlPart = state.similar ? null : asked.get("part");
-const remember = (push = false) => {
+const remember = (push = false, depth = (history.state?.kcDepth ?? 0) + 1) => {
   const url = new URL(location.href);
   const query = url.searchParams;
   const put = (key: string, value: string | boolean | null, plain: string | boolean | null | undefined) => (value === plain || value === "" || value === null || value === false ? query.delete(key) : query.set(key, value === true ? "1" : value));
@@ -133,7 +145,11 @@ const remember = (push = false) => {
     put("kana", state.kana, FILTER_DEFAULTS.kana);
     put("motifFamily", state.motifFamily, FILTER_DEFAULTS.motifFamily);
     put("turn", state.turn, FILTER_DEFAULTS.turn);
-    if (state.tab === "catalogue") put("grouped", state.grouped, FILTER_DEFAULTS.grouped);
+    if (state.tab === "catalogue") {
+      put("grouped", state.grouped, FILTER_DEFAULTS.grouped);
+      put("type", state.fam === "" ? state.type : "", "");
+      put("fam", state.fam, "");
+    }
   }
   if (state.tab === "latest") put("release", state.release, LATEST_RELEASES[0]?.version);
   if (state.tab === "parts") put("group", state.group, "plant");
@@ -152,7 +168,7 @@ const remember = (push = false) => {
     query.set("lang", language.lang);
   }
   shortlist.writeUrl(query);
-  if (push) history.pushState({ kcDepth: (history.state?.kcDepth ?? 0) + 1 }, "", url);
+  if (push) history.pushState({ kcDepth: depth }, "", url);
   else history.replaceState(history.state, "", url);
 };
 
@@ -415,38 +431,165 @@ const familyHeader = (family: MotifFamily, n: number, total: number) =>
     make("span", { className: "family-count", textContent: n === total ? say(n === 1 ? "crest_one" : "crests_with", { n }) : say("shown", { n, total }) }),
   );
 
-// The grid: in the books' order, family by family under their chapters, each family with its header and nothing folded away; ranked by a count, or
-// found by a word (which puts a family's crests first), the crests are one list in that order.
-const paintGrid = (found: CrestRecord[], ranked: boolean, grouped: boolean) => {
-  const grid = $("grid");
-  grid.dataset.ids = found.map((record) => record.id).join(",");
-  const book = !ranked && state.query.trim() === "";
-  if (!book) {
-    const { shown, inFrames } = grouped ? groupFrames(found) : { shown: found, inFrames: new Map() };
-    grid.replaceChildren(make("ul", { className: "grid" }, ...shown.map((record) => crestTile(record, ranked, inFrames.get(record.id) ?? 0))));
+// How many crests each family has.
+const FAMILY_SIZE = new Map(MOTIF_FAMILIES.map(({ id }) => [id, MANIFEST.filter((record) => record.family === id).length]));
+const crestsCount = (n: number) => say(n === 1 ? "crest_one" : "crests_with", { n });
+
+// Goes to a place in the catalogue: every type, one type's families, or one family's crests. Back returns.
+const goTo = (type: string, fam = "") => {
+  Object.assign(state, { type, fam });
+  remember(true, 0);
+  refresh(false);
+  const bar = $("place");
+  if (bar.getBoundingClientRect().top < 0) $("browse-views").scrollIntoView();
+  ((bar.hidden ? null : bar.querySelector<HTMLElement>("[data-focus]")) ?? $("grid").querySelector<HTMLElement>("button"))?.focus({ preventScroll: true });
+};
+
+// A type's card: some of its crests, one from each of its largest families, with its name and what it holds.
+const typeCard = (type: string, wide: boolean) => {
+  const families = MOTIF_FAMILIES.filter(({ chapter }) => chapter === type);
+  const size = families.reduce((sum, { id }) => sum + FAMILY_SIZE.get(id)!, 0);
+  const plain = [...families].sort((a, b) => FAMILY_SIZE.get(b.id)! - FAMILY_SIZE.get(a.id)!).map(({ base }) => base);
+  const more = MANIFEST.filter((record) => record.variantKind !== "frame" && !plain.includes(record.id) && motifFamily(record.family)!.chapter === type).map(({ id }) => id);
+  const pictures = make("span", { className: "type-pics" }, ...[...plain, ...more].slice(0, wide ? 12 : 6).map((id) => {
+    // No size of its own: the card's grid sets it.
+    const picture = make("kamon-crest");
+    picture.setAttribute("crest", id);
+    picture.setAttribute("loading", "eager");
+    return make("span", { className: "pic" }, picture);
+  }));
+  pictures.setAttribute("aria-hidden", "true");
+  const other = ja() ? WORDS.en[`cov_ch_${type}`] : WORDS.ja[`cov_ch_${type}`];
+  const card = make("button", { type: "button", className: "type-card" },
+    pictures,
+    make("span", { className: "type-name" }, make("strong", { textContent: say(`cov_ch_${type}`) }), make("small", { lang: ja() ? "en" : "ja", textContent: other })),
+    make("span", { className: "type-holds", textContent: say("type_holds", { families: families.length, crests: size }) }));
+  card.dataset.testid = `type-${type}`;
+  card.addEventListener("click", () => goTo(type));
+  return make("li", wide ? { className: "wide" } : {}, card);
+};
+
+// A family's card, on its type's page: its plain crest, its name in both languages and how many crests it has.
+const familyCard = (family: MotifFamily) => {
+  const picture = make("kamon-crest");
+  picture.setAttribute("crest", family.base);
+  picture.setAttribute("loading", "eager");
+  const pic = make("span", { className: "pic" }, picture);
+  pic.setAttribute("aria-hidden", "true");
+  const card = make("button", { type: "button", className: "family-card" },
+    pic,
+    make("span", { className: "family-text" },
+      make("strong", { textContent: termName(family) }),
+      make("small", { lang: ja() ? "en" : "ja" }, ...(ja() ? [family.en] : [family.ja, make("span", { className: "family-reading", textContent: `（${family.reading}）` })])),
+      make("small", { className: "family-size", textContent: crestsCount(FAMILY_SIZE.get(family.id)!) })));
+  card.dataset.testid = `family-card-${family.id}`;
+  card.addEventListener("click", () => goTo(family.chapter, family.id));
+  return make("li", {}, card);
+};
+
+// Where the reader is: the types in a row (with how many crests of each are in the list, when a choice has narrowed it), and in a family, the way back and the families beside it.
+const paintPlace = (list: boolean, inType: (type: string) => number) => {
+  const bar = $("place");
+  bar.hidden = state.tab !== "catalogue" || (!list && state.type === "");
+  if (bar.hidden) {
+    bar.replaceChildren();
     return;
   }
-  const families: { id: string; records: CrestRecord[] }[] = [];
-  for (const record of found) {
-    if (families.at(-1)?.id !== record.family) families.push({ id: record.family, records: [] });
-    families.at(-1)!.records.push(record);
+  const types = make("div", { className: "choices" });
+  types.dataset.testid = "type-row";
+  types.setAttribute("role", "group");
+  types.setAttribute("aria-label", say("types"));
+  types.append(button(say("types_all"), state.type === "", () => goTo("")));
+  for (const type of TYPES) {
+    const n = inType(type);
+    const chip = button(say(`cov_ch_${type}`), state.type === type, () => goTo(type), { disabled: n === 0 && state.type !== type });
+    chip.append(make("span", { className: "n", textContent: String(n) }));
+    if (state.type === type && state.fam === "") chip.dataset.focus = "";
+    types.append(chip);
   }
-  const nodes = [];
-  let chapter = null;
-  let list: HTMLDivElement | null = null;
-  for (const one of families) {
-    const family = motifFamily(one.id)!;
-    if (family.chapter !== chapter) {
-      chapter = family.chapter;
-      list = make("div", { className: "family-list" });
-      nodes.push(make("h3", { className: "chapter-head", textContent: chapterName(chapter) }), list);
+  const rows: HTMLElement[] = [types];
+  if (state.fam !== "") {
+    const beside = MOTIF_FAMILIES.filter(({ chapter }) => chapter === state.type);
+    const at = beside.findIndex(({ id }) => id === state.fam);
+    const family = beside[at];
+    const step = (to: number, key: string, mark: string) => {
+      const next = beside[(to + beside.length) % beside.length];
+      const node = make("button", { type: "button", className: "fam-button", textContent: mark, title: termName(next) });
+      node.setAttribute("aria-label", say(key, { family: termName(next) }));
+      node.dataset.testid = key;
+      node.addEventListener("click", () => goTo(state.type, next.id));
+      return node;
+    };
+    const back = make("button", { type: "button", className: "fam-button", textContent: `‹ ${say(`cov_ch_${state.type}`)}` });
+    back.dataset.testid = "family-back";
+    back.addEventListener("click", () => goTo(state.type));
+    const title = make("h3", { className: "place-name", tabIndex: -1 }, make("span", { textContent: termName(family) }), make("small", { lang: ja() ? "en" : "ja", textContent: ja() ? family.en : `${family.ja}（${family.reading}）` }), make("small", { className: "family-count", textContent: crestsCount(FAMILY_SIZE.get(family.id)!) }));
+    title.dataset.focus = "";
+    title.dataset.testid = "place-name";
+    rows.push(make("div", { className: "place-family" }, back, title, make("span", { className: "place-steps" }, step(at - 1, "family_before", "←"), step(at + 1, "family_after", "→"))));
+  }
+  bar.replaceChildren(...rows);
+  // On a phone the row of types moves sideways: the chosen one is brought into view.
+  const chosen = types.querySelector<HTMLElement>("[aria-pressed='true']")!;
+  types.scrollLeft = chosen.offsetLeft - types.offsetLeft - (types.clientWidth - chosen.offsetWidth) / 2;
+};
+
+// How much of a long list is shown: it starts again whenever the list is another one.
+const listed = { key: "", limit: PAGE };
+
+// The grid. With nothing asked for: the types, then a type's families, then a family's crests. Once a word or a filter is chosen it is a list of the
+// crests found, in the books' order, family by family; ranked by a count, or found by a word (which puts a family's crests first), one list in that order.
+const paintGrid = (found: CrestRecord[], ranked: boolean, grouped: boolean, list: boolean) => {
+  const grid = $("grid");
+  grid.dataset.ids = found.map((record) => record.id).join(",");
+  const more = $("grid-more");
+  more.hidden = true;
+  if (!list && state.fam === "") {
+    grid.replaceChildren(state.type === ""
+      ? make("ul", { className: "type-grid" }, ...TYPES.map((type, index) => typeCard(type, index === 0)))
+      : make("ul", { className: "family-grid" }, ...MOTIF_FAMILIES.filter(({ chapter }) => chapter === state.type).map(familyCard)));
+    return;
+  }
+  const key = [state.tab, state.by, state.order, grouped, grid.dataset.ids].join("|");
+  if (listed.key !== key) Object.assign(listed, { key, limit: PAGE });
+  const tiles = (records: CrestRecord[], room: number) => {
+    const { shown, inFrames } = grouped ? groupFrames(records) : { shown: records, inFrames: new Map<string, number>() };
+    return { all: shown.length, items: shown.slice(0, room).map((record) => crestTile(record, ranked, inFrames.get(record.id) ?? 0)) };
+  };
+  let left = 0;
+  if (ranked || state.query.trim() !== "" || !list) {
+    const { all, items } = tiles(found, listed.limit);
+    left = all - items.length;
+    grid.replaceChildren(make("ul", { className: "grid" }, ...items));
+  } else {
+    const families: { id: string; records: CrestRecord[] }[] = [];
+    for (const record of found) {
+      if (families.at(-1)?.id !== record.family) families.push({ id: record.family, records: [] });
+      families.at(-1)!.records.push(record);
     }
-    const { shown, inFrames } = grouped ? groupFrames(one.records) : { shown: one.records, inFrames: new Map() };
-    const section = make("section", { className: "family" }, familyHeader(family, one.records.length, MANIFEST.filter((record) => record.family === one.id).length), make("ul", { className: "grid" }, ...shown.map((record) => crestTile(record, ranked, inFrames.get(record.id) ?? 0))));
-    section.dataset.testid = `family-${one.id}`;
-    list!.append(section);
+    const nodes = [];
+    let chapter = null;
+    let host: HTMLDivElement | null = null;
+    let room = listed.limit;
+    for (const one of families) {
+      const family = motifFamily(one.id)!;
+      const { all, items } = tiles(one.records, room);
+      left += all - items.length;
+      room -= items.length;
+      if (items.length === 0) continue;
+      if (family.chapter !== chapter) {
+        chapter = family.chapter;
+        host = make("div", { className: "family-list" });
+        nodes.push(make("h3", { className: "chapter-head", textContent: chapterName(chapter) }), host);
+      }
+      const section = make("section", { className: "family" }, familyHeader(family, one.records.length, FAMILY_SIZE.get(one.id)!), make("ul", { className: "grid" }, ...items));
+      section.dataset.testid = `family-${one.id}`;
+      host!.append(section);
+    }
+    grid.replaceChildren(...nodes);
   }
-  grid.replaceChildren(...nodes);
+  more.hidden = left === 0;
+  more.textContent = say("show_more", { n: Math.min(PAGE, left), left });
 };
 
 // The glossary: a kind of part, then each part of it as a card that finds the crests with it.
@@ -540,8 +683,10 @@ const renderBrowse = (view: string) => {
     if (namedIds !== null) delete query.text;
     return query;
   };
-  const found = findCrests(queryFor(null)).filter(({ id }) => scope === null || scope.has(id));
-  const records = scope === null ? MANIFEST : MANIFEST.filter(({ id }) => scope.has(id));
+  const everywhere = findCrests(queryFor(null)).filter(({ id }) => scope === null || scope.has(id));
+  const here = (record: CrestRecord) => state.tab !== "catalogue" || (state.fam !== "" ? record.family === state.fam : state.type === "" || motifFamily(record.family)!.chapter === state.type);
+  const found = everywhere.filter(here);
+  const records = (scope === null ? MANIFEST : MANIFEST.filter(({ id }) => scope.has(id))).filter(here);
   const countFacets = (skip: string | null, extra?: CrestQuery) => facets(records, queryFor(skip, extra));
   const ids = new Set(found.map(({ id }) => id));
   let anyShown = found.length > 0;
@@ -553,8 +698,10 @@ const renderBrowse = (view: string) => {
     const ranked = state.tab === "complexity";
     $("blurb").textContent = say(ranked ? "blurb_complexity" : "blurb_catalogue");
     $("catalogue-panel").setAttribute("aria-labelledby", `view-${state.tab}`);
-    paintGrid(ranked ? rankCrests({ by: state.by, order: state.order }, found) : found, ranked, !ranked && state.grouped);
     const { text, ...filters } = queryOf(null);
+    const list = ranked || text !== undefined || Object.keys(filters).length > 0 || state.grouped;
+    paintPlace(list, (type) => everywhere.filter((record) => motifFamily(record.family)!.chapter === type).length);
+    paintGrid(ranked ? rankCrests({ by: state.by, order: state.order }, found) : found, ranked, !ranked && state.grouped, list);
     const showBook = !ranked && text !== undefined && Object.keys(filters).every((key) => key === "origin") && state.origin !== "variant";
     anyShown = bookPanel.showUndrawn(showBook ? text : "") || anyShown;
   }
@@ -657,7 +804,7 @@ const pressed = () => [...document.querySelectorAll<HTMLButtonElement>("#parts-r
 // What a chip finds in the catalogue: the choices that show every crest with its part.
 const filterOf = ({ kind, term: id }: DOMStringMap): Partial<typeof state> => (kind === "part_frame" ? { frame: id!.startsWith("ring-") ? "ring" : id } : kind === "part_motif" ? { kind: MOTIFS.find((one) => one.id === id)!.kind, motif: id } : kind === "part_count" ? { count: id } : kind === "part_arrangement" ? { arrangement: id } : { query: term(id!)!.en });
 const showWith = (filter: Partial<typeof state>) => {
-  Object.assign(state, { query: "", frame: "all", kind: "all", motif: "all", count: "any", arrangement: "any", used: false, origin: "all", tab: "catalogue" }, filter);
+  Object.assign(state, { query: "", frame: "all", kind: "all", motif: "all", count: "any", arrangement: "any", used: false, origin: "all", type: "", fam: "", tab: "catalogue" }, filter);
   refresh();
 };
 // The chips, the words under them and the two actions, for the part shown alone (or none).
@@ -1115,6 +1262,12 @@ const init = () => {
     Object.assign(state, FILTER_DEFAULTS, { query: "", by: "score", order: "asc" });
     refresh();
   });
+  $("grid-more").addEventListener("click", () => {
+    const next = $("grid").querySelectorAll(".tile").length;
+    listed.limit += PAGE;
+    refresh(false);
+    $("grid").querySelectorAll<HTMLElement>(".tile")[next]?.focus({ preventScroll: true });
+  });
   document.addEventListener("family-tab", (event) => {
     const { tab } = (event as CustomEvent<{ tab: string }>).detail;
     if (tab === familyTab(state.tab)) return;
@@ -1122,9 +1275,13 @@ const init = () => {
     refresh();
   });
   const followAddress = () => {
-    const view = addressView(new URLSearchParams(location.search));
-    if (view === state.tab) return;
-    state.tab = view;
+    const params = new URLSearchParams(location.search);
+    const view = addressView(params);
+    // Back to an earlier place in the catalogue: its search and filters come back with it.
+    const choices = view === "catalogue" ? choicesOf(params) : {};
+    const same = Object.entries(choices).every(([key, value]) => state[key as keyof typeof state] === value);
+    if (view === state.tab && same) return;
+    Object.assign(state, choices, { tab: view });
     refresh(false);
   };
   // Read the history entry before the shared tabs announce a change.

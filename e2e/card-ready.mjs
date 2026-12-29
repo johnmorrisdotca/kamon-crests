@@ -72,3 +72,12 @@ export const startDrawing = async (page) => {
   await expect(page.getByTestId("detail-crest").locator("svg style")).toHaveCount(1);
   return square;
 };
+
+/** Every crest the catalogue's list holds, in its order, shown yet or not: a long list is shown a part at a time. */
+export const listedIds = (page) => page.getByTestId("grid").evaluate((grid) => grid.dataset.ids.split(",").filter(Boolean));
+
+/** Asks for more of a long list until all of it is shown. */
+export const showAll = async (page) => {
+  const more = page.getByTestId("grid-more");
+  while (await more.isVisible()) await more.click();
+};

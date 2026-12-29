@@ -1,6 +1,8 @@
 // The glossary of parts, and the element on its own.
 import { expect, test } from "@playwright/test";
 
+import { listedIds } from "./card-ready.mjs";
+
 test("lists the parts of a kind with their Japanese, reading and what they are, and finds their crests", async ({ page }) => {
   await page.goto("/?tab=parts&group=object");
   const tomoe = page.getByTestId("part-tomoe");
@@ -11,7 +13,7 @@ test("lists the parts of a kind with their Japanese, reading and what they are, 
   expect(many, "the tomoe crests: left and right three-comma, in a ring, one and two comma").toBeGreaterThanOrEqual(5);
   await show.click();
   await expect(page.getByTestId("catalogue-panel")).toBeVisible();
-  await expect(page.getByTestId("grid").locator("li")).toHaveCount(many);
+  expect(await listedIds(page)).toHaveLength(many);
 });
 
 test("shows no long page of fold-open sections: no details element anywhere", async ({ page }) => {

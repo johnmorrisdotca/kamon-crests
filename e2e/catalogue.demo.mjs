@@ -3,24 +3,24 @@ import fs from "node:fs";
 
 import { expect, test } from "@playwright/test";
 import { MANIFEST } from "../dist/manifest.js";
-import { closeButton, settleCard, settleDraw, showTab, startDrawing } from "./card-ready.mjs";
+import { closeButton, listedIds, settleCard, settleDraw, showTab, startDrawing } from "./card-ready.mjs";
 
 // The Options and Parts folds on the crest card are closed to begin with and stay as they were left: a test that uses a switch or a part chip leaves its fold open.
 const options = (page) => page.addInitScript(() => localStorage.setItem("kamon-options", "open"));
 const partsOpen = (page) => page.addInitScript(() => localStorage.setItem("kamon-parts", "open"));
 
-test("shows every crest, and the count says so", async ({ page }) => {
+test("holds every crest, and the count says so", async ({ page }) => {
   await page.goto("/");
-  const total = await page.getByTestId("grid").locator("li").count();
+  const total = (await listedIds(page)).length;
   expect(total).toBeGreaterThanOrEqual(60);
   await expect(page.getByTestId("count")).toHaveText(`${total} of ${total} crests`);
-  await expect(page.getByTestId("tile-mitsuba-aoi").locator("kamon-crest svg")).toBeVisible();
+  await expect(page.getByTestId("type-plants").locator("kamon-crest svg").first()).toBeVisible();
 });
 
 test("finds a crest by its clan in English and its name in Japanese", async ({ page }) => {
   await page.goto("/");
   await page.getByTestId("search").fill("tokugawa");
-  expect(await page.getByTestId("grid").locator("li").count()).toBeGreaterThanOrEqual(2);
+  expect((await listedIds(page)).length).toBeGreaterThanOrEqual(2);
   await expect(page.getByTestId("tile-mitsuba-aoi")).toBeVisible();
   await expect(page.getByTestId("tile-maru-ni-mitsuba-aoi")).toBeVisible();
   await page.getByTestId("search").fill("桐");
@@ -31,7 +31,7 @@ test("narrows by parts: a ring, a kind, a motif and a count", async ({ page }) =
   await page.goto("/");
   await page.getByTestId("filters-toggle").click();
   await page.getByTestId("frame-row").getByRole("button", { name: /^Ring/ }).click();
-  const ringed = await page.getByTestId("grid").locator("li").count();
+  const ringed = (await listedIds(page)).length;
   expect(ringed).toBeGreaterThan(10);
   // The ringed crests grow with the catalogue: some, and far from all.
   expect(ringed).toBeLessThan(MANIFEST.length / 2);
@@ -39,12 +39,12 @@ test("narrows by parts: a ring, a kind, a motif and a count", async ({ page }) =
   await page.getByTestId("motif-row").getByRole("button", { name: /^Paulownia/ }).click();
   // Every ringed paulownia crest the catalogue has, and no other: the family grows as crests land.
   const ringedPaulownia = MANIFEST.filter((record) => record.frame.startsWith("ring-") && record.motifs.some((use) => use.motif === "paulownia")).length;
-  await expect(page.getByTestId("grid").locator("li")).toHaveCount(ringedPaulownia);
+  expect(await listedIds(page)).toHaveLength(ringedPaulownia);
   await expect(page.getByTestId("tile-maru-ni-gosan-no-kiri")).toBeVisible();
   await page.getByTestId("clear").click();
-  expect(await page.getByTestId("grid").locator("li").count()).toBeGreaterThanOrEqual(60);
+  expect((await listedIds(page)).length).toBeGreaterThanOrEqual(60);
   await page.getByTestId("count-row").getByRole("button", { name: /^3/ }).click();
-  const threes = await page.getByTestId("grid").locator("li button").evaluateAll((tiles) => tiles.map((tile) => tile.dataset.id));
+  const threes = await listedIds(page);
   expect(threes).toEqual(MANIFEST.filter((record) => record.motifs.some((use) => use.count === 3)).map((record) => record.id));
 });
 
@@ -57,14 +57,14 @@ test("counts each choice of a motif's count on the same motif, so no choice offe
   expect(counts.length).toBeGreaterThan(0);
   for (const [label, n] of counts) expect([label, n]).toEqual([label, crescents.filter((record) => record.motifs.some((use) => use.motif === "crescent" && String(use.count) === label)).length]);
   await page.getByTestId("count-row").locator("button:not([disabled])").filter({ has: page.locator(".n") }).first().click();
-  await expect(page.getByTestId("grid").locator("li")).toHaveCount(counts[0][1]);
+  expect(await listedIds(page)).toHaveLength(counts[0][1]);
 });
 
 test("says so when no crest has all of the parts", async ({ page }) => {
   await page.goto("/");
   await page.getByTestId("search").fill("zzzzqq");
   await expect(page.getByTestId("empty")).toBeVisible();
-  await expect(page.getByTestId("grid").locator("li")).toHaveCount(0);
+  expect(await listedIds(page)).toHaveLength(0);
 });
 
 test("opens a crest and starts drawing it step by step", async ({ page }) => {
@@ -109,7 +109,7 @@ test("finishes drawing a crest and draws it again on request", async ({ page }) 
 });
 
 test("has the player on the card: pause and play, a step back and forward, a scrubber, and the step's caption while held", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/?fam=icho");
   await page.getByTestId("tile-mitsu-icho").click();
   await startDrawing(page);
   const crest = page.getByTestId("detail-crest");
@@ -321,7 +321,7 @@ test("finds more crests with a part from its chip", async ({ page }) => {
   await page.getByTestId("more-part").click();
   await expect(page.getByTestId("detail")).toBeHidden();
   await expect(page).toHaveURL(/motif=hollyhock/);
-  const ids = await page.getByTestId("grid").locator("li button").evaluateAll((tiles) => tiles.map((tile) => tile.dataset.id));
+  const ids = await listedIds(page);
   // Every hollyhock crest the catalogue has, in its order: the family grows as crests land.
   expect(ids).toEqual(MANIFEST.filter((record) => record.motifs.some((use) => use.motif === "hollyhock")).map((record) => record.id));
   expect(ids[0]).toBe("mitsuba-aoi");
@@ -355,19 +355,21 @@ test("finds the crests that have a user today", async ({ page }) => {
   await page.getByTestId("filters-toggle").click();
   await page.getByTestId("used-row").getByRole("button", { name: /^Has a user/ }).click();
   await expect(page.getByTestId("tile-igeta")).toBeVisible();
-  await expect(page.getByTestId("grid").locator("li")).toHaveCount(MANIFEST.filter(({ usedBy }) => usedBy.length > 0).length);
+  expect(await listedIds(page)).toHaveLength(MANIFEST.filter(({ usedBy }) => usedBy.length > 0).length);
 });
 
 test("filters by origin, and marks a variant on its tile and its card", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/?fam=aoi");
   await expect(page.getByTestId("tile-maru-ni-tachi-aoi").locator(".variant-mark")).toHaveText("Variant");
+  await page.goto("/?q=janome");
   await expect(page.getByTestId("tile-janome").locator(".variant-mark")).toHaveCount(0);
+  await page.goto("/");
   await page.getByTestId("filters-toggle").click();
   await page.getByTestId("origin-row").getByRole("button", { name: /^Variants/ }).click();
-  await expect(page.getByTestId("grid").locator("li")).toHaveCount(MANIFEST.filter(({ origin }) => origin === "variant").length);
+  expect(await listedIds(page)).toHaveLength(MANIFEST.filter(({ origin }) => origin === "variant").length);
   await expect(page).toHaveURL(/origin=variant/);
   await page.getByTestId("origin-row").getByRole("button", { name: /^From the book/ }).click();
-  await expect(page.getByTestId("grid").locator("li")).toHaveCount(MANIFEST.filter(({ origin }) => origin === "book").length);
+  expect(await listedIds(page)).toHaveLength(MANIFEST.filter(({ origin }) => origin === "book").length);
   await expect(page.getByTestId("tile-maru-ni-tachi-aoi")).toHaveCount(0);
   await page.goto("/?open=maru-ni-tachi-aoi", { waitUntil: "domcontentloaded" });
   await settleCard(page);
@@ -376,7 +378,7 @@ test("filters by origin, and marks a variant on its tile and its card", async ({
 });
 
 test("switches to Japanese and back, naming crests and parts in each", async ({ page }) => {
-  await page.goto("/?lang=ja");
+  await page.goto("/?lang=ja&fam=aoi");
   await expect(page.getByTestId("tile-mitsuba-aoi")).toContainText("三つ葉葵");
   await expect(page.getByTestId("count")).toContainText("件");
   await page.getByTestId("tile-mitsuba-aoi").click();
@@ -385,13 +387,13 @@ test("switches to Japanese and back, naming crests and parts in each", async ({ 
   await expect(page.getByTestId("parts-row")).toContainText("図柄: 葵");
   await expect(page.getByTestId("construction-note")).toHaveText(/[ぁ-んァ-ヶ一-龠]。$/);
   await closeButton(page).click();
-  await page.goto("/?lang=en");
+  await page.goto("/?lang=en&fam=aoi");
   await expect(page.getByTestId("tile-mitsuba-aoi")).toContainText("Three hollyhock leaves");
 });
 
 test("keeps the choices in the address", async ({ page }) => {
   await page.goto("/?kind=animal&count=1");
-  const ids = await page.getByTestId("grid").locator("li button").evaluateAll((tiles) => tiles.map((tile) => tile.dataset.id));
+  const ids = await listedIds(page);
   expect(ids).toEqual(expect.arrayContaining(["usagi", "tonbo"]));
   await page.getByTestId("filters-toggle").click();
   await expect(page.getByTestId("kind-row").getByRole("button", { name: /^Animals/ })).toHaveAttribute("aria-pressed", "true");

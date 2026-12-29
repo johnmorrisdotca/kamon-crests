@@ -42,7 +42,11 @@ for (const lang of ["en", "ja"]) {
       await page.locator(`#view-${view}`).click();
       texts.push(...(await said(page)));
     }
-    await page.getByTestId("tile-maru-ni-juji").click();
+    // Down to one crest: its type, its family, then the crest.
+    for (const place of ["type-patterns", "family-card-juji", "tile-maru-ni-juji"]) {
+      texts.push(...(await said(page)));
+      await page.getByTestId(place).click();
+    }
     await expect(page.getByTestId("detail")).toBeVisible();
     await expect(page.getByTestId("caption")).not.toHaveText("");
     texts.push(...(await said(page)));
