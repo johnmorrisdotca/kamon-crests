@@ -8,6 +8,7 @@
 import { describe, expect, it } from "vitest";
 
 import { ALL } from "../scripts/crests/index";
+import { carveWhere, disc, inside } from "../scripts/construct/compass";
 import { Path } from "../scripts/construct/geo";
 import { clockOf, notFullLength, offGuides, piecesOf, unanchored, unstruck } from "../scripts/test-helpers";
 import { CREST_IDS } from "./data/ids.data";
@@ -263,5 +264,18 @@ describe("compass and ruler", () => {
   it("names only crests that exist, and the records mark the same crests as being redrawn", () => {
     for (const id of Object.keys(PENDING)) expect(CREST_IDS as readonly string[]).toContain(id);
     expect(MANIFEST.filter((record) => record.redrawing === true).map((record) => record.id).sort()).toEqual(Object.keys(PENDING).sort());
+  });
+});
+
+describe("cutting along a very large circle", () => {
+  it("cuts a disc straight across without filling the memory", () => {
+    const [small, large] = [disc([0, 0], 10), disc([0, -1e6 - 2], 1e6)];
+    const half = carveWhere([...small, ...large], (p) => inside(small, p) && !inside(large, p));
+
+    expect(half).toHaveLength(1);
+    for (const [x, y] of [[0, 5], [-6, 5], [6, 5]] as const) {
+      expect(inside(half[0], [x, y])).toBe(true);
+      expect(inside(half[0], [x, -y])).toBe(false);
+    }
   });
 });

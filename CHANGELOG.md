@@ -6,6 +6,14 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.33.0] - 2026-12-29
+
+### Added
+
+- **Drawing worksheets.** Download a PDF from any crest card or make a booklet with `crestBooklet`. Choose English or Japanese and A4 or US Letter. Print at 100% to set your compass from the marks. 各家紋のカードから描き方のPDFを保存できます。`crestBooklet` で冊子にもできます。英語と日本語、A4とUSレターから選べます。100%で印刷し、目盛りにコンパスを合わせてください。
+- **Build your own crest.** Choose more frames and arrangements, turn the motif, or draw it in outline or peeping out. Use a matching catalogue drawing, save the SVG or embed the builder on your page. 家紋づくりで選べる枠や並べ方が増えました。図柄を回したり、陰や中陰、覗きにしたりできます。家紋一覧の図を使って描くことも、SVGで保存することも、自分のページに家紋づくりを埋め込むこともできます。
+- The [parts inventory](./docs/parts-inventory.md) names 208 basic parts across 726 crests in English and Japanese. The [contact sheet](./docs/parts-inventory.png) shows an example of each part. [部品一覧](./docs/parts-inventory.md)に家紋726点の基本部品208種類の名前を英語と日本語で載せました。[見本一覧](./docs/parts-inventory.png)で各部品の形を見られます。
+
 ## [1.32.0] - 2026-12-28
 
 ### Added
@@ -3030,7 +3038,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.32.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.33.0...HEAD
+[1.33.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.32.0...v1.33.0
 [1.32.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.31.1...v1.32.0
 [1.31.1]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.31.0...v1.31.1
 [1.31.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.30.0...v1.31.0

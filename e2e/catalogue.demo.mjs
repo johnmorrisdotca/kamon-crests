@@ -2,10 +2,8 @@
 import fs from "node:fs";
 
 import { expect, test } from "@playwright/test";
-
-import { closeButton, settleCard, settleDraw, showTab, startDrawing } from "./card-ready.mjs";
-
 import { MANIFEST } from "../dist/manifest.js";
+import { closeButton, settleCard, settleDraw, showTab, startDrawing } from "./card-ready.mjs";
 
 // The Options and Parts folds on the crest card are closed to begin with and stay as they were left: a test that uses a switch or a part chip leaves its fold open.
 const options = (page) => page.addInitScript(() => localStorage.setItem("kamon-options", "open"));
@@ -467,6 +465,23 @@ test("the Centres, Widths and Fill switches: dots and numbers on the underdrawin
   await expect(page.getByTestId("detail-crest")).toHaveAttribute("fill", "off");
   await page.getByTestId("fill").click();
   await expect(page.getByTestId("detail-crest")).not.toHaveAttribute("fill", "off");
+});
+
+test("downloads a Japanese drawing worksheet on US Letter from the crest card", async ({ page }) => {
+  await page.goto("/?lang=ja&open=janome");
+  await settleCard(page);
+  await showTab(page, "使い方");
+  const paper = page.getByRole("combobox", { name: "印刷する用紙のサイズ" });
+  await expect(paper).toHaveValue("a4");
+  await paper.selectOption("letter");
+  const button = page.getByTestId("download-pdf");
+  await expect(button).toHaveText("描き方のPDFを保存");
+  const [download] = await Promise.all([page.waitForEvent("download"), button.click()]);
+  expect(download.suggestedFilename()).toMatch(/^janome-r\d+-v.+-ja-letter\.pdf$/);
+  const saved = fs.readFileSync(await download.path(), "utf8");
+  expect(saved).toMatch(/^%PDF-1\.7/);
+  expect(saved).toContain("/MediaBox [0 0 612 792]");
+  expect(saved).toContain("<86c7306e76ee> Tj");
 });
 
 test("the Widths key switch: a ruler below the drawing with the width the compass is set to marked bold, off with the switch, and kept for the session", async ({ page }) => {

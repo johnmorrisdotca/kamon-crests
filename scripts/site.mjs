@@ -1,22 +1,21 @@
 // Builds the static demo for GitHub Pages into ./site: the pages, written here (the front page from demo/index.html) from the family's shared header and footer,
 // with the family's stylesheet, Kamon Crests' own, the page's script and its words, and the built package beside it.
-import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import process from "node:process";
-import { build } from "esbuild";
-
-import { ALL } from "./crests/index.ts";
-import { WORDS } from "./demo-words.ts";
-import { bookData, secondBookCell } from "./book-data.mjs";
-import { coverage } from "./coverage-data.mjs";
-import { contributedBy } from "./contributors.mjs";
-import { latestReleases } from "./latest-data.mjs";
-import { SAMURAI, wantedLink } from "./samurai.mjs";
-import { playerMarkup, speedMarkup } from "./player-markup.mjs";
-import { partsScript, siteFooter as footer, siteHeader } from "./site-header.mjs";
-import { shortlistArchive } from "./shortlist-archive.mjs";
 import { FAMILY_SCRIPT, familyHead, familyUnreviewed, withFamilyTabs } from "@johnmorrisdotca/kazoku-ui/family-template";
 import { pageHeaderHtml } from "@johnmorrisdotca/kazoku-ui/page-frame";
+import { build } from "esbuild";
+import { bookData, secondBookCell } from "./book-data.mjs";
+import { contributedBy } from "./contributors.mjs";
+import { coverage } from "./coverage-data.mjs";
+import { ALL } from "./crests/index.ts";
+import { WORDS } from "./demo-words.ts";
+import { latestReleases } from "./latest-data.mjs";
+import { playerMarkup, speedMarkup } from "./player-markup.mjs";
+import { SAMURAI, wantedLink } from "./samurai.mjs";
+import { shortlistArchive } from "./shortlist-archive.mjs";
+import { siteFooter as footer, partsScript, siteHeader } from "./site-header.mjs";
 
 const id = "kamon-crests";
 const { MANIFEST, MOTIF_FAMILIES } = await import(new URL("../dist/manifest.js", import.meta.url).href);
@@ -132,6 +131,13 @@ const exportPanel = (prefix, print = "") => `<section class="export-panel" id="$
         <button type="button" class="fam-button" id="${prefix}download-svg" data-testid="${prefix}download-svg" data-export="svg" data-say="download_svg"></button>
         <button type="button" class="fam-button" id="${prefix}download-png" data-testid="${prefix}download-png" data-export="png" data-say="download_png"></button>
       </div>
+      ${prefix === "" ? `<div class="fam-actions">
+        <select class="fam-field" id="worksheet-paper" data-say-label="worksheet_paper">
+          <option value="a4">A4</option>
+          <option value="letter" data-say="worksheet_letter"></option>
+        </select>
+        <button type="button" class="fam-button" id="download-pdf" data-testid="download-pdf" data-export="pdf" data-say="download_pdf"></button>
+      </div>` : ""}
       <p class="export-status fam-fine" id="${prefix}export-status" role="status"></p>
       ${prefix === "" ? "" : `<div class="export-all">
         <button type="button" class="fam-button" id="shortlist-download-all" data-say="shortlist_download"></button>
@@ -388,7 +394,7 @@ const searchPage = `<!doctype html>
 // nothing of it is in the package, and nothing runs on a server.
 const BUILD_PLAYER = { player: "bld-player", restart: "bld-restart", back: "bld-back", toggle: "bld-toggle", forward: "bld-forward", scrub: "bld-scrub", speed: "bld-speed", caption: "bld-caption" };
 const buildPage = () => {
-  const tab = (name) => `<button type="button" role="tab" id="bld-tab-${name}" aria-controls="bld-chips" data-testid="bld-tab-${name}"><span data-say="${name === "turn" ? "bld_turn" : name}"></span><small id="bld-val-${name}" data-testid="bld-val-${name}"></small></button>`;
+  const tab = (name) => `<button type="button" role="tab" id="bld-tab-${name}" aria-controls="bld-chips" data-testid="bld-tab-${name}"><span data-say="${name === "turn" || name === "form" ? `bld_${name}` : name}"></span><small id="bld-val-${name}" data-testid="bld-val-${name}"></small></button>`;
 
   return `<!doctype html>
 <html lang="en">
@@ -430,20 +436,19 @@ const buildPage = () => {
               <p class="caption bld-caption" id="bld-caption" data-testid="bld-caption" aria-live="polite"></p>
             </div>
             <div class="bld-controls">
-              <div class="fam-tabs bld-tabs" role="tablist" data-testid="bld-tabs">${["frame", "motif", "count", "arrangement", "turn"].map(tab).join("")}</div>
+              <div class="fam-tabs bld-tabs" role="tablist" data-testid="bld-tabs">${["frame", "motif", "count", "arrangement", "turn", "form"].map(tab).join("")}</div>
               <div class="choices bld-chips" id="bld-chips" data-testid="bld-chips" role="tabpanel"></div>
               <p class="bld-about" id="bld-about" data-testid="bld-about" aria-live="polite"></p>
               <p class="bld-how" id="bld-how" data-testid="bld-how"></p>
               <div id="bld-match" data-testid="bld-match" aria-live="polite"></div>
             </div>
-            <div class="bld-colours card-folds" data-testid="bld-options-fold">
-              <div class="fold-buttons">
-                <button type="button" class="fam-button" id="bld-options" data-testid="bld-options" aria-expanded="false" aria-controls="bld-options-panel"><span data-say="options"></span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></button>
-              </div>
-              <div class="fold-panel" id="bld-options-panel" data-testid="bld-options-panel" role="group" data-say-label="options" hidden>
-                <div id="bld-colours" data-testid="bld-colours-host"></div>
-              </div>
+            <div class="bld-colours">
+              <div id="bld-colours" data-testid="bld-colours-host"></div>
             </div>
+          </div>
+          <div class="bld-embed">
+            <p data-say="bld_embed"></p>
+            <code id="bld-embed-code"></code>
           </div>
         </div>
       </section>
@@ -499,6 +504,7 @@ for (const file of kazokuFiles) {
 cpSync("dist", "site/dist", { recursive: true, filter: (source) => !/\.d\.ts$/.test(source) });
 // The Build page puts its fills after the white lines that cross them with the builder's own code, which is not in the package.
 await build({ entryPoints: ["src/white-order.ts"], outfile: "site/white-order.js", bundle: true, format: "esm", target: "es2022", charset: "utf8", logLevel: "error" });
+await build({ entryPoints: ["scripts/construct/playground.ts"], outfile: "site/playground.js", bundle: true, format: "esm", target: "es2022", charset: "utf8", logLevel: "error" });
 writeFileSync("site/index.html", page(shortlistArchive(revisionHistory, "site/archive")));
 writeFileSync("site/search.html", searchPage);
 // The Coverage page, from docs/coverage/kamon.json and the built package: demo only, nothing of it is in the package.
@@ -523,6 +529,7 @@ for (const name of readdirSync("site", { recursive: true })) {
       if (isDemo) {
         if (target === "../src/white-order.js") address = "./white-order.js";
         else if (target.startsWith("../src/")) address = target.replace("../src/", "./dist/");
+        else if (target === "../scripts/construct/playground.js") address = "./playground.js";
         else if (target === "../scripts/construct/path-writer.js") address = "./path-writer.js";
         else if (target === "../scripts/demo-words.js") address = "./words.js";
         else if (target.startsWith("@johnmorrisdotca/kazoku-ui/")) address = `./kazoku-ui/${target.split("/")[2]}/${target.split("/")[3] ?? "index"}.js`;
