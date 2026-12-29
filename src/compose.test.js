@@ -5,9 +5,9 @@
 import { describe, expect, it } from "vitest";
 
 import { RING_GAP as BUILDER_GAP, RING_WEIGHT as BUILDER_WEIGHT } from "../scripts/construct/builder.ts";
-import { inside } from "../scripts/construct/compass.ts";
+import { inside, pieceStart } from "../scripts/construct/compass.ts";
 import { Path } from "../scripts/construct/geo.ts";
-import { edgesOf } from "../scripts/construct/playground.ts";
+import { behind, edgesOf, halfOf } from "../scripts/construct/playground.ts";
 import { offGuides, unstruck } from "../scripts/test-helpers";
 import { WORDS } from "../scripts/demo-words.ts";
 import { ARRANGEMENT_COUNTS, COUNTS, FRAME_IDS, RING_GAP, RING_WEIGHT, bareUnit, canBuild, clusterOf, compose, layOut, nameOf, parsePath, placePath, placings, reachOf, ringOf, roomOf, sameDrawing, sameParts, unitFor, unitsOf, writePath } from "../demo/compose.ts";
@@ -68,6 +68,49 @@ describe("path data", () => {
     expect(reachOf((unitConstructions.get("janome") ?? { shapes: [] }).shapes)).toBeCloseTo(96, 6);
     expect(reachOf(unitConstructions.get("ume-bachi").shapes)).toBeCloseTo(90, 2);
   });
+});
+
+describe("cutting one copy by another", () => {
+  const grid = Array.from({ length: 48 * 48 }, (_, i) => [(i % 48) * 4 - 93.7183, Math.floor(i / 48) * 4 - 93.3142]);
+  // A point right on an edge may fall to either side: it is wrong only where the points beside it are too.
+  const wrongAt = (wrong) => grid.filter(([x, y]) => [-0.05, 0, 0.05].every((d) => wrong([x + d, y + 0.6 * d]) && wrong([x - 0.6 * d, y + d])));
+  const inkOf = (shapes) => {
+    const outlines = shapes.map((shape) => edgesOf(parsePath(shape.d)));
+    return (p) => outlines.some((edges) => inside(edges, p));
+  };
+  const shapesOf = async (motif) => fullBuilt(bareUnit(units.get(motif), unitConstructions.get(units.get(motif).id), TOOLS, motif)).shapes.filter((shape) => shape.kind === "fill");
+
+  it("reads an arc along the way it is drawn, short or long, to either side", () => {
+    for (const [large, sweep, x, y] of [[0, 0, 107.071, 92.929], [0, 1, 102.929, 97.071], [1, 0, 117.071, 82.929], [1, 1, 92.929, 107.071]]) {
+      const [arc] = edgesOf(parsePath(`M110 100A10 10 0 ${large} ${sweep} 100 90`));
+      expect(Math.abs(arc.a1 - arc.a0) * arc.r).toBeCloseTo((large ? 15 : 5) * Math.PI, 6);
+      const middle = (arc.a0 + arc.a1) / 2;
+      expect(Math.hypot(arc.c[0] + arc.r * Math.cos(middle) + 100 - x, 100 - arc.c[1] - arc.r * Math.sin(middle) - y)).toBeLessThan(0.001);
+    }
+  });
+
+  it("keeps exactly the upper half of a motif, also where its edges only just touch the cut", async () => {
+    for (const motif of ["butterfly", "tomoe", "fire-bell", "war-fan", "dharma-wheel"]) {
+      const shapes = await shapesOf(motif);
+      const whole = inkOf(shapes);
+      const half = inkOf(halfOf(shapes, "top", parsePath));
+      expect(wrongAt((p) => half(p) !== (p[1] > 0 && whole(p))), motif).toEqual([]);
+    }
+  });
+
+  it("cuts the front copy and a narrow gap out of the back one, and nothing else", async () => {
+    for (const motif of ["crane", "spatterdock", "ginger-whirl"]) {
+      const shapes = await shapesOf(motif);
+      const turned = shapes.map((shape) => ({ ...shape, d: placePath(shape.d, { k: 1, spin: 90 }) }));
+      const front = inkOf(shapes);
+      const back = inkOf(turned);
+      const cut = inkOf(behind(turned, shapes, parsePath));
+      const corners = shapes.flatMap((shape) => edgesOf(parsePath(shape.d)).map(pieceStart));
+      const around = (p) => corners.some((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < 1.4) || [0.5, 0.9, 1.3, 1.6].some((r) => Array.from({ length: 24 }, (_, i) => (i * Math.PI) / 12).some((a) => front([p[0] + r * Math.cos(a), p[1] + r * Math.sin(a)])));
+      expect(wrongAt((p) => cut(p) && (front(p) || !back(p))), motif).toEqual([]);
+      expect(wrongAt((p) => back(p) && !cut(p) && !front(p) && !around(p)), motif).toEqual([]);
+    }
+  }, 30000);
 });
 
 describe("the frames", () => {
@@ -522,7 +565,7 @@ describe("the additional choices", () => {
       const crossed = arrangement === "crossed";
       const scale = 96 / Math.hypot(10, 80);
       const edge = crossed ? 10 * scale : 80 * 0.7 * scale - 0.3 * 96;
-      const point = (distance) => crossed ? [distance * Math.SQRT1_2, -distance * Math.SQRT1_2] : [0, -distance];
+      const point = (distance) => crossed ? [distance * Math.SQRT1_2, -distance * Math.SQRT1_2] : [0, distance];
       expect(inside(front, point(edge + 0.5))).toBe(false);
       expect(inside(back, point(edge + 0.5))).toBe(false);
       expect(inside(back, point(edge + 2))).toBe(true);
