@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 ### Fixed
 
 - **輪違い (`wachigai`) and 丸に輪違い (`maru-ni-wachigai`).** The right ring now passes over at the upper crossing and under at the lower one, as frame 15 of the 1892 crest book draws it; it was the other way round. 1892年の紋帳の15コマの図のとおり、右の輪が上の交差で手前を、下の交差で奥を通るように直しました。これまでは逆でした。
+- **三つ葉柏 (`mitsuba-gashiwa`).** Redrawn from its cell, frame 16 of the 1892 crest book: three separate leaves with wavy edges on a stalk with three arms. 1892年の紋帳の16コマの図から描き直し、縁が波打つ三枚の葉を離して、三つに分かれた茎の上に置きました。
 - **一つ折れ芭蕉の丸 (`hitotsu-ore-basho-no-maru`).** The foot now follows the round edge instead of a flat cut, the stalk narrows to its end, and loose chips between the ribs are gone. 下の端を平らに切らず、丸い輪郭にそわせました。葉柄は先へ行くほど細くし、葉脈のあいだに残っていた小さなかけらをなくしました。
 
 ## [1.32.0] - 2026-12-28
