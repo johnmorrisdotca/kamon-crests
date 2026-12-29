@@ -1,39 +1,43 @@
 // The Book tab, with its own frame and filters. The demo owns the address and opens the shared crest card.
 import { byId as $, make } from "./dom.js";
 import { type DemoLanguage, type Say, WORDS } from "../scripts/demo-words.js";
-import type { BookCell, BookData } from "./site-data.js";
+import { PAGE_DATA } from "./page-data.js";
+import { bookPath, crestPath, placeAt, root } from "./routes.js";
+import type { BookCell } from "./site-data.js";
 import { findBookCells } from "../src/search.js";
 
-export const BOOK_PARAMS = ["frame", "page", "family", "status", "q"];
+export const BOOK_PARAMS = ["family", "status", "q"];
 
 type BookOptions = {
   language: { lang: DemoLanguage };
   say: Say;
-  asked: URLSearchParams;
+  asked: URL | null;
   onOpen: (event: MouseEvent, id: string) => void;
   onChange: () => void;
 };
 
 export function mountBook({ language, say, asked, onOpen, onChange }: BookOptions) {
-  const { cells, families, counts }: BookData = JSON.parse($("book-data").textContent!);
+  const { cells, families, counts } = PAGE_DATA.book;
   const familyNames = new Map(families.map(({ ja, en }) => [ja, en ?? WORDS.en[`book_family_${ja}`]]));
   for (const cell of cells) cell.familyEn = familyNames.get(cell.family ?? "");
   const undrawn = cells.filter(({ status }) => status === "missing");
   const frames = Object.keys(counts.frames).map(Number);
   const pageKey = ({ frame, page }: { frame: number; page: string | undefined }) => `${frame}${page}`;
   const pages = new Set(Object.keys(counts.pages));
+  const firstPage = [`${frames[0]}R`, `${frames[0]}L`].find((key) => pages.has(key));
   const statuses: readonly string[] = ["drawn", "missing", "held"];
-  const incoming = asked.get("tab") === "book" ? asked : new URLSearchParams();
-  const askedFrame = Number(incoming.get("frame"));
+  const incoming = asked?.searchParams ?? new URLSearchParams();
+  const [, frameAsked, pageAsked] = /^(\d+)-([lr])$/.exec(asked === null ? "" : placeAt(asked).bookPage) ?? [];
+  const askedFrame = Number(frameAsked);
   const askedFamily = incoming.get("family") ?? "";
   const askedStatus = incoming.get("status") ?? "";
   const state = {
     frame: frames.includes(askedFrame) ? askedFrame : frames[0],
-    page: (incoming.get("page") === "L" ? "L" : "R") as BookCell["page"],
+    page: (pageAsked === "l" ? "L" : "R") as BookCell["page"],
     family: families.some(({ ja }) => ja === askedFamily) ? askedFamily : "",
     status: statuses.includes(askedStatus) ? askedStatus : "",
     query: (incoming.get("q") ?? "").slice(0, 80),
-    anchor: incoming === asked && location.hash.startsWith("#cell-") ? location.hash : "",
+    anchor: asked?.hash.startsWith("#cell-") ? asked.hash : "",
   };
 
   const number = (value: number) => value.toLocaleString(language.lang);
@@ -77,8 +81,6 @@ export function mountBook({ language, say, asked, onOpen, onChange }: BookOption
   }
 
   function writeUrl(query: URLSearchParams) {
-    query.set("frame", String(state.frame));
-    query.set("page", state.page);
     for (const [key, value] of [["family", state.family], ["status", state.status], ["q", state.query]]) {
       if (value !== "") query.set(key, value);
     }
@@ -102,8 +104,7 @@ export function mountBook({ language, say, asked, onOpen, onChange }: BookOption
       crest.setAttribute("loading", "eager");
       crest.setAttribute("size", "48");
       crest.setAttribute("aria-hidden", "true");
-      const href = new URL(location.href);
-      href.searchParams.set("open", ourId);
+      const href = new URL(`${crestPath(ourId)}?lang=${language.lang}`, root());
       const title = language.lang === "ja" ? name ?? label : nameEn ?? name ?? label;
       const link = make("a", { className: "book-crest-link", href: href.href }, crest);
       link.addEventListener("click", (event) => onOpen(event, ourId));
@@ -214,23 +215,21 @@ export function mountBook({ language, say, asked, onOpen, onChange }: BookOption
       const query = text.trim();
       const matches = /[\p{L}\p{N}]/u.test(query) ? findBookCells(undrawn, query) : [];
       $("search-book").hidden = matches.length === 0;
-      const bookUrl = new URL(location.pathname, location.href);
-      bookUrl.search = new URLSearchParams({ tab: "book", status: "missing", q: query, lang: language.lang }).toString();
+      const wanted = new URLSearchParams({ status: "missing", q: query, lang: language.lang });
       const names = matches.slice(0, 8).map((cell) => {
-        const href = new URL(bookUrl);
         const { frame, page, row, col, reading, name, label } = cell;
-        href.searchParams.set("frame", String(frame));
-        href.searchParams.set("page", page);
+        const href = new URL(`${bookPath({ frame, page })}?${wanted}`, root());
         href.hash = `cell-${frame}-${page}-${row}-${col}`;
         return make("li", {}, make("a", { href: href.href, lang: "ja", textContent: name ?? label }), ...(reading ? [make("small", { lang: "ja", textContent: reading ?? null })] : []));
       });
       $("search-book-results").replaceChildren(...names);
       const more = $<HTMLAnchorElement>("search-book-more");
       more.hidden = matches.length <= names.length;
-      more.href = bookUrl.href;
+      more.href = new URL(`book/?${wanted}`, root()).href;
       more.textContent = say("search_book_more", { n: number(matches.length) });
       return matches.length > 0;
     },
+    get path() { return pageKey(state) === firstPage ? "book/" : bookPath(state); },
     get hash() { return state.anchor; },
     show() {
       setWords();

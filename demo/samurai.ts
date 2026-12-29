@@ -1,12 +1,12 @@
 // The Samurai tab uses its own cards and the same crest dialog as the catalogue.
+import { crestPath } from "./routes.js";
 import { byId as $, make } from "./dom.js";
 import type { KamonCrestElement } from "../src/element.js";
 import type { Say } from "../scripts/demo-words.js";
 import { MANIFEST, manifest } from "../src/manifest.js";
+import { PAGE_DATA } from "./page-data.js";
+import type { Samurai, Wanted } from "./site-data.js";
 
-type Names = { en: string; ja: string };
-type Wanted = Names & { link: string };
-type Samurai = Names & { id: string; reading: string; years: string; house: Names; line: Names; source: string; crests: string[]; wanted: Wanted[] };
 type SamuraiOptions = {
   say: Say;
   ja: () => boolean;
@@ -15,7 +15,7 @@ type SamuraiOptions = {
 };
 
 export function mountSamurai({ say, ja, onOpen, preview }: SamuraiOptions) {
-  const people: Samurai[] = JSON.parse($("samurai-data").textContent!);
+  const people = PAGE_DATA.samurai;
 
   const crestTile = (id: string) => {
     const record = manifest(id)!;
@@ -25,8 +25,7 @@ export function mountSamurai({ say, ja, onOpen, preview }: SamuraiOptions) {
     picture.setAttribute("size", "88");
     picture.setAttribute("loading", "eager");
     const label = make("span", { className: "label" }, make("span", { className: "name", textContent: name }));
-    const address = new URLSearchParams({ tab: "samurai", open: id, lang: ja() ? "ja" : "en" });
-    const link = make("a", { className: "tile sam-crest", href: `?${address}`, title: say("sam_open") },
+    const link = make("a", { className: "tile sam-crest", href: `${crestPath(id)}?lang=${ja() ? "ja" : "en"}`, title: say("sam_open") },
       make("span", { className: "pic" }, picture), label);
     link.dataset.testid = `sam-crest-${id}`;
     link.addEventListener("click", (event) => onOpen(event, id));

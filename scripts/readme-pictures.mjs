@@ -74,7 +74,7 @@ await takePictures({
     {
       subject: "catalogue",
       views: ["desk"],
-      url: "/?type=plants&lang=en&help=off",
+      url: "/plants/?lang=en&help=off",
       ready: READY,
       target: "#grid",
       async prepare(page) {
@@ -98,7 +98,7 @@ await takePictures({
     {
       subject: "parts",
       views: ["desk"],
-      url: "/?lang=en&help=off&open=maru-ni-hidari-mitsu-tomoe",
+      url: "/crest/maru-ni-hidari-mitsu-tomoe/?lang=en&help=off",
       ready: "#detail[open]",
       target: "#detail",
       height: 1000,
@@ -117,7 +117,7 @@ await takePictures({
     {
       subject: "used",
       views: ["desk"],
-      url: "/?lang=en&help=off&open=igeta",
+      url: "/crest/igeta/?lang=en&help=off",
       ready: "#detail[open] [data-testid=user]",
       target: "#detail",
       height: 1000,

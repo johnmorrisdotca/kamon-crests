@@ -6,6 +6,12 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.36.0] - 2026-12-29
+
+### Changed
+
+- **Every place on the site has a page and an address of its own.** A type of crest is at `plants/`, a family at `plants/fuji/`, a crest at `crest/sagari-fuji/` and a page of the 1892 book at `book/39-r/`; the views, the releases, the groups of parts and the tabs have theirs too, and Search is at `search/`. Each page has its own title, and the pages of a type, a family and a crest have their own description, so a shared link or a search result says which crest it is. The cards and crests are links, which also open in a new tab. What you search for, filter and sort by stays after the `?`. Links of the earlier form (`?open=`, `?tab=`) no longer open their crest or tab. サイトのどの場所にも、それぞれのページとアドレスができました。たとえば、家紋の分類は `plants/`、系統は `plants/fuji/`、家紋は `crest/sagari-fuji/`、1892年の紋帳のページは `book/39-r/` です。各表示、リリース、部品の種類、タブにもそれぞれのアドレスがあり、検索は `search/` に移りました。ページごとにタイトルがあり、分類・系統・家紋のページには説明もあるので、共有したリンクや検索結果から、どの家紋のページかが分かります。カードと家紋はリンクになり、新しいタブでも開けます。検索の言葉、絞り込み、並べ替えは、これまでどおり `?` の後に付きます。以前の形式のリンク（`?open=`、`?tab=`）では、指定した家紋やタブが開かなくなりました。
+
 ## [1.35.0] - 2026-12-29
 
 ### Changed
@@ -3062,7 +3068,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.35.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.36.0...HEAD
+[1.36.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.35.0...v1.36.0
 [1.35.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.34.0...v1.35.0
 [1.34.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.33.0...v1.34.0
 [1.33.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.32.0...v1.33.0

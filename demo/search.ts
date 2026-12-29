@@ -1,6 +1,7 @@
 // The Search page: one box, and what it finds across the catalogue, the parts, the Samurai, the 1892 book and the guides, in groups.
 // "All" shows each group's best few, with its count and a way to see the rest; a group's own button shows every one of its results.
 // Everything runs in the browser, on a search typed or chosen; nothing is fetched on a timer.
+import { bookPath, crestPath, familyPath } from "./routes.js";
 import { byId as $, make } from "./dom.js";
 import "../src/element-define.js";
 import { type SearchGroup, type SearchResult, searchKamon } from "../src/search.js";
@@ -37,14 +38,19 @@ const say = (key: string, n?: number) => {
 };
 
 function destination(target: SearchResult["target"]) {
-  const address = new URL("./", location.href);
+  const address = new URL("../", location.href);
   const params = address.searchParams;
   params.set("lang", language.lang);
   switch (target.kind) {
     case "crest":
-      params.set("open", target.crestId);
+      address.pathname += crestPath(target.crestId);
       break;
     case "catalogue": {
+      const { motifFamily: family, ...others } = target.filter;
+      if (typeof family === "string" && Object.keys(others).length === 0) {
+        address.pathname += familyPath(family);
+        break;
+      }
       const keys: Record<string, string> = { motifFamily: "motifFamily", motif: "motif", frame: "frame", arrangement: "arr", turn: "turn", text: "q" };
       for (const [key, value] of Object.entries(target.filter)) {
         if (key === "ring") params.set("frame", "ring");
@@ -54,21 +60,19 @@ function destination(target: SearchResult["target"]) {
     }
     case "construction-part":
       if (target.crestIds.length === 0) return `${docs}parts-library.md`;
-      params.set("open", target.crestIds[0]);
+      address.pathname += crestPath(target.crestIds[0]);
       break;
     case "person":
-      params.set("tab", "samurai");
+      address.pathname += "samurai/";
       address.hash = `sam-${target.personId}`;
       break;
     case "clan":
-      params.set("tab", "samurai");
+      address.pathname += "samurai/";
       params.set("q", target.house);
       break;
     case "book-page":
     case "book-cell":
-      params.set("tab", "book");
-      params.set("frame", String(target.frame));
-      params.set("page", target.page);
+      address.pathname += bookPath(target);
       if (target.kind === "book-cell") address.hash = `cell-${target.frame}-${target.page}-${target.row}-${target.col}`;
       break;
     case "guide":

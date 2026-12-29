@@ -3,7 +3,7 @@
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import process from "node:process";
-import { FAMILY_SCRIPT, familyHead, familyUnreviewed, withFamilyTabs } from "@johnmorrisdotca/kazoku-ui/family-template";
+import { FAMILY_SCRIPT, familyHead, familyTabPages, familyUnreviewed, withFamilyTabs } from "@johnmorrisdotca/kazoku-ui/family-template";
 import { pageHeaderHtml } from "@johnmorrisdotca/kazoku-ui/page-frame";
 import { build } from "esbuild";
 import { bookData, secondBookCell } from "./book-data.mjs";
@@ -18,7 +18,7 @@ import { shortlistArchive } from "./shortlist-archive.mjs";
 import { siteFooter as footer, partsScript, siteHeader } from "./site-header.mjs";
 
 const id = "kamon-crests";
-const { MANIFEST, MOTIF_FAMILIES } = await import(new URL("../dist/manifest.js", import.meta.url).href);
+const { CHAPTERS, MANIFEST, MOTIF_FAMILIES } = await import(new URL("../dist/manifest.js", import.meta.url).href);
 const { crestConstruction } = await import(new URL("../dist/load.js", import.meta.url).href);
 
 const bookIndex = JSON.parse(readFileSync(new URL("../docs/coverage/book-1892.json", import.meta.url), "utf8"));
@@ -30,7 +30,6 @@ const bookFamilies = [
 ];
 const book = bookData(bookIndex, MANIFEST, bookFamilies, bookStates, coverageList.entries);
 const secondBookFrames = Object.fromEntries(ALL.filter(({ source }) => secondBookCell(source) !== null).map(({ id: crest, source }) => [crest, source.frame]));
-const inlineJson = (value) => JSON.stringify(value).replace(/</g, "\\u003c");
 
 const latest = latestReleases(readFileSync(new URL("../CHANGELOG.md", import.meta.url), "utf8"), MANIFEST.map((record) => record.id));
 const latestIds = new Set(latest.flatMap(({ entries }) => entries.map(({ id }) => id)));
@@ -48,7 +47,7 @@ const frameTexts = (page) => ({
 });
 
 // The line is the header's last row, so it comes before the header closes.
-const framedHeader = (page, base) => `${siteHeader({ id, page, base }).replace(/\s*<\/header>\s*$/, "")}\n      ${pageHeaderHtml(frameTexts(page), { home: `${base}index.html` })}\n      </header>`;
+const framedHeader = (page, base) => `${siteHeader({ id, page, base }).replace(/\s*<\/header>\s*$/, "")}\n      ${pageHeaderHtml(frameTexts(page), { home: base === "" ? "./" : base })}\n      </header>`;
 
 // A hollyhock-like trefoil of rings in the family's green.
 const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232f5d4a'/%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='%23f3efe4' stroke-width='6'/%3E%3Cg fill='%23f3efe4'%3E%3Ccircle cx='50' cy='34' r='9'/%3E%3Ccircle cx='36' cy='58' r='9'/%3E%3Ccircle cx='64' cy='58' r='9'/%3E%3C/g%3E%3C/svg%3E";
@@ -63,7 +62,7 @@ const catalogue = `<section class="fam-panels" id="catalogue-panel" aria-labelle
           <p class="blurb" id="blurb" data-testid="blurb" data-say="blurb_catalogue"></p>
           <div id="catalogue-browse"><div class="browse-controls" id="browse-controls">
           <div class="browse-tools">
-            <form class="browse-search" action="search.html" role="search">
+            <form class="browse-search" action="search/" role="search">
               <label class="fam-sr" for="search" data-say="search"></label>
               <input id="search" class="fam-field" data-testid="search" name="q" type="search" maxlength="80" spellcheck="false" autocomplete="off" autocapitalize="off" data-say-placeholder="search_hint" />
               <input id="search-lang" type="hidden" name="lang" />
@@ -225,7 +224,7 @@ const samuraiData = SAMURAI.map((one) => ({
 const similarModes = ["all", "shape", "motif", "frame", "arrangement"].map((mode) => `<button type="button" data-mode="${mode}" aria-pressed="${mode === "all"}" data-say="similar_${mode}"></button>`).join("");
 
 // The front page is demo/index.html; each <!--family:…-->, <!--site:…--> in it is filled here.
-const page = (archived) => {
+const page = () => {
   const values = {
     "family:head": familyHead({
       id,
@@ -251,11 +250,6 @@ const page = (archived) => {
     "site:export": exportPanel("", "100"),
     "site:contributors": JSON.stringify(contributedBy()).replace(/</g, "\\u003c"),
     "site:scripts": `<script>${FAMILY_SCRIPT}</script>\n    ${partsScript("")}`,
-    "site:book-links": inlineJson(book.links),
-    "site:second-book": inlineJson(secondBookFrames),
-    "site:archived": inlineJson(archived),
-    "site:book-data": inlineJson({ cells: book.cells, families: book.families, counts: book.counts }),
-    "site:samurai-data": inlineJson(samuraiData),
   };
 
   const html = readFileSync("demo/index.html", "utf8").replace(/<!--(family:head|site:[a-z-]+)-->/g, (_mark, key) => {
@@ -269,6 +263,7 @@ const page = (archived) => {
       { id: "book", en: WORDS.en.pageBook, ja: WORDS.ja.pageBook },
     ],
     api: "api.html",
+    paths: true,
   });
 };
 
@@ -337,40 +332,22 @@ const coveragePage = (list) => {
 `;
 };
 
-const redirectTab = (tab, title) => `<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>${escapeHtml(title)}</title>
-    <script>
-      const next = new URL(location.pathname.endsWith("/") ? "../" : "./", location.href);
-      next.search = location.search;
-      next.searchParams.set("tab", ${JSON.stringify(tab)});
-      next.hash = location.hash;
-      location.replace(next.href);
-    </script>
-  </head>
-  <body><a href="../?tab=${tab}">${escapeHtml(title)}</a></body>
-</html>
-`;
-
 const searchPage = `<!doctype html>
 <html lang="en">
   <head>
     ${familyHead({ id, title: `Kamon Crests 家紋 · ${WORDS.en.search} / ${WORDS.ja.search}`, description: WORDS.en.search_hint })}
     <link rel="icon" href="${ICON}" />
-    <link rel="stylesheet" href="family.css" />
-    <link rel="stylesheet" href="accessibility.css" />
-    <link rel="stylesheet" href="search.css" />
+    <link rel="stylesheet" href="../family.css" />
+    <link rel="stylesheet" href="../accessibility.css" />
+    <link rel="stylesheet" href="../search.css" />
   </head>
   <body>
     <main>
-      ${framedHeader("search", "")}
+      ${framedHeader("search", "../")}
       <section class="fam-panel search-page" aria-labelledby="search-title">
         <h2 id="search-title" data-say="search"></h2>
         <p class="search-intro" data-say="search_intro"></p>
-        <form class="search-form" id="search-form" action="search.html" role="search">
+        <form class="search-form" id="search-form" action="./" role="search">
           <label class="fam-sr" for="group-search" data-say="search"></label>
           <input id="group-search" name="q" class="fam-field" data-testid="group-search" type="search" maxlength="80" spellcheck="false" autocomplete="off" autocapitalize="off" data-say-placeholder="search_hint" />
           <input id="search-lang" type="hidden" name="lang" />
@@ -385,8 +362,8 @@ const searchPage = `<!doctype html>
       ${footer}
     </main>
     <script>${FAMILY_SCRIPT}</script>
-    ${partsScript("")}
-    <script type="module" src="./search.js"></script>
+    ${partsScript("../")}
+    <script type="module" src="../search.js"></script>
   </body>
 </html>
 `;
@@ -487,6 +464,13 @@ await build({
   define: {
     __LATEST_RELEASES__: JSON.stringify(latest),
     __LATEST_JAPANESE__: JSON.stringify(latestJapanese),
+    __PAGE_DATA__: JSON.stringify({
+      bookLinks: book.links,
+      secondBook: secondBookFrames,
+      archived: shortlistArchive(revisionHistory, "site/archive"),
+      book: { cells: book.cells, families: book.families, counts: book.counts },
+      samurai: samuraiData,
+    }),
   },
 });
 // The shared detail view and embed panel, from the installed kazoku-ui (KAZOKU_UI_DIST names another build): only the files it imports are copied.
@@ -507,17 +491,14 @@ cpSync("dist", "site/dist", { recursive: true, filter: (source) => !/\.d\.ts$/.t
 // The Build page puts its fills after the white lines that cross them with the builder's own code, which is not in the package.
 await build({ entryPoints: ["src/white-order.ts"], outfile: "site/white-order.js", bundle: true, format: "esm", target: "es2022", charset: "utf8", logLevel: "error" });
 await build({ entryPoints: ["scripts/construct/playground.ts"], outfile: "site/playground.js", bundle: true, format: "esm", target: "es2022", charset: "utf8", logLevel: "error" });
-writeFileSync("site/index.html", page(shortlistArchive(revisionHistory, "site/archive")));
-writeFileSync("site/search.html", searchPage);
+writeFileSync("site/index.html", page());
+mkdirSync("site/search", { recursive: true });
+writeFileSync("site/search/index.html", searchPage);
 // The Coverage page, from docs/coverage/kamon.json and the built package: demo only, nothing of it is in the package.
 mkdirSync("site/coverage", { recursive: true });
 writeFileSync("site/coverage/index.html", coveragePage(coverageList));
-mkdirSync("site/book", { recursive: true });
-writeFileSync("site/book/index.html", redirectTab("book", `${WORDS.en.pageBook} · ${WORDS.ja.pageBook}`));
 mkdirSync("site/build", { recursive: true });
 writeFileSync("site/build/index.html", buildPage());
-mkdirSync("site/samurai", { recursive: true });
-writeFileSync("site/samurai/index.html", redirectTab("samurai", `${WORDS.en.pageSamurai} · ${WORDS.ja.pageSamurai}`));
 // GitHub Pages lets a browser keep a file for ten minutes, so the page of a new build could run the script of the last one. Every
 // local script and stylesheet address says which build it is from, in the pages and in each module's own imports (every import
 // of a module the same, or it would be loaded twice): the commit on Pages, the version in a build made by hand.
@@ -547,5 +528,58 @@ for (const name of readdirSync("site", { recursive: true })) {
     writeFileSync(file, source);
   }
   if (name.endsWith(".html")) writeFileSync(file, readFileSync(file, "utf8").replace(/(<script\b[^>]*\ssrc=|<link\b[^>]*\shref=)"(?![a-z]+:|\/\/)([^"?#]+)"/g, `$1"$2?v=${stamp}"`));
+}
+// Every place on the site has a page of its own: the front page, opened there, with its own title and, without scripts, its own list or picture.
+const { bookPath, crestPath, familyPath, typePath } = await import(new URL("../site/routes.js", import.meta.url).href);
+const front = readFileSync("site/index.html", "utf8");
+const writePage = (path, html) => {
+  mkdirSync(join("site", path), { recursive: true });
+  writeFileSync(join("site", path, "index.html"), html);
+};
+const swap = (html, find, put) => {
+  if (!find.test(html)) throw new Error(`site/index.html has no ${find}`);
+  return html.replace(find, put);
+};
+const placePage = (path, name, { from = front, about, inside } = {}) => {
+  let html = swap(from, /<base href="[^"]*"/, `<base href="${"../".repeat(path.split("/").length - 1)}"`);
+  html = swap(html, /<title>[^<]*/, () => `<title>${escapeHtml(name)} · Kamon Crests 家紋`);
+  html = swap(html, /(<meta property="og:title" content=")[^"]*/, (_all, start) => `${start}${escapeHtml(name)} · Kamon Crests 家紋`);
+  if (about !== undefined) html = swap(swap(html, /(<meta name="description" content=")[^"]*/, (_all, start) => start + escapeHtml(about)), /(<meta property="og:description" content=")[^"]*/, (_all, start) => start + escapeHtml(about));
+  if (inside !== undefined) html = swap(html, /<body[^>]*>/, (start) => `${start}\n    <noscript><h1>${escapeHtml(name)}</h1>${inside}</noscript>`);
+  writePage(path, html);
+};
+const both = ({ en, ja }) => `${en} ${ja}`;
+const crestCount = (n) => `${n} ${n === 1 ? "crest" : "crests"}`;
+const list = (links) => `<ul>${links.map(([path, name]) => `<li><a href="${path}">${escapeHtml(name)}</a></li>`).join("")}</ul>`;
+const inFamily = Map.groupBy(MANIFEST, ({ family }) => family);
+for (const chapter of CHAPTERS) {
+  const families = MOTIF_FAMILIES.filter((family) => family.chapter === chapter.id);
+  const total = families.reduce((sum, family) => sum + inFamily.get(family.id).length, 0);
+  placePage(typePath(chapter.id), both(chapter), {
+    about: `${chapter.en} (${chapter.ja}): ${crestCount(total)} in ${families.length} families of Japanese family crests, each drawn from its construction.`,
+    inside: list(families.map((family) => [familyPath(family.id), both(family)])),
+  });
+  for (const family of families) {
+    const crests = inFamily.get(family.id);
+    placePage(familyPath(family.id), both(family), {
+      about: `${family.en} (${family.ja}, ${family.reading}): ${crestCount(crests.length)} of this Japanese crest family, each drawn from its construction.`,
+      inside: list(crests.map((record) => [crestPath(record.id), both(record.name)])),
+    });
+    for (const { id: crest, no, name } of crests) placePage(crestPath(crest), both(name), {
+      about: `${name.en} (${name.ja}, ${name.reading}), No. ${no}: a Japanese family crest of the ${family.en} family (${family.ja}), drawn step by step from its construction. Free SVG.`,
+      inside: `<p><img src="dist/svg/${crest}.svg" alt="" width="240" height="240" /></p>${list([[familyPath(family.id), both(family)]])}`,
+    });
+  }
+}
+const word = (key) => `${WORDS.en[key]} ${WORDS.ja[key]}`;
+for (const view of ["latest", "complexity", "parts", "shortlist"]) placePage(`${view}/`, word(`tab_${view}`));
+for (const key of Object.keys(WORDS.en).filter((one) => one.startsWith("parts_group_"))) placePage(`parts/${key.slice("parts_group_".length)}/`, `${word("tab_parts")} · ${word(key)}`);
+for (const { version } of latest) placePage(`latest/${version}/`, `${word("tab_latest")} · ${version}`);
+const tabPages = familyTabPages(front);
+for (const { path, html } of tabPages) writePage(path, html);
+const bookTab = tabPages.find(({ tab }) => tab === "book").html;
+for (const key of Object.keys(book.counts.pages)) {
+  const [, frame, side] = /^(\d+)([LR])$/.exec(key);
+  placePage(bookPath({ frame, page: side }), `${word("pageBook")} · ${frame} · ${word(`book_page_${side}`)}`, { from: bookTab });
 }
 console.log("site/ is ready: serve it with `node scripts/serve.mjs 8450`, or let the Pages workflow publish it.");

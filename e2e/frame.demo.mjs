@@ -11,9 +11,9 @@ import { expectFamilyFrame } from "./page-frame.mjs";
 const read = (name) => fs.readFileSync(path.join("site", name), "utf8");
 
 test("every page the demo build writes says what it shows and carries the credit line", () => {
-  // The reference and guides are built separately. Redirects only send the visitor on.
-  const pages = fs.readdirSync("site", { recursive: true }).map(String).filter((name) => name.endsWith(".html") && !name.startsWith("docs/") && name !== "api.html" && !read(name).includes("location.replace("));
-  expect(pages.sort()).toEqual(["build/index.html", "coverage/index.html", "embed.html", "index.html", "search.html"]);
+  // The reference and guides are built separately. A page of a place on the site is the front page, opened there.
+  const pages = fs.readdirSync("site", { recursive: true }).map(String).filter((name) => name.endsWith(".html") && !name.startsWith("docs/") && name !== "api.html" && !/<base href="\.\.\//.test(read(name)));
+  expect(pages.sort()).toEqual(["build/index.html", "coverage/index.html", "embed.html", "index.html", "search/index.html"]);
   expect(pageProblems(read("embed.html"), { embed: true })).toEqual([]);
   for (const name of [...pages.filter((file) => file !== "embed.html"), "api.html", "docs/index.html", "docs/ja/index.html"]) {
     expectFamilyFrame(name);
@@ -39,7 +39,7 @@ test("marks the way home as this page on the front page", async ({ page }) => {
 test("keeps the menu at one height and the way home beside the page's name on every page", async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   const heights = new Set();
-  for (const path of ["", "search.html", "build/", "coverage/"]) {
+  for (const path of ["", "search/", "build/", "coverage/"]) {
     await page.goto(`/${path}?lang=en`);
     const line = page.locator(path === "" ? "header > nav > a[data-say='pageBack']" : "header > kazoku-page-header");
     if (path === "") await expect(line).toHaveText(WORDS.en.pageBack);

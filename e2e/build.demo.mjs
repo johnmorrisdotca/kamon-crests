@@ -157,7 +157,7 @@ test("says when the parts are a crest of the catalogue, links its card and names
   await expect(match).toContainText("The catalogue has a crest with these parts: Three clustered arabesque flowers");
   await expect(match).toContainText("No house is recorded for it.");
   await page.getByTestId("bld-match-mitsumori-karahana").click();
-  await page.waitForURL(/\?open=mitsumori-karahana/, { waitUntil: "domcontentloaded" });
+  await page.waitForURL(/\/crest\/mitsumori-karahana\//, { waitUntil: "domcontentloaded" });
   await settleCard(page);
   await expect(page.getByTestId("detail-title")).toHaveText("Three clustered arabesque flowers");
 });
@@ -262,7 +262,7 @@ test("keeps the colours and player in sight without a fold", async ({ page }) =>
   await open(page);
   await expect(page.getByTestId("bld-options")).toHaveCount(0);
   for (const name of ["bld-colours", "bld-colours-reset", "bld-ink-8a1c1c", "bld-paper-ffffff", "bld-draw", "bld-finished", "bld-download", "bld-animate", "bld-toggle", "bld-scrub"]) await expect(page.getByTestId(name)).toBeVisible();
-  await page.goto("/?open=maru-ni-mitsuba-aoi");
+  await page.goto("/crest/maru-ni-mitsuba-aoi/");
   await expect(page.getByTestId("options")).toHaveAttribute("aria-expanded", "false");
   await open(page, "?lang=ja");
   await expect(page.getByTestId("bld-ink-8a1c1c")).toHaveAccessibleName(WORDS.ja.colour_red);

@@ -68,7 +68,7 @@ for (const lang of ["en", "ja"]) {
 }
 
 test("saves a ZIP with source and revision information for each exported drawing", async ({ page }) => {
-  await page.goto(`/?tab=shortlist&shortlist=${variants.map((id) => id + "~1").join(",")}&lang=en`);
+  await page.goto(`/shortlist/?shortlist=${variants.map((id) => id + "~1").join(",")}&lang=en`);
   const { name, bytes } = await save(page, "#shortlist-download-all");
   expect(name).toMatch(/^kamon-shortlist-v\d+\.\d+\.\d+\.zip$/);
   const files = new Map();
@@ -92,7 +92,7 @@ test("saves a ZIP with source and revision information for each exported drawing
 });
 
 test("exports transparent and reversed PNG pixels and the same palette in SVG", async ({ page }) => {
-  await page.goto("/?tab=shortlist&shortlist=maru-ni-juji~1&lang=en");
+  await page.goto("/shortlist/?shortlist=maru-ni-juji~1&lang=en");
   await page.getByTestId("shortlist-ink-field").fill("#224466");
   await page.locator("#shortlist-png-size").selectOption("128");
   await page.getByRole("button", { name: WORDS.en.export_ring }).click();
@@ -115,7 +115,7 @@ test("exports transparent and reversed PNG pixels and the same palette in SVG", 
 });
 
 test("reopens and exports an older drawing by its original revision", async ({ page }) => {
-  await page.goto("/?tab=shortlist&shortlist=agehacho~1&lang=en");
+  await page.goto("/shortlist/?shortlist=agehacho~1&lang=en");
   await expect(page.locator(".shortlist-card p")).toHaveText("Drawing revision 1");
   const snapshot = await page.evaluate(async () => (await fetch("archive/agehacho-r1.json")).json());
   const svg = await save(page, "#shortlist-download-svg");
@@ -126,7 +126,7 @@ test("reopens and exports an older drawing by its original revision", async ({ p
 test("discloses a newer drawing and reports clipboard and export errors next to their controls", async ({ page }) => {
   await page.route("**/archive/agehacho-r1.json", (route) => route.fulfill({ status: 404 }));
   await page.addInitScript(() => Object.defineProperty(navigator, "clipboard", { value: { writeText: () => Promise.reject(new Error("denied")) } }));
-  await page.goto("/?tab=shortlist&shortlist=agehacho~1&lang=en");
+  await page.goto("/shortlist/?shortlist=agehacho~1&lang=en");
   await expect(page.locator(".shortlist-card p")).toContainText("Showing newer revision");
   await expect(page.locator(".shortlist-card a")).toHaveAttribute("href", /@\d+\.\d+\.\d+\/dist\/svg\/agehacho\.svg$/);
   await page.locator("#shortlist-copy").click();

@@ -9,7 +9,7 @@ import { settleDraw, showTab } from "./card-ready.mjs";
 
 const SWITCHES = ["guides", "centres", "widths", "fill", "compass-arm", "widths-key", "ink-draw", "full-build", "exits", "invert"];
 
-const openCard = async (page, query = "?open=maru-ni-mitsuba-aoi") => {
+const openCard = async (page, query = "crest/maru-ni-mitsuba-aoi/") => {
   await page.goto(`/${query}`, { waitUntil: "domcontentloaded" });
   await settleDraw(page);
   await expect(page.getByTestId("detail")).toBeVisible();
@@ -79,7 +79,7 @@ test("opens the Options fold from the keyboard, and shows where the focus is", a
 });
 
 test("says Options in Japanese, and a switch in the fold still works", async ({ page }) => {
-  await openCard(page, "?open=maru-ni-mitsuba-aoi&lang=ja");
+  await openCard(page, "crest/maru-ni-mitsuba-aoi/?lang=ja");
   await expect(page.getByTestId("options")).toHaveText(WORDS.ja.options);
   await page.getByTestId("options").click();
   await page.getByTestId("guides").click();
@@ -132,7 +132,7 @@ test("saves the chosen colours in the card's SVG: the ink as the colour, the pap
 
 test("names every swatch and field in the page's language", async ({ page }) => {
   for (const lang of ["en", "ja"]) {
-    await openCard(page, `?open=maru-ni-mitsuba-aoi&lang=${lang}`);
+    await openCard(page, `crest/maru-ni-mitsuba-aoi/?lang=${lang}`);
     await page.getByTestId("options").click();
     await expect(page.locator("#ink-label")).toHaveText(WORDS[lang].ink);
     await expect(page.locator("#paper-label")).toHaveText(WORDS[lang].paper);
@@ -205,7 +205,7 @@ test("colours chosen under Options still colour the crest and the downloaded SVG
 
 test("keeps the Options and Parts buttons in a row on a desk, wrapping on a phone, and the panels inside the screen, in each cloth", async ({ page }) => {
   for (const cloth of ["green", "blue", "red", "black", "wood"]) {
-    await openCard(page, `?open=maru-ni-mitsuba-aoi&cloth=${cloth}`);
+    await openCard(page, `crest/maru-ni-mitsuba-aoi/?cloth=${cloth}`);
     await expect(page.locator("html")).toHaveAttribute("data-cloth", cloth);
     const one = await page.getByTestId("options").boundingBox();
     const two = await page.getByTestId("card-parts").boundingBox();

@@ -2,6 +2,7 @@
 // set out and which way it turns, and it draws itself the way every crest here does. The composing is ./compose.ts; this is the page:
 // the choices in a row of tabs with their chips under, the crest above, its name in the crest grammar, the catalogue's crest with the
 // same parts, and the SVG to keep. Nothing is sent anywhere: it all happens in the browser. The page's words are set as text, never as HTML.
+import { crestPath } from "./routes.js";
 import { byId as $, make } from "./dom.js";
 import "../src/element-define.js";
 import { paint } from "../src/index.js";
@@ -236,7 +237,7 @@ const renderName = (found: CrestRecord[], same: boolean[]) => {
   const gathered = state.arrangement === "head-in" || state.arrangement === "tail-in";
   const lines = found.map((record, i) => {
     const exact = same[i];
-    const link = make("a", { className: "fam-button", href: `../?open=${encodeURIComponent(record.id)}`, textContent: say("bld_match_open") });
+    const link = make("a", { className: "fam-button", href: `../${crestPath(record.id)}`, textContent: say("bld_match_open") });
     link.dataset.testid = `bld-match-${record.id}`;
     if (embedded) link.target = "_blank";
     const actions = make("div", { className: "fam-actions" }, link);

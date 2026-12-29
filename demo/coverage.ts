@@ -2,6 +2,7 @@
 // (linked to the catalogue) or a dashed placeholder. The list is the page's own JSON, written by scripts/site.mjs from
 // docs/coverage/kamon.json and the built package; the drawings are <kamon-crest> elements, as in the catalogue.
 // The page's words are set as text, never as HTML.
+import { crestPath } from "./routes.js";
 import { byId as $, make } from "./dom.js";
 import "../src/element-define.js";
 import type { KamonCrestElement } from "../src/element.js";
@@ -211,7 +212,7 @@ const tile = (one: Entry) => {
     pic.setAttribute("loading", "eager");
     pic.setAttribute("label", name);
   } else pic = make("span", { className: "ghost" });
-  const node = drawn ? make("a", { className: "tile drawn", href: `../?open=${encodeURIComponent(one.have)}`, title: say("cov_open") }) : make("div", { className: "tile missing", title: say("cov_missing") });
+  const node = drawn ? make("a", { className: "tile drawn", href: `../${crestPath(String(one.have))}`, title: say("cov_open") }) : make("div", { className: "tile missing", title: say("cov_missing") });
   node.dataset.testid = drawn ? `cov-tile-${one.have}` : `cov-missing-${one.romaji.replace(/\s+/g, "-")}`;
   node.append(make("span", { className: "pic" }, pic), make("span", { className: "label" }, ...lines));
 

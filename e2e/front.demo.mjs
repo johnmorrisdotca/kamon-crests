@@ -1,5 +1,7 @@
+import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
 
+import { MANIFEST } from "../dist/manifest.js";
 import { WORDS } from "../scripts/demo-words.ts";
 
 const views = [
@@ -22,7 +24,7 @@ test("lists the family tabs and the five Browse views in order, with shareable a
     const chip = page.locator(`#view-${id}`).and(page.getByRole("button", { name, exact: true }));
     await chip.click();
     await expect(chip).toHaveAttribute("aria-pressed", "true");
-    expect(new URL(page.url()).searchParams.get("tab") ?? "catalogue").toBe(id);
+    expect(new URL(page.url()).pathname).toBe(id === "catalogue" ? "/" : `/${id}/`);
     await page.reload();
     await expect(page.locator("#tab-browse")).toHaveAttribute("aria-selected", "true");
     await expect(chip).toHaveAttribute("aria-pressed", "true");
@@ -32,24 +34,41 @@ test("lists the family tabs and the five Browse views in order, with shareable a
     const tab = page.locator(`#tab-${id}`);
     await tab.click();
     await expect(tab).toHaveAttribute("aria-selected", "true");
-    const url = new URL(page.url());
-    expect(id === "samurai" || id === "book" ? url.searchParams.get("tab") : url.hash.slice(1)).toBe(id);
+    expect(new URL(page.url()).pathname).toBe(`/${id}/`);
     await page.reload();
     await expect(tab).toHaveAttribute("aria-selected", "true");
     await expect(page.locator(`#${id}`)).toBeVisible();
   }
 });
 
-test("opens the original seven views from their query and fragment addresses", async ({ page }) => {
-  for (const id of [...views.map(([id]) => id), "samurai", "book"]) {
-    const browse = views.some(([view]) => view === id);
-    for (const address of [`?tab=${id}`, `#${id}`, `#tab-${id}`, `#${id}-panel`]) {
-      await page.goto(`/${address}`);
-      await expect(page.locator(`#tab-${browse ? "browse" : id}`)).toHaveAttribute("aria-selected", "true");
-      if (browse) await expect(page.locator(`#view-${id}`)).toHaveAttribute("aria-pressed", "true");
-      await expect(page.locator(`#${id === "complexity" ? "catalogue" : id}-panel`)).toBeVisible();
-    }
-  }
+test("every view, type, family, crest and book page has a page of its own, with its name in the title before any script runs", async ({ page, request }) => {
+  const title = async (path) => /<title>([^<]*)/.exec(await (await request.get(path)).text())?.[1];
+  expect(await title("/plants/")).toBe("Plants 植物紋 · Kamon Crests 家紋");
+  expect(await title("/plants/fuji/")).toBe("Wisteria 藤 · Kamon Crests 家紋");
+  expect(await title("/crest/sagari-fuji/")).toBe("Hanging wisteria 下がり藤 · Kamon Crests 家紋");
+  expect(await title("/book/39-r/")).toContain("39");
+  for (const id of ["latest", "complexity", "parts", "shortlist", "samurai", "book", "more", "use", "parts/animal"]) expect((await request.get(`/${id}/`)).status(), id).toBe(200);
+  expect(MANIFEST.filter(({ id }) => !readFileSync(`site/crest/${id}/index.html`, "utf8").includes(`src="dist/svg/${id}.svg"`))).toEqual([]);
+  await page.goto("/crest/sagari-fuji/?lang=ja");
+  await expect(page).toHaveTitle("下がり藤 · Kamon Crests 家紋");
+  await page.getByTestId("detail").getByRole("button", { name: "閉じる" }).click();
+  await expect(page).toHaveTitle("藤 · Kamon Crests 家紋");
+  expect(new URL(page.url()).pathname).toBe("/plants/fuji/");
+});
+
+test("the cards and tiles are links to their pages, and a tab under an open crest is still there after a reload", async ({ page }) => {
+  await page.goto("/plants/fuji/");
+  await expect(page.getByTestId("tile-sagari-fuji")).toHaveAttribute("href", /\/crest\/sagari-fuji\/$/);
+  await expect(page.getByTestId("family-back")).toHaveAttribute("href", /\/plants\/$/);
+  await page.goto("/samurai/");
+  await page.getByTestId("sam-crest-oda-mokko").first().click();
+  expect(new URL(page.url()).pathname).toBe("/crest/oda-mokko/");
+  await page.reload();
+  await expect(page.locator("#tab-samurai")).toHaveAttribute("aria-selected", "true");
+  await expect(page.getByTestId("detail")).toBeVisible();
+  await page.goBack();
+  await expect(page.getByTestId("detail")).toBeHidden();
+  expect(new URL(page.url()).pathname).toBe("/samurai/");
 });
 
 test("keeps the Book search and the catalogue search independent", async ({ page }) => {

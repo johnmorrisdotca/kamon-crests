@@ -5,23 +5,20 @@ import { settleCard } from "./card-ready.mjs";
 import { WORDS } from "../scripts/demo-words.ts";
 
 const book = async (page) => {
-  await page.goto("/?tab=book&lang=en");
-  return JSON.parse(await page.locator("#book-data").textContent()).cells;
+  await page.goto("/book/?lang=en");
+  return page.evaluate(async () => (await import("/page-data.js")).PAGE_DATA.book.cells);
 };
 const id = ({ frame, page, row, col }) => `cell-${frame}-${page}-${row}-${col}`;
 const grid = (page) => page.getByTestId("book-grid");
 const ndl = (frame) => `https://dl.ndl.go.jp/pid/780550/1/${frame}`;
 
-test("the old Book address preserves the frame, page and cell in the Book tab", async ({ page }) => {
+test("a book page's own address opens the Book tab there, on the cell it names", async ({ page }) => {
   const cells = await book(page);
   const cell = cells.find(({ frame, page }) => frame === 39 && page === "R");
-  await page.goto(`/book/?frame=39&page=R&lang=en#${id(cell)}`);
+  await page.goto(`/book/39-r/?lang=en#${id(cell)}`);
   await expect(page.locator("[data-family-tabs]").getByRole("tab", { name: WORDS.en.pageBook })).toHaveAttribute("aria-selected", "true");
   const url = new URL(page.url());
-  expect(url.pathname).toBe("/");
-  expect(url.searchParams.get("tab")).toBe("book");
-  expect(url.searchParams.get("frame")).toBe("39");
-  expect(url.searchParams.get("page")).toBe("R");
+  expect(url.pathname).toBe("/book/39-r/");
   expect(url.hash).toBe(`#${id(cell)}`);
   await expect(grid(page).locator(`#${id(cell)}`)).toBeFocused();
 });
@@ -70,14 +67,15 @@ test("a drawing opens its crest card in the Book tab and links back to the cell"
   const drawn = cells.find(({ status, ourId }) =>
     status === "drawn" && cells.filter((cell) => cell.ourId === ourId).length === 1,
   );
-  await page.goto(`/?tab=book&lang=en&frame=${drawn.frame}&page=${drawn.page}`);
+  await page.goto(`/book/${drawn.frame}-${drawn.page.toLowerCase()}/?lang=en`);
   const tile = page.locator(`#${id(drawn)} .book-crest-link`);
   await tile.focus();
   await expect(tile).toBeFocused();
   await page.keyboard.press("Enter");
   await settleCard(page);
   await expect(page.getByRole("dialog")).toBeVisible();
-  expect(new URL(page.url()).searchParams.get("tab")).toBe("book");
+  expect(new URL(page.url()).pathname).toBe(`/crest/${drawn.ourId}/`);
+  await expect(page.locator("#tab-book")).toHaveAttribute("aria-selected", "true");
   await expect(page.locator("#detail-crest")).toHaveAttribute("crest", drawn.ourId);
   const back = page.getByTestId("detail-book").getByRole("link", { name: WORDS.en.book_card, exact: true });
   await expect(back).toBeVisible();
@@ -87,7 +85,7 @@ test("a drawing opens its crest card in the Book tab and links back to the cell"
 });
 
 test("a crest from the 1891 book links to its frame at the National Diet Library", async ({ page }) => {
-  await page.goto("/?open=yose-kaku&lang=en");
+  await page.goto("/crest/yose-kaku/?lang=en");
   await settleCard(page);
   const link = page.getByTestId("detail-book").getByRole("link", { name: "In the 1891 book (frame 23)", exact: true });
   await expect(link).toHaveAttribute("href", "https://dl.ndl.go.jp/pid/780551/1/23");
@@ -105,11 +103,12 @@ test("family, status and search narrow the book and survive reload", async ({ pa
   await expect.poll(() => new URL(page.url()).searchParams.get("q")).toBe(picked.reading);
   const url = new URL(page.url());
   const params = url.searchParams;
+  const [, frameShown, pageShown] = /^\/book\/(\d+)-([lr])\/$/.exec(url.pathname) ?? ["", cells[0].frame, cells[0].page];
   expect(params.get("family")).toBe(picked.family);
   expect(params.get("status")).toBe("drawn");
   expect(params.get("q")).toBe(picked.reading);
   const selected = cells.filter(({ frame, page, status, family, reading }) =>
-    frame === Number(params.get("frame")) && page === params.get("page") && status === "drawn" && family === picked.family && reading.includes(picked.reading),
+    frame === Number(frameShown) && page === pageShown.toUpperCase() && status === "drawn" && family === picked.family && reading.includes(picked.reading),
   );
   expect(selected.length).toBeGreaterThan(0);
   expect(await grid(page).locator("li").evaluateAll((nodes) => nodes.map((node) => node.id))).toEqual(selected.map(id));
@@ -127,7 +126,7 @@ test("family, status and search narrow the book and survive reload", async ({ pa
 test("Japanese labels, source location and status appear together", async ({ page }) => {
   const cells = await book(page);
   const open = cells.find((cell) => cell.status !== "drawn");
-  await page.goto(`/?tab=book&lang=ja&frame=${open.frame}&page=${open.page}&status=${open.status}`);
+  await page.goto(`/book/${open.frame}-${open.page.toLowerCase()}/?lang=ja&status=${open.status}`);
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
   await expect(page.getByRole("heading", { name: WORDS.ja.book_title })).toBeVisible();
   await expect(page.getByRole("button", { name: `${open.frame}コマ目`, exact: true })).toHaveAttribute("aria-pressed", "true");

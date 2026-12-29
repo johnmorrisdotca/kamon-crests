@@ -14,25 +14,25 @@ test("shows each samurai with their crests, drawn ones opening their cards in th
   await expect(nobunaga).toContainText("織田信長");
   await expect(nobunaga.getByRole("link", { name: /Wikipedia/ })).toHaveAttribute("href", /wikipedia\.org/);
   const quince = nobunaga.getByTestId("sam-crest-oda-mokko");
-  await expect(quince).toHaveAttribute("href", /\?tab=samurai&open=oda-mokko/);
+  await expect(quince).toHaveAttribute("href", /^crest\/oda-mokko\//);
   await expect(quince.locator("kamon-crest svg")).toHaveCount(1);
   const wanted = page.getByTestId("sam-uesugi-kenshin").getByTestId("sam-wanted");
   await expect(wanted).toHaveAttribute("href", /^https:\/\/github\.com\/johnmorrisdotca\/kamon-crests\/issues/);
   await expect(page.getByTestId("sam-ashikaga-takauji").getByTestId("sam-wanted")).toHaveAttribute("href", /\/issues\/4$/);
   await quince.click();
-  await expect(page).toHaveURL(/tab=samurai.*open=oda-mokko|open=oda-mokko.*tab=samurai/);
+  await expect(page).toHaveURL(/\/crest\/oda-mokko\/$/);
   await expect(page.getByTestId("detail-title")).toBeVisible();
 });
 
 test("shows the recorded crests for a surname searched in kanji, kana or romaji", async ({ page }) => {
   for (const spelling of ["佐藤", "さとう", "サトウ", "Sato"]) {
-    await page.goto(`/?tab=samurai&q=${encodeURIComponent(spelling)}`);
+    await page.goto(`/samurai/?q=${encodeURIComponent(spelling)}`);
     const tiles = page.locator("#samurai-surname-crests");
     await expect(page.locator("#samurai-surname")).toBeVisible();
     await expect(tiles.getByTestId("sam-crest-sagari-fuji")).toBeVisible();
     await expect(tiles.getByTestId("sam-crest-genji-guruma")).toBeVisible();
   }
-  await page.goto("/?tab=samurai&q=zzzz");
+  await page.goto("/samurai/?q=zzzz");
   await expect(page.locator("#samurai-surname")).toBeHidden();
 });
 
@@ -41,7 +41,7 @@ test("shows finished crests without pointer action, including below the fold", a
   page.on("request", (request) => {
     if (/\/steps\//.test(new URL(request.url()).pathname)) stepRequests.push(request.url());
   });
-  await page.goto("/?tab=samurai");
+  await page.goto("/samurai/");
   const panel = page.locator("#samurai-panel");
   const pictures = panel.locator("kamon-crest");
   const total = SAMURAI.reduce((count, { crests }) => count + crests.length, 0);
@@ -61,7 +61,7 @@ test("keeps a Samurai crest painted while its hover preview loads and starts", a
     await route.continue();
   });
   try {
-    await page.goto("/?tab=samurai");
+    await page.goto("/samurai/");
     const tile = page.getByTestId("sam-tokugawa-ieyasu").getByTestId("sam-crest-mitsuba-aoi");
     const picture = tile.locator("kamon-crest");
     const svg = picture.locator("svg");
@@ -110,7 +110,7 @@ test("keeps a Samurai crest painted while its hover preview loads and starts", a
 });
 
 test("previews a Samurai crest on keyboard focus and restores the finished crest on blur", async ({ page }) => {
-  await page.goto("/?tab=samurai");
+  await page.goto("/samurai/");
   const tile = page.getByTestId("sam-oda-nobunaga").getByTestId("sam-crest-oda-mokko");
   const picture = tile.locator("kamon-crest");
   await expect(picture.locator("svg")).toBeAttached();
@@ -128,8 +128,7 @@ test("follows the page's language, and fits the screen", async ({ page }) => {
   await page.goto("/samurai/?lang=ja");
   await expect(page.locator("#sam-title")).toHaveText("武将と家紋");
   const url = new URL(page.url());
-  expect(url.pathname).toBe("/");
-  expect(url.searchParams.get("tab")).toBe("samurai");
+  expect(url.pathname).toBe("/samurai/");
   expect(url.searchParams.get("lang")).toBe("ja");
   await expect(page.getByTestId("sam-tokugawa-ieyasu").locator("h3 span")).toHaveText("徳川家康");
   const wide = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
@@ -140,13 +139,13 @@ test("Samurai is a front-page tab and the header still links to the guide for he
   await page.goto("/");
   await page.locator("[data-family-tabs]").getByRole("tab", { name: "Samurai" }).click();
   await expect(page.getByRole("tabpanel", { name: "Samurai" })).toBeVisible();
-  await expect(page).toHaveURL(/tab=samurai/);
+  await expect(page).toHaveURL(/\/samurai\/$/);
   const guide = await headerLink(page, 'a[href$="docs/guides/draw-a-crest.md"]', { resource: true });
   await expect(guide).toBeVisible();
 });
 
 test("filters Samurai by clan and crest, restores the URL state and clears the choices", async ({ page }) => {
-  await page.goto("/?tab=samurai&q=Tokugawa&lang=en");
+  await page.goto("/samurai/?q=Tokugawa&lang=en");
   const panel = page.getByRole("tabpanel", { name: "Samurai" });
   const total = new Set(SAMURAI.flatMap(({ crests }) => crests)).size;
   await expect(panel.getByTestId("search")).toHaveValue("Tokugawa");

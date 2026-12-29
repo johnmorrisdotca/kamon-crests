@@ -65,7 +65,7 @@ for (const { kind, count, items } of groups) {
 
 ## 似ている家紋
 
-家紋カードの「同じ種類の紋」の下に、似ている家紋の列がいつも表示されます。`?similar=maru-ni-mitsuba-aoi` のようなリンクを開くと、その家紋がこの列の見える位置で開きます。列の家紋を選ぶと、その家紋の似ている家紋の列に移ります。コードでは、結果の ID を `similarTo` に渡すと同じようにたどれます。
+家紋カードの「同じ種類の紋」の下に、似ている家紋の列がいつも表示されます。`crest/maru-ni-mitsuba-aoi/?similar=1` のようなリンクを開くと、その家紋がこの列の見える位置で開きます。列の家紋を選ぶと、その家紋の似ている家紋の列に移ります。コードでは、結果の ID を `similarTo` に渡すと同じようにたどれます。
 
 ```ts
 import { similarTo, similarityBetween } from "@johnmorrisdotca/kamon-crests/similar";

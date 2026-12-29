@@ -27,7 +27,7 @@ test("the embed page says, in its language, that there is no such crest", async 
 });
 
 test("a crest's Use tab writes the code for each way a page is made, from the choices", async ({ page }) => {
-  await page.goto("?open=mitsuba-aoi");
+  await page.goto("crest/mitsuba-aoi/");
   await page.getByTestId("detail").getByRole("tab", { name: "Use" }).click();
   const panel = page.getByTestId("embed");
   const code = panel.locator("[part=code]");
