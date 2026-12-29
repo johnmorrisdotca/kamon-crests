@@ -34,7 +34,7 @@ export const yaeNejiBotan = defineCrest({
   searchAliases: [{ ja: "牡丹", en: "Peony" }],
   note: {
     en: "The book labels this cell simply 牡丹, peony. The name here says how it differs from the package's other peonies: the petals turn, as in 捻じ牡丹, and a second layer shows behind them.",
-    ja: "紋帳の図の名は、ただ「牡丹」です。ほかの牡丹の紋と区別できるように、「捻じ牡丹」のように花びらが回り、後ろにもう一重あることを名前にしました。",
+    ja: "紋帳の図の名は、ただ「牡丹」です。ほかの牡丹の紋と区別できるように、花びらが「捻じ牡丹」のように回り、後ろにもう一重あることがわかる名前にしました。",
   },
   construction: {
     en: "Five broad petals turn the same way round a plain disc, each lapping over the next. Their outer edges are soft scallops, and six curved white lines run along each petal. Behind them five back petals show in the gaps, each with five short white lines. One front petal and one back petal are drawn and turned by a fifth of a turn.",
