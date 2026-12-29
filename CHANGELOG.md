@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- The [parts inventory](./docs/parts-inventory.md) names 208 basic parts across 726 crests in English and Japanese. The [contact sheet](./docs/parts-inventory.png) shows an example of each part. [部品一覧](./docs/parts-inventory.md)に家紋726点の基本部品208種類の名前を英語と日本語で載せました。[見本一覧](./docs/parts-inventory.png)で各部品の形を見られます。
+
 ## [1.32.0] - 2026-12-28
 
 ### Added
