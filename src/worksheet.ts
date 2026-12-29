@@ -58,7 +58,7 @@ const words = {
     detailHint: "最後に拡大図があります。",
     detailMeasure: "この図には下の目盛りを使います。手順の位置は元の図での位置です。",
     close: "中心の拡大図",
-    closeHint: "近い中心は最後の拡大図で見ます。",
+    closeHint: "中心が近い所は、最後の拡大図で。",
     closeMeasure: "十字が中心です。番号と位置は元の図に合わせています。",
     gap: "幅",
     steps: "手順",

@@ -283,7 +283,7 @@ test("sets three plum blossoms in a ring, turns them and keeps the outlined desi
   await chip(page, "chukage").click();
   const title = "Three plum blossoms turned 90° stacked in thick outline in a hexagon";
   await expect(page.getByTestId("bld-name")).toHaveText(title);
-  await expect(page.getByTestId("bld-name-other")).toHaveText("亀甲に中陰三つ盛り90度回した梅");
+  await expect(page.getByTestId("bld-name-other")).toHaveText("亀甲に中陰三つ盛り梅（90度回転）");
   await page.getByTestId("bld-finished").click();
   const paths = page.getByTestId("bld-pic").locator('svg path[stroke-width="4.8"]');
   // Each blossom has five petals followed by its centre.
@@ -308,13 +308,13 @@ test("sets three plum blossoms in a ring, turns them and keeps the outlined desi
   const svg = fs.readFileSync(await download.path(), "utf8");
   expect(svg).toContain('stroke-width="4.8"');
   expect(svg).toContain(title);
-  expect(svg).toContain("亀甲に中陰三つ盛り90度回した梅");
+  expect(svg).toContain("亀甲に中陰三つ盛り梅（90度回転）");
 });
 
 test("offers the new arrangements and frames in Japanese and keeps the form when the motif changes", async ({ page }) => {
   await open(page, "?lang=ja&motif=snake-eye&frame=none&arr=single&count=1");
   await tab(page, "arrangement").click();
-  for (const [id, label] of [["head-in", "頭寄せ"], ["tail-in", "尾寄せ"], ["crossed", "違い"], ["opposed", "対い"], ["apart", "離れ"], ["chasing", "追い"], ["split", "割り"], ["stacked", "重ね"]]) {
+  for (const [id, label] of [["head-in", "頭合わせ"], ["tail-in", "尻合わせ"], ["crossed", "違い"], ["opposed", "対い"], ["apart", "離れ"], ["chasing", "追い"], ["split", "割り"], ["stacked", "重ね"]]) {
     await expect(chip(page, id)).toHaveText(label);
   }
   await chip(page, "split").click();

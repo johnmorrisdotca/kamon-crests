@@ -49,11 +49,11 @@ const book = await crestBooklet({ paper: "a4", lang: "en" }, ["katabami", "janom
 
 Both return PDF bytes in `data` and a suggested `filename`. The default is English on A4. Leave out the list to make a booklet of the whole catalogue in book order. An unknown ID gives `null` for a single sheet and an error for a booklet. On a crest card, choose the paper under **Use** and select **Download PDF worksheet**.
 
-どちらも `data` にPDFのデータ、`filename` にファイル名が入ります。初めは英語でA4です。一覧を省くと、すべての家紋を紋帳の順にまとめた冊子になります。知らないIDを指定すると、一つの家紋なら `null`、冊子ならエラーになります。家紋のカードでは「使い方」で用紙を選び、「描き方のPDFを保存」を押します。
+どちらも `data` にPDFのデータ、`filename` にファイル名が入ります。既定は英語のA4です。IDの一覧を省くと、すべての家紋を紋帳の順にまとめた冊子になります。存在しないIDを指定すると、`crestWorksheet` は `null` を返し、`crestBooklet` はエラーになります。家紋のカードでは「使い方」で用紙を選び、「描き方のPDFを保存」を押します。
 
 Print at 100% on the chosen paper. Check that the line at the foot of the page measures 100 mm between its ticks. Set the compass between the ticks of the numbered width and put the point on a dot with that number. Positions in the steps give the distance right and down from the cross, in millimetres. The two drawings with only outlines have tracing steps.
 
-選んだ用紙に実際のサイズ（100%）で印刷します。紙の下の線を定規で測り、両端の目盛りの間が100ミリになることを確かめます。番号のついた線の両端にコンパスを合わせ、同じ番号の点に針を置きます。手順にある位置は、十字から右と下への距離をミリで示します。輪郭だけの二つの家紋は、輪郭をなぞる手順を載せています。
+選んだ用紙に実際のサイズ（100%）で印刷します。ページの下にある線を定規で測り、両端の目盛りの間が100ミリになることを確かめます。番号のついた線の両端にコンパスを合わせ、同じ番号の点に針を置きます。手順にある位置は、十字から右と下への距離をミリで示します。輪郭だけの二つの家紋は、輪郭をなぞる手順を載せています。
 
 ## API / API リファレンス
 
