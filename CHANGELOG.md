@@ -9,6 +9,8 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **尻合わせ三つ葉葵 (`shiri-awase-mitsuba-aoi`).** Three hollyhock leaves with their stems together and their tips outward, measured from frame 37 of the 1892 crest book. The familiar 三つ葉葵, with its tips at the centre, stays as it is. 葉の付け根を中心に集め、葉先を外に向けた三枚の葵の葉です。1892年の紋帳の37コマの図から寸法を取りました。葉先を中心に集めた、よく知られた「三つ葉葵」はそのままです。
+- **八重捻じ牡丹 (`yae-neji-botan`).** Five turning petals with a second layer behind them, from frame 10 of the 1891 crest book. 五枚の花びらが同じ向きに回り、後ろにもう一重ある牡丹です。1891年の紋帳の10コマの図から描きました。
+- **丸に八つ割り茗荷 (`maru-ni-yatsu-wari-myoga`).** Two myoga shoots with three tiers of scales fill a ring, from frame 41 of the 1891 crest book. 皮が三段に重なる二つの茗荷を、輪の中いっぱいに収めた紋です。1891年の紋帳の41コマの図から描きました。
 
 ### Fixed
 

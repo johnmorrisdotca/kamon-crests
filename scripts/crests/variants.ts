@@ -6,7 +6,8 @@ import { kumaiZasaBuild } from "./drawn/sasa.ts";
 import { bookUprightTakanohaBuild } from "./drawn/takanoha.ts";
 import { myogaBuild } from "./drawn/myoga.ts";
 import { tsutaBuild } from "./drawn/tsuta.ts";
-import { SHINSEN_MONCHO } from "./books.ts";
+import { yatsuWariMyogaBuild } from "./drawn/yatsu-wari-myoga.ts";
+import { MEIJI_MONCHO, SHINSEN_MONCHO } from "./books.ts";
 import { futatsuBuild } from "./tomoe.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -91,6 +92,28 @@ export const maruNiDakiMyoga = defineCrest({
   build(c) {
     const inner = c.ring("ring-medium");
     myogaBuild(c, "ginger", inner - RING_GAP);
+  },
+});
+
+export const maruNiYatsuWariMyoga = defineCrest({
+  id: "maru-ni-yatsu-wari-myoga",
+  name: { en: "Eight-part split myoga in a circle", ja: "丸に八つ割り茗荷" },
+  reading: "まるにやつわりみょうが",
+  romaji: "maru ni yatsu-wari myōga",
+  frame: "ring-medium",
+  motifs: [{ motif: "ginger", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["eight-part ginger in a ring"],
+  // The printed label on the source cell named below.
+  searchAliases: [{ ja: "丸に八ッわりめうが", en: "Eight-part split myoga in a circle" }],
+  construction: {
+    en: "Two myoga shoots face each other and fill the round inside a medium ring. At the foot each rolls into a curl, and the two curls touch at the middle line. A pointed lens stands above them. Three tiers of scales rise from there, two scales on each side of a tier, with a small upright point in the middle of each. The right half is drawn and mirrored.",
+    ja: "二つの茗荷を向かい合わせ、中輪の内側いっぱいに丸く収めます。根元はそれぞれ渦のように巻き、中央の線で触れ合います。その上に、両端のとがった細長い形を立てます。そこから上へ、うろこのような皮が三段重なり、一段ごとに左右に二枚ずつ、真ん中に小さな芽先が立ちます。右半分を描き、左はそれを裏返した形です。",
+  },
+  measured: "Read at the middle of the printed lines, at the frame's full size, about (2689, 1322); 1 unit is 1.28 pixels, and the shoots fill a circle of 100. The two curls have a radius of 16 and touch 76 below the centre. The lens runs from -73 to 5 on the middle line; the three arches above the foot cross it at 5, 44 and 75. The cell leans a little to the left: the right half was read and mirrored. Every white line is 2 units wide, the small points' sides 1.6. The ring and the white inside it are the package's own.",
+  source: { ...MEIJI_MONCHO, frame: 41, place: { en: "right page, second row, fourth column from the right: 丸に八ッわりめうが", ja: "右頁、二段目、右から四列目「丸に八ッわりめうが」" }, read: "2026-12-29", measured: true },
+  build(c) {
+    yatsuWariMyogaBuild(c, c.ring("ring-medium") - RING_GAP);
   },
 });
 
