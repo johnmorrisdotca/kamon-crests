@@ -24,7 +24,7 @@ const knee: V = [51.2, -24.4];
 const roll = onCircle(curl.c, curl.r, 30 * DEG);
 const arches: Circle[] = [
   { c: [0, -63], r: 68 },
-  { c: [0, -9], r: 53 },
+  { c: [0, -9.1], r: 53.1 },
   { c: [0, 29], r: 46 },
 ];
 const scaleEnds: V[] = [[36, -5], [33, 32], [22, 69]];

@@ -666,7 +666,7 @@
 | 1560 | `daki-myoga-kuzushi` | book | 抱き茗荷崩し | Stylized embracing myoga | myoga | form | none | ginger ×2 | 7344 |
 | 390 | `hanadaki-myoga` | book | 花抱き茗荷 | Two flowering ginger shoots | myoga | form | none | ginger ×2 | 4120 |
 | 1561 | `korin-daki-myoga` | book | 光琳抱き茗荷 | Korin embracing myoga | myoga | form | none | ginger ×2 | 9719 |
-| 1683 | `maru-ni-yatsu-wari-myoga` | book | 丸に八つ割り茗荷 | Eight-part split myoga in a circle | myoga | form | ring-medium | ginger ×2 | 3421 |
+| 1683 | `maru-ni-yatsu-wari-myoga` | book | 丸に八つ割り茗荷 | Eight-part split myoga in a circle | myoga | form | ring-medium | ginger ×2 | 3414 |
 | 1132 | `myoga-bishi` | book | 茗荷菱 | Myoga lozenge | myoga | form | none | ginger ×2 | 9471 |
 | 137 | `maru-ni-daki-myoga` | variant | 丸に抱き茗荷 | Embracing myoga in a circle | myoga | frame | ring-medium | ginger ×2 | 4970 |
 | 1126 | `chigai-myoga` | book | 違い茗荷 | Crossed myoga | myoga | arrangement | none | ginger ×2 | 8416 |
