@@ -36,7 +36,7 @@ describe("printable crest worksheets", () => {
       expect(openings).toHaveLength(2);
       expect(openings[0].length).toBeCloseTo(21.12, 3);
       expect(openings[1].length).toBeCloseTo(52.8, 3);
-      expect(pdf).toContain("q 1.5591 0 0 -1.5591");
+      expect(pdf).toContain("q 1.559055 0 0 -1.559055");
       expect(stepsOf(pdf)).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
       expect(pdf).toContain("(Finished: erase the guide lines) Tj");
     }
@@ -52,13 +52,63 @@ describe("printable crest worksheets", () => {
         if (guide.width !== undefined) widths.set(guide.width, Number(/a([\d.]+)/.exec(guide.d)![1]));
       }
       const openings = rulesOf(pdf).filter(({ left }) => left > 20);
-      expect(openings).toHaveLength(widths.size);
-      const scale = Number(/q ([\d.]+) 0 0 -\1 [\d.]+ [\d.]+ cm 1 j 1 J\n0\.65 G/.exec(pdf)![1]);
-      for (const [width, radius] of widths) {
-        expect(openings[width - 1].length).toBeCloseTo(radius * scale * 25.4 / 72, 2);
-        expect(openings[width - 1].length).toBeLessThanOrEqual(145.001);
+      const scales = [...pdf.matchAll(/q ([\d.]+) 0 0 -\1 [\d.]+ [\d.]+ cm 1 j 1 J\n0\.(?:65|45) G/g)];
+      expect(scales).toHaveLength(id === "torii" ? 2 : 1);
+      expect(openings).toHaveLength(widths.size * scales.length);
+      for (const [view, match] of scales.entries()) {
+        const scale = Number(match[1]);
+        for (const [width, radius] of widths) {
+          const opening = openings[view * widths.size + width - 1];
+          expect(opening.length).toBeCloseTo(radius * scale * 25.4 / 72, 2);
+          expect(opening.length).toBeLessThanOrEqual(view ? 160.001 : 145.001);
+        }
       }
       if (id === "agehacho") expect(pagesOf(pdf)).toBeGreaterThan(1);
+    }
+  });
+
+  it("prints both outer centres on Torii and separates the close guides in the enlarged view", async () => {
+    const pdf = read((await crestWorksheet("torii"))!.data);
+    const marks = [...pdf.matchAll(/^0 g ([\d.]+) ([\d.]+) 2\.2677 2\.2677 re f\n.*\/L 7 Tf \(([^)]+)\) Tj/gm)];
+    const outer = marks.filter((mark) => mark[3].split("/").includes("6"));
+    expect(outer.map((mark) => mark[3])).toEqual(["5/6", "6/5"]);
+    expect(outer[0][2]).toBe(outer[1][2]);
+    const centres = outer.map((mark) => Number(mark[1]) * 25.4 / 72 + 0.4).sort((a, b) => a - b);
+    expect(centres[0]).toBeCloseTo(18, 3);
+    expect(centres[1]).toBeCloseTo(128, 3);
+    const detail = pdf.slice(pdf.indexOf("(Enlarged construction)"));
+    const [, factor, stroke] = /q ([\d.]+) 0 0 -\1 [\d.]+ [\d.]+ cm 1 j 1 J\n0\.45 G ([\d.]+) w/.exec(detail)!;
+    expect(detail).toContain("14.76 55.84 m\n185.24 55.84 l S");
+    expect(detail).toContain("14.27 56.8 m\n185.73 56.8 l S");
+    expect((56.8 - 55.84 - Number(stroke)) * Number(factor) * 25.4 / 72).toBeGreaterThan(0.1);
+  });
+
+  it("labels each of the three close compass points on the butterfly", async () => {
+    const pdf = read((await crestWorksheet("agehacho"))!.data);
+    const detail = pdf.slice(pdf.indexOf("(Enlarged centres)"));
+    const marks = [...detail.matchAll(/^0 G 0\.6 w [\d.]+ ([\d.]+) m .*\n0\.6 G 0\.35 w .*\n.*\/L 9 Tf \((.*)\) Tj/gm)];
+    const cluster = marks.filter((mark) => /\\\(9\.(?:183|119|065),/.test(mark[2]));
+    expect(cluster.map((mark) => mark[2])).toEqual([
+      "2   \\(9.183, 1.935\\)",
+      "1   \\(9.119, 2.116\\)",
+      "2   \\(9.065, 2.304\\)",
+    ]);
+    expect(Number(cluster[0][1]) - Number(cluster[1][1])).toBeGreaterThan(4);
+    expect(Number(cluster[1][1]) - Number(cluster[2][1])).toBeGreaterThan(4);
+  });
+
+  it("identifies the middle white line of the first bellflower petal in millimetres", async () => {
+    const pdf = read((await crestWorksheet("kikyo"))!.data);
+    expect(pdf).toContain("Rule the two edges of the white line \\(0, -7.403\\) - \\(0, -22.77\\) width 1.188 mm");
+  });
+
+  it("prints the Japanese character in an English title, even in a mixed booklet", async () => {
+    const sheet = read((await crestWorksheet("cho-no-ji-tsuru"))!.data);
+    const book = read((await crestBooklet({}, ["janome", "cho-no-ji-tsuru"])).data);
+    for (const pdf of [sheet, book]) {
+      expect(pdf).toContain("/J 4 0 R");
+      expect(pdf).toContain("/UniJIS-UTF16-H");
+      expect(pdf).toContain("/L 17 Tf (Crane in the character ) Tj /J 17 Tf <9577> Tj");
     }
   });
 

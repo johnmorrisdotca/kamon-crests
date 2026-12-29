@@ -44,7 +44,10 @@ const hex = (text: string): string => text.split("").map((letter) => letter.char
 const latin = (text: string): string => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’‘]/g, "'").replace(/[–—]/g, "-").replace(/[^ -~]/g, "?").replace(/[()\\]/g, "\\$&");
 
 export const text = (value: string, x: number, y: number, size: number, japanese = false): string => {
-  const run = japanese ? `/J ${size} Tf <${hex(value)}>` : `/L ${size} Tf (${latin(value)})`;
+  const run = japanese ? `/J ${size} Tf <${hex(value)}>` : value.split(/([\u3040-\u30ff\u3400-\u9fff]+)/).flatMap((part, index) => {
+    if (!part) return [];
+    return index % 2 ? `/J ${size} Tf <${hex(part)}>` : `/L ${size} Tf (${latin(part)})`;
+  }).join(" Tj ");
   const line = `BT ${pt(x)} ${pt(y)} Td ${run} Tj ET`;
   if (japanese || /^[ -~]*$/.test(value)) return line;
   return `/Span << /ActualText <feff${hex(value)}> >> BDC\n${line}\nEMC`;
@@ -67,7 +70,8 @@ const unicodeRanges = (): string => {
 };
 
 // The streams use ASCII throughout, including hex for Japanese, so string offsets are byte offsets.
-export function pdf(pages: string[], width: number, height: number, japanese: boolean): Uint8Array<ArrayBuffer> {
+export function pdf(pages: string[], width: number, height: number): Uint8Array<ArrayBuffer> {
+  const japanese = pages.some((page) => page.includes("/J "));
   const objects = [
     "<< /Type /Catalog /Pages 2 0 R /ViewerPreferences << /PrintScaling /None >> >>",
     "",

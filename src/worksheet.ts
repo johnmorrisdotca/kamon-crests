@@ -34,6 +34,13 @@ const words = {
     print: "Print at 100% (actual size). Check this line with a ruler.",
     widths: "Compass widths",
     measure: "Set the compass between the two ticks. Match the number to a centre dot.",
+    detail: "Enlarged construction",
+    detailHint: "See the larger view at the end.",
+    detailMeasure: "Use the widths below for this view. The steps give positions on the main drawing.",
+    close: "Enlarged centres",
+    closeHint: "See close centres at the end.",
+    closeMeasure: "Each cross marks a centre. The numbers and positions refer to the main drawing.",
+    gap: "width",
     steps: "Steps",
     coordinates: "Positions in mm from the middle cross. Positive values go right and down.",
     trace: "Trace the outline. Follow the numbered parts in order and leave the gaps white.",
@@ -47,6 +54,13 @@ const words = {
     print: "実際のサイズ（100%）で印刷し、定規でこの線の長さを確かめます。",
     widths: "コンパスの幅",
     measure: "両端の目盛りにコンパスを合わせ、同じ番号の点に針を置きます。",
+    detail: "作図の拡大図",
+    detailHint: "最後に拡大図があります。",
+    detailMeasure: "この図には下の目盛りを使います。手順の位置は元の図での位置です。",
+    close: "中心の拡大図",
+    closeHint: "近い中心は最後の拡大図で見ます。",
+    closeMeasure: "十字が中心です。番号と位置は元の図に合わせています。",
+    gap: "幅",
     steps: "手順",
     coordinates: "中央の十字からの距離です。右と下がプラスで、単位はミリです。",
     trace: "番号の順に輪郭をなぞり、すき間は白く残します。",
@@ -69,8 +83,38 @@ const rule = (x: number, y: number, length: number): string => {
   return `0.5 w ${left} ${pt(y)} m ${right} ${pt(y)} l ${left} ${bottom} m ${left} ${top} l ${right} ${bottom} m ${right} ${top} l S`;
 };
 
-const picture = (drawing: string, x: number, y: number, scale: number): string =>
-  `q ${pt(scale)} 0 0 -${pt(scale)} ${pt(x)} ${pt(y)} cm 1 j 1 J\n${drawing}\nQ`;
+const picture = (drawing: string, x: number, y: number, scale: number): string => {
+  const factor = Math.round((scale * 72 * 1e6) / 25.4) / 1e6;
+  return `q ${factor} 0 0 -${factor} ${pt(x)} ${pt(y)} cm 1 j 1 J\n${drawing}\nQ`;
+};
+
+const cross = (x: number, y: number, arm: number): string =>
+  `0 G 0.6 w ${x - arm} ${y} m ${x + arm} ${y} l ${x} ${y - arm} m ${x} ${y + arm} l S`;
+
+interface Dot {
+  x: number;
+  y: number;
+  label: string;
+}
+
+// A chain of overlapping squares belongs in one view, even if its ends are apart.
+const crowded = (dots: Dot[], scale: number): Dot[][] => {
+  const remaining = new Set(dots);
+  const groups: Dot[][] = [];
+  for (const dot of dots) {
+    if (!remaining.delete(dot)) continue;
+    const group = [dot];
+    for (const point of group) {
+      for (const next of remaining) {
+        if (Math.abs(point.x - next.x) * scale >= 0.8 || Math.abs(point.y - next.y) * scale >= 0.8) continue;
+        group.push(next);
+        remaining.delete(next);
+      }
+    }
+    if (group.length > 1) groups.push(group.sort((a, b) => a.y - b.y || a.x - b.x));
+  }
+  return groups;
+};
 
 const sheets = (record: CrestRecord, source: Construction, { width, height, lang }: ReturnType<typeof dimensions>): string[] => {
   const construction = fullBuilt(source);
@@ -97,7 +141,8 @@ const sheets = (record: CrestRecord, source: Construction, { width, height, lang
     bottom = Math.max(bottom, y);
   }
   // Leave room for the compass points outside the crest and keep even the longest opening on paper.
-  const scale = Math.min(0.55, 110 / (right - left), 110 / (bottom - top), 145 / Math.max(1, ...radii.values()));
+  const largest = Math.max(1, ...radii.values());
+  const scale = Math.min(0.55, 110 / (right - left), 110 / (bottom - top), 145 / largest);
   const pages: string[] = [];
   let page: string[] = [];
   let y = 0;
@@ -137,9 +182,11 @@ const sheets = (record: CrestRecord, source: Construction, { width, height, lang
   page.push(`q ${pt(13)} ${pt(y - 116)} ${pt(120)} ${pt(118)} re W n`, picture(drawing, x0, y0, scale));
   const x = pt(x0 + 100 * scale);
   const middle = pt(y0 - 100 * scale);
-  page.push(`0 G 0.6 w ${x - 5} ${middle} m ${x + 5} ${middle} l ${x} ${middle - 5} m ${x} ${middle + 5} l S`);
+  page.push(cross(x, middle, 5));
   const starts = steps.length ? [] : shapes.map((shape) => edgesOf(shape.d, 0)[0].a);
   const dots = [...centres.values()].map(({ x, y, widths }) => ({ x, y, label: [...widths].join("/") }));
+  const groups = crowded(dots, scale);
+  const enlarge = guides.length > 0 && scale < 0.2;
   starts.forEach(([x, y], index) => dots.push({ x, y, label: String(index + 1) }));
   const placed: { x: number; y: number; width: number }[] = [];
   for (const dot of dots) {
@@ -168,23 +215,33 @@ const sheets = (record: CrestRecord, source: Construction, { width, height, lang
     }
   }
   page.push("Q");
+  if (enlarge) write(labels.detailHint, side, y - 112, 8);
+  if (groups.length) write(labels.closeHint, side, y - 118, 8);
   y -= 123;
-  if (radii.size) {
+  const openings = (size: number, detail = false) => {
     heading(labels.widths, labels.measure);
     for (const [index, radius] of [...radii].sort(([a], [b]) => a - b)) {
       if (y < 32) {
         start();
         heading(labels.widths, labels.measure);
       }
-      const length = radius * scale;
-      page.push(text(String(index), 14, y - 1, 10), rule(28, y, length), text(`${number(length)} mm`, 177, y - 1, 9));
+      const length = radius * size;
+      page.push(text(String(index), 14, y - 1, 10), rule(detail ? 22 : 28, y, length),
+        text(`${number(length)} mm`, detail ? 185 : 177, y - 1, detail ? 8 : 9));
       y -= 8;
     }
     y -= 3;
-  }
+  };
+  if (radii.size) openings(scale);
   const position = ([x, down]: [number, number]) => `(${number((x - 100) * scale)}, ${number((down - 100) * scale)})`;
   const instructions = steps.map((step) => {
     const caption = stepCaption(step, construction, lang);
+    if (step.op === "white") {
+      const [d, width] = shapes[step.shape].white![step.line];
+      const edges = edgesOf(d, 0);
+      const ends = `${position(edges[0].a)} - ${position(edges[edges.length - 1].b)}`;
+      return `${caption} ${ends} ${labels.gap} ${number(width * scale)} mm`;
+    }
     if (step.op !== "guide") return caption;
     const guide = guides[step.guide];
     if (guide.at) return `${caption}  ${position(guide.at)}`;
@@ -217,6 +274,39 @@ const sheets = (record: CrestRecord, source: Construction, { width, height, lang
     }
     y -= 1;
   }
+  if (enlarge) {
+    start();
+    heading(labels.detail, labels.detailMeasure);
+    const size = Math.min(0.55, scale * 3, 160 / largest);
+    const centre = width / 2;
+    const detail = `0.45 G ${number(0.06 / size)} w\n${lines}`;
+    page.push(`q ${pt(14)} ${pt(y - 112)} ${pt(width - 28)} ${pt(112)} re W n`,
+      picture(detail, centre - 100 * size, y - 56 + 100 * size, size),
+      cross(pt(centre), pt(y - 56), 5), "Q");
+    y -= 120;
+    openings(size, true);
+  }
+  for (const [index, group] of groups.entries()) {
+    const xs = group.map((dot) => dot.x);
+    const ys = group.map((dot) => dot.y);
+    const span = Math.max(...ys) - Math.min(...ys);
+    const size = Math.min(12, 50 / (Math.max(...xs) - Math.min(...xs)), 45 / span);
+    const space = Math.max(22, span * size + 10, group.length * 7 + 6);
+    if (index === 0 || y - space < 30) {
+      start();
+      heading(labels.close, labels.closeMeasure);
+    }
+    const midX = (Math.min(...xs) + Math.max(...xs)) / 2;
+    const midY = (Math.min(...ys) + Math.max(...ys)) / 2;
+    for (const [row, dot] of group.entries()) {
+      const cx = pt(45 + (dot.x - midX) * size);
+      const cy = pt(y - space / 2 - (dot.y - midY) * size);
+      const labelY = y - space / 2 + ((group.length - 1) / 2 - row) * 7;
+      page.push(cross(cx, cy, 2), `0.6 G 0.35 w ${cx + 2} ${cy} m ${pt(77)} ${pt(labelY)} l S`,
+        text(`${dot.label}   ${position([dot.x, dot.y])}`, 80, labelY - 1, 9));
+    }
+    y -= space;
+  }
   pages.push(page.join("\n"));
   return pages;
 };
@@ -244,7 +334,7 @@ export async function crestWorksheet(id: string, options: WorksheetOptions = {})
   if (!record) return null;
   const construction = (await crestSteps(record.id))!;
   const { width, height, lang, paper } = size;
-  const data = pdf(sheets(record, construction, size), width, height, lang === "ja");
+  const data = pdf(sheets(record, construction, size), width, height);
   const filename = `${record.id}-r${record.revision}-v${VERSION}-${lang}-${paper}.pdf`;
   return { id: record.id, revision: record.revision, version: VERSION, filename, data };
 }
@@ -279,5 +369,5 @@ export async function crestBooklet(options: WorksheetOptions = {}, ids?: readonl
     pages.push(...sheets(record, construction, size));
   }
   const { width, height, lang, paper } = size;
-  return { filename: `kamon-worksheets-v${VERSION}-${lang}-${paper}.pdf`, data: pdf(pages, width, height, lang === "ja") };
+  return { filename: `kamon-worksheets-v${VERSION}-${lang}-${paper}.pdf`, data: pdf(pages, width, height) };
 }
