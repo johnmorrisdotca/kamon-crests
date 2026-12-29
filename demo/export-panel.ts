@@ -1,6 +1,6 @@
 import type { Say } from "../scripts/demo-words.js";
-import { byId } from "./dom.js";
 import { type CrestExportOptions, crestWorksheet, exportCrestPng, exportCrestSvg } from "../src/export.js";
+import { byId } from "./dom.js";
 
 export const saveFile = (name: string, blob: Blob) => {
   const href = URL.createObjectURL(blob);

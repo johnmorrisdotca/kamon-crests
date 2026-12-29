@@ -155,7 +155,7 @@ describe("printable crest worksheets", () => {
 
   it("starts a worksheet for every crest in catalogue order by default", async () => {
     const pdf = read((await crestBooklet()).data);
-    const firstPages = [...pdf.matchAll(/\(No\. (\d+)   \/   1\) Tj/g)].map((match) => Number(match[1]));
+    const firstPages = [...pdf.matchAll(/\(No\. (\d+) {3}\/ {3}1\) Tj/g)].map((match) => Number(match[1]));
     expect(firstPages).toEqual(MANIFEST.map((record) => record.no));
     expect(pdf).not.toMatch(/\b(?:NaN|Infinity|undefined)\b/);
   });

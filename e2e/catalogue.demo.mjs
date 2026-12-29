@@ -2,10 +2,8 @@
 import fs from "node:fs";
 
 import { expect, test } from "@playwright/test";
-
-import { closeButton, settleCard, settleDraw, showTab, startDrawing } from "./card-ready.mjs";
-
 import { MANIFEST } from "../dist/manifest.js";
+import { closeButton, settleCard, settleDraw, showTab, startDrawing } from "./card-ready.mjs";
 
 // The Options and Parts folds on the crest card are closed to begin with and stay as they were left: a test that uses a switch or a part chip leaves its fold open.
 const options = (page) => page.addInitScript(() => localStorage.setItem("kamon-options", "open"));

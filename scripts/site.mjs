@@ -1,22 +1,21 @@
 // Builds the static demo for GitHub Pages into ./site: the pages, written here (the front page from demo/index.html) from the family's shared header and footer,
 // with the family's stylesheet, Kamon Crests' own, the page's script and its words, and the built package beside it.
-import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import process from "node:process";
-import { build } from "esbuild";
-
-import { ALL } from "./crests/index.ts";
-import { WORDS } from "./demo-words.ts";
-import { bookData, secondBookCell } from "./book-data.mjs";
-import { coverage } from "./coverage-data.mjs";
-import { contributedBy } from "./contributors.mjs";
-import { latestReleases } from "./latest-data.mjs";
-import { SAMURAI, wantedLink } from "./samurai.mjs";
-import { playerMarkup, speedMarkup } from "./player-markup.mjs";
-import { partsScript, siteFooter as footer, siteHeader } from "./site-header.mjs";
-import { shortlistArchive } from "./shortlist-archive.mjs";
 import { FAMILY_SCRIPT, familyHead, familyUnreviewed, withFamilyTabs } from "@johnmorrisdotca/kazoku-ui/family-template";
 import { pageHeaderHtml } from "@johnmorrisdotca/kazoku-ui/page-frame";
+import { build } from "esbuild";
+import { bookData, secondBookCell } from "./book-data.mjs";
+import { contributedBy } from "./contributors.mjs";
+import { coverage } from "./coverage-data.mjs";
+import { ALL } from "./crests/index.ts";
+import { WORDS } from "./demo-words.ts";
+import { latestReleases } from "./latest-data.mjs";
+import { playerMarkup, speedMarkup } from "./player-markup.mjs";
+import { SAMURAI, wantedLink } from "./samurai.mjs";
+import { shortlistArchive } from "./shortlist-archive.mjs";
+import { siteFooter as footer, partsScript, siteHeader } from "./site-header.mjs";
 
 const id = "kamon-crests";
 const { MANIFEST, MOTIF_FAMILIES } = await import(new URL("../dist/manifest.js", import.meta.url).href);

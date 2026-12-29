@@ -2,13 +2,13 @@
 import { crestConstruction, crestSteps } from "./load.js";
 import { manifest } from "./manifest.js";
 import { edgesOf, pointAt, TAU } from "./path-geometry";
-import { firstRepeat, staticSvg, VIEW_BOX } from "./render";
 import type { Shape } from "./render";
+import { firstRepeat, staticSvg, VIEW_BOX } from "./render";
 import { escapeText } from "./svg";
 import { VERSION } from "./version";
 
-export { crestBooklet, crestWorksheet } from "./worksheet";
 export type { WorksheetOptions } from "./worksheet";
+export { crestBooklet, crestWorksheet } from "./worksheet";
 
 /**
  * Artwork and size choices shared by both export formats. Lengths for crop and padding are in the original 200-unit drawing.
