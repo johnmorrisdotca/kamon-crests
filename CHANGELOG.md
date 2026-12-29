@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.35.0] - 2026-12-29
+
 ### Changed
 
 - **The site's Browse page is no longer one long page.** It opens on the seven types of crest (plants, animals, nature and sky, objects, buildings, patterns, characters). A type opens its families, and a family opens its crests, with the families beside it one press away. Every place has its own address, and Back returns to it. A search or a filter still lists every crest that matches, 120 at a time, with how many are in each type. サイトの「一覧」は、すべての家紋を一度に並べるのをやめました。最初に七つの分類（植物・動物・自然と天文・器物・建造物・文様・文字）が並び、分類を選ぶとその系統が、系統を選ぶとその家紋が出ます。検索や絞り込みの結果は、120件ずつ表示します。
@@ -3060,7 +3062,9 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.33.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.35.0...HEAD
+[1.35.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.34.0...v1.35.0
+[1.34.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.33.0...v1.34.0
 [1.33.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.32.0...v1.33.0
 [1.32.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.31.1...v1.32.0
 [1.31.1]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.31.0...v1.31.1

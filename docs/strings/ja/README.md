@@ -1222,7 +1222,13 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `latest_fixed` | 修正 | Fixed |
 | demo `latest_releases` | 家紋の更新履歴 | Crest releases |
 | demo `latest_empty` | 家紋の更新はまだありません。 | No crest updates yet. |
-| demo `blurb_catalogue` | 家紋を、枠・図柄・数・配置といった構成部品から探せます。開くと、描かれていく様子が見られます。 | Find a crest by what it is made of: its frame, its motif, how many of it there are and how they are set out. Open one to watch it drawn. |
+| demo `blurb_catalogue` | 分類を選んでから、図柄の系統を選んでください。検索したり、構成部品で絞り込んだりすることもできます。家紋を開くと、描かれていく様子が見られます。 | Choose a type of crest, then a family. Or search, or filter by what a crest is made of. Open one to watch it drawn. |
+| demo `types` | 家紋の分類 | Types of crest |
+| demo `types_all` | すべての分類 | All types |
+| demo `type_holds` | {families}系統・{crests}件 | {families} families · {crests} crests |
+| demo `family_before` | 前の系統：{family} | Previous family: {family} |
+| demo `family_after` | 次の系統：{family} | Next family: {family} |
+| demo `show_more` | さらに{n}件を表示（残り{left}件） | Show {n} more ({left} left) |
 | demo `blurb_complexity` | すべての家紋を、簡単なものから複雑なものへ並べます。点数は、弧一つを3、円一つを2、直線一本を1、コンパスの幅を変えるごとに5として数えます。複雑さは、その点数を0から100の決まった目盛りに直したもので、入門から達人までの五つの級に分かれます。同じ点数の家紋は手順の少ない順です。どの数でも並べ替えられ、部品で絞り込めます。開くと、描かれていく様子が見られます。昔の紋帳からなぞった家紋は、コンパスと定規で描き直しているところです。それまでは数が実際より多く出てしまうので、色をうすくして最後に並べています。 | Every crest from the simplest to the most complex. A crest's score is three for each arc inked, two for each circle struck, one for each ruled line and five for each compass width after the first; the meter puts it on a fixed scale of 0 to 100, in five grades from Simple to Master. Crests of one score are ordered by their steps. Rank by any count, narrow by the parts, and open one to watch it drawn. The crests still traced from the crest book are being redrawn with compass and ruler: until then their counts say too much, so they are greyed and come last. |
 | demo `sort` | 並べ方 | Rank by |
 | demo `order` | 順番 | Order |
