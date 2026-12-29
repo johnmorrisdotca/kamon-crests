@@ -22,7 +22,7 @@ const TOP_LEFT: [V, V] = [[-4, 36], [-17, 58]];
 const SHELF: [V, V] = [[-14, 36.5], [-46, 35]];
 const SILL: [V, V] = [[-19, 9], [-48, 9]];
 const KEEL: [V, V] = [[9, -27], [3, -53]];
-const HEEL: [V, V] = [[46, -22], [56, -38]];
+const HEEL: [V, V] = [[46, -22], [56, -37.5]];
 /** Seams of the outer blade: where on the midrib each starts, and which way it runs. */
 const FOLD = { right: { at: 38, way: 38 }, left: { at: 183, way: 132 }, low: { at: 222, way: 190 } };
 const STEP: [V, V] = [[-8, -54], [-12, -92]];

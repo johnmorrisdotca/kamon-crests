@@ -32,6 +32,10 @@ type B = Parameters<(typeof mitsubaAoi)["build"]>[0];
 
 export const mitsubaAoi = defineCrest({
   id: "mitsuba-aoi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book's 三ッあふひ (frame 37, right page, first row, first column from the right) sets the three leaves with their tips outward, and that is the package's shiri-awase-mitsuba-aoi. This is the familiar form, with the tips at the centre. Its veins follow the leaves of that cell; its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の「三ッあふひ」（37コマ、右頁、一段目、右から一列目）は葉先が外を向いた形で、このパッケージの「尻合わせ三つ葉葵」です。この紋は、葉先を中心に集めた、よく知られた形です。葉脈はその図の葉にならい、寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   measured: "The leaf's veins only, from the 三ツあふひ of the 1892 crest book (frame 37, right page, row 1, first column from the right), checked against the single large leaf of its 一ツつるあふひ (frame 36, left page, row 2, third column from the right); counts and angles only. In each half of a leaf the book draws seven pointed cells that fan from the curl beside the notch to the edge, every line bowed, their tips about 2, 16, 36, 52, 68, 86 and 104 degrees round from the leaf's axis as seen from the curl; in the large leaf each tip is where a line from the curl meets a shorter line that branches off the next. Ours has seven veins that end 2, 16, 36, 52, 69, 88 and 109 degrees round, and six branches. The book draws black lines on white, ours white veins on black, so the book's short cells between the long ones are the pointed cells between a branch and its vein here. The book's three leaves have their notches at a centre circle and their tips outwards; neither it nor the 1891 book (NDL 780551) has a cell with the tips at the centre. The arrangement, the leaf's outline, its spindle and its curls are not from the book: they were measured from a picture of the ringed crest. Nothing is taken from Wikimedia Commons.",
   name: { en: "Three hollyhock leaves", ja: "三つ葉葵" },
   reading: "みつばあおい",

@@ -11,6 +11,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `daki-myoga-kuzushi` name | Stilisierte, sich umarmende Myoga | 抱き茗荷崩し (だきみょうがくずし) | Stylized embracing myoga |
 | `hanadaki-myoga` name | Zwei blühende Ingwersprosse | 花抱き茗荷 (はなだきみょうが) | Two flowering ginger shoots |
 | `korin-daki-myoga` name | Sich umarmende Myoga im Korin-Stil | 光琳抱き茗荷 (こうりんだきみょうが) | Korin embracing myoga |
+| `maru-ni-yatsu-wari-myoga` name | Achtteiliges Myoga im Kreis | 丸に八つ割り茗荷 (まるにやつわりみょうが) | Eight-part split myoga in a circle |
 | `myoga-bishi` name | Myoga-Raute | 茗荷菱 (みょうがびし) | Myoga lozenge |
 | `maru-ni-daki-myoga` name | Sich umarmende Myoga im Kreis | 丸に抱き茗荷 (まるにだきみょうが) | Embracing myoga in a circle |
 | `chigai-myoga` name | Gekreuzte Myoga | 違い茗荷 (ちがいみょうが) | Crossed myoga |

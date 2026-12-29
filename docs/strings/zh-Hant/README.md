@@ -4,7 +4,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 
 | Family | 日本語 | Crests |
 | --- | --- | --- |
-| [Aoi (hollyhock leaf)](aoi.md) | 葵 | 26 |
+| [Aoi (hollyhock leaf)](aoi.md) | 葵 | 27 |
 | [Hemp](asa.md) | 麻 | 9 |
 | [Millet](awa.md) | 粟 | 4 |
 | [Ginkgo](icho.md) | 銀杏 | 18 |
@@ -46,11 +46,11 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Holly osmanthus](hiiragi.md) | 柊 | 10 |
 | [Gourd](hyotan.md) | 瓢箪 | 8 |
 | [Wisteria](fuji.md) | 藤 | 21 |
-| [Peony](botan.md) | 牡丹 | 19 |
+| [Peony](botan.md) | 牡丹 | 20 |
 | [Mistletoe](hoya.md) | 寄生木 | 1 |
 | [Makuwa melon](makuwa.md) | 真桑 | 1 |
 | [Pine](matsu.md) | 松 | 32 |
-| [Myoga ginger](myoga.md) | 茗荷 | 14 |
+| [Myoga ginger](myoga.md) | 茗荷 | 15 |
 | [Quince blossom (mokko)](mokko.md) | 木瓜 | 28 |
 | [Kerria](yamabuki.md) | 山吹 | 5 |
 | [Orchid](ran.md) | 蘭 | 6 |

@@ -12,6 +12,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsu-tsuru-aoi` | 11841 | leaves of many small cells between their veins: many arcs |
 | `mitsu-tsuru-aoi-maru` | 10211 | leaves of many small cells between their veins: many arcs |
 | `mitsu-wari-tachi-aoi` | 14145 | leaves of many small cells between their veins: many arcs |
+| `shiri-awase-mitsuba-aoi` | 16979 | leaves of many small cells between their veins: many arcs |
 | `tsuru-tsuba-ni-aoi` | 10006 | leaves of many small cells between their veins: many arcs |
 | `hitotsu-tsuru-aoi` | 13399 | leaves of many small cells between their veins: many arcs |
 | `ura-hana-aoi` | 16878 | leaves of many small cells between their veins: many arcs |
@@ -216,7 +217,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `nanten-bishi` | 6554 | many fine details |
 | `nanten-bishi-hanare-fusa` | 6639 | many fine details |
 | `daki-basho` | 12053 | many fine details |
-| `hitotsu-ore-basho-no-maru` | 12430 | many fine details |
+| `hitotsu-ore-basho-no-maru` | 11935 | many fine details |
 | `mitsu-domoe-basho` | 21729 | many fine details |
 | `itsutsu-renge` | 12486 | many fine details |
 | `hosowa-ni-renge-ha` | 11794 | many fine details |
@@ -252,6 +253,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `sakari-no-botan` | 22492 | many fine details |
 | `sendai-botan` | 12782 | many fine details |
 | `ura-botan` | 7487 | many fine details |
+| `yae-neji-botan` | 11586 | many fine details |
 | `ha-botan` | 6786 | many fine details |
 | `mukai-botan` | 11643 | many fine details |
 | `hoya` | 7747 | many fine details |

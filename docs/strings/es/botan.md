@@ -22,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sakari-no-botan` name | Peonía en plena flor | 盛りの牡丹 (さかりのぼたん) | Peony in full bloom |
 | `sendai-botan` name | Peonía de Sendai | 仙台牡丹 (せんだいぼたん) | Sendai peony |
 | `ura-botan` name | Peonía vista por detrás | 裏牡丹 (うらぼたん) | Back-view peony |
+| `yae-neji-botan` name | Peonía retorcida doble | 八重捻じ牡丹 (やえねじぼたん) | Double twisted peony |
 | `ha-botan` name | Hojas de peonía en círculo | 葉牡丹 (はぼたん) | Peony leaves in a round |
 | `yo-botan` name | Peonía yō | ようぼたん (ようぼたん) | Yō peony |
 | `mukai-botan` name | Peonías enfrentadas | 向かい牡丹 (むかいぼたん) | Facing peonies |

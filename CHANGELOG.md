@@ -14,6 +14,10 @@ All notable changes to this project are written here. The format follows
 - **八重捻じ牡丹 (`yae-neji-botan`).** Five turning petals with a second layer behind them, from frame 10 of the 1891 crest book. 五枚の花びらが同じ向きに回り、後ろにもう一重ある牡丹です。1891年の紋帳の10コマの図から描きました。
 - **丸に八つ割り茗荷 (`maru-ni-yatsu-wari-myoga`).** Two myoga shoots with three tiers of scales fill a ring, from frame 41 of the 1891 crest book. 皮が三段に重なる二つの茗荷を、輪の中いっぱいに収めた紋です。1891年の紋帳の41コマの図から描きました。
 
+### Changed
+
+- **三つ葉葵 (`mitsuba-aoi`)** is now marked as a variant: its drawing is unchanged, but the book's cell shows the leaves with their tips outward and belongs to `shiri-awase-mitsuba-aoi`. 「紋帳にない紋」の印を付けました。絵は変わっていません。紋帳の図は葉先が外を向いた形なので、「尻合わせ三つ葉葵」の図としました。
+
 ### Fixed
 
 - **輪違い (`wachigai`) and 丸に輪違い (`maru-ni-wachigai`).** The right ring now passes over at the upper crossing and under at the lower one, as frame 15 of the 1892 crest book draws it; it was the other way round. 1892年の紋帳の15コマの図のとおり、右の輪が、上の交点では手前を、下の交点では奥を通るように直しました。これまでは逆でした。

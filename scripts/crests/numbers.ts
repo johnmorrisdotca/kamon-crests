@@ -1681,4 +1681,7 @@ export const NUMBERS: Record<string, number> = {
   "kawari-tsuru-gashiwa": 1678,
   "kawari-hana-kaji": 1679,
   "kawari-tachibana": 1680,
+  "shiri-awase-mitsuba-aoi": 1681,
+  "yae-neji-botan": 1682,
+  "maru-ni-yatsu-wari-myoga": 1683,
 };

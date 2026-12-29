@@ -1,14 +1,15 @@
 # The catalogue
 
-1679 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. `Origin` is `book` for a crest with a cell of its own in the 1892 or the 1891 crest book and `variant` for one with none (the record's `origin`); a variant's provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1682 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. `Origin` is `book` for a crest with a cell of its own in the 1892 or the 1891 crest book and `variant` for one with none (the record's `origin`); a variant's provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | Origin | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `mitsuba-aoi` | book | 三つ葉葵 | Three hollyhock leaves | aoi | base | none | hollyhock ×3 | 11356 |
+| 1 | `mitsuba-aoi` | variant | 三つ葉葵 | Three hollyhock leaves | aoi | base | none | hollyhock ×3 | 11356 |
 | 697 | `mitsu-tsuru-aoi` | book | 三つ蔓葵 | Three vining hollyhocks | aoi | form | none | hollyhock ×3 | 11841 |
 | 699 | `mitsu-tsuru-aoi-maru` | book | 三つ蔓葵丸 | Round of three vining hollyhocks | aoi | form | none | hollyhock ×3 | 10211 |
 | 542 | `mitsu-wari-aoi` | book | 三つ割り葵 | Three-part split hollyhock | aoi | form | none | hollyhock ×3 | 3114 |
 | 680 | `mitsu-wari-tachi-aoi` | book | 三つ割り立ち葵 | Three-part split standing hollyhock | aoi | form | none | hollyhock ×3 | 14145 |
+| 1681 | `shiri-awase-mitsuba-aoi` | book | 尻合わせ三つ葉葵 | Three hollyhock leaves, stems together | aoi | form | none | hollyhock ×3 | 16979 |
 | 1411 | `tsuru-tsuba-ni-aoi` | book | 蔓鍔に葵 | Hollyhock in a sword guard of vines | aoi | form | none | hollyhock ×3 | 10006 |
 | 1250 | `hitotsu-tsuru-aoi` | book | 一つ蔓葵 | One vining hollyhock | aoi | count | none | hollyhock ×1 | 13399 |
 | 1354 | `ura-hana-aoi` | book | 裏花葵 | Hollyhock flower from behind | aoi | count | none | hollyhock ×1 | 16878 |
@@ -196,7 +197,7 @@
 | 207 | `daki-gashiwa` | book | 抱き柏 | Embracing oak leaves | kashiwa | arrangement | none | oak ×2 | 3223 |
 | 961 | `maru-ni-daki-gashiwa` | variant | 丸に抱き柏 | Embracing oak leaves in a circle | kashiwa | frame | ring-medium | oak ×2 | 3389 |
 | 1626 | `kashiwa-bishi` | book | 柏菱 | Oak-leaf lozenge | kashiwa | arrangement | none | oak ×2 | 6090 |
-| 737 | `mitsuba-gashiwa` | book | 三つ葉柏 | Three notched oak leaves | kashiwa | arrangement | none | oak ×3 | 4421 |
+| 737 | `mitsuba-gashiwa` | book | 三つ葉柏 | Three notched oak leaves | kashiwa | arrangement | none | oak ×3 | 5878 |
 | 1037 | `sanmai-gashiwa` | book | 三枚柏 | Three oak leaves, one upright | kashiwa | arrangement | none | oak ×3 | 4158 |
 | 1627 | `sanmai-gashiwa-narabi` | book | 三枚柏（並び） | Three oak leaves (in a row) | kashiwa | arrangement | none | oak ×3 | 9195 |
 | 1628 | `maru-ni-ken-mitsu-gashiwa` | book | 丸に剣三つ柏 | Three oak leaves with swords in a circle | kashiwa | combination | ring-medium | oak ×3, sword ×3 | 14301 |
@@ -562,7 +563,7 @@
 | 1218 | `nanten-bishi` | book | 南天菱 | Nandina lozenge | nanten | arrangement | none | nanten ×2 | 6554 |
 | 1514 | `nanten-bishi-hanare-fusa` | book | 南天菱（離れ房） | Nandina lozenge (separate bunches) | nanten | arrangement | none | nanten ×2 | 6639 |
 | 1064 | `daki-basho` | book | 抱き芭蕉 | Embracing banana leaves | basho | base | none | basho-leaf ×2 | 12053 |
-| 1219 | `hitotsu-ore-basho-no-maru` | book | 一つ折れ芭蕉の丸 | One folded banana leaf roundel | basho | arrangement | none | basho-leaf ×1 | 12430 |
+| 1219 | `hitotsu-ore-basho-no-maru` | book | 一つ折れ芭蕉の丸 | One folded banana leaf roundel | basho | arrangement | none | basho-leaf ×1 | 11935 |
 | 1148 | `mitsu-domoe-basho` | book | 三つ巴芭蕉 | Three swirling plantain leaves | basho | arrangement | none | basho-leaf ×3 | 21729 |
 | 459 | `itsutsu-renge` | book | 五つ蓮華 | Five lotus pods | hasu | base | ring-thin | lotus ×5 | 12486 |
 | 1462 | `hosowa-ni-renge-ha` | book | 細輪に蓮華葉 | Lotus leaf in a thin ring | hasu | count | ring-thin | lotus ×1 | 11794 |
@@ -622,6 +623,7 @@
 | 1431 | `sakari-no-botan` | book | 盛りの牡丹 | Peony in full bloom | botan | form | none | peony ×1 | 22492 |
 | 1309 | `sendai-botan` | book | 仙台牡丹 | Sendai peony | botan | form | none | peony ×1 | 12782 |
 | 405 | `ura-botan` | book | 裏牡丹 | Back-view peony | botan | form | none | peony ×1 | 7487 |
+| 1682 | `yae-neji-botan` | book | 八重捻じ牡丹 | Double twisted peony | botan | form | none | peony ×1 | 11586 |
 | 1310 | `ha-botan` | book | 葉牡丹 | Peony leaves in a round | botan | count | none | peony ×3 | 6786 |
 | 1432 | `yo-botan` | book | ようぼたん | Yō peony | botan | count | none | peony ×5 | 5243 |
 | 1311 | `mukai-botan` | book | 向かい牡丹 | Facing peonies | botan | arrangement | none | peony ×2 | 11643 |
@@ -664,6 +666,7 @@
 | 1560 | `daki-myoga-kuzushi` | book | 抱き茗荷崩し | Stylized embracing myoga | myoga | form | none | ginger ×2 | 7344 |
 | 390 | `hanadaki-myoga` | book | 花抱き茗荷 | Two flowering ginger shoots | myoga | form | none | ginger ×2 | 4120 |
 | 1561 | `korin-daki-myoga` | book | 光琳抱き茗荷 | Korin embracing myoga | myoga | form | none | ginger ×2 | 9719 |
+| 1683 | `maru-ni-yatsu-wari-myoga` | book | 丸に八つ割り茗荷 | Eight-part split myoga in a circle | myoga | form | ring-medium | ginger ×2 | 3421 |
 | 1132 | `myoga-bishi` | book | 茗荷菱 | Myoga lozenge | myoga | form | none | ginger ×2 | 9471 |
 | 137 | `maru-ni-daki-myoga` | variant | 丸に抱き茗荷 | Embracing myoga in a circle | myoga | frame | ring-medium | ginger ×2 | 4970 |
 | 1126 | `chigai-myoga` | book | 違い茗荷 | Crossed myoga | myoga | arrangement | none | ginger ×2 | 8416 |
@@ -1655,9 +1658,9 @@
 | 555 | `komochi-wa` | book | 子持ち輪 | Ring with child | wa | arrangement | none | plain-ring ×2 | 396 |
 | 536 | `sanju-wa` | book | 三重輪 | Triple ring | wa | arrangement | none | plain-ring ×3 | 492 |
 | 530 | `kage-wa` | book | 陰輪 | Outline ring | wa | arrangement | none | plain-ring ×4 | 687 |
-| 115 | `wachigai` | variant | 輪違い | Linked rings | wachigai | base | none | linked-rings ×2 | 658 |
+| 115 | `wachigai` | variant | 輪違い | Linked rings | wachigai | base | none | linked-rings ×2 | 655 |
 | 270 | `wachigai-ju` | book | 輪違い十 | Linked-ring cross | wachigai | count | ring-thin | linked-rings ×4 | 1370 |
-| 116 | `maru-ni-wachigai` | book | 丸に輪違い | Linked rings in a circle | wachigai | frame | ring-medium | linked-rings ×2 | 786 |
+| 116 | `maru-ni-wachigai` | book | 丸に輪違い | Linked rings in a circle | wachigai | frame | ring-medium | linked-rings ×2 | 784 |
 | 1568 | `wachigai-kuzushi` | book | 輪違い崩し | Stylized linked rings | wachigai | arrangement | none | linked-rings ×1 | 2262 |
 | 1569 | `itowachigai-kanawa` | book | 糸輪違い金輪 | Three linked thin rings | wachigai | arrangement | none | linked-rings ×3 | 1084 |
 | 993 | `maru-ni-mitsu-wachigai` | variant | 丸に三つ輪違い | Three linked rings in a circle | wachigai | frame | ring-medium | linked-rings ×3 | 1307 |

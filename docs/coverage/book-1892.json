@@ -1007,7 +1007,7 @@
   {"frame": 36, "page": "L", "row": 4, "col": 2, "label": "三ッつるあふひ", "name": "三つ蔓葵", "reading": "みつつるあおい", "family": "葵", "labelConfidence": "sure", "ourId": "mitsu-tsuru-aoi"},
   {"frame": 36, "page": "L", "row": 4, "col": 3, "label": "二葉あふひ", "name": "二葉葵", "reading": "ふたばあおい", "family": "葵", "labelConfidence": "sure", "ourId": "hanatsuki-futaba-aoi"},
   {"frame": 36, "page": "L", "row": 4, "col": 4, "label": "三ッつるあふひ丸", "name": "三つ蔓葵丸", "reading": "みつつるあおいまる", "family": "葵", "labelConfidence": "sure", "ourId": "mitsu-tsuru-aoi-maru"},
-  {"frame": 37, "page": "R", "row": 1, "col": 1, "label": "三ッあふひ", "name": "三つ葵", "reading": "みつあおい", "family": "葵", "labelConfidence": "sure", "ourId": "mitsuba-aoi"},
+  {"frame": 37, "page": "R", "row": 1, "col": 1, "label": "三ッあふひ", "name": "三つ葵", "reading": "みつあおい", "family": "葵", "labelConfidence": "sure", "ourId": "shiri-awase-mitsuba-aoi"},
   {"frame": 37, "page": "R", "row": 1, "col": 2, "label": "中かげさくら", "name": "中陰桜", "reading": "ちゅうかげざくら", "family": "桜", "labelConfidence": "sure", "ourId": "chu-kage-sakura"},
   {"frame": 37, "page": "R", "row": 1, "col": 3, "label": "さくら", "name": "桜", "reading": "さくら", "family": "桜", "labelConfidence": "sure", "ourId": "sakura"},
   {"frame": 37, "page": "R", "row": 1, "col": 4, "label": "かさねさくら", "name": "重ね桜", "reading": "かさねざくら", "family": "桜", "labelConfidence": "sure", "ourId": "kasane-sakura"},
