@@ -1,7 +1,8 @@
 // The Book tab, with its own frame and filters. The demo owns the address and opens the shared crest card.
 import { byId as $, make } from "./dom.js";
 import { type DemoLanguage, type Say, WORDS } from "../scripts/demo-words.js";
-import type { BookCell, BookData } from "./site-data.js";
+import { PAGE_DATA } from "./page-data.js";
+import type { BookCell } from "./site-data.js";
 import { findBookCells } from "../src/search.js";
 
 export const BOOK_PARAMS = ["frame", "page", "family", "status", "q"];
@@ -15,7 +16,7 @@ type BookOptions = {
 };
 
 export function mountBook({ language, say, asked, onOpen, onChange }: BookOptions) {
-  const { cells, families, counts }: BookData = JSON.parse($("book-data").textContent!);
+  const { cells, families, counts } = PAGE_DATA.book;
   const familyNames = new Map(families.map(({ ja, en }) => [ja, en ?? WORDS.en[`book_family_${ja}`]]));
   for (const cell of cells) cell.familyEn = familyNames.get(cell.family ?? "");
   const undrawn = cells.filter(({ status }) => status === "missing");

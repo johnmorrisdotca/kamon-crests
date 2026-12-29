@@ -3,10 +3,9 @@ import { byId as $, make } from "./dom.js";
 import type { KamonCrestElement } from "../src/element.js";
 import type { Say } from "../scripts/demo-words.js";
 import { MANIFEST, manifest } from "../src/manifest.js";
+import { PAGE_DATA } from "./page-data.js";
+import type { Samurai, Wanted } from "./site-data.js";
 
-type Names = { en: string; ja: string };
-type Wanted = Names & { link: string };
-type Samurai = Names & { id: string; reading: string; years: string; house: Names; line: Names; source: string; crests: string[]; wanted: Wanted[] };
 type SamuraiOptions = {
   say: Say;
   ja: () => boolean;
@@ -15,7 +14,7 @@ type SamuraiOptions = {
 };
 
 export function mountSamurai({ say, ja, onOpen, preview }: SamuraiOptions) {
-  const people: Samurai[] = JSON.parse($("samurai-data").textContent!);
+  const people = PAGE_DATA.samurai;
 
   const crestTile = (id: string) => {
     const record = manifest(id)!;

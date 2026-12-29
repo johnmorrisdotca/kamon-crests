@@ -4,6 +4,7 @@ import type { DemoLanguage, Say } from "../scripts/demo-words.js";
 import { type CrestExportOptions, exportCrestSvg } from "../src/export.js";
 import { type CrestRecord, manifest } from "../src/manifest.js";
 import { mountColours } from "./colours.js";
+import { PAGE_DATA } from "./page-data.js";
 import { copyText, mountExportPanel, saveFile } from "./export-panel.js";
 import { zip } from "./zip.js";
 
@@ -28,7 +29,7 @@ export function mountShortlist({ asked, say, lang, show, onChange, bookLinks }: 
     const record = manifest(match[1]);
     if (record !== null && !pins.has(record.id)) pins.set(record.id, Number(match[2]));
   }
-  const archived: Record<string, Record<number, { version: string; local: boolean }>> = JSON.parse($("archived-revisions").textContent!);
+  const { archived } = PAGE_DATA;
   const drawings = new Map<string, Drawing | null>();
   const keyOf = (id: string, revision: number | undefined) => `${id}-r${revision}`;
   const pending = (id: string, revision: number | undefined) => revision !== undefined && archived[id]?.[revision]?.local === true && !drawings.has(keyOf(id, revision));

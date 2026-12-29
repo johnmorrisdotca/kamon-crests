@@ -8,7 +8,6 @@ import "@johnmorrisdotca/kazoku-ui/detail-view/define";
 import type { DetailChangeDetail, DetailCloseDetail, DetailStepDetail, DetailViewElement } from "@johnmorrisdotca/kazoku-ui/detail-view/element";
 import type { KamonCrestElement } from "../src/element.js";
 import type { SimilarityMode } from "../src/similar.js";
-import type { BookLinks } from "./site-data.js";
 import { crestConstruction, crestSteps } from "../src/load.js";
 import { type CrestName, type CrestRecord, type CrestStats, type MotifFamily, CHAPTERS, MANIFEST, MOTIF_FAMILIES, manifest, motifFamily, variantsOf } from "../src/manifest.js";
 import { type MotifTerm, type Term, ARRANGEMENTS, FRAMES, MOTIFS, TURNS, countName, term } from "../src/parts.js";
@@ -20,15 +19,14 @@ import { mountEmbed } from "./embed-section.js";
 import { mountExportPanel } from "./export-panel.js";
 import { keepOpen, mountFold, wasOpen } from "./fold.js";
 import { japanese as LATEST_JAPANESE, releases as LATEST_RELEASES } from "./latest-data.js";
+import { PAGE_DATA } from "./page-data.js";
 import { mountSamurai } from "./samurai.js";
 import { mountShortlist } from "./shortlist.js";
 import { type DemoLanguage, type Say, WORDS } from "../scripts/demo-words.js";
 
 // Who contributed each crest drawn outside the maintainer, written into the page by scripts/site.mjs.
 const CONTRIBUTED: Record<string, { name: string; github: string } | undefined> = JSON.parse(document.getElementById("contributors-data")?.textContent ?? "{}");
-const BOOK_LINKS: BookLinks = JSON.parse($("book-links").textContent!);
-// The frame of the 1891 book, for each crest drawn from it.
-const SECOND_BOOK: Record<string, number> = JSON.parse($("second-book").textContent!);
+const { bookLinks: BOOK_LINKS, secondBook: SECOND_BOOK } = PAGE_DATA;
 const language = familyLanguage({ id: "kamon-crests", words: WORDS, onChange: () => render() });
 const say: Say = (key, values) => {
   // A key is never shown: a word the language lacks is said in English, and one English lacks too is an error the demo's tests fail on.

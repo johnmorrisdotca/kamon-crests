@@ -30,7 +30,6 @@ const bookFamilies = [
 ];
 const book = bookData(bookIndex, MANIFEST, bookFamilies, bookStates, coverageList.entries);
 const secondBookFrames = Object.fromEntries(ALL.filter(({ source }) => secondBookCell(source) !== null).map(({ id: crest, source }) => [crest, source.frame]));
-const inlineJson = (value) => JSON.stringify(value).replace(/</g, "\\u003c");
 
 const latest = latestReleases(readFileSync(new URL("../CHANGELOG.md", import.meta.url), "utf8"), MANIFEST.map((record) => record.id));
 const latestIds = new Set(latest.flatMap(({ entries }) => entries.map(({ id }) => id)));
@@ -225,7 +224,7 @@ const samuraiData = SAMURAI.map((one) => ({
 const similarModes = ["all", "shape", "motif", "frame", "arrangement"].map((mode) => `<button type="button" data-mode="${mode}" aria-pressed="${mode === "all"}" data-say="similar_${mode}"></button>`).join("");
 
 // The front page is demo/index.html; each <!--family:…-->, <!--site:…--> in it is filled here.
-const page = (archived) => {
+const page = () => {
   const values = {
     "family:head": familyHead({
       id,
@@ -251,11 +250,6 @@ const page = (archived) => {
     "site:export": exportPanel("", "100"),
     "site:contributors": JSON.stringify(contributedBy()).replace(/</g, "\\u003c"),
     "site:scripts": `<script>${FAMILY_SCRIPT}</script>\n    ${partsScript("")}`,
-    "site:book-links": inlineJson(book.links),
-    "site:second-book": inlineJson(secondBookFrames),
-    "site:archived": inlineJson(archived),
-    "site:book-data": inlineJson({ cells: book.cells, families: book.families, counts: book.counts }),
-    "site:samurai-data": inlineJson(samuraiData),
   };
 
   const html = readFileSync("demo/index.html", "utf8").replace(/<!--(family:head|site:[a-z-]+)-->/g, (_mark, key) => {
@@ -487,6 +481,13 @@ await build({
   define: {
     __LATEST_RELEASES__: JSON.stringify(latest),
     __LATEST_JAPANESE__: JSON.stringify(latestJapanese),
+    __PAGE_DATA__: JSON.stringify({
+      bookLinks: book.links,
+      secondBook: secondBookFrames,
+      archived: shortlistArchive(revisionHistory, "site/archive"),
+      book: { cells: book.cells, families: book.families, counts: book.counts },
+      samurai: samuraiData,
+    }),
   },
 });
 // The shared detail view and embed panel, from the installed kazoku-ui (KAZOKU_UI_DIST names another build): only the files it imports are copied.
@@ -507,7 +508,7 @@ cpSync("dist", "site/dist", { recursive: true, filter: (source) => !/\.d\.ts$/.t
 // The Build page puts its fills after the white lines that cross them with the builder's own code, which is not in the package.
 await build({ entryPoints: ["src/white-order.ts"], outfile: "site/white-order.js", bundle: true, format: "esm", target: "es2022", charset: "utf8", logLevel: "error" });
 await build({ entryPoints: ["scripts/construct/playground.ts"], outfile: "site/playground.js", bundle: true, format: "esm", target: "es2022", charset: "utf8", logLevel: "error" });
-writeFileSync("site/index.html", page(shortlistArchive(revisionHistory, "site/archive")));
+writeFileSync("site/index.html", page());
 writeFileSync("site/search.html", searchPage);
 // The Coverage page, from docs/coverage/kamon.json and the built package: demo only, nothing of it is in the package.
 mkdirSync("site/coverage", { recursive: true });

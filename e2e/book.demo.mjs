@@ -6,7 +6,7 @@ import { WORDS } from "../scripts/demo-words.ts";
 
 const book = async (page) => {
   await page.goto("/?tab=book&lang=en");
-  return JSON.parse(await page.locator("#book-data").textContent()).cells;
+  return page.evaluate(async () => (await import("/page-data.js")).PAGE_DATA.book.cells);
 };
 const id = ({ frame, page, row, col }) => `cell-${frame}-${page}-${row}-${col}`;
 const grid = (page) => page.getByTestId("book-grid");
