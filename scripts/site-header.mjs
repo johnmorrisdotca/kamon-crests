@@ -33,7 +33,9 @@ const hrefOf = (one, base) => one.href ?? (one.at === "" ? (base === "" ? "./" :
 export function siteHeader({ id, page, base }) {
   if (!PAGES.some((one) => one.page === page)) throw new Error(`site-header: no page called ${page}`);
   const links = PAGES.map((one) => ({ href: hrefOf(one, base), say: one.say, also: [one.page], ...(one.group === undefined ? {} : { group: one.group }) }));
-  return familyHeader({ id, links, current: page });
+  const header = familyHeader({ id, links, current: page });
+  // The Book tab of the front page lies on the cloth, so its Menu offers the colours.
+  return page === "demo" ? header.replace('fam-menu-cloth"', 'fam-menu-cloth" data-table') : header;
 }
 
 /** The script that defines the header's Menu, language picker and theme switch, from a page whose root is `base` away. */
