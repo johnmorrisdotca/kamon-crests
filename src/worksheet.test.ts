@@ -112,6 +112,15 @@ describe("printable crest worksheets", () => {
     }
   });
 
+  it("keeps both numbers of a coordinate on one line in Japanese", async () => {
+    const pdf = read((await crestWorksheet("katabami", { lang: "ja" }))!.data);
+    const rows = [...pdf.matchAll(/\/J 9 Tf <([0-9a-f]+)>/g)]
+      .map((match) => match[1].replace(/.{4}/g, (code) => String.fromCharCode(parseInt(code, 16))));
+    const points = rows.filter((row) => /[()]/.test(row));
+    expect(points.length).toBeGreaterThan(0);
+    for (const row of points) expect(row.replace(/\(-?[\d.]+, -?[\d.]+\)/g, "")).not.toMatch(/[()]/);
+  });
+
   it("gives a tracing order for an outline without compass guides", async () => {
     const id = "fuji-no-maru";
     const pdf = read((await crestWorksheet(id))!.data);

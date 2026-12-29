@@ -255,7 +255,7 @@ const sheets = (record: CrestRecord, source: Construction, { width, height, lang
   for (const [index, instruction] of instructions.entries()) {
     const rows: string[] = [];
     let line = "";
-    for (const word of ja ? instruction : instruction.split(/(?<= )/)) {
+    for (const word of ja ? instruction.match(/\([^()]*\)|[\w.-]+|./g)! : instruction.split(/(?<= )/)) {
       if (line && line.length + word.length > (ja ? 44 : 78)) {
         rows.push(line.trimEnd());
         line = "";
