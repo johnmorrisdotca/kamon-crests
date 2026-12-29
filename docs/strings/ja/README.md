@@ -1089,15 +1089,68 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `bld_blurb` | このパッケージが描いた図柄を組み合わせて、家紋をつくります。枠、図柄、数、配置、向きを選ぶと、ほかの家紋と同じように、作図の様子がひとりでに描かれます。 | Compose a crest from the package's own drawings: a frame, a motif, how many of it, and how they are set out. It draws itself the way every crest here does. |
 | demo `bld_picture` | つくった家紋 | The crest you built |
 | demo `bld_turn` | 向き | Turn |
+| demo `bld_form` | 形 | Form |
+| demo `bld_solid` | 日向 | Solid |
+| demo `bld_kage` | 陰 | Outline |
+| demo `bld_chukage` | 中陰 | Thick outline |
+| demo `bld_peek` | 覗き | Peeping |
+| demo `bld_about_solid` | 図柄をそのまま描きます。 | Use the motif as drawn. |
+| demo `bld_about_kage` | 図柄の輪郭を細い線で描きます。 | Draw the edges with a fine line. |
+| demo `bld_about_chukage` | 図柄の輪郭を太い線で描きます。 | Draw the edges with a heavier line. |
+| demo `bld_about_peek` | 図柄の上半分を見せます。 | Show the upper half of the design. |
+| demo `bld_angle` | 右回りの角度 | Clockwise turn |
+| demo `bld_cut_error` | この切り方では描けませんでした。角度や並べ方を変えてみてください。 | This cut could not be drawn. Try another angle or arrangement. |
+| demo `bld_use_drawing` | この図で描く | Use this drawing |
+| demo `bld_use_own` | 自分の図に戻す | Use my drawing |
+| demo `bld_embed` | この家紋づくりを自分のページに置くには、次の二行をHTMLに貼り付けます。 | To add this builder to your page, paste these two lines into the HTML. |
+| demo `bld_lozenge` | 菱 | Lozenge |
+| demo `bld_lozenge_about` | 四辺が同じ長さで、上に角がくる枠です。 | Four equal sides with a point at the top. |
+| demo `bld_triangle` | 三つ盛り | Three stacked |
+| demo `bld_head-in` | 頭合わせ | Heads in |
+| demo `bld_tail-in` | 尻合わせ | Tails in |
+| demo `bld_opposed` | 対い | Opposed |
+| demo `bld_apart` | 離れ | Apart |
+| demo `bld_chasing` | 追い | Chasing |
+| demo `bld_split` | 割り | Split |
+| demo `bld_how_triangle` | 上に一つ、下に二つ置き、それぞれその場で回します。 | Place one motif above two. Turn each in place. |
+| demo `bld_how_head-in` | 頭を中央に向けて寄せます。 | Turn the heads towards the centre. |
+| demo `bld_how_tail-in` | 尾を中央に向けて寄せます。 | Turn the tails towards the centre. |
+| demo `bld_how_crossed` | 二つを直角に交差させ、手前の図柄のまわりに白いすき間を残します。 | Cross two copies at right angles, with a gap behind the front one. |
+| demo `bld_how_opposed` | 二つの図柄を向かい合わせに置きます。 | Turn the two copies towards each other. |
+| demo `bld_how_apart` | 上向きの図柄を少し離して並べます。 | Leave space between the upright copies. |
+| demo `bld_how_chasing` | 円に沿って、一つずつ次の図柄に向けて置きます。 | Turn each copy towards the next around the circle. |
+| demo `bld_how_split` | 図柄を中央で縦に割り、左右に少し離します。 | Divide the motif down the middle and move the halves apart. |
+| demo `bld_how_stacked` | 下の図柄を上の図柄に少し重ねます。 | Set the lower copy partly over the upper one. |
+| demo `bn_triangle` | 三つ盛り{name} | Three {name} stacked |
+| demo `bn_head-in` | {n}つ頭合わせ{name} | {name}, {n} gathered head first |
+| demo `bn_tail-in` | {n}つ尻合わせ{name} | {name}, {n} gathered tail first |
+| demo `bn_crossed` | 違い{name} | {name}, a crossed pair |
+| demo `bn_opposed` | 対い{name} | {name}, an opposed pair |
+| demo `bn_apart` | {n}つ離れ{name} | {name}, {n} set apart |
+| demo `bn_chasing` | {n}つ追い{name} | {name}, {n} chasing each other |
+| demo `bn_split` | 割り{name} | Split {name} |
+| demo `bn_stacked` | 重ね{name} | {name}, a stacked pair |
+| demo `bn_angle` | {name}（{angle}度回転） | {name} turned {angle}° |
+| demo `bn_kage` | 陰{name} | {name} in outline |
+| demo `bn_chukage` | 中陰{name} | {name} in thick outline |
+| demo `bn_peek` | 覗き{name} | Peeping {name} |
+| demo `bn_frame_ring` | 丸に{name} | {name} in a ring |
+| demo `bn_frame_ring-thread` | 糸輪に{name} | {name} in a thread ring |
+| demo `bn_frame_ring-thick` | 太輪に{name} | {name} in a thick ring |
+| demo `bn_frame_lozenge` | 菱に{name} | {name} in a lozenge |
+| demo `bn_frame_hexagon` | 亀甲に{name} | {name} in a hexagon |
+| demo `bn_frame_iori` | 庵に{name} | {name} in a hut frame |
+| demo `bn_frame_mokko` | 木瓜に{name} | {name} in a lobed frame |
 | demo `bld_turn_plain` | そのまま | As drawn |
 | demo `bld_turn_mirror` | 左右反転 | Mirrored |
-| demo `bld_turn_same` | この図柄は左右反転しても同じ形なので、向きは選べません。 | This motif looks the same mirrored, so there is no turn to choose. |
+| demo `bld_turn_same` | この図柄は左右反転しても同じ形です。 | This motif looks the same mirrored. |
 | demo `bld_from` | 元にした家紋：{name} | Drawn from: {name} |
 | demo `bld_draw` | もう一度描く | Draw again |
 | demo `bld_finished` | 完成を見る | Show finished |
 | demo `bld_animate` | アニメーション | Animate |
 | demo `bld_match_exact` | 家紋一覧にある家紋です：{name} | This is a crest in the catalogue: {name} |
 | demo `bld_match_parts` | 家紋一覧に、同じ構成の家紋があります：{name}（作図は別です） | The catalogue has a crest with these parts: {name}, drawn its own way. |
+| demo `bld_match_gathered` | 家紋一覧の{name}で、この図柄の寄せ方を見られます。 | See how the catalogue gathers these motifs in {name}. |
 | demo `bld_match_open` | 家紋一覧で開く | Open its card |
 | demo `bld_houses` | 用いた家：{houses} | Borne by {houses} |
 | demo `bld_no_houses` | 記録された家はありません。 | No house is recorded for it. |
@@ -1356,6 +1409,9 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `copy_failed` | クリップボードにコピーできませんでした。 | Could not copy to the clipboard. |
 | demo `download_svg` | SVGを保存 | Download SVG |
 | demo `download_png` | PNGを保存 | Download PNG |
+| demo `download_pdf` | 描き方のPDFを保存 | Download PDF worksheet |
+| demo `worksheet_paper` | 印刷する用紙のサイズ | Worksheet paper size |
+| demo `worksheet_letter` | USレター | US Letter |
 | demo `png_size` | PNGの大きさ | PNG size |
 | demo `view_size` | 図の大きさ | Drawing size |
 | demo `redrawing_note` | コンパスと定規の作図に描き直しています | Being redrawn as a compass construction |
