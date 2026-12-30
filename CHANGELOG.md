@@ -6,6 +6,12 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.37.0] - 2026-12-29
+
+### Added
+
+- **The types and families on the site's Browse page draw themselves too.** Point at a type and its crests are drawn together, in about four seconds. Point at a family and its crest is drawn, as a crest's own card already does. The keyboard does the same, and nothing moves for a reader who asks for less motion. サイトの「一覧」で、分類と系統のカードでも、紋が描かれていく様子を見られるようになりました。分類のカードにポインターを重ねると、並んだ紋が約4秒でいっせいに描かれます。系統のカードに重ねると、家紋のカードと同じように、その系統の紋が描かれます。キーボードでカードを選んだときも同じです。動きを減らす設定にしている場合は、動きません。
+
 ## [1.36.0] - 2026-12-29
 
 ### Changed
