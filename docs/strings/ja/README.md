@@ -1044,7 +1044,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `book_title` | 1892年の紋帳 | 1892 crest book |
 | demo `filters` | 絞り込み | Filters |
 | demo `active_filters` | 選択中の絞り込み | Active filters |
-| demo `remove_filter` | 「{filter}」を解除 | Remove filter {filter} |
+| demo `remove_filter` | 「{filter}」を外す | Remove filter {filter} |
 | demo `book_frames` | コマ | Frames |
 | demo `book_frame_n` | {frame}コマ目 | Frame {frame} |
 | demo `book_pages` | このコマの左右のページ | Pages in this frame |
@@ -1230,7 +1230,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `family_after` | 次の系統：{family} | Next family: {family} |
 | demo `show_more` | さらに{n}件を表示（残り{left}件） | Show {n} more ({left} left) |
 | demo `blurb_complexity` | すべての家紋を、簡単なものから複雑なものへ並べます。点数は、弧一つを3、円一つを2、直線一本を1、コンパスの幅を変えるごとに5として数えます。複雑さは、その点数を0から100の決まった目盛りに直したもので、入門から達人までの五つの級に分かれます。同じ点数の家紋は手順の少ない順です。どの数でも並べ替えられ、部品で絞り込めます。開くと、描かれていく様子が見られます。昔の紋帳からなぞった家紋は、コンパスと定規で描き直しているところです。それまでは数が実際より多く出てしまうので、色をうすくして最後に並べています。 | Every crest from the simplest to the most complex. A crest's score is three for each arc inked, two for each circle struck, one for each ruled line and five for each compass width after the first; the meter puts it on a fixed scale of 0 to 100, in five grades from Simple to Master. Crests of one score are ordered by their steps. Rank by any count, narrow by the parts, and open one to watch it drawn. The crests still traced from the crest book are being redrawn with compass and ruler: until then their counts say too much, so they are greyed and come last. |
-| demo `sort` | 並べ方 | Rank by |
+| demo `sort` | 並べ替え | Sort |
 | demo `order` | 順番 | Order |
 | demo `order_asc` | 簡単な順 | Simplest first |
 | demo `order_desc` | 複雑な順 | Most complex first |
@@ -1266,7 +1266,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `frame_hexagon` | 亀甲 | Hexagon |
 | demo `frame_mokko` | 木瓜 | Lobed |
 | demo `kind` | 種類 | Kind |
-| demo `kind_all` | すべて | All |
+| demo `kind_all` | 指定なし | Any |
 | demo `kind_plant` | 植物 | Plants |
 | demo `kind_animal` | 動物 | Animals |
 | demo `kind_object` | 器物 | Things |
@@ -1275,19 +1275,21 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `motif` | 図柄 | Motif |
 | demo `count` | 数 | How many |
 | demo `count_any` | 指定なし | Any |
+| demo `count_from` | 最小 | From |
+| demo `count_to` | 最大 | To |
 | demo `arrangement` | 配置 | Arranged |
 | demo `used` | 現在の使用 | Used today |
 | demo `used_any` | 指定なし | Any |
 | demo `used_yes` | 使用者あり | Has a user |
 | demo `origin` | 出どころ | Source |
-| demo `origin_all` | すべて | All |
+| demo `origin_all` | 指定なし | Any |
 | demo `origin_book` | 紋帳にある紋 | From the book |
 | demo `origin_variant` | 紋帳にない紋 | Variants |
 | demo `origin_variant_mark` | 紋帳にない紋 | Variant |
 | demo `origin_variant_about` | 紋帳のこの紋そのものの図から描いたものではありません。部品がどこから来たかは出典の説明に書いています。 | Not drawn from a cell of its own in a crest book. Its provenance says where its parts come from. |
-| demo `clear` | 解除 | Clear |
+| demo `clear` | クリア | Clear |
 | demo `shown` | {total}件中{n}件 | {n} of {total} crests |
-| demo `none_found` | これらの部品をすべて持つ家紋はありません。選択を一つ外すと広がります。 | No crest has all of those parts. Clear a choice to widen the search. |
+| demo `none_found` | 条件に合う家紋はありません。 | No crests match. |
 | demo `close` | 閉じる | Close |
 | demo `drawing` | 作図中 | Drawing |
 | demo `speed` | 速さ | Speed |
