@@ -14,7 +14,7 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
-- **Search and filters are one bar on the catalogue.** The search box, Filters, how many crests match and Clear are on one line, and each chosen filter is a small button with an x under it. Every choice shows how many crests it would leave, the first letter of a name is a row of kana buttons, and how many of a motif a crest has can be given as a range. カタログの検索と絞り込みを、一つにまとめました。検索欄、「絞り込み」、一致する家紋の数、「クリア」が一行に並び、選んだ条件はその下に小さなボタンで出ます。×を押すと、その条件だけを外せます。どの選択肢にも、選ぶと残る家紋の数が付きます。名前の最初の文字は仮名のボタンで選べ、モチーフの数は「いくつからいくつまで」と範囲でも選べます。
+- **Search and filters are one bar on the catalogue.** The search box, Filters, how many crests match and Clear are on one line, and each chosen filter is a small button with an x under it. Every choice shows how many crests it would leave, the first letter of a name is a row of kana buttons, and how many of a motif a crest has can be given as a range. 家紋一覧の検索と絞り込みを、一つにまとめました。検索欄、「絞り込み」、一致する家紋の数、「クリア」が一行に並び、選んだ条件はその下に小さなボタンで出ます。×を押すと、その条件だけを外せます。どの選択肢にも、それを選ぶと何件残るかが表示されます。読みの最初の仮名は、並んだ仮名のボタンから選べます。図柄の数は、「いくつからいくつまで」という範囲でも指定できます。
 
 ## [1.36.0] - 2026-12-29
 
