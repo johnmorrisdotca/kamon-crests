@@ -97,18 +97,40 @@ test("ranks descriptions, filters by first kana, and links to an undrawn book ce
   await expect(tiles.first()).toHaveAttribute("data-id", "maru-ni-mitsuba-aoi");
   await search.fill("キキョー紋");
   await expect(tiles.first()).toHaveAttribute("data-id", "kikyo");
-  await page.getByLabel(WORDS.en.search_kana, { exact: true }).selectOption("き");
+  const toggle = page.getByTestId("filters-toggle");
+  await toggle.click();
+  const kana = page.getByRole("group", { name: WORDS.en.search_kana, exact: true });
+  const first = page.locator('#kana button[data-value="き"]');
+  await expect(kana.locator("button:disabled").first()).toContainText("0");
+  await first.press("Space");
+  await expect(first).toBeFocused();
+  await expect(toggle).toHaveText("Filters (2)");
   await expect(tiles.first()).toHaveAttribute("data-id", "kikyo");
   expect(new URL(page.url()).searchParams.get("kana")).toBe("き");
   await page.reload();
-  await expect(page.locator("#kana")).toHaveValue("き");
-  await page.getByLabel(WORDS.en.search_kana, { exact: true }).selectOption("");
+  await expect(first).toHaveAttribute("aria-pressed", "true");
+  await kana.getByRole("button", { name: /^Any/ }).click();
+  await expect(toggle).toHaveText("Filters (1)");
   await search.fill("mitsuwari kageawase chōji");
   const undrawn = page.getByRole("region", { name: WORDS.en.search_book_title });
   await expect(undrawn.getByRole("link", { name: "三つ割り陰合わせ丁子", exact: true })).toBeVisible();
   await undrawn.getByRole("link", { name: "三つ割り陰合わせ丁子", exact: true }).click();
   await expect(page.locator("[data-family-tabs]").getByRole("tab", { name: WORDS.en.pageBook })).toHaveAttribute("aria-selected", "true");
   await expect(page.locator("#cell-12-R-3-4")).toBeFocused();
+});
+
+test("wraps the filter rows on a phone and keeps the two count fields together", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/?lang=en&kind=plant&frame=ring");
+  await page.getByTestId("filters-toggle").click();
+  const bar = page.locator("#filter-bar");
+  await expect(bar.locator(".from-to")).toBeVisible();
+  const rows = page.locator("#filter-bar, .search-row, .filter-row, #active-filters, .place .choices");
+  expect(await rows.evaluateAll((nodes) => nodes.every((node) => node.scrollWidth <= node.clientWidth))).toBe(true);
+  expect(await bar.locator("button:visible").evaluateAll((nodes) => nodes.every((node) => node.getBoundingClientRect().height >= 44))).toBe(true);
+  const tops = await bar.locator(".from-to input").evaluateAll((nodes) => nodes.map((node) => node.getBoundingClientRect().top));
+  expect(tops).toHaveLength(2);
+  expect(tops[0]).toBe(tops[1]);
 });
 
 test("folds filters by default, remembers the fold, and lets a closed chip be removed", async ({ page }) => {
@@ -127,6 +149,7 @@ test("folds filters by default, remembers the fold, and lets a closed chip be re
   await toggle.click();
   await chips.getByRole("button", { name: "Remove filter Ring" }).click();
   await expect(toggle).toBeFocused();
+  await expect(toggle).toHaveText("Filters");
   await expect(chips).toBeHidden();
   expect(new URL(page.url()).searchParams.has("frame")).toBe(false);
   await page.reload();

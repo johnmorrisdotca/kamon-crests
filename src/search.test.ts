@@ -101,6 +101,10 @@ describe("findCrests", () => {
   it("matches the motif, its count, arrangement and turn on the same motif of a crest", () => {
     expect(ids({ motif: "crescent", count: 3 })).not.toContain("futsuka-zuki-mitsu-boshi");
     expect(ids({ motif: "star", count: 3 })).toContain("futsuka-zuki-mitsu-boshi");
+    expect(ids({ motif: "crescent", count: { min: 2 } })).not.toContain("futsuka-zuki-mitsu-boshi");
+    expect(ids({ motif: "star", count: { min: 2, max: 3 } })).toContain("futsuka-zuki-mitsu-boshi");
+    expect(ids({ count: { min: 3, max: 3 } })).toEqual(ids({ count: 3 }));
+    expect(facets(MANIFEST, { motif: "crescent", count: { max: 1 } }).counts).toEqual(facets(MANIFEST, { motif: "crescent", count: 1 }).counts);
     expect(ids({ motif: "crescent", count: 1, arrangement: "single" })).toContain("futsuka-zuki-mitsu-boshi");
     expect(ids({ motif: "crescent", arrangement: "triangle" })).not.toContain("futsuka-zuki-mitsu-boshi");
     for (const record of findCrests({ motif: "tomoe", count: 3, turn: "left" })) expect(record.motifs.some((use) => use.motif === "tomoe" && use.count === 3 && use.turn === "left")).toBe(true);

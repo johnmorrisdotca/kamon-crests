@@ -62,6 +62,7 @@ const TYPES: string[] = CHAPTERS.map(({ id }) => id);
 const PAGE = 120;
 const FILTER_PARAMS = ["by", "order", "q", "frame", "kind", "motif", "count", "arr", "used", "origin", "grouped", "kana", "motifFamily", "turn"];
 const KANA = [...new Set(MANIFEST.map(({ name }) => name.reading[0]).filter((kana) => /^[ぁ-ゖ]$/u.test(kana)))].sort((a, b) => a.localeCompare(b, "ja"));
+const MOTIF_COUNTS = [...new Set(MANIFEST.flatMap((record) => record.motifs.map((use) => use.count)))].sort((a, b) => a - b);
 const LATEST_IDS = new Set(LATEST_RELEASES.flatMap(({ entries }) => entries.map(({ id }) => id)));
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 
@@ -86,7 +87,7 @@ const choicesOf = (from: URLSearchParams) => ({
   frame: pick(from.get("frame"), [...FRAME_CHOICES, ...FRAMES.map(({ id }) => id)], FILTER_DEFAULTS.frame),
   kind: pick(from.get("kind"), ["all", ...KINDS] as const, FILTER_DEFAULTS.kind),
   motif: from.get("motif") ?? FILTER_DEFAULTS.motif,
-  count: from.get("count") ?? FILTER_DEFAULTS.count,
+  count: from.get("count")?.match(/^(?:\d+(?:\.\.\d*)?|\.\.\d+)$/)?.[0] ?? FILTER_DEFAULTS.count,
   arrangement: from.get("arr") ?? FILTER_DEFAULTS.arrangement,
   used: from.get("used") === "1",
   origin: pick(from.get("origin"), ORIGIN_CHOICES, FILTER_DEFAULTS.origin),
@@ -193,17 +194,23 @@ const pageLink = (path: string, className: string, onClick: () => void, ...child
   return node;
 };
 
+const motifCount = () => {
+  const [from, to] = state.count.split("..");
+  if (to === undefined) return Number(from);
+  return { ...(from === "" ? {} : { min: Number(from) }), ...(to === "" ? {} : { max: Number(to) }) };
+};
+
 // The query a set of choices makes, leaving out one facet so that its own chips can show how many each would find.
 const queryOf = (skip: string | null): CrestQuery => ({
   ...(state.query.trim() === "" ? {} : { text: state.query }),
   ...(skip !== "frame" && state.frame !== "all" ? (state.frame === "ring" ? { ring: true } : { frame: state.frame }) : {}),
   ...(skip !== "kind" && state.kind !== "all" ? { motifKind: state.kind } : {}),
   ...(skip !== "motif" && state.motif !== "all" ? { motif: state.motif } : {}),
-  ...(skip !== "count" && state.count !== "any" ? { count: Number(state.count) } : {}),
+  ...(skip !== "count" && state.count !== "any" ? { count: motifCount() } : {}),
   ...(skip !== "arrangement" && state.arrangement !== "any" ? { arrangement: state.arrangement } : {}),
   ...(skip !== "used" && state.used ? { usedBy: true } : {}),
   ...(skip !== "origin" && state.origin !== "all" ? { origin: state.origin } : {}),
-  ...(state.kana === "" ? {} : { initialKana: state.kana }),
+  ...(skip !== "kana" && state.kana !== "" ? { initialKana: state.kana } : {}),
   ...(state.motifFamily === "" ? {} : { motifFamily: state.motifFamily }),
   ...(state.turn === "" ? {} : { turn: state.turn }),
 });
@@ -220,11 +227,19 @@ const sayAll = () => {
 
 type Choice<T extends string = string> = [value: T, label: string | null, count?: number];
 const choiceRow = <T extends string>(host: HTMLElement, choices: Choice<T>[], current: string | undefined, onPick: (value: T) => void) => {
+  const filter = host.closest(".filter-row") !== null;
   host.replaceChildren(
-    ...choices.map(([value, label, number]) => {
-      const node = button(label, current === value, () => onPick(value), { disabled: number === 0 && current !== value });
-      if (number !== undefined) node.append(make("span", { className: "n", textContent: String(number) }));
-
+    ...choices.map(([value, label, number], index) => {
+      const node = button(label, current === value, () => {
+        onPick(value);
+        if (filter) (host.children[index] as HTMLButtonElement)?.focus({ preventScroll: true });
+      }, { disabled: number === 0 });
+      if (filter) {
+        node.className = "fam-button";
+        node.dataset.value = value;
+        if (host.id === "kana" && value) node.lang = "ja";
+      }
+      if (number !== undefined) node.append(make("span", { className: filter ? "n choice-count" : "n", textContent: String(number) }));
       return node;
     }),
   );
@@ -232,11 +247,15 @@ const choiceRow = <T extends string>(host: HTMLElement, choices: Choice<T>[], cu
 
 const paintActiveFilters = () => {
   const ranked = state.tab === "complexity";
+  const [from, to] = state.count.split("..");
+  const countLabel = to === undefined ? (ja() ? countName(Number(from), "ja") ?? from : from)
+    : `${say("count")} ${from && to ? `${from}–${to}` : from ? `≥ ${from}` : `≤ ${to}`}`;
   const active: [keyof typeof state, boolean, string | undefined, string | boolean][] = [
+    ["query", state.query.trim() !== "", state.query.trim(), ""],
     ["frame", state.frame !== FILTER_DEFAULTS.frame, frameName(state.frame), FILTER_DEFAULTS.frame],
     ["kind", state.kind !== FILTER_DEFAULTS.kind, say(`kind_${state.kind}`), FILTER_DEFAULTS.kind],
     ["motif", state.motif !== FILTER_DEFAULTS.motif, MOTIFS.find((one) => one.id === state.motif)?.[language.lang] ?? say("motif"), FILTER_DEFAULTS.motif],
-    ["count", state.count !== FILTER_DEFAULTS.count, ja() ? countName(Number(state.count), "ja") ?? state.count : state.count, FILTER_DEFAULTS.count],
+    ["count", state.count !== FILTER_DEFAULTS.count, countLabel, FILTER_DEFAULTS.count],
     ["arrangement", state.arrangement !== FILTER_DEFAULTS.arrangement, ARRANGEMENTS.find((one) => one.id === state.arrangement)?.[language.lang] ?? say("arrangement"), FILTER_DEFAULTS.arrangement],
     ["used", state.used, say("used_yes"), FILTER_DEFAULTS.used],
     ["origin", state.origin !== FILTER_DEFAULTS.origin, say(`origin_${state.origin}`), FILTER_DEFAULTS.origin],
@@ -248,7 +267,6 @@ const paintActiveFilters = () => {
     ["order", ranked && state.order !== "asc", say(`order_${state.order}`), "asc"],
   ];
   const list = $("active-filters");
-  list.hidden = !active.some(([, chosen]) => chosen);
   list.replaceChildren(...active.filter(([, chosen]) => chosen).map(([key, , label, fallback], index) => {
     const remove = make("button", { type: "button", className: "fam-button" },
       label!, make("span", { className: "filter-remove", textContent: "×" }));
@@ -257,23 +275,23 @@ const paintActiveFilters = () => {
     remove.addEventListener("click", () => {
       Object.assign(state, { [key]: fallback });
       refresh();
-      ((list.children[index]?.firstElementChild ?? list.lastElementChild?.firstElementChild ?? $("filters-toggle")) as HTMLElement).focus();
+      ((list.children[index]?.firstElementChild ?? list.lastElementChild?.firstElementChild ?? $("filters")) as HTMLElement).focus();
     });
     return make("li", {}, remove);
   }));
+  const n = list.childElementCount;
+  list.hidden = n === 0;
+  $("filters").textContent = n ? `${say("filters")} (${n})` : say("filters");
 };
 
-const renderFilters = (view: string, countFacets: (skip: string, extra?: CrestQuery) => ReturnType<typeof facets>, found: CrestRecord[], total: number, anyShown = found.length > 0) => {
+const renderFilters = (view: string, countFacets: (skip: keyof typeof FILTER_DEFAULTS, extra?: CrestQuery) => ReturnType<typeof facets>, kanaMatches: CrestRecord[], found: CrestRecord[], total: number, anyShown: boolean) => {
   const ranked = state.tab === "complexity";
-  const controls = $("browse-controls");
+  const controls = $("filter-bar");
   const slot = $(`${view}-browse`);
   if (controls.parentElement !== slot) slot.append(controls);
   $<HTMLInputElement>("search").value = state.query;
   $<HTMLInputElement>("search-lang").value = language.lang;
-  $<HTMLSelectElement>("kana").options[0].textContent = say("search_kana");
-  $<HTMLSelectElement>("kana").value = state.kana;
-  $("sort-row").parentElement!.hidden = !ranked;
-  $("order-row").parentElement!.hidden = !ranked;
+  $("sort-row").closest<HTMLElement>(".filter-row")!.hidden = !ranked;
   choiceRow($("sort-row"), (["score", ...COUNTS] as CrestCount[]).map((key) => [key, say(`stat_${key}`), undefined]), state.by, (value) => {
     state.by = value;
     refresh();
@@ -282,53 +300,58 @@ const renderFilters = (view: string, countFacets: (skip: string, extra?: CrestQu
     state.order = value;
     refresh();
   });
-  const counts = {
-    frame: countFacets("frame"),
-    kind: countFacets("kind").kinds,
-    motif: countFacets("motif").motifs,
-    count: countFacets("count").counts,
-    arrangement: countFacets("arrangement").arrangements,
-    used: Object.values(countFacets("used", { usedBy: true }).frames).reduce((sum, n) => sum + n, 0),
-    origin: countFacets("origin").origins,
-  };
-  const ringTotal = Object.entries(counts.frame.frames).filter(([id]) => id.startsWith("ring-")).reduce((sum, [, n]) => sum + n, 0);
-  const frameCount = (id: string) => id === "all" ? undefined : id === "ring" ? ringTotal : counts.frame.frames[id] ?? 0;
-  choiceRow($("frame-row"), [...new Set([...FRAME_CHOICES, state.frame])].filter((id) => frameCount(id) !== 0 || state.frame === id).map((id) => [id, frameName(id), frameCount(id)]), state.frame, (value) => {
+  const any = ({ frames }: ReturnType<typeof facets>) => Object.values(frames).reduce((sum, n) => sum + n, 0);
+  const frame = countFacets("frame");
+  const ringTotal = Object.entries(frame.frames).filter(([id]) => id.startsWith("ring-")).reduce((sum, [, n]) => sum + n, 0);
+  const frameCount = (id: string) => id === "all" ? any(frame) : id === "ring" ? ringTotal : frame.frames[id] ?? 0;
+  choiceRow($("frame-row"), [...new Set([...FRAME_CHOICES, state.frame])].map((id) => [id, frameName(id), frameCount(id)]), state.frame, (value) => {
     state.frame = value;
     refresh();
   });
-  choiceRow<typeof state.kind>($("kind-row"), [["all", say("kind_all"), undefined], ...KINDS.map((kind): Choice<MotifTerm["kind"]> => [kind, say(`kind_${kind}`), counts.kind[kind] ?? 0])], state.kind, (value) => {
+  const kind = countFacets("kind");
+  choiceRow<typeof state.kind>($("kind-row"), [["all", say("kind_all"), any(kind)], ...KINDS.map((id): Choice<MotifTerm["kind"]> => [id, say(`kind_${id}`), kind.kinds[id] ?? 0])], state.kind, (value) => {
     state.kind = value;
-    if (state.motif !== "all" && value !== "all" && MOTIFS.find((m) => m.id === state.motif)?.kind !== value) state.motif = "all";
     refresh();
   });
-  $("motif-row").parentElement!.hidden = state.kind === "all";
-  const motifs = MOTIFS.filter((one) => (state.kind === "all" || one.kind === state.kind) && ((counts.motif[one.id] ?? 0) > 0 || state.motif === one.id));
-  choiceRow($("motif-row"), [["all", say("frame_all"), undefined], ...motifs.map((one): Choice => [one.id, termName(one), counts.motif[one.id] ?? 0])], state.motif, (value) => {
+  $("motif-row").closest<HTMLElement>(".filter-row")!.hidden = state.kind === "all";
+  const motif = countFacets("motif");
+  const motifs = MOTIFS.filter((one) => one.kind === state.kind);
+  choiceRow($("motif-row"), [["all", say("frame_all"), any(motif)], ...motifs.map((one): Choice => [one.id, termName(one), motif.motifs[one.id] ?? 0])], state.motif, (value) => {
     state.motif = value;
     refresh();
   });
-  const numbers = [...new Set(MANIFEST.flatMap((record) => record.motifs.map((use) => use.count)))].sort((a, b) => a - b);
-  choiceRow($("count-row"), [["any", say("count_any"), undefined], ...numbers.map((n): Choice => [String(n), ja() ? countName(n, "ja") : String(n), counts.count[String(n)] ?? 0])], state.count, (value) => {
+  const count = countFacets("count");
+  const [from, to] = state.count.includes("..") ? state.count.split("..") : ["", ""];
+  $<HTMLInputElement>("count-from").value = from;
+  $<HTMLInputElement>("count-to").value = to;
+  choiceRow($("count-row"), [["any", say("count_any"), any(count)], ...MOTIF_COUNTS.map((n): Choice => [String(n), ja() ? countName(n, "ja") ?? String(n) : String(n), count.counts[String(n)] ?? 0])], state.count, (value) => {
     state.count = value;
     refresh();
   });
-  choiceRow($("arrangement-row"), [["any", say("count_any"), undefined], ...ARRANGEMENTS.filter((one) => (counts.arrangement[one.id] ?? 0) > 0 || state.arrangement === one.id).map((one): Choice => [one.id, termName(one), counts.arrangement[one.id] ?? 0])], state.arrangement, (value) => {
+  const arrangement = countFacets("arrangement");
+  choiceRow($("arrangement-row"), [["any", say("count_any"), any(arrangement)], ...ARRANGEMENTS.map((one): Choice => [one.id, termName(one), arrangement.arrangements[one.id] ?? 0])], state.arrangement, (value) => {
     state.arrangement = value;
     refresh();
   });
-  choiceRow($("used-row"), [["any", say("used_any"), undefined], ["yes", say("used_yes"), counts.used]], state.used ? "yes" : "any", (value) => {
+  choiceRow($("used-row"), [["any", say("used_any"), any(countFacets("used"))], ["yes", say("used_yes"), any(countFacets("used", { usedBy: true }))]], state.used ? "yes" : "any", (value) => {
     state.used = value === "yes";
     refresh();
   });
-  choiceRow($("origin-row"), ORIGIN_CHOICES.map((id) => [id, say(`origin_${id}`), id === "all" ? undefined : counts.origin[id] ?? 0]), state.origin, (value) => {
+  const origin = countFacets("origin");
+  choiceRow($("origin-row"), ORIGIN_CHOICES.map((id) => [id, say(`origin_${id}`), id === "all" ? any(origin) : origin.origins[id] ?? 0]), state.origin, (value) => {
     state.origin = value;
+    refresh();
+  });
+  const initials = new Map<string, number>();
+  for (const { name } of kanaMatches) initials.set(name.reading[0], (initials.get(name.reading[0]) ?? 0) + 1);
+  choiceRow($("kana"), [["", say("count_any"), kanaMatches.length], ...KANA.map((kana): Choice => [kana, kana, initials.get(kana) ?? 0])], state.kana, (value) => {
+    state.kana = value;
     refresh();
   });
   $("count").textContent = say("shown", { n: found.length, total });
   $("empty").hidden = anyShown;
   $("empty").textContent = say(view === "latest" && total === 0 ? "latest_empty" : "none_found");
-  $("grouped-row").parentElement!.hidden = state.tab !== "catalogue";
+  $("grouped-row").closest<HTMLElement>(".filter-row")!.hidden = state.tab !== "catalogue";
   choiceRow($("grouped-row"), [["motif", say("group_motif"), undefined]], state.grouped ? "motif" : "", () => {
     state.grouped = !state.grouped;
     refresh();
@@ -692,11 +715,15 @@ const renderBrowse = (view: string) => {
     if (namedIds !== null) delete query.text;
     return query;
   };
-  const everywhere = findCrests(queryFor(null)).filter(({ id }) => scope === null || scope.has(id));
+  const inScope = ({ id }: CrestRecord) => scope === null || scope.has(id);
+  const everywhere = findCrests(queryFor(null)).filter(inScope);
   const here = (record: CrestRecord) => state.tab !== "catalogue" || (state.fam !== "" ? record.family === state.fam : state.type === "" || motifFamily(record.family)!.chapter === state.type);
   const found = everywhere.filter(here);
-  const records = (scope === null ? MANIFEST : MANIFEST.filter(({ id }) => scope.has(id))).filter(here);
-  const countFacets = (skip: string | null, extra?: CrestQuery) => facets(records, queryFor(skip, extra));
+  const kanaMatches = state.kana === "" ? found : findCrests(queryFor("kana")).filter(inScope).filter(here);
+  const records = MANIFEST.filter(inScope).filter(here);
+  const current = facets(found, queryFor(null));
+  const countFacets = (skip: keyof typeof FILTER_DEFAULTS, extra?: CrestQuery) =>
+    state[skip] === FILTER_DEFAULTS[skip] && extra === undefined ? current : facets(records, queryFor(skip, extra));
   const ids = new Set(found.map(({ id }) => id));
   let anyShown = found.length > 0;
   if (view === "samurai") {
@@ -714,7 +741,7 @@ const renderBrowse = (view: string) => {
     const showBook = !ranked && text !== undefined && Object.keys(filters).every((key) => key === "origin") && state.origin !== "variant";
     anyShown = bookPanel.showUndrawn(showBook ? text : "") || anyShown;
   }
-  renderFilters(view, countFacets, found, allowed?.size ?? MANIFEST.length, anyShown);
+  renderFilters(view, countFacets, kanaMatches, found, allowed?.size ?? MANIFEST.length, anyShown);
 };
 
 const refresh = (writeAddress = true) => {
@@ -1240,7 +1267,7 @@ const init = () => {
     showTab("shortlist");
   });
   sayAll();
-  mountFold($("filters-toggle"), $("catalogue-filters"), FILTERS_KEY);
+  mountFold($("filters"), $("filter-panel"), FILTERS_KEY);
   reduced.addEventListener("change", stopPreview);
   document.addEventListener("visibilitychange", stopPreview);
   $<HTMLInputElement>("search").addEventListener("input", (event) => {
@@ -1248,14 +1275,16 @@ const init = () => {
     state.query = (event.target as HTMLInputElement).value.slice(0, 80);
     refresh();
   });
-  $<HTMLSelectElement>("kana").append(...KANA.map((kana) => make("option", { value: kana, textContent: kana, lang: "ja" })));
-  $<HTMLSelectElement>("kana").addEventListener("change", (event) => {
-    state.kana = (event.target as HTMLSelectElement).value;
+  const bounds = [$<HTMLInputElement>("count-from"), $<HTMLInputElement>("count-to")];
+  for (const input of bounds) input.addEventListener("input", () => {
+    const values = bounds.map(({ valueAsNumber: n }) => Number.isSafeInteger(n) && n > 0 ? String(n) : "");
+    state.count = values.some(Boolean) ? values.join("..") : FILTER_DEFAULTS.count;
     refresh();
   });
   $<HTMLButtonElement>("clear").addEventListener("click", () => {
     Object.assign(state, FILTER_DEFAULTS, { query: "", by: "score", order: "asc" });
     refresh();
+    $("search").focus();
   });
   $("grid-more").addEventListener("click", () => {
     const next = $("grid").querySelectorAll(".tile").length;

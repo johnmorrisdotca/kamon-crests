@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+- The catalogue now shows active filters, counts for every choice, first kana buttons and a range for the number of matching motifs.
+
 ## [1.36.0] - 2026-12-29
 
 ### Changed

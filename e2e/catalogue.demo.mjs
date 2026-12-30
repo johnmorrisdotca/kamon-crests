@@ -51,13 +51,39 @@ test("narrows by parts: a ring, a kind, a motif and a count", async ({ page }) =
 test("counts each choice of a motif's count on the same motif, so no choice offers crests it then leaves out", async ({ page }) => {
   await page.goto("/?kind=sky&motif=crescent");
   await page.getByTestId("filters-toggle").click();
-  const offered = (row) => page.getByTestId(row).locator("button:not([disabled])").evaluateAll((nodes) => nodes.filter((node) => node.querySelector(".n") !== null).map((node) => [node.firstChild.textContent.trim(), Number(node.querySelector(".n").textContent)]));
+  const presets = page.getByTestId("count-row").locator('button:enabled:not([data-value="any"])');
   const crescents = MANIFEST.filter((record) => record.motifs.some((use) => use.motif === "crescent"));
-  const counts = await offered("count-row");
+  await expect(page.getByTestId("count-row").locator('[data-value="any"] .n')).toHaveText(String(crescents.length));
+  const counts = await presets.evaluateAll((nodes) => nodes.map((node) => [node.firstChild.textContent.trim(), Number(node.querySelector(".n").textContent)]));
   expect(counts.length).toBeGreaterThan(0);
   for (const [label, n] of counts) expect([label, n]).toEqual([label, crescents.filter((record) => record.motifs.some((use) => use.motif === "crescent" && String(use.count) === label)).length]);
-  await page.getByTestId("count-row").locator("button:not([disabled])").filter({ has: page.locator(".n") }).first().click();
+  await presets.first().click();
   expect(await listedIds(page)).toHaveLength(counts[0][1]);
+});
+
+test("keeps a motif count range and counts first kana with the other choices left in place", async ({ page }) => {
+  await page.goto("/?lang=en&frame=ring&count=3");
+  await page.getByTestId("filters-toggle").click();
+  await page.locator("#count-from").fill("2");
+  await page.locator("#count-to").fill("4");
+  const matches = MANIFEST.filter((record) => record.frame.startsWith("ring-") && record.motifs.some(({ count }) => count >= 2 && count <= 4));
+  expect(await listedIds(page)).toEqual(matches.map(({ id }) => id));
+  await expect(page).toHaveURL((url) => url.searchParams.get("count") === "2..4");
+  await page.reload();
+  await expect(page.locator("#count-from")).toHaveValue("2");
+  await expect(page.locator("#count-to")).toHaveValue("4");
+  const kana = page.locator("#kana");
+  await expect(kana.locator('[data-value=""] .n')).toHaveText(String(matches.length));
+  const initial = matches[0].name.reading[0];
+  const choice = kana.locator(`[data-value="${initial}"]`);
+  const same = matches.filter(({ name }) => name.reading[0] === initial);
+  await expect(choice.locator(".n")).toHaveText(String(same.length));
+  await choice.click();
+  await expect(kana.locator('[data-value=""] .n')).toHaveText(String(matches.length));
+  expect(await listedIds(page)).toEqual(same.map(({ id }) => id));
+  await page.getByTestId("count-row").locator('[data-value="any"]').click();
+  await expect(page.locator("#count-from")).toHaveValue("");
+  await expect(page.locator("#count-to")).toHaveValue("");
 });
 
 test("says so when no crest has all of the parts", async ({ page }) => {
@@ -65,6 +91,9 @@ test("says so when no crest has all of the parts", async ({ page }) => {
   await page.getByTestId("search").fill("zzzzqq");
   await expect(page.getByTestId("empty")).toBeVisible();
   expect(await listedIds(page)).toHaveLength(0);
+  await page.getByTestId("clear").click();
+  await expect(page.getByTestId("empty")).toBeHidden();
+  await expect(page.getByTestId("search")).toBeFocused();
 });
 
 test("opens a crest and starts drawing it step by step", async ({ page }) => {
