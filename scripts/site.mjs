@@ -91,7 +91,7 @@ const catalogue = `<section class="fam-panels" id="catalogue-panel" aria-labelle
           ${choices("origin", "origin", ["Where the crest comes from: the crests drawn from their own cell in a crest book of 1892 or 1891, or the variants, which were not.", "家紋の出どころを選びます。1892年か1891年の紋帳にあるその紋そのものの図から描いた紋（紋帳にある紋）か、そうでない紋（紋帳にない紋）かです。"])}
           ${choices("kana", "search_kana", ["Choose the first kana of the crest’s name.", "家紋の読みの最初の仮名を選びます。"])}
           ${choices("grouped", "parts_group", ["Off to begin with: every crest has its own tile. On, a crest that is only another crest in a frame (a circle, a hexagon) is counted on the tile of the crest without the frame, as +N in frames. A crest that differs in more than its frame, such as a different count or arrangement or another motif added, always keeps its own tile.", "初期状態では、どの家紋も自分のタイルで表示されます。オンにすると、枠だけが違う家紋（丸に…、亀甲に…）は、枠のない家紋のタイルに「枠付き+N」としてまとめられます。数や配置が違う家紋、ほかの図柄を加えた家紋など、枠以外にも違いがある家紋は、いつも自分のタイルのままです。"])}
-          ${choices("sort", "sort", ["Choose what to rank the crests by and which end to start from.", "家紋を何の数で並べるか、少ない順か多い順かを選びます。"], `
+          ${choices("sort", "sort", ["Choose what to rank the crests by and which end to start from.", "家紋を何の数で並べるか、簡単な順と複雑な順のどちらにするかを選びます。"], `
               <div id="order-row" data-testid="order-row" role="group" data-say-label="order"></div>`)}
           </div>
           </div></div>
