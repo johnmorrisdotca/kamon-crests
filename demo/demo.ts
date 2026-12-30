@@ -11,7 +11,7 @@ import type { SimilarityMode } from "../src/similar.js";
 import { crestConstruction, crestSteps } from "../src/load.js";
 import { type CrestName, type CrestRecord, type CrestStats, type MotifFamily, CHAPTERS, MANIFEST, MOTIF_FAMILIES, manifest, motifFamily, variantsOf } from "../src/manifest.js";
 import { type MotifTerm, type Term, ARRANGEMENTS, FRAMES, MOTIFS, TURNS, countName, term } from "../src/parts.js";
-import { type Construction, type Shape, fullBuilt, isolated, stepCaption, stepSvg, withoutGuides } from "../src/animate.js";
+import { type Construction, type Shape, durationOf, fullBuilt, isolated, stepCaption, stepSvg, withoutGuides } from "../src/animate.js";
 import { type CrestCount, type CrestQuery, GRADES, facets, findCrests, rankCrests } from "../src/search.js";
 import { BOOK_PARAMS, mountBook } from "./book.js";
 import { type Colours, mountColours } from "./colours.js";
@@ -368,43 +368,58 @@ const crestPicture = (record: CrestRecord, size: number, label?: string) => {
 };
 
 const mouseHover = matchMedia("(any-hover: hover)");
-let preview: { picture: KamonCrestElement } | null = null;
+let preview: { pictures: Set<KamonCrestElement> } | null = null;
 let previewTimer: number | undefined;
 const stopPreview = () => {
   clearTimeout(previewTimer);
-  preview?.picture.removeAttribute("animate");
+  for (const picture of preview?.pictures ?? []) picture.removeAttribute("animate");
   preview = null;
 };
 
-const previewTile = (tile: HTMLElement, picture: KamonCrestElement, tab: string) => {
-  picture.setAttribute("replay", "off");
-  picture.setAttribute("guides", "off");
-  picture.setAttribute("speed", "2");
+// A tile draws its crest, or a card all of its crests together, while the mouse is on it or the keyboard has it.
+// `within` is the most seconds a drawing may take, so that a card's crests end close together.
+const previewTile = (tile: HTMLElement, pictures: KamonCrestElement[], tab: string, within = Infinity) => {
+  for (const picture of pictures) {
+    picture.setAttribute("replay", "off");
+    picture.setAttribute("guides", "off");
+    picture.setAttribute("speed", "2");
+  }
   const canPreview = () => state.tab === tab && !document.hidden && !reduced.matches;
+  let mine: typeof preview = null;
+  const finish = (picture: KamonCrestElement) => {
+    picture.removeAttribute("animate");
+    if (preview === null || preview !== mine) return;
+    preview.pictures.delete(picture);
+    if (preview.pictures.size === 0) stopPreview();
+  };
   const begin = (delay: number) => {
-    if (preview?.picture === picture || !canPreview()) return;
+    if ((preview !== null && preview === mine) || !canPreview()) return;
     stopPreview();
-    const active = { picture };
+    const active = { pictures: new Set(pictures) };
+    mine = active;
     preview = active;
-    const wanted = () => preview === active && picture.isConnected && canPreview();
-    const prepared = Promise.all([picture.ready, crestSteps(picture.crest!)]).catch(() => [false, null] as const);
-    previewTimer = window.setTimeout(async () => {
-      const [drawn, construction] = await prepared;
-      if (!wanted()) return;
-      if (!drawn || !construction?.steps.length) return stopPreview();
-      try {
-        // A hidden layout still has a duration. Keep the still until the first outline can be shown, then play from there.
-        picture.setAttribute("animate", "");
-        // With the guides off, the first step is the first outline.
-        await picture.step(0);
-        if (wanted()) await picture.play();
-      } catch {
-        if (wanted()) stopPreview();
-      }
+    const wanted = (picture: KamonCrestElement) => preview === active && picture.isConnected && canPreview();
+    const prepared = pictures.map((picture) => Promise.all([picture.ready, crestSteps(picture.crest!)]).catch(() => [false, null] as const));
+    previewTimer = window.setTimeout(() => {
+      pictures.forEach(async (picture, index) => {
+        const [drawn, construction] = await prepared[index];
+        if (!wanted(picture)) return;
+        if (!drawn || !construction?.steps.length) return finish(picture);
+        try {
+          picture.setAttribute("speed", String(Math.max(2, durationOf(withoutGuides(construction)) / within)));
+          // A hidden layout still has a duration. Keep the still until the first outline can be shown, then play from there.
+          picture.setAttribute("animate", "");
+          // With the guides off, the first step is the first outline.
+          await picture.step(0);
+          if (wanted(picture)) await picture.play();
+        } catch {
+          if (wanted(picture)) finish(picture);
+        }
+      });
     }, delay);
   };
   const end = () => {
-    if (preview?.picture === picture) stopPreview();
+    if (preview !== null && preview === mine) stopPreview();
   };
   tile.addEventListener("pointerenter", (event) => {
     if (event.pointerType === "mouse" && mouseHover.matches) begin(300);
@@ -414,7 +429,7 @@ const previewTile = (tile: HTMLElement, picture: KamonCrestElement, tab: string)
     if (tile.matches(":focus-visible")) begin(0);
   });
   tile.addEventListener("blur", end);
-  picture.addEventListener("kamon-end", end);
+  for (const picture of pictures) picture.addEventListener("kamon-end", () => finish(picture));
 };
 
 // One crest's tile: its drawing and name, its catalogue number in the corner, and, where the frame variants are grouped under it, how many.
@@ -436,7 +451,7 @@ const crestTile = (record: CrestRecord, ranked: boolean, inFrames = 0) => {
   }
   if (ranked && !redrawing) tile.querySelector(".label")!.append(make("small", { className: "counts", textContent: statsText(record.stats, [...new Set<CrestCount>(["score", state.by, "circles", "lines", "arcs", "steps"])]) }));
   if (redrawing) tile.querySelector(".label")!.append(make("small", { className: "note", textContent: say("being_redrawn") }));
-  if (!ranked && record.redrawing !== true) previewTile(tile, picture, "catalogue");
+  if (!ranked && record.redrawing !== true) previewTile(tile, [picture], "catalogue");
 
   return make("li", {}, tile);
 };
@@ -501,6 +516,7 @@ const typeCard = (type: string, wide: boolean) => {
     make("span", { className: "type-name" }, make("strong", { textContent: say(`cov_ch_${type}`) }), make("small", { lang: ja() ? "en" : "ja", textContent: other })),
     make("span", { className: "type-holds", textContent: say("type_holds", { families: families.length, crests: size }) }));
   card.dataset.testid = `type-${type}`;
+  previewTile(card, [...pictures.querySelectorAll("kamon-crest")], "catalogue", 4);
   return make("li", wide ? { className: "wide" } : {}, card);
 };
 
@@ -518,6 +534,7 @@ const familyCard = (family: MotifFamily) => {
       make("small", { lang: ja() ? "en" : "ja" }, ...(ja() ? [family.en] : [family.ja, make("span", { className: "family-reading", textContent: `（${family.reading}）` })])),
       make("small", { className: "family-size", textContent: crestsCount(FAMILY_SIZE.get(family.id)!) })));
   card.dataset.testid = `family-card-${family.id}`;
+  previewTile(card, [picture], "catalogue");
   return make("li", {}, card);
 };
 
@@ -1179,7 +1196,7 @@ const openFromTab = (event: MouseEvent, id: string) => {
 };
 const bookPanel = mountBook({ language, say, asked: start.tab === "book" ? beneath() : null, onOpen: openFromTab, onChange: remember });
 const samurai = mountSamurai({
-  say, ja, onOpen: openFromTab, preview: (tile, picture) => previewTile(tile, picture, "samurai"),
+  say, ja, onOpen: openFromTab, preview: (tile, picture) => previewTile(tile, [picture], "samurai"),
 });
 
 const showTab = (tab: string) => {

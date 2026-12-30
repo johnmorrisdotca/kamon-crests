@@ -180,6 +180,50 @@ test("draws one catalogue tile on mouse hover or keyboard focus and puts back it
   await expect.poll(() => picture.evaluate((element) => element.at)).toBe(-1);
 });
 
+test("draws a type's crests together and a family's crest, on mouse hover or keyboard focus, and puts back the finished ones", async ({ page }, testInfo) => {
+  test.skip(testInfo.project.use.hasTouch === true, "This checks mouse hover.");
+  await page.goto("/?lang=en");
+  const animals = page.getByTestId("type-animals");
+  const moving = page.locator("#grid kamon-crest[animate]");
+  await expect(animals.locator("kamon-crest svg")).toHaveCount(6);
+  const finished = await animals.locator("kamon-crest").evaluateAll((all) => all.map((one) => one.querySelector("svg").innerHTML));
+  await animals.hover();
+  await expect(moving).toHaveCount(6);
+  await expect(animals.locator("kamon-crest[animate]")).toHaveCount(6);
+  // Each ends by itself, and all are the finished crests again.
+  await expect(moving).toHaveCount(0, { timeout: 15000 });
+  await expect.poll(() => animals.locator("kamon-crest").evaluateAll((all) => all.map((one) => one.querySelector("svg").innerHTML))).toEqual(finished);
+
+  // Moving on stops the card before and starts the next.
+  await page.getByTestId("type-buildings").hover();
+  await expect(page.getByTestId("type-buildings").locator("kamon-crest[animate]")).toHaveCount(6);
+  await animals.hover();
+  await expect(page.getByTestId("type-buildings").locator("kamon-crest[animate]")).toHaveCount(0);
+
+  await page.goto("/plants/?lang=en");
+  const family = page.getByTestId("family-card-aoi");
+  await expect(family.locator("svg")).toBeVisible();
+  await family.hover();
+  await expect(family.locator("kamon-crest")).toHaveAttribute("animate", "");
+  await expect(moving).toHaveCount(1);
+  await page.getByTestId("search").hover();
+  await expect(moving).toHaveCount(0);
+  await page.keyboard.press("Tab");
+  await family.focus();
+  await expect(family.locator("kamon-crest")).toHaveAttribute("animate", "");
+});
+
+test("keeps the type and family cards still under reduced motion", async ({ page }, testInfo) => {
+  test.skip(testInfo.project.use.hasTouch === true, "This checks mouse hover.");
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/?lang=en");
+  const card = page.getByTestId("type-animals");
+  await expect(card.locator("kamon-crest svg")).toHaveCount(6);
+  await card.hover();
+  await expect(page.waitForRequest(/\/steps\//, { timeout: 650 })).rejects.toThrow(/Timeout/);
+  await expect(page.locator("#grid kamon-crest[animate]")).toHaveCount(0);
+});
+
 test("leaves the finished catalogue crest in place under reduced motion", async ({ page }, testInfo) => {
   test.skip(testInfo.project.use.hasTouch === true, "This checks mouse hover as well as keyboard focus.");
   await page.emulateMedia({ reducedMotion: "reduce" });

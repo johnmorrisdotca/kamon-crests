@@ -6,7 +6,15 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
-- The catalogue now shows active filters, counts for every choice, first kana buttons and a range for the number of matching motifs.
+## [1.37.0] - 2026-12-29
+
+### Added
+
+- **The types and families on the site's Browse page draw themselves too.** Point at a type and its crests are drawn together, in about four seconds. Point at a family and its crest is drawn, as a crest's own card already does. The keyboard does the same, and nothing moves for a reader who asks for less motion. サイトの「一覧」で、分類と系統のカードでも、紋が描かれていく様子を見られるようになりました。分類のカードにポインターを重ねると、並んだ紋が約4秒でいっせいに描かれます。系統のカードに重ねると、家紋のカードと同じように、その系統の紋が描かれます。キーボードでカードを選んだときも同じです。動きを減らす設定にしている場合は、動きません。
+
+### Changed
+
+- **Search and filters are one bar on the catalogue.** The search box, Filters, how many crests match and Clear are on one line, and each chosen filter is a small button with an x under it. Every choice shows how many crests it would leave, the first letter of a name is a row of kana buttons, and how many of a motif a crest has can be given as a range. カタログの検索と絞り込みを、一つにまとめました。検索欄、「絞り込み」、一致する家紋の数、「クリア」が一行に並び、選んだ条件はその下に小さなボタンで出ます。×を押すと、その条件だけを外せます。どの選択肢にも、選ぶと残る家紋の数が付きます。名前の最初の文字は仮名のボタンで選べ、モチーフの数は「いくつからいくつまで」と範囲でも選べます。
 
 ## [1.36.0] - 2026-12-29
 
