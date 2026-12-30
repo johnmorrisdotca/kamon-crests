@@ -53,41 +53,47 @@ const framedHeader = (page, base) => `${siteHeader({ id, page, base }).replace(/
 const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232f5d4a'/%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='%23f3efe4' stroke-width='6'/%3E%3Cg fill='%23f3efe4'%3E%3Ccircle cx='50' cy='34' r='9'/%3E%3Ccircle cx='36' cy='58' r='9'/%3E%3Ccircle cx='64' cy='58' r='9'/%3E%3C/g%3E%3C/svg%3E";
 
 const escapeHtml = (text) => String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const row = (help, content, extra = "") => `<div class="fam-row"${extra} data-help-en="${escapeHtml(help[0])}" data-help-ja="${escapeHtml(help[1])}">${content}</div>`;
-const choices = (name, say, help) => row(help, `<span class="fam-label" data-say="${say}"></span><div class="choices" id="${name}-row" data-testid="${name}-row" role="group" data-say-label="${say}"></div>`);
+const row = (help, content, className = "fam-row") => `<div class="${className}" data-help-en="${escapeHtml(help[0])}" data-help-ja="${escapeHtml(help[1])}">${content}</div>`;
+const choices = (name, say, help, extra = "") => row(help, `<span class="fam-label" data-say="${say}"></span>
+            <div class="choices" role="group" data-say-label="${say}">
+              <div id="${name === "kana" ? "kana" : `${name}-row`}" data-testid="${name}-row"></div>${extra}
+            </div>`, "filter-row");
 
 const catalogue = `<section class="fam-panels" id="catalogue-panel" aria-labelledby="view-catalogue" data-testid="catalogue-panel">
         <div class="fam-panel">
           <h2 class="fam-sr" data-say="tab_catalogue"></h2>
           <p class="blurb" id="blurb" data-testid="blurb" data-say="blurb_catalogue"></p>
-          <div id="catalogue-browse"><div class="browse-controls" id="browse-controls">
-          <div class="browse-tools">
+          <div id="catalogue-browse"><div id="filter-bar">
+          <div class="search-row">
             <form class="browse-search" action="search/" role="search">
               <label class="fam-sr" for="search" data-say="search"></label>
               <input id="search" class="fam-field" data-testid="search" name="q" type="search" maxlength="80" spellcheck="false" autocomplete="off" autocapitalize="off" data-say-placeholder="search_hint" />
               <input id="search-lang" type="hidden" name="lang" />
               <button class="fam-button" type="submit" data-say="search_all"></button>
             </form>
-            <label class="fam-sr" for="kana" data-say="search_kana"></label>
-            <select class="fam-field" id="kana"><option value=""></option></select>
-            <ul class="active-filters" id="active-filters" role="list" data-testid="active-filters" data-say-label="active_filters" hidden></ul>
-            <button type="button" class="fam-button" id="filters-toggle" data-testid="filters-toggle" aria-expanded="false" aria-controls="catalogue-filters" data-say="filters"></button>
-            <p class="count" id="count" data-testid="count" aria-live="polite"></p>
+            <button type="button" class="fam-button" id="filters" data-testid="filters-toggle" aria-expanded="false" aria-controls="filter-panel" data-say="filters"></button>
+            <span class="count" id="count" data-testid="count" role="status"></span>
+            <span id="empty" data-testid="empty" hidden></span>
             <button type="button" class="fam-button" id="clear" data-testid="clear" data-say="clear"></button>
           </div>
-          <div class="filters" id="catalogue-filters" data-testid="catalogue-filters" hidden>
-          ${choices("sort", "sort", ["What to rank the crests by. The score is the circles, the ruled lines and the arcs together, each with its weight; crests of one score are ordered by their steps.", "家紋を何の数で並べるかを選びます。点数は円・直線・弧を重みをつけて合わせた数で、同じ点数の家紋は手順の少ない順です。"])}
-          ${choices("order", "order", ["Simplest first, or the most complex first.", "簡単なものから並べるか、複雑なものから並べるかを選びます。"])}
+          <ul id="active-filters" role="list" data-testid="active-filters" data-say-label="active_filters" hidden></ul>
+          <div id="filter-panel" data-testid="catalogue-filters" hidden>
           ${choices("frame", "frame", ["What is round the motif: nothing, a ring, a hexagon or a lobed frame.", "図柄のまわりに何があるかを選びます。なし、輪、亀甲、木瓜のいずれかです。"])}
           ${choices("kind", "kind", ["What sort of thing the motif is: a plant, an animal, a made thing, a plain shape or something in the sky.", "図柄の種類を選びます。植物、動物、器物、図形、天体のいずれかです。"])}
           ${choices("motif", "motif", ["The motif itself, once a kind is chosen. The number on each choice is how many crests would be left.", "図柄そのものを選びます（種類を選ぶと表示されます）。各選択肢の数字は、それを選んだときに残る家紋の数です。"])}
-          ${choices("count", "count", ["How many of the motif there are: every crest with three of something, for example.", "図柄の数を選びます。たとえば、三つのものを持つ家紋をすべて探せます。"])}
+          ${choices("count", "count", ["Choose a number or enter a range for the same motif.", "同じ図柄の数を選ぶか、範囲を入力します。"], `
+              <span class="from-to">
+                <label><span data-say="count_from"></span><input class="fam-field" type="number" min="1" inputmode="numeric" id="count-from" /></label>
+                <label><span data-say="count_to"></span><input class="fam-field" type="number" min="1" inputmode="numeric" id="count-to" /></label>
+              </span>`)}
           ${choices("arrangement", "arrangement", ["How the motif is set out: alone, turned about the centre, crossed, hanging and so on.", "図柄の並べ方を選びます。単独、巡り、違い、下がりなどです。"])}
           ${choices("used", "used", ["Only the crests with a present-day user that a public source states.", "公開された出典に現在の使用者が書かれている家紋だけを表示します。"])}
           ${choices("origin", "origin", ["Where the crest comes from: the crests drawn from their own cell in a crest book of 1892 or 1891, or the variants, which were not.", "家紋の出どころを選びます。1892年か1891年の紋帳にあるその紋そのものの図から描いた紋（紋帳にある紋）か、そうでない紋（紋帳にない紋）かです。"])}
+          ${choices("kana", "search_kana", ["Choose the first kana of the crest’s name.", "家紋の読みの最初の仮名を選びます。"])}
           ${choices("grouped", "parts_group", ["Off to begin with: every crest has its own tile. On, a crest that is only another crest in a frame (a circle, a hexagon) is counted on the tile of the crest without the frame, as +N in frames. A crest that differs in more than its frame, such as a different count or arrangement or another motif added, always keeps its own tile.", "初期状態では、どの家紋も自分のタイルで表示されます。オンにすると、枠だけが違う家紋（丸に…、亀甲に…）は、枠のない家紋のタイルに「枠付き+N」としてまとめられます。数や配置が違う家紋、ほかの図柄を加えた家紋など、枠以外にも違いがある家紋は、いつも自分のタイルのままです。"])}
+          ${choices("sort", "sort", ["Choose what to rank the crests by and which end to start from.", "家紋を何の数で並べるか、簡単な順と複雑な順のどちらにするかを選びます。"], `
+              <div id="order-row" data-testid="order-row" role="group" data-say-label="order"></div>`)}
           </div>
-          <p class="fam-empty" id="empty" data-testid="empty" hidden></p>
           </div></div>
           <div class="place" id="place" data-testid="place" hidden></div>
           <div id="grid" data-testid="grid"></div>

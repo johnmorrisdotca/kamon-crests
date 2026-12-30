@@ -63,8 +63,8 @@ export interface CrestQuery extends Partial<Record<CrestCount, CountRange>> {
   motif?: string | string[];
   /** The kind of the motif: "plant", "animal", "object", "shape" or "sky". */
   motifKind?: "plant" | "animal" | "object" | "shape" | "sky" | Array<"plant" | "animal" | "object" | "shape" | "sky">;
-  /** How many of some motif there are: 3 finds every crest with three of something. */
-  count?: number;
+  /** How many of the same motif there are, as an exact number or an inclusive range. */
+  count?: CountRange;
   /** An arrangement's id, or several: "radial", "crossed", "hanging". */
   arrangement?: string | string[];
   /** Which way a motif turns. */
@@ -226,6 +226,9 @@ const rankText = (record: CrestRecord, ask: SearchText, words: SearchText[], tag
 
 const list = <T>(value: T | T[] | undefined): T[] | undefined => (value === undefined ? undefined : Array.isArray(value) ? value : [value]);
 
+const matchesCount = (have: number, want: CountRange | undefined) =>
+  want === undefined || (typeof want === "number" ? have === want : have >= (want.min ?? -Infinity) && have <= (want.max ?? Infinity));
+
 const matchQuery = (query: CrestQuery) => {
   const frames = list(query.frame);
   const motifs = list(query.motif);
@@ -252,7 +255,7 @@ const matchQuery = (query: CrestQuery) => {
     const kind = motifKinds.get(use.motif);
     return (motifs === undefined || motifs.includes(use.motif)) &&
       (kinds === undefined || (kind !== undefined && kinds.includes(kind))) &&
-      (query.count === undefined || use.count === query.count) &&
+      matchesCount(use.count, query.count) &&
       (arrangements === undefined || arrangements.includes(use.arrangement)) &&
       (query.turn === undefined || use.turn === query.turn);
   };
@@ -265,11 +268,7 @@ const matchQuery = (query: CrestQuery) => {
   };
 
   return (record: CrestRecord) => {
-    for (const key of COUNTS) {
-      const want = query[key];
-      const have = record.stats[key];
-      if (typeof want === "number" ? have !== want : want !== undefined && (have < (want.min ?? -Infinity) || have > (want.max ?? Infinity))) return null;
-    }
+    for (const key of COUNTS) if (!matchesCount(record.stats[key], query[key])) return null;
     const ring = record.frame.startsWith("ring-");
     if (frames !== undefined && !frames.includes(record.frame)) return null;
     if (query.ring !== undefined && query.ring !== ring) return null;

@@ -6,6 +6,16 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.37.0] - 2026-12-30
+
+### Added
+
+- **The types and families on the site's Browse page draw themselves too.** Point at a type and its crests are drawn together, in about four seconds. Point at a family and its crest is drawn, as a crest's own card already does. The keyboard does the same, and nothing moves for a reader who asks for less motion. サイトの「一覧」で、分類と系統のカードでも、紋が描かれていく様子を見られるようになりました。分類のカードにポインターを重ねると、並んだ紋が約4秒でいっせいに描かれます。系統のカードに重ねると、家紋のカードと同じように、その系統の紋が描かれます。キーボードでカードを選んだときも同じです。動きを減らす設定にしている場合は、動きません。
+
+### Changed
+
+- **Search and filters are one bar on the catalogue.** The search box, Filters, how many crests match and Clear are on one line, and each chosen filter is a small button with an x under it. Every choice shows how many crests it would leave, the first letter of a name is a row of kana buttons, and how many of a motif a crest has can be given as a range. 家紋一覧の検索と絞り込みを、一つにまとめました。検索欄、「絞り込み」、一致する家紋の数、「クリア」が一行に並び、選んだ条件はその下に小さなボタンで出ます。×を押すと、その条件だけを外せます。どの選択肢にも、それを選ぶと何件残るかが表示されます。読みの最初の仮名は、並んだ仮名のボタンから選べます。図柄の数は、「いくつからいくつまで」という範囲でも指定できます。
+
 ## [1.36.0] - 2026-12-29
 
 ### Changed
@@ -3068,7 +3078,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.36.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.37.0...HEAD
+[1.37.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.36.0...v1.37.0
 [1.36.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.35.0...v1.36.0
 [1.35.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.34.0...v1.35.0
 [1.34.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.33.0...v1.34.0
