@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"The same plan as the five-three paulownia with more and smaller florets: seven on the middle spike and five on each of the others. Below the top floret the middle spike has three pairs and each side spike two. The spikes stand a little taller than the five-three paulownia's. The left half is struck first and the right half is struck in place as its mirror.","ja":"五三桐と同じ構図で、花を小さくして数を増やし、中央の花穂に七つ、左右の花穂に五つずつつけます。いちばん上の花の下に、中央は三対、左右は二対の花が並びます。花穂は五三桐より少し高くなります。左半分を先に作図し、右半分は左右反転させて、その場で作図します。"};
+const description: { en: string; ja: string } = {"en":"The same plan as the paulownia in 丸に五三桐 (maru-ni-gosan-no-kiri), with more and smaller florets: seven on the middle spike and five on each of the others. Below the top floret the middle spike has three pairs and each side spike two. With the leaves at the same size, the spikes stand a little taller than that one's. The left half is struck first and the right half is struck in place as its mirror.","ja":"「丸に五三桐」の桐と同じ構図で、花を小さくして数を増やし、中央の花穂に七つ、左右の花穂に五つずつつけます。いちばん上の花の下に、中央は三対、左右は二対の花が並びます。葉を同じ大きさにしてくらべると、花穂は「丸に五三桐」より少し高くなります。左半分を先に作図し、右半分は左右反転させて、その場で作図します。"};
 
 export default construction;
 export { construction, description };

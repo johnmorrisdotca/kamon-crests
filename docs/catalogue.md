@@ -307,7 +307,7 @@
 | 1022 | `maru-ni-kiku-ichi` | variant | 丸に菊一 | Chrysanthemum and bar in a circle | kiku | frame | ring-medium | chrysanthemum ×9, bar ×1 | 1908 |
 | 199 | `kiku-sui` | book | 菊水 | Chrysanthemum on water | kiku | combination | none | chrysanthemum ×9, wave ×1 | 2638 |
 | 213 | `kokumochi-jushi-giku` | book | 石持ち十四菊 | Fourteen-petal chrysanthemum on a black disc | kiku | combination | none | chrysanthemum ×14, black-disc ×1 | 2380 |
-| 20 | `gosan-no-kiri` | variant | 五三桐 | Paulownia, three-five-three | kiri | base | none | paulownia ×3 | 5788 |
+| 20 | `gosan-no-kiri` | book | 五三桐 | Paulownia, three-five-three | kiri | base | none | paulownia ×3 | 7078 |
 | 1147 | `chuwa-ni-choban-giri` | book | 中輪に打板桐 | Gong-plate paulownia in a medium ring | kiri | form | ring-medium | paulownia ×1 | 2016 |
 | 679 | `agemaki-kiri` | book | 総角桐 | Paulownia cord knot | kiri | form | none | paulownia ×3 | 2820 |
 | 677 | `chukage-kiri` | book | 中陰桐 | Mid-shadow paulownia | kiri | form | none | paulownia ×3 | 3437 |
