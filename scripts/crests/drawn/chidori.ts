@@ -1,90 +1,44 @@
-// The plover, 千鳥, struck and ruled, in the way the drawing manuals set it out: compass circles of set widths, each placed
-// against the ones before, and the outline inked from their arcs. The head, the wing and the belly are three circles; the saddle
-// of the back, the bite under the wing tip, the notch of the tail and the throat are circles struck from outside; the beak is ruled
-// from its point to the head. Its proportions were measured from a picture of the crest; the drawing is this construction.
-//
-// The frame: the crest's centre at (0, 0), x to the right, y up, in the page's own units. The plover looks to the left.
+// The plover, 千鳥, measured in the 1892 crest book, NDL 780550, frame 23: the lower right of the three birds in 浪に千鳥.
+// The book draws it in outline, so the edge is the middle of the printed line. Eleven arcs go round the bird, each tangent to the
+// next, with corners only at the beak, the tip of the wing and the tail. They stay within 0.4 of a crop pixel of the print.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, circleCircle, circleThrough, disc, nearest, seg, tangentCircle, toPath, vdist } from "../../construct/compass.ts";
-import type { Circle, Placing, Region, V } from "../../construct/compass.ts";
+import { bowedArc, carve, disc, thickArc, toPath } from "../../construct/compass.ts";
+import type { Placing, Region, V } from "../../construct/compass.ts";
 
-const FAR = disc([0, 0], 4000);
-const outside = (regions: Region[]): Region => [...carve(regions, []).flat(), ...FAR];
-const round = (circle: Circle, grow = 0): Region => disc(circle.c, circle.r + grow);
-/** The shape's last piece is its longest arc, so that the compass arm rests on a centre that arc gives exactly. */
-const settled = (loops: Region[]): Region[] => {
-  const last = loops[loops.length - 1];
-  const span = (i: number): number => {
-    const p = last[i];
+/** Crop pixels, y down, to the crest's own frame: the centre of the circle round the whole bird at (0, 0), y up. */
+const at = ([x, y]: V): V => [x - 235.1, 262 - y];
 
-    return p.t === "A" ? p.r * Math.min(Math.abs(p.a1 - p.a0), 2.6) : 0;
-  };
-  const at = last.reduce((best, _, i) => (span(i) > span(best) ? i : best), 0);
+/** From one point to the next, and how far the arc between them bows: positive to the left of the way it is drawn. */
+const OUTLINE: [V, number][] = [
+  // The beak, over the head, the hollow of the neck, and the back to the tip of the wing.
+  [[198.5, 212], 2.94], [[228.6, 222.3], -1.79], [[248.2, 229.6], 9.21],
+  // The bite under the wing: its upper edge, a round corner, the upright edge and the corner that turns into the belly.
+  [[297, 264], -2], [[269.5, 258.3], -1.97], [[261.3, 266], -0.41], [[260.7, 281.1], 2.6],
+  // The belly and the hollow before the tail, then the breast and the throat back to the beak.
+  [[252.5, 291.4], 2.89], [[222.9, 284.4], -5.12], [[174.5, 274.8], 2.06], [[192.8, 246.2], -5.76],
+];
+const body: Region = OUTLINE.map(([from, bow], i) => bowedArc(at(from), at(OUTLINE[(i + 1) % OUTLINE.length][0]), bow));
 
-  return [...loops.slice(0, -1), [...last.slice(at + 1), ...last.slice(0, at + 1)]];
+/** The legs and toes keep the width of the printed line. Each is an arc with a round end. */
+const LINE = 4.4;
+const limb = (from: V, to: V, bow: number): Region[] => {
+  const arc = bowedArc(at(from), at(to), bow);
+  if (arc.t === "L") throw new Error("A leg is an arc");
+
+  return [thickArc(arc.c, arc.r, LINE, Math.min(arc.a0, arc.a1), Math.max(arc.a0, arc.a1)), disc(at(from), LINE / 2 + 0.02), disc(at(to), LINE / 2 + 0.02)];
 };
-
-const HEAD: Circle = { c: [-46, 34], r: 36 };
-const WING: Circle = { c: [35, 25], r: 57 };
-const BELLY: Circle = { c: [5, 3], r: 55 };
-/** The breast and the tail's outer edge: one long arc down the left side. */
-const SIDE: Circle = { c: [14, -19], r: 76 };
-/** The saddle of the back, struck from above to cut a little into the head and the wing. */
-const SADDLE: Circle = tangentCircle({ c: HEAD.c, r: HEAD.r - 0.4 }, 1, { c: WING.c, r: WING.r - 0.4 }, 1, 42, [-22, 110]);
-const BITE: Circle = { c: [85, 38], r: 32 };
-const NOTCH: Circle = { c: [1, -78], r: 26 };
-const BEAK: V = [-95, 32];
-/** The throat, struck from outside through the beak's point and a point of the side's circle. */
-const THROAT: Circle = circleThrough(BEAK, nearest(circleCircle(SIDE.c, SIDE.r, [-61, -8], 1), [-62, -7]), 34, [-97, -3]);
-const EYE: V = [-56, 45];
-/** The wing's line: the crescent left between two circles. */
-const FOLD: [Circle, Circle] = [{ c: [6, 2], r: 34 }, { c: [-2, 5], r: 37 }];
-
-/** Where the line ruled from the beak's point touches the head, above. */
-const brow = ((): V => {
-  const d = vdist(BEAK, HEAD.c);
-
-  return nearest(circleCircle(HEAD.c, HEAD.r, BEAK, Math.sqrt(d * d - HEAD.r * HEAD.r)), [-75, 58]);
-})();
-/** A box under the level line at `y`. */
-const under = (y: number): Region => [seg([-300, y], [300, y]), seg([300, y], [300, -300]), seg([300, -300], [-300, -300]), seg([-300, -300], [-300, y])];
-/** A box to the left of the upright line at `x`. */
-const leftOf = (x: number): Region => [seg([x, 300], [-300, 300]), seg([-300, 300], [-300, -300]), seg([-300, -300], [x, -300]), seg([x, -300], [x, 300])];
-
-const body: Region[] = settled(
-  carve(
-    [
-      round(HEAD),
-      // The wing's circle counts only above the level line where the bite meets the belly.
-      ...carve([round(WING)], [under(25)]),
-      round(BELLY),
-      ...carve([round(SIDE)], [outside([leftOf(0)])]),
-      [seg(HEAD.c, WING.c), seg(WING.c, SADDLE.c), seg(SADDLE.c, HEAD.c)],
-      [seg(BEAK, brow), seg(brow, [-60, 30]), seg([-60, 30], [-80, 15]), seg([-80, 15], BEAK)],
-    ],
-    [round(THROAT), round(SADDLE), round(BITE), round(NOTCH), disc(EYE, 7), ...carve([round(FOLD[0])], [round(FOLD[1])])],
-  ),
-);
-
-/** A claw: the crescent left between two circles that cross at its point. */
-const claw = (low: Circle, over: Circle): Region[] => carve([round(low)], [round(over)]);
-const FEET: [Circle, Circle][] = [
-  [{ c: [64, 11], r: 19 }, { c: [65, 16], r: 18 }],
-  [{ c: [70, 17], r: 26 }, { c: [75, 20], r: 22 }],
-  [{ c: [41, -37], r: 20 }, { c: [47, -28], r: 25 }],
-  [{ c: [48, -42], r: 25 }, { c: [55, -30], r: 32 }],
-];
-const feet: Region[][] = [
-  settled(carve(FEET.slice(0, 2).flatMap(([low, over]) => claw(low, over)), [outside([under(12.5)])])),
-  settled(FEET.slice(2).flatMap(([low, over]) => claw(low, over))),
+const feet: Region[] = [
+  ...limb([222.5, 281], [242.5, 313], -3.4), ...limb([231.1, 300.8], [240.8, 304.8], 0.6),
+  ...limb([247, 288.5], [262.5, 310], -3.4), ...limb([252.3, 301.5], [260.6, 303.6], 0.4),
 ];
 
-/** How far the plover reaches from the centre. */
-const REACH = 100.5;
+/** The eye, left white. */
+const EYE = disc(at([218, 225.5]), 3.2);
 
-/** Draws the plover to fill the layout circle of radius `reach`, as the construction is placed. */
+/** How far the bird reaches from the centre. */
+const REACH = 62;
+
+/** Draws the plover to fill the layout circle of radius `reach`. */
 export const chidoriBuild = (c: Builder, reach: number, placing: Omit<Placing, "k"> = {}): void => {
-  const at: Placing = { ...placing, k: reach / REACH };
-  c.fill("plover", toPath(body, at));
-  for (const foot of feet) c.fill("plover", toPath(foot, at));
+  c.fill("plover", toPath(carve([body, ...feet], [EYE]), { ...placing, k: reach / REACH }));
 };

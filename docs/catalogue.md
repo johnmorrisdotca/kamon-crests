@@ -812,7 +812,7 @@
 | 1606 | `maru-ni-itsutsu-takanoha` | book | 丸に五つ鷹の羽 | Five hawk feathers in a circle | takanoha | arrangement | ring-medium | hawk-feather ×5 | 13151 |
 | 1607 | `mutsu-takanoha` | book | 六つ鷹の羽 | Six hawk feathers | takanoha | arrangement | none | hawk-feather ×6 | 15571 |
 | 531 | `yatsu-takanoha` | book | 八つ鷹の羽 | Eight hawk feathers | takanoha | arrangement | none | hawk-feather ×8 | 7115 |
-| 37 | `chidori` | variant | 千鳥 | Plover | chidori | base | none | plover ×1 | 1466 |
+| 37 | `chidori` | variant | 千鳥 | Plover | chidori | base | none | plover ×1 | 1083 |
 | 1061 | `nami-ni-chidori` | book | 浪に千鳥 | Plovers in waves | chidori | combination | none | plover ×3, wave ×1 | 23765 |
 | 38 | `agehacho` | book | 揚羽蝶 | Swallowtail butterfly | cho | base | none | butterfly ×1 | 8770 |
 | 762 | `bizen-cho` | book | 備前蝶 | Bizen butterfly | cho | form | none | butterfly ×1 | 7681 |

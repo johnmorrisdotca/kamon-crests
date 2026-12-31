@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **The plover is drawn from the 1892 crest book.** 千鳥 (`chidori`) followed a modern manual before. It is now one of the three birds in 浪に千鳥 (plovers in waves), drawn without the waves, and it is the crest's second revision. 千鳥を、1892年の紋帳から描き直しました。これまでは、現代の家紋の作図の本に沿った図でした。新しい図は、「浪に千鳥」の三羽のうちの一羽を、波を除いて描いたものです。この紋の図は、改訂2になります。
+
 ## [1.38.0] - 2026-12-30
 
 ### Changed

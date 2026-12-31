@@ -19,7 +19,7 @@
   "botan-eda-maru": [{"revision":1,"version":"1.24.0","hash":"4dca324ebb0ca582"}],
   "cha-no-mi-bishi": [{"revision":1,"version":"1.31.0","hash":"9800fce092493589"}],
   "chichirin-matsuba-bishi": [{"revision":1,"version":"1.28.0","hash":"441fffaf0c9c5964"}],
-  "chidori": [{"revision":1,"version":"0.6.0","hash":"1a151dc7444f5f2a"}],
+  "chidori": [{"revision":1,"version":"0.6.0","hash":"1a151dc7444f5f2a"},{"revision":2,"version":"next","hash":"9ef083563379c07c"}],
   "chigai-bishi": [{"revision":1,"version":"0.36.0","hash":"337845d39185373b"}],
   "chigai-choji": [{"revision":1,"version":"0.34.0","hash":"ef4030a3ccbb052e"}],
   "chigai-daikon": [{"revision":1,"version":"1.19.0","hash":"9202dccc62e0844e"}],
