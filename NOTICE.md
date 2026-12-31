@@ -55,7 +55,7 @@ its rules, and each drawing is its maker's. The geometric crests in this package
 crests in the lists below were vectorised from crest books whose protection has expired. Outlines were cleaned of print noise
 and ink spread. Symmetric parts were mirrored or turned exactly. No scan, crop or picture of the book is in the package or the repository: only the paths drawn from it, and this citation. The few crests
 listed under "Crests measured from present-day pictures" below are the exception: their drawings still carry proportions read, as numbers,
-from present-day pictures, some of them share-alike, and one of them, 千鳥, re-strikes a construction from a modern manual. No picture,
+from present-day pictures, some of them share-alike. No picture,
 scan or outline from any of those sources is in the package, but those numbers stay in those drawings for as long as they ship. Nothing
 else is taken from a modern crest book, a piece of software, a font or a clip-art set (whose drawings are their own) or from a
 share-alike source. No raster is embedded. The shapes of the crests are described in `docs/provenance.md`.
@@ -1000,7 +1000,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 米沢笹 (`yonezawa-zasa`) was measured from frame 38 of the 1892 crest book (right page, fourth row, second column from the right).
 
-New crests are measured only from the 1892 crest book, cell by cell as listed here. A few earlier crests were measured, as numbers only, from present-day pictures, some of them share-alike, and one (千鳥) follows a modern manual's construction: those with a cell in the book are being redrawn from it, and those without one are kept for now and listed under "Crests measured from present-day pictures" below. No picture, scan or outline from any of those sources is included; the numbers read from them are still in the listed drawings while they ship. Each construction is struck afresh from its circles and lines.
+New crests are measured only from the 1892 crest book, cell by cell as listed here. A few earlier crests were measured, as numbers only, from present-day pictures, some of them share-alike: those with a cell in the book are being redrawn from it, and those without one are kept for now and listed under "Crests measured from present-day pictures" below. No picture, scan or outline from any of those sources is included; the numbers read from them are still in the listed drawings while they ship. Each construction is struck afresh from its circles and lines.
 
 中輪に割り亀甲 (`chuwa-ni-wari-kikko`) was measured from frame 40 of the 1892 crest book (left page, first row, fourth column from the right, 中ワニ割きつかう).
 
@@ -1086,6 +1086,8 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 富士の山 (`fuji-no-yama`) was measured from [frame 29 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/29) (right page, second row, second column from the right, ふじの山), read on 2026-12-09. 1892年の紋帳29コマ（右頁、二段目、右から二列目）を2026年12月9日に読み、寸法を測りました。
 
 浪に千鳥 (`nami-ni-chidori`) was measured from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, second column from the right, 浪に千鳥), read on 2026-12-09. 1892年の紋帳23コマ（左頁、一段目、右から二列目）を2026年12月9日に読み、寸法を測りました。
+
+千鳥 (`chidori`) was measured from the lower right bird of the same cell (浪に千鳥, frame 23), read on 2026-12-30. The book has no plover alone, so the crest is a variant: one bird of the cell, drawn without the waves. 同じ図（23コマの「浪に千鳥」）を2026年12月30日に読み、右下の一羽の寸法を測りました。紋帳に千鳥だけの図はないため、この紋は「紋帳にない紋」です。図の一羽だけを、波を除いて描いています。
 
 舟 (`fune`) was measured from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, third row, third column from the right, ふ□), read on 2026-12-09. 1892年の紋帳32コマ（左頁、三段目、右から三列目）を2026年12月9日に読み、寸法を測りました。
 
@@ -1587,6 +1589,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 左二つ丁子巴 (`hidari-futatsu-choji-tomoe`) was measured from frame 12 of the 1892 crest book (right page, third row, second column from the right).
 組合せ二つ丁子 (`kumiawase-futatsu-choji`) was measured from frame 12 of the 1892 crest book (right page, second row, second column from the right).
+三つ割り陰合わせ丁子 (`mitsuwari-kage-awase-choji`) was measured from [frame 12 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/12) (right page, third row, fourth column from the right, 三ッワリ陰合セ丁子), read on 2026-12-31. 1892年の紋帳12コマ（右頁、三段目、右から四列目「三ッワリ陰合セ丁子」）を2026年12月31日に読み、寸法を測りました。
 太輪に蔓丁子 (`futowa-ni-tsuru-choji`) was measured from frame 12 of the 1892 crest book (right page, first row, fourth column from the right).
 太輪に丁子桐 (`futowa-ni-choji-giri`) was measured from frame 12 of the 1892 crest book (left page, second row, first column from the right).
 丸に三つ盛り丁子 (`maru-ni-mitsumori-choji`) was measured from frame 12 of the 1892 crest book (right page, fourth row, third column from the right).
@@ -1735,7 +1738,7 @@ These are stated as facts, not as legal advice, and the licence of this package 
 
 ## Crests measured from present-day pictures
 
-The shapes of these crests were measured, as numbers only, from present-day pictures, because the 1892 crest book has no cell for them in the same form; one of them, 千鳥, follows a construction from a modern manual, as its entry says. Some of the pictures are share-alike. No picture, scan or outline from any of those sources is included, but the dimensions read from them are in these drawings for as long as they ship.
+The shapes of these crests were measured, as numbers only, from present-day pictures, because the 1892 crest book has no cell for them in the same form. Some of the pictures are share-alike. No picture, scan or outline from any of those sources is included, but the dimensions read from them are in these drawings for as long as they ship.
 
 - 鳥居 (`torii`)
 - 三つ葉葵 (`mitsuba-aoi`) and 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`): the book's 37 right page, first row, first column faces the other way.
@@ -1745,7 +1748,6 @@ The shapes of these crests were measured, as numbers only, from present-day pict
 - 二つ引両 (`futatsu-hikiryo`) and 三つ引両 (`mitsu-hikiryo`)
 - 丸に籠目 (`maru-ni-kagome`)
 - 丸に井筒 (`maru-ni-izutsu`)
-- 千鳥 (`chidori`): the book has the plover only with waves (frame 23, left page, first row, second column from the right: 浪に千鳥) and no plover alone. Its drawing re-strikes, step by step, the compass construction shown in a modern crest-drawing manual; it is more than numbers read from a picture. It will be rebuilt from a public-domain source when one with a plain plover is found.
 - 丸に九曜 (`maru-ni-kuyo`): the book's 10 right page, first row, third column is plain, eight round discs about one.
 - 丸に三つ盛り亀甲に花菱 (`maru-ni-mitsumori-kikko-ni-hanabishi`): the book's 41 right page, first row, second column is the form without a ring, and the book has no ringed cell. Its drawing still uses the old bands (35, 25, 23 and 21), read as numbers only from the Wikimedia Commons pictures Japanese Crest mitumori Kikkou ni Hanabishi (CC BY-SA 3.0) and Japanese Crest Maru ni mitumori Kikkou ni Hanabishi (CC BY-SA 4.0), not the bands since measured from the book for 三つ盛り亀甲に花菱. Its ring is now the package's medium ring.
 

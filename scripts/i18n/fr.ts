@@ -573,6 +573,7 @@ export default {
     "futowa-ni-tsuru-choji": "Clous de girofle à vrilles dans un anneau épais",
     "mitsu-choji": "Trois clous de girofle",
     "mitsuwari-choji": "Clous de girofle en trois parties",
+    "mitsuwari-kage-awase-choji": "Clous de girofle en trois parties, réunis en contour",
     "mitsu-hanagata-choji": "Trois clous de girofle en forme de fleur",
     "sumitate-yotsu-choji": "Quatre clous de girofle posés sur la pointe",
     "itsutsu-choji": "Cinq clous de girofle",

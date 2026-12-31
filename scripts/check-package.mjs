@@ -104,7 +104,7 @@ if (crestName("mitsuba-aoi", "ja") !== "三つ葉葵" || term("tomoe")?.ja !== "
 if (findCrests({ motif: "paulownia" }).length < 3 || facets().frames.none < 10) throw new Error("/search answered wrongly");
 if (findCrests({ text: "キキョー紋" })[0]?.id !== "kikyo") throw new Error("/search did not rank the exact reading first");
 if (findBookCells([{ label: "いてふ菱", reading: "いちょうびし", frame: 5 }], "ichōbishi")[0]?.frame !== 5) throw new Error("/search did not find the book cell");
-const groups = await searchKamon("mitsuwari kage awase chōji");
+const groups = await searchKamon("12r3c4");
 if (groups[0]?.kind !== "book" || groups[0].items[0]?.id !== "12-R-3-4") throw new Error("/search did not load its book index from the installed package");
 for (const by of ["all", "shape", "motif", "frame", "arrangement"]) {
   const [first] = await similarTo("maru-ni-mitsuba-aoi", { by, limit: 1 });

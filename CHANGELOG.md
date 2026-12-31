@@ -6,6 +6,16 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.39.0] - 2026-12-31
+
+### Added
+
+- **三つ割り陰合わせ丁子 (`mitsuwari-kage-awase-choji`)**, three split cloves joined in outline, from frame 12 of the 1892 crest book. Every cell of that book now has a crest. 1892年の紋帳の12コマから、三つ割り陰合わせ丁子を加えました。これで、この紋帳に載っている家紋がすべてそろいました。
+
+### Changed
+
+- **The plover is drawn from the 1892 crest book.** 千鳥 (`chidori`) followed a modern manual before. It is now one of the three birds in 浪に千鳥 (plovers in waves), drawn without the waves, and it is the crest's second revision. 千鳥を、1892年の紋帳から描き直しました。これまでは、現代の家紋の作図の本に沿った図でした。新しい図は、「浪に千鳥」の三羽のうちの一羽を、波を除いて描いたものです。この紋の図は、改訂2になります。
+
 ## [1.38.0] - 2026-12-30
 
 ### Changed

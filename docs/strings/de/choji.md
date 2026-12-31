@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-choji` name | Drei Gewürznelken | 三つ丁子 (みつちょうじ) | Three cloves |
 | `mitsu-hanagata-choji` name | Drei blütenförmige Gewürznelken | 三つ花形丁子 (みつはながたちょうじ) | Three flower-shaped cloves |
 | `mitsuwari-choji` name | Dreigeteilte Gewürznelken | 三つ割り丁子 (みつわりちょうじ) | Three-part split cloves |
+| `mitsuwari-kage-awase-choji` name | Dreigeteilte Gewürznelken, im Umriss verbunden | 三つ割り陰合わせ丁子 (みつわりかげあわせちょうじ) | Three split cloves joined in outline |
 | `oikake-choji` name | Einander folgende Gewürznelken | 追いかけ丁子 (おいかけちょうじ) | Chasing cloves |
 | `sumitate-yotsu-choji` name | Vier Gewürznelken, über Eck gestellt | 隅立て四つ丁子 (すみたてよつちょうじ) | Four cloves in a corner-up layout |
 | `itsutsu-choji` name | Fünf Gewürznelken | 五つ丁子 (いつつちょうじ) | Five cloves |

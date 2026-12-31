@@ -5913,6 +5913,18 @@ Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake mon
 
 30 guides, 12 shapes, 121 steps.
 
+## Three split cloves joined in outline · 三つ割り陰合わせ丁子 (`mitsuwari-kage-awase-choji`)
+
+Three cloves in outline fill a circle, their buds toward the middle. Each has a cap on the rim, a round bud inward of it and a side petal to the left and right. The buds touch one another round a small opening. Neighbouring side petals meet inside the rim, and a single line runs on from there to the rim. The bud and both side petals have a short line apiece.
+
+輪郭の線だけで描いた三つの丁子を、つぼみを中心に向けて円の中に並べます。どの丁子も、円の縁に幅の広い花びらがあり、その内側に丸いつぼみ、左右に花びらが一枚ずつあります。つぼみどうしは触れ合い、中心に小さなすき間が残ります。となり合う丁子の横の花びらは、円の縁の手前で合わさり、そこから縁までは一本の線になります。つぼみと左右の花びらには、短い線が一本ずつあります。
+
+Measured: From frame 12 in crop pixels. The rim has a radius of 147.4 to the middle of its line, and the line is 4.4 wide. The three printed cloves were laid over one another, a third of a turn apart, and each part takes the mean of the three. The caps reach in to 90 to 95 pixels from the middle and are drawn at 92.5. The buds reach in to 8 to 14 and are drawn at 10. Neighbouring side petals meet 104 to 112 from the middle and are drawn meeting at 108, and one shared line runs on to the rim, as in all three places in the print. Two pairs of buds touch in the print and the third stands just apart. Here all three touch, 38 from the middle. The specks in the paper are left out.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, third row, fourth column from the right: 三ッワリ陰合セ丁子 (右頁、三段目、右から四列目「三ッワリ陰合セ丁子」); public domain (保護期間満了); read 2026-12-31.
+
+37 guides, 4 shapes, 57 steps.
+
 ## Chasing cloves · 追いかけ丁子 (`oikake-choji`)
 
 Draw one clove: a round head that bends and narrows to a point, and three round lobes round the head, the middle one largest and in front. Cut a short white line into each lobe. Turn the clove by thirds so that each point runs to the back of the next.
@@ -10096,15 +10108,19 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Plover · 千鳥 (`chidori`)
 
-A plump plover in flight, looking to the left, set out as the drawing manuals do: compass circles of set widths, each placed against the ones before, and the outline inked from their arcs. The head, the wing and the belly are three circles, and one long arc runs down the breast to the tail. Four circles are struck from outside: the saddle of the back, which touches the head and the wing; the bite under the wing tip; the notch of the tail; and the throat, through the point of the beak. The beak's upper edge is ruled from its point to touch the head. The eye is a white disc, the wing's line the white crescent between two circles, and each of the four claws the crescent between two circles that cross at its point.
+A plover in flight, looking up to the left. Eleven arcs go round the bird, each running smoothly into the next, with corners only at the beak, the tip of the wing and the tail. From the beak they pass over the head, the hollow of the neck and the long back to the wing tip, go round the bite under the wing, and return along the belly, the hollow before the tail, the breast and the throat. The eye is a white disc. Two legs stand below, each with two toes, as wide as the book's printed line.
 
-左を向いて飛ぶ、ふっくらした千鳥です。作図の本のとおり、決まった幅のコンパスの円を、前の円に合わせて順に置き、その弧をなぞって輪郭にします。頭、翼、腹は三つの円で、胸から尾までは長い弧一本です。外から描く円は四つあります。頭と翼に接する背のくぼみ、翼の先の下の切れ込み、尾の切れ込み、くちばしの先を通るのどです。くちばしの上の線は、先から、頭の円に接する直線にします。目は白い円、翼の線は二つの円の間に残る白い三日月で、四本の爪は、それぞれ先で交わる二つの円の間の三日月です。
+左上を向いて飛ぶ千鳥です。鳥の輪郭は、十一本の弧でできています。弧は次の弧へなめらかにつながり、角になるのは、くちばし、翼の先、尾の三か所だけです。輪郭は、くちばしから頭、首のくぼみ、長い背を通って翼の先へ進みます。そこから翼の下の切れ込みを回り、腹、尾の手前のくぼみ、胸、のどを経て、くちばしに戻ります。目は白い円です。下に足が二本あり、それぞれに指が二本あります。足と指の太さは、紋帳の図の線と同じです。
 
-Note: Its construction re-strikes the compass construction shown in a modern crest-drawing manual; it will be rebuilt from a public-domain source when one with a plain plover is found. (この千鳥の作図は、現代の家紋の作図の本にあるコンパスの作図と、同じ手順で描き直したものです。飾りのない千鳥がのっている、著作権の切れた資料が見つかったら、それをもとに作り直します。)
+Note: The bird keeps its pose from the book, with its head up to the left. The book draws it in outline, and here it is solid with a white eye. (頭を左上に向けた姿は、紋帳の図のままです。紋帳では輪郭だけの図ですが、ここでは塗りつぶし、目を白く抜きました。)
 
-Variant: No cell of its own in the 1892 crest book: the book has the plover only with waves, 浪に千鳥 (frame 23, left page, first row, second column), and no plover alone. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の千鳥は、波と組んだ「浪に千鳥」（23コマ、左頁、一段目、右から二列目）だけで、千鳥だけの図はありません。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。)
+Measured: From frame 23 in crop pixels, the lower right bird of the three. The beak is at (198.5, 212), the tip of the wing at (297, 264), the tail at (174.5, 274.8) and the eye at (218, 225.5), with a radius of 3.2. The arcs stay within 0.4 pixels of the middle of the printed line. The legs and toes are 4.4 pixels wide, as the line is. The circle round the bird has a radius of 62 pixels.
 
-24 guides, 3 shapes, 48 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, first row, second column from the right: 浪に千鳥, its lower right bird (左頁、一段目、右から二列目「浪に千鳥」の右下の一羽); public domain (保護期間満了); read 2026-12-30.
+
+Variant: No cell of its own in the 1892 crest book: the book has the plover only with waves, 浪に千鳥 (frame 23, left page, first row, second column from the right), and no plover alone. This is one bird of that cell, the lower right of its three, drawn without the waves. (1892年の紋帳に、この紋そのものの図はありません。紋帳の千鳥は、波と組んだ「浪に千鳥」（23コマ、左頁、一段目、右から二列目）だけで、千鳥だけの図はありません。この紋は、その図の三羽のうち右下の一羽を、波を除いて描いたものです。)
+
+24 guides, 1 shapes, 49 steps.
 
 ## Plovers in waves · 浪に千鳥 (`nami-ni-chidori`)
 

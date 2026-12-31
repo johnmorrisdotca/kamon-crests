@@ -1,4 +1,5 @@
 import { mutsuChojiBuild, yatsuChojiBuild, kokonotsuChojiBuild, chuwaNiMutsuChojiBuild } from "./drawn/choji-circles.ts";
+import { mitsuwariKageAwaseChojiBuild } from "./drawn/mitsuwari-kage-awase-choji.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -68,4 +69,22 @@ export const chuwaNiMutsuChoji = defineCrest({
   build(c) {
     chuwaNiMutsuChojiBuild(c);
   },
+});
+
+export const mitsuwariKageAwaseChoji = defineCrest({
+  id: "mitsuwari-kage-awase-choji",
+  name: { en: "Three split cloves joined in outline", ja: "三つ割り陰合わせ丁子" },
+  reading: "みつわりかげあわせちょうじ",
+  romaji: "mitsuwari kage awase chōji",
+  frame: "none",
+  motifs: [{ motif: "clove", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッワリ陰合セ丁子", "三ッワリ陰合丁子"],
+  construction: {
+    en: "Three cloves in outline fill a circle, their buds toward the middle. Each has a cap on the rim, a round bud inward of it and a side petal to the left and right. The buds touch one another round a small opening. Neighbouring side petals meet inside the rim, and a single line runs on from there to the rim. The bud and both side petals have a short line apiece.",
+    ja: "輪郭の線だけで描いた三つの丁子を、つぼみを中心に向けて円の中に並べます。どの丁子も、円の縁に幅の広い花びらがあり、その内側に丸いつぼみ、左右に花びらが一枚ずつあります。つぼみどうしは触れ合い、中心に小さなすき間が残ります。となり合う丁子の横の花びらは、円の縁の手前で合わさり、そこから縁までは一本の線になります。つぼみと左右の花びらには、短い線が一本ずつあります。",
+  },
+  measured: "From frame 12 in crop pixels. The rim has a radius of 147.4 to the middle of its line, and the line is 4.4 wide. The three printed cloves were laid over one another, a third of a turn apart, and each part takes the mean of the three. The caps reach in to 90 to 95 pixels from the middle and are drawn at 92.5. The buds reach in to 8 to 14 and are drawn at 10. Neighbouring side petals meet 104 to 112 from the middle and are drawn meeting at 108, and one shared line runs on to the rim, as in all three places in the print. Two pairs of buds touch in the print and the third stands just apart. Here all three touch, 38 from the middle. The specks in the paper are left out.",
+  source: { ...SHINSEN_MONCHO, frame: 12, place: { en: "right page, third row, fourth column from the right: 三ッワリ陰合セ丁子", ja: "右頁、三段目、右から四列目「三ッワリ陰合セ丁子」" }, read: "2026-12-31", measured: true },
+  build: mitsuwariKageAwaseChojiBuild,
 });

@@ -488,6 +488,7 @@ export const CREST_NAMES: CrestNames = {
   "mitsu-choji": "Tres clavos de olor",
   "mitsu-hanagata-choji": "Tres clavos de olor en forma de flor",
   "mitsuwari-choji": "Clavos de olor en tres partes",
+  "mitsuwari-kage-awase-choji": "Clavos de olor en tres partes, unidos en contorno",
   "oikake-choji": "Clavos de olor que se persiguen",
   "sumitate-yotsu-choji": "Cuatro clavos de olor con una esquina hacia arriba",
   "itsutsu-choji": "Cinco clavos de olor",

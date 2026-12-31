@@ -4,7 +4,6 @@ import { describe, expect, it } from "vitest";
 import { MANIFEST, manifest } from "./manifest";
 import { facets, findBookCells, findCrests, searchKamon } from "./search";
 import bookIndex from "../docs/coverage/book-1892.json";
-import bookStates from "../docs/coverage/book-1892-states.json";
 
 const queries = [
   ["三つ葉葵", "mitsuba-aoi"],
@@ -152,12 +151,9 @@ describe("catalogue relevance", () => {
   });
 });
 
-const statuses = bookStates.cells as Record<string, { status: string }>;
-const missing = bookIndex.filter(({ frame, page, row, col }) => statuses[`${frame}-${page}-${row}-${col}`].status === "missing");
-
-describe("undrawn book cells", () => {
+describe("book cells", () => {
   it.each(["三つ割り陰合わせ丁子", "三ッワリ陰合丁子", "ミツワリカゲアワセチョウジ", "mitsuwari kage awase chōji", "mituwari kage awase tyouji"])("ranks frame 12 R3C4 first for %s", (text) => {
-    expect(findBookCells(missing, text)[0]).toMatchObject({ frame: 12, page: "R", row: 3, col: 4 });
+    expect(findBookCells(bookIndex, text)[0]).toMatchObject({ frame: 12, page: "R", row: 3, col: 4 });
   });
 
   it("keeps the input order for empty text and ranks a cell's own name over a family match", () => {
@@ -198,9 +194,9 @@ const groupedQueries = [
   ["三つ盛り", "frames", "mitsumori"],
   ["ミツモリ", "frames", "mitsumori"],
   ["three clustered", "frames", "mitsumori"],
-  ["三つ割り陰合わせ丁子", "book", "12-R-3-4"],
+  ["三つ割り陰合わせ丁子", "crests", "mitsuwari-kage-awase-choji"],
   ["三ッワリ陰合丁子", "book", "12-R-3-4"],
-  ["mitsuwari kage awase chōji", "book", "12-R-3-4"],
+  ["mitsuwari kage awase chōji", "crests", "mitsuwari-kage-awase-choji"],
   ["12r3c4", "book", "12-R-3-4"],
   ["frame 12", "book", "12-R"],
   ["frame 12 right", "book", "12-R"],
@@ -251,7 +247,7 @@ describe("grouped search relevance", () => {
     for (const place of ["21-R-4-3", "21 R 4 c3", "21 R r4 c3"]) {
       expect(await firstTarget(place), place).toMatchObject({ kind: "book-cell", frame: 21, page: "R", row: 4, col: 3 });
     }
-    expect(await firstTarget("mitsuwari kage awase chōji")).toEqual({ kind: "book-cell", frame: 12, page: "R", row: 3, col: 4, status: "missing", crestId: null });
+    expect(await firstTarget("12r3c4")).toEqual({ kind: "book-cell", frame: 12, page: "R", row: 3, col: 4, status: "drawn", crestId: "mitsuwari-kage-awase-choji" });
     expect(await firstTarget("Uesugi Kenshin")).toEqual({ kind: "person", personId: "uesugi-kenshin", crestIds: [] });
     expect(await firstTarget("徳川")).toEqual({ kind: "clan", house: "徳川", personIds: ["tokugawa-ieyasu"] });
     expect(await firstTarget("Loading crests")).toEqual({ kind: "guide", guideId: "loading-crests" });

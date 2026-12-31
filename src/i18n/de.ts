@@ -488,6 +488,7 @@ export const CREST_NAMES: CrestNames = {
   "mitsu-choji": "Drei Gewürznelken",
   "mitsu-hanagata-choji": "Drei blütenförmige Gewürznelken",
   "mitsuwari-choji": "Dreigeteilte Gewürznelken",
+  "mitsuwari-kage-awase-choji": "Dreigeteilte Gewürznelken, im Umriss verbunden",
   "oikake-choji": "Einander folgende Gewürznelken",
   "sumitate-yotsu-choji": "Vier Gewürznelken, über Eck gestellt",
   "itsutsu-choji": "Fünf Gewürznelken",

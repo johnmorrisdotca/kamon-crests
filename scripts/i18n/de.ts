@@ -573,6 +573,7 @@ export default {
     "futowa-ni-tsuru-choji": "Rankende Gewürznelken im dicken Ring",
     "mitsu-choji": "Drei Gewürznelken",
     "mitsuwari-choji": "Dreigeteilte Gewürznelken",
+    "mitsuwari-kage-awase-choji": "Dreigeteilte Gewürznelken, im Umriss verbunden",
     "mitsu-hanagata-choji": "Drei blütenförmige Gewürznelken",
     "sumitate-yotsu-choji": "Vier Gewürznelken, über Eck gestellt",
     "itsutsu-choji": "Fünf Gewürznelken",

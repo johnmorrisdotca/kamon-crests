@@ -218,7 +218,7 @@
   {"frame": 12, "page": "R", "row": 3, "col": 1, "label": "ちがひ丁子", "name": "違い丁子", "reading": "ちがいちょうじ", "family": "丁子", "labelConfidence": "sure", "ourId": "chigai-choji"},
   {"frame": 12, "page": "R", "row": 3, "col": 2, "label": "左二ッ丁子巴", "name": "左二つ丁子巴", "reading": "ひだりふたつちょうじともえ", "family": "丁子", "labelConfidence": "sure", "ourId": "hidari-futatsu-choji-tomoe"},
   {"frame": 12, "page": "R", "row": 3, "col": 3, "label": "三ッ丁子", "name": "三つ丁子", "reading": "みつちょうじ", "family": "丁子", "labelConfidence": "sure", "ourId": "mitsu-choji"},
-  {"frame": 12, "page": "R", "row": 3, "col": 4, "label": "三ッワリ陰合丁子", "name": "三つ割り陰合わせ丁子", "reading": "みつわりかげあわせちょうじ", "family": "丁子", "labelConfidence": "likely", "ourId": null},
+  {"frame": 12, "page": "R", "row": 3, "col": 4, "label": "三ッワリ陰合丁子", "name": "三つ割り陰合わせ丁子", "reading": "みつわりかげあわせちょうじ", "family": "丁子", "labelConfidence": "likely", "ourId": "mitsuwari-kage-awase-choji"},
   {"frame": 12, "page": "R", "row": 4, "col": 1, "label": "丸にちがひ丁子", "name": "丸に違丁子", "reading": "まるにちがいちょうじ", "family": "丁子", "labelConfidence": "sure", "ourId": "maru-ni-chigai-choji"},
   {"frame": 12, "page": "R", "row": 4, "col": 2, "label": "右三ッ丁子巴", "name": "右三つ丁子巴", "reading": "みぎみつちょうじともえ", "family": "丁子", "labelConfidence": "sure", "ourId": "migi-mitsu-choji-tomoe"},
   {"frame": 12, "page": "R", "row": 4, "col": 3, "label": "丸に三ッ丁子", "name": "丸に三つ丁子", "reading": "まるにみつちょうじ", "family": "丁子", "labelConfidence": "sure", "ourId": "maru-ni-mitsumori-choji"},

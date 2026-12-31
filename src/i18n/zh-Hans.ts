@@ -488,6 +488,7 @@ export const CREST_NAMES: CrestNames = {
   "mitsu-choji": "三枚丁香",
   "mitsu-hanagata-choji": "三枚花形丁香",
   "mitsuwari-choji": "三分丁香",
+  "mitsuwari-kage-awase-choji": "阴线相接的三分丁香",
   "oikake-choji": "首尾相随的丁香",
   "sumitate-yotsu-choji": "以角朝上排列的四枚丁香",
   "itsutsu-choji": "五枚丁香",

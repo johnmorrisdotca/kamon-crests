@@ -488,6 +488,7 @@ export const CREST_NAMES: CrestNames = {
   "mitsu-choji": "정향 셋",
   "mitsu-hanagata-choji": "꽃 모양 정향 셋",
   "mitsuwari-choji": "세 갈래 정향",
+  "mitsuwari-kage-awase-choji": "윤곽선으로 맞댄 세 갈래 정향",
   "oikake-choji": "서로 뒤쫓는 정향",
   "sumitate-yotsu-choji": "모서리를 세운 정향 넷",
   "itsutsu-choji": "정향 다섯",

@@ -90,7 +90,7 @@ test("keeps the Book search and the catalogue search independent", async ({ page
   expect(new URL(page.url()).searchParams.get("q")).toBe(label);
 });
 
-test("ranks descriptions, filters by first kana, and links to an undrawn book cell", async ({ page }) => {
+test("ranks descriptions, filters by first kana, and finds a crest by its reading", async ({ page }) => {
   await page.goto("/?lang=en&q=three+hollyhock+leaves+in+a+ring");
   const search = page.getByTestId("search");
   const tiles = page.getByTestId("grid").locator(".tile");
@@ -112,11 +112,7 @@ test("ranks descriptions, filters by first kana, and links to an undrawn book ce
   await kana.getByRole("button", { name: /^Any/ }).click();
   await expect(toggle).toHaveText("Filters (1)");
   await search.fill("mitsuwari kageawase chōji");
-  const undrawn = page.getByRole("region", { name: WORDS.en.search_book_title });
-  await expect(undrawn.getByRole("link", { name: "三つ割り陰合わせ丁子", exact: true })).toBeVisible();
-  await undrawn.getByRole("link", { name: "三つ割り陰合わせ丁子", exact: true }).click();
-  await expect(page.locator("[data-family-tabs]").getByRole("tab", { name: WORDS.en.pageBook })).toHaveAttribute("aria-selected", "true");
-  await expect(page.locator("#cell-12-R-3-4")).toBeFocused();
+  await expect(tiles.first()).toHaveAttribute("data-id", "mitsuwari-kage-awase-choji");
 });
 
 test("wraps the filter rows on a phone and keeps the two count fields together", async ({ page }) => {

@@ -33,7 +33,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Bamboo](take.md) | 竹 | 5 |
 | [Tachibana citrus](tachibana.md) | 橘 | 24 |
 | [Tea fruit](cha-no-mi.md) | 茶の実 | 15 |
-| [Clove](choji.md) | 丁子 | 29 |
+| [Clove](choji.md) | 丁子 | 30 |
 | [Ivy](tsuta.md) | 蔦 | 23 |
 | [Clematis](tessen.md) | 鉄線 | 9 |
 | [Chili pepper](togarashi.md) | 唐辛子 | 2 |
