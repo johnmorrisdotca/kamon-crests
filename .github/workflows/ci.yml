@@ -5,8 +5,18 @@ on:
   pull_request:
 permissions:
   contents: read
+# A newer push to a pull request ends the older run. Runs on main never end each other.
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
 jobs:
+  # When the pull request already passed with exactly these files, main does not test them again.
+  tested:
+    uses: johnmorrisdotca/kazoku-ui/.github/workflows/tested.yml@67791a72962f350622fc230677a8b77c7850c412
+    permissions: { actions: read, contents: read }
   check:
+    needs: tested
+    if: needs.tested.outputs.same != 'yes'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -25,6 +35,8 @@ jobs:
           git add -N src docs
           git diff --exit-code -- src docs README.md package.json ':(exclude,glob)docs/strings/*/CHANGED.md'
   demo:
+    needs: tested
+    if: needs.tested.outputs.same != 'yes'
     runs-on: ubuntu-latest
     container: mcr.microsoft.com/playwright:v1.64.0-noble
     strategy:
@@ -53,6 +65,8 @@ jobs:
           KAMON_TEST_PORT: 8451
         run: pnpm exec playwright test --project=${{ matrix.project }}
   usage:
+    needs: tested
+    if: needs.tested.outputs.same != 'yes'
     runs-on: ubuntu-latest
     container: mcr.microsoft.com/playwright:v1.64.0-noble
     steps:
@@ -70,6 +84,8 @@ jobs:
         timeout-minutes: 15
         run: pnpm test:usage
   package:
+    needs: tested
+    if: needs.tested.outputs.same != 'yes'
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
