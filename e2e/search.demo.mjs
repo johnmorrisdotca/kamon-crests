@@ -15,7 +15,7 @@ test("opens grouped search from the catalogue and follows a motif family filter"
   await expect(page.getByTestId("place-name")).toContainText("Paulownia");
 });
 
-test("opens an undrawn book cell from the Japanese grouped search", async ({ page }) => {
+test("opens a book cell from the Japanese grouped search", async ({ page }) => {
   const query = new URLSearchParams({ q: "三ッワリ陰合丁子", lang: "ja" });
   await page.goto(`/search/?${query}`);
   await expect(page.getByRole("heading", { name: /^紋帳のページと図柄/ })).toBeVisible();

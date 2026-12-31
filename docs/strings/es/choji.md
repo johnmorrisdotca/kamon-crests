@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-choji` name | Tres clavos de olor | 三つ丁子 (みつちょうじ) | Three cloves |
 | `mitsu-hanagata-choji` name | Tres clavos de olor en forma de flor | 三つ花形丁子 (みつはながたちょうじ) | Three flower-shaped cloves |
 | `mitsuwari-choji` name | Clavos de olor en tres partes | 三つ割り丁子 (みつわりちょうじ) | Three-part split cloves |
+| `mitsuwari-kage-awase-choji` name | Clavos de olor en tres partes, unidos en contorno | 三つ割り陰合わせ丁子 (みつわりかげあわせちょうじ) | Three split cloves joined in outline |
 | `oikake-choji` name | Clavos de olor que se persiguen | 追いかけ丁子 (おいかけちょうじ) | Chasing cloves |
 | `sumitate-yotsu-choji` name | Cuatro clavos de olor con una esquina hacia arriba | 隅立て四つ丁子 (すみたてよつちょうじ) | Four cloves in a corner-up layout |
 | `itsutsu-choji` name | Cinco clavos de olor | 五つ丁子 (いつつちょうじ) | Five cloves |

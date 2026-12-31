@@ -1587,6 +1587,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 左二つ丁子巴 (`hidari-futatsu-choji-tomoe`) was measured from frame 12 of the 1892 crest book (right page, third row, second column from the right).
 組合せ二つ丁子 (`kumiawase-futatsu-choji`) was measured from frame 12 of the 1892 crest book (right page, second row, second column from the right).
+三つ割り陰合わせ丁子 (`mitsuwari-kage-awase-choji`) was measured from [frame 12 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/12) (right page, third row, fourth column from the right, 三ッワリ陰合セ丁子), read on 2026-12-31. 1892年の紋帳12コマ（右頁、三段目、右から四列目「三ッワリ陰合セ丁子」）を2026年12月31日に読み、寸法を測りました。
 太輪に蔓丁子 (`futowa-ni-tsuru-choji`) was measured from frame 12 of the 1892 crest book (right page, first row, fourth column from the right).
 太輪に丁子桐 (`futowa-ni-choji-giri`) was measured from frame 12 of the 1892 crest book (left page, second row, first column from the right).
 丸に三つ盛り丁子 (`maru-ni-mitsumori-choji`) was measured from frame 12 of the 1892 crest book (right page, fourth row, third column from the right).

@@ -1177,6 +1177,7 @@
   "mitsuwari-icho": [{"revision":1,"version":"1.31.0","hash":"f722981fc997d428"}],
   "mitsuwari-ishidatami": [{"revision":1,"version":"0.31.0","hash":"c8cde8e967e658e0"}],
   "mitsuwari-ka": [{"revision":1,"version":"1.28.0","hash":"e4116ed9093f084d"}],
+  "mitsuwari-kage-awase-choji": [{"revision":1,"version":"next","hash":"ed3bba6330878d48"}],
   "mitsuwari-kage-janome": [{"revision":1,"version":"0.37.0","hash":"50b304d9cf79bcb8"}],
   "mitsuwari-karahana": [{"revision":1,"version":"0.36.0","hash":"bc5d85266fc9f872"}],
   "mitsuwari-kuchinashi": [{"revision":1,"version":"0.31.0","hash":"33d8e73616fd4ac8"},{"revision":2,"version":"1.32.0","hash":"b7a85302a2f9ee45"}],

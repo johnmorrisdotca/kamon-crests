@@ -1,6 +1,6 @@
 # The catalogue
 
-1682 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. `Origin` is `book` for a crest with a cell of its own in the 1892 or the 1891 crest book and `variant` for one with none (the record's `origin`); a variant's provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1683 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. `Origin` is `book` for a crest with a cell of its own in the 1892 or the 1891 crest book and `variant` for one with none (the record's `origin`); a variant's provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | Origin | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -479,6 +479,7 @@
 | 603 | `mitsu-choji` | book | 三つ丁子 | Three cloves | choji | count | none | clove ×3 | 2398 |
 | 1631 | `mitsu-hanagata-choji` | book | 三つ花形丁子 | Three flower-shaped cloves | choji | count | none | clove ×3 | 9061 |
 | 1632 | `mitsuwari-choji` | book | 三つ割り丁子 | Three-part split cloves | choji | count | none | clove ×3 | 5073 |
+| 1684 | `mitsuwari-kage-awase-choji` | book | 三つ割り陰合わせ丁子 | Three split cloves joined in outline | choji | count | none | clove ×3 | 5217 |
 | 1381 | `oikake-choji` | book | 追いかけ丁子 | Chasing cloves | choji | count | none | clove ×3 | 3209 |
 | 604 | `sumitate-yotsu-choji` | book | 隅立て四つ丁子 | Four cloves in a corner-up layout | choji | count | none | clove ×4 | 3224 |
 | 605 | `itsutsu-choji` | book | 五つ丁子 | Five cloves | choji | count | none | clove ×5 | 4018 |

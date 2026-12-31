@@ -5913,6 +5913,18 @@ Measured from 明治新撰伊呂波分紋帳大全 (Meiji shinsen Iroha-wake mon
 
 30 guides, 12 shapes, 121 steps.
 
+## Three split cloves joined in outline · 三つ割り陰合わせ丁子 (`mitsuwari-kage-awase-choji`)
+
+Three cloves in outline fill a circle, their buds toward the middle. Each has a cap on the rim, a round bud inward of it and a side petal to the left and right. The buds touch one another round a small opening. Neighbouring side petals meet inside the rim, and a single line runs on from there to the rim. The bud and both side petals have a short line apiece.
+
+輪郭の線だけで描いた三つの丁子を、つぼみを中心に向けて円の中に並べます。どの丁子も、円の縁に幅の広い花びらがあり、その内側に丸いつぼみ、左右に花びらが一枚ずつあります。つぼみどうしは触れ合い、中心に小さなすき間が残ります。となり合う丁子の横の花びらは、円の縁の手前で合わさり、そこから縁までは一本の線になります。つぼみと左右の花びらには、短い線が一本ずつあります。
+
+Measured: From frame 12 in crop pixels. The rim has a radius of 147.4 to the middle of its line, and the line is 4.4 wide. The three printed cloves were laid over one another, a third of a turn apart, and each part takes the mean of the three. The caps reach in to 90 to 95 pixels from the middle and are drawn at 92.5. The buds reach in to 8 to 14 and are drawn at 10. Neighbouring side petals meet 104 to 112 from the middle and are drawn meeting at 108, and one shared line runs on to the rim, as in all three places in the print. Two pairs of buds touch in the print and the third stands just apart. Here all three touch, 38 from the middle. The specks in the paper are left out.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, third row, fourth column from the right: 三ッワリ陰合セ丁子 (右頁、三段目、右から四列目「三ッワリ陰合セ丁子」); public domain (保護期間満了); read 2026-12-31.
+
+37 guides, 4 shapes, 57 steps.
+
 ## Chasing cloves · 追いかけ丁子 (`oikake-choji`)
 
 Draw one clove: a round head that bends and narrows to a point, and three round lobes round the head, the middle one largest and in front. Cut a short white line into each lobe. Turn the clove by thirds so that each point runs to the back of the next.

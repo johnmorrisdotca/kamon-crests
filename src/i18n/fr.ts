@@ -488,6 +488,7 @@ export const CREST_NAMES: CrestNames = {
   "mitsu-choji": "Trois clous de girofle",
   "mitsu-hanagata-choji": "Trois clous de girofle en forme de fleur",
   "mitsuwari-choji": "Clous de girofle en trois parties",
+  "mitsuwari-kage-awase-choji": "Clous de girofle en trois parties, réunis en contour",
   "oikake-choji": "Clous de girofle se poursuivant",
   "sumitate-yotsu-choji": "Quatre clous de girofle posés sur la pointe",
   "itsutsu-choji": "Cinq clous de girofle",

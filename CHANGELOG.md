@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **三つ割り陰合わせ丁子 (`mitsuwari-kage-awase-choji`)**, three split cloves joined in outline, from frame 12 of the 1892 crest book. Every cell of that book now has a crest. 1892年の紋帳の12コマから、三つ割り陰合わせ丁子を加えました。これで、この紋帳に載っている家紋がすべてそろいました。
+
 ## [1.38.0] - 2026-12-30
 
 ### Changed

@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-choji` name | 정향 셋 | 三つ丁子 (みつちょうじ) | Three cloves |
 | `mitsu-hanagata-choji` name | 꽃 모양 정향 셋 | 三つ花形丁子 (みつはながたちょうじ) | Three flower-shaped cloves |
 | `mitsuwari-choji` name | 세 갈래 정향 | 三つ割り丁子 (みつわりちょうじ) | Three-part split cloves |
+| `mitsuwari-kage-awase-choji` name | 윤곽선으로 맞댄 세 갈래 정향 | 三つ割り陰合わせ丁子 (みつわりかげあわせちょうじ) | Three split cloves joined in outline |
 | `oikake-choji` name | 서로 뒤쫓는 정향 | 追いかけ丁子 (おいかけちょうじ) | Chasing cloves |
 | `sumitate-yotsu-choji` name | 모서리를 세운 정향 넷 | 隅立て四つ丁子 (すみたてよつちょうじ) | Four cloves in a corner-up layout |
 | `itsutsu-choji` name | 정향 다섯 | 五つ丁子 (いつつちょうじ) | Five cloves |

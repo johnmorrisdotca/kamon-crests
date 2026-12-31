@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-choji` name | Trois clous de girofle | 三つ丁子 (みつちょうじ) | Three cloves |
 | `mitsu-hanagata-choji` name | Trois clous de girofle en forme de fleur | 三つ花形丁子 (みつはながたちょうじ) | Three flower-shaped cloves |
 | `mitsuwari-choji` name | Clous de girofle en trois parties | 三つ割り丁子 (みつわりちょうじ) | Three-part split cloves |
+| `mitsuwari-kage-awase-choji` name | Clous de girofle en trois parties, réunis en contour | 三つ割り陰合わせ丁子 (みつわりかげあわせちょうじ) | Three split cloves joined in outline |
 | `oikake-choji` name | Clous de girofle se poursuivant | 追いかけ丁子 (おいかけちょうじ) | Chasing cloves |
 | `sumitate-yotsu-choji` name | Quatre clous de girofle posés sur la pointe | 隅立て四つ丁子 (すみたてよつちょうじ) | Four cloves in a corner-up layout |
 | `itsutsu-choji` name | Cinq clous de girofle | 五つ丁子 (いつつちょうじ) | Five cloves |
