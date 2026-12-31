@@ -88,8 +88,8 @@ test("keeps the rest in tabs: About, Draw, Variants, Similar crests and Use, eac
   const tabs = page.getByTestId("detail").getByRole("tab");
   await expect(tabs).toHaveText(["About", "Draw", /^Variants · \d+$/, "Similar crests", "Use"]);
   const variantCount = Number((await tabs.nth(2).innerText()).replace("Variants · ", ""));
-  await expect(page.getByTestId("detail-facts")).toHaveText("Hard · Steps 154 · Symmetry mirror");
-  await expect(page.getByTestId("detail-origin")).toBeVisible();
+  await expect(page.getByTestId("detail-facts")).toHaveText("Hard · Steps 221 · Symmetry mirror");
+  await expect(page.getByTestId("detail-origin")).toBeHidden();
   await expect(page.getByTestId("detail-book")).toBeVisible();
   await expect(page.getByTestId("construction-note")).toBeVisible();
   await expect(page.getByRole("button", { name: "Add to shortlist" })).toBeVisible();
