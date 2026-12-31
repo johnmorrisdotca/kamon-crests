@@ -11,7 +11,7 @@ export type { WorksheetOptions } from "./worksheet";
 export { crestBooklet, crestWorksheet } from "./worksheet";
 
 /**
- * Artwork and size choices shared by both export formats. Lengths for crop and padding are in the original 200-unit drawing.
+ * Artwork and size options shared by both export formats. Lengths for crop and padding are in the original 200-unit drawing.
  *
  * @example
  * ```ts
@@ -25,15 +25,15 @@ export interface CrestExportOptions {
   drawing?: { revision: number; shapes: readonly Shape[]; description: { en: string; ja: string } };
   /** Ink as a CSS hex or rgb colour. Defaults to black. */
   color?: string;
-  /** Paper above transparency, as a CSS hex or rgb colour. Leave out for transparency. */
+  /** Background (paper) colour, as a CSS hex or rgb colour. Omit for transparency. */
   background?: string;
   /** Swap ink and paper. With default colours the artwork is white on black. */
   reversed?: boolean;
-  /** When reversing, paint the original ink as a disc centred on the artwork's original page, using this radius in drawing units. */
+  /** When reversed, paint the original ink colour as a disc centred on the artwork's original page, using this radius in drawing units. */
   discRadius?: number;
   /** Ink inside the reversed disc when it differs from the paper outside it. */
   discColor?: string;
-  /** Leave out the separate enclosing ring when the crest has a ring and other parts. */
+  /** Set to `false` to leave out the separate enclosing ring when the crest has a ring and other parts. */
   ring?: boolean;
   /** Export just this shape part, such as "frame" or "tomoe". */
   part?: string;
@@ -45,7 +45,7 @@ export interface CrestExportOptions {
   crop?: "original" | "ink";
   /** Minimum space around the ink when cropped. Defaults to 4 units. */
   padding?: number;
-  /** SVG print width and height. Leave out for a scalable SVG without fixed dimensions. */
+  /** SVG print width and height. Omit for a scalable SVG without fixed dimensions. */
   millimeters?: number;
   /** Which language comes first in the bilingual title and description. */
   language?: "en" | "ja";

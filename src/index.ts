@@ -17,7 +17,7 @@ const ID_SET: ReadonlySet<string> = new Set(CREST_IDS);
 const CDN = `https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@${VERSION.split(".")[0]}/dist/svg`;
 
 /**
- * Where `crestUrl` finds the SVG files: a folder holding `<id>.svg`.
+ * Options for `crestUrl`: the folder that contains the `<id>.svg` files.
  *
  * @example
  * ```ts
@@ -29,18 +29,18 @@ const CDN = `https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@${VERSIO
  */
 export interface CrestUrlOptions {
   /**
-   * The folder's address, with or without a trailing slash. Left out, it is this major version on the jsDelivr CDN,
-   * `https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@1/dist/svg`. A page that copies
-   * `node_modules/@johnmorrisdotca/kamon-crests/dist/svg` into its own files names that folder, such as `"/crests"`.
+   * The folder's address, with or without a trailing slash. Defaults to this major version on the jsDelivr CDN,
+   * `https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@1/dist/svg`. If you copy
+   * `node_modules/@johnmorrisdotca/kamon-crests/dist/svg` into your own files, pass that folder, such as `"/crests"`.
    */
   base?: string;
 }
 
 /**
- * True for one of the ids of a crest, written exactly as this package writes it: lower case, with hyphens.
+ * Checks for an exact crest id: lower case, with hyphens.
  *
  * @param value - Anything.
- * @returns `true` when `value` is a string in `CREST_IDS`, and `false` for anything else, never throwing.
+ * @returns `true` when `value` is a string in `CREST_IDS`, and `false` for anything else. Never throws.
  *
  * @example
  * ```ts
@@ -53,11 +53,12 @@ export interface CrestUrlOptions {
 export const isCrestId = (value: unknown): value is CrestId => typeof value === "string" && ID_SET.has(value);
 
 /**
- * The id of a crest, from an id written loosely: either case, with spaces or underscores for the hyphens, and
- * surrounding space ("Mitsuba Aoi", " maru_ni_juji ").
+ * Normalizes a loosely written crest id: any case, spaces or underscores for hyphens, and surrounding space ("Mitsuba Aoi", "
+ * maru_ni_juji ").
  *
  * @param input - An id, loosely written.
- * @returns The id as this package writes it, or `null` when it is not one. An id that was renamed gives the id it became (`RENAMED_IDS` in `/manifest` lists them). Names and aliases are `findCrests`'s to resolve.
+ * @returns The canonical id, or `null` if the input is not an id. An id that was renamed gives the id it became (`RENAMED_IDS` in
+ * `/manifest` lists them). To look up names and aliases, use `findCrests`.
  * @throws TypeError when `input` is not a string.
  *
  * @example
@@ -75,12 +76,12 @@ export const crestId = (input: string): CrestId | null => {
 };
 
 /**
- * The address of a crest's SVG file, for an `<img src>` or a CSS `url()`: on the jsDelivr CDN by default, or in a
+ * The URL of a crest's SVG file, for an `<img src>` or a CSS `url()`: on the jsDelivr CDN by default, or in a
  * folder of your own. The file is the same SVG as the module's string.
  *
  * @param id - A crest's id, loosely written.
- * @param options - `base`, the folder holding the `<id>.svg` files; the CDN when left out.
- * @returns The address (`…/janome.svg`), or `null` when there is no such crest.
+ * @param options - `base`, the folder that contains the `<id>.svg` files; defaults to the CDN.
+ * @returns The URL (`…/janome.svg`), or `null` when there is no such crest.
  * @throws TypeError when `id` or `base` is not a string.
  *
  * @example

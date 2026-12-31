@@ -25,12 +25,12 @@ export interface Term {
   reading: string;
   /** The Japanese in Hepburn romaji. */
   romaji: string;
-  /** What it is, in a line. */
+  /** A one-line description. */
   about: { en: string; ja: string };
 }
 
 /**
- * A language the step captions, the part names and the controls can be read in.
+ * A language supported by step captions, part names and player controls.
  *
  * @example
  * ```ts
@@ -43,7 +43,7 @@ export interface Term {
 export type Lang = (typeof LANGUAGES)[number];
 
 /**
- * A motif is a term with a kind: what sort of thing it is.
+ * A term with a kind: what sort of thing the motif is.
  *
  * @example
  * ```ts
@@ -60,8 +60,7 @@ const t = (id: string, en: string, ja: string, reading: string, romaji: string, 
 const m = (kind: MotifTerm["kind"], term: Term): MotifTerm => ({ ...term, kind });
 
 /**
- * The frames: what, if anything, surrounds a crest's motif. A ring is a 丸 (maru), and a crest in one is said
- * "maru ni ...", "... in a circle".
+ * The frames that can surround a crest's motif. A ring is a 丸 (maru), and a crest in one is called "maru ni ..." ("... in a circle").
  *
  * @example
  * ```ts
@@ -83,7 +82,7 @@ export const FRAMES: readonly Term[] = [
 ];
 
 /**
- * The motifs: what the crest is a picture of. A motif is a plant, an animal, a made thing, a plain shape, or something
+ * The motifs: what a crest depicts. A motif is a plant, an animal, a made thing, a plain shape, or something
  * in the sky.
  *
  * @example
@@ -288,7 +287,7 @@ export const MOTIFS: readonly MotifTerm[] = [
 ];
 
 /**
- * How a motif is set out: alone, turned about the centre, crossed, hanging and so on.
+ * How a motif is arranged: alone, turned about the centre, crossed, hanging and so on.
  *
  * @example
  * ```ts
@@ -395,7 +394,7 @@ const find = (list: readonly Term[], id: string): Term | undefined => list.find(
  * A frame, a motif, an arrangement or a turn by its id.
  *
  * @param id - A term's id: "ring-thin", "paulownia", "crossed", "left".
- * @returns The term with its names, reading and the line saying what it is; `null` when no vocabulary has that id.
+ * @returns The term with its names, reading and one-line description; `null` when no vocabulary has that id.
  *
  * @example
  * ```ts
@@ -1777,7 +1776,7 @@ const FRAME_NAME: Record<Lang, string> = {
 };
 
 /**
- * A part's name in a language. English when that language has no name for it, and the id when it is not a part.
+ * A part's name in a language. Falls back to English if the language has no name for it, and to the id if it is not a part.
  * `"frame"` is the word for a crest's frame.
  *
  * @param id - A term's id (`"paulownia"`, `"crossed"`, `"left"`), an origin (`"book"`, `"variant"`) or `"frame"`.

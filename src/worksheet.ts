@@ -380,7 +380,7 @@ const sheets = (record: CrestRecord, source: Construction, { width, height, lang
 };
 
 /**
- * A vector PDF with the finished crest, its construction, numbered compass widths and steps.
+ * Returns a vector PDF with the finished crest, its construction, numbered compass widths and steps.
  * Print at 100% and check the 100 mm line before setting the compass.
  *
  * @param id - The crest id, loosely written, as for `crestSteps`.

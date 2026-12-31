@@ -9,7 +9,7 @@ import { animatedSvg, durationOf, EXITS, firstRepeat, fullBuilt, loopSeconds, sa
 import type { AnimateOptions, Construction, Exit, Guide, Shape, Step } from "./render";
 
 /**
- * The words that say what a step does, for a caption under the drawing, naming the phase it belongs to: the underdrawing
+ * Returns a caption that describes a step and names its phase: the underdrawing
  * ("Guide lines: set the compass to width 2, put its point on 2, strike the circle", "Guide lines: rule the parallel lines, edge
  * to edge, from the top down"), "Trace only what is needed", "Thicken the outline", "Fill the wood sorrel", "Finished: erase the
  * guide lines".
@@ -83,7 +83,7 @@ export const stepCaption = (step: Step, construction: Construction, lang: Lang =
 };
 
 /**
- * The step a given time into the animation is at.
+ * Returns the step at a given time in the animation.
  *
  * @param construction - A construction.
  * @param seconds - Seconds from the start, at speed 1.
@@ -108,7 +108,7 @@ export const stepAt = (construction: Construction, seconds: number): number => {
 };
 
 /**
- * One part of a crest shown alone: the same construction with only that part's steps, so that drawing it (`stepSvg`,
+ * Returns one part of a crest on its own: the same construction with only that part's steps, so that drawing it (`stepSvg`,
  * `animatedSvg`) strikes that part's guides and draws that part's shapes, the unit first and then its turn, and leaves the rest
  * of the crest faint. `rest` is the step to hold it at: everything of the part drawn and its guides still there.
  *

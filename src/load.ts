@@ -13,10 +13,10 @@ const idOf = (id: string): string => currentId(mustBeString(id, "id").trim().toL
 const isEmpty = (options: PaintOptions | undefined): boolean => options === undefined || (options.color === undefined && options.background === undefined && options.title === undefined);
 
 /**
- * A crest's SVG string by its id, loaded when asked for: one dynamic import of `/crests/<id>`.
+ * A crest's SVG string by its id, loaded on demand: one dynamic import of `/crests/<id>`.
  *
  * @param id - A crest's id, loosely written: "mitsuba-aoi", "Mitsuba Aoi".
- * @param options - `color`, `background` and `title`, as for `paint()`; the crest as it is when left out.
+ * @param options - `color`, `background` and `title`, as for `paint()`; the crest is unchanged if omitted.
  * @returns A promise of the SVG string, or of `null` when there is no such crest.
  * @throws TypeError, synchronously, when `id` is not a string or an option is not valid.
  *
@@ -39,7 +39,7 @@ export const crest = (id: string, options?: PaintOptions): Promise<string | null
 };
 
 /**
- * A crest as a `data:` URI by its id, loaded when asked for: ready for an `<img src>` or a CSS `url()`.
+ * A crest as a `data:` URI by its id, loaded on demand: ready for an `<img src>` or a CSS `url()`.
  *
  * @param id - A crest's id, loosely written.
  * @param options - As for `paint()`.
@@ -87,8 +87,8 @@ export const crestSteps = (id: string): Promise<Construction | null> => {
 };
 
 /**
- * How a crest is constructed, in a line in each language: the text that goes with its steps. It is not on the manifest's records,
- * and loads with the crest's steps (the same file as `crestSteps()`, fetched once), so a page that never shows it never pays for it.
+ * A one-line construction note for a crest, in each language. It is kept out of the manifest records to keep them small, and loads
+ * from the same file as `crestSteps()`, fetched once.
  *
  * @param id - A crest's id, loosely written.
  * @returns A promise of `{ en, ja }`, or of `null` when there is no such crest.
@@ -111,8 +111,8 @@ export const crestConstruction = (id: string): Promise<{ en: string; ja: string 
 };
 
 /**
- * A crest drawn as it is constructed: an SVG with its own CSS animation that draws the layout guides, traces each
- * shape and fills it in, then rubs the guides out. When it ends, and wherever animation is not run, it is the finished crest.
+ * A crest's construction animation: an SVG with its own CSS animation that draws the layout guides, traces and fills each shape,
+ * then erases the guides. At the end, and where animation does not run, it shows the finished crest.
  *
  * @param id - A crest's id, loosely written.
  * @param options - `speed`, `loop`, `id` (a name for its styles when several are on one page) and `guides`, as for `animatedSvg()`; and `color`, `background` and `title`, as for `paint()`.
@@ -138,7 +138,7 @@ export const animatedCrest = (id: string, options: AnimatedOptions = {}): Promis
 };
 
 /**
- * What `animatedCrest()` takes: how it plays, and how it is painted.
+ * Options for `animatedCrest()`: playback and colours.
  *
  * @example
  * ```ts

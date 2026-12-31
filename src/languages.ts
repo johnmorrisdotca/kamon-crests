@@ -1,6 +1,6 @@
 // Captions, part names and controls use the same language codes as the optional catalogue entries.
 /**
- * The language codes that have an /i18n/<lang> entry.
+ * The language codes that have an /i18n/<lang> entry point.
  *
  * @example
  * ```ts

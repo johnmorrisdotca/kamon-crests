@@ -9,7 +9,7 @@ import { ARRANGEMENTS, FRAMES, MOTIFS, ORIGINS, TURNS, countName, term } from ".
 import { fold, hiragana, romanizeKana, searchField, searchText, textMatch, textWords } from "./search-text.js";
 
 /**
- * A count to search or sort by: one of a crest's `stats` that is a number.
+ * A numeric field of a crest's `stats`, for searching or sorting.
  *
  * @example
  * ```ts
@@ -22,7 +22,7 @@ import { fold, hiragana, romanizeKana, searchField, searchText, textMatch, textW
 export type CrestCount = Exclude<keyof CrestStats, "symmetry">;
 
 /**
- * How many of a count a search asks for: exactly a number, or a range with a least (`min`), a most (`max`) or both.
+ * A count to match: an exact number, or a range with `min`, `max` or both.
  *
  * @example
  * ```ts
@@ -36,9 +36,9 @@ export type CrestCount = Exclude<keyof CrestStats, "symmetry">;
 export type CountRange = number | { min?: number; max?: number };
 
 /**
- * What `findCrests()` asks. Every field that is given must match (and); a field that takes several values matches
- * any of them (or). The motif's own fields (`motif`, `motifKind`, `count`, `arrangement`, `turn`) must match the same motif of the
- * crest: `{ motif: "crescent", count: 3 }` is three crescents, not a crescent and three of something else. Left out, a field asks nothing.
+ * The query for `findCrests()`. Every given field must match (AND); a field with several values matches any of them (OR). The
+ * motif's own fields (`motif`, `motifKind`, `count`, `arrangement`, `turn`) must match the same motif of the
+ * crest: `{ motif: "crescent", count: 3 }` is three crescents, not a crescent and three of something else. Omitted fields are ignored.
  *
  * @example
  * ```ts
@@ -69,7 +69,7 @@ export interface CrestQuery extends Partial<Record<CrestCount, CountRange>> {
   arrangement?: string | string[];
   /** Which way a motif turns. */
   turn?: "left" | "right";
-  /** Words in the name of a family or clan that bore it: "Tokugawa", "徳川". (The crests of one motif are `motifFamily`.) */
+  /** Words in the name of a family or clan that used it: "Tokugawa", "徳川". (The crests of one motif are `motifFamily`.) */
   family?: string;
   /** A motif family's id, or several: "fuji" for every wisteria, the crest and its variants (see `MOTIF_FAMILIES`). */
   motifFamily?: string | string[];
@@ -80,9 +80,9 @@ export interface CrestQuery extends Partial<Record<CrestCount, CountRange>> {
   /** True for crests that have a present-day user; a kind ("company", "government", "shrine-temple", "town", "team", "other") for crests used by that kind. */
   usedBy?: boolean | "company" | "government" | "shrine-temple" | "town" | "team" | "other";
   /**
-   * Put the crests found in order of a count rather than of the catalogue: `score`, `meter`, `grade`, `circles`, `lines`, `arcs`, `steps`,
-   * `widths` or `fills`. `strokes` is circles, lines and arcs together, as a dictionary orders kanji by their strokes. Crests that
-   * tie keep the catalogue's order; `rankCrests()` breaks ties by the steps.
+   * Sort the results by a count instead of catalogue order: `score`, `meter`, `grade`, `circles`, `lines`, `arcs`, `steps`,
+   * `widths` or `fills`. `strokes` is circles, lines and arcs together, as a dictionary orders kanji by their strokes. Ties keep
+   * catalogue order; `rankCrests()` breaks ties by the steps.
    */
   sort?: CrestCount | "strokes";
   /** With `sort`: `asc` (the default) puts the fewest first, `desc` the most. */
@@ -300,9 +300,9 @@ const matchQuery = (query: CrestQuery) => {
 };
 
 /**
- * Finds crests by their parts, tags or by a person's description. Exact names lead text results, followed by a named
+ * Finds crests by parts, tags or a free-text description. In text results, exact names come first, followed by a named
  * motif family in catalogue order, aliases, houses, parts and tags. A tag match favours a family's base over its variants.
- * Ties keep catalogue order. An explicit `sort` sorts by that count.
+ * Ties keep catalogue order. An explicit `sort` overrides this order.
  *
  * @param query - What to find; see `CrestQuery`. An empty query finds every crest.
  * @returns The matching records (see `/manifest`).
@@ -577,7 +577,8 @@ export const searchKamon = async (text: string, limit = 8): Promise<SearchGroup[
 };
 
 /**
- * The five grades of complexity, by `stats.grade`: their names in English and Japanese, and the least score of each (`from`): a grade runs up to the next one's. The Japanese
+ * The five grades of complexity, by `stats.grade`: their names in English and Japanese, and the minimum score of each (`from`);
+ * each grade extends to the next one's minimum. The Japanese
  * names have not yet been checked by a native reader.
  *
  * @example
@@ -598,12 +599,12 @@ export const GRADES: readonly { grade: 1 | 2 | 3 | 4 | 5; from: number; en: stri
 ];
 
 /**
- * Crests in order of how much there is to draw: by their complexity score (`stats.score`, weighted towards arcs) from the simplest,
- * unless another count or the other order is asked for. Crests that tie are ordered by their score, then by their steps, then as
- * the catalogue has them. The crests still being redrawn (`redrawing` in the record: traced from a crest book, so their arcs are
- * many more than there is to draw) are ranked among themselves and come last, either way.
+ * Crests ranked by how much there is to draw: by default by complexity score (`stats.score`, weighted towards arcs), simplest
+ * first. Ties are ordered by score, then steps, then catalogue order. The crests still being redrawn (`redrawing` in the record)
+ * are traced from a crest book, which inflates their arc counts, so they are ranked among themselves and come last in either order.
  *
- * @param options - `by`: the count to rank by, `score` when left out. `order`: `asc` (the default) puts the least first, `desc` the most. `redrawing: true` ranks the crests still being redrawn among the rest.
+ * @param options - `by`: the count to rank by, `score` by default. `order`: `asc` (the default) puts the least first, `desc` the
+ * most. `redrawing: true` ranks the crests still being redrawn among the rest.
  * @param records - The crests to rank, such as `findCrests()` found; every crest when left out.
  * @returns The records in rank order, as a new list.
  *
@@ -628,7 +629,7 @@ export const rankCrests = (options: { by?: CrestCount; order?: "asc" | "desc"; r
 /**
  * The most complex crests: the first `n` of `rankCrests({ order: "desc" })`, by score. The crests still being redrawn are left out.
  *
- * @param n - How many, 10 when left out.
+ * @param n - How many; 10 by default.
  * @param records - The crests to choose from, such as `findCrests()` found; every crest when left out.
  * @returns At most `n` records, the most complex first.
  *
@@ -642,7 +643,7 @@ export const rankCrests = (options: { by?: CrestCount; order?: "asc" | "desc"; r
 export const topCrests = (n = 10, records: readonly CrestRecord[] = MANIFEST): CrestRecord[] => rankCrests({ order: "desc" }, records.filter((record) => record.redrawing !== true)).slice(0, Math.max(0, n));
 
 /**
- * How many crests have each part or tag: the numbers a page puts on its chips.
+ * How many crests have each part or tag: the counts for a page's filter chips.
  *
  * @example
  * ```ts
@@ -665,8 +666,8 @@ export interface Facets {
 }
 
 /**
- * Counts, over some crests, how many have each frame, motif, count, arrangement, kind of present-day user, origin and tag: the
- * numbers on a search page's chips, which change as the search narrows.
+ * Counts how many of the given crests have each frame, motif, count, arrangement, kind of present-day user, origin and tag, for the
+ * filter chips of a search page. The counts change as the search narrows.
  *
  * @param records - The crests to count; every crest when left out.
  * @param query - Optional filters. Motif facets count the rows that satisfy the same motif conditions as `findCrests()`.

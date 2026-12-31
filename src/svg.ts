@@ -2,7 +2,7 @@
 // no network, the same answer on a server and in a browser.
 
 /**
- * What `paint()` and `toDataUri()` take.
+ * Options for `paint()` and `toDataUri()`.
  *
  * @example
  * ```ts
@@ -13,15 +13,15 @@
  * ```
  */
 export interface PaintOptions {
-  /** A CSS colour for the crest. Left out, the crest is drawn in the page's text colour (`currentColor`). Letters, digits, `#`, `.`, `%`, `,`, `(`, `)`, `-` and spaces only. */
+  /** A CSS colour for the crest. By default, the crest uses the page's text colour (`currentColor`). Letters, digits, `#`, `.`, `%`, `,`, `(`, `)`, `-` and spaces only. */
   color?: string;
-  /** A CSS colour for a square behind the crest; left out, there is none. */
+  /** A CSS colour for a square behind the crest; none by default. */
   background?: string;
   /** Text for screen readers: the SVG gets `role="img"` and this as its title. */
   title?: string;
 }
 
-/** A thing was not a string. */
+/** Throws unless the value is a string. */
 export const mustBeString = (value: unknown, name: string): string => {
   if (typeof value !== "string") throw new TypeError(`${name} must be a string`);
 
@@ -43,7 +43,7 @@ export const escapeText = (text: string): string => text.replace(/&/g, "&amp;").
  * A crest's SVG in a colour, on a background, with a title.
  *
  * @param svg - A crest's SVG string (a module's default export).
- * @param options - `color`, `background` and `title`; the crest as it is when left out.
+ * @param options - `color`, `background` and `title`; the crest is unchanged if omitted.
  * @returns The SVG with its `currentColor` replaced, a square of the background colour behind it, and a `<title>` with `role="img"`.
  * @throws TypeError when `svg` is not a string, or a colour is not a plain CSS colour.
  *
@@ -70,8 +70,8 @@ export const paint = (svg: string, options: PaintOptions = {}): string => {
 };
 
 /**
- * A crest as a `data:` URI, ready for an `<img src>` or a CSS `url()`. An `<img>` cannot see the page's text colour, so a
- * crest drawn in `currentColor` is black there unless `color` says otherwise.
+ * A crest as a `data:` URI, ready for an `<img src>` or a CSS `url()`. An `<img>` does not inherit the page's text colour, so a
+ * crest drawn in `currentColor` is black there unless you pass `color`.
  *
  * @param svg - A crest's SVG string.
  * @param options - As for `paint()`.
