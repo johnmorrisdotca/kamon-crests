@@ -5,7 +5,7 @@ order: 11
 description: How to draw a missing crest from the public-domain crest books and send it as a pull request, with the rules, the sheet, the prompts and what to expect.
 ---
 
-The crest books list <!-- count:book-names -->2,665<!-- /count --> crests, and Kamon Crests has drawn only a small part of them (the [coverage page](https://johnmorrisdotca.github.io/kamon-crests/coverage/) has the count). If you would like to draw some of the rest, this page explains how, what we expect, and what happens after you submit your work.
+The crest books list <!-- count:book-names -->2,665<!-- /count --> crests, and Kamon Crests has not drawn all of them yet (the [coverage page](https://johnmorrisdotca.github.io/kamon-crests/coverage/) has the count). If you would like to draw some of the rest, this page explains how, what we expect, and what happens after you submit your work.
 
 You do not need to read Japanese or be a programmer to start: most people work with an AI coding agent, and this page gives you the prompts. You do need patience with detail. Every crest is checked line by line against a book printed in 1892 or 1891, and we merge it only if a stranger would mistake it for the book's.
 
