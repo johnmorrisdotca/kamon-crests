@@ -1042,9 +1042,6 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `pageCoverage` | 収録状況 | Coverage |
 | demo `pageBook` | 紋帳 | Book |
 | demo `book_title` | 1892年の紋帳 | 1892 crest book |
-| demo `filters` | 絞り込み | Filters |
-| demo `active_filters` | 選択中の絞り込み | Active filters |
-| demo `remove_filter` | 「{filter}」を外す | Remove filter {filter} |
 | demo `book_frames` | コマ | Frames |
 | demo `book_frame_n` | {frame}コマ目 | Frame {frame} |
 | demo `book_pages` | このコマの左右のページ | Pages in this frame |
@@ -1260,13 +1257,11 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `search_book_title` | 1892年の紋帳にある未描画の紋 | Undrawn matches in the 1892 crest book |
 | demo `search_book_more` | 紋帳で{n}件すべてを見る | See all {n} matches in Book |
 | demo `frame` | 枠 | Frame |
-| demo `frame_all` | 指定なし | Any |
 | demo `frame_none` | 枠なし | No frame |
 | demo `frame_ring` | 輪 | Ring |
 | demo `frame_hexagon` | 亀甲 | Hexagon |
 | demo `frame_mokko` | 木瓜 | Lobed |
 | demo `kind` | 種類 | Kind |
-| demo `kind_all` | 指定なし | Any |
 | demo `kind_plant` | 植物 | Plants |
 | demo `kind_animal` | 動物 | Animals |
 | demo `kind_object` | 器物 | Objects |
@@ -1274,15 +1269,10 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `kind_sky` | 天体 | Sky |
 | demo `motif` | 図柄 | Motif |
 | demo `count` | 数 | How many |
-| demo `count_any` | 指定なし | Any |
-| demo `count_from` | 最小 | From |
-| demo `count_to` | 最大 | To |
 | demo `arrangement` | 配置 | Arranged |
 | demo `used` | 現在の使用 | Used today |
-| demo `used_any` | 指定なし | Any |
 | demo `used_yes` | 使用者あり | Has a user |
 | demo `origin` | 出どころ | Source |
-| demo `origin_all` | 指定なし | Any |
 | demo `origin_book` | 紋帳にある紋 | From the book |
 | demo `origin_variant` | 紋帳にない紋 | Variants |
 | demo `origin_variant_mark` | 紋帳にない紋 | Variant |

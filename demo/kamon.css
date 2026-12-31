@@ -14,41 +14,24 @@ html { touch-action: manipulation; }
 .choices button:disabled { opacity: .45; cursor: default; }
 .choices .n { margin-left: 6px; color: var(--muted); font-weight: 400; }
 .choices button[aria-pressed="true"] .n { color: inherit; opacity: .7; }
-/* The search stays in view, with one fold for the choices. */
+/* The filters are kazoku-ui's panel. The search form and the last rows of the panel are the page's own. */
 .demo-main { --tile: 128px; }
 .demo-main .fam-panel > h2 { font-size: 1.2rem; }
-#filter-bar { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-bottom: 14px; }
-#filter-bar [hidden] { display: none; }
-.search-row, #active-filters, .filter-row .choices { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-.search-row { gap: 8px; }
-.browse-search { display: flex; gap: 8px; flex: 1 1 24rem; min-width: 0; }
+#filter-bar .browse-search { display: flex; gap: 8px; min-height: 0; padding: 0; border: 0; background: none; }
 .browse-search .fam-field { flex: 1; min-width: 0; font-size: 1rem; }
-#filter-bar #count { min-width: 0; }
-#filter-bar #count, #filter-bar #empty { font-size: .88rem; }
-#filter-bar .fam-button { min-height: var(--control-height, 36px); padding-inline: 10px; max-width: 100%; overflow-wrap: anywhere; white-space: normal; line-height: 1.25; }
-#filters[aria-expanded="true"] { background: var(--tray); }
-#active-filters { list-style: none; margin: 0; padding: 0; }
-#active-filters li { min-width: 0; max-width: 100%; }
-#active-filters button { font-size: .8rem; }
-#filter-panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: 9px; padding: 10px; border: 1px solid var(--rule); border-radius: 10px; }
+#filter-bar .fam-button { min-height: 36px; padding-inline: 10px; max-width: 100%; overflow-wrap: anywhere; white-space: normal; line-height: 1.25; }
+#empty { margin: 8px 0 0; font-size: .88rem; }
 .filter-row { display: grid; grid-template-columns: 7rem minmax(0, 1fr); align-items: start; gap: 4px 8px; }
-.filter-row .fam-label { display: flex; align-items: center; min-height: var(--control-height, 36px); font-size: .78rem; }
+.filter-row[hidden] { display: none; }
+.filter-row .fam-label { display: flex; align-items: center; min-height: 36px; font-size: .85rem; }
+.filter-row .choices { display: flex; flex-wrap: wrap; gap: 6px; }
 .filter-row .choices > div { display: contents; }
-.filter-row .choice-count { margin: 0; font-variant-numeric: tabular-nums; }
-.filter-row label { display: inline-flex; align-items: center; gap: 5px; color: var(--muted); font-size: .8rem; min-width: 0; }
-.from-to { display: inline-flex; gap: 6px; white-space: nowrap; max-width: 100%; }
-.filter-row input { width: 4.3rem; min-width: 0; padding-inline: 6px; font-size: 1rem; }
-@media (max-width: 900px) {
-  .filter-row { grid-template-columns: minmax(0, 1fr); }
-  .filter-row .fam-label { min-height: 0; }
+@media (pointer: coarse) {
+  #filter-bar .fam-button, #filter-bar .fam-field { min-height: 44px; }
 }
 @media (max-width: 640px) {
-  #filter-bar { --control-height: 44px; }
-  .browse-search { flex-basis: 100%; }
-  #filter-bar #count { flex: 1; text-align: center; font-size: .8rem; }
-  #filter-bar #empty { order: 1; flex-basis: 100%; }
-  #filter-bar .fam-button { padding-inline: 8px; }
-  #filter-bar .fam-field { min-height: var(--control-height); }
+  .filter-row { grid-template-columns: minmax(0, 1fr); }
+  .filter-row .fam-label { min-height: 0; }
   .place .choices button { min-height: 44px; max-width: 100%; white-space: normal; }
 }
 .search-book { margin-block: 1.5rem; }
@@ -157,7 +140,7 @@ button.tile:hover, a.tile:hover { border-color: var(--ink); }
 @media (max-width: 520px) { .latest-row { grid-template-columns: 72px minmax(0, 1fr); gap: 10px; padding: 8px; } .latest-picture { min-height: 72px; } }
 
 /* The crest's window is kazoku-ui's detail view: the drawing first and as large as the room allows, its player under it, the name and the tabs beside it (a phone: under it). */
-.detail { --kazoku-ink: var(--ink); --kazoku-surface: var(--surface); --kazoku-line: var(--rule); --kazoku-accent: var(--accent); }
+.detail, #filters { --kazoku-ink: var(--ink); --kazoku-surface: var(--surface); --kazoku-line: var(--rule); --kazoku-accent: var(--accent); }
 .detail [slot="tab"] > :first-child { margin-top: 0; }
 .detail h3 { margin: 18px 0 8px; font-size: .95rem; }
 .detail [slot="title"] { font-size: 1.5rem; line-height: 1.25; }

@@ -5,7 +5,10 @@
 import { byId as $, make } from "./dom.js";
 import "../src/element-define.js";
 import "@johnmorrisdotca/kazoku-ui/detail-view/define";
+import "@johnmorrisdotca/kazoku-ui/filter-bar/define";
 import type { DetailChangeDetail, DetailCloseDetail, DetailStepDetail, DetailViewElement } from "@johnmorrisdotca/kazoku-ui/detail-view/element";
+import { type FilterChip, type FilterGroup, readRange } from "@johnmorrisdotca/kazoku-ui/filter-bar";
+import type { FilterBarElement, FilterChangeDetail } from "@johnmorrisdotca/kazoku-ui/filter-bar/element";
 import type { KamonCrestElement } from "../src/element.js";
 import type { SimilarityMode } from "../src/similar.js";
 import { crestConstruction, crestSteps } from "../src/load.js";
@@ -86,9 +89,9 @@ const choicesOf = (from: URLSearchParams) => ({
   query: (from.get("q") ?? "").slice(0, 80),
   frame: pick(from.get("frame"), [...FRAME_CHOICES, ...FRAMES.map(({ id }) => id)], FILTER_DEFAULTS.frame),
   kind: pick(from.get("kind"), ["all", ...KINDS] as const, FILTER_DEFAULTS.kind),
-  motif: from.get("motif") ?? FILTER_DEFAULTS.motif,
-  count: from.get("count")?.match(/^(?:\d+(?:\.\.\d*)?|\.\.\d+)$/)?.[0] ?? FILTER_DEFAULTS.count,
-  arrangement: from.get("arr") ?? FILTER_DEFAULTS.arrangement,
+  motif: pick(from.get("motif"), MOTIFS.map(({ id }) => id), FILTER_DEFAULTS.motif),
+  count: /^\d+$/.test(from.get("count") ?? "") || readRange(from.get("count") ?? "") !== null ? from.get("count")! : FILTER_DEFAULTS.count,
+  arrangement: pick(from.get("arr"), ARRANGEMENTS.map(({ id }) => id), FILTER_DEFAULTS.arrangement),
   used: from.get("used") === "1",
   origin: pick(from.get("origin"), ORIGIN_CHOICES, FILTER_DEFAULTS.origin),
   grouped: from.get("grouped") === "1",
@@ -195,9 +198,9 @@ const pageLink = (path: string, className: string, onClick: () => void, ...child
 };
 
 const motifCount = () => {
-  const [from, to] = state.count.split("..");
-  if (to === undefined) return Number(from);
-  return { ...(from === "" ? {} : { min: Number(from) }), ...(to === "" ? {} : { max: Number(to) }) };
+  const range = readRange(state.count);
+  if (range === null) return Number(state.count);
+  return { ...(range.from === undefined ? {} : { min: range.from }), ...(range.to === undefined ? {} : { max: range.to }) };
 };
 
 // The query a set of choices makes, leaving out one facet so that its own chips can show how many each would find.
@@ -214,8 +217,6 @@ const queryOf = (skip: string | null): CrestQuery => ({
   ...(state.motifFamily === "" ? {} : { motifFamily: state.motifFamily }),
   ...(state.turn === "" ? {} : { turn: state.turn }),
 });
-
-const frameName = (id: string) => FRAME_CHOICES.includes(id) ? say(`frame_${id}`) : termName(term(id)!);
 
 // The family's header and footer are left alone: `familyLanguage` has filled them, from the family's own words and the page's.
 const sayAll = () => {
@@ -237,61 +238,107 @@ const choiceRow = <T extends string>(host: HTMLElement, choices: Choice<T>[], cu
       if (filter) {
         node.className = "fam-button";
         node.dataset.value = value;
-        if (host.id === "kana" && value) node.lang = "ja";
       }
-      if (number !== undefined) node.append(make("span", { className: filter ? "n choice-count" : "n", textContent: String(number) }));
+      if (number !== undefined) node.append(make("span", { className: "n", textContent: String(number) }));
       return node;
     }),
   );
 };
 
-const paintActiveFilters = () => {
-  const ranked = state.tab === "complexity";
-  const [from, to] = state.count.split("..");
-  const countLabel = to === undefined ? (ja() ? countName(Number(from), "ja") ?? from : from)
-    : `${say("count")} ${from && to ? `${from}–${to}` : from ? `≥ ${from}` : `≤ ${to}`}`;
-  const active: [keyof typeof state, boolean, string | undefined, string | boolean][] = [
-    ["query", state.query.trim() !== "", state.query.trim(), ""],
-    ["frame", state.frame !== FILTER_DEFAULTS.frame, frameName(state.frame), FILTER_DEFAULTS.frame],
-    ["kind", state.kind !== FILTER_DEFAULTS.kind, say(`kind_${state.kind}`), FILTER_DEFAULTS.kind],
-    ["motif", state.motif !== FILTER_DEFAULTS.motif, MOTIFS.find((one) => one.id === state.motif)?.[language.lang] ?? say("motif"), FILTER_DEFAULTS.motif],
-    ["count", state.count !== FILTER_DEFAULTS.count, countLabel, FILTER_DEFAULTS.count],
-    ["arrangement", state.arrangement !== FILTER_DEFAULTS.arrangement, ARRANGEMENTS.find((one) => one.id === state.arrangement)?.[language.lang] ?? say("arrangement"), FILTER_DEFAULTS.arrangement],
-    ["used", state.used, say("used_yes"), FILTER_DEFAULTS.used],
-    ["origin", state.origin !== FILTER_DEFAULTS.origin, say(`origin_${state.origin}`), FILTER_DEFAULTS.origin],
-    ["kana", state.kana !== "", state.kana, FILTER_DEFAULTS.kana],
-    ["motifFamily", state.motifFamily !== "", motifFamily(state.motifFamily)?.[language.lang], FILTER_DEFAULTS.motifFamily],
-    ["turn", state.turn !== "", term(state.turn)?.[language.lang], FILTER_DEFAULTS.turn],
-    ["grouped", state.tab === "catalogue" && state.grouped, say("group_motif"), FILTER_DEFAULTS.grouped],
-    ["by", ranked && state.by !== "score", say(`stat_${state.by}`), "score"],
-    ["order", ranked && state.order !== "asc", say(`order_${state.order}`), "asc"],
+// The filters are kazoku-ui's panel. It draws the choices and reports them; the page keeps them in `state` and in the address.
+const filterBar = () => $<FilterBarElement>("filters");
+const both = (key: string) => ({ label: WORDS.en[key]!, labelJa: WORDS.ja[key]! });
+const named = (one: { id: string; en: string; ja: string }) => ({ value: one.id, label: one.en, labelJa: one.ja });
+const FILTER_KEYS = ["frame", "kind", "motif", "count", "arrangement", "used", "origin", "kana"] as const;
+const filterGroups = (): FilterGroup[] => {
+  const kind = state.kind !== "all" ? state.kind : MOTIFS.find(({ id }) => id === state.motif)?.kind;
+  const frames = [...new Set([...FRAME_CHOICES, state.frame])].filter((id) => id !== "all");
+  return [
+    { id: "frame", ...both("frame"), options: frames.map((id) => FRAME_CHOICES.includes(id) ? { value: id, ...both(`frame_${id}`) } : named(term(id)!)) },
+    { id: "kind", ...both("kind"), options: KINDS.map((id) => ({ value: id, ...both(`kind_${id}`) })) },
+    ...(kind === undefined ? [] : [{ id: "motif", ...both("motif"), limit: 24, options: MOTIFS.filter((one) => one.kind === kind).map(named) }]),
+    { id: "count", ...both("count"), range: { min: 1, max: MOTIF_COUNTS.at(-1)! }, options: MOTIF_COUNTS.map((n) => ({ value: String(n), label: String(n), labelJa: countName(n, "ja") ?? String(n) })) },
+    { id: "arrangement", ...both("arrangement"), limit: ARRANGEMENTS.length, options: ARRANGEMENTS.map(named) },
+    { id: "used", ...both("used"), options: [{ value: "yes", ...both("used_yes") }] },
+    { id: "origin", ...both("origin"), options: ORIGIN_CHOICES.filter((id) => id !== "all").map((id) => ({ value: id, ...both(`origin_${id}`) })) },
+    { id: "kana", ...both("search_kana"), limit: KANA.length, options: KANA.map((kana) => ({ value: kana, label: kana })) },
   ];
-  const list = $("active-filters");
-  list.replaceChildren(...active.filter(([, chosen]) => chosen).map(([key, , label, fallback], index) => {
-    const remove = make("button", { type: "button", className: "fam-button" },
-      label!, make("span", { className: "filter-remove", textContent: "×" }));
-    remove.setAttribute("aria-label", say("remove_filter", { filter: label }));
-    remove.lastElementChild!.setAttribute("aria-hidden", "true");
-    remove.addEventListener("click", () => {
-      Object.assign(state, { [key]: fallback });
-      refresh();
-      ((list.children[index]?.firstElementChild ?? list.lastElementChild?.firstElementChild ?? $("filters")) as HTMLElement).focus();
-    });
-    return make("li", {}, remove);
-  }));
-  const n = list.childElementCount;
-  list.hidden = n === 0;
-  $("filters").textContent = n ? `${say("filters")} (${n})` : say("filters");
+};
+const filterValue = () => Object.fromEntries(FILTER_KEYS.map((key) => {
+  const chosen = state[key];
+  return [key, chosen === FILTER_DEFAULTS[key] ? [] : [chosen === true ? "yes" : String(chosen)]];
+}));
+// What the page holds beside the panel's own groups, and what removing each chip goes back to.
+const EXTRA_DEFAULTS = { query: "", motifFamily: "", turn: "", grouped: false, by: "score", order: "asc" };
+const extraChips = (): FilterChip[] => {
+  const ranked = state.tab === "complexity";
+  const family = motifFamily(state.motifFamily);
+  const turn = term(state.turn);
+  return [
+    ...(state.query.trim() === "" ? [] : [{ id: "query", label: state.query.trim() }]),
+    ...(family === null ? [] : [{ id: "motifFamily", label: family.en, labelJa: family.ja }]),
+    ...(turn === null ? [] : [{ id: "turn", label: turn.en, labelJa: turn.ja }]),
+    ...(state.tab === "catalogue" && state.grouped ? [{ id: "grouped", ...both("group_motif") }] : []),
+    ...(ranked && state.by !== "score" ? [{ id: "by", ...both(`stat_${state.by}`) }] : []),
+    ...(ranked && state.order !== "asc" ? [{ id: "order", ...both(`order_${state.order}`) }] : []),
+  ];
+};
+
+let groupsDrawn = "";
+let paintingFilters = false;
+const onFilterChange = (event: Event) => {
+  if (paintingFilters) return;
+  const { value, cleared, removed } = (event as CustomEvent<FilterChangeDetail>).detail;
+  if (cleared) Object.assign(state, FILTER_DEFAULTS, EXTRA_DEFAULTS);
+  else if (removed !== undefined) Object.assign(state, { [removed]: EXTRA_DEFAULTS[removed as keyof typeof EXTRA_DEFAULTS] });
+  else {
+    const chosen = Object.fromEntries(FILTER_KEYS.map((key) => [key, key === "used" ? value.used?.[0] === "yes" : value[key]?.[0] ?? FILTER_DEFAULTS[key]]));
+    // Another kind has other motifs.
+    if (chosen.kind !== state.kind && MOTIFS.find(({ id }) => id === chosen.motif)?.kind !== chosen.kind) chosen.motif = FILTER_DEFAULTS.motif;
+    if (FILTER_KEYS.every((key) => chosen[key] === state[key])) return;
+    Object.assign(state, chosen);
+  }
+  refresh();
 };
 
 const renderFilters = (view: string, countFacets: (skip: keyof typeof FILTER_DEFAULTS, extra?: CrestQuery) => ReturnType<typeof facets>, kanaMatches: CrestRecord[], found: CrestRecord[], total: number, anyShown: boolean) => {
-  const ranked = state.tab === "complexity";
+  const bar = filterBar();
+  paintingFilters = true;
   const controls = $("filter-bar");
   const slot = $(`${view}-browse`);
-  if (controls.parentElement !== slot) slot.append(controls);
+  if (controls.parentElement !== slot) {
+    // The panel takes the choices it is put in the page with as its starting point, so it moves with none.
+    bar.value = {};
+    slot.append(controls);
+  }
+  const groups = filterGroups();
+  const drawn = JSON.stringify([language.lang, groups]);
+  if (drawn !== groupsDrawn) {
+    groupsDrawn = drawn;
+    bar.groups = groups;
+  }
+  bar.value = filterValue();
+  const any = ({ frames }: ReturnType<typeof facets>) => Object.values(frames).reduce((sum, n) => sum + n, 0);
+  const frames = countFacets("frame").frames;
+  const initials: Record<string, number> = {};
+  for (const { name } of kanaMatches) initials[name.reading[0]] = (initials[name.reading[0]] ?? 0) + 1;
+  bar.counts = {
+    frame: { ...frames, ring: Object.entries(frames).filter(([id]) => id.startsWith("ring-")).reduce((sum, [, n]) => sum + n, 0) },
+    kind: countFacets("kind").kinds,
+    motif: countFacets("motif").motifs,
+    count: countFacets("count").counts,
+    arrangement: countFacets("arrangement").arrangements,
+    used: { yes: any(countFacets("used", { usedBy: true })) },
+    origin: countFacets("origin").origins,
+    kana: initials,
+  };
+  bar.resultCount = found.length;
+  bar.totalCount = total;
+  bar.extraChips = extraChips();
+  paintingFilters = false;
   $<HTMLInputElement>("search").value = state.query;
   $<HTMLInputElement>("search-lang").value = language.lang;
-  $("sort-row").closest<HTMLElement>(".filter-row")!.hidden = !ranked;
+  $("sort-row").closest<HTMLElement>(".filter-row")!.hidden = state.tab !== "complexity";
   choiceRow($("sort-row"), (["score", ...COUNTS] as CrestCount[]).map((key) => [key, say(`stat_${key}`), undefined]), state.by, (value) => {
     state.by = value;
     refresh();
@@ -300,63 +347,13 @@ const renderFilters = (view: string, countFacets: (skip: keyof typeof FILTER_DEF
     state.order = value;
     refresh();
   });
-  const any = ({ frames }: ReturnType<typeof facets>) => Object.values(frames).reduce((sum, n) => sum + n, 0);
-  const frame = countFacets("frame");
-  const ringTotal = Object.entries(frame.frames).filter(([id]) => id.startsWith("ring-")).reduce((sum, [, n]) => sum + n, 0);
-  const frameCount = (id: string) => id === "all" ? any(frame) : id === "ring" ? ringTotal : frame.frames[id] ?? 0;
-  choiceRow($("frame-row"), [...new Set([...FRAME_CHOICES, state.frame])].map((id) => [id, frameName(id), frameCount(id)]), state.frame, (value) => {
-    state.frame = value;
-    refresh();
-  });
-  const kind = countFacets("kind");
-  choiceRow<typeof state.kind>($("kind-row"), [["all", say("kind_all"), any(kind)], ...KINDS.map((id): Choice<MotifTerm["kind"]> => [id, say(`kind_${id}`), kind.kinds[id] ?? 0])], state.kind, (value) => {
-    state.kind = value;
-    refresh();
-  });
-  $("motif-row").closest<HTMLElement>(".filter-row")!.hidden = state.kind === "all";
-  const motif = countFacets("motif");
-  const motifs = MOTIFS.filter((one) => one.kind === state.kind);
-  choiceRow($("motif-row"), [["all", say("frame_all"), any(motif)], ...motifs.map((one): Choice => [one.id, termName(one), motif.motifs[one.id] ?? 0])], state.motif, (value) => {
-    state.motif = value;
-    refresh();
-  });
-  const count = countFacets("count");
-  const [from, to] = state.count.includes("..") ? state.count.split("..") : ["", ""];
-  $<HTMLInputElement>("count-from").value = from;
-  $<HTMLInputElement>("count-to").value = to;
-  choiceRow($("count-row"), [["any", say("count_any"), any(count)], ...MOTIF_COUNTS.map((n): Choice => [String(n), ja() ? countName(n, "ja") ?? String(n) : String(n), count.counts[String(n)] ?? 0])], state.count, (value) => {
-    state.count = value;
-    refresh();
-  });
-  const arrangement = countFacets("arrangement");
-  choiceRow($("arrangement-row"), [["any", say("count_any"), any(arrangement)], ...ARRANGEMENTS.map((one): Choice => [one.id, termName(one), arrangement.arrangements[one.id] ?? 0])], state.arrangement, (value) => {
-    state.arrangement = value;
-    refresh();
-  });
-  choiceRow($("used-row"), [["any", say("used_any"), any(countFacets("used"))], ["yes", say("used_yes"), any(countFacets("used", { usedBy: true }))]], state.used ? "yes" : "any", (value) => {
-    state.used = value === "yes";
-    refresh();
-  });
-  const origin = countFacets("origin");
-  choiceRow($("origin-row"), ORIGIN_CHOICES.map((id) => [id, say(`origin_${id}`), id === "all" ? any(origin) : origin.origins[id] ?? 0]), state.origin, (value) => {
-    state.origin = value;
-    refresh();
-  });
-  const initials = new Map<string, number>();
-  for (const { name } of kanaMatches) initials.set(name.reading[0], (initials.get(name.reading[0]) ?? 0) + 1);
-  choiceRow($("kana"), [["", say("count_any"), kanaMatches.length], ...KANA.map((kana): Choice => [kana, kana, initials.get(kana) ?? 0])], state.kana, (value) => {
-    state.kana = value;
-    refresh();
-  });
-  $("count").textContent = say("shown", { n: found.length, total });
-  $("empty").hidden = anyShown;
-  $("empty").textContent = say(view === "latest" && total === 0 ? "latest_empty" : "none_found");
   $("grouped-row").closest<HTMLElement>(".filter-row")!.hidden = state.tab !== "catalogue";
   choiceRow($("grouped-row"), [["motif", say("group_motif"), undefined]], state.grouped ? "motif" : "", () => {
     state.grouped = !state.grouped;
     refresh();
   });
-  paintActiveFilters();
+  $("empty").hidden = anyShown;
+  $("empty").textContent = say(view === "latest" && total === 0 ? "latest_empty" : "none_found");
 };
 
 const crestPicture = (record: CrestRecord, size: number, label?: string) => {
@@ -1284,24 +1281,15 @@ const init = () => {
     showTab("shortlist");
   });
   sayAll();
-  mountFold($("filters"), $("filter-panel"), FILTERS_KEY);
+  filterBar().toggleAttribute("open", wasOpen(FILTERS_KEY));
+  new MutationObserver(() => keepOpen(FILTERS_KEY, filterBar().hasAttribute("open"))).observe(filterBar(), { attributeFilter: ["open"] });
+  filterBar().addEventListener("kazoku-filterchange", onFilterChange);
   reduced.addEventListener("change", stopPreview);
   document.addEventListener("visibilitychange", stopPreview);
   $<HTMLInputElement>("search").addEventListener("input", (event) => {
     if ((event as InputEvent).isComposing) return;
     state.query = (event.target as HTMLInputElement).value.slice(0, 80);
     refresh();
-  });
-  const bounds = [$<HTMLInputElement>("count-from"), $<HTMLInputElement>("count-to")];
-  for (const input of bounds) input.addEventListener("input", () => {
-    const values = bounds.map(({ valueAsNumber: n }) => Number.isSafeInteger(n) && n > 0 ? String(n) : "");
-    state.count = values.some(Boolean) ? values.join("..") : FILTER_DEFAULTS.count;
-    refresh();
-  });
-  $<HTMLButtonElement>("clear").addEventListener("click", () => {
-    Object.assign(state, FILTER_DEFAULTS, { query: "", by: "score", order: "asc" });
-    refresh();
-    $("search").focus();
   });
   $("grid-more").addEventListener("click", () => {
     const next = $("grid").querySelectorAll(".tile").length;

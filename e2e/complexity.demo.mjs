@@ -2,6 +2,7 @@
 import { expect, test } from "@playwright/test";
 
 import { listedIds, settleDraw, showAll, showTab } from "./card-ready.mjs";
+import { filters } from "./filters.mjs";
 
 const scores = (page) => page.getByTestId("grid").locator(".tile:not(.redrawing) .counts").evaluateAll((lines) => lines.map((line) => Number(/\d+/.exec(line.textContent)[0])));
 
@@ -39,7 +40,7 @@ test("ranks every crest from the simplest, each with its counts under it, withou
 
 test("ranks by any count, either way, and narrows by the parts chips", async ({ page }) => {
   await page.goto("/complexity/");
-  await page.getByTestId("filters-toggle").click();
+  await filters(page).toggle.click();
   await page.getByTestId("sort-row").getByRole("button", { name: "Circles" }).click();
   await page.getByTestId("order-row").getByRole("button", { name: "Most complex first" }).click();
   await expect(page).toHaveURL(/by=circles/);
@@ -47,8 +48,8 @@ test("ranks by any count, either way, and narrows by the parts chips", async ({ 
   const circles = await page.getByTestId("grid").locator(".tile:not(.redrawing) .counts").evaluateAll((lines) => lines.map((line) => Number(/Circles (\d+)/.exec(line.textContent)[1])));
   expect(circles.length).toBeGreaterThan(40);
   expect(circles).toEqual([...circles].sort((a, b) => b - a));
-  await page.getByTestId("frame-row").getByRole("button", { name: /^Ring/ }).click();
-  await page.getByTestId("count-row").getByRole("button", { name: /^3/ }).click();
+  await filters(page).row("frame").getByRole("button", { name: /^Ring/ }).click();
+  await filters(page).row("count").getByRole("button", { name: /^3/ }).click();
   const ids = await listedIds(page);
   expect(ids.length).toBeGreaterThan(3);
   expect(ids.length).toBeLessThanOrEqual(circles.length);

@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Changed
 
 - **Clearer English** in the README, the guides, the demo and the editor comments. README、ガイド、デモ、エディターに出る説明の英語を読みやすくしました。
+- **The family's shared filter panel** on Browse, Samurai, Latest and Complexity. Each chosen filter is named on its chip, such as "Frame: Ring", and Clear all shows only when a filter is on. A range of counts is now written `count=2-4` in the address, where it was `count=2..4`. 「一覧」「武将」「最新」「複雑さ」の絞り込みを、ファミリーのほかのサイトと共通のパネルにしました。選んだ条件は「枠: 輪」のように項目名付きで表示され、「すべて解除」は条件があるときだけ出ます。数の範囲は、アドレスでは `count=2..4` ではなく `count=2-4` と書くようになりました。
 
 ## [1.39.0] - 2026-12-31
 

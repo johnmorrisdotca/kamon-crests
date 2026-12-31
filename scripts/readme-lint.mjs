@@ -131,7 +131,8 @@ const imageUrls = (readme) => {
   return found;
 };
 
-const isBadge = (src) => /^https:\/\/(img\.shields\.io|github\.com\/[^/]+\/[^/]+\/actions\/workflows\/[^/]+\/badge\.svg)/.test(src ?? "");
+// The family's table brings its own pictures and badges, and its own test holds it.
+const isBadge = (src) => /^https:\/\/(img\.shields\.io|johnmorrisdotca\.github\.io\/kazoku-ui\/(cards|numbers)\/|github\.com\/[^/]+\/[^/]+\/actions\/workflows\/[^/]+\/badge\.svg)/.test(src ?? "");
 const englishTitle = ({ title }) => title.split(" / ", 1)[0];
 
 /** Every fault in the README, as sentences that say where and what. */

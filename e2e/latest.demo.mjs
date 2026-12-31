@@ -1,6 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 import { closeButton, settleCard } from "./card-ready.mjs";
+import { filters } from "./filters.mjs";
 
 test("opens Latest with the keyboard and keeps the chosen release in the URL", async ({ page }) => {
   await page.goto("/");
@@ -80,18 +81,18 @@ test("uses the shared Latest search, keeps the entry order and clears the filter
     const picked = releases.find(({ entries }) => entries.some(({ id }) => ringed.has(id)));
     return { totals: [published.size, Array.from(published).filter((id) => ringed.has(id)).length], entries: picked.entries.filter(({ id }) => ringed.has(id)).map(({ id }) => id), picked: picked.version };
   });
-  await expect(panel.getByTestId("count")).toHaveText(`${totals[0]} of ${totals[0]} crests`);
-  await expect(panel.getByTestId("filters-toggle")).toHaveAttribute("aria-expanded", "false");
-  await panel.getByTestId("filters-toggle").click();
-  await panel.getByTestId("frame-row").getByRole("button", { name: /^Ring/ }).click();
+  await expect(filters(panel).count).toHaveText(`${totals[0]} of ${totals[0]}`);
+  await expect(filters(panel).toggle).toHaveAttribute("aria-expanded", "false");
+  await filters(panel).toggle.click();
+  await filters(panel).row("frame").getByRole("button", { name: /^Ring/ }).click();
   await expect(page).toHaveURL((url) => url.searchParams.get("frame") === "ring");
-  await expect(panel.getByTestId("count")).toHaveText(`${totals[1]} of ${totals[0]} crests`);
+  await expect(filters(panel).count).toHaveText(`${totals[1]} of ${totals[0]}`);
   await expect(panel.locator(".latest-release")).toHaveAttribute("data-version", picked);
   expect(await panel.locator(".latest-row").evaluateAll((rows) => rows.map((row) => row.dataset.id))).toEqual(entries);
   await panel.getByTestId("search").fill("zzzznomatchingcrest");
-  await expect(panel.getByTestId("count")).toHaveText(`0 of ${totals[0]} crests`);
+  await expect(filters(panel).count).toHaveText(`0 of ${totals[0]}`);
   await expect(panel.getByTestId("empty")).toBeVisible();
-  await panel.getByTestId("clear").click();
+  await filters(panel).clear.click();
   await expect(page).toHaveURL((url) => !url.searchParams.has("frame") && !url.searchParams.has("q"));
-  await expect(panel.getByTestId("count")).toHaveText(`${totals[0]} of ${totals[0]} crests`);
+  await expect(filters(panel).count).toHaveText(`${totals[0]} of ${totals[0]}`);
 });
