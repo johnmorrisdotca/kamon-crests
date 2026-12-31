@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **Easier worksheets.** Centre numbers no longer overlap, and crowded parts are shown enlarged. Widths and steps are set in tables, so the longest PDF goes from 109 pages to 21. 描き方のPDFを読みやすくしました。中心の番号が重ならないようにし、込み合う所は拡大図で見られるようにしました。コンパスの幅と手順を表にまとめ、一番長いPDFは109ページから21ページになりました。
+
 ## [1.37.0] - 2026-12-30
 
 ### Added

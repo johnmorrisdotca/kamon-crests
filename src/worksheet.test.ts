@@ -7,7 +7,9 @@ import { MANIFEST, manifest } from "./manifest";
 import { VERSION } from "./version";
 
 const read = (bytes: Uint8Array) => new TextDecoder().decode(bytes);
-const stepsOf = (pdf: string) => [...pdf.matchAll(/\/L 9 Tf \((\d+)\.\) Tj ET/g)].map((match) => Number(match[1]));
+// A line of the steps covers one step or a run of them, "3-8.".
+const stepsOf = (pdf: string) => [...pdf.matchAll(/\/L 9 Tf \((\d+)(?:-(\d+))?\.\) Tj ET/g)].flatMap(([, from, to = from]) =>
+  Array.from({ length: Number(to) - Number(from) + 1 }, (_, index) => Number(from) + index));
 const pagesOf = (pdf: string) => pdf.match(/\/Type \/Page\b/g)?.length;
 
 // Measure the actual strokes between the ticks, in points, at 100% print size.
@@ -39,6 +41,7 @@ describe("printable crest worksheets", () => {
       expect(pdf).toContain("q 1.559055 0 0 -1.559055");
       expect(stepsOf(pdf)).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
       expect(pdf).toContain("(Finished: erase the guide lines) Tj");
+      expect(pagesOf(pdf)).toBe(1);
     }
   });
 
@@ -51,18 +54,20 @@ describe("printable crest worksheets", () => {
       for (const guide of construction.guides) {
         if (guide.width !== undefined) widths.set(guide.width, Number(/a([\d.]+)/.exec(guide.d)![1]));
       }
-      const openings = rulesOf(pdf).filter(({ left }) => left > 20);
+      const openings = rulesOf(pdf).filter(({ left }) => left > 20).map(({ length }) => length);
       const scales = [...pdf.matchAll(/q ([\d.]+) 0 0 -\1 [\d.]+ [\d.]+ cm 1 j 1 J\n0\.(?:65|45) G/g)];
       expect(scales).toHaveLength(id === "torii" ? 2 : 1);
-      expect(openings).toHaveLength(widths.size * scales.length);
       for (const [view, match] of scales.entries()) {
-        const scale = Number(match[1]);
-        for (const [width, radius] of widths) {
-          const opening = openings[view * widths.size + width - 1];
-          expect(opening.length).toBeCloseTo(radius * scale * 25.4 / 72, 2);
-          expect(opening.length).toBeLessThanOrEqual(view ? 160.001 : 145.001);
+        const lengths = [...widths.values()].map((radius) => (radius * Number(match[1]) * 25.4) / 72).sort((a, b) => a - b);
+        // A width under 1 mm is too small for a compass, so it is listed without a line.
+        const tiny = lengths.filter((length) => length < 1);
+        for (const length of tiny) expect(pdf).toContain(`\\(${Math.round(length * 1000) / 1000} mm\\)`);
+        for (const length of lengths.slice(tiny.length)) {
+          expect(openings.shift()).toBeCloseTo(length, 2);
+          expect(length).toBeLessThanOrEqual(view ? 160.001 : 145.001);
         }
       }
+      expect(openings).toEqual([]);
       if (id === "agehacho") expect(pagesOf(pdf)).toBeGreaterThan(1);
     }
   });
@@ -99,7 +104,8 @@ describe("printable crest worksheets", () => {
 
   it("identifies the middle white line of the first bellflower petal in millimetres", async () => {
     const pdf = read((await crestWorksheet("kikyo"))!.data);
-    expect(pdf).toContain("Rule the two edges of the white line \\(0, -7.393\\) - \\(0, -22.74\\) width 1.186 mm");
+    expect(pdf).toContain("(Rule the two edges of the white line) Tj");
+    expect(pdf).toContain("(\\(0, -7.393\\) - \\(0, -22.74\\) width 1.186 mm) Tj");
   });
 
   it("prints the Japanese character in an English title, even in a mixed booklet", async () => {
@@ -114,7 +120,7 @@ describe("printable crest worksheets", () => {
 
   it("keeps both numbers of a coordinate on one line in Japanese", async () => {
     const pdf = read((await crestWorksheet("katabami", { lang: "ja" }))!.data);
-    const rows = [...pdf.matchAll(/\/J 9 Tf <([0-9a-f]+)>/g)]
+    const rows = [...pdf.matchAll(/\/J [89] Tf <([0-9a-f]+)>/g)]
       .map((match) => match[1].replace(/.{4}/g, (code) => String.fromCharCode(parseInt(code, 16))));
     const points = rows.filter((row) => /[()]/.test(row));
     expect(points.length).toBeGreaterThan(0);
@@ -162,10 +168,27 @@ describe("printable crest worksheets", () => {
     await expect(crestWorksheet("janome", { lang: "fr" as "en" })).rejects.toThrow(TypeError);
   });
 
+  it("numbers the centres of the hollyhock without an overlap and enlarges the crowded parts", async () => {
+    const pdf = read((await crestWorksheet("mitsuba-aoi"))!.data);
+    expect(pagesOf(pdf)).toBeLessThanOrEqual(12);
+    const pages = [...pdf.matchAll(/stream\n([\s\S]*?)\nendstream/g)].map((match) => match[1]);
+    expect(pages.filter((page) => page.includes("(Centres: "))).toHaveLength(4);
+    for (const page of pages) {
+      const labels = [...page.matchAll(/^BT ([\d.]+) ([\d.]+) Td \/L 7 Tf \(([\d/]+)\) Tj/gm)]
+        .map(([, x, y, label]) => ({ x: Number(x), y: Number(y), width: label.length * 4 }));
+      for (const [index, a] of labels.entries()) {
+        for (const b of labels.slice(index + 1)) {
+          expect(Math.abs(a.y - b.y) >= 6 || a.x + a.width <= b.x || b.x + b.width <= a.x).toBe(true);
+        }
+      }
+    }
+  });
+
   it("starts a worksheet for every crest in catalogue order by default", async () => {
     const pdf = read((await crestBooklet()).data);
     const firstPages = [...pdf.matchAll(/\(No\. (\d+) {3}\/ {3}1\) Tj/g)].map((match) => Number(match[1]));
     expect(firstPages).toEqual(MANIFEST.map((record) => record.no));
     expect(pdf).not.toMatch(/\b(?:NaN|Infinity|undefined)\b/);
+    expect(Math.max(...[...pdf.matchAll(/\(No\. \d+ {3}\/ {3}(\d+)\) Tj/g)].map((match) => Number(match[1])))).toBeLessThanOrEqual(24);
   });
 });
