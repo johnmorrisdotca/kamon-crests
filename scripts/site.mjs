@@ -78,20 +78,20 @@ const catalogue = `<section class="fam-panels" id="catalogue-panel" aria-labelle
           </div>
           <ul id="active-filters" role="list" data-testid="active-filters" data-say-label="active_filters" hidden></ul>
           <div id="filter-panel" data-testid="catalogue-filters" hidden>
-          ${choices("frame", "frame", ["What is round the motif: nothing, a ring, a hexagon or a lobed frame.", "図柄のまわりに何があるかを選びます。なし、輪、亀甲、木瓜のいずれかです。"])}
-          ${choices("kind", "kind", ["What sort of thing the motif is: a plant, an animal, a made thing, a plain shape or something in the sky.", "図柄の種類を選びます。植物、動物、器物、図形、天体のいずれかです。"])}
-          ${choices("motif", "motif", ["The motif itself, once a kind is chosen. The number on each choice is how many crests would be left.", "図柄そのものを選びます（種類を選ぶと表示されます）。各選択肢の数字は、それを選んだときに残る家紋の数です。"])}
+          ${choices("frame", "frame", ["The frame around the motif: none, a ring, a hexagon or a lobed frame.", "図柄のまわりに何があるかを選びます。なし、輪、亀甲、木瓜のいずれかです。"])}
+          ${choices("kind", "kind", ["The type of motif: a plant, an animal, an object, a simple shape or something in the sky.", "図柄の種類を選びます。植物、動物、器物、図形、天体のいずれかです。"])}
+          ${choices("motif", "motif", ["The motif itself, shown once you choose a kind. The number on each choice is how many crests would remain.", "図柄そのものを選びます（種類を選ぶと表示されます）。各選択肢の数字は、それを選んだときに残る家紋の数です。"])}
           ${choices("count", "count", ["Choose a number or enter a range for the same motif.", "同じ図柄の数を選ぶか、範囲を入力します。"], `
               <span class="from-to">
                 <label><span data-say="count_from"></span><input class="fam-field" type="number" min="1" inputmode="numeric" id="count-from" /></label>
                 <label><span data-say="count_to"></span><input class="fam-field" type="number" min="1" inputmode="numeric" id="count-to" /></label>
               </span>`)}
-          ${choices("arrangement", "arrangement", ["How the motif is set out: alone, turned about the centre, crossed, hanging and so on.", "図柄の並べ方を選びます。単独、巡り、違い、下がりなどです。"])}
-          ${choices("used", "used", ["Only the crests with a present-day user that a public source states.", "公開された出典に現在の使用者が書かれている家紋だけを表示します。"])}
-          ${choices("origin", "origin", ["Where the crest comes from: the crests drawn from their own cell in a crest book of 1892 or 1891, or the variants, which were not.", "家紋の出どころを選びます。1892年か1891年の紋帳にあるその紋そのものの図から描いた紋（紋帳にある紋）か、そうでない紋（紋帳にない紋）かです。"])}
+          ${choices("arrangement", "arrangement", ["How the motif is arranged: alone, rotated around the centre, crossed, hanging and so on.", "図柄の並べ方を選びます。単独、巡り、違い、下がりなどです。"])}
+          ${choices("used", "used", ["Only crests with a present-day user stated by a public source.", "公開された出典に現在の使用者が書かれている家紋だけを表示します。"])}
+          ${choices("origin", "origin", ["Where the drawing comes from: the crest's own cell in a crest book of 1892 or 1891, or a variant with no cell of its own.", "家紋の出どころを選びます。1892年か1891年の紋帳にあるその紋そのものの図から描いた紋（紋帳にある紋）か、そうでない紋（紋帳にない紋）かです。"])}
           ${choices("kana", "search_kana", ["Choose the first kana of the crest’s name.", "家紋の読みの最初の仮名を選びます。"])}
-          ${choices("grouped", "parts_group", ["Off to begin with: every crest has its own tile. On, a crest that is only another crest in a frame (a circle, a hexagon) is counted on the tile of the crest without the frame, as +N in frames. A crest that differs in more than its frame, such as a different count or arrangement or another motif added, always keeps its own tile.", "初期状態では、どの家紋も自分のタイルで表示されます。オンにすると、枠だけが違う家紋（丸に…、亀甲に…）は、枠のない家紋のタイルに「枠付き+N」としてまとめられます。数や配置が違う家紋、ほかの図柄を加えた家紋など、枠以外にも違いがある家紋は、いつも自分のタイルのままです。"])}
-          ${choices("sort", "sort", ["Choose what to rank the crests by and which end to start from.", "家紋を何の数で並べるか、簡単な順と複雑な順のどちらにするかを選びます。"], `
+          ${choices("grouped", "parts_group", ["Off by default: every crest has its own tile. When on, a crest that differs from another only by its frame (a circle, a hexagon) is counted on the unframed crest's tile, as +N in frames. A crest with other differences, such as its count, arrangement or an added motif, always has its own tile.", "初期状態では、どの家紋も自分のタイルで表示されます。オンにすると、枠だけが違う家紋（丸に…、亀甲に…）は、枠のない家紋のタイルに「枠付き+N」としてまとめられます。数や配置が違う家紋、ほかの図柄を加えた家紋など、枠以外にも違いがある家紋は、いつも自分のタイルのままです。"])}
+          ${choices("sort", "sort", ["Choose what to rank crests by and the sort direction.", "家紋を何の数で並べるか、簡単な順と複雑な順のどちらにするかを選びます。"], `
               <div id="order-row" data-testid="order-row" role="group" data-say-label="order"></div>`)}
           </div>
           </div></div>
@@ -109,7 +109,7 @@ const catalogue = `<section class="fam-panels" id="catalogue-panel" aria-labelle
 const parts = `<section class="fam-panels" id="parts-panel" aria-labelledby="view-parts" data-testid="parts-panel" hidden>
         <div class="fam-panel">
           <p class="blurb" data-say="blurb_parts"></p>
-          ${row(["Choose a kind of part: the frames, a kind of motif, how they are arranged, or which way they turn.", "部品の種類を選びます。枠、図柄の種類、配置、向きのいずれかです。"], `<span class="fam-label" data-say="parts_group"></span><div class="choices" id="group-row" data-testid="group-row" role="group" data-say-label="parts_group"></div>`)}
+          ${row(["Choose a kind of part: frame, motif type, arrangement or turn direction.", "部品の種類を選びます。枠、図柄の種類、配置、向きのいずれかです。"], `<span class="fam-label" data-say="parts_group"></span><div class="choices" id="group-row" data-testid="group-row" role="group" data-say-label="parts_group"></div>`)}
           <ul class="parts-grid" id="parts-grid" data-testid="parts-grid"></ul>
         </div>
       </section>`;
@@ -279,7 +279,7 @@ const page = () => {
 const coveragePage = (list) => {
   const data = JSON.stringify(list.entries.map((one) => ({ j: one.ja, r: one.reading, o: one.romaji, e: one.en, c: one.chapter, f: one.family, fe: one.familyEn ?? "", t: one.tier, h: one.have ?? 0, x: one.extra === true ? 1 : 0, fr: one.familyReading ?? "", b: one.have === null ? -1 : MANIFEST.findIndex((record) => record.id === one.have) }))).replace(/</g, "\\u003c");
   const fields = [
-    row(["The order of the families: as the crest books keep them (by chapter, then by the reading of the name), or the ones with the most still to draw first.", "紋の種類の並び順を選びます。家紋帳と同じ順（分類ごとに、名前の読みの五十音順）か、まだ描いていない数が多い順です。"], `<span class="fam-label" data-say="order"></span><div class="choices" id="order-row" data-testid="order-row" role="group" data-say-label="order"></div>`),
+    row(["Family order: as in the crest books (by chapter, then by name reading), or most left to draw first.", "紋の種類の並び順を選びます。家紋帳と同じ順（分類ごとに、名前の読みの五十音順）か、まだ描いていない数が多い順です。"], `<span class="fam-label" data-say="order"></span><div class="choices" id="order-row" data-testid="order-row" role="group" data-say-label="order"></div>`),
     row(["Show only the crests that are drawn, or only the ones still missing.", "描き終えた家紋だけ、またはまだ描いていない家紋だけを表示します。"], `<span class="fam-label" data-say="cov_status"></span><div class="choices" id="status-row" data-testid="status-row" role="group" data-say-label="cov_status"></div>`),
     row(["How common the crest is. Tier 1 is a family's base form and the famous crests, tier 2 the common named variants, tier 3 the rarer ones.", "家紋の知られ方を選びます。ランク1は各紋の基本形と有名なもの、ランク2はよくある変わり紋、ランク3はまれなものです。"], `<span class="fam-label" data-say="cov_tier"></span><div class="choices" id="tier-row" data-testid="tier-row" role="group" data-say-label="cov_tier"></div>`),
   ].join("\n          ");

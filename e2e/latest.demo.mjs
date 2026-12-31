@@ -21,7 +21,7 @@ test("opens Latest with the keyboard and keeps the chosen release in the URL", a
   await expect(choices).toHaveCount(listed.length);
   await expect(releases).toHaveCount(1);
   await expect(releases).toHaveAttribute("data-version", listed[0]);
-  if (listed[0] === "Unreleased") await expect(releases.getByRole("heading")).toHaveText("Unreleased, on the way");
+  if (listed[0] === "Unreleased") await expect(releases.getByRole("heading")).toHaveText("Coming in the next release");
   await choices.nth(1).click();
   await expect(releases).toHaveCount(1);
   await expect(releases).toHaveAttribute("data-version", listed[1]);

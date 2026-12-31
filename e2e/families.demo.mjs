@@ -294,7 +294,7 @@ test("lists the Coverage page's families in the books' order, with most missing 
     if ((await more.getAttribute("aria-pressed")) === "false") await more.click();
     return page.getByTestId("families").locator("button .cov-name").allTextContents();
   };
-  await expect(page.getByTestId("order-row").getByRole("button", { name: "As the books have them" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByTestId("order-row").getByRole("button", { name: "Book order" })).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByTestId("families-hint")).toHaveText("In the order of the books: by reading.");
   const books = await names();
   expect(books.indexOf("Aoi (hollyhock leaf)")).toBeLessThan(books.indexOf("Balloon flower"));
