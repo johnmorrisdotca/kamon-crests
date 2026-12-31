@@ -11,7 +11,7 @@ description: Import one crest, load another by its id, and put one in a page.
 npm install @johnmorrisdotca/kamon-crests
 ```
 
-Use the scoped name. It needs Node 24 or later on a server, and any current browser. The package has no runtime dependencies, uses no hosted service and makes no network request of its own.
+Use the scoped name. The package needs Node 24 or later on a server, or any current browser. It has no runtime dependencies, uses no hosted service and makes no network requests of its own.
 
 ## Import one crest
 
@@ -21,7 +21,7 @@ import aoi from "@johnmorrisdotca/kamon-crests/crests/mitsuba-aoi";
 document.querySelector("#crest")!.innerHTML = aoi;
 ```
 
-A crest's module is its SVG string and nothing else. It is drawn in the colour of the text around it (`currentColor`) on a 200 by 200 page with no background, so a page sizes it with CSS and paints it with `color`. Each crest is its own module, so a page carries only the crests it imports.
+A crest module contains only its SVG string. The crest is drawn in the surrounding text colour (`currentColor`) on a 200 by 200 page with no background, so you can size it with CSS and colour it with `color`. Each crest is a separate module, so a page loads only the crests it imports.
 
 ## Load one by its id
 

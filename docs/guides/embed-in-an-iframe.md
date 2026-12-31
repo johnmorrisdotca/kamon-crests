@@ -2,10 +2,10 @@
 title: Embed it with an iframe
 section: how-to
 order: 17
-description: Put one crest in any page with an iframe and no script, and choose what it shows in the address.
+description: Put one crest in any page with an iframe and no script, and choose what it shows with URL parameters.
 ---
 
-The demo site has a page made to be framed, `embed.html`. It draws what its address says and fetches only that crest.
+The demo site has an `embed.html` page made for iframes. It draws the crest named in its URL and fetches only that crest.
 
 ```html
 <!doctype html>
@@ -28,11 +28,11 @@ The demo site has a page made to be framed, `embed.html`. It draws what its addr
 </html>
 ```
 
-## What the address can say
+## URL parameters
 
 | Parameter | What it does |
 | --- | --- |
-| `crest` | The crest's id. An id that is not a crest shows a plain message. |
+| `crest` | The crest's id. An unknown id shows a short message. |
 | `animate=1` | Draw the crest step by step. |
 | `guides=off` | Leave the layout guides out of the drawing. |
 | `controls=1` | Play, pause, step and a scrubber under the crest. |
@@ -40,4 +40,4 @@ The demo site has a page made to be framed, `embed.html`. It draws what its addr
 | `background` | A square of a colour behind the crest. |
 | `lang` | `en`, `ja`, `zh-Hans`, `zh-Hant`, `de`, `fr`, `es` or `ko`, for the controls. The credit line and the message are in Japanese for `ja`, else in English. |
 
-The frame shows a credit line with a link to the demo. The "Put it in your page" panel on a crest's Use tab writes this code from your choices.
+The frame shows a credit line with a link to the demo. The "Put it in your page" panel on a crest's Use tab generates this code from your choices.

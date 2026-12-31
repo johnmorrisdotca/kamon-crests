@@ -23,11 +23,11 @@ import { Crest } from "./Crest";
 createRoot(document.getElementById("root")!).render(<Crest id="mitsuba-aoi" />);
 ```
 
-The `/jsx` import is types only and is yours to add: it declares `<kamon-crest>` in React's JSX types (React 18.3 or 19 types), with `animate`, `loop` and `controls` as booleans, so a misspelt attribute is an error. Without it nothing is declared, so it cannot clash with a declaration your app already has. Import the package's `/element/define` as well and `document.querySelector("kamon-crest")` is typed as `KamonCrestElement`. `animate={false}` and the other switches set to `false` are off: React 18 writes them as the text "false", and the element reads that as off. A `ref` gives the element, and its events (`kamon-end`, `kamon-error` and the others) are listened for with `addEventListener`, as React 18 has no `on` prop for them; React 19 also takes them as props (`onkamon-end`).
+The `/jsx` import is optional and contains only types: it declares `<kamon-crest>` in React's JSX types (React 18.3 or 19 types), with `animate`, `loop` and `controls` as booleans, so a misspelt attribute is a type error. Without it, nothing is declared, so it cannot clash with your app's own declarations. If you also import `/element/define`, `document.querySelector("kamon-crest")` is typed as `KamonCrestElement`. `animate={false}` and the other switches set to `false` are off: React 18 writes them as the text "false", which the element treats as off. Use a `ref` to get the element and `addEventListener` to listen for its events (`kamon-end`, `kamon-error` and the others), because React 18 has no `on` props for them. React 19 also accepts them as props (`onkamon-end`).
 
 ## Vue
 
-Tell Vue that `kamon-crest` is an element of its own.
+Tell Vue that `kamon-crest` is a custom element.
 
 ```vue
 <script setup lang="ts">
@@ -81,7 +81,7 @@ mount(Crest, { target: document.getElementById("app")! });
 
 ## Angular
 
-Add `CUSTOM_ELEMENTS_SCHEMA` to the component, and set the crest with `attr.`.
+Add `CUSTOM_ELEMENTS_SCHEMA` to the component, and bind the crest with `[attr.crest]`.
 
 ```ts no-check
 import { Component, CUSTOM_ELEMENTS_SCHEMA, Input, OnInit } from "@angular/core";
@@ -111,4 +111,4 @@ import { CrestComponent } from "./crest.component";
 void bootstrapApplication(CrestComponent, { providers: [provideZonelessChangeDetection()] });
 ```
 
-Each of these pages is an `index.html` with one empty element for the component and a script tag for `main`.
+Each example uses an `index.html` with one empty element for the component and a script tag for `main`.

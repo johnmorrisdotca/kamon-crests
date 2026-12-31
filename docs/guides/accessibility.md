@@ -5,4 +5,8 @@ order: 14
 description: What a screen reader hears, reduced motion, and the demo's controls.
 ---
 
-The element is `role="img"` with an `aria-label` of the crest's name in English or Japanese (by `lang`), or of its `label`; with `controls` on a crest that is animated it holds buttons and a slider, so it is `role="group"` instead (`controls` on a still crest draws no controls and leaves it `role="img"`), and the controls are labelled in the element's language. The construction animation is SVG and CSS only; a reader whose system asks for less motion is shown the finished crest at once, and the element then draws no animation. A crest drawn through `paint()` with a `title` carries a `<title>` and `role="img"`. The demo's controls are buttons of 44 pixels or more, in a row. A few small folds hide settings until asked for (a crest card's Options and Parts, the Build page's Options, and the catalogue's filters); each is a button with `aria-expanded`, and nothing else is folded away.
+The element has `role="img"` and an `aria-label` with the crest's name in English or Japanese (chosen by `lang`), or your `label`. An animated crest with `controls` contains buttons and a slider, so it has `role="group"` instead, and the controls are labelled in the element's language. On a still crest, `controls` draws nothing and the element keeps `role="img"`.
+
+The construction animation is SVG and CSS only. When the user's system asks for reduced motion, the element shows the finished crest at once and does not animate. A crest drawn through `paint()` with a `title` has a `<title>` and `role="img"`.
+
+The demo's controls are buttons of at least 44 pixels, in a row. A few settings are collapsed until opened (a crest card's Options and Parts, the Build page's Options, and the catalogue's filters). Each has a button with `aria-expanded`, and nothing else is collapsed.

@@ -5,7 +5,7 @@ order: 16
 description: One script tag from jsDelivr, and the element anywhere on the page.
 ---
 
-A page with no build step needs one script tag, from jsDelivr, and the element. Save this as an HTML file and open it.
+Without a build step, add one script tag from jsDelivr and use the element. Save this as an HTML file and open it.
 
 ```html
 <!doctype html>
