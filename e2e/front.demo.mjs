@@ -3,6 +3,7 @@ import { expect, test } from "@playwright/test";
 
 import { MANIFEST } from "../dist/manifest.js";
 import { WORDS } from "../scripts/demo-words.ts";
+import { filters } from "./filters.mjs";
 
 const views = [
   ["catalogue", WORDS.en.tab_catalogue],
@@ -97,53 +98,54 @@ test("ranks descriptions, filters by first kana, and finds a crest by its readin
   await expect(tiles.first()).toHaveAttribute("data-id", "maru-ni-mitsuba-aoi");
   await search.fill("キキョー紋");
   await expect(tiles.first()).toHaveAttribute("data-id", "kikyo");
-  const toggle = page.getByTestId("filters-toggle");
+  const toggle = filters(page).toggle;
   await toggle.click();
   const kana = page.getByRole("group", { name: WORDS.en.search_kana, exact: true });
-  const first = page.locator('#kana button[data-value="き"]');
+  const first = kana.locator('button[data-value="き"]');
   await expect(kana.locator("button:disabled").first()).toContainText("0");
   await first.press("Space");
   await expect(first).toBeFocused();
-  await expect(toggle).toHaveText("Filters (2)");
+  await expect(toggle).toHaveText("Filters 2");
   await expect(tiles.first()).toHaveAttribute("data-id", "kikyo");
   expect(new URL(page.url()).searchParams.get("kana")).toBe("き");
   await page.reload();
   await expect(first).toHaveAttribute("aria-pressed", "true");
-  await kana.getByRole("button", { name: /^Any/ }).click();
-  await expect(toggle).toHaveText("Filters (1)");
+  await first.click();
+  await expect(toggle).toHaveText("Filters 1");
   await search.fill("mitsuwari kageawase chōji");
   await expect(tiles.first()).toHaveAttribute("data-id", "mitsuwari-kage-awase-choji");
 });
 
-test("wraps the filter rows on a phone and keeps the two count fields together", async ({ page }) => {
+test("wraps the filter rows on a phone and keeps the two count fields together", async ({ page, hasTouch }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/?lang=en&kind=plant&frame=ring");
-  await page.getByTestId("filters-toggle").click();
+  await filters(page).toggle.click();
   const bar = page.locator("#filter-bar");
-  await expect(bar.locator(".from-to")).toBeVisible();
-  const rows = page.locator("#filter-bar, .search-row, .filter-row, #active-filters, .place .choices");
+  const boxes = filters(page).row("count").locator("input");
+  await expect(boxes).toHaveCount(2);
+  const rows = page.locator("#filter-bar, .filter-row, .f-line, .f-chips, .f-row, .place .choices");
   expect(await rows.evaluateAll((nodes) => nodes.every((node) => node.scrollWidth <= node.clientWidth))).toBe(true);
-  expect(await bar.locator("button:visible").evaluateAll((nodes) => nodes.every((node) => node.getBoundingClientRect().height >= 44))).toBe(true);
-  const tops = await bar.locator(".from-to input").evaluateAll((nodes) => nodes.map((node) => node.getBoundingClientRect().top));
+  expect(await bar.locator("button:visible").evaluateAll((nodes, least) => nodes.every((node) => node.getBoundingClientRect().height >= least), hasTouch ? 44 : 36)).toBe(true);
+  const tops = await boxes.evaluateAll((nodes) => nodes.map((node) => node.getBoundingClientRect().top));
   expect(tops).toHaveLength(2);
   expect(tops[0]).toBe(tops[1]);
 });
 
 test("folds filters by default, remembers the fold, and lets a closed chip be removed", async ({ page }) => {
   await page.goto("/?frame=ring&lang=en");
-  const toggle = page.getByTestId("filters-toggle");
-  const panel = page.getByTestId("catalogue-filters");
-  const chips = page.getByTestId("active-filters");
+  const toggle = filters(page).toggle;
+  const panel = filters(page).panel;
+  const chips = filters(page).chips;
   await expect(toggle).toHaveAttribute("aria-expanded", "false");
   await expect(panel).toBeHidden();
-  await expect(chips.getByRole("button", { name: "Remove filter Ring" })).toBeVisible();
+  await expect(chips.getByRole("button", { name: /Frame: Ring/ })).toBeVisible();
   await toggle.click();
   await expect(toggle).toHaveAttribute("aria-expanded", "true");
   await expect(panel).toBeVisible();
   await page.reload();
   await expect(panel).toBeVisible();
   await toggle.click();
-  await chips.getByRole("button", { name: "Remove filter Ring" }).click();
+  await chips.getByRole("button", { name: /Frame: Ring/ }).click();
   await expect(toggle).toBeFocused();
   await expect(toggle).toHaveText("Filters");
   await expect(chips).toBeHidden();
@@ -171,7 +173,7 @@ test("draws one catalogue tile on mouse hover or keyboard focus and puts back it
   await tile.focus();
   await expect(tile).toBeFocused();
   await expect(picture).toHaveAttribute("animate", "");
-  await page.getByTestId("filters-toggle").focus();
+  await filters(page).toggle.focus();
   await expect(picture).not.toHaveAttribute("animate", "");
   await expect.poll(() => picture.evaluate((element) => element.at)).toBe(-1);
 });

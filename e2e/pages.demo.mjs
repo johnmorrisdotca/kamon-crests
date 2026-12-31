@@ -6,7 +6,7 @@ import { expect, test } from "@playwright/test";
 test.use({ colorScheme: "light", reducedMotion: "reduce" });
 
 const pages = [
-  { name: "catalogue", url: "/?lang=en", ready: "main[data-ready='true']", screenshot: true, mask: "#count" },
+  { name: "catalogue", url: "/?lang=en", ready: "main[data-ready='true']", screenshot: true, mask: "[data-testid='filters'] [part='count']" },
   { name: "search", url: "/search/?lang=en&q=paulownia", ready: "#search-results [data-group='crests'] .search-tile", screenshot: true },
   { name: "build", url: "/build/?lang=en", ready: "#bld-pic svg", screenshot: true },
   { name: "coverage", url: "/coverage/?lang=en&ch=animals&tier=1", ready: "main[data-ready='true']" },

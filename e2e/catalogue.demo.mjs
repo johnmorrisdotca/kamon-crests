@@ -4,6 +4,7 @@ import fs from "node:fs";
 import { expect, test } from "@playwright/test";
 import { MANIFEST } from "../dist/manifest.js";
 import { closeButton, listedIds, settleCard, settleDraw, showTab, startDrawing } from "./card-ready.mjs";
+import { filters } from "./filters.mjs";
 
 // The Options and Parts folds on the crest card are closed to begin with and stay as they were left: a test that uses a switch or a part chip leaves its fold open.
 const options = (page) => page.addInitScript(() => localStorage.setItem("kamon-options", "open"));
@@ -13,7 +14,7 @@ test("holds every crest, and the count says so", async ({ page }) => {
   await page.goto("/");
   const total = (await listedIds(page)).length;
   expect(total).toBeGreaterThanOrEqual(60);
-  await expect(page.getByTestId("count")).toHaveText(`${total} of ${total} crests`);
+  await expect(filters(page).count).toHaveText(`${total} of ${total}`);
   await expect(page.getByTestId("type-plants").locator("kamon-crest svg").first()).toBeVisible();
 });
 
@@ -29,32 +30,32 @@ test("finds a crest by its clan in English and its name in Japanese", async ({ p
 
 test("narrows by parts: a ring, a kind, a motif and a count", async ({ page }) => {
   await page.goto("/");
-  await page.getByTestId("filters-toggle").click();
-  await page.getByTestId("frame-row").getByRole("button", { name: /^Ring/ }).click();
+  await filters(page).toggle.click();
+  await filters(page).row("frame").getByRole("button", { name: /^Ring/ }).click();
   const ringed = (await listedIds(page)).length;
   expect(ringed).toBeGreaterThan(10);
   // The ringed crests grow with the catalogue: some, and far from all.
   expect(ringed).toBeLessThan(MANIFEST.length / 2);
-  await page.getByTestId("kind-row").getByRole("button", { name: /^Plants/ }).click();
-  await page.getByTestId("motif-row").getByRole("button", { name: /^Paulownia/ }).click();
+  await filters(page).row("kind").getByRole("button", { name: /^Plants/ }).click();
+  await filters(page).row("motif").getByRole("button", { name: /^Paulownia/ }).click();
   // Every ringed paulownia crest the catalogue has, and no other: the family grows as crests land.
   const ringedPaulownia = MANIFEST.filter((record) => record.frame.startsWith("ring-") && record.motifs.some((use) => use.motif === "paulownia")).length;
   expect(await listedIds(page)).toHaveLength(ringedPaulownia);
   await expect(page.getByTestId("tile-maru-ni-gosan-no-kiri")).toBeVisible();
-  await page.getByTestId("clear").click();
+  await filters(page).clear.click();
   expect((await listedIds(page)).length).toBeGreaterThanOrEqual(60);
-  await page.getByTestId("count-row").getByRole("button", { name: /^3/ }).click();
+  await filters(page).row("count").getByRole("button", { name: /^3/ }).click();
   const threes = await listedIds(page);
   expect(threes).toEqual(MANIFEST.filter((record) => record.motifs.some((use) => use.count === 3)).map((record) => record.id));
 });
 
 test("counts each choice of a motif's count on the same motif, so no choice offers crests it then leaves out", async ({ page }) => {
   await page.goto("/?kind=sky&motif=crescent");
-  await page.getByTestId("filters-toggle").click();
-  const presets = page.getByTestId("count-row").locator('button:enabled:not([data-value="any"])');
+  await filters(page).toggle.click();
+  const presets = filters(page).row("count").locator("button[data-value]:enabled:visible");
   const crescents = MANIFEST.filter((record) => record.motifs.some((use) => use.motif === "crescent"));
-  await expect(page.getByTestId("count-row").locator('[data-value="any"] .n')).toHaveText(String(crescents.length));
-  const counts = await presets.evaluateAll((nodes) => nodes.map((node) => [node.firstChild.textContent.trim(), Number(node.querySelector(".n").textContent)]));
+  await expect(filters(page).count).toHaveText(`${crescents.length} of ${MANIFEST.length}`);
+  const counts = await presets.evaluateAll((nodes) => nodes.map((node) => [node.firstChild.textContent.trim(), Number(node.querySelector(".f-n").textContent)]));
   expect(counts.length).toBeGreaterThan(0);
   for (const [label, n] of counts) expect([label, n]).toEqual([label, crescents.filter((record) => record.motifs.some((use) => use.motif === "crescent" && String(use.count) === label)).length]);
   await presets.first().click();
@@ -63,27 +64,28 @@ test("counts each choice of a motif's count on the same motif, so no choice offe
 
 test("keeps a motif count range and counts first kana with the other choices left in place", async ({ page }) => {
   await page.goto("/?lang=en&frame=ring&count=3");
-  await page.getByTestId("filters-toggle").click();
-  await page.locator("#count-from").fill("2");
-  await page.locator("#count-to").fill("4");
+  await filters(page).toggle.click();
+  const [from, to] = [filters(page).row("count").getByLabel("From"), filters(page).row("count").getByLabel("To")];
+  await from.fill("2");
+  await to.fill("4");
   const matches = MANIFEST.filter((record) => record.frame.startsWith("ring-") && record.motifs.some(({ count }) => count >= 2 && count <= 4));
   expect(await listedIds(page)).toEqual(matches.map(({ id }) => id));
-  await expect(page).toHaveURL((url) => url.searchParams.get("count") === "2..4");
+  await expect(page).toHaveURL((url) => url.searchParams.get("count") === "2-4");
   await page.reload();
-  await expect(page.locator("#count-from")).toHaveValue("2");
-  await expect(page.locator("#count-to")).toHaveValue("4");
-  const kana = page.locator("#kana");
-  await expect(kana.locator('[data-value=""] .n')).toHaveText(String(matches.length));
+  await expect(from).toHaveValue("2");
+  await expect(to).toHaveValue("4");
+  await expect(filters(page).count).toHaveText(`${matches.length} of ${MANIFEST.length}`);
   const initial = matches[0].name.reading[0];
-  const choice = kana.locator(`[data-value="${initial}"]`);
+  const choice = filters(page).row("kana").locator(`[data-value="${initial}"]`);
   const same = matches.filter(({ name }) => name.reading[0] === initial);
-  await expect(choice.locator(".n")).toHaveText(String(same.length));
+  await expect(choice.locator(".f-n")).toHaveText(String(same.length));
   await choice.click();
-  await expect(kana.locator('[data-value=""] .n')).toHaveText(String(matches.length));
+  // The other first kana stay on offer.
+  expect(await filters(page).row("kana").locator("button:enabled").count()).toBeGreaterThan(1);
   expect(await listedIds(page)).toEqual(same.map(({ id }) => id));
-  await page.getByTestId("count-row").locator('[data-value="any"]').click();
-  await expect(page.locator("#count-from")).toHaveValue("");
-  await expect(page.locator("#count-to")).toHaveValue("");
+  await filters(page).chips.getByRole("button", { name: /How many/ }).click();
+  await expect(from).toHaveValue("");
+  await expect(to).toHaveValue("");
 });
 
 test("says so when no crest has all of the parts", async ({ page }) => {
@@ -91,9 +93,10 @@ test("says so when no crest has all of the parts", async ({ page }) => {
   await page.getByTestId("search").fill("zzzzqq");
   await expect(page.getByTestId("empty")).toBeVisible();
   expect(await listedIds(page)).toHaveLength(0);
-  await page.getByTestId("clear").click();
+  await filters(page).clear.click();
   await expect(page.getByTestId("empty")).toBeHidden();
-  await expect(page.getByTestId("search")).toBeFocused();
+  await expect(page.getByTestId("search")).toHaveValue("");
+  await expect(filters(page).toggle).toBeFocused();
 });
 
 test("opens a crest and starts drawing it step by step", async ({ page }) => {
@@ -362,8 +365,8 @@ test("finds more crests with a part from its chip", async ({ page }) => {
   await page.getByTestId("parts-row").getByRole("button", { name: /^Frame/ }).click();
   await expect(page.getByTestId("more-part")).toHaveAttribute("href", "./?frame=ring");
   await page.getByTestId("more-part").click();
-  await page.getByTestId("filters-toggle").click();
-  await expect(page.getByTestId("frame-row").getByRole("button", { name: /^Ring/ })).toHaveAttribute("aria-pressed", "true");
+  await filters(page).toggle.click();
+  await expect(filters(page).row("frame").getByRole("button", { name: /^Ring/ })).toHaveAttribute("aria-pressed", "true");
 });
 
 test("shows who uses a crest today, with its source and the day it was read, and none where none is stated", async ({ page }) => {
@@ -381,8 +384,8 @@ test("shows who uses a crest today, with its source and the day it was read, and
 
 test("finds the crests that have a user today", async ({ page }) => {
   await page.goto("/");
-  await page.getByTestId("filters-toggle").click();
-  await page.getByTestId("used-row").getByRole("button", { name: /^Has a user/ }).click();
+  await filters(page).toggle.click();
+  await filters(page).row("used").getByRole("button", { name: /^Has a user/ }).click();
   await expect(page.getByTestId("tile-igeta")).toBeVisible();
   expect(await listedIds(page)).toHaveLength(MANIFEST.filter(({ usedBy }) => usedBy.length > 0).length);
 });
@@ -393,11 +396,11 @@ test("filters by origin, and marks a variant on its tile and its card", async ({
   await page.goto("/?q=janome");
   await expect(page.getByTestId("tile-janome").locator(".variant-mark")).toHaveCount(0);
   await page.goto("/");
-  await page.getByTestId("filters-toggle").click();
-  await page.getByTestId("origin-row").getByRole("button", { name: /^Variants/ }).click();
+  await filters(page).toggle.click();
+  await filters(page).row("origin").getByRole("button", { name: /^Variants/ }).click();
   expect(await listedIds(page)).toHaveLength(MANIFEST.filter(({ origin }) => origin === "variant").length);
   await expect(page).toHaveURL(/origin=variant/);
-  await page.getByTestId("origin-row").getByRole("button", { name: /^From the book/ }).click();
+  await filters(page).row("origin").getByRole("button", { name: /^From the book/ }).click();
   expect(await listedIds(page)).toHaveLength(MANIFEST.filter(({ origin }) => origin === "book").length);
   await expect(page.getByTestId("tile-maru-ni-tachi-aoi")).toHaveCount(0);
   await page.goto("/crest/maru-ni-tachi-aoi/", { waitUntil: "domcontentloaded" });
@@ -409,7 +412,7 @@ test("filters by origin, and marks a variant on its tile and its card", async ({
 test("switches to Japanese and back, naming crests and parts in each", async ({ page }) => {
   await page.goto("/plants/aoi/?lang=ja");
   await expect(page.getByTestId("tile-mitsuba-aoi")).toContainText("三つ葉葵");
-  await expect(page.getByTestId("count")).toContainText("件");
+  await expect(filters(page).count).toContainText("件");
   await page.getByTestId("tile-mitsuba-aoi").click();
   await settleDraw(page);
   await expect(page.getByTestId("detail-title")).toContainText("三つ葉葵");
@@ -424,8 +427,8 @@ test("keeps the choices in the address", async ({ page }) => {
   await page.goto("/?kind=animal&count=1");
   const ids = await listedIds(page);
   expect(ids).toEqual(expect.arrayContaining(["usagi", "tonbo"]));
-  await page.getByTestId("filters-toggle").click();
-  await expect(page.getByTestId("kind-row").getByRole("button", { name: /^Animals/ })).toHaveAttribute("aria-pressed", "true");
+  await filters(page).toggle.click();
+  await expect(filters(page).row("kind").getByRole("button", { name: /^Animals/ })).toHaveAttribute("aria-pressed", "true");
 });
 
 test("says a crest's counts on its card, in English and in Japanese", async ({ page }) => {

@@ -5,6 +5,7 @@ import { expect, test } from "@playwright/test";
 import { closeButton, listedIds, settleCard, showAll, showTab } from "./card-ready.mjs";
 
 import { CHAPTERS, MANIFEST, MOTIF_FAMILIES } from "../dist/manifest.js";
+import { filters } from "./filters.mjs";
 
 const ids = (page) => page.getByTestId("grid").locator("li a").evaluateAll((tiles) => tiles.map((tile) => tile.dataset.id));
 
@@ -17,7 +18,7 @@ test("keeps every crest in the books' order: the plain crest before its crest in
   expect(at("sagari-fuji")).toBeLessThan(at("maru-ni-sagari-fuji"));
   expect(at("tachibana")).toBeLessThan(at("maru-ni-tachibana"));
   // A family's other forms stand before its ringed twin: the plain crest leads, and the two need not be neighbours.
-  await expect(page.getByTestId("count")).toHaveText(`${shown.length} of ${shown.length} crests`);
+  await expect(filters(page).count).toHaveText(`${shown.length} of ${shown.length}`);
   // Each tile carries its catalogue number.
   await page.goto("/?q=aoi");
   await expect(page.getByTestId("tile-mitsuba-aoi")).toContainText("No. 1");
@@ -114,7 +115,7 @@ test("shows a long list a part at a time, and goes on from the first new crest",
   await showAll(page);
   await expect(tiles).toHaveCount(total);
   // Another list starts from its beginning.
-  await page.getByTestId("active-filters").getByRole("button", { name: "Remove filter Ring" }).click();
+  await filters(page).chips.getByRole("button", { name: /Frame: Ring/ }).click();
   await expect(page.getByTestId("grid-more")).toBeHidden();
   await expect(page.getByTestId("grid").locator(".type-card")).toHaveCount(CHAPTERS.length);
 });
@@ -150,7 +151,7 @@ test("puts each family of a list under a light header: its name in both language
 
 test("Group by motif is off to begin with, kept in the address, and groups only the frame variants under the plain crest", async ({ page }) => {
   await page.goto("/");
-  await page.getByTestId("filters-toggle").click();
+  await filters(page).toggle.click();
   const group = page.getByTestId("grouped-row").getByRole("button", { name: "Group by motif" });
   await expect(group).toHaveAttribute("aria-pressed", "false");
   const all = await listedIds(page);
@@ -172,7 +173,7 @@ test("Group by motif is off to begin with, kept in the address, and groups only 
   for (const id of ["fuji-no-maru", "ichimonji-mitsuboshi", "hinomaru-ogi", "mukai-hashiai-karigane", "narabi-ya", "kaku-kuyo", "hidari-mitsu-tomoe", "maru-ni-tate-futatsu-hikiryo", "maru-ni-hitotsu-hikiryo", "maru-ni-kiku", "sasa-rindo"]) await expect(page.getByTestId(`tile-${id}`)).toBeVisible();
   for (const record of MANIFEST.filter((one) => one.variantKind !== "frame")) expect(shown, record.id).toContain(record.id);
   // The count still says how many crests there are, and the header how many in the family.
-  await expect(page.getByTestId("count")).toHaveText(`${all.length} of ${all.length} crests`);
+  await expect(filters(page).count).toHaveText(`${all.length} of ${all.length}`);
   await expect(page.getByTestId("family-fuji").locator("header")).toContainText(`${MANIFEST.filter((record) => record.family === "fuji").length} crests`);
   // Grouped, only the frame variants fold under their plain crest: the ringed hanging and rising wisteria are the ones that do.
   await expect(page.getByTestId("family-fuji").locator("li")).toHaveCount(MANIFEST.filter((record) => record.family === "fuji").length - 2);

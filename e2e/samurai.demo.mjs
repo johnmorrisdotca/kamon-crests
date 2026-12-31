@@ -4,6 +4,7 @@ import { expect, test } from "@playwright/test";
 
 import { SAMURAI } from "../scripts/samurai.mjs";
 import { headerLink } from "./header.mjs";
+import { filters } from "./filters.mjs";
 
 test("shows each samurai with their crests, drawn ones opening their cards in the tab and wanted ones linking to an issue", async ({ page }) => {
   await page.goto("/samurai/");
@@ -151,16 +152,16 @@ test("filters Samurai by clan and crest, restores the URL state and clears the c
   await expect(panel.getByTestId("search")).toHaveValue("Tokugawa");
   await expect(panel.locator(".sam-card")).toHaveCount(1);
   await expect(panel.getByTestId("sam-tokugawa-ieyasu")).toBeVisible();
-  await expect(panel.getByTestId("count")).toHaveText(`2 of ${total} crests`);
-  await expect(panel.getByTestId("filters-toggle")).toHaveAttribute("aria-expanded", "false");
-  await panel.getByTestId("filters-toggle").click();
-  await panel.getByTestId("kind-row").getByRole("button", { name: /^Plants/ }).click();
+  await expect(filters(panel).count).toHaveText(`2 of ${total}`);
+  await expect(filters(panel).toggle).toHaveAttribute("aria-expanded", "false");
+  await filters(panel).toggle.click();
+  await filters(panel).row("kind").getByRole("button", { name: /^Plants/ }).click();
   await expect(page).toHaveURL((url) => url.searchParams.get("kind") === "plant" && url.searchParams.get("q") === "Tokugawa");
   await page.reload();
-  await expect(panel.getByTestId("active-filters")).toContainText("Plants");
-  await expect(panel.getByTestId("count")).toHaveText(`2 of ${total} crests`);
-  await panel.getByTestId("clear").click();
-  await expect(panel.getByTestId("count")).toHaveText(`${total} of ${total} crests`);
+  await expect(filters(panel).chips).toContainText("Plants");
+  await expect(filters(panel).count).toHaveText(`2 of ${total}`);
+  await filters(panel).clear.click();
+  await expect(filters(panel).count).toHaveText(`${total} of ${total}`);
   await expect(panel.locator(".sam-card")).toHaveCount(SAMURAI.length);
   await expect(page).toHaveURL((url) => !url.searchParams.has("kind") && !url.searchParams.has("q"));
 });

@@ -53,48 +53,32 @@ const framedHeader = (page, base) => `${siteHeader({ id, page, base }).replace(/
 const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232f5d4a'/%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='%23f3efe4' stroke-width='6'/%3E%3Cg fill='%23f3efe4'%3E%3Ccircle cx='50' cy='34' r='9'/%3E%3Ccircle cx='36' cy='58' r='9'/%3E%3Ccircle cx='64' cy='58' r='9'/%3E%3C/g%3E%3C/svg%3E";
 
 const escapeHtml = (text) => String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const row = (help, content, className = "fam-row") => `<div class="${className}" data-help-en="${escapeHtml(help[0])}" data-help-ja="${escapeHtml(help[1])}">${content}</div>`;
+const row = (help, content, className = "fam-row", extra = "") => `<div class="${className}"${extra} data-help-en="${escapeHtml(help[0])}" data-help-ja="${escapeHtml(help[1])}">${content}</div>`;
+// Rows of the page's own at the end of the shared filter panel.
 const choices = (name, say, help, extra = "") => row(help, `<span class="fam-label" data-say="${say}"></span>
             <div class="choices" role="group" data-say-label="${say}">
-              <div id="${name === "kana" ? "kana" : `${name}-row`}" data-testid="${name}-row"></div>${extra}
-            </div>`, "filter-row");
+              <div id="${name}-row" data-testid="${name}-row"></div>${extra}
+            </div>`, "filter-row", ' slot="panel"');
 
 const catalogue = `<section class="fam-panels" id="catalogue-panel" aria-labelledby="view-catalogue" data-testid="catalogue-panel">
         <div class="fam-panel">
           <h2 class="fam-sr" data-say="tab_catalogue"></h2>
           <p class="blurb" id="blurb" data-testid="blurb" data-say="blurb_catalogue"></p>
-          <div id="catalogue-browse"><div id="filter-bar">
-          <div class="search-row">
-            <form class="browse-search" action="search/" role="search">
+          <div id="catalogue-browse">${row([
+            "Frame is what surrounds the motif, Kind and Motif are what is drawn, and Arranged is how the motif is placed. Has a user, under Used today, keeps only crests with a present-day user stated by a public source. Source separates crests drawn from their own cell in a crest book of 1892 or 1891 from variants, which have no cell. The number on each choice is how many crests would remain.",
+            "「枠」は図柄のまわりにあるもの、「種類」と「図柄」は描かれているもの、「配置」は図柄の並べ方です。「現在の使用」で「使用者あり」を選ぶと、公開された出典に現在の使用者が書かれている家紋だけが表示されます。「出どころ」では、1892年か1891年の紋帳にある紋か、紋帳にない紋かを選びます。各選択肢の数字は、それを選んだときに残る家紋の数です。",
+          ], `<kazoku-filter-bar id="filters" layout="panel" data-testid="filters">
+            <form slot="search" class="browse-search" action="search/" role="search">
               <label class="fam-sr" for="search" data-say="search"></label>
               <input id="search" class="fam-field" data-testid="search" name="q" type="search" maxlength="80" spellcheck="false" autocomplete="off" autocapitalize="off" data-say-placeholder="search_hint" />
               <input id="search-lang" type="hidden" name="lang" />
               <button class="fam-button" type="submit" data-say="search_all"></button>
             </form>
-            <button type="button" class="fam-button" id="filters" data-testid="filters-toggle" aria-expanded="false" aria-controls="filter-panel" data-say="filters"></button>
-            <span class="count" id="count" data-testid="count" role="status"></span>
-            <span id="empty" data-testid="empty" hidden></span>
-            <button type="button" class="fam-button" id="clear" data-testid="clear" data-say="clear"></button>
-          </div>
-          <ul id="active-filters" role="list" data-testid="active-filters" data-say-label="active_filters" hidden></ul>
-          <div id="filter-panel" data-testid="catalogue-filters" hidden>
-          ${choices("frame", "frame", ["The frame around the motif: none, a ring, a hexagon or a lobed frame.", "図柄のまわりに何があるかを選びます。なし、輪、亀甲、木瓜のいずれかです。"])}
-          ${choices("kind", "kind", ["The type of motif: a plant, an animal, an object, a simple shape or something in the sky.", "図柄の種類を選びます。植物、動物、器物、図形、天体のいずれかです。"])}
-          ${choices("motif", "motif", ["The motif itself, shown once you choose a kind. The number on each choice is how many crests would remain.", "図柄そのものを選びます（種類を選ぶと表示されます）。各選択肢の数字は、それを選んだときに残る家紋の数です。"])}
-          ${choices("count", "count", ["Choose a number or enter a range for the same motif.", "同じ図柄の数を選ぶか、範囲を入力します。"], `
-              <span class="from-to">
-                <label><span data-say="count_from"></span><input class="fam-field" type="number" min="1" inputmode="numeric" id="count-from" /></label>
-                <label><span data-say="count_to"></span><input class="fam-field" type="number" min="1" inputmode="numeric" id="count-to" /></label>
-              </span>`)}
-          ${choices("arrangement", "arrangement", ["How the motif is arranged: alone, rotated around the centre, crossed, hanging and so on.", "図柄の並べ方を選びます。単独、巡り、違い、下がりなどです。"])}
-          ${choices("used", "used", ["Only crests with a present-day user stated by a public source.", "公開された出典に現在の使用者が書かれている家紋だけを表示します。"])}
-          ${choices("origin", "origin", ["Where the drawing comes from: the crest's own cell in a crest book of 1892 or 1891, or a variant with no cell of its own.", "家紋の出どころを選びます。1892年か1891年の紋帳にあるその紋そのものの図から描いた紋（紋帳にある紋）か、そうでない紋（紋帳にない紋）かです。"])}
-          ${choices("kana", "search_kana", ["Choose the first kana of the crest’s name.", "家紋の読みの最初の仮名を選びます。"])}
-          ${choices("grouped", "parts_group", ["Off by default: every crest has its own tile. When on, a crest that differs from another only by its frame (a circle, a hexagon) is counted on the unframed crest's tile, as +N in frames. A crest with other differences, such as its count, arrangement or an added motif, always has its own tile.", "初期状態では、どの家紋も自分のタイルで表示されます。オンにすると、枠だけが違う家紋（丸に…、亀甲に…）は、枠のない家紋のタイルに「枠付き+N」としてまとめられます。数や配置が違う家紋、ほかの図柄を加えた家紋など、枠以外にも違いがある家紋は、いつも自分のタイルのままです。"])}
-          ${choices("sort", "sort", ["Choose what to rank crests by and the sort direction.", "家紋を何の数で並べるか、簡単な順と複雑な順のどちらにするかを選びます。"], `
+            ${choices("grouped", "parts_group", ["Off by default: every crest has its own tile. When on, a crest that differs from another only by its frame (a circle, a hexagon) is counted on the unframed crest's tile, as +N in frames. A crest with other differences, such as its count, arrangement or an added motif, always has its own tile.", "初期状態では、どの家紋も自分のタイルで表示されます。オンにすると、枠だけが違う家紋（丸に…、亀甲に…）は、枠のない家紋のタイルに「枠付き+N」としてまとめられます。数や配置が違う家紋、ほかの図柄を加えた家紋など、枠以外にも違いがある家紋は、いつも自分のタイルのままです。"])}
+            ${choices("sort", "sort", ["Choose what to rank crests by and the sort direction.", "家紋を何の数で並べるか、簡単な順と複雑な順のどちらにするかを選びます。"], `
               <div id="order-row" data-testid="order-row" role="group" data-say-label="order"></div>`)}
-          </div>
-          </div></div>
+            </kazoku-filter-bar>
+            <p id="empty" data-testid="empty" role="status" hidden></p>`, "filter-bar", ' id="filter-bar"')}</div>
           <div class="place" id="place" data-testid="place" hidden></div>
           <div id="grid" data-testid="grid"></div>
           <button type="button" class="fam-button grid-more" id="grid-more" data-testid="grid-more" hidden></button>
@@ -479,7 +463,7 @@ await build({
     }),
   },
 });
-// The shared detail view and embed panel, from the installed kazoku-ui (KAZOKU_UI_DIST names another build): only the files it imports are copied.
+// The shared detail view, embed panel and filter panel, from the installed kazoku-ui (KAZOKU_UI_DIST names another build): only the files it imports are copied.
 const kazokuDist = process.env.KAZOKU_UI_DIST ?? "node_modules/@johnmorrisdotca/kazoku-ui/dist";
 const kazokuFiles = new Set();
 const collectKazoku = (file) => {
@@ -487,7 +471,7 @@ const collectKazoku = (file) => {
   kazokuFiles.add(file);
   for (const [, , , target] of readFileSync(join(kazokuDist, file), "utf8").matchAll(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js)\2/g)) collectKazoku(join(file, "..", target).replaceAll("\\", "/"));
 };
-for (const entry of ["detail-view/define.js", "embed-panel/define.js", "embed-panel/index.js"]) collectKazoku(entry);
+for (const entry of ["detail-view/define.js", "embed-panel/define.js", "embed-panel/index.js", "filter-bar/define.js", "filter-bar/index.js"]) collectKazoku(entry);
 for (const file of kazokuFiles) {
   mkdirSync(join("site/kazoku-ui", file, ".."), { recursive: true });
   cpSync(join(kazokuDist, file), join("site/kazoku-ui", file));
