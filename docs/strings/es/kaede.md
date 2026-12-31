@@ -15,5 +15,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chigai-momiji` name | Hojas de arce cruzadas | 違い紅葉 (ちがいもみじ) | Crossed maple leaves |
 | `itowa-ni-mitsu-momiji` name | Tres hojas de arce en un aro de hilo | 糸輪に三つ紅葉 (いとわにみつもみじ) | Three maple leaves in a thread ring |
 | `maru-ni-tachi-momiji` name | Arce erguido en un círculo | 丸に立ち紅葉 (まるにたちもみじ) | Standing maple in a circle |
-| `kaede-kiri` name | Arce en forma de paulonia | 楓桐 (かえできり) | Maple paulownia |
+| `kaede-kiri` name | Arce en forma de paulownia | 楓桐 (かえできり) | Maple paulownia |
 | `tatsutagawa` name | Arces del río Tatsuta | 立田川 (たつたがわ) | Tatsuta River maple |

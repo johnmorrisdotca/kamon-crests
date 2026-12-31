@@ -10,8 +10,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futokage-kaji-no-ha` name | Feuille de mûrier à papier en contour épais | 太陰梶の葉 (ふとかげかじのは) | Broad-shadow paper-mulberry leaf |
 | `hana-kaji` name | Fleur de mûrier à papier | 花梶 (はなかじ) | Paper-mulberry flower |
 | `kawari-hana-kaji` name | Variante de la fleur de mûrier à papier | 変わり花梶 (かわりはなかじ) | Variant paper-mulberry flower |
-| `oni-kaji-no-ha` name | Feuille dentée de mûrier à papier | 鬼梶の葉 (おにかじのは) | Demon paper-mulberry leaf |
-| `oni-kaji-no-ha-bishi` name | Losange de feuille dentée de mûrier à papier | 鬼梶の葉菱 (おにかじのはびし) | Demon paper-mulberry leaf lozenge |
+| `oni-kaji-no-ha` name | Feuille de mûrier à papier du démon | 鬼梶の葉 (おにかじのは) | Demon paper-mulberry leaf |
+| `oni-kaji-no-ha-bishi` name | Losange de feuille de mûrier à papier du démon | 鬼梶の葉菱 (おにかじのはびし) | Demon paper-mulberry leaf lozenge |
 | `nimai-kaji-no-ha` name | Deux feuilles de mûrier à papier | 二枚梶の葉 (にまいかじのは) | Two paper-mulberry leaves |
 | `mitsu-oi-kaji-no-ha` name | Trois feuilles de mûrier à papier en ronde | 三つ追い梶の葉 (みつおいかじのは) | Three chasing paper-mulberry leaves |
 | `mitsuba-kaji-no-ha` name | Trois feuilles de mûrier à papier | 三つ梶の葉 (みつかじのは) | Three paper-mulberry leaves |
