@@ -6,9 +6,15 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.38.0] - 2026-12-30
+
 ### Changed
 
 - **Easier worksheets.** Centre numbers no longer overlap, and crowded parts are shown enlarged. Widths and steps are set in tables, so the longest PDF goes from 109 pages to 21. 描き方のPDFを読みやすくしました。中心の番号が重ならないようにし、込み合う所は拡大図で見られるようにしました。コンパスの幅と手順を表にまとめ、一番長いPDFは109ページから21ページになりました。
+
+### Fixed
+
+- **鬼 is one word in each language.** The 13 crests with 鬼 (oni) in their names now say demon in German, French, Spanish, Korean and Chinese too, as in English. Before, some names said serrated or rough instead. 名前に「鬼」が付く13の家紋で、ドイツ語・フランス語・スペイン語・韓国語・中国語の訳も、英語と同じく「鬼」を意味する言葉にそろえました。これまでは、「ぎざぎざ」や「荒い」という意味の訳になっている名前もありました。
 
 ## [1.37.0] - 2026-12-30
 
