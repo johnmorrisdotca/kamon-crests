@@ -16,9 +16,9 @@
 export interface Guide {
   type: "circle" | "line";
   d: string;
-  /** The part it is struck for: "frame", or a motif's id. Every guide of the package's crests has one; one written by hand may leave it out. */
+  /** The part it is struck for: "frame", or a motif's id. Every guide of the package's crests has one; a hand-written guide may omit it. */
   part?: string;
-  /** A second motif that takes an edge from this line when shown alone. */
+  /** A second motif that also uses this line for an edge when shown alone. */
   sharedWith?: string;
   /** Guides are struck for the unit that is drawn, which is unit 0. */
   unit?: number;
@@ -48,7 +48,7 @@ export interface Shape {
   kind: "fill" | "stroke";
   d: string;
   width?: number;
-  /** For a stroke: `butt` ends it square where it stops (a break in a ring); left out, its ends are round. */
+  /** For a stroke: `butt` ends it square where it stops (a break in a ring); by default, its ends are round. */
   cap?: "butt";
   rule?: "evenodd";
   group: number;
@@ -315,7 +315,7 @@ export const stepsOf = (guides: readonly Guide[], shapes: readonly Shape[]): Ste
 };
 
 /**
- * Options for the finished crest.
+ * Options for `staticSvg()`.
  *
  * @example
  * ```ts
@@ -333,7 +333,7 @@ export interface StaticOptions {
 }
 
 /**
- * The finished crest: one `<path>` for each shape, solid in the page's text colour (`currentColor`) and with no
+ * Returns the finished crest: one `<path>` for each shape, solid in the page's text colour (`currentColor`) and with no
  * background, no raster and no script. The line weights are the shapes' own.
  *
  * @param construction - A crest's guides and shapes (`crestSteps()` loads them).
@@ -356,7 +356,7 @@ export const staticSvg = (construction: Pick<Construction, "guides" | "shapes">,
 };
 
 /**
- * The ways a looping crest can leave once it is drawn: `fade` fades it out; `scatter` sends each part out from the centre, turning;
+ * The exit effects for a looping crest: `fade` fades it out; `scatter` sends each part out from the centre, turning;
  * `spin` turns the whole crest and shrinks it to nothing; `twirl` spins each part about its own middle as it shrinks; `fall` drops
  * the parts out of sight; `close` closes a circle over it, like a shutter.
  *
@@ -393,19 +393,19 @@ export type Exit = (typeof EXITS)[number];
  * ```
  */
 export interface AnimateOptions {
-  /** 1 is the usual pace; 2 is twice as fast, 0.5 twice as slow. */
+  /** 1 is normal; 2 is twice as fast, 0.5 half as fast. */
   speed?: number;
-  /** Play again from the start, after a pause, until the page is closed. */
+  /** Replay from the start after a pause, until the page is closed. */
   loop?: boolean;
   /**
-   * With `loop`, how the finished crest leaves before it is drawn again: it is held for two seconds, then goes in about a second.
+   * With `loop`, how the finished crest exits before it is drawn again: it is held for two seconds, then exits in about a second.
    * One of `EXITS` by name, or `true` for all of them, chosen by a `data-exit` attribute on the drawing (the element picks a new
-   * one at random each time round). Left out or `false`, the finished crest is held a moment and drawn again.
+   * one at random each time round). By default (or `false`), the finished crest pauses briefly and is drawn again.
    */
   exit?: boolean | Exit;
-  /** A name for this drawing's styles, so that two on one page do not share them. Letters, digits and hyphens. */
+  /** A name for this drawing's styles, so that two drawings on one page do not share them. Letters, digits and hyphens. */
   id?: string;
-  /** How much of the layout to show: the guides are drawn thin and rubbed out at the end. `false` leaves them out and takes no time for them: only the steps that ink are played (see `withoutGuides`). */
+  /** The layout guides, drawn thin and erased at the end. `false` omits them and their time: only the inking steps are played (see `withoutGuides`). */
   guides?: boolean;
   /** `false` leaves out the dots that mark the circles' centres. */
   centres?: boolean;
@@ -416,19 +416,19 @@ export interface AnimateOptions {
   /** `false` leaves out the compass arm: the thin line from a circle's centre to the pen while the circle is struck or one of its arcs is inked, and that centre's dot made bold. */
   compassArm?: boolean;
   /**
-   * `true` (or `"right"`) adds the widths key, off unless it is asked for: one row, the compass opened to the width it is set to, a line as long as that width's
-   * radius, drawn to the same scale as the crest, with the centre dot and the number at its left end. As each circle is struck the number changes and the line grows
-   * or shrinks to the new width; the box holds the longest, so it is the same size from the first step to the last, however many widths the crest uses.
-   * It stands in a margin outside the crest's 200 by 200 square, so the crest itself never moves or shrinks: the view box is wider
-   * (`true` or `"right"`, the key to the right of the crest) or taller (`"below"`) while the key is on; left out or `false`, the box is the crest's square. It belongs to the underdrawing,
-   * so it goes with the guides, and a crest with no circles has none.
+   * `true` (or `"right"`) adds the widths key, off by default: a ruler from a centre dot, as long as the widest the compass opens,
+   * at the crest's scale, with a tick for every width the crest uses and the current one marked in bold. The box is the same size
+   * from the first step to the last. The key is in a margin outside the crest's 200 by 200 square, so the crest never moves or
+   * shrinks: the view box is wider
+   * (`true` or `"right"`, the key to the right of the crest) or taller (`"below"`) while the key is on; by default the box is the
+   * crest's square. The key is part of the underdrawing, so it is erased with the guides, and a crest with no circles has none.
    */
   widthsKey?: boolean | "right" | "below";
-  /** `true` has the pen draw the ink: every outline along its length, one after another, clockwise, over a few seconds, the tracing and then the thickening, and the compass arm follows it on the arcs. Left out or `false`, the ink fades in quickly, under a second a step. A still step shows the finished ink either way. */
+  /** `true` makes the pen draw along every outline, one after another, clockwise, over a few seconds, the tracing and then the thickening, and the compass arm follows it on the arcs. By default (or `false`), the ink fades in quickly, in under a second per step. A still step shows the finished ink either way. */
   inkDraw?: boolean;
-  /** The seconds the guides take to be rubbed out at the end, after they flash: 0 (gone at once) to 10. Left out, 0.7. `durationOf`, `stepTimes` and `stepAt` count the same time when it is set on the construction. */
+  /** Seconds taken to erase the guides after their final flash: 0 (instantly) to 10; default 0.7. `durationOf`, `stepTimes` and `stepAt` count the same time when it is set on the construction. */
   rubOutSeconds?: number;
-  /** `true` builds every place the unit is turned or mirrored to as the first unit was: its circles struck one by one, its lines ruled, its outline traced and thickened, then filled, one place after another, clockwise (see `fullBuilt`). Left out, each place's guides and trace are built quickly and any white lines are ruled before the fill. */
+  /** `true` builds every turned or mirrored copy of the unit like the first: its circles struck one by one, its lines ruled, its outline traced and thickened, then filled, one place after another, clockwise (see `fullBuilt`). By default, each copy's guides and outline are drawn quickly, and any white lines are ruled before the fill. */
   fullBuild?: boolean;
 }
 
@@ -645,7 +645,7 @@ interface Timed {
 }
 
 /**
- * How long a construction takes to play at speed 1, in seconds (the pause at the end of a loop not counted).
+ * Returns how long a construction takes to play at speed 1, in seconds, without the pause at the end of a loop.
  *
  * @param construction - A crest's construction (only its steps are read).
  * @returns The seconds; more for a crest with more to draw.
@@ -667,8 +667,7 @@ const EXIT_GO = 1.1;
 const EXIT_GAP = 0.4;
 
 /**
- * How long one time round a looping construction takes at speed 1, in seconds: the drawing and the pause after it (and, with an
- * exit, the crest leaving).
+ * Returns the length of one loop at speed 1, in seconds: the drawing, the pause after it and, with an exit, the exit effect.
  *
  * @param construction - A crest's construction.
  * @param exit - Whether the crest leaves before it is drawn again.
@@ -877,7 +876,7 @@ const timeline = (construction: Timing): { at: Timed[]; fade: number; rub: numbe
 const inks = (step: Step): boolean => "shapes" in step || step.op === "white";
 
 /**
- * The construction as it is played with the guides off: only the steps that ink, so none of its time is spent on a guide,
+ * Returns the construction as played with the guides off: only the steps that ink, so none of its time is spent on a guide,
  * on a centre mark or on rubbing the guides out. `animatedSvg` does this itself for `guides: false`; give the result to
  * `durationOf`, `stepTimes`, `stepAt`, `stepSvg` and `stepCaption` so that their times and step numbers are the same.
  *
@@ -901,7 +900,7 @@ export const withoutGuides = (construction: Construction): Construction => {
 };
 
 /**
- * The seconds, at speed 1, at which each of a construction's steps begins.
+ * Returns the start time of each step, in seconds at speed 1.
  *
  * @param construction - A crest's construction (only its steps are read).
  * @returns One time for each step, in order.
@@ -1052,7 +1051,8 @@ const standing = (guide: Guide): string => {
 };
 
 /**
- * The same construction with every place built in full. A `turn` step builds the unit at its other places in one quick step; here each
+ * Returns the construction with every position built in full. A `turn` step builds the unit at its other places in one quick step;
+ * here each
  * place, clockwise from the unit, is built as the unit was: its circles struck one by one at the place (with their centres marked),
  * its lines ruled, and its shapes traced, thickened and filled. A crossing fill can wait for a later place's white line. Each
  * place's circles and lines are written where they stand. The steps grow by the places, each marked `place`, and the shapes, so the finished crest, are the same.
@@ -1145,7 +1145,7 @@ export const fullBuilt = (construction: Construction): Construction => {
 };
 
 /**
- * The construction held still at one step: every guide struck so far, drawn thin (after a turn, the unit's guides at each
+ * Returns a still SVG of the construction at one step: every guide struck so far, drawn thin (after a turn, the unit's guides at each
  * other place too), and every shape drawn or turned so far, solid. A step that strikes a circle or traces an arc shows the compass
  * arm where that curve ended: a thin line from its centre, the centre's dot bold. After the last step it is the finished crest. For stepping through a construction by hand, and for a scrubber.
  * A shape that no step draws (the rest of the crest, when `isolated()` has left one part's steps) is there from the start, faint.
@@ -1247,7 +1247,7 @@ const faint = (construction: Construction): string => {
 };
 
 /**
- * The crest drawn as it is constructed, as an SVG with its own CSS animation: first the layout (the compass circles
+ * Returns the construction animation as an SVG with its own CSS animation: first the layout (the compass circles
  * and ruler lines, drawn thin, every circle in full), then each shape traced as an outline in order and filled in, a unit
  * that is repeated then made at its other places, clockwise and one place at a time (the unit's circles and lines struck there,
  * quickly, then its shapes inked), then the guides rubbed out. While a circle is struck or an arc is inked, the compass arm follows

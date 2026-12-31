@@ -154,7 +154,7 @@ test("says when the parts are a crest of the catalogue, links its card and names
   await expect(page.getByTestId("bld-name-other")).toHaveText("三つ盛り唐花");
   const match = page.getByTestId("bld-match");
   await expect(match).toHaveAttribute("data-found", "mitsumori-karahana");
-  await expect(match).toContainText("The catalogue has a crest with these parts: Three clustered arabesque flowers");
+  await expect(match).toContainText("The catalogue has a crest with these parts, Three clustered arabesque flowers, drawn differently.");
   await expect(match).toContainText("No house is recorded for it.");
   await page.getByTestId("bld-match-mitsumori-karahana").click();
   await page.waitForURL(/\/crest\/mitsumori-karahana\//, { waitUntil: "domcontentloaded" });

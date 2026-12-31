@@ -11,8 +11,8 @@ import { mustBeString } from "./svg";
 import type { Chapter, CrestRecord, CrestTag, MotifFamily, WarriorHouse } from "./manifest.types";
 
 /**
- * Every crest's record, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the
- * plain form, the other forms, the counts, the frames, the arrangements and the combinations (`variantKind`, then `variantRank`).
+ * Every crest's record, in crest-book order: by chapter, then by family in the order of its reading, then within a family the plain
+ * form, the other forms, the counts, the frames, the arrangements and the combinations (`variantKind`, then `variantRank`).
  *
  * @example
  * ```ts
@@ -45,7 +45,7 @@ const BY_ID: ReadonlyMap<string, CrestRecord> = new Map(RECORDS.map((record) => 
 export const manifest = (id: string): CrestRecord | null => BY_ID.get(currentId(mustBeString(id, "id").trim().toLowerCase().replace(/[\s_]+/g, "-"))) ?? null;
 
 /**
- * The crests that were renamed, each old id with the id it became. An id is never removed: an old id keeps working, and `manifest()`,
+ * Renamed crests, mapping each old id to its new one. An id is never removed: an old id keeps working, and `manifest()`,
  * `crestId()`, `crest()`, `crestSteps()`, `crestName()`, the element and the files `crests/<old>`, `steps/<old>` and `svg/<old>.svg` all give the new crest.
  * These are not `aliases`, which are search words. Empty until a crest is renamed.
  *
@@ -84,7 +84,7 @@ export const CHAPTERS: readonly Chapter[] = CHAPTER_LIST;
 export const TAGS: readonly CrestTag[] = TAG_LIST;
 
 /**
- * Every motif family, in the order of the books: by chapter, then by the reading of its name (gojūon). A family is the crests that are
+ * Every motif family, in book order: by chapter, then by the reading of its name (gojūon). A family groups the crests that are
  * versions of one motif: the wisteria (`fuji`), the paulownia (`kiri`), the tomoe. A family has at least one crest, its base.
  *
  * @example
@@ -98,7 +98,7 @@ export const MOTIF_FAMILIES: readonly MotifFamily[] = FAMILY_LIST;
 
 /**
  * Warrior houses and their confirmed crest links. A crest record's `families` entry for one of these links carries the house's id as
- * `house`: match on that id, never on the name, which other families share.
+ * `house`: match on that id, never on the name, which other families may share.
  * Each link cites the sources for that house's use of the crest.
  *
  * @example
@@ -186,7 +186,7 @@ const FAMILY_BY_ID: ReadonlyMap<string, MotifFamily> = new Map(FAMILY_LIST.map((
 export const motifFamily = (id: string): MotifFamily | null => FAMILY_BY_ID.get(mustBeString(id, "id").trim().toLowerCase()) ?? null;
 
 /**
- * The crests of a crest's family, in the order of the books, the crest itself among them: the plain form, then its other forms, counts,
+ * The crests of a crest's family, including the crest itself, in book order: the plain form, then its other forms, counts,
  * frames, arrangements and combinations.
  *
  * @param id - A crest's id, loosely written.

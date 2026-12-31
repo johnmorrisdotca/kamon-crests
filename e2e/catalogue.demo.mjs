@@ -209,14 +209,14 @@ test("shows each part alone on a crest of one motif and no frame, where every ch
   const all = (await strengths(page)).length;
   // Count: one leaf of the three, the others not yet turned to their places.
   await chip(/^Count/).click();
-  await expect(page.getByTestId("part-about")).toHaveText("3 × Hollyhock: one is drawn, then turned or flipped to its other places.");
+  await expect(page.getByTestId("part-about")).toHaveText("3 × Hollyhock: one is drawn, then rotated or flipped into the other positions.");
   await expect.poll(async () => (await strengths(page)).length).toBe(all / 3);
   expect(new Set(await strengths(page))).toEqual(new Set(["1"]));
   await expect.poll(() => guideCount(page)).toBeGreaterThan(10);
   // Arrangement: the whole motif on its own guides, and the six lines it is turned about and mirrored in.
   await chip(/^Arrangement/).click();
   await expect(chip(/^Count/)).toHaveAttribute("aria-pressed", "false");
-  await expect(page.getByTestId("part-about")).toContainText("The lines are the places it is turned to, and its mirror lines.");
+  await expect(page.getByTestId("part-about")).toContainText("The lines show the rotated positions and the mirror lines.");
   await expect.poll(async () => (await strengths(page)).length).toBe(all);
   await expect.poll(() => guideCount(page)).toBeGreaterThan(6);
   // Frame: there is none, the words say so, and the whole crest is faint with nothing to draw.
@@ -403,7 +403,7 @@ test("filters by origin, and marks a variant on its tile and its card", async ({
   await page.goto("/crest/maru-ni-tachi-aoi/", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   await expect(page.getByTestId("detail-origin")).toBeVisible();
-  await expect(page.getByTestId("detail-origin")).toContainText("Not drawn from a cell of its own in a crest book");
+  await expect(page.getByTestId("detail-origin")).toContainText("This crest has no cell of its own in a crest book");
 });
 
 test("switches to Japanese and back, naming crests and parts in each", async ({ page }) => {
@@ -433,7 +433,7 @@ test("says a crest's counts on its card, in English and in Japanese", async ({ p
   await settleDraw(page);
   // Each fact is a label over its value, read here as "label value".
   const facts = () => page.getByTestId("stats").locator(".fact").evaluateAll((nodes) => nodes.map((node) => `${node.querySelector("dt").textContent} ${node.querySelector("dd").textContent}`).join(" | "));
-  await expect.poll(facts).toBe("Complexity 29 · Simple | Circles 2 | Ruled lines 0 | Arcs 2 | Steps 8 | Compass widths 2 | Fills 1 | Symmetry any turn, mirror");
+  await expect.poll(facts).toBe("Complexity 29 · Simple | Circles 2 | Ruled lines 0 | Arcs 2 | Steps 8 | Compass widths 2 | Fills 1 | Symmetry any rotation, mirror");
   await page.goto("/crest/mitsuba-aoi/?lang=ja", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   await expect.poll(facts).toMatch(/^複雑さ 79・達人 \| 円 \d+ \| 直線 \d+ \| 弧 \d+ \| 手順 \d+ \| コンパス幅 \d+種 \| 塗り 9 \| 対称 3回対称・線対称$/);
@@ -612,7 +612,7 @@ test("the Parts tab lines up every card's button at the bottom, and says 1 crest
   await expect(page.locator("#parts-grid button", { hasText: /^Show 1 crest$/ }).first()).toBeVisible();
 });
 
-test("the Draw the ink and Every place in full switches: on and off as they should be, kept for the session, and the longer steps are counted", async ({ page }) => {
+test("the Draw the ink and Every copy in full switches: on and off as they should be, kept for the session, and the longer steps are counted", async ({ page }) => {
   await options(page);
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/crest/maru-ni-kikyo/");
@@ -622,7 +622,7 @@ test("the Draw the ink and Every place in full switches: on and off as they shou
   await expect(page.getByTestId("ink-draw")).toHaveText("Draw the ink");
   await expect(crest).toHaveAttribute("ink-draw", "on");
   await expect(page.getByTestId("full-build")).toHaveAttribute("aria-pressed", "false");
-  await expect(page.getByTestId("full-build")).toHaveText("Every place in full");
+  await expect(page.getByTestId("full-build")).toHaveText("Every copy in full");
   const steps = async () => crest.evaluate(async (e) => (await e.step(Infinity), e.at + 1));
   const short = await steps();
   await page.getByTestId("full-build").click();

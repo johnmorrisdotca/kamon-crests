@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **Clearer English** in the README, the guides, the demo and the editor comments. README、ガイド、デモ、エディターに出る説明の英語を読みやすくしました。
+
 ## [1.39.0] - 2026-12-31
 
 ### Added

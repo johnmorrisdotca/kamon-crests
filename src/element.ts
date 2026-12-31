@@ -18,7 +18,7 @@ import type { Lang } from "./parts.js";
 import type { Construction, Exit } from "./render.js";
 
 /**
- * The exits a looping crest can take, for its `exit` attribute (the same as `EXITS` in /animate, kept here so the element does
+ * The exit effects for a looping crest's `exit` attribute (the same as `EXITS` in /animate, kept here so the element does
  * not load it to know them).
  *
  * @example
@@ -31,26 +31,40 @@ import type { Construction, Exit } from "./render.js";
 export const EXIT_NAMES: readonly Exit[] = ["fade", "scatter", "spin", "twirl", "fall", "close"];
 
 /**
- * The attributes `<kamon-crest>` reads. Changing any draws it afresh.
+ * The attributes `<kamon-crest>` reads. Changing any of them redraws the crest.
  *
- * - `crest`: the crest's id, loosely written ("mitsuba-aoi", "Mitsuba Aoi"). (Not `id`, which a page may use once only.)
- * - `size`: small, medium or large (32, 96 or 192 pixels), or a number of pixels. Left out, it is `1em`, the size of the text around it; the page's CSS may set any size.
- * - `animate`: draw the crest as it is constructed: the layout guides, each shape traced and filled in, the guides rubbed out. Left out, the finished crest. Where the reader asks for less motion, the finished crest is shown at once.
- * - `speed`: how fast the animation plays; 1 is the usual pace, 2 twice as fast.
- * - `loop`: play again, after a pause, until the page is closed.
- * - `exit`: with `loop`, how the finished crest leaves before it is drawn again, after a two-second pause: `on` (or `random`) picks one of `fade`, `scatter`, `spin`, `twirl`, `fall` and `close` at random each time round, or name one of them. Left out or `off`, the finished crest is held a moment and drawn again.
- * - `invert`: `on` swaps the colours, as a crest is often shown on cloth: the crest in the page's colour (the `--kamon-paper` custom property, else the page's own background), cut out of a solid disc in the crest's colour. The widths key keeps the crest's colour.
- * - `guides`: `off` leaves the layout guides out of the animation and takes no time for them: only the steps that ink are played, and `at`, `step(n)`, the captions and the events' step numbers count only those.
- * - `widths-key`: `on` adds the widths key (a ruler standing upright in a narrow margin beside the crest, marking the width the compass is set to, so the element's box is a little wider); `below` puts it under the crest instead (the box is taller). Left out, there is none. Read on the element or on anything it is in; set on the element, a change draws the animation again from where it is, not from the start.
- * - `ink-draw`: `on` has the pen draw every outline along its length over a few seconds; left out, the ink fades in quickly (changing it draws again from where it is).
- * - `rub-out-seconds`: the seconds the guides take to be rubbed out at the end, after they flash: 0 (gone at once) to 10; left out, 0.7 (changing it draws again from where it is).
- * - `full-build`: `on` builds every place a motif is turned or mirrored to as the first was, one place after another, clockwise (the steps grow by them; see `fullBuilt`). Left out, a place is built in one quick step.
- * - `replay`: `off` stops a click or a press of Enter replaying the animation (it replays by default when `animate` is set).
- * - `controls`: shows play and pause, step back and step forward, a scrubber across the steps, and the step's caption, under the crest.
- * - `color`: a CSS colour for the crest; left out, the text colour.
+ * - `crest`: the crest's id, loosely written ("mitsuba-aoi", "Mitsuba Aoi"). (Not `id`, which must be unique on a page.)
+ * - `size`: small, medium or large (32, 96 or 192 pixels), or a number of pixels. Defaults to `1em`, the size of the surrounding
+ * text; the page's CSS may set any size.
+ * - `animate`: animate the construction: layout guides, each shape traced and filled in, then the guides erased. Without it, the
+ * finished crest is shown. With reduced motion enabled, the finished crest is shown at once.
+ * - `speed`: how fast the animation plays; 1 is normal, 2 is twice as fast.
+ * - `loop`: replay after a pause, until the page is closed.
+ * - `exit`: with `loop`, how the finished crest exits, after a two-second pause, before it is drawn again: `on` (or `random`) picks
+ * one of `fade`, `scatter`, `spin`, `twirl`, `fall` and `close` at random each time, or name one of them. By default (or with
+ * `off`), the finished crest pauses briefly and is drawn again.
+ * - `invert`: `on` inverts the colours, as crests are often shown on cloth: a solid disc in the crest's colour, with the crest cut
+ * out in the page's colour (the `--kamon-paper` custom property, else the page's own background). The widths key keeps the crest's
+ * colour.
+ * - `guides`: `off` omits the layout guides and their time: only the inking steps are played, and `at`, `step(n)`, the captions and
+ * the events' step numbers count only those.
+ * - `widths-key`: `on` adds the widths key (an upright ruler in a narrow margin beside the crest that marks the current compass
+ * width; the element's box gets a little wider); `below` puts it under the crest instead (the box is taller). There is none by
+ * default. Read from the element or an ancestor; changing it on the element redraws from the current position.
+ * - `ink-draw`: `on` makes the pen draw along every outline over a few seconds; by default, the ink fades in quickly (changing it
+ * redraws from the current position).
+ * - `rub-out-seconds`: seconds taken to erase the guides after their final flash: 0 (instantly) to 10; default 0.7 (changing it
+ * redraws from the current position).
+ * - `full-build`: `on` builds every rotated or mirrored copy step by step like the first, clockwise, which adds steps (see
+ * `fullBuilt`). By default, each copy is one quick step.
+ * - `replay`: `off` disables replay on click or Enter (it replays by default when `animate` is set).
+ * - `controls`: shows play/pause, step back and forward, a scrubber across the steps and the step's caption below the crest.
+ * - `color`: a CSS colour for the crest; defaults to the text colour.
  * - `background`: a CSS colour for a square behind the crest.
- * - `label`: what a screen reader says. Left out, the crest's name: Japanese when `lang` is Japanese, and English for every other language.
- * - `lang`: `en`, `ja`, `zh-Hans`, `zh-Hant`, `de`, `fr`, `es` or `ko`, for the controls and the step caption. The name read out stays English or Japanese. Left out, the page's language where the element is. `zh-Hans`, `zh-CN`, `zh-SG` and `zh` are read as `zh-Hans`; `zh-Hant`, `zh-TW`, `zh-HK` and `zh-MO` as `zh-Hant`; `de`, `fr`, `es` and `ko` include their regional tags.
+ * - `label`: the screen reader text. Defaults to the crest's name: in Japanese when `lang` is Japanese, otherwise in English.
+ * - `lang`: `en`, `ja`, `zh-Hans`, `zh-Hant`, `de`, `fr`, `es` or `ko`, for the controls and the step caption. The screen reader
+ * name is always English or Japanese. Defaults to the page's language at the element. `zh-Hans`, `zh-CN`, `zh-SG` and `zh` are read
+ * as `zh-Hans`; `zh-Hant`, `zh-TW`, `zh-HK` and `zh-MO` as `zh-Hant`; `de`, `fr`, `es` and `ko` include their regional tags.
  * - `loading`: `lazy` (the default: loaded when it comes near the screen) or `eager`.
  *
  * @example
@@ -63,7 +77,7 @@ export const EXIT_NAMES: readonly Exit[] = ["fade", "scatter", "spin", "twirl", 
 export const CREST_ELEMENT_ATTRIBUTES = ["crest", "size", "animate", "speed", "loop", "exit", "invert", "guides", "replay", "controls", "color", "background", "label", "lang", "loading"] as const;
 
 /**
- * The name the element is registered under.
+ * The default tag name of the element.
  *
  * @example
  * ```ts no-run
@@ -75,10 +89,10 @@ export const CREST_ELEMENT_ATTRIBUTES = ["crest", "size", "animate", "speed", "l
 export const CREST_ELEMENT_NAME = "kamon-crest";
 
 /**
- * What `<kamon-crest>` adds to an ordinary element. Every attribute is also a property that writes it, as React, Vue
- * and Svelte set them; `animate`, `loop` and `replay` read as booleans. `ready` settles when the crest is drawn, or
- * found to be none (it is then `false`). `play()` draws the construction again from the start, or goes on from where it was
- * paused; `finished` settles when it ends. `pause()` holds it, and `step(n)` holds it at the end of step `n`.
+ * What `<kamon-crest>` adds to an ordinary element. Most attributes also have a property that sets them, as React, Vue
+ * and Svelte set them; `animate`, `loop` and `replay` read as booleans. `ready` resolves when the crest is drawn, or to `false` if
+ * there is no crest. `play()` draws the construction from the start, or resumes where it was paused; `finished` resolves when it
+ * ends. `pause()` pauses it, and `step(n)` pauses at the end of step `n`.
  * `isolate(part)` shows one part alone, the rest of the crest faint, and `clear()` shows the whole crest again.
  *
  * @example
@@ -129,32 +143,33 @@ export type KamonCrestElement = HTMLElement & {
   set lang(value: string | null | undefined);
   get loading(): string | null;
   set loading(value: string | null | undefined);
-  /** Settles when the crest is drawn (`true`) or there is no crest for the id (`false`). */
+  /** Resolves to `true` when the crest is drawn, or `false` if there is no crest for the id. */
   readonly ready: Promise<boolean>;
-  /** Settles when the construction animation ends (at once if there is none). */
+  /** Resolves when the construction animation ends (at once if there is none). */
   readonly finished: Promise<void>;
-  /** Draws the construction again from the start, or goes on from where it is paused; resolves when it ends. */
+  /** Draws the construction from the start, or resumes where it is paused; resolves when it ends. */
   play(): Promise<void>;
-  /** Holds the animation where it is. */
+  /** Pauses the animation. */
   pause(): void;
-  /** Holds the drawing with steps 0 to `n` done (-1 is the empty page); resolves to the step it landed on, or -1 with no crest. */
+  /** Shows the drawing paused with steps 0 to `n` done (-1 is the empty page); resolves to the step shown, or -1 with no crest. */
   step(n: number): Promise<number>;
   /**
-   * Shows one part alone, held still: its shapes at full strength, the rest of the crest faint, and its own guides. `part` is "frame"
+   * Shows one part alone, paused: its shapes at full strength, the rest of the crest faint, and its own guides. `part` is "frame"
    * or a motif's id; `show` is `count` for one of the motif (its turn is the next step) or `arrangement` for the lines it is turned
-   * about and mirrored in. Until `clear()`, `play()`, `step()` and the controls draw only that part's steps. Resolves to the step it is held at.
+   * about and mirrored in. Until `clear()`, `play()`, `step()` and the controls draw only that part's steps. Resolves to the step
+   * shown.
    */
   isolate(part: string, show?: "count" | "arrangement"): Promise<number>;
   /** Shows the whole crest again, finished; resolves to its last step. */
   clear(): Promise<number>;
-  /** The index of the step the drawing is at: -1 before the first, or when nothing is animated. */
+  /** The current step index: -1 before the first, or when nothing is animated. */
   readonly at: number;
-  /** Whether the animation is held, by `pause()` or `step()`. */
+  /** Whether the animation is paused, by `pause()` or `step()`. */
   readonly paused: boolean;
 };
 
 /**
- * The attributes `<kamon-crest>` takes, as a typed framework writes them: the type of the element's props in JSX (see
+ * The attributes of `<kamon-crest>` as props for typed frameworks: the element's JSX prop types (see
  * `@johnmorrisdotca/kamon-crests/jsx`). The switches `animate`, `loop` and `controls` are booleans; the rest are strings or numbers, as
  * `CREST_ELEMENT_ATTRIBUTES` and the element's other attributes (`widths-key`, `ink-draw`, `rub-out-seconds`, `full-build`) read them.
  *
@@ -190,7 +205,7 @@ export interface KamonCrestAttributes {
 
 /**
  * What `kamon-load`, `kamon-end`, `kamon-error`, `kamon-play`, `kamon-pause` and `kamon-step` carry in `detail`: the id as
- * asked; for an error why nothing was drawn; and for `kamon-pause` and `kamon-step` the step the drawing is held at.
+ * asked; for an error why nothing was drawn; and for `kamon-pause` and `kamon-step` the current step.
  *
  * @example
  * ```ts no-run
@@ -203,11 +218,11 @@ export interface KamonCrestAttributes {
  * ```
  */
 export interface CrestElementEventDetail {
-  /** The id, as the `crest` attribute has it. */
+  /** The id, as given in the `crest` attribute. */
   crest: string;
   /** For `kamon-error`: why nothing was drawn. */
   reason?: string;
-  /** For `kamon-pause` and `kamon-step`: the index of the step the drawing is held at (-1 before the first). */
+  /** For `kamon-pause` and `kamon-step`: the current step index (-1 before the first). */
   step?: number;
   /** For `kamon-pause` and `kamon-step`: how many steps the construction has. */
   steps?: number;
@@ -646,10 +661,9 @@ const build = (): CustomElementConstructor => {
 };
 
 /**
- * Registers `<kamon-crest>`. Safe to call twice, and where there is no browser it does nothing.
+ * Registers `<kamon-crest>`. Safe to call twice; does nothing outside a browser.
  *
- * @param name - The tag to register it under; "kamon-crest" when left out.
- * @returns Nothing: the element is registered, or was already.
+ * @param name - The tag to register it under; "kamon-crest" by default. @returns Nothing.
  *
  * @example
  * ```ts no-run

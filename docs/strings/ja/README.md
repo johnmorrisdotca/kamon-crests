@@ -1017,21 +1017,21 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `api_skip` | 本文へ移動 | Skip to the content |
 | demo `api_docs` | Kamon Crests のドキュメント | Kamon Crests documentation |
 | demo `api_title` | Kamon Crests APIの全エクスポート | Kamon Crests API: every export |
-| demo `api_description` | 各エントリーポイントのエクスポートを一覧にし、個別のページにリンクしています。以前のリファレンスのアドレスも使えます。 | Every export of every entry point, each with its own page. This page keeps the addresses the old one-page reference had. |
+| demo `api_description` | 各エントリーポイントのエクスポートを一覧にし、個別のページにリンクしています。以前のリファレンスのアドレスも使えます。 | Every export of every entry point, each on its own page. Links to the old one-page reference still work here. |
 | demo `api_crests` | 全{n}点の家紋に、IDを名前にしたモジュールが一つずつあります。SVG文字列をデフォルトと svg の両方でエクスポートします。同じSVGを /svg/<id>.svg から取得できます。作図手順を表示するときは /steps/<id> を読み込みます。 | One module for each of the {n} crests, named by its id. Each exports the crest’s SVG string as its default export and as svg. The same SVG is a file at /svg/<id>.svg. Load /steps/<id> to draw the crest step by step. |
 | demo `example_steps` | 作図の手順を一つずつ見る | how it is constructed, step by step |
 | demo `example_ring` | 輪の中に同じ図柄が三つある家紋を探す | ringed crests with three of something |
 | demo `example_motif` | 桐を使った家紋をすべて探す | every crest with paulownia |
-| demo `example_load` | 必要なときに読み込む | loaded when asked |
+| demo `example_load` | 必要なときに読み込む | loaded on demand |
 | demo `example_module` | 家紋ごとに独立したモジュール | one crest, one module |
 | demo `searchFrame` | 家紋の検索 | Search the crests |
 | demo `searchDescription` | 名前、読み、部品、一族、紋帳のページから家紋を探します。 | Find a crest by its name, reading, parts, clan or book page. |
 | demo `buildFrame` | 家紋の組み立て | Build a crest |
 | demo `buildDescription` | 枠と図柄を組み合わせて、家紋が描かれていく様子を見られます。 | Put a frame and a motif together and watch the crest draw itself. |
 | demo `coverageFrame` | 収録状況 | Drawn and still to draw |
-| demo `coverageDescription` | 紋帳に載る家紋のうち、描いたものとこれから描くものを示します。 | The crests the crest books list, with the ones drawn and the ones still to draw. |
+| demo `coverageDescription` | 紋帳に載る家紋のうち、描いたものとこれから描くものを示します。 | Every crest in the crest books, both drawn and still to draw. |
 | demo `home_title` | SVGで描いた日本の家紋 | Japanese family crests as SVG |
-| demo `pitch` | 日本の家紋を、割付（コンパスと定規の作図）から描いたSVGで収録しました。構成部品で検索でき、どの家紋も作図の過程をアニメーションで見られます。 | Japanese family crests as SVG, drawn from their compass-and-ruler construction, broken into parts you can search, with every crest able to draw itself step by step. |
+| demo `pitch` | 日本の家紋を、割付（コンパスと定規の作図）から描いたSVGで収録しました。構成部品で検索でき、どの家紋も作図の過程をアニメーションで見られます。 | Japanese family crests as SVG, drawn from their traditional compass-and-ruler construction, split into searchable parts and animated step by step. |
 | demo `name` | 家紋（かもん）は、日本の家々の紋章です。 | Kamon 家紋 are the crests of Japan's families. |
 | demo `nameLink` | 名前について | About the name |
 | demo `foot` | 家紋を部品から探し、作図の過程を一手ずつ見られます。 | Find a crest by its parts and watch it draw itself step by step. |
@@ -1065,8 +1065,8 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `book_family_麻の葉` | 麻の葉 | Hemp leaf |
 | demo `book_status_drawn` | 描画済み | Drawn |
 | demo `book_status_missing` | 未描画 | Not yet drawn |
-| demo `book_status_held` | 確認中 | Held |
-| demo `book_totals` | 全{cells}件・描画済み{drawn}件・未描画{missing}件・確認中{held}件・このページに{shown}件 | {cells} cells · {drawn} drawn · {missing} not yet drawn · {held} held · {shown} on this page |
+| demo `book_status_held` | 確認中 | Under review |
+| demo `book_totals` | 全{cells}件・描画済み{drawn}件・未描画{missing}件・確認中{held}件・このページに{shown}件 | {cells} cells · {drawn} drawn · {missing} not yet drawn · {held} under review · {shown} on this page |
 | demo `book_cells` | 紋帳の図柄 | Book cells |
 | demo `book_empty` | このページに該当する図柄はありません。 | No matching cells on this page. |
 | demo `book_credit` | 伊呂波分新撰紋帳（1892年）・国立国会図書館デジタルコレクション・保護期間満了 | 伊呂波分新撰紋帳 (1892) · National Diet Library Digital Collections · Public domain (保護期間満了) |
@@ -1086,7 +1086,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `pageHelp` | 協力する | Contribute |
 | demo `pageBuild` | 組み立て | Build |
 | demo `bld_title` | 自分だけの家紋をつくる | Build your own crest |
-| demo `bld_blurb` | このパッケージが描いた図柄を組み合わせて、家紋をつくります。枠、図柄、数、配置、向きを選ぶと、ほかの家紋と同じように、作図の様子がひとりでに描かれます。 | Compose a crest from the package's own drawings: a frame, a motif, how many of it, and how they are set out. It draws itself the way every crest here does. |
+| demo `bld_blurb` | このパッケージが描いた図柄を組み合わせて、家紋をつくります。枠、図柄、数、配置、向きを選ぶと、ほかの家紋と同じように、作図の様子がひとりでに描かれます。 | Compose a crest from the package's drawings: choose a frame, a motif, the number of copies and their arrangement. It draws itself like every crest here. |
 | demo `bld_picture` | つくった家紋 | The crest you built |
 | demo `bld_turn` | 向き | Turn |
 | demo `bld_form` | 形 | Form |
@@ -1149,17 +1149,17 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `bld_finished` | 完成を見る | Show finished |
 | demo `bld_animate` | アニメーション | Animate |
 | demo `bld_match_exact` | 家紋一覧にある家紋です：{name} | This is a crest in the catalogue: {name} |
-| demo `bld_match_parts` | 家紋一覧に、同じ構成の家紋があります：{name}（作図は別です） | The catalogue has a crest with these parts: {name}, drawn its own way. |
-| demo `bld_match_gathered` | 家紋一覧の{name}で、この図柄の寄せ方を見られます。 | See how the catalogue gathers these motifs in {name}. |
+| demo `bld_match_parts` | 家紋一覧に、同じ構成の家紋があります：{name}（作図は別です） | The catalogue has a crest with these parts, {name}, drawn differently. |
+| demo `bld_match_gathered` | 家紋一覧の{name}で、この図柄の寄せ方を見られます。 | See how the catalogue arranges these motifs in {name}. |
 | demo `bld_match_open` | 家紋一覧で開く | Open its card |
-| demo `bld_houses` | 用いた家：{houses} | Borne by {houses} |
+| demo `bld_houses` | 用いた家：{houses} | Used by {houses} |
 | demo `bld_no_houses` | 記録された家はありません。 | No house is recorded for it. |
 | demo `bld_new` | 家紋一覧にはまだない、自分だけの組み合わせです。 | Not in the catalogue yet: a combination of your own. |
 | demo `bld_how_single` | 図柄を一つ、枠の中いっぱいに収めます。 | One copy of the motif, scaled to fill what is inside the frame. |
-| demo `bld_how_radial` | 図柄を{n}つ、それぞれ隣の円と枠に接する円の中に収めます。円の中心は同じ円の上に並び、一つ前から{n}分の一周ずつ回して置きます。 | {n} copies, each in a circle that touches its neighbours and the frame, their centres on one circle, each turned a {n}th of the way round from the last. |
-| demo `bld_how_ring` | 図柄を{n}つ、それぞれ隣の円と枠に接する円の中に収めます。円の中心は同じ円の上に並び、どれも上向きのままです。 | {n} copies, each in a circle that touches its neighbours and the frame, their centres on one circle, every one upright. |
+| demo `bld_how_radial` | 図柄を{n}つ、それぞれ隣の円と枠に接する円の中に収めます。円の中心は同じ円の上に並び、一つ前から{n}分の一周ずつ回して置きます。 | {n} copies, each in a circle that touches its neighbours and the frame. The circle centres lie on one circle, and each copy is rotated 1/{n} of a turn from the last. |
+| demo `bld_how_ring` | 図柄を{n}つ、それぞれ隣の円と枠に接する円の中に収めます。円の中心は同じ円の上に並び、どれも上向きのままです。 | {n} copies, each in a circle that touches its neighbours and the frame. The circle centres lie on one circle, and every copy is upright. |
 | demo `bld_how_rows` | 図柄を{n}つ、中心を通る一本の線に沿って、隣り合う円が接するように横に並べます。 | {n} copies side by side along one line through the centre, each circle touching the next. |
-| demo `bld_how_facing` | 図柄を二つ、中心線をはさんで左右に置きます。右は、左を左右反転した形です。 | Two copies either side of the middle line, the right one the mirror image of the left. |
+| demo `bld_how_facing` | 図柄を二つ、中心線をはさんで左右に置きます。右は、左を左右反転した形です。 | One copy on each side of the centre line. The right one mirrors the left. |
 | demo `bn_radial` | {n}つ{name} | {name}, {n} turned about the centre |
 | demo `bn_ring` | {n}つ盛り{name} | {name}, {n} clustered |
 | demo `bn_rows` | {n}つ並び{name} | {name}, {n} side by side |
@@ -1169,7 +1169,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `bn_frame_ring-thin` | 丸に{name} | {name} in a thin ring |
 | demo `bn_frame_ring-medium` | 丸に{name} | {name} in a medium ring |
 | demo `sam_title` | 武将と家紋 | Samurai and their crests |
-| demo `sam_blurb` | 名字を漢字、かな、ローマ字で検索すると、記録にある家紋が見つかります。家紋を押すと一覧で開きます。点線の丸はまだ描かれていない家紋です。引き受けて描けば、描いた人として名前が載ります。 | Search by surname in kanji, kana or romaji to see recorded family crests. Tap a crest to open it in the catalogue. A dashed circle is a crest still to draw: take it, and your name goes on it. |
+| demo `sam_blurb` | 名字を漢字、かな、ローマ字で検索すると、記録にある家紋が見つかります。家紋を押すと一覧で開きます。点線の丸はまだ描かれていない家紋です。引き受けて描けば、描いた人として名前が載ります。 | Search by surname in kanji, kana or romaji to see recorded family crests. Tap a crest to open it in the catalogue. A dashed circle is a crest not yet drawn: draw it and you will be credited. |
 | demo `sam_surname_title` | この名字の記録にある家紋 | Crests recorded for this surname |
 | demo `sam_surname_note` | ここにあるのは、個々の家に伝わる家紋の記録です。同じ名字でも、家によって家紋が違うことがあります。 | These crests are recorded for particular families. Families with the same surname may use different crests. |
 | demo `sam_open` | この家紋を一覧で開く | Open this crest in the catalogue |
@@ -1178,7 +1178,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `sam_source` | 人物について（ウィキペディア英語版） | About them (Wikipedia) |
 | demo `contributed_by` | 制作：{name} | Contributed by {name} |
 | demo `cov_title` | 収録状況 | Coverage |
-| demo `cov_blurb` | 家紋帳に載っている名前のある家紋を並べ、ここで描き終えたものを示します。描いた数が少ない種類が、次に描くものです。 | Every named crest the crest books list, and how many of them are drawn here. The families with the most still to draw are the thin ones. |
+| demo `cov_blurb` | 家紋帳に載っている名前のある家紋を並べ、ここで描き終えたものを示します。描いた数が少ない種類が、次に描くものです。 | Every named crest in the crest books, and how many are drawn here. Families with the most left to draw have the biggest gaps. |
 | demo `cov_total` | {total}件中{have}件を描きました | {have} of {total} drawn |
 | demo `cov_book_total` | 紋帳に載っている{total}件の名前のうち、{have}件に対応する家紋を描きました。 | {have} of {total} names listed in the books have a drawing. |
 | demo `cov_chapters` | 分類 | Chapters |
@@ -1192,9 +1192,9 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `cov_ch_characters` | 文字紋 | Characters and writing |
 | demo `cov_families` | 紋の種類 | Families |
 | demo `cov_families_in` | {chapter}の紋の種類 | Families in {chapter} |
-| demo `cov_families_hint` | まだ描いていない数が多い順です。 | The most still to draw first. |
-| demo `cov_families_hint_book` | 家紋帳の順（読みの五十音順）です。 | In the order of the books: by reading. |
-| demo `cov_order_book` | 家紋帳の順 | As the books have them |
+| demo `cov_families_hint` | まだ描いていない数が多い順です。 | Most left to draw first. |
+| demo `cov_families_hint_book` | 家紋帳の順（読みの五十音順）です。 | In crest-book order, by reading. |
+| demo `cov_order_book` | 家紋帳の順 | Book order |
 | demo `cov_order_missing` | 未着手が多い順 | Most missing first |
 | demo `cov_families_all` | {n}件すべて表示 | Show all {n} families |
 | demo `cov_families_fewer` | 少なく表示 | Show fewer |
@@ -1211,25 +1211,25 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `cov_drawn` | 描画済み | Drawn |
 | demo `cov_missing` | まだ描いていません | Not drawn yet |
 | demo `cov_open` | 家紋一覧で開く | Open in the catalogue |
-| demo `cov_empty` | 条件に合う家紋はありません。選択を一つ外すと広がります。 | No crest matches those choices. Clear a choice to widen the list. |
+| demo `cov_empty` | 条件に合う家紋はありません。選択を一つ外すと広がります。 | No crests match these filters. Clear a filter to see more. |
 | demo `tab_catalogue` | 家紋一覧 | Catalogue |
 | demo `tab_complexity` | 複雑さ | Complexity |
 | demo `tab_parts` | 部品 | Parts |
 | demo `tab_latest` | 最新 | Latest |
-| demo `latest_unreleased` | 未公開・次回更新予定 | Unreleased, on the way |
+| demo `latest_unreleased` | 未公開・次回更新予定 | Coming in the next release |
 | demo `latest_new` | 新規 | New |
 | demo `latest_redrawn` | 描き直し | Redrawn |
 | demo `latest_fixed` | 修正 | Fixed |
 | demo `latest_releases` | 家紋の更新履歴 | Crest releases |
 | demo `latest_empty` | 家紋の更新はまだありません。 | No crest updates yet. |
-| demo `blurb_catalogue` | 分類を選んでから、図柄の系統を選んでください。検索したり、構成部品で絞り込んだりすることもできます。家紋を開くと、描かれていく様子が見られます。 | Choose a type of crest, then a family. Or search, or filter by what a crest is made of. Open one to watch it drawn. |
+| demo `blurb_catalogue` | 分類を選んでから、図柄の系統を選んでください。検索したり、構成部品で絞り込んだりすることもできます。家紋を開くと、描かれていく様子が見られます。 | Choose a type of crest, then a family. Or search, or filter by a crest's parts. Open a crest to watch it being drawn. |
 | demo `types` | 家紋の分類 | Types of crest |
 | demo `types_all` | すべての分類 | All types |
 | demo `type_holds` | {families}系統・{crests}件 | {families} families · {crests} crests |
 | demo `family_before` | 前の系統：{family} | Previous family: {family} |
 | demo `family_after` | 次の系統：{family} | Next family: {family} |
 | demo `show_more` | さらに{n}件を表示（残り{left}件） | Show {n} more ({left} left) |
-| demo `blurb_complexity` | すべての家紋を、簡単なものから複雑なものへ並べます。点数は、弧一つを3、円一つを2、直線一本を1、コンパスの幅を変えるごとに5として数えます。複雑さは、その点数を0から100の決まった目盛りに直したもので、入門から達人までの五つの級に分かれます。同じ点数の家紋は手順の少ない順です。どの数でも並べ替えられ、部品で絞り込めます。開くと、描かれていく様子が見られます。昔の紋帳からなぞった家紋は、コンパスと定規で描き直しているところです。それまでは数が実際より多く出てしまうので、色をうすくして最後に並べています。 | Every crest from the simplest to the most complex. A crest's score is three for each arc inked, two for each circle struck, one for each ruled line and five for each compass width after the first; the meter puts it on a fixed scale of 0 to 100, in five grades from Simple to Master. Crests of one score are ordered by their steps. Rank by any count, narrow by the parts, and open one to watch it drawn. The crests still traced from the crest book are being redrawn with compass and ruler: until then their counts say too much, so they are greyed and come last. |
+| demo `blurb_complexity` | すべての家紋を、簡単なものから複雑なものへ並べます。点数は、弧一つを3、円一つを2、直線一本を1、コンパスの幅を変えるごとに5として数えます。複雑さは、その点数を0から100の決まった目盛りに直したもので、入門から達人までの五つの級に分かれます。同じ点数の家紋は手順の少ない順です。どの数でも並べ替えられ、部品で絞り込めます。開くと、描かれていく様子が見られます。昔の紋帳からなぞった家紋は、コンパスと定規で描き直しているところです。それまでは数が実際より多く出てしまうので、色をうすくして最後に並べています。 | Every crest from the simplest to the most complex. A crest scores three points for each arc inked, two for each circle struck, one for each ruled line and five for each compass width after the first. The meter puts the score on a fixed scale of 0 to 100, in five grades from Simple to Master. Crests with equal scores are ordered by their number of steps. Rank by any count, filter by parts, and open a crest to watch it being drawn. Crests still traced from the crest book are being redrawn with compass and ruler. Until then their counts are too high, so they are greyed out and listed last. |
 | demo `sort` | 並べ替え | Sort |
 | demo `order` | 順番 | Order |
 | demo `order_asc` | 簡単な順 | Simplest first |
@@ -1237,7 +1237,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `being_redrawn` | 描き直し中 | Being redrawn |
 | demo `stat_score` | 点数 | Score |
 | demo `complexity` | 複雑さ | Complexity |
-| demo `blurb_parts` | 家紋を説明する部品の一覧です。種類と部品を選ぶと、それを持つ家紋がすべて見つかります。 | The parts a crest is described in. Pick a kind, then a part, to see every crest that has it. |
+| demo `blurb_parts` | 家紋を説明する部品の一覧です。種類と部品を選ぶと、それを持つ家紋がすべて見つかります。 | The parts used to describe crests. Pick a kind, then a part, to see every crest that has it. |
 | demo `search` | 検索 | Search |
 | demo `search_all` | 全体を検索 | Search all |
 | demo `search_group_motifs` | 図柄の系統 | Motif families |
@@ -1250,7 +1250,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `search_groups` | 結果の種類 | Result groups |
 | demo `search_found` | {n}件見つかりました（{g}種類） | {n} results in {g} groups |
 | demo `search_show_all` | {n}件すべてを見る | Show all {n} |
-| demo `search_intro` | 家紋の名前や読み、図柄の説明、部品、一族や人物、紋帳のページなどを入力してください。結果は種類ごとに分けて表示します。 | Type a crest's name, its reading, a description, a part, a clan or person, or a book page. The results are sorted into groups. |
+| demo `search_intro` | 家紋の名前や読み、図柄の説明、部品、一族や人物、紋帳のページなどを入力してください。結果は種類ごとに分けて表示します。 | Type a crest's name, its reading, a description, a part, a clan or person, or a book page. Results are grouped by type. |
 | demo `search_try` | 例： | Try: |
 | demo `search_loading` | 検索しています… | Searching… |
 | demo `search_none` | 該当する項目はありません。 | No results found. |
@@ -1269,7 +1269,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `kind_all` | 指定なし | Any |
 | demo `kind_plant` | 植物 | Plants |
 | demo `kind_animal` | 動物 | Animals |
-| demo `kind_object` | 器物 | Things |
+| demo `kind_object` | 器物 | Objects |
 | demo `kind_shape` | 図形 | Shapes |
 | demo `kind_sky` | 天体 | Sky |
 | demo `motif` | 図柄 | Motif |
@@ -1286,7 +1286,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `origin_book` | 紋帳にある紋 | From the book |
 | demo `origin_variant` | 紋帳にない紋 | Variants |
 | demo `origin_variant_mark` | 紋帳にない紋 | Variant |
-| demo `origin_variant_about` | 紋帳のこの紋そのものの図から描いたものではありません。部品がどこから来たかは出典の説明に書いています。 | Not drawn from a cell of its own in a crest book. Its provenance says where its parts come from. |
+| demo `origin_variant_about` | 紋帳のこの紋そのものの図から描いたものではありません。部品がどこから来たかは出典の説明に書いています。 | This crest has no cell of its own in a crest book. Its provenance says where its parts come from. |
 | demo `clear` | クリア | Clear |
 | demo `shown` | {total}件中{n}件 | {n} of {total} crests |
 | demo `none_found` | 条件に合う家紋はありません。 | No crests match. |
@@ -1303,7 +1303,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `compass_arm` | コンパスの脚 | Compass arm |
 | demo `widths_key` | コンパス幅の見本 | Widths key |
 | demo `ink_draw` | ペンで墨入れ | Draw the ink |
-| demo `full_build` | 各位置を一から描く | Every place in full |
+| demo `full_build` | 各位置を一から描く | Every copy in full |
 | demo `player` | 再生の操作 | Player |
 | demo `player_restart` | 最初から描く | Draw from the start |
 | demo `player_back` | 前の手順 | Step back |
@@ -1329,14 +1329,14 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `step_of` | {total}手順中の{n} | Step {n} of {total} |
 | demo `done` | 完成 | Finished |
 | demo `parts` | 構成部品 | Parts |
-| demo `part_hint` | 部品を押すと、その部品だけが見え、説明が出ます。もう一度押すか Esc で、家紋全体に戻ります。 | Press a part to see it alone and what it is. Press it again, or Esc, for the whole crest. |
+| demo `part_hint` | 部品を押すと、その部品だけが見え、説明が出ます。もう一度押すか Esc で、家紋全体に戻ります。 | Press a part to see it on its own, with a description. Press it again, or Esc, to show the whole crest. |
 | demo `draw_part` | この部品を描く | Draw this part |
 | demo `more_part` | この部品を持つ家紋をもっと見る | More crests with this part |
-| demo `about_count` | {motif}が{n}。一つを描き、回したり裏返したりして、ほかの位置に写します。 | {n} × {motif}: one is drawn, then turned or flipped to its other places. |
+| demo `about_count` | {motif}が{n}。一つを描き、回したり裏返したりして、ほかの位置に写します。 | {n} × {motif}: one is drawn, then rotated or flipped into the other positions. |
 | demo `about_one` | {motif}は一つだけで、くり返しはありません。 | One {motif}: nothing is repeated. |
-| demo `about_whole` | {motif}が{n}ですが、ひと続きの形として描いているため、この家紋の作図では一つだけを分けて見せられません。 | {n} × {motif}, drawn in one piece: this crest's construction has no single one to show apart. |
-| demo `about_axes` | 線は、回して写す位置と、裏返す軸です。 | The lines are the places it is turned to, and its mirror lines. |
-| demo `about_no_axes` | その場所にそのまま描いていて、回す位置も裏返す軸もありません。 | It is drawn where it stands, with no turn or mirror line to show. |
+| demo `about_whole` | {motif}が{n}ですが、ひと続きの形として描いているため、この家紋の作図では一つだけを分けて見せられません。 | {n} × {motif}, drawn as one piece, so no single copy can be shown on its own. |
+| demo `about_axes` | 線は、回して写す位置と、裏返す軸です。 | The lines show the rotated positions and the mirror lines. |
+| demo `about_no_axes` | その場所にそのまま描いていて、回す位置も裏返す軸もありません。 | It is drawn in place, with no rotation or mirror line to show. |
 | demo `part_frame` | 枠 | Frame |
 | demo `part_motif` | 図柄 | Motif |
 | demo `part_count` | 数 | Count |
@@ -1350,14 +1350,14 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `stat_fills` | 塗り | Fills |
 | demo `stat_symmetry` | 対称 | Symmetry |
 | demo `sym_turns` | {n}回対称 | {n}-fold |
-| demo `sym_any` | どの向きでも同じ | any turn |
+| demo `sym_any` | どの向きでも同じ | any rotation |
 | demo `sym_mirror` | 線対称 | mirror |
 | demo `sym_none` | なし | none |
 | demo `construction` | 作図のしかた | How it is constructed |
-| demo `families` | 用いた家 | Houses that bore it |
+| demo `families` | 用いた家 | Houses that used it |
 | demo `no_families` | この図柄を用いた家は記録されていません。 | No house is recorded for this design. |
 | demo `used_by` | 現在の使用 | Used today |
-| demo `no_used_by` | この家紋の現在の使用者は、まだ記録されていません。公開された出典に書かれていることだけを載せています。 | No present-day user is recorded for this crest yet. Only what a public source states is listed. |
+| demo `no_used_by` | この家紋の現在の使用者は、まだ記録されていません。公開された出典に書かれていることだけを載せています。 | No present-day user is recorded for this crest yet. Only uses stated by a public source are listed. |
 | demo `used_note` | このパッケージが描くのは歴史上の家紋だけで、企業のロゴは描きません。 | The package draws the historical crest only, never a company's own logo. |
 | demo `read_on` | {date}閲覧 | read {date} |
 | demo `kind_company` | 企業 | Company |
@@ -1370,7 +1370,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `rel_uses` | この家紋を使用 | Uses this crest |
 | demo `rel_emblem` | 紋章 | Emblem |
 | demo `rel_name-derived` | 名称がこの図柄に由来 | Name comes from this design |
-| demo `use_blurb` | 要素、モジュール、読み込みの例です。 | The element, the module, and the lookup. |
+| demo `use_blurb` | 要素、モジュール、読み込みの例です。 | Use the element, import the module or load the crest by id. |
 | demo `tab_shortlist` | 比較リスト | Shortlist |
 | demo `shortlist_add` | 比較リストに追加 | Add to shortlist |
 | demo `shortlist_view` | 比較リストを見る（{n}） | View shortlist ({n}) |
@@ -1392,14 +1392,14 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `shortlist_copy_failed` | リンクをコピーできませんでした。表示されているリンクを選んでコピーしてください。 | Could not copy the link. Select and copy the address. |
 | demo `shortlist_download` | SVGをまとめて保存（ZIP） | Download all SVGs (ZIP) |
 | demo `shortlist_export_selection` | 選択中：{name}。上の別の家紋を選ぶと切り替わります。 | Selected: {name}. Tap another crest above to switch. |
-| demo `shortlist_download_about` | 比較リストの家紋をすべて、上で選んだ色のSVGで保存します。名前・改訂番号・出典をまとめた manifest.json も入ります。 | Every crest on the list as SVG, in the colours above, with manifest.json giving names, revisions and sources. |
+| demo `shortlist_download_about` | 比較リストの家紋をすべて、上で選んだ色のSVGで保存します。名前・改訂番号・出典をまとめた manifest.json も入ります。 | Every crest on the list as SVG, in the colours above, plus a manifest.json with names, revisions and sources. |
 | demo `embed_play` | 作図を再生 | Play the drawing |
 | demo `embed_controls` | 操作ボタン | Controls |
 | demo `embed_language` | 言語 | Language |
 | demo `embed_lang_page` | ページに合わせる | The page's |
 | demo `embed_svg` | SVGモジュール | SVG module |
 | demo `embed_load` | IDで読み込む | Load by id |
-| demo `embed_frame_note` | iframe 一つだけで、スクリプトは要りません。家紋と設定はアドレスで指定します。 | One iframe, with no script of your own. The address chooses the crest and its settings. |
+| demo `embed_frame_note` | iframe 一つだけで、スクリプトは要りません。家紋と設定はアドレスで指定します。 | A single iframe, with no script of your own. The URL selects the crest and its settings. |
 | demo `embed_credit` | 図：Kamon Crests（MIT）。 | Drawing: Kamon Crests (MIT). |
 | demo `export_title` | 書き出し | Export artwork |
 | demo `export_crop` | トリミング | Crop |
@@ -1432,7 +1432,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `parts_group_frame` | 枠 | Frames |
 | demo `parts_group_plant` | 植物 | Plants |
 | demo `parts_group_animal` | 動物 | Animals |
-| demo `parts_group_object` | 器物 | Things |
+| demo `parts_group_object` | 器物 | Objects |
 | demo `parts_group_shape` | 図形 | Shapes |
 | demo `parts_group_sky` | 天体 | Sky |
 | demo `parts_group_arrangement` | 配置 | Arrangements |
@@ -1459,7 +1459,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `similar_error` | 似ている家紋を読み込めませんでした。ページを再読み込みして、もう一度お試しください。 | Could not load similar crests. Reload the page to try again. |
 | demo `no_label` | No.{n} | No. {n} |
 | demo `moreTitle` | 自分のページで使う | Use it in your own page |
-| demo `moreText` | パッケージを追加し、ページで見せる家紋だけを読み込みます。家紋は一つずつ独立したモジュールで、要素を使えばどこにでも置けます。 | Add the package, import the crests a page shows, and every crest is a module of its own. The element draws one anywhere. |
+| demo `moreText` | パッケージを追加し、ページで見せる家紋だけを読み込みます。家紋は一つずつ独立したモジュールで、要素を使えばどこにでも置けます。 | Add the package and import only the crests a page shows: each crest is a separate module. The element draws one anywhere. |
 | similarity `frame-variant` | 枠あり・なしの組 | Framed and unframed pair |
 | similarity `same-motif-different-frame` | 同じ図柄で枠が違う | Same motif, different frame |
 | similarity `same-motif` | 主な図柄が同じ | Same main motif |

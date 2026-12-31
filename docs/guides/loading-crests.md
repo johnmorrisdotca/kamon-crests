@@ -5,12 +5,12 @@ order: 4
 description: Modules, a lookup by id, data URIs, colour and background.
 ---
 
-## The boundaries
+## Entry points
 
 - `@johnmorrisdotca/kamon-crests/crests/<id>`: one crest, a fixed import.
 - `@johnmorrisdotca/kamon-crests/load`: `crest(id)`, for an id known at run time. Each crest is a dynamic import, so a bundler makes a small chunk of each.
 - `@johnmorrisdotca/kamon-crests/svg/<id>.svg`: the same SVG as a file, for an `<img>` or a CDN address (`crestUrl(id)`).
-- `@johnmorrisdotca/kamon-crests`: `crestId`, `isCrestId`, `crestUrl`, `paint` and `toDataUri`, and no crest. They work on ids and strings.
+- `@johnmorrisdotca/kamon-crests`: `crestId`, `isCrestId`, `crestUrl`, `paint` and `toDataUri`. These work on ids and strings and include no crest.
 
 ## Colour, background and title
 
@@ -20,7 +20,7 @@ import { crest } from "@johnmorrisdotca/kamon-crests/load";
 const svg = await crest("kikyo", { color: "#2b5f9e", background: "#f4efe4", title: "Bellflower" });
 ```
 
-A crest is drawn in `currentColor`. An `<img>` cannot see the page's text colour, so a crest used as an image is black unless a `color` is given: `toDataUri(svg, { color })` and `crestDataUri(id, { color })` paint first. Colours are plain CSS colours only; anything else throws a `TypeError`.
+A crest is drawn in `currentColor`. An `<img>` does not inherit the page's text colour, so a crest used as an image is black unless you pass a `color` to `toDataUri(svg, { color })` or `crestDataUri(id, { color })`. Only plain CSS colours are accepted; anything else throws a `TypeError`.
 
 ## In an image
 
@@ -37,11 +37,11 @@ image.src = (await crestDataUri("janome", { color: "#8a1c1c" })) ?? ""; // paint
 
 ## Loose ids
 
-An id may be written loosely: `"Mitsuba Aoi"`, `" maru_ni_juji "`. A name, a clan or an alias is a search, not an id: use `findCrests({ text })` and take the record's `id`. `crestId(" Mitsuba Aoi ")` gives the id as the package writes it (`"mitsuba-aoi"`), or `null`; `isCrestId(value)` is true only for an id written exactly. A value that is not a string throws a `TypeError`.
+An id may be written loosely: `"Mitsuba Aoi"`, `" maru_ni_juji "`. Names, clans and aliases are not ids: search for them with `findCrests({ text })` and use the record's `id`. `crestId(" Mitsuba Aoi ")` returns the id as the package writes it (`"mitsuba-aoi"`), or `null`; `isCrestId(value)` is true only for an id written exactly. A value that is not a string throws a `TypeError`.
 
 ## Ids and versions
 
-An id is a promise: from 1.0.0 no id is removed, and none is renamed so that it stops working. If a crest is renamed, its old id loads the same crest, `manifest()` and `crestId()` find it, and `RENAMED_IDS` in `/manifest` lists it. A crest's `aliases` are search words, which is a different thing.
+Ids are stable: since 1.0.0, no id is removed, and none is renamed so that it stops working. If a crest is renamed, its old id loads the same crest, `manifest()` and `crestId()` find it, and `RENAMED_IDS` in `/manifest` lists it. A crest's `aliases` are different: they are search words.
 
 The package follows semantic versioning:
 
@@ -49,7 +49,7 @@ The package follows semantic versioning:
 - Minor (1.1.0): new crests, crests redrawn, and new options.
 - Major (2.0.0): removing an id or an export, or a breaking change to the API.
 
-A crest's drawing changes only in a minor version, and the changelog names it. Each time it does, its `revision` goes up by one and `revisedIn` says the version. Every revision is listed in `@johnmorrisdotca/kamon-crests/revisions.json`.
+A crest's drawing changes only in a minor version, and the changelog lists it. Each time it does, its `revision` goes up by one and `revisedIn` says the version. Every revision is listed in `@johnmorrisdotca/kamon-crests/revisions.json`.
 
 ```ts
 import { manifest } from "@johnmorrisdotca/kamon-crests/manifest";
@@ -58,4 +58,4 @@ const record = manifest("janome");
 console.log(record?.revision, record?.revisedIn); // 1 "0.1.0"
 ```
 
-To keep a crest looking exactly as it does now, pin one exact version of the package. Old versions stay on npm and on the CDN, and the package does not carry old drawings.
+To keep a crest looking exactly as it does now, pin one exact version of the package. Old versions stay on npm and on the CDN; the package itself includes only current drawings.

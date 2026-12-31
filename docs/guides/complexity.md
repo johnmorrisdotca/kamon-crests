@@ -4,7 +4,7 @@ section: explanation
 order: 10
 description: A crest's score, its meter of 0 to 100 and its grade, and why arcs and compass widths weigh most.
 ---
-How hard a crest is to draw, as one number a page can sort by and show. It is made from the crest's counts and nothing else, so it is never typed by hand. The Japanese is in [ja/complexity.md](ja/complexity.md).
+A single number for how hard a crest is to draw, which a page can sort by and display. It is computed only from the crest's counts, never entered by hand. The Japanese is in [ja/complexity.md](ja/complexity.md).
 
 ## The formula
 
@@ -14,18 +14,18 @@ meter = round(25 × log10(score)), kept between 0 and 100
 grade = 1 to 5, in bands of the score: under 25, 25 to 99, 100 to 299, 300 to 999, 1000 and over
 ```
 
-The counts are what the animation does, over every place a turn or a mirror builds ([the counts](parts-and-search.md)): the arcs inked, the circles struck, the lines ruled, and the distinct compass widths.
+The counts come from the animation, including every rotated or mirrored position ([the counts](parts-and-search.md)): the arcs inked, the circles struck, the lines ruled, and the distinct compass widths.
 
 ## Why these weights
 
-- **An arc is 3.** Inking an arc is the most careful work in a crest: the pen follows the circle only between two crossings, and must start and stop exactly on them.
+- **An arc is 3.** Inking an arc takes the most care: the pen follows the circle only between two crossings, and must start and stop exactly on them.
 - **A circle is 2.** A circle is struck in one sweep, but its point has to be set on the right centre first.
-- **A line is 1.** A ruled line is the quickest stroke: two points and the ruler.
-- **A compass width after the first is 5.** Resetting the compass is the slowest move of all: the width is measured again, and every circle of the old width has to be done before it. A crest of thirty widths is far more work than one of three with as many circles.
+- **A line is 1.** A ruled line is the fastest stroke: two points and the ruler.
+- **Each compass width after the first is 5.** Changing the compass width is the slowest step: the new width has to be measured, after every circle of the old width is done. A crest with thirty widths is far more work than one with three widths and as many circles.
 
 ## The meter
 
-The meter is only the bar: the score on a scale of 0 to 100, for showing. It is fixed, not relative to the other crests: a crest keeps its meter as crests are added. It goes up 25 for each tenfold of the score.
+The meter is the score on a scale of 0 to 100, for display as a bar. The scale is fixed rather than relative to other crests, so a crest's meter does not change as crests are added. It rises by 25 for each tenfold increase in score.
 
 | Score | 1 | 10 | 100 | 1000 | 10000 |
 | --- | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ The meter is only the bar: the score on a scale of 0 to 100, for showing. It is 
 
 ## The grades
 
-The grades are bands of the score, at round numbers. They are fixed too, so a crest's grade never moves as crests are added.
+The grades are bands of the score, at round numbers. They are fixed too, so a crest's grade never changes as crests are added.
 
 | Grade | Score | English | 日本語 |
 | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ The grades are bands of the score, at round numbers. They are fixed too, so a cr
 | 4 | 300 to 999 | Hard | 上級 |
 | 5 | 1000 and over | Master | 達人 |
 
-The Japanese names have not yet been checked by a native reader. Today the snake's eye scores 15 (Simple, meter 29) and the hollyhock in a ring 1448 (Master, meter 79); every grade is in use.
+The Japanese names have not yet been checked by a native reader. Currently the snake's eye scores 15 (Simple, meter 29) and the hollyhock in a ring 1448 (Master, meter 79); every grade is in use.
 
 ## In code
 
@@ -61,4 +61,4 @@ findCrests({ grade: 4 });            // every Hard crest
 findCrests({ meter: { min: 70 } });  // by the meter, like any count
 ```
 
-The crests still being redrawn from a crest book have no meter to show: their counts are of a traced drawing. `rankCrests()` puts them last and `topCrests()` leaves them out.
+Crests still being redrawn from a crest book have no meter, because their counts come from a traced drawing. `rankCrests()` puts them last and `topCrests()` leaves them out.

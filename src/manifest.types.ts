@@ -41,8 +41,8 @@ export interface MotifUse {
 }
 
 /**
- * A family, clan or house that bore the crest. `house` is the id of the `WarriorHouse` whose sourced link this entry is; an entry without
- * it is a family name alone, even where a house has the same Japanese name.
+ * A family, clan or house that used the crest. `house` is the id of the `WarriorHouse` whose sourced link this entry is; an entry
+ * without it is only a family name, even if a house has the same Japanese name.
  *
  * @example
  * ```ts
@@ -71,7 +71,7 @@ export interface FamilyUse {
  * ```
  */
 export interface WarriorHouse {
-  /** A stable id, such as `asano` or `hojo-odawara`: what a record's family entry carries as `house`. */
+  /** A stable id, such as `asano` or `hojo-odawara`, stored as `house` in a record's family entry. */
   readonly id: string;
   readonly en: string;
   readonly ja: string;
@@ -109,13 +109,13 @@ export interface UsedBy {
   kind: "company" | "government" | "shrine-temple" | "town" | "team" | "other";
   relation: "logo-derived" | "uses" | "emblem" | "name-derived";
   note: { en: string; ja: string };
-  /** The public pages that state it, with the day each was read. */
+  /** The public pages that state it, with the date each was read. */
   sources: { title: string; url: string; read: string }[];
 }
 
 /**
- * A crest's counts, taken from its construction by `pnpm data` and never typed by hand: what a compass and a ruler do to draw it.
- * A page sorts by them as a dictionary sorts kanji by their strokes.
+ * A crest's counts of compass and ruler work, computed from its construction by `pnpm data`, never entered by hand. A page can sort
+ * by them as a dictionary sorts kanji by stroke count.
  *
  * @example
  * ```ts
@@ -128,7 +128,7 @@ export interface UsedBy {
  * ```
  */
 export interface CrestStats {
-  /** Its complexity: three for each arc inked, two for each circle struck, one for each line ruled, and five for each compass width after the first. Crests of one score are ordered by their `steps`. */
+  /** Its complexity: three for each arc inked, two for each circle struck, one for each line ruled, and five for each compass width after the first. Crests with equal scores are ordered by `steps`. */
   score: number;
   /** The score on a fixed scale of 0 to 100, 25 for each tenfold: a score of 10 is 25, of 100 is 50, of 1000 is 75. It does not change as crests are added. */
   meter: number;
@@ -146,14 +146,14 @@ export interface CrestStats {
   widths: number;
   /** Its solid shapes. */
   fills: number;
-  /** How many places the finished crest can be turned to and look the same (1: none; 0: any, a circle), and whether it has a mirror line. */
+  /** The number of rotations at which the finished crest looks the same (1: none; 0: any, as for a circle), and whether it has a mirror line. */
   symmetry: { turns: number; mirror: boolean };
 }
 
 /**
- * What sort of variant a crest is of its family's plain form, in the order the crest books give them: the plain form itself (`base`), a
+ * How a crest varies from its family's plain form. The values, in crest-book order: the plain form itself (`base`), a
  * different form of the motif (`form`: 裏, 鬼, 八重, or a turn to the right), a shaded one (`tone`: 陰), another count (`count`), the same
- * crest in a frame (`frame`: 丸に, 亀甲に), another way of setting it out (`arrangement`: 並び, 違い, 向かい), a combination with another
+ * crest in a frame (`frame`: 丸に, 亀甲に), another arrangement (`arrangement`: 並び, 違い, 向かい), a combination with another
  * motif (`combination`), and a variant a house is named for (`house`).
  *
  * @example
@@ -199,7 +199,7 @@ export interface Chapter {
 }
 
 /**
- * One catalogue tag, with its English and Japanese names and its place in the tag vocabulary.
+ * One catalogue tag, with its English and Japanese names and its parent in the tag vocabulary.
  *
  * @example
  * ```ts
@@ -220,8 +220,8 @@ export interface CrestTag {
 }
 
 /**
- * A motif family: the crests that are versions of one motif, such as every wisteria (`fuji`). It is not a house: `CrestRecord.families`
- * names the clans that bore a crest, and a record's `family` is the id of one of these.
+ * A motif family: the crests that are versions of one motif, such as every wisteria (`fuji`). It is not a house:
+ * `CrestRecord.families` names the clans that used a crest, and a record's `family` is the id of one of these.
  *
  * @example
  * ```ts
@@ -239,7 +239,7 @@ export interface MotifFamily {
   /** Its name in Japanese, and in English, as the coverage list writes them. */
   ja: string;
   en: string;
-  /** Its reading in hiragana: the order families stand in within a chapter. */
+  /** Its reading in hiragana, which orders families within a chapter. */
   reading: string;
   /** The id of its plain form, which is the first of its crests. */
   base: string;
@@ -261,8 +261,8 @@ export interface MotifFamily {
 export interface CrestRecord {
   id: string;
   /**
-   * The catalogue number, as the crest books number their crests: given once, in the order of the books (chapter, family, variant), and
-   * never changed. A crest added later takes the next number, wherever it stands in the order.
+   * The catalogue number, as the crest books number their crests: assigned once, in book order (chapter, family, variant), and
+   * never changed. A crest added later takes the next number, wherever it sorts.
    */
   no: number;
   /**
@@ -270,12 +270,12 @@ export interface CrestRecord {
    * fingerprint by `pnpm data`, never typed. `revisions.json` lists every revision.
    */
   revision: number;
-  /** The package version this revision first shipped in. A crest not yet released says "next". */
+  /** The package version this revision first shipped in, or "next" for an unreleased crest. */
   revisedIn: string;
   name: CrestName;
-  /** The id of its motif family (`MotifFamily`): "fuji" for every wisteria. Not `families`, which are the houses that bore the crest. */
+  /** The id of its motif family (`MotifFamily`): "fuji" for every wisteria. Not the same as `families`, which are the houses that used the crest. */
   family: string;
-  /** The family's reading in hiragana: the order families stand in within a chapter. */
+  /** The family's reading in hiragana, which orders families within a chapter. */
   familyReading: string;
   /**
    * The crest this is a variant of. For a frame variant (`variantKind` "frame") it is the same crest with no frame, which differs from
@@ -284,7 +284,7 @@ export interface CrestRecord {
   base: string;
   /** What sort of variant of its base it is. */
   variantKind: VariantKind;
-  /** Its place among the crests of its family that are of its kind, from 1. */
+  /** Its position among the crests of the same kind in its family, from 1. */
   variantRank: number;
   /** Where it comes from: `book` when it is drawn from its own cell in a crest book, `variant` when it is not. */
   origin: CrestOrigin;
@@ -301,7 +301,7 @@ export interface CrestRecord {
    * loads it, with the crest's steps. It is here for a record of your own.
    */
   construction?: { en: string; ja: string };
-  /** A short note to show with the crest, in both languages: set on the manji, which is not the Nazi swastika. */
+  /** A short note to show with the crest, in both languages. Set on the manji, to say that it is not the Nazi swastika. */
   note?: { en: string; ja: string };
   usedBy: UsedBy[];
   /** The size of the SVG, in bytes. */
@@ -312,7 +312,7 @@ export interface CrestRecord {
   steps: number;
   /** Its counts: its complexity score, circles, lines, arcs, steps, compass widths, fills and symmetry. */
   stats: CrestStats;
-  /** Set on a crest still traced from a period crest book, with curves that are not arcs: it is being redrawn with compass and ruler, and until then its counts say more than there is to draw. */
+  /** Set on a crest still traced from a period crest book, with curves that are not arcs: it is being redrawn with compass and ruler, and until then its counts overstate the drawing work. */
   redrawing?: true;
 }
 
@@ -328,17 +328,17 @@ export interface CrestRecord {
  * ```
  */
 export interface CrestRevision {
-  /** 1 for the first drawing, then 2, 3 and on. */
+  /** 1 for the first drawing, then 2, 3 and so on. */
   revision: number;
   /** The package version this drawing first shipped in. */
   version: string;
-  /** A fingerprint of the finished SVG (the first 16 hex digits of its SHA-256): it changes when the drawing does, and for nothing else. */
+  /** A fingerprint of the finished SVG (the first 16 hex digits of its SHA-256): it changes only when the drawing changes. */
   hash: string;
 }
 
 /**
- * The file `@johnmorrisdotca/kamon-crests/revisions.json`: for every crest, the revision it is at now, the version that revision first
- * shipped in, and every revision it has had. A release that redraws a crest adds a revision, and the changelog names the crest.
+ * The file `@johnmorrisdotca/kamon-crests/revisions.json`: for every crest, its current revision, the version that revision first
+ * shipped in, and all its revisions. A release that redraws a crest adds a revision, and the changelog names the crest.
  *
  * @example
  * ```ts

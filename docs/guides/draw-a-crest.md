@@ -5,14 +5,14 @@ order: 11
 description: How to draw a missing crest from the public-domain crest books and send it as a pull request, with the rules, the sheet, the prompts and what to expect.
 ---
 
-The crest books list <!-- count:book-names -->2,665<!-- /count --> crests, and Kamon Crests has drawn only a small part of them (the [coverage page](https://johnmorrisdotca.github.io/kamon-crests/coverage/) has the count). The rest are waiting. If you would like to draw some, this page tells you how, what we expect, and what happens after you send it.
+The crest books list <!-- count:book-names -->2,665<!-- /count --> crests, and Kamon Crests has not drawn all of them yet (the [coverage page](https://johnmorrisdotca.github.io/kamon-crests/coverage/) has the count). If you would like to draw some of the rest, this page explains how, what we expect, and what happens after you submit your work.
 
-You do not need to read Japanese or be a programmer to start: most people work with an AI coding agent, and this page gives you the prompts. What you do need is patience with detail. A crest is checked line by line against a book printed in 1892 or 1891, and only a crest that a stranger would take for the book's is merged.
+You do not need to read Japanese or be a programmer to start: most people work with an AI coding agent, and this page gives you the prompts. You do need patience with detail. Every crest is checked line by line against a book printed in 1892 or 1891, and we merge it only if a stranger would mistake it for the book's.
 
 ## The short version
 
 1. Take an issue. The [open issues labelled **draw a crest**](https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22) are crests waiting for someone, and the ones also labelled **good first issue** are the easy ones. Comment "I'll take this" and a maintainer assigns it to you. For a crest with no issue yet, open one with the **Draw a crest** form (see [Where to start](#where-to-start-easy-crests-first)).
-2. If you stop, say so on the issue, so someone else can take it. An issue with no word for two weeks goes back to the list.
+2. If you stop, say so on the issue, so someone else can take it. After two weeks without an update, the issue is opened to others again.
 3. Find it in the 1892 crest book or, if it is not there, in the 1891 one. Both are public domain (see [The books](#the-books-the-only-source-of-shapes)).
 4. Build it as a compass-and-ruler construction in `scripts/crests/`, following [the construction rules](../construction-rules.md).
 5. Make a side-by-side sheet (yours, the book's, yours over the book's; for a variant, the book cells its parts come from) and look at every line of it.
@@ -21,7 +21,7 @@ You do not need to read Japanese or be a programmer to start: most people work w
 
 ## The rules we are strict about
 
-These are not suggestions. A pull request that breaks one is closed or sent back, however good the drawing.
+These are not suggestions. A pull request that breaks one is closed or sent back, however good the drawing is.
 
 ### Shapes come from the two public-domain books, nowhere else
 
@@ -40,11 +40,11 @@ Why so strict: one traced crest can force every user of the package to change li
 
 - **Commit under your own name and email.** You are the author and you are responsible for every line, however you produced it.
 - **No AI attribution anywhere.** No co-author trailer naming a model or a tool, no line saying a tool made the change, and no tool or model name in commit messages, code, comments, docs or the pull request. Most AI coding tools add these lines by default: turn that off, or delete the lines before you push. The prompts below tell your agent this too.
-- **You are expected to use whatever tools help you, AI included.** We judge the drawing and the code, not how you made them.
+- **Use whatever tools help you, including AI.** We judge the drawing and the code, not how you made them.
 
 ### The construction rules
 
-[docs/construction-rules.md](../construction-rules.md) is every rule a crest is drawn by, each with the test that holds it or a note that it is checked on the sheet. Read it in full before you start, and have your agent read it too. The main ones:
+[docs/construction-rules.md](../construction-rules.md) is every rule a crest is drawn by, each with the test that enforces it or a note that it is checked on the sheet. Read it in full before you start, and have your agent read it too. The main ones:
 
 - A compass construction uses circles of whole-number widths on grid points or touching circles already struck, with ruled lines cut and joined in `scripts/construct/compass.ts`. Organic contours may be vectorised from their own book cell and cleaned, with exact repeats where the design repeats.
 - A white line is a gap between two fills, never something drawn on top.
@@ -74,18 +74,18 @@ Your first crest should be a simple one. Geometric crests and new frames for mot
 
 The [coverage page](https://johnmorrisdotca.github.io/kamon-crests/coverage/) and [docs/coverage.md](../coverage.md) list every crest, drawn or not, by chapter and family. Tier 1 is a family's base form and the famous crests, tier 2 the common variants, tier 3 the rarer ones.
 
-**Check nobody else is on it.** Take a crest through its issue, so it is assigned to you. For a crest with no issue, search the open issues and pull requests for its name first, then open one. Maintainers draw whole families too: the pinned issue **Families being drawn now** lists them, so leave those families alone.
+**Check that nobody else is working on it.** Claim a crest through its issue, so that it is assigned to you. For a crest with no issue, search the open issues and pull requests for its name first, then open one. Maintainers draw whole families too: the pinned issue **Families being drawn now** lists them, so leave those families alone.
 
 ## The books: the only source of shapes
 
-1. Open [NDL 780550](https://dl.ndl.go.jp/pid/780550). A frame is one photographed spread of two pages; the viewer's address ends in the frame number (`https://dl.ndl.go.jp/pid/780550/1/36` is frame 36).
+1. Open [NDL 780550](https://dl.ndl.go.jp/pid/780550). A frame is one photographed spread of two pages; the viewer's URL ends in the frame number (`https://dl.ndl.go.jp/pid/780550/1/36` is frame 36).
 2. The book is in *iroha* order, the old syllable order. To find a crest, look at how crests of the same family cite the book: search `docs/provenance.md` for the family (for example 巴 or 菱) and you get frames near it. Neighbouring frames hold the variants.
 3. Write down the cell: frame, left or right page, row, column. Every crest in `docs/provenance.md` names its cell this way.
 4. **If the 1892 book has no cell for the crest**, look in [NDL 780551](https://dl.ndl.go.jp/pid/780551), the 1891 book. It is in *iroha* order too, its crests are on frames 5 to 45, and each page has two rows of five, with the name above the crest. Its cells are written the same way, and the crest's `source` uses `MEIJI_MONCHO` (`scripts/crests/books.ts`) in place of `SHINSEN_MONCHO`.
 5. Download the frame from the viewer and crop the cell **for your own use only**. No scan or crop goes in the repository.
 6. Measure: the crest's width, the centres and radii of its circles, the angles of its straight edges. Turn them into simple numbers on the package's 200-unit page, and build from those.
 
-Both books are drawn by hand, in outline, and sometimes a few degrees off square. Make yours exact and symmetric where the design clearly means it to be, and say in the construction note where yours differs from the book and why.
+Both books are drawn by hand, in outline, and sometimes a few degrees off square. Make yours exact and symmetric where the design clearly intends it, and say in the construction note where yours differs from the book and why.
 
 ## Setting up
 
@@ -112,11 +112,11 @@ node scripts/preview.ts out.png 8452 <crest-id> --size 300 --guides   # a pictur
 pnpm check      # the gate: lint, types, build, docs, tests, sizes, the packed package
 ```
 
-Never edit anything under `src/crests/`, `src/steps/`, `src/data/`, or `docs/catalogue.md`, `docs/sizes.md`, `docs/strings/`, `docs/provenance.md` or `docs/coverage.md` by hand: `pnpm data` writes all of them but the last, which `pnpm coverage` writes.
+Never edit anything under `src/crests/`, `src/steps/`, `src/data/`, or `docs/catalogue.md`, `docs/sizes.md`, `docs/strings/`, `docs/provenance.md` or `docs/coverage.md` by hand: `pnpm data` generates all of these except `docs/coverage.md`, which `pnpm coverage` generates.
 
 ## The side-by-side sheet
 
-Every crest needs one, and every pull request includes it. It is how you, your agent and the reviewer know the crest is right.
+Every crest needs one, and every pull request includes it. You, your agent and the reviewer use it to confirm that the crest is right.
 
 One row per crest, every picture the same size and colour, in this order:
 
@@ -128,11 +128,11 @@ One row per crest, every picture the same size and colour, in this order:
 
 Under each row write one line: what differs from the book and why.
 
-Then look at every row yourself, not only your agent. A crest passes only if someone who knows crests would take it for the book's at a glance, and, where Commons has the crest, it reads as theirs does. "The tests pass" is not the bar; the picture is.
+Then look at every row yourself, not only your agent. A crest passes only if someone who knows crests would take it for the book's at a glance, and, where Commons has the crest, it reads as theirs does. Passing tests is not enough: the picture has to be right.
 
 ## Using an AI agent
 
-Most contributors use a coding agent, and that is welcome. Use a strong one, with its reasoning turned up: a crest is many small geometric decisions, and a weak or hurried agent produces crests that pass the tests and look wrong.
+Most contributors use a coding agent, and that is welcome. Use a strong one: a crest is many small geometric decisions, and a weak or hurried agent produces crests that pass the tests and look wrong.
 
 - **Use the strongest model your agent offers**, with its reasoning effort set to **high** or **very high**. A mid-tier model can manage the simplest geometric crests; plants, animals and anything with many white lines need the strongest.
 - **Look at the sheet yourself.** Agents are often confident about crests that are visibly wrong.
@@ -179,7 +179,7 @@ When it builds, make the side-by-side sheet described in docs/guides/draw-a-cres
 Do not call the crest done until I have looked at the sheet.
 ```
 
-### Prompt 2: check it, hard
+### Prompt 2: review it strictly
 
 Run this in a fresh session, so the checker is not the same conversation that built the crest.
 
@@ -219,7 +219,7 @@ differs from the book and why. Save it as <path>.png. Do not commit the sheet or
 
 - **One crest per pull request**, or a small batch of the same family (up to about five).
 - Rebase on the latest `main` first. Others add crests too, so run `pnpm data` again after rebasing (it numbers crests in order) and commit what it changes.
-- `pnpm check` also holds the README's counts to the data: the table under *What's in it*, and the number in "N crests". A new crest changes them, so when it fails for that, change the numbers it names, and the crest count wherever else the README states it.
+- `pnpm check` also checks the README's counts against the data: the table under *What's in it*, and the number in "N crests". A new crest changes them, so when it fails for that, change the numbers it names, and the crest count wherever else the README states it.
 - Each new crest's commit is `feat: <Japanese> (<id>), <what it is in a few words>`. Look at `git log` for the style.
 - Add a line for each crest to `CHANGELOG.md` under **Unreleased**, in the style of the entries there, ending with *Contributed by [@you](https://github.com/you).* The release notes carry that line, so each release thanks the people whose crests are in it.
 - **Add yourself to [scripts/contributors.mjs](../../scripts/contributors.mjs)** with your name, your GitHub name and the crest's id (or add the id to your line if you are already there), then run `pnpm contributors`. That writes you into the README's **People who helped**, and the crest's card on the demo site says *Contributed by* you.
@@ -228,7 +228,7 @@ differs from the book and why. Save it as <path>.png. Do not commit the sheet or
 ## What to expect
 
 - **A maintainer looks at your sheet first, then the build.** Most first crests come back once or twice with a short list of fixes: a circle a little off, a white line too thin, a weight that is not the package's, a missing Japanese reading. That is normal; it is how the crests stay consistent.
-- **The crest number may change** when we merge, if others' crests landed first. That is expected; `pnpm data` takes care of it.
+- **The crest number may change** when we merge, if other crests were merged first. That is expected; `pnpm data` takes care of it.
 - **Once merged, your crest ships in the next npm release** of `@johnmorrisdotca/kamon-crests` and appears on the [demo site](https://johnmorrisdotca.github.io/kamon-crests/), where it draws itself step by step. Your name is on the commit, on the crest's card (*Contributed by*), in the README's **People who helped** and in the release notes.
 - **Your contribution is under the MIT licence**, like the rest of the package.
 - **We may close a pull request** that takes shapes from a source other than the book, or that we cannot check against a book cell. Please do not take it personally; the licence has to stay clean for everyone who uses the package.
