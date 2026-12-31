@@ -6,11 +6,17 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.40.0] - 2026-12-31
+
 ### Changed
 
 - **Clearer English** in the README, the guides, the demo and the editor comments. README、ガイド、デモ、エディターに出る説明の英語を読みやすくしました。
 - **The family's shared filter panel** on Browse, Samurai, Latest and Complexity. Each chosen filter is named on its chip, such as "Frame: Ring", and Clear all shows only when a filter is on. A range of counts is now written `count=2-4` in the address, where it was `count=2..4`. 「一覧」「武将」「最新」「複雑さ」の絞り込みを、ファミリーのほかのサイトと共通のパネルにしました。選んだ条件は「枠: 輪」のように項目名付きで表示され、「すべて解除」は条件があるときだけ出ます。数の範囲は、アドレスでは `count=2..4` ではなく `count=2-4` と書くようになりました。
 - **The paulownia is drawn from its own cell in the 1891 crest book.** 五三桐 (`gosan-no-kiri`) was the ringed crest's paulownia without the ring. Its flower spikes are now full and scalloped, and its side leaves rounder. It is no longer a variant, and this is its second revision. 五三桐を、1891年の紋帳にあるこの紋の図から描き直しました。これまでは、「丸に五三桐」から輪を除いた図でした。花穂は縁が波形のふっくらした形になり、左右の葉は丸みが増しました。紋帳にない紋の印を外しました。この紋の図は、改訂2です。
+
+### Fixed
+
+- **The player's Pause button works at the first press in Safari.** While a crest was being drawn, a press could be lost. Safari で、紋を描いている途中に一時停止ボタンを押しても、反応しないことがある不具合を直しました。
 
 ## [1.39.0] - 2026-12-31
 
