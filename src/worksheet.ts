@@ -4,8 +4,9 @@ import { crestSteps } from "./load.js";
 import { MANIFEST, manifest } from "./manifest.js";
 import type { CrestRecord } from "./manifest.types";
 import { edgesOf } from "./path-geometry";
-import type { Construction } from "./render";
+import type { Construction, Step } from "./render";
 import { VERSION } from "./version";
+import { crowded, type Dot, numbered } from "./worksheet-labels";
 import { artwork, path, pdf, pt, text } from "./worksheet-pdf";
 
 /**
@@ -40,6 +41,10 @@ const words = {
     close: "Enlarged centres",
     closeHint: "See close centres at the end.",
     closeMeasure: "Each cross marks a centre. The numbers and positions refer to the main drawing.",
+    sections: ["Centres: upper left", "Centres: upper right", "Centres: lower left", "Centres: lower right"],
+    sectionMeasure: "Enlarged to find the numbers. Where centres are too close to number, use the positions in the steps.",
+    tiny: "Too small for a compass. Draw these freehand:",
+    strikes: "Guide lines: strike a circle of each numbered width at its position",
     gap: "width",
     steps: "Steps",
     coordinates: "Positions in mm from the middle cross. Positive values go right and down.",
@@ -60,6 +65,10 @@ const words = {
     close: "中心の拡大図",
     closeHint: "中心が近い所は、最後の拡大図で。",
     closeMeasure: "十字が中心です。番号と位置は元の図に合わせています。",
+    sections: ["中心の拡大図：左上", "中心の拡大図：右上", "中心の拡大図：左下", "中心の拡大図：右下"],
+    sectionMeasure: "番号を探すための拡大図です。中心が近すぎて番号のない所は、手順の位置を見ます。",
+    tiny: "次の幅はコンパスには小さすぎるので、フリーハンドで描きます。",
+    strikes: "下書き：それぞれの位置に針を置き、番号の幅で円を描く",
     gap: "幅",
     steps: "手順",
     coordinates: "中央の十字からの距離です。右と下がプラスで、単位はミリです。",
@@ -91,30 +100,13 @@ const picture = (drawing: string, x: number, y: number, scale: number): string =
 const cross = (x: number, y: number, arm: number): string =>
   `0 G 0.6 w ${x - arm} ${y} m ${x + arm} ${y} l ${x} ${y - arm} m ${x} ${y + arm} l S`;
 
-interface Dot {
-  x: number;
-  y: number;
-  label: string;
+interface Row {
+  from: number;
+  to: number;
+  caption: string;
+  cells: string[];
+  columns: number;
 }
-
-// A chain of overlapping squares belongs in one view, even if its ends are apart.
-const crowded = (dots: Dot[], scale: number): Dot[][] => {
-  const remaining = new Set(dots);
-  const groups: Dot[][] = [];
-  for (const dot of dots) {
-    if (!remaining.delete(dot)) continue;
-    const group = [dot];
-    for (const point of group) {
-      for (const next of remaining) {
-        if (Math.abs(point.x - next.x) * scale >= 0.8 || Math.abs(point.y - next.y) * scale >= 0.8) continue;
-        group.push(next);
-        remaining.delete(next);
-      }
-    }
-    if (group.length > 1) groups.push(group.sort((a, b) => a.y - b.y || a.x - b.x));
-  }
-  return groups;
-};
 
 const sheets = (record: CrestRecord, source: Construction, { width, height, lang }: ReturnType<typeof dimensions>): string[] => {
   const construction = fullBuilt(source);
@@ -185,30 +177,21 @@ const sheets = (record: CrestRecord, source: Construction, { width, height, lang
   page.push(cross(x, middle, 5));
   const starts = steps.length ? [] : shapes.map((shape) => edgesOf(shape.d, 0)[0].a);
   const dots = [...centres.values()].map(({ x, y, widths }) => ({ x, y, label: [...widths].join("/") }));
-  const groups = crowded(dots, scale);
   const enlarge = guides.length > 0 && scale < 0.2;
   starts.forEach(([x, y], index) => dots.push({ x, y, label: String(index + 1) }));
-  const placed: { x: number; y: number; width: number }[] = [];
-  for (const dot of dots) {
-    const cx = x0 + dot.x * scale;
-    const cy = y0 - dot.y * scale;
-    const width = dot.label.length * 1.5;
-    page.push(`0 g ${pt(cx - 0.4)} ${pt(cy - 0.4)} ${pt(0.8)} ${pt(0.8)} re f`);
-    const positions = [
-      { x: cx + 1.2, y: cy + 1 },
-      { x: cx - 1.2 - width, y: cy + 1 },
-      { x: cx + 1.2, y: cy - 2.5 },
-      { x: cx - 1.2 - width, y: cy - 2.5 },
-    ];
-    const fits = positions.filter((p) => p.x >= 13 && p.x + width <= 133 && p.y < y);
-    const pos = fits.find((p) => placed.every((other) =>
-      Math.abs(other.y - p.y) > 2.5 || other.x + other.width < p.x || p.x + width < other.x
-    )) ?? fits[0];
-    if (pos) {
-      placed.push({ ...pos, width });
-      page.push(text(dot.label, pos.x, pos.y, 7));
-    }
-  }
+  const main = numbered(dots, (dot) => [x0 + dot.x * scale, y0 - dot.y * scale], { x: 13, y: y - 116, width: 120, height: 118 });
+  page.push(...main.marks);
+  const near = crowded(dots, scale);
+  // A few close centres fit in one list. Any other centre without a number needs an enlarged part of the drawing.
+  const hidden = new Set([...main.left, ...near.flat()]);
+  const sections = main.left.some((dot) => !near.flat().includes(dot)) || hidden.size > 24;
+  const halfWidth = (right - left) / 2;
+  const halfHeight = (bottom - top) / 2;
+  const room = height - 88;
+  const close = Math.min((width - 34) / halfWidth, (room - 6) / halfHeight);
+  const tight = sections ? crowded([...hidden], close) : near;
+  // The steps give every position, so a long list of close centres adds pages and no help.
+  const groups = tight.flat().length > 48 ? [] : tight;
   for (const guide of guides) {
     for (const [mx, my] of guide.marks ?? []) {
       page.push(`0 G 0.5 w ${pt(x0 + mx * scale - 0.5)} ${pt(y0 - my * scale - 0.5)} ${pt(1)} ${pt(1)} re S`);
@@ -216,61 +199,131 @@ const sheets = (record: CrestRecord, source: Construction, { width, height, lang
   }
   page.push("Q");
   if (enlarge) write(labels.detailHint, side, y - 112, 8);
-  if (groups.length) write(labels.closeHint, side, y - 118, 8);
+  if (hidden.size) write(labels.closeHint, side, y - 118, 8);
   y -= 123;
-  const openings = (size: number, detail = false) => {
-    heading(labels.widths, labels.measure);
-    for (const [index, radius] of [...radii].sort(([a], [b]) => a - b)) {
+  const openings = (size: number) => {
+    const title = () => heading(labels.widths, labels.measure);
+    const all = [...radii].map(([index, radius]) => ({ index, length: radius * size })).sort((a, b) => a.length - b.length);
+    const tiny = all.filter(({ length }) => length < 1);
+    const rest = all.slice(tiny.length);
+    title();
+    while (rest.length) {
       if (y < 32) {
         start();
-        heading(labels.widths, labels.measure);
+        title();
       }
-      const length = radius * size;
-      page.push(text(String(index), 14, y - 1, 10), rule(detail ? 22 : 28, y, length),
-        text(`${number(length)} mm`, detail ? 185 : 177, y - 1, detail ? 8 : 9));
-      y -= 8;
+      // The short ones share a row. The longest in the row sets how many fit.
+      const slot = width - 28;
+      const columns = [5, 4, 3, 2].find((count) => 30 + rest[Math.min(count, rest.length) - 1].length <= slot / count) ?? 1;
+      for (const [column, { index, length }] of rest.splice(0, columns).entries()) {
+        const at = 14 + (column * slot) / columns;
+        page.push(text(String(index), at, y - 1, 10), rule(at + 8, y, length),
+          text(`${number(length)} mm`, at + 10 + length, y - 1, 8));
+      }
+      y -= 7;
+    }
+    if (tiny.length) {
+      const rows = [labels.tiny];
+      for (const { index, length } of tiny) {
+        const next = `${index} (${number(length)} mm)`;
+        if (rows.length > 1 && rows[rows.length - 1].length + next.length < 88) rows[rows.length - 1] += `   ${next}`;
+        else rows.push(next);
+      }
+      for (const row of rows) {
+        if (y < 32) {
+          start();
+          title();
+        }
+        write(row, 14, y - 1, 9);
+        y -= 5;
+      }
     }
     y -= 3;
   };
   if (radii.size) openings(scale);
   const position = ([x, down]: [number, number]) => `(${number((x - 100) * scale)}, ${number((down - 100) * scale)})`;
-  const instructions = steps.map((step) => {
-    const caption = stepCaption(step, construction, lang);
+  // What one step adds to its caption: where the point goes, or the ends of a line.
+  const place = (step: Step): string => {
     if (step.op === "white") {
-      const [d, width] = shapes[step.shape].white![step.line];
+      const [d, gap] = shapes[step.shape].white![step.line];
       const edges = edgesOf(d, 0);
-      const ends = `${position(edges[0].a)} - ${position(edges[edges.length - 1].b)}`;
-      return `${caption} ${ends} ${labels.gap} ${number(width * scale)} mm`;
+      return `${position(edges[0].a)} - ${position(edges[edges.length - 1].b)} ${labels.gap} ${number(gap * scale)} mm`;
     }
-    if (step.op !== "guide") return caption;
+    if (step.op !== "guide") return "";
     const guide = guides[step.guide];
-    if (guide.at) return `${caption}  ${position(guide.at)}`;
+    if (guide.at) return position(guide.at);
     const edge = edgesOf(guide.d, 0)[0];
-    return `${caption}  ${position(edge.a)} - ${position(edge.b)}`;
-  });
-  for (const start of starts) instructions.push(`${labels.part} ${position(start)}`);
+    return `${position(edge.a)} - ${position(edge.b)}`;
+  };
+  const widthOf = (step: Step): number | undefined => {
+    const guide = step.op === "guide" ? guides[step.guide] : undefined;
+    return guide?.type === "circle" && guide.at && !guide.gap ? guide.width : undefined;
+  };
+  const rows: Row[] = [];
+  for (let at = 0; at < steps.length;) {
+    const from = at;
+    // Marking a centre and putting the point on it are one line on paper.
+    while (at < steps.length - 1 && (steps[at].op === "centres" || steps[at].op === "mark")) at += 1;
+    const step = steps[at];
+    const caption = stepCaption(step, construction, lang);
+    const run = [step];
+    let to = at + 1;
+    let circles = [step];
+    let end = to;
+    if (widthOf(step) !== undefined) {
+      for (let next = to; next < steps.length && steps[next].place?.[0] === step.place?.[0]; next += 1) {
+        if (steps[next].op === "centres" || steps[next].op === "mark") continue;
+        if (widthOf(steps[next]) === undefined) break;
+        circles.push(steps[next]);
+        end = next + 1;
+      }
+    }
+    if (circles.length > 4) {
+      const before = caption.slice(0, caption.length - stepCaption({ ...step, place: undefined }, construction, lang).length);
+      rows.push({ from, to: end, caption: before + labels.strikes, cells: circles.map((circle) => `${widthOf(circle)}   ${place(circle)}`), columns: 4 });
+      at = end;
+      continue;
+    }
+    circles = [];
+    while (place(step) && to < steps.length && stepCaption(steps[to], construction, lang) === caption) {
+      run.push(steps[to]);
+      to += 1;
+    }
+    const cells = run.map(place);
+    if (cells.length === 1 && caption.length + cells[0].length < (ja ? 46 : 94)) rows.push({ from, to, caption: `${caption}  ${cells[0]}`.trimEnd(), cells: [], columns: 1 });
+    else rows.push({ from, to, caption, cells: cells.filter(Boolean), columns: widthOf(step) === undefined ? 2 : 4 });
+    at = to;
+  }
+  for (const [index, start] of starts.entries()) rows.push({ from: index, to: index + 1, caption: `${labels.part} ${position(start)}`, cells: [], columns: 1 });
   const stepHeading = () => heading(labels.steps, steps.length ? labels.coordinates : labels.trace);
   if (y < 52) start();
   stepHeading();
-  for (const [index, instruction] of instructions.entries()) {
-    const rows: string[] = [];
+  const fit = (space: number) => {
+    if (y - space >= 27) return;
+    start();
+    stepHeading();
+  };
+  for (const { from, to, caption, cells, columns } of rows) {
+    const lines: string[] = [];
     let line = "";
-    for (const word of ja ? instruction.match(/\([^()]*\)|[\w.-]+|./g)! : instruction.split(/(?<= )/)) {
-      if (line && line.length + word.length > (ja ? 44 : 78)) {
-        rows.push(line.trimEnd());
+    for (const word of ja ? caption.match(/\([^()]*\)|[\w.-]+|./g)! : caption.split(/(?<= )/)) {
+      if (line && line.length + word.length > (ja ? 48 : 96)) {
+        lines.push(line.trimEnd());
         line = "";
       }
       line += word;
     }
-    rows.push(line);
-    if (y - rows.length * 5 < 27) {
-      start();
-      stepHeading();
+    lines.push(line);
+    fit(lines.length * 4.5 + (cells.length ? 4.5 : 0));
+    page.push(text(to - from > 1 ? `${from + 1}-${to}.` : `${to}.`, 14, y, 9));
+    for (const row of lines) {
+      write(row, 34, y, 9);
+      y -= 4.5;
     }
-    page.push(text(`${index + 1}.`, 14, y, 9));
-    for (const row of rows) {
-      write(row, 27, y, 9);
-      y -= 5;
+    for (let index = 0; index < cells.length; index += columns) {
+      fit(4.5);
+      for (const [column, cell] of cells.slice(index, index + columns).entries()) write(cell, 34 + (column * (width - 48)) / columns, y, 8);
+      y -= 4.5;
     }
     y -= 1;
   }
@@ -284,7 +337,22 @@ const sheets = (record: CrestRecord, source: Construction, { width, height, lang
       picture(detail, centre - 100 * size, y - 56 + 100 * size, size),
       cross(pt(centre), pt(y - 56), 5), "Q");
     y -= 120;
-    openings(size, true);
+    openings(size);
+  }
+  for (const [index, title] of sections ? labels.sections.entries() : []) {
+    const midX = left + halfWidth * (index % 2 ? 1.5 : 0.5);
+    const midY = top + halfHeight * (index > 1 ? 1.5 : 0.5);
+    const inside = (dot: Dot) => Math.abs(dot.x - midX) <= halfWidth / 2 + 0.01 && Math.abs(dot.y - midY) <= halfHeight / 2 + 0.01;
+    if (![...hidden].some(inside)) continue;
+    start();
+    heading(title, labels.sectionMeasure);
+    const area = { x: 14, y: y - room, width: width - 28, height: room };
+    const originX = width / 2 - midX * close;
+    const originY = y - room / 2 + midY * close;
+    page.push(`q ${pt(area.x)} ${pt(area.y)} ${pt(area.width)} ${pt(area.height)} re W n`,
+      picture(`0.75 G ${number(0.11 / close)} w\n${lines}`, originX, originY, close),
+      ...numbered(dots.filter(inside), (dot) => [originX + dot.x * close, originY - dot.y * close], area).marks, "Q");
+    y = 0;
   }
   for (const [index, group] of groups.entries()) {
     const xs = group.map((dot) => dot.x);

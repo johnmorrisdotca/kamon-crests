@@ -10,8 +10,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futokage-kaji-no-ha` name | Hoja de morera de papel en contorno ancho | 太陰梶の葉 (ふとかげかじのは) | Broad-shadow paper-mulberry leaf |
 | `hana-kaji` name | Flor de morera de papel | 花梶 (はなかじ) | Paper-mulberry flower |
 | `kawari-hana-kaji` name | Variante de la flor de morera de papel | 変わり花梶 (かわりはなかじ) | Variant paper-mulberry flower |
-| `oni-kaji-no-ha` name | Hoja dentada de morera de papel | 鬼梶の葉 (おにかじのは) | Demon paper-mulberry leaf |
-| `oni-kaji-no-ha-bishi` name | Rombo de hoja dentada de morera de papel | 鬼梶の葉菱 (おにかじのはびし) | Demon paper-mulberry leaf lozenge |
+| `oni-kaji-no-ha` name | Hoja de morera de papel del demonio | 鬼梶の葉 (おにかじのは) | Demon paper-mulberry leaf |
+| `oni-kaji-no-ha-bishi` name | Rombo de hoja de morera de papel del demonio | 鬼梶の葉菱 (おにかじのはびし) | Demon paper-mulberry leaf lozenge |
 | `nimai-kaji-no-ha` name | Dos hojas de morera de papel | 二枚梶の葉 (にまいかじのは) | Two paper-mulberry leaves |
 | `mitsu-oi-kaji-no-ha` name | Tres hojas de morera de papel en rueda | 三つ追い梶の葉 (みつおいかじのは) | Three chasing paper-mulberry leaves |
 | `mitsuba-kaji-no-ha` name | Tres hojas de morera de papel | 三つ梶の葉 (みつかじのは) | Three paper-mulberry leaves |

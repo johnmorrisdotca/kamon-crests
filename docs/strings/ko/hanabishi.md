@@ -10,7 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanabishi-kuzushi` name | 자유롭게 그린 꽃마름모 | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
 | `kawari-hanabishi-kuzushi` name | 자유롭게 그린 꽃마름모, 변형 | 変わり花菱崩し (かわりはなびしくずし) | Variant freely drawn flower lozenge |
 | `maru-ni-kikko-ni-hanabishi` name | 원 안의 귀갑에 든 꽃마름모 | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
-| `oni-hanabishi` name | 거친 꽃마름모 | 鬼花菱 (おにはなびし) | Demon flower lozenge |
+| `oni-hanabishi` name | 도깨비 꽃마름모 | 鬼花菱 (おにはなびし) | Demon flower lozenge |
 | `shiho-hanabishi` name | 사방 꽃마름모 | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
 | `shiho-tsuru-hanabishi` name | 덩굴 사방 꽃마름모 | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
 | `tsuru-hanabishi` name | 덩굴 꽃마름모 | 蔓花菱 (つるはなびし) | Vine flower lozenge |
@@ -32,7 +32,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-hanabishi` name | 원 안의 꽃마름모 | 丸に花菱 (まるにはなびし) | Flower lozenge in a circle |
 | `kikko-ni-hanabishi` name | 귀갑 안의 꽃마름모 | 亀甲に花菱 (きっこうにはなびし) | Flower lozenge in a hexagon |
 | `maru-ni-shiho-hanabishi` name | 원 안의 사방 꽃마름모 | 丸に四方花菱 (まるにしほうはなびし) | Four-way flower lozenge in a circle |
-| `maru-ni-oni-hanabishi` name | 원 안의 거친 꽃마름모 | 丸に鬼花菱 (まるにおにはなびし) | Demon flower lozenge in a circle |
+| `maru-ni-oni-hanabishi` name | 원 안의 도깨비 꽃마름모 | 丸に鬼花菱 (まるにおにはなびし) | Demon flower lozenge in a circle |
 | `karahana-bishi-mukai-bana` name | 당화 마름모 (마주 보는 꽃) | 唐花菱（向かい花） (からはなびしむかいばな) | Chinese flower lozenge (facing flowers) |
 | `wari-hanabishi` name | 나눈 꽃마름모 | 割り花菱 (わりはなびし) | Split flower lozenge |
 | `itowa-ni-mitsumori-kikko-ni-hanabishi` name | 실 고리 안에 귀갑 셋을 모은 꽃마름모 | 糸輪に三つ盛り亀甲に花菱 (いとわにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a thread ring |

@@ -13,4 +13,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-wari-ikari` name | Tres anclas partidas | 三つ割り錨 (みつわりいかり) | Three split anchors |
 | `yotsu-ikari` name | Cuatro anclas | 四つ錨 (よついかり) | Four anchors |
 | `itsutsu-sakura-ikari` name | Cinco anclas en forma de flor de cerezo | 五つ桜錨 (いつつさくらいかり) | Five anchors as a cherry blossom |
-| `ikari-giri` name | Ancla en forma de paulonia | 錨桐 (いかりぎり) | Anchor paulownia |
+| `ikari-giri` name | Ancla en forma de paulownia | 錨桐 (いかりぎり) | Anchor paulownia |

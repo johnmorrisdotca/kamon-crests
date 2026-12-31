@@ -9,6 +9,9 @@ const atTag = (version, file) => spawnSync("git", ["show", `v${version}:src/${fi
 // Keep only released drawings whose finished SVG agrees with the revision ledger.
 export function shortlistArchive(history, directory) {
   const archive = {};
+  // Without this, a git that refuses the folder gives an empty archive and no error.
+  const git = spawnSync("git", ["rev-parse", "--git-dir"], { encoding: "utf8" });
+  if (git.status !== 0) throw new Error(`git cannot read the older drawings: ${git.stderr || git.error}`);
   mkdirSync(directory, { recursive: true });
   for (const [id, { history: revisions }] of Object.entries(history)) {
     for (const { revision, version, hash } of revisions.slice(0, -1)) {

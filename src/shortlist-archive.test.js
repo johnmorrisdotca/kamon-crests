@@ -23,7 +23,7 @@ it("archives only verified released drawings and reads both published constructi
     ["v1.1.0:src/steps/square.ts", compact],
     ["v1.2.0:src/steps/square.ts", compact],
   ]);
-  vi.mocked(spawnSync).mockImplementation((_, args) => ({ stdout: sources.get(args[1]) }));
+  vi.mocked(spawnSync).mockImplementation((_, args) => ({ status: 0, stdout: sources.get(args[1]) }));
 
   try {
     const archive = shortlistArchive({
@@ -50,4 +50,10 @@ it("archives only verified released drawings and reads both published constructi
   } finally {
     rmSync(folder, { recursive: true, force: true });
   }
+});
+
+it("stops with a message when git cannot read the folder", () => {
+  vi.mocked(spawnSync).mockReturnValue({ status: 128, stderr: "dubious ownership" });
+
+  expect(() => shortlistArchive({}, tmpdir())).toThrow("git cannot read the older drawings: dubious ownership");
 });

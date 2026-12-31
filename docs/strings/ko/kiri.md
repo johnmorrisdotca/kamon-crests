@@ -10,10 +10,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chuwa-ni-choban-giri` name | 중간 고리 안의 운판 오동나무 | 中輪に打板桐 (ちゅうわにちょうばんぎり) | Gong-plate paulownia in a medium ring |
 | `agemaki-kiri` name | 아게마키 매듭 오동나무 | 総角桐 (あげまきぎり) | Paulownia cord knot |
 | `chukage-kiri` name | 중간 윤곽선의 오동나무 | 中陰桐 (ちゅうかげぎり) | Mid-shadow paulownia |
-| `chukage-oni-kiri` name | 중간 윤곽선의 톱니 오동나무 | 中陰鬼桐 (ちゅうかげおにきり) | Mid-shadow demon paulownia |
-| `gosan-oni-kiri` name | 톱니 오동나무, 3-5-3 | 五三鬼桐 (ごさんおにきり) | Demon paulownia, three-five-three |
+| `chukage-oni-kiri` name | 중간 윤곽선의 도깨비 오동나무 | 中陰鬼桐 (ちゅうかげおにきり) | Mid-shadow demon paulownia |
+| `gosan-oni-kiri` name | 도깨비 오동나무, 3-5-3 | 五三鬼桐 (ごさんおにきり) | Demon paulownia, three-five-three |
 | `goshichi-no-kiri` name | 오동나무, 5-7-5 | 五七桐 (ごしちのきり) | Paulownia, five-seven-five |
-| `goshichi-oni-kiri` name | 톱니 오동나무, 5-7-5 | 五七鬼桐 (ごしちおにきり) | Demon paulownia, five-seven-five |
+| `goshichi-oni-kiri` name | 도깨비 오동나무, 5-7-5 | 五七鬼桐 (ごしちおにきり) | Demon paulownia, five-seven-five |
 | `hana-kiri` name | 꽃 오동나무 | 花桐 (はなぎり) | Star-flowered paulownia |
 | `kage-gosan-no-kiri` name | 윤곽선만 그린 오동나무, 3-5-3 | 陰五三桐 (かげごさんのきり) | Outlined paulownia, three-five-three |
 | `kage-goshichi-no-kiri` name | 윤곽선만 그린 오동나무, 5-7-5 | 陰五七桐 (かげごしちのきり) | Outlined paulownia, five-seven-five |
@@ -29,7 +29,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `uchiwa-giri` name | 오동 모양 둥근 부채 | 団扇桐 (うちわぎり) | Round-fan paulownia |
 | `uzumi-kiri` name | 꽃을 감춘 오동나무 | 埋み桐 (うずみぎり) | Buried-flower paulownia |
 | `maru-ni-gosan-no-kiri` name | 원 안의 오동나무 | 丸に五三桐 (まるにごさんのきり) | Paulownia in a circle |
-| `maru-ni-gosan-oni-kiri` name | 원 안의 톱니 오동나무, 3-5-3 | 丸に五三鬼桐 (まるにごさんおにきり) | Demon paulownia, three-five-three, in a circle |
+| `maru-ni-gosan-oni-kiri` name | 원 안의 도깨비 오동나무, 3-5-3 | 丸に五三鬼桐 (まるにごさんおにきり) | Demon paulownia, three-five-three, in a circle |
 | `maru-ni-goshichi-no-kiri` name | 원 안의 오동나무, 5-7-5 | 丸に五七桐 (まるにごしちのきり) | Five-seven-five paulownia in a circle |
 | `choban-giri` name | 운판 오동나무 | 打板桐 (ちょうばんぎり) | Gong-plate paulownia |
 | `kiri-bishi` name | 오동나무 마름모 | 桐菱 (きりびし) | Paulownia lozenge |
@@ -38,7 +38,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `wari-giri` name | 갈라진 오동나무 | 割り桐 (わりぎり) | Split paulownia |
 | `kiri-guruma` name | 톱니 오동나무 수레바퀴 | 桐車 (きりぐるま) | Serrated paulownia wheel |
 | `mamezo-kiri` name | 마메조 오동나무 | 豆蔵桐 (まめぞうぎり) | Balancing-doll paulownia |
-| `mitsu-oni-kiri` name | 톱니 오동나무 셋 | 三つ鬼桐 (みつおにきり) | Three demon paulownias |
+| `mitsu-oni-kiri` name | 도깨비 오동나무 셋 | 三つ鬼桐 (みつおにきり) | Three demon paulownias |
 | `mitsu-wari-kiri` name | 삼등분한 오동나무 | 三つ割り桐 (みつわりぎり) | Three-part divided paulownia |
 | `hana-kiri-guruma` name | 오동꽃 수레바퀴 | 花桐車 (はなきりぐるま) | Paulownia flower wheel |
 | `kiri-no-to-guruma` name | 오동 꽃대 바퀴 | 桐のとう車 (きりのとうぐるま) | Wheel of paulownia flower stalks |

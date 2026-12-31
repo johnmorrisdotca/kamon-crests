@@ -26,7 +26,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-tachibana` name | Agrume tachibana dans un cercle | 丸に橘 (まるにたちばな) | Tachibana orange in a circle |
 | `itowa-ni-tachibana` name | Tachibana dans un anneau filiforme | 糸輪に橘 (いとわにたちばな) | Tachibana in a thin ring |
 | `daki-tachibana` name | Tachibanas enlacés | 抱き橘 (だきたちばな) | Embracing tachibana |
-| `mukai-tachibana` name | Tachibana face à face | 向かい橘 (むかいたちばな) | Facing mandarin oranges |
+| `mukai-tachibana` name | Tachibanas face à face | 向かい橘 (むかいたちばな) | Facing mandarin oranges |
 | `mukai-tachibana-bishi` name | Tachibanas face à face dans un losange | 向かい橘菱 (むかいたちばなびし) | Facing tachibana lozenge |
 | `tachi-tachibana` name | Tachibana dressé | 立ち橘 (たちたちばな) | Standing tachibana |
 | `hikone-tachibana` name | Tachibana de Hikone | 彦根橘 (ひこねたちばな) | Hikone tachibana |

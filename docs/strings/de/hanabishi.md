@@ -10,7 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanabishi-kuzushi` name | Frei gezeichnete Blütenraute | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
 | `kawari-hanabishi-kuzushi` name | Frei gezeichnete Blütenraute, Variante | 変わり花菱崩し (かわりはなびしくずし) | Variant freely drawn flower lozenge |
 | `maru-ni-kikko-ni-hanabishi` name | Blütenraute im Sechseck im Kreis | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
-| `oni-hanabishi` name | Grobe Blütenraute | 鬼花菱 (おにはなびし) | Demon flower lozenge |
+| `oni-hanabishi` name | Dämonen-Blütenraute | 鬼花菱 (おにはなびし) | Demon flower lozenge |
 | `shiho-hanabishi` name | Vierseitige Blütenraute | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
 | `shiho-tsuru-hanabishi` name | Vierseitige Blütenraute mit Ranken | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
 | `tsuru-hanabishi` name | Blütenraute mit Ranken | 蔓花菱 (つるはなびし) | Vine flower lozenge |
@@ -32,7 +32,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-hanabishi` name | Blütenraute im Kreis | 丸に花菱 (まるにはなびし) | Flower lozenge in a circle |
 | `kikko-ni-hanabishi` name | Blütenraute im Sechseck | 亀甲に花菱 (きっこうにはなびし) | Flower lozenge in a hexagon |
 | `maru-ni-shiho-hanabishi` name | Vierseitige Blütenraute im Kreis | 丸に四方花菱 (まるにしほうはなびし) | Four-way flower lozenge in a circle |
-| `maru-ni-oni-hanabishi` name | Grobe Blütenraute im Kreis | 丸に鬼花菱 (まるにおにはなびし) | Demon flower lozenge in a circle |
+| `maru-ni-oni-hanabishi` name | Dämonen-Blütenraute im Kreis | 丸に鬼花菱 (まるにおにはなびし) | Demon flower lozenge in a circle |
 | `karahana-bishi-mukai-bana` name | Chinesische Blütenraute (gegenüberstehende Blüten) | 唐花菱（向かい花） (からはなびしむかいばな) | Chinese flower lozenge (facing flowers) |
 | `wari-hanabishi` name | Geteilte Blütenraute | 割り花菱 (わりはなびし) | Split flower lozenge |
 | `itowa-ni-mitsumori-kikko-ni-hanabishi` name | Blütenraute in drei Sechsecken im Fadenring | 糸輪に三つ盛り亀甲に花菱 (いとわにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a thread ring |
