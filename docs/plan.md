@@ -24,8 +24,7 @@ drawings ship under the MIT licence, and each one's source is on record.
 
 A crest with no cell of its own in either book is a **variant**, assembled from parts drawn from book cells or from a plain geometric
 construction, and marked `origin: "variant"` so that it can be filtered out. A few early drawings are the exception: they carry
-proportions read, as numbers, from present-day pictures, and one follows a modern manual's construction. [NOTICE.md](../NOTICE.md) names
-each one.
+proportions read, as numbers, from present-day pictures. [NOTICE.md](../NOTICE.md) names each one.
 
 ### Construction, not tracing
 
