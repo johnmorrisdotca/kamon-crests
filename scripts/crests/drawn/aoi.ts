@@ -1,5 +1,5 @@
 // The Tokugawa hollyhock, 三つ葉葵: three heart leaves a third of a turn apart, their points at the centre, struck with a compass
-// and a ruler. Its proportions were measured from a picture of the ringed crest, and the fan of its veins from the 三ツあふひ of the
+// and a ruler. Its proportions were read, as numbers, from a present-day picture (NOTICE.md), and the fan of its veins from the 三ツあふひ of the
 // 1892 crest book (frame 37, right page, row 1, first column from the right); the drawing is this construction.
 //
 // The frame is the top leaf's: the crest's centre at (0, 0), x to the right, y up the leaf's axis, and the ring's outer edge at
