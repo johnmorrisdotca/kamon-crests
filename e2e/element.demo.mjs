@@ -224,6 +224,12 @@ test("controls: play and pause, step back and forward, a scrubber, and the capti
   await expect(caption).toHaveText("");
   const total = Number(await range.getAttribute("max"));
   expect(total).toBeGreaterThan(5);
+  // Safari drops a press when the text under it is replaced, so the button keeps its text while the drawing plays.
+  expect(await toggle.evaluate(async (button) => {
+    const text = button.firstChild;
+    await new Promise((done) => setTimeout(done, 500));
+    return button.firstChild === text;
+  })).toBe(true);
   await toggle.click();
   await waitForPlayer(crest, { paused: true });
   await expect(toggle).toHaveAttribute("aria-label", "Play");

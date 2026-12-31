@@ -70,7 +70,9 @@ export const bar = (host: Host, lang: Lang): void => {
   const sync = (): void => {
     const at = host.at;
     const playing = !host.paused && (host.loop || host.second < tools.durationOf(construction));
-    toggle.textContent = playing ? "Ⅱ" : "▶";
+    // Safari drops a press when the text under it is replaced, so it is written only when it changes.
+    const mark = playing ? "Ⅱ" : "▶";
+    if (toggle.textContent !== mark) toggle.textContent = mark;
     toggle.setAttribute("aria-label", playing ? words.pause : words.play);
     range.value = String(playing || host.paused ? at + 1 : construction.steps.length);
     // The caption is for a drawing held still: while it plays, a live region would speak every step.
