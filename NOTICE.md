@@ -296,11 +296,12 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 
 The chrysanthemum (`juroku-yae-giku`, `maru-ni-kiku`)
 is struck from its compass construction, by the book's own sixteen-division (十六割, frame 46, 紋割方之法), and measured from its
-十六八重きく (frame 40, right page, second row, second column from the right) and 丸にきく (third row, second column from the right). The paulownia (`gosan-no-kiri`,
-`maru-ni-gosan-no-kiri`, `goshichi-no-kiri`) is no longer vectorised either: it is struck with compass and ruler, its proportions
+十六八重きく (frame 40, right page, second row, second column from the right) and 丸にきく (third row, second column from the right). The paulownia (`maru-ni-gosan-no-kiri`,
+`goshichi-no-kiri`) is no longer vectorised either: it is struck with compass and ruler, its proportions
 measured from frame 38 (left page, third row, first column: 丸に五三きり, its ring left out; right page, first row, first column:
 五七きり). Its spikes of florets and the veins of its leaves were measured from the same two cells (how high a spike stands, how many
-florets it has and where they sit, how the veins sweep from the joint toward a leaf's tip).
+florets it has and where they sit, how the veins sweep from the joint toward a leaf's tip). The paulownia without a ring (`gosan-no-kiri`) is measured from its own cell in
+the 1891 crest book (NDL 780551), frame 39, right page, first row, third column from the right: 五三きり.
 
 Every other crest is a compass-and-ruler construction too, checked against the same book where it prints the crest (frames 6, 10, 13 to
 19, 22, 23, 25, 27, 28, 30, 35, 37, 40 to 43 and 45) and against pictures of the crests. The hollyhock (`mitsuba-aoi`, `maru-ni-mitsuba-aoi`), the crossed hawk feathers (`chigai-takanoha`, `maru-ni-chigai-takanoha`),

@@ -226,7 +226,7 @@
   "gohei-gumo": [{"revision":1,"version":"1.22.0","hash":"1159cf730a9eaec8"}],
   "goheidate-kabuto": [{"revision":1,"version":"1.30.0","hash":"5c3207fc418d0fa5"}],
   "gohonbone-ogi": [{"revision":1,"version":"0.10.0","hash":"df4e5cce83a171e7"},{"revision":2,"version":"1.2.0","hash":"b68a35a8a2a188c2"}],
-  "gosan-no-kiri": [{"revision":1,"version":"0.26.0","hash":"a853e0988b793a77"}],
+  "gosan-no-kiri": [{"revision":1,"version":"0.26.0","hash":"a853e0988b793a77"},{"revision":2,"version":"next","hash":"76d4332a2692f748"}],
   "gosan-oni-kiri": [{"revision":1,"version":"1.4.0","hash":"9c96adafb23a9b56"}],
   "goshichi-no-kiri": [{"revision":1,"version":"0.26.0","hash":"5f85d5f8dc52ea16"}],
   "goshichi-oni-kiri": [{"revision":1,"version":"0.34.0","hash":"39b2a91d04d2f4e6"}],

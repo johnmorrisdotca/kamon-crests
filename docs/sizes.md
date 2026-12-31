@@ -119,6 +119,7 @@ the reason, and a test checks this list against the data. Written by `pnpm data`
 | `daki-kiku-no-ha` | 15530 | many fine details |
 | `kiku-ni-mizu` | 14510 | many fine details |
 | `mizu-ni-hashiki-giku` | 6849 | many fine details |
+| `gosan-no-kiri` | 7078 | scalloped leaves with fine veins cut out: many curves |
 | `goshichi-no-kiri` | 7180 | scalloped leaves with fine veins cut out: many curves |
 | `kage-gosan-no-kiri` | 9300 | scalloped leaves with fine veins cut out: many curves |
 | `kage-goshichi-no-kiri` | 12802 | scalloped leaves with fine veins cut out: many curves |
