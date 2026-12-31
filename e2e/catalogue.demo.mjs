@@ -209,14 +209,14 @@ test("shows each part alone on a crest of one motif and no frame, where every ch
   const all = (await strengths(page)).length;
   // Count: one leaf of the three, the others not yet turned to their places.
   await chip(/^Count/).click();
-  await expect(page.getByTestId("part-about")).toHaveText("3 × Hollyhock: one is drawn, then turned or flipped to its other places.");
+  await expect(page.getByTestId("part-about")).toHaveText("3 × Hollyhock: one is drawn, then rotated or flipped into the other positions.");
   await expect.poll(async () => (await strengths(page)).length).toBe(all / 3);
   expect(new Set(await strengths(page))).toEqual(new Set(["1"]));
   await expect.poll(() => guideCount(page)).toBeGreaterThan(10);
   // Arrangement: the whole motif on its own guides, and the six lines it is turned about and mirrored in.
   await chip(/^Arrangement/).click();
   await expect(chip(/^Count/)).toHaveAttribute("aria-pressed", "false");
-  await expect(page.getByTestId("part-about")).toContainText("The lines are the places it is turned to, and its mirror lines.");
+  await expect(page.getByTestId("part-about")).toContainText("The lines show the rotated positions and the mirror lines.");
   await expect.poll(async () => (await strengths(page)).length).toBe(all);
   await expect.poll(() => guideCount(page)).toBeGreaterThan(6);
   // Frame: there is none, the words say so, and the whole crest is faint with nothing to draw.
@@ -403,7 +403,7 @@ test("filters by origin, and marks a variant on its tile and its card", async ({
   await page.goto("/crest/maru-ni-tachi-aoi/", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   await expect(page.getByTestId("detail-origin")).toBeVisible();
-  await expect(page.getByTestId("detail-origin")).toContainText("Not drawn from a cell of its own in a crest book");
+  await expect(page.getByTestId("detail-origin")).toContainText("This crest has no cell of its own in a crest book");
 });
 
 test("switches to Japanese and back, naming crests and parts in each", async ({ page }) => {

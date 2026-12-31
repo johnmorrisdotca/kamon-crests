@@ -295,14 +295,14 @@ test("lists the Coverage page's families in the books' order, with most missing 
     return page.getByTestId("families").locator("button .cov-name").allTextContents();
   };
   await expect(page.getByTestId("order-row").getByRole("button", { name: "Book order" })).toHaveAttribute("aria-pressed", "true");
-  await expect(page.getByTestId("families-hint")).toHaveText("In the order of the books: by reading.");
+  await expect(page.getByTestId("families-hint")).toHaveText("In crest-book order, by reading.");
   const books = await names();
   expect(books.indexOf("Aoi (hollyhock leaf)")).toBeLessThan(books.indexOf("Balloon flower"));
   expect(books.indexOf("Balloon flower")).toBeLessThan(books.indexOf("Chrysanthemum"));
   expect(books[0]).not.toBe("Chrysanthemum");
   await page.getByTestId("order-row").getByRole("button", { name: "Most missing first" }).click();
   await expect(page).toHaveURL(/order=missing/);
-  await expect(page.getByTestId("families-hint")).toHaveText("The most still to draw first.");
+  await expect(page.getByTestId("families-hint")).toHaveText("Most left to draw first.");
   expect((await names())[0]).not.toBe("Aoi (hollyhock leaf)");
   await page.goto("/coverage/?ch=plants&order=missing");
   // Which family has the most still to draw changes as crests land: only that it is not the books' first.
